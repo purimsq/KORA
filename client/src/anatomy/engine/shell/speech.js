@@ -52,7 +52,7 @@ let turn = 0;
 /** Says text in a language, a little slower than normal; stops whatever was being said */
 export function speak(text, lang) {
 	const v = voiceFor(lang);
-	if (!synth || !v || !text) return;
+	if (!synth || !v || !text || typeof SpeechSynthesisUtterance === 'undefined') return;
 	synth.cancel();
 	const mine = ++turn;
 	const u = new SpeechSynthesisUtterance(text);

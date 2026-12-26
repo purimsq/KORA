@@ -1640,8 +1640,8 @@ export function AiTutorDrawer({
   };
 
   const handleSpeakMessage = (msg: AiChatMessageRecord) => {
-    const synth = window.speechSynthesis;
-    if (!synth) return;
+    const synth = typeof window !== "undefined" ? window.speechSynthesis : undefined;
+    if (!synth || typeof SpeechSynthesisUtterance === "undefined") return;
     if (speakingId === msg.id) {
       synth.cancel();
       setSpeakingId(null);

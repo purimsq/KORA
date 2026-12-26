@@ -402,7 +402,7 @@ export function nameWords(name, ws) {
 	let j = 0;
 	for (const m of name.matchAll(/\S+/g)) {
 		let at = [...name.slice(0, m.index)].length;
-		m[0].split(/(?<=-)/).forEach((part, k) => {
+		(m[0].match(/[^-]+-?|-/g) || [m[0]]).forEach((part, k) => {
 			let means = '';
 			if (j < ws.length && norm(ws[j][0]) === norm(part)) means = ws[j++][1];
 			const len = [...part].length;

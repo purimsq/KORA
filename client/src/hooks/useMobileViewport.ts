@@ -15,7 +15,9 @@ export function useVisualViewportMetrics(enabled = true): VisualViewportMetrics 
     const vv = window.visualViewport;
     const height = vv ? Math.round(vv.height) : window.innerHeight;
     const offsetTop = vv ? Math.round(vv.offsetTop) : 0;
-    const keyboardHeight = vv ? Math.max(0, Math.round(window.innerHeight - vv.height - vv.offsetTop)) : 0;
+    const scale = vv?.scale ?? 1;
+    const keyboardHeight =
+      vv && scale < 1.05 ? Math.max(0, Math.round(window.innerHeight - vv.height)) : 0;
     return {
       height,
       offsetTop,
@@ -45,10 +47,12 @@ export function useVisualViewportMetrics(enabled = true): VisualViewportMetrics 
     vv?.addEventListener("resize", sync);
     vv?.addEventListener("scroll", sync);
     window.addEventListener("resize", sync);
+    window.addEventListener("scroll", sync, { passive: true });
     return () => {
       vv?.removeEventListener("resize", sync);
       vv?.removeEventListener("scroll", sync);
       window.removeEventListener("resize", sync);
+      window.removeEventListener("scroll", sync);
     };
   }, [enabled]);
 
