@@ -1,9 +1,10 @@
-import Database from 'better-sqlite3';
+import { createRequire } from 'node:module';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
 import os from 'os';
 import fs from 'fs';
 
+const require = createRequire(import.meta.url);
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
@@ -17,7 +18,63 @@ if (!fs.existsSync(dbDir)) {
   fs.mkdirSync(dbDir, { recursive: true });
 }
 
-export const db = new Database(dbPath);
+interface SqliteStatement {
+  run(...params: unknown[]): { changes: number | bigint; lastInsertRowid: number | bigint };
+  get(...params: unknown[]): unknown;
+  all(...params: unknown[]): unknown[];
+}
+
+export interface KoraSqliteDatabase {
+  exec(sql: string): void;
+  pragma(clause: string): void;
+  prepare(sql: string): SqliteStatement;
+  transaction<T>(fn: () => T): () => T;
+}
+
+function openSqliteDatabase(targetPath: string): KoraSqliteDatabase {
+  // 1. Prefer better-sqlite3 locally/Electron when prebuilt or compiled binary is available
+  try {
+    const BetterSqlite3 = require('better-sqlite3') as new (p: string) => KoraSqliteDatabase;
+    return new BetterSqlite3(targetPath);
+  } catch {
+    // Fallback cleanly when native addon was skipped (e.g. Vercel Node 24/26 without node-gyp)
+  }
+
+  // 2. Built-in Node.js SQLite (Node >= 22.5, zero native npm build needed)
+  const { DatabaseSync } = require('node:sqlite') as {
+    DatabaseSync: new (p: string) => {
+      exec(sql: string): void;
+      prepare(sql: string): SqliteStatement;
+    };
+  };
+  const nativeDb = new DatabaseSync(targetPath);
+  return {
+    exec: (sql: string) => nativeDb.exec(sql),
+    pragma: (clause: string) => {
+      nativeDb.exec(`PRAGMA ${clause}`);
+    },
+    prepare: (sql: string) => nativeDb.prepare(sql),
+    transaction: <T,>(fn: () => T) => {
+      return () => {
+        nativeDb.exec('BEGIN');
+        try {
+          const out = fn();
+          nativeDb.exec('COMMIT');
+          return out;
+        } catch (err) {
+          try {
+            nativeDb.exec('ROLLBACK');
+          } catch {
+            // ignore rollback errors
+          }
+          throw err;
+        }
+      };
+    },
+  };
+}
+
+export const db: KoraSqliteDatabase = openSqliteDatabase(dbPath);
 
 try {
   db.pragma('journal_mode = WAL');

@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "type": "module",
   "license": "MIT",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "dev": "cross-env NODE_ENV=development tsx server/index.ts",
     "build": "vite build && esbuild server/index.ts --platform=node --packages=external --bundle --format=esm --outdir=dist",
@@ -50,7 +53,6 @@
     "@types/jsdom": "^27.0.0",
     "@types/three": "^0.169.0",
     "axios": "^1.12.2",
-    "better-sqlite3": "^12.4.1",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "cmdk": "^1.1.1",
@@ -127,6 +129,7 @@
     "wait-on": "^9.0.3"
   },
   "optionalDependencies": {
+    "better-sqlite3": "^12.4.1",
     "bufferutil": "^4.0.8"
   }
 }
