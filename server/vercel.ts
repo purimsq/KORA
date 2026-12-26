@@ -1,5 +1,5 @@
 import type { IncomingMessage, ServerResponse } from "node:http";
-import { createKoraApp } from "../server/app";
+import { createKoraApp } from "./app";
 
 const appReady = createKoraApp();
 

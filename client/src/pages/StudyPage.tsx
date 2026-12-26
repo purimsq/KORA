@@ -262,7 +262,15 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
                 { once: true }
               );
             }),
-          onOpenAi: () => setAiOpen(true),
+          onOpenAi: () => {
+            setMobileMenuOpen(false);
+            setMobileRegionsOpen(false);
+            setMobileSearchOpen(false);
+            setMobileToolsOpen(false);
+            if (document.body.classList.contains("sheet-open")) document.getElementById("closeSheet")?.click();
+            if (document.body.classList.contains("view-open")) document.getElementById("closeView")?.click();
+            setAiOpen(true);
+          },
           onTestComplete: (payload: Record<string, unknown>) => {
             void fetch("/api/tests/results", {
               method: "POST",
@@ -468,6 +476,16 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
     setMobileSearchOpen(false);
     setMobileToolsOpen(false);
   };
+
+  useEffect(() => {
+    if (!aiOpen) return;
+    setMobileMenuOpen(false);
+    setMobileRegionsOpen(false);
+    setMobileSearchOpen(false);
+    setMobileToolsOpen(false);
+    if (document.body.classList.contains("sheet-open")) document.getElementById("closeSheet")?.click();
+    if (document.body.classList.contains("view-open")) document.getElementById("closeView")?.click();
+  }, [aiOpen]);
 
   const openPanelTabOnCompact = (tab: "study" | "results" | "options") => {
     setRightTab(tab);

@@ -295,7 +295,7 @@ export function TestResultsPanel({
         typeof document !== "undefined" &&
         createPortal(
           <div
-            className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/35 backdrop-blur-[2px] p-2.5 sm:p-6 animate-in fade-in duration-150"
+            className="fixed inset-0 z-[95] flex items-center justify-center bg-slate-950/35 backdrop-blur-[2px] p-2.5 sm:p-6 animate-in fade-in duration-150"
             onMouseDown={(e) => {
               if (e.target === e.currentTarget) setSelectedId(null);
             }}

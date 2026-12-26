@@ -1,9 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "npx vite build",
+  "buildCommand": "npx vite build && npx esbuild server/vercel.ts --platform=node --target=node22 --packages=external --bundle --format=esm --outfile=api/index.mjs",
   "outputDirectory": "dist/public",
   "functions": {
-    "api/index.ts": {
+    "api/index.mjs": {
       "includeFiles": "client/public/anatomy/modules/*/data.js"
     }
   },

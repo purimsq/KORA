@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import remarkMath from "remark-math";
@@ -1496,20 +1497,32 @@ export function AiTutorDrawer({
 
   const lastAssistantId = [...messages].reverse().find((m) => m.role === "assistant")?.id;
 
-  return (
-    <aside
-      style={{
-        isolation: "isolate",
-        top: `${vv.offsetTop}px`,
-        height: `${vv.height}px`,
-      }}
-      onTouchStart={drawerSwipe.onTouchStart}
-      onTouchEnd={drawerSwipe.onTouchEnd}
-      className={`fixed right-0 z-[60] bg-card/95 sm:bg-card/90 backdrop-blur-2xl sm:border-l border-border/80 sm:rounded-l-2xl shadow-2xl flex flex-col text-foreground transition-[width] duration-200 ${
-        expanded ? "w-full sm:w-[min(740px,96vw)]" : "w-full sm:w-[min(460px,92vw)]"
-      }`}
-      aria-label="KORA"
-    >
+  if (typeof document === "undefined") return null;
+
+  return createPortal(
+    <div className="fixed inset-0 z-[90]">
+      <div
+        className="fixed inset-0 bg-slate-950/25 backdrop-blur-[1px]"
+        onClick={onClose}
+        aria-hidden="true"
+      />
+      <aside
+        style={
+          vv.keyboardOpen
+            ? {
+                isolation: "isolate",
+                top: `${vv.offsetTop}px`,
+                height: `${vv.height}px`,
+              }
+            : { isolation: "isolate" }
+        }
+        onTouchStart={drawerSwipe.onTouchStart}
+        onTouchEnd={drawerSwipe.onTouchEnd}
+        className={`fixed right-0 z-[91] ${vv.keyboardOpen ? "" : "inset-y-0"} bg-card/95 sm:bg-card/90 backdrop-blur-2xl sm:border-l border-border/80 sm:rounded-l-2xl shadow-2xl flex flex-col text-foreground transition-[width] duration-200 ${
+          expanded ? "w-full sm:w-[min(740px,96vw)]" : "w-full sm:w-[min(460px,92vw)]"
+        }`}
+        aria-label="KORA"
+      >
       {/* Header */}
       <div className="px-3.5 sm:px-4 pt-[calc(env(safe-area-inset-top,0px)+12px)] pb-3 border-b border-border/70 bg-card/75 backdrop-blur-md flex items-center justify-between gap-2 shrink-0">
         <div className="min-w-0">
@@ -2144,6 +2157,8 @@ export function AiTutorDrawer({
           </div>
         )}
       </form>
-    </aside>
+      </aside>
+    </div>,
+    document.body
   );
 }

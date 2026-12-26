@@ -1990,8 +1990,15 @@ body.clean .kora-studio .brand { background: transparent; border-color: transpar
     -webkit-overflow-scrolling: touch;
     overscroll-behavior: contain;
     touch-action: pan-y;
-    padding-bottom: 4px;
+    padding-bottom: 14px;
     scrollbar-width: none;
+  }
+  .kora-studio .panel .panel-pane > section + section:not(.panel-summary) {
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+  .kora-studio .panel .panel-summary {
+    padding: 10px 12px;
   }
   .kora-studio .panel .panel-pane::-webkit-scrollbar { display: none; }
   .kora-studio .kora-sheet-handle {
