@@ -3,11 +3,15 @@
   "buildCommand": "npx vite build",
   "outputDirectory": "dist/public",
   "functions": {
-    "api/[...route].ts": {
+    "api/index.ts": {
       "includeFiles": "client/public/anatomy/modules/*/data.js"
     }
   },
   "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "/api?__kora_path=$1"
+    },
     {
       "source": "/((?!api/|assets/|anatomy/|favicon\\.svg).*)",
       "destination": "/index.html"

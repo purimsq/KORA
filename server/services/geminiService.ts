@@ -17,7 +17,7 @@ import type {
   StudioAiContext,
   TestResultDetailItem,
   TestResultRecord,
-} from '@shared/schema';
+} from '../../shared/schema';
 import {
   getCatalogStructure,
   listCatalogModules,

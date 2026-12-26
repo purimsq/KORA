@@ -1,7 +1,18 @@
-import { JSDOM } from 'jsdom';
-import { Readability } from '@mozilla/readability';
-import type { AiCitation } from '@shared/schema';
+import type { AiCitation } from '../../shared/schema';
 import { isNetworkError } from './connectivity';
+
+let domLibsPromise: Promise<{ JSDOM: typeof import('jsdom').JSDOM; Readability: typeof import('@mozilla/readability').Readability }> | null = null;
+function getDomLibs() {
+  if (!domLibsPromise) {
+    domLibsPromise = Promise.all([import('jsdom'), import('@mozilla/readability')]).then(
+      ([jsdomMod, readMod]) => ({
+        JSDOM: jsdomMod.JSDOM,
+        Readability: readMod.Readability,
+      })
+    );
+  }
+  return domLibsPromise;
+}
 
 export interface GroundingFaviconItem {
   domain: string;
@@ -300,22 +311,23 @@ function scoreCandidate(
   return score;
 }
 
-function extractHtmlMetadataAndContent(
+async function extractHtmlMetadataAndContent(
   html: string,
   finalUrl: string
-): {
+): Promise<{
   title: string;
   siteName: string;
   faviconUrl: string;
   content: string;
   blocked: boolean;
-} {
+}> {
   const headSlice = html.slice(0, 6000);
   const blocked =
     /verify you are human|captcha|cf-turnstile|attention required! \| cloudflare|unusual traffic/i.test(
       headSlice
     ) && !/<article|<main/i.test(html);
 
+  const { JSDOM, Readability } = await getDomLibs();
   const dom = new JSDOM(html, { url: finalUrl });
   const doc = dom.window.document;
   const domain = extractDomain(finalUrl);
@@ -450,7 +462,7 @@ export async function readWebpage(
       return { ok: true, url: res.finalUrl, domain: finalDomain, siteName, content: jsonSnippet };
     }
 
-    const meta = extractHtmlMetadataAndContent(res.text, res.finalUrl);
+    const meta = await extractHtmlMetadataAndContent(res.text, res.finalUrl);
     if (meta.blocked) {
       return {
         ok: false,
@@ -531,6 +543,7 @@ async function fetchDuckDuckGoLite(query: string): Promise<Array<Omit<CandidateF
     return [];
   }
 
+  const { JSDOM } = await getDomLibs();
   const dom = new JSDOM(res.text, { url });
   const doc = dom.window.document;
   const links = Array.from(doc.querySelectorAll('a.result-link'));
@@ -882,7 +895,7 @@ async function enrichCandidateFromPage(item: CandidateFinding): Promise<void> {
   try {
     const res = await fetchTextWithTimeout(item.url, 3600);
     if (!res.ok || !res.contentType.includes('text/html')) return;
-    const meta = extractHtmlMetadataAndContent(res.text, res.finalUrl);
+    const meta = await extractHtmlMetadataAndContent(res.text, res.finalUrl);
     if (meta.blocked) return;
     const finalDomain = extractDomain(res.finalUrl) || item.domain;
     item.url = res.finalUrl;

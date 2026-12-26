@@ -27,10 +27,12 @@ function parseCookie(header: string | undefined, name: string): string | undefin
   return undefined;
 }
 
-const insertUserStmt = db.prepare(
-  'INSERT OR IGNORE INTO users (id, created_at, last_seen_at) VALUES (?, ?, ?)'
-);
-const touchUserStmt = db.prepare('UPDATE users SET last_seen_at = ? WHERE id = ?');
+const insertUserStmt = db
+  ? db.prepare('INSERT OR IGNORE INTO users (id, created_at, last_seen_at) VALUES (?, ?, ?)')
+  : null;
+const touchUserStmt = db
+  ? db.prepare('UPDATE users SET last_seen_at = ? WHERE id = ?')
+  : null;
 
 export function koraSessionMiddleware(req: Request, res: Response, next: NextFunction) {
   let uid = parseCookie(req.headers.cookie, COOKIE_NAME);
@@ -46,15 +48,17 @@ export function koraSessionMiddleware(req: Request, res: Response, next: NextFun
 
   req.koraUserId = uid;
 
-  // Ensure user row exists cleanly in SQLite (cheap indexed check)
-  try {
-    const now = Date.now();
-    const info = insertUserStmt.run(uid, now, now);
-    if (info.changes === 0) {
-      touchUserStmt.run(now, uid);
+  // Ensure user row exists cleanly in SQLite when active
+  if (insertUserStmt && touchUserStmt) {
+    try {
+      const now = Date.now();
+      const info = insertUserStmt.run(uid, now, now);
+      if (info.changes === 0) {
+        touchUserStmt.run(now, uid);
+      }
+    } catch {
+      // Non-fatal if DB locked transiently
     }
-  } catch {
-    // Non-fatal if DB locked transiently
   }
 
   next();

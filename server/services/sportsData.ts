@@ -5,7 +5,7 @@ import type {
   AiSportsTable,
   AiSportsTeam,
   AiSportsWidget,
-} from '@shared/schema';
+} from '../../shared/schema';
 import { buildFaviconUrl, type GroundingStatusEmitter } from './webGrounding';
 import { isNetworkError } from './connectivity';
 

@@ -31,65 +31,72 @@ export interface KoraSqliteDatabase {
   transaction<T>(fn: () => T): () => T;
 }
 
-function openSqliteDatabase(targetPath: string): KoraSqliteDatabase {
+function openSqliteDatabase(targetPath: string): KoraSqliteDatabase | null {
   // 1. Prefer better-sqlite3 locally/Electron when prebuilt or compiled binary is available
   try {
     const BetterSqlite3 = require('better-sqlite3') as new (p: string) => KoraSqliteDatabase;
     return new BetterSqlite3(targetPath);
   } catch {
-    // Fallback cleanly when native addon was skipped (e.g. Vercel Node 24/26 without node-gyp)
+    // Fallback cleanly when native addon was skipped
   }
 
-  // 2. Built-in Node.js SQLite (Node >= 22.5, zero native npm build needed)
-  const { DatabaseSync } = require('node:sqlite') as {
-    DatabaseSync: new (p: string) => {
-      exec(sql: string): void;
-      prepare(sql: string): SqliteStatement;
-    };
-  };
-  const nativeDb = new DatabaseSync(targetPath);
-  return {
-    exec: (sql: string) => nativeDb.exec(sql),
-    pragma: (clause: string) => {
-      nativeDb.exec(`PRAGMA ${clause}`);
-    },
-    prepare: (sql: string) => nativeDb.prepare(sql),
-    transaction: <T,>(fn: () => T) => {
-      return () => {
-        nativeDb.exec('BEGIN');
-        try {
-          const out = fn();
-          nativeDb.exec('COMMIT');
-          return out;
-        } catch (err) {
-          try {
-            nativeDb.exec('ROLLBACK');
-          } catch {
-            // ignore rollback errors
-          }
-          throw err;
-        }
+  // 2. Built-in Node.js SQLite (Node >= 22.13 unflagged; Node 22.5-22.12 may throw without flag)
+  try {
+    const { DatabaseSync } = require('node:sqlite') as {
+      DatabaseSync: new (p: string) => {
+        exec(sql: string): void;
+        prepare(sql: string): SqliteStatement;
       };
-    },
-  };
+    };
+    const nativeDb = new DatabaseSync(targetPath);
+    return {
+      exec: (sql: string) => nativeDb.exec(sql),
+      pragma: (clause: string) => {
+        nativeDb.exec(`PRAGMA ${clause}`);
+      },
+      prepare: (sql: string) => nativeDb.prepare(sql),
+      transaction: <T,>(fn: () => T) => {
+        return () => {
+          nativeDb.exec('BEGIN');
+          try {
+            const out = fn();
+            nativeDb.exec('COMMIT');
+            return out;
+          } catch (err) {
+            try {
+              nativeDb.exec('ROLLBACK');
+            } catch {
+              // ignore rollback errors
+            }
+            throw err;
+          }
+        };
+      },
+    };
+  } catch (err) {
+    console.warn('[db] Native SQLite unavailable, using stateless memory fallback:', (err as Error)?.message || err);
+    return null;
+  }
 }
 
-export const db: KoraSqliteDatabase = openSqliteDatabase(dbPath);
+export const db: KoraSqliteDatabase | null = openSqliteDatabase(dbPath);
 
-try {
-  db.pragma('journal_mode = WAL');
-} catch {
-  // Serverless / tmpfs filesystems may disallow WAL; default rollback journal works fine
+if (db) {
+  try {
+    db.pragma('journal_mode = WAL');
+  } catch {
+    // Serverless / tmpfs filesystems may disallow WAL; default rollback journal works fine
+  }
+  db.pragma('foreign_keys = ON');
 }
-db.pragma('foreign_keys = ON');
 
-function hasColumn(table: string, column: string): boolean {
-  const cols = db.prepare(`PRAGMA table_info(${table})`).all() as Array<{ name: string }>;
+function hasColumn(database: KoraSqliteDatabase, table: string, column: string): boolean {
+  const cols = database.prepare(`PRAGMA table_info(${table})`).all() as Array<{ name: string }>;
   return cols.some((c) => c.name === column);
 }
 
-function initializeDatabase() {
-  db.exec(`
+function initializeDatabase(database: KoraSqliteDatabase) {
+  database.exec(`
     CREATE TABLE IF NOT EXISTS users (
       id TEXT PRIMARY KEY,
       created_at INTEGER NOT NULL,
@@ -106,14 +113,14 @@ function initializeDatabase() {
     );
   `);
 
-  if (!hasColumn('user_preferences', 'sound_enabled')) {
-    db.exec(`ALTER TABLE user_preferences ADD COLUMN sound_enabled INTEGER NOT NULL DEFAULT 1`);
+  if (!hasColumn(database, 'user_preferences', 'sound_enabled')) {
+    database.exec(`ALTER TABLE user_preferences ADD COLUMN sound_enabled INTEGER NOT NULL DEFAULT 1`);
   }
-  if (!hasColumn('user_preferences', 'preferred_language')) {
-    db.exec(`ALTER TABLE user_preferences ADD COLUMN preferred_language TEXT NOT NULL DEFAULT 'en'`);
+  if (!hasColumn(database, 'user_preferences', 'preferred_language')) {
+    database.exec(`ALTER TABLE user_preferences ADD COLUMN preferred_language TEXT NOT NULL DEFAULT 'en'`);
   }
 
-  db.exec(`
+  database.exec(`
     CREATE TABLE IF NOT EXISTS study_progress (
       user_id TEXT NOT NULL DEFAULT 'legacy',
       module_id TEXT NOT NULL,
@@ -180,8 +187,8 @@ function initializeDatabase() {
   `);
 
   // Safe table migrations from earlier single-user schemas -> user-scoped primary keys
-  if (!hasColumn('study_progress', 'user_id')) {
-    db.exec(`
+  if (!hasColumn(database, 'study_progress', 'user_id')) {
+    database.exec(`
       BEGIN;
       CREATE TABLE study_progress_new (
         user_id TEXT NOT NULL DEFAULT 'legacy',
@@ -200,8 +207,8 @@ function initializeDatabase() {
     `);
   }
 
-  if (!hasColumn('study_notes', 'user_id')) {
-    db.exec(`
+  if (!hasColumn(database, 'study_notes', 'user_id')) {
+    database.exec(`
       BEGIN;
       CREATE TABLE study_notes_new (
         user_id TEXT NOT NULL DEFAULT 'legacy',
@@ -219,23 +226,23 @@ function initializeDatabase() {
     `);
   }
 
-  if (!hasColumn('ai_messages', 'citations_json')) {
-    db.exec(`ALTER TABLE ai_messages ADD COLUMN citations_json TEXT NOT NULL DEFAULT '[]'`);
+  if (!hasColumn(database, 'ai_messages', 'citations_json')) {
+    database.exec(`ALTER TABLE ai_messages ADD COLUMN citations_json TEXT NOT NULL DEFAULT '[]'`);
   }
-  if (!hasColumn('ai_messages', 'quiz_json')) {
-    db.exec(`ALTER TABLE ai_messages ADD COLUMN quiz_json TEXT`);
+  if (!hasColumn(database, 'ai_messages', 'quiz_json')) {
+    database.exec(`ALTER TABLE ai_messages ADD COLUMN quiz_json TEXT`);
   }
-  if (!hasColumn('ai_messages', 'widgets_json')) {
-    db.exec(`ALTER TABLE ai_messages ADD COLUMN widgets_json TEXT NOT NULL DEFAULT '[]'`);
+  if (!hasColumn(database, 'ai_messages', 'widgets_json')) {
+    database.exec(`ALTER TABLE ai_messages ADD COLUMN widgets_json TEXT NOT NULL DEFAULT '[]'`);
   }
-  if (!hasColumn('ai_messages', 'user_id')) {
-    db.exec(`ALTER TABLE ai_messages ADD COLUMN user_id TEXT NOT NULL DEFAULT 'legacy'`);
+  if (!hasColumn(database, 'ai_messages', 'user_id')) {
+    database.exec(`ALTER TABLE ai_messages ADD COLUMN user_id TEXT NOT NULL DEFAULT 'legacy'`);
   }
-  if (!hasColumn('ai_memory', 'user_id')) {
-    db.exec(`ALTER TABLE ai_memory ADD COLUMN user_id TEXT NOT NULL DEFAULT 'legacy'`);
+  if (!hasColumn(database, 'ai_memory', 'user_id')) {
+    database.exec(`ALTER TABLE ai_memory ADD COLUMN user_id TEXT NOT NULL DEFAULT 'legacy'`);
   }
 
-  db.exec(`
+  database.exec(`
     CREATE INDEX IF NOT EXISTS idx_study_progress_user_module
       ON study_progress(user_id, module_id);
     CREATE INDEX IF NOT EXISTS idx_ai_messages_user_scope
@@ -245,4 +252,6 @@ function initializeDatabase() {
   `);
 }
 
-initializeDatabase();
+if (db) {
+  initializeDatabase(db);
+}

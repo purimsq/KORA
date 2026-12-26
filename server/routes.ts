@@ -10,7 +10,7 @@ import {
   runKoraAiChatStream,
   sanitizeMessageForClient,
 } from "./services/geminiService";
-import { insertUserPreferencesSchema, progressBatchSchema } from "@shared/schema";
+import { insertUserPreferencesSchema, progressBatchSchema } from "../shared/schema";
 import { z } from "zod";
 
 const updatePreferencesSchema = insertUserPreferencesSchema.partial();
