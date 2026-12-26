@@ -530,7 +530,7 @@ function buildSystemInstruction(
     'Use your tools proactively without waiting to be micromanaged whenever they improve accuracy or interactivity:',
     '1. If quizActive=true in Test mode, NEVER spoil or reveal the tested structure name. Tell the user to finish the test or switch to Explore/Learn for explanations.',
     '2. When discussing anatomical structures, call `search_anatomy_catalog` and `get_structure_profile` first to verify exact KORA structure keys, notes, and user mastery stats.',
-    '3. Proactively call `show_in_3d` whenever a 3D visual helps answer the question—set `autoExecute=true` when the user asks to open/show/bring up/focus a model or structure, and `autoExecute=false` to attach helpful clickable 3D jump cards for related structures. NEVER write raw `kora://...` markdown links in your text; use `show_in_3d` instead.',
+    '3. Proactively call `show_in_3d` whenever a 3D visual helps answer the question—set `autoExecute=true` when the user asks to open/show/bring up/focus a model or structure (and ONLY state that you opened a 3D model after `show_in_3d` actually succeeds with `{ ok: true }`), and `autoExecute=false` to attach clickable 3D jump cards. Exact `moduleSlug` values: `brain` (Brain & Neuroanatomy), `nerves` (Nervous System), `skeletal`, `muscular`, `heart` (Cardiovascular), `organs`, `joints`, `landmarks`, `lymphatic`, `dental`. NEVER write raw `kora://...` markdown links in your text; use `show_in_3d` instead.',
     '4. Whenever the student asks for a quiz, test, MCQs, written recall, or practice check, call `create_interactive_quiz` with 8 to 10 well-crafted questions by default (linking verified `moduleSlug` and `structureKey` when applicable), unless they requested a specific smaller/larger count.',
     '5. When reviewing performance, missed questions, what to revise next, or helping with a test they just took, call `get_test_results` (and/or `get_student_progress`) to inspect exact question answers, grades, and weak spots, then help them fix their specific mistakes (jumping to 3D structures via `show_in_3d` when helpful).',
     '6. **MANDATORY IDENTITY & MEMORY RULES:** Whenever the user states or changes their name, asks to be called a nickname, or shares their program/level/school/likes/dislikes/formatting preferences/projects/exams/weak topics—even inside a casual greeting—YOU MUST call `remember_student_fact` BEFORE writing your reply. Save real name changes under `category: "name"` (replaces any old name) and preferred nicknames separately under `category: "nickname"` (keeps their name stored too!). When both `name` and `nickname` exist in memory, warmly address the user by their preferred `nickname` unless they ask otherwise.',
@@ -699,8 +699,9 @@ async function executeToolCall(
 
   if (name === 'search_anatomy_catalog') {
     const query = String(args.query || '');
-    const moduleId = args.moduleId ? String(args.moduleId) : undefined;
-    const matches = searchCatalogStructures(query, moduleId, 8);
+    const rawMod = args.moduleId ? String(args.moduleId) : undefined;
+    const resolvedMod = rawMod ? resolveCatalogModule(rawMod)?.id || rawMod : undefined;
+    const matches = searchCatalogStructures(query, resolvedMod, 8);
     return {
       count: matches.length,
       matches: matches.map((m) => ({
@@ -716,7 +717,8 @@ async function executeToolCall(
   }
 
   if (name === 'get_structure_profile') {
-    const slug = String(args.moduleSlug || '');
+    const rawSlug = String(args.moduleSlug || '');
+    const slug = resolveCatalogModule(rawSlug)?.id || rawSlug;
     const key = String(args.structureKey || '');
     const entry = getCatalogStructure(slug, key);
     if (!entry) {
@@ -741,8 +743,7 @@ async function executeToolCall(
 
   if (name === 'show_in_3d') {
     const slug = String(args.moduleSlug || '');
-    const mods = listCatalogModules();
-    const mod = mods.find((m) => m.slug === slug || m.id === slug);
+    const mod = resolveCatalogModule(slug);
     if (!mod) {
       return { ok: false, error: `Unknown 3D module "${slug}"` };
     }
@@ -1351,12 +1352,55 @@ function describeToolActivity(name: string, args: Record<string, any>): string {
   }
 }
 
+function resolveCatalogModule(raw: string) {
+  const mods = listCatalogModules();
+  const q = raw.trim().toLowerCase();
+  if (!q) return undefined;
+  const exact = mods.find((m) => m.slug.toLowerCase() === q || m.id.toLowerCase() === q || m.title.toLowerCase() === q);
+  if (exact) return exact;
+
+  const aliasMap: Record<string, string> = {
+    neuroanatomy: 'brain',
+    'neural anatomy': 'brain',
+    neural: 'brain',
+    neuro: 'brain',
+    cns: 'brain',
+    brain: 'brain',
+    'brain & neuroanatomy': 'brain',
+    nervous: 'nerves',
+    'nervous system': 'nerves',
+    peripheral: 'nerves',
+    'peripheral nerves': 'nerves',
+    skeleton: 'skeletal',
+    bones: 'skeletal',
+    muscle: 'muscular',
+    muscles: 'muscular',
+    cardiovascular: 'heart',
+    cardiac: 'heart',
+    visceral: 'organs',
+    organs: 'organs',
+    joint: 'joints',
+    ligaments: 'joints',
+    landmark: 'landmarks',
+    landmarks: 'landmarks',
+    lymph: 'lymphatic',
+    teeth: 'dental',
+    tooth: 'dental',
+  };
+  const mappedId = aliasMap[q];
+  if (mappedId) {
+    return mods.find((m) => m.id === mappedId || m.slug === mappedId);
+  }
+  return mods.find((m) => q.includes(m.id) || m.title.toLowerCase().includes(q));
+}
+
 export async function runKoraAiChatStream(
   params: {
     userId: string;
     scopeKey: string;
     message: string;
     studioContext: StudioAiContext;
+    clientHistory?: Array<{ role: 'user' | 'assistant'; content: string }>;
   },
   onEvent: (event: KoraStreamEvent) => void
 ): Promise<{
@@ -1405,28 +1449,33 @@ export async function runKoraAiChatStream(
     }
   }
 
-  const [history, memories, recentTests] = await Promise.all([
+  const [dbHistory, memories, recentTests] = await Promise.all([
     storage.listAiMessages(params.userId, params.scopeKey, 24),
     storage.listAiMemories(params.userId, 25),
     storage.listTestResults(params.userId, 12),
   ]);
   const ai = new GoogleGenAI({ apiKey });
 
-  const contents: Content[] = history.map((m) => {
-    let text = m.content;
-    if (m.role === 'assistant' && m.quiz) {
-      const qSummary = m.quiz.submission
-        ? `\n[Interactive Quiz "${m.quiz.title}" — Submitted Score: ${m.quiz.submission.score}/${m.quiz.submission.maxScore} (${m.quiz.submission.percentage}%). ${m.quiz.submission.results
-            .map((r) => `${r.questionId}: ${r.status} (answered "${r.userAnswerDisplay}")`)
-            .join('; ')}]`
-        : `\n[Interactive Quiz "${m.quiz.title}" (${m.quiz.questions.length} questions) — Awaiting student submission]`;
-      text = `${text}${qSummary}`;
-    }
-    return {
-      role: m.role === 'assistant' ? 'model' : 'user',
-      parts: [{ text }],
-    };
-  });
+  const effectiveHistory: Array<{ role: 'user' | 'assistant'; content: string }> =
+    dbHistory.length > 0
+      ? dbHistory.map((m) => {
+          let text = m.content;
+          if (m.role === 'assistant' && m.quiz) {
+            const qSummary = m.quiz.submission
+              ? `\n[Interactive Quiz "${m.quiz.title}" — Submitted Score: ${m.quiz.submission.score}/${m.quiz.submission.maxScore} (${m.quiz.submission.percentage}%). ${m.quiz.submission.results
+                  .map((r) => `${r.questionId}: ${r.status} (answered "${r.userAnswerDisplay}")`)
+                  .join('; ')}]`
+              : `\n[Interactive Quiz "${m.quiz.title}" (${m.quiz.questions.length} questions) — Awaiting student submission]`;
+            text = `${text}${qSummary}`;
+          }
+          return { role: m.role, content: text };
+        })
+      : (params.clientHistory || []).slice(-16);
+
+  const contents: Content[] = effectiveHistory.map((m) => ({
+    role: m.role === 'assistant' ? 'model' : 'user',
+    parts: [{ text: m.content }],
+  }));
 
   const currentParts: Part[] = [{ text: params.message }];
   contents.push({ role: 'user', parts: currentParts });

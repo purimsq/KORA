@@ -6,6 +6,7 @@ import { ANATOMY_MODULES, type AnatomyModuleMeta } from "@/anatomy/modules";
 import { computeMasteryAndDue } from "@/anatomy/koraProgress";
 import { SpecimenPreview } from "@/components/SpecimenPreview";
 import { AiTutorDrawer } from "@/components/AiTutorDrawer";
+import { navigateOverBackLayers } from "@/hooks/useMobileViewport";
 import type { AiModelAction, ModuleSummaryRecord } from "@shared/schema";
 
 export default function HomePage() {
@@ -330,9 +331,8 @@ export default function HomePage() {
         })}
         onExecuteAction={(action: AiModelAction) => {
           setAiOpen(false);
-          setLocation(
-            `/study/${action.moduleSlug}${action.structureKey ? `?focus=${encodeURIComponent(action.structureKey)}` : ""}`
-          );
+          const url = `/study/${action.moduleSlug}${action.structureKey ? `?focus=${encodeURIComponent(action.structureKey)}` : ""}`;
+          navigateOverBackLayers((replace) => setLocation(url, { replace }));
         }}
       />
     </main>

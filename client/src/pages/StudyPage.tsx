@@ -28,6 +28,7 @@ import { AiTutorDrawer } from "@/components/AiTutorDrawer";
 import { OnlineStatus } from "@/components/OnlineStatus";
 import { TestResultsPanel } from "@/components/TestResultsPanel";
 import {
+  navigateOverBackLayers,
   useBackCloseLayer,
   useSwipeGesture,
   useVisualViewportMetrics,
@@ -1571,19 +1572,16 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
           }
         }
         onExecuteAction={(action: AiModelAction) => {
+          setAiOpen(false);
           if (action.moduleSlug === mod.slug) {
             if (action.structureKey && instanceRef.current?.focusStructure) {
               instanceRef.current.focusStructure(action.structureKey);
             }
           } else {
             const url = `/study/${action.moduleSlug}${action.structureKey ? `?focus=${encodeURIComponent(action.structureKey)}` : ""}`;
-            void Promise.all([
-              storesRef.current.modStore?.flush(),
-              storesRef.current.sharedStore?.flush(),
-            ]).finally(() => {
-              setAiOpen(false);
-              setLocation(url);
-            });
+            void storesRef.current.modStore?.flush();
+            void storesRef.current.sharedStore?.flush();
+            navigateOverBackLayers((replace) => setLocation(url, { replace }));
           }
         }}
       />

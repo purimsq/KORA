@@ -2854,7 +2854,7 @@ function buildSystemInstruction(ctx, memories, recentTests) {
     "Use your tools proactively without waiting to be micromanaged whenever they improve accuracy or interactivity:",
     "1. If quizActive=true in Test mode, NEVER spoil or reveal the tested structure name. Tell the user to finish the test or switch to Explore/Learn for explanations.",
     "2. When discussing anatomical structures, call `search_anatomy_catalog` and `get_structure_profile` first to verify exact KORA structure keys, notes, and user mastery stats.",
-    "3. Proactively call `show_in_3d` whenever a 3D visual helps answer the question\u2014set `autoExecute=true` when the user asks to open/show/bring up/focus a model or structure, and `autoExecute=false` to attach helpful clickable 3D jump cards for related structures. NEVER write raw `kora://...` markdown links in your text; use `show_in_3d` instead.",
+    "3. Proactively call `show_in_3d` whenever a 3D visual helps answer the question\u2014set `autoExecute=true` when the user asks to open/show/bring up/focus a model or structure (and ONLY state that you opened a 3D model after `show_in_3d` actually succeeds with `{ ok: true }`), and `autoExecute=false` to attach clickable 3D jump cards. Exact `moduleSlug` values: `brain` (Brain & Neuroanatomy), `nerves` (Nervous System), `skeletal`, `muscular`, `heart` (Cardiovascular), `organs`, `joints`, `landmarks`, `lymphatic`, `dental`. NEVER write raw `kora://...` markdown links in your text; use `show_in_3d` instead.",
     "4. Whenever the student asks for a quiz, test, MCQs, written recall, or practice check, call `create_interactive_quiz` with 8 to 10 well-crafted questions by default (linking verified `moduleSlug` and `structureKey` when applicable), unless they requested a specific smaller/larger count.",
     "5. When reviewing performance, missed questions, what to revise next, or helping with a test they just took, call `get_test_results` (and/or `get_student_progress`) to inspect exact question answers, grades, and weak spots, then help them fix their specific mistakes (jumping to 3D structures via `show_in_3d` when helpful).",
     '6. **MANDATORY IDENTITY & MEMORY RULES:** Whenever the user states or changes their name, asks to be called a nickname, or shares their program/level/school/likes/dislikes/formatting preferences/projects/exams/weak topics\u2014even inside a casual greeting\u2014YOU MUST call `remember_student_fact` BEFORE writing your reply. Save real name changes under `category: "name"` (replaces any old name) and preferred nicknames separately under `category: "nickname"` (keeps their name stored too!). When both `name` and `nickname` exist in memory, warmly address the user by their preferred `nickname` unless they ask otherwise.',
@@ -2986,8 +2986,9 @@ async function executeToolCall(userId, name, args, ctx, collectedActions, collec
   }
   if (name === "search_anatomy_catalog") {
     const query = String(args.query || "");
-    const moduleId = args.moduleId ? String(args.moduleId) : void 0;
-    const matches = searchCatalogStructures(query, moduleId, 8);
+    const rawMod = args.moduleId ? String(args.moduleId) : void 0;
+    const resolvedMod = rawMod ? resolveCatalogModule(rawMod)?.id || rawMod : void 0;
+    const matches = searchCatalogStructures(query, resolvedMod, 8);
     return {
       count: matches.length,
       matches: matches.map((m) => ({
@@ -3002,7 +3003,8 @@ async function executeToolCall(userId, name, args, ctx, collectedActions, collec
     };
   }
   if (name === "get_structure_profile") {
-    const slug = String(args.moduleSlug || "");
+    const rawSlug = String(args.moduleSlug || "");
+    const slug = resolveCatalogModule(rawSlug)?.id || rawSlug;
     const key = String(args.structureKey || "");
     const entry = getCatalogStructure(slug, key);
     if (!entry) {
@@ -3026,8 +3028,7 @@ async function executeToolCall(userId, name, args, ctx, collectedActions, collec
   }
   if (name === "show_in_3d") {
     const slug = String(args.moduleSlug || "");
-    const mods = listCatalogModules();
-    const mod = mods.find((m) => m.slug === slug || m.id === slug);
+    const mod = resolveCatalogModule(slug);
     if (!mod) {
       return { ok: false, error: `Unknown 3D module "${slug}"` };
     }
@@ -3533,6 +3534,46 @@ function describeToolActivity(name, args) {
       return "Running KORA tool\u2026";
   }
 }
+function resolveCatalogModule(raw) {
+  const mods = listCatalogModules();
+  const q = raw.trim().toLowerCase();
+  if (!q) return void 0;
+  const exact = mods.find((m) => m.slug.toLowerCase() === q || m.id.toLowerCase() === q || m.title.toLowerCase() === q);
+  if (exact) return exact;
+  const aliasMap = {
+    neuroanatomy: "brain",
+    "neural anatomy": "brain",
+    neural: "brain",
+    neuro: "brain",
+    cns: "brain",
+    brain: "brain",
+    "brain & neuroanatomy": "brain",
+    nervous: "nerves",
+    "nervous system": "nerves",
+    peripheral: "nerves",
+    "peripheral nerves": "nerves",
+    skeleton: "skeletal",
+    bones: "skeletal",
+    muscle: "muscular",
+    muscles: "muscular",
+    cardiovascular: "heart",
+    cardiac: "heart",
+    visceral: "organs",
+    organs: "organs",
+    joint: "joints",
+    ligaments: "joints",
+    landmark: "landmarks",
+    landmarks: "landmarks",
+    lymph: "lymphatic",
+    teeth: "dental",
+    tooth: "dental"
+  };
+  const mappedId = aliasMap[q];
+  if (mappedId) {
+    return mods.find((m) => m.id === mappedId || m.slug === mappedId);
+  }
+  return mods.find((m) => q.includes(m.id) || m.title.toLowerCase().includes(q));
+}
 async function runKoraAiChatStream(params, onEvent) {
   const apiKey = getApiKey();
   const { model, hosted } = getGeminiStatus();
@@ -3568,13 +3609,13 @@ async function runKoraAiChatStream(params, onEvent) {
       throw buildOfflineGeminiError(netStatus.reason);
     }
   }
-  const [history, memories, recentTests] = await Promise.all([
+  const [dbHistory, memories, recentTests] = await Promise.all([
     storage.listAiMessages(params.userId, params.scopeKey, 24),
     storage.listAiMemories(params.userId, 25),
     storage.listTestResults(params.userId, 12)
   ]);
   const ai = new GoogleGenAI({ apiKey });
-  const contents = history.map((m) => {
+  const effectiveHistory = dbHistory.length > 0 ? dbHistory.map((m) => {
     let text2 = m.content;
     if (m.role === "assistant" && m.quiz) {
       const qSummary = m.quiz.submission ? `
@@ -3582,11 +3623,12 @@ async function runKoraAiChatStream(params, onEvent) {
 [Interactive Quiz "${m.quiz.title}" (${m.quiz.questions.length} questions) \u2014 Awaiting student submission]`;
       text2 = `${text2}${qSummary}`;
     }
-    return {
-      role: m.role === "assistant" ? "model" : "user",
-      parts: [{ text: text2 }]
-    };
-  });
+    return { role: m.role, content: text2 };
+  }) : (params.clientHistory || []).slice(-16);
+  const contents = effectiveHistory.map((m) => ({
+    role: m.role === "assistant" ? "model" : "user",
+    parts: [{ text: m.content }]
+  }));
   const currentParts = [{ text: params.message }];
   contents.push({ role: "user", parts: currentParts });
   const collectedActions = [];
@@ -4099,7 +4141,13 @@ var aiChatRequestSchema = z2.object({
         right: z2.number()
       })
     ).optional()
-  }).default({ route: "home" })
+  }).default({ route: "home" }),
+  clientHistory: z2.array(
+    z2.object({
+      role: z2.enum(["user", "assistant"]),
+      content: z2.string().max(12e3)
+    })
+  ).max(24).optional()
 });
 async function registerRoutes(app) {
   app.get("/api/health", (_req, res) => {

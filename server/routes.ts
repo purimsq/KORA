@@ -85,6 +85,15 @@ const aiChatRequestSchema = z.object({
         .optional(),
     })
     .default({ route: "home" }),
+  clientHistory: z
+    .array(
+      z.object({
+        role: z.enum(["user", "assistant"]),
+        content: z.string().max(12000),
+      })
+    )
+    .max(24)
+    .optional(),
 });
 
 export async function registerRoutes(app: Express): Promise<Server> {

@@ -1013,6 +1013,74 @@ function AiQuizCard({
   );
 }
 
+const AI_HISTORY_PREFIX = "kora.ai.history.";
+const AI_CLEARED_PREFIX = "kora.ai.clearedAt.";
+const AI_SYNC_EVENT = "kora-ai-sync";
+
+function readClearedAt(scopeKey: string): number {
+  try {
+    const raw = localStorage.getItem(AI_CLEARED_PREFIX + scopeKey);
+    const n = raw ? Number(raw) : 0;
+    return Number.isFinite(n) ? n : 0;
+  } catch {
+    return 0;
+  }
+}
+
+function writeClearedAt(scopeKey: string, ts: number) {
+  try {
+    localStorage.setItem(AI_CLEARED_PREFIX + scopeKey, String(ts));
+  } catch {
+    // ignore
+  }
+}
+
+function readCachedHistory(scopeKey: string): AiChatMessageRecord[] {
+  try {
+    const raw = localStorage.getItem(AI_HISTORY_PREFIX + scopeKey);
+    if (!raw) return [];
+    const parsed = JSON.parse(raw);
+    if (!Array.isArray(parsed)) return [];
+    const clearedAt = readClearedAt(scopeKey);
+    return parsed.filter(
+      (m): m is AiChatMessageRecord =>
+        Boolean(m && typeof m.id === "string" && (m.role === "user" || m.role === "assistant")) &&
+        (!clearedAt || Number(m.createdAt || 0) > clearedAt)
+    );
+  } catch {
+    return [];
+  }
+}
+
+function writeCachedHistory(scopeKey: string, list: AiChatMessageRecord[]) {
+  try {
+    const clean = list.filter((m) => !m.id.startsWith("tmp-")).slice(-60);
+    localStorage.setItem(AI_HISTORY_PREFIX + scopeKey, JSON.stringify(clean));
+  } catch {
+    // ignore quota errors
+  }
+}
+
+function mergeConversationMessages(
+  localList: AiChatMessageRecord[],
+  serverList: AiChatMessageRecord[],
+  clearedAt: number
+): AiChatMessageRecord[] {
+  const map = new Map<string, AiChatMessageRecord>();
+  for (const m of localList) {
+    if (!m.id.startsWith("tmp-") && (!clearedAt || Number(m.createdAt || 0) > clearedAt)) {
+      map.set(m.id, m);
+    }
+  }
+  for (const m of serverList) {
+    if (!clearedAt || Number(m.createdAt || 0) > clearedAt) {
+      const prev = map.get(m.id);
+      map.set(m.id, prev?.quiz?.submission && !m.quiz?.submission ? { ...m, quiz: prev.quiz } : m);
+    }
+  }
+  return Array.from(map.values()).sort((a, b) => Number(a.createdAt || 0) - Number(b.createdAt || 0));
+}
+
 export function AiTutorDrawer({
   open,
   onClose,
@@ -1024,7 +1092,8 @@ export function AiTutorDrawer({
 }: AiTutorDrawerProps) {
   const connectivity = useConnectivity();
   const [status, setStatus] = useState<AiStatus | null>(null);
-  const [messages, setMessages] = useState<AiChatMessageRecord[]>([]);
+  const [messages, setMessages] = useState<AiChatMessageRecord[]>(() => readCachedHistory(scopeKey));
+  const [historyLoading, setHistoryLoading] = useState(false);
   const [memories, setMemories] = useState<AiMemoryRecord[]>([]);
   const [showMemory, setShowMemory] = useState(false);
   const [showResults, setShowResults] = useState(false);
@@ -1115,24 +1184,69 @@ export function AiTutorDrawer({
   };
 
   useEffect(() => {
+    const syncFromLocal = () => {
+      setMessages(readCachedHistory(scopeKey));
+    };
+    const onCustomSync = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ scopeKey?: string }>).detail;
+      if (!detail?.scopeKey || detail.scopeKey === scopeKey) {
+        syncFromLocal();
+      }
+    };
+    const onStorage = (ev: StorageEvent) => {
+      if (
+        !ev.key ||
+        ev.key === AI_HISTORY_PREFIX + scopeKey ||
+        ev.key === AI_CLEARED_PREFIX + scopeKey
+      ) {
+        syncFromLocal();
+      }
+    };
+    window.addEventListener(AI_SYNC_EVENT, onCustomSync);
+    window.addEventListener("storage", onStorage);
+    return () => {
+      window.removeEventListener(AI_SYNC_EVENT, onCustomSync);
+      window.removeEventListener("storage", onStorage);
+    };
+  }, [scopeKey]);
+
+  useEffect(() => {
     if (!open) {
       window.speechSynthesis?.cancel();
       setSpeakingId(null);
       return;
     }
+    let cancelled = false;
     setCtxSnapshot(getContext());
     void checkStatus();
     void fetchMemories();
     void connectivity.recheck();
 
+    const cached = readCachedHistory(scopeKey);
+    const clearedAt = readClearedAt(scopeKey);
+    setMessages(cached);
+    setHistoryLoading(true);
+
     fetch(`/api/ai/history/${encodeURIComponent(scopeKey)}`)
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => {
+        if (cancelled) return;
         if (Array.isArray(d?.messages)) {
-          setMessages(d.messages);
+          const latestCached = readCachedHistory(scopeKey);
+          const latestCleared = Math.max(clearedAt, readClearedAt(scopeKey));
+          const merged = mergeConversationMessages(latestCached, d.messages, latestCleared);
+          writeCachedHistory(scopeKey, merged);
+          setMessages(merged);
         }
       })
-      .catch(() => {});
+      .catch(() => {})
+      .finally(() => {
+        if (!cancelled) setHistoryLoading(false);
+      });
+
+    return () => {
+      cancelled = true;
+    };
   }, [open, scopeKey]);
 
   useEffect(() => {
@@ -1318,6 +1432,11 @@ export function AiTutorDrawer({
     abortControllerRef.current = controller;
 
     try {
+      const clientHistory = messages
+        .filter((m) => !m.id.startsWith("tmp-") && (m.role === "user" || m.role === "assistant"))
+        .slice(-16)
+        .map((m) => ({ role: m.role as "user" | "assistant", content: m.content }));
+
       const res = await fetch("/api/ai/chat/stream", {
         method: "POST",
         signal: controller.signal,
@@ -1326,6 +1445,7 @@ export function AiTutorDrawer({
           scopeKey,
           message: text,
           studioContext: freshCtx,
+          clientHistory,
         }),
       });
 
@@ -1408,11 +1528,15 @@ export function AiTutorDrawer({
             streamShownLenRef.current = 0;
             statusQueueRef.current = [];
             statusBusyRef.current = false;
-            setMessages((prev) => [
-              ...prev.filter((m) => m.id !== optimisticUser.id),
-              ev.userMessage,
-              ev.assistantMessage,
-            ]);
+            setMessages((prev) => {
+              const next = [
+                ...prev.filter((m) => m.id !== optimisticUser.id),
+                ev.userMessage,
+                ev.assistantMessage,
+              ];
+              writeCachedHistory(scopeKey, next);
+              return next;
+            });
             setStreamingText("");
             setLiveStatus(null);
             setActivityLog([]);
@@ -1542,7 +1666,11 @@ export function AiTutorDrawer({
   };
 
   const handleQuizUpdated = (updatedMsg: AiChatMessageRecord) => {
-    setMessages((prev) => prev.map((m) => (m.id === updatedMsg.id ? updatedMsg : m)));
+    setMessages((prev) => {
+      const next = prev.map((m) => (m.id === updatedMsg.id ? updatedMsg : m));
+      writeCachedHistory(scopeKey, next);
+      return next;
+    });
     void queryClient.invalidateQueries({ queryKey: ["/api/tests/results"] });
   };
 
@@ -1556,12 +1684,16 @@ export function AiTutorDrawer({
   };
 
   const handleClear = async () => {
+    const now = Date.now();
+    window.speechSynthesis?.cancel();
+    setSpeakingId(null);
+    writeClearedAt(scopeKey, now);
+    writeCachedHistory(scopeKey, []);
+    setMessages([]);
+    setConfirmClear(false);
+    window.dispatchEvent(new CustomEvent(AI_SYNC_EVENT, { detail: { scopeKey } }));
     try {
-      window.speechSynthesis?.cancel();
-      setSpeakingId(null);
       await fetch(`/api/ai/history/${encodeURIComponent(scopeKey)}`, { method: "DELETE" });
-      setMessages([]);
-      setConfirmClear(false);
     } catch {
       // ignore
     }
@@ -1863,7 +1995,14 @@ export function AiTutorDrawer({
 
       {/* Messages Feed */}
       <div className="flex-1 overflow-y-auto px-4 py-4 space-y-4">
-        {messages.length === 0 && (
+        {historyLoading && messages.length === 0 && !sending && (
+          <div className="flex flex-col items-center justify-center py-16 gap-2.5 text-muted-foreground">
+            <Loader2 className="w-5 h-5 animate-spin text-primary" />
+            <span className="text-xs font-medium">Loading conversation…</span>
+          </div>
+        )}
+
+        {!historyLoading && messages.length === 0 && !sending && !failedTurn && (
           <div className="space-y-4 pt-2">
             <div className="p-4 rounded-2xl bg-muted/50 border border-border/70 space-y-1.5">
               <p className="text-xs font-semibold text-primary">KORA AI Study Suite</p>
@@ -2199,7 +2338,9 @@ export function AiTutorDrawer({
           e.preventDefault();
           void handleSend();
         }}
-        className="px-3 pt-2.5 pb-[calc(env(safe-area-inset-bottom,0px)+10px)] border-t border-border/70 bg-card/75 backdrop-blur-md shrink-0 space-y-2"
+        className={`px-3 pt-2 border-t border-border/70 bg-card/75 backdrop-blur-md shrink-0 space-y-1.5 ${
+          vv.keyboardOpen ? "pb-2" : "pb-[calc(env(safe-area-inset-bottom,0px)+8px)]"
+        }`}
       >
         <div className="flex items-end gap-2">
           <textarea

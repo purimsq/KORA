@@ -60,13 +60,38 @@ interface BackLayer {
   id: string;
   onClose: () => void;
   pushed: boolean;
+  originHref: string;
 }
 
 const backStack: BackLayer[] = [];
 const poppedIds = new Set<string>();
+const consumedIds = new Set<string>();
 let pushedCount = 0;
 let pendingProgrammaticPops = 0;
 let syncQueued = false;
+
+function currentHrefKey() {
+  return typeof window === "undefined"
+    ? ""
+    : `${window.location.pathname}${window.location.search}`;
+}
+
+export function navigateOverBackLayers(navigateFn: (replace: boolean) => void) {
+  if (typeof window === "undefined") {
+    navigateFn(false);
+    return;
+  }
+  const hasPushed = backStack.some((l) => l.pushed);
+  for (const layer of backStack) {
+    consumedIds.add(layer.id);
+  }
+  if (hasPushed && pushedCount > 0) {
+    pushedCount = Math.max(0, pushedCount - 1);
+    navigateFn(true);
+    return;
+  }
+  navigateFn(false);
+}
 
 function scheduleHistorySync() {
   if (syncQueued || typeof window === "undefined") return;
@@ -108,10 +133,13 @@ export function useBackCloseLayer(isOpen: boolean, onClose: () => void, layerId:
     if (!isOpen || typeof window === "undefined") return;
 
     poppedIds.delete(layerId);
+    consumedIds.delete(layerId);
+    const originHref = currentHrefKey();
     const entry: BackLayer = {
       id: layerId,
       onClose: () => onCloseRef.current(),
       pushed: true,
+      originHref,
     };
     backStack.push(entry);
     pushedCount += 1;
@@ -128,6 +156,11 @@ export function useBackCloseLayer(isOpen: boolean, onClose: () => void, layerId:
       }
       if (poppedIds.has(layerId)) {
         poppedIds.delete(layerId);
+        return;
+      }
+      if (consumedIds.has(layerId) || currentHrefKey() !== originHref) {
+        consumedIds.delete(layerId);
+        pushedCount = backStack.filter((l) => l.pushed).length;
         return;
       }
       scheduleHistorySync();
