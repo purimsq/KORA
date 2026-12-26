@@ -44,6 +44,11 @@ const DEFAULT_MODEL = 'gemini-3.5-flash-lite';
 const FALLBACK_MODEL = 'gemini-3.5-flash-lite';
 const FALLBACK_MODELS = ['gemini-3.5-flash-lite', 'gemini-3.1-flash-lite', 'gemini-3.5-flash'];
 
+function cleanEnvValue(raw: string | undefined): string {
+  if (!raw) return '';
+  return raw.trim().replace(/^(['"])([\s\S]*)\1$/, '$2').trim();
+}
+
 function readDotEnv(): Record<string, string> {
   const candidates = [
     path.join(process.cwd(), '.env'),
@@ -63,35 +68,54 @@ function readDotEnv(): Record<string, string> {
   return merged;
 }
 
+const KEY_ENV_NAMES = [
+  'GEMINI_API_KEY',
+  'GOOGLE_GENERATIVE_AI_API_KEY',
+  'GOOGLE_API_KEY',
+  'VITE_GEMINI_API_KEY',
+  'NEXT_PUBLIC_GEMINI_API_KEY',
+  'GEMINI_KEY',
+];
+
 function readProcessApiKey(): string {
-  return (
-    process.env.GEMINI_API_KEY ||
-    process.env.GOOGLE_GENERATIVE_AI_API_KEY ||
-    process.env.GOOGLE_API_KEY ||
-    ''
-  ).trim();
+  for (const name of KEY_ENV_NAMES) {
+    const val = cleanEnvValue(process.env[name]);
+    if (val) return val;
+  }
+  for (const [k, v] of Object.entries(process.env)) {
+    const upper = k.trim().toUpperCase();
+    if (KEY_ENV_NAMES.includes(upper)) {
+      const val = cleanEnvValue(v);
+      if (val) return val;
+    }
+  }
+  return '';
 }
 
 export function getGeminiStatus(): {
   configured: boolean;
   model: string;
   source: 'env' | 'dotenv' | 'missing';
+  hosted: boolean;
 } {
   const isHostedEnv = Boolean(process.env.VERCEL || process.env.VERCEL_ENV);
   const fileEnv = isHostedEnv ? {} : readDotEnv();
   const envKey = readProcessApiKey();
-  const fileKey = (
+  const fileKey = cleanEnvValue(
     fileEnv.GEMINI_API_KEY ||
-    fileEnv.GOOGLE_GENERATIVE_AI_API_KEY ||
-    fileEnv.GOOGLE_API_KEY ||
-    ''
-  ).trim();
+      fileEnv.GOOGLE_GENERATIVE_AI_API_KEY ||
+      fileEnv.GOOGLE_API_KEY ||
+      fileEnv.VITE_GEMINI_API_KEY ||
+      ''
+  );
   // In hosted Vercel deployments, always use Vercel Environment Variables; locally allow hot-reloading .env edits
-  const apiKey = isHostedEnv ? (envKey || fileKey) : (fileKey || envKey);
-  const model = (
-    (isHostedEnv ? process.env.GEMINI_MODEL || fileEnv.GEMINI_MODEL : fileEnv.GEMINI_MODEL || process.env.GEMINI_MODEL) ||
-    DEFAULT_MODEL
-  ).trim() || DEFAULT_MODEL;
+  const apiKey = isHostedEnv ? envKey : (fileKey || envKey);
+  const model =
+    cleanEnvValue(
+      isHostedEnv
+        ? process.env.GEMINI_MODEL || fileEnv.GEMINI_MODEL
+        : fileEnv.GEMINI_MODEL || process.env.GEMINI_MODEL
+    ) || DEFAULT_MODEL;
   const source = isHostedEnv
     ? envKey
       ? 'env'
@@ -106,6 +130,7 @@ export function getGeminiStatus(): {
     configured: apiKey.length > 10,
     model,
     source,
+    hosted: isHostedEnv,
   };
 }
 
@@ -114,12 +139,13 @@ function getApiKey(): string {
   const envKey = readProcessApiKey();
   if (isHostedEnv) return envKey;
   const fileEnv = readDotEnv();
-  const fileKey = (
+  const fileKey = cleanEnvValue(
     fileEnv.GEMINI_API_KEY ||
-    fileEnv.GOOGLE_GENERATIVE_AI_API_KEY ||
-    fileEnv.GOOGLE_API_KEY ||
-    ''
-  ).trim();
+      fileEnv.GOOGLE_GENERATIVE_AI_API_KEY ||
+      fileEnv.GOOGLE_API_KEY ||
+      fileEnv.VITE_GEMINI_API_KEY ||
+      ''
+  );
   return fileKey || envKey;
 }
 
@@ -1056,18 +1082,27 @@ export function sanitizeMessageForClient(msg: AiChatMessageRecord): AiChatMessag
   };
 }
 
+export interface GeminiErrorMeta {
+  retryAfterSeconds?: number;
+  resetsAt?: string;
+  limitType?: 'minute' | 'daily' | 'quota';
+}
+
 export class GeminiServiceError extends Error {
   code: 'MISSING_KEY' | 'INVALID_KEY' | 'PERMISSION_DENIED' | 'RATE_LIMIT' | 'OFFLINE' | 'UPSTREAM';
   statusCode: number;
+  meta?: GeminiErrorMeta;
 
   constructor(
     code: 'MISSING_KEY' | 'INVALID_KEY' | 'PERMISSION_DENIED' | 'RATE_LIMIT' | 'OFFLINE' | 'UPSTREAM',
     message: string,
-    statusCode: number
+    statusCode: number,
+    meta?: GeminiErrorMeta
   ) {
     super(message);
     this.code = code;
     this.statusCode = statusCode;
+    this.meta = meta;
   }
 }
 
@@ -1079,23 +1114,183 @@ function buildOfflineGeminiError(reason?: ConnectivityReason): GeminiServiceErro
   return new GeminiServiceError('OFFLINE', msg, 503);
 }
 
-function extractGoogleErrorMessage(err: any): { status?: number; apiStatus?: string; message: string } {
+interface ParsedGoogleError {
+  status?: number;
+  apiStatus?: string;
+  message: string;
+  details?: any[];
+}
+
+function extractGoogleErrorMessage(err: any): ParsedGoogleError {
   const raw = String(err?.message || err || '');
   const numericStatus = typeof err?.status === 'number' ? err.status : undefined;
-  try {
-    const parsed = JSON.parse(raw);
-    const e = parsed?.error || parsed;
-    if (e?.message) {
-      return {
-        status: Number(e.code) || numericStatus,
-        apiStatus: e.status,
-        message: String(e.message),
-      };
+  const tryParse = (candidate: string): ParsedGoogleError | null => {
+    try {
+      const parsed = JSON.parse(candidate);
+      const e = parsed?.error || parsed;
+      if (e?.message) {
+        // Handle nested stringified JSON error inside message if present
+        const inner = String(e.message);
+        if (inner.trim().startsWith('{')) {
+          const nested = tryParse(inner);
+          if (nested) return nested;
+        }
+        return {
+          status: Number(e.code) || numericStatus,
+          apiStatus: e.status,
+          message: inner,
+          details: Array.isArray(e.details) ? e.details : undefined,
+        };
+      }
+    } catch {
+      // ignore non-JSON
     }
-  } catch {
-    // non-JSON error
+    return null;
+  };
+
+  const direct = tryParse(raw);
+  if (direct) return direct;
+
+  // Sometimes SDK wraps JSON after a prefix like "got status: 429 Too Many Requests. {...}"
+  const braceIdx = raw.indexOf('{');
+  if (braceIdx !== -1) {
+    const sliced = tryParse(raw.slice(braceIdx));
+    if (sliced) return sliced;
   }
+
   return { status: numericStatus, message: raw };
+}
+
+function parseRetryDelaySeconds(parsed: ParsedGoogleError): number | undefined {
+  if (Array.isArray(parsed.details)) {
+    for (const d of parsed.details) {
+      const rawDelay = typeof d?.retryDelay === 'string' ? d.retryDelay : '';
+      if (rawDelay) {
+        const minSec = rawDelay.match(/(\d+(?:\.\d+)?)m\s*(\d+(?:\.\d+)?)s/i);
+        if (minSec) return Math.ceil(Number(minSec[1]) * 60 + Number(minSec[2]));
+        const minOnly = rawDelay.match(/(\d+(?:\.\d+)?)m$/i);
+        if (minOnly) return Math.ceil(Number(minOnly[1]) * 60);
+        const secOnly = rawDelay.match(/(\d+(?:\.\d+)?)s/i);
+        if (secOnly) return Math.ceil(Number(secOnly[1]));
+      }
+    }
+  }
+  const msg = parsed.message || '';
+  const mMinSec = msg.match(/retry\s+(?:in|after)\s+(\d+)\s*m(?:in(?:ute)?s?)?\s*(\d+)?\s*s?/i);
+  if (mMinSec) {
+    return Math.ceil(Number(mMinSec[1]) * 60 + (mMinSec[2] ? Number(mMinSec[2]) : 0));
+  }
+  const mSec = msg.match(/retry\s+(?:in|after)\s+(\d+(?:\.\d+)?)\s*s(?:ec(?:ond)?s?)?/i);
+  if (mSec) return Math.ceil(Number(mSec[1]));
+  return undefined;
+}
+
+function formatDurationFriendly(totalSeconds: number): string {
+  const s = Math.max(1, Math.round(totalSeconds));
+  if (s < 60) return s === 1 ? '1 second' : `about ${s} seconds`;
+  const mins = Math.round(s / 60);
+  if (mins < 60) return mins === 1 ? 'about 1 minute' : `about ${mins} minutes`;
+  const hrs = Math.floor(mins / 60);
+  const remMins = mins % 60;
+  if (remMins === 0) return hrs === 1 ? 'about 1 hour' : `about ${hrs} hours`;
+  return `about ${hrs}h ${remMins}m`;
+}
+
+function getNextPacificMidnightIso(now = new Date()): string {
+  const fmt = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'America/Los_Angeles',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+    hour12: false,
+  });
+  const getParts = (d: Date) => {
+    const out: Record<string, number> = {};
+    for (const p of fmt.formatToParts(d)) {
+      if (p.type !== 'literal') out[p.type] = Number(p.value);
+    }
+    return {
+      hour: (out.hour || 0) % 24,
+      minute: out.minute || 0,
+      second: out.second || 0,
+    };
+  };
+  const pt = getParts(now);
+  const secsSinceMidnight = pt.hour * 3600 + pt.minute * 60 + pt.second;
+  let candidate = new Date(now.getTime() + Math.max(60, 86400 - secsSinceMidnight) * 1000);
+  // Adjust up to 1 hour on DST transition days
+  const check = getParts(candidate);
+  if (check.hour === 1) {
+    candidate = new Date(candidate.getTime() - 3600 * 1000);
+  } else if (check.hour === 23) {
+    candidate = new Date(candidate.getTime() + 3600 * 1000);
+  }
+  return candidate.toISOString();
+}
+
+function buildRateLimitGeminiError(parsed: ParsedGoogleError): GeminiServiceError {
+  const msg = parsed.message || '';
+  const detailText = JSON.stringify(parsed.details || []);
+  const combined = `${msg} ${detailText}`;
+  const retryAfterSeconds = parseRetryDelaySeconds(parsed);
+
+  const isDaily = /per_day|perday|rpd|requests_per_day|requests per day|daily/i.test(combined);
+  const isZeroLimit = /\blimit:\s*0\b/i.test(combined);
+
+  if (isZeroLimit && !isDaily && !retryAfterSeconds) {
+    return new GeminiServiceError(
+      'RATE_LIMIT',
+      "Your Gemini API key currently shows a 0-request allowance for this model. Check your project's quota or switch models in environment settings.",
+      429,
+      { limitType: 'quota' }
+    );
+  }
+
+  if (isDaily) {
+    const resetsAt =
+      retryAfterSeconds && retryAfterSeconds > 300
+        ? new Date(Date.now() + retryAfterSeconds * 1000).toISOString()
+        : getNextPacificMidnightIso();
+    const waitSeconds = Math.max(60, Math.round((new Date(resetsAt).getTime() - Date.now()) / 1000));
+    return new GeminiServiceError(
+      'RATE_LIMIT',
+      `You've hit your daily AI limit. It refreshes in ${formatDurationFriendly(waitSeconds)}.`,
+      429,
+      {
+        limitType: 'daily',
+        retryAfterSeconds: waitSeconds,
+        resetsAt,
+      }
+    );
+  }
+
+  if (retryAfterSeconds && retryAfterSeconds > 0) {
+    const resetsAt = new Date(Date.now() + retryAfterSeconds * 1000).toISOString();
+    return new GeminiServiceError(
+      'RATE_LIMIT',
+      `You've hit your AI limit for now. You can try again in ${formatDurationFriendly(retryAfterSeconds)}.`,
+      429,
+      {
+        limitType: 'minute',
+        retryAfterSeconds,
+        resetsAt,
+      }
+    );
+  }
+
+  const nextMidnight = getNextPacificMidnightIso();
+  return new GeminiServiceError(
+    'RATE_LIMIT',
+    "You've hit your AI limit for now. Short-term limits reset in about a minute, and daily free-tier limits refresh at midnight Pacific Time.",
+    429,
+    {
+      limitType: 'quota',
+      resetsAt: nextMidnight,
+    }
+  );
 }
 
 export type KoraStreamEvent =
@@ -1103,7 +1298,14 @@ export type KoraStreamEvent =
   | { type: 'reset_text' }
   | { type: 'delta'; text: string }
   | { type: 'done'; userMessage: AiChatMessageRecord; assistantMessage: AiChatMessageRecord }
-  | { type: 'error'; error: string; code: string };
+  | {
+      type: 'error';
+      error: string;
+      code: string;
+      retryAfterSeconds?: number;
+      resetsAt?: string;
+      limitType?: 'minute' | 'daily' | 'quota';
+    };
 
 function describeToolActivity(name: string, args: Record<string, any>): string {
   switch (name) {
@@ -1162,11 +1364,13 @@ export async function runKoraAiChatStream(
   assistantMessage: AiChatMessageRecord;
 }> {
   const apiKey = getApiKey();
-  const { model } = getGeminiStatus();
+  const { model, hosted } = getGeminiStatus();
   if (!apiKey) {
     throw new GeminiServiceError(
       'MISSING_KEY',
-      'GEMINI_API_KEY is missing in your .env file. Add your Gemini API key to .env and retry.',
+      hosted
+        ? 'GEMINI_API_KEY is missing in Vercel Environment Variables for this deployment. Add it under Project Settings → Environment Variables (Production) and redeploy.'
+        : 'GEMINI_API_KEY is missing in your .env file. Add your Gemini API key to .env and retry.',
       400
     );
   }
@@ -1385,13 +1589,23 @@ export async function runKoraAiChatStream(
         );
       }
       if (/api key not valid|api_key_invalid/i.test(msg) || parsed.status === 401) {
-        throw new GeminiServiceError('INVALID_KEY', 'Your GEMINI_API_KEY in .env appears invalid or revoked.', 401);
+        throw new GeminiServiceError(
+          'INVALID_KEY',
+          hosted
+            ? 'Your GEMINI_API_KEY in Vercel Environment Variables appears invalid or revoked.'
+            : 'Your GEMINI_API_KEY in .env appears invalid or revoked.',
+          401
+        );
       }
       if (parsed.status === 403 || parsed.apiStatus === 'PERMISSION_DENIED') {
         throw new GeminiServiceError('PERMISSION_DENIED', msg || 'Gemini API permission denied (403).', 403);
       }
-      if (parsed.status === 429 || /429|quota|rate limit|resource exhausted/i.test(msg)) {
-        throw new GeminiServiceError('RATE_LIMIT', 'Gemini API rate limit reached. Wait a moment and retry.', 429);
+      if (
+        parsed.status === 429 ||
+        parsed.apiStatus === 'RESOURCE_EXHAUSTED' ||
+        /429|quota|rate limit|resource exhausted/i.test(msg)
+      ) {
+        throw buildRateLimitGeminiError(parsed);
       }
       throw new GeminiServiceError('UPSTREAM', `Gemini request failed: ${msg.slice(0, 220)}`, 502);
     }

@@ -72,10 +72,45 @@ function isClientNetworkFailure(err: unknown): boolean {
 
 class ChatRequestError extends Error {
   code?: string;
-  constructor(message: string, code?: string) {
+  retryAfterSeconds?: number;
+  resetsAt?: string;
+  limitType?: "minute" | "daily" | "quota";
+  constructor(
+    message: string,
+    code?: string,
+    meta?: { retryAfterSeconds?: number; resetsAt?: string; limitType?: "minute" | "daily" | "quota" }
+  ) {
     super(message);
     this.code = code;
+    this.retryAfterSeconds = meta?.retryAfterSeconds;
+    this.resetsAt = meta?.resetsAt;
+    this.limitType = meta?.limitType;
   }
+}
+
+function formatRefreshLabel(resetsAt?: string, retryAfterSeconds?: number, limitType?: string): string | null {
+  if (!resetsAt) {
+    if (typeof retryAfterSeconds === "number" && retryAfterSeconds > 0) {
+      const target = new Date(Date.now() + retryAfterSeconds * 1000);
+      const timeStr = target.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+      return `Refreshes around ${timeStr}`;
+    }
+    return null;
+  }
+  const target = new Date(resetsAt);
+  if (Number.isNaN(target.getTime())) return null;
+  const now = new Date();
+  const sameDay = target.toDateString() === now.toDateString();
+  const timeStr = target.toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
+  const dayStr = sameDay
+    ? "today"
+    : target.getDate() === new Date(now.getTime() + 86400000).getDate()
+      ? "tomorrow"
+      : target.toLocaleDateString([], { month: "short", day: "numeric" });
+  if (limitType === "quota") {
+    return `Daily quota resets ${dayStr} at ${timeStr}`;
+  }
+  return sameDay ? `Refreshes at ${timeStr}` : `Refreshes ${dayStr} at ${timeStr}`;
 }
 
 function resolveCitationDomain(cit: AiCitation): string {
@@ -214,6 +249,7 @@ interface AiStatus {
   configured: boolean;
   model: string;
   source: "env" | "dotenv" | "missing";
+  hosted?: boolean;
 }
 
 /**
@@ -1005,7 +1041,11 @@ export function AiTutorDrawer({
     prompt: string;
     message: string;
     isOffline: boolean;
+    isRateLimit?: boolean;
+    refreshLabel?: string | null;
   } | null>(null);
+  const [rendered, setRendered] = useState(open);
+  const [visible, setVisible] = useState(false);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [speakingId, setSpeakingId] = useState<string | null>(null);
   const [ctxSnapshot, setCtxSnapshot] = useState<StudioAiContext>(() => getContext());
@@ -1171,7 +1211,25 @@ export function AiTutorDrawer({
     };
   }, [sending]);
 
-  if (!open) return null;
+  useEffect(() => {
+    if (open) {
+      setRendered(true);
+      let raf1 = 0;
+      let raf2 = 0;
+      raf1 = requestAnimationFrame(() => {
+        raf2 = requestAnimationFrame(() => setVisible(true));
+      });
+      return () => {
+        cancelAnimationFrame(raf1);
+        cancelAnimationFrame(raf2);
+      };
+    }
+    setVisible(false);
+    const t = window.setTimeout(() => setRendered(false), 300);
+    return () => window.clearTimeout(t);
+  }, [open]);
+
+  if (!rendered) return null;
 
   const liveCtx = ctxSnapshot;
   const quickPrompts = liveCtx.selectedName
@@ -1276,7 +1334,7 @@ export function AiTutorDrawer({
         if (errJson?.code === "MISSING_KEY" || errJson?.code === "INVALID_KEY") {
           void checkStatus();
         }
-        throw new ChatRequestError(errJson?.error || "AI request failed", errJson?.code);
+        throw new ChatRequestError(errJson?.error || "AI request failed", errJson?.code, errJson);
       }
 
       const reader = res.body?.getReader();
@@ -1308,7 +1366,14 @@ export function AiTutorDrawer({
             | { type: "reset_text" }
             | { type: "delta"; text: string }
             | { type: "done"; userMessage: AiChatMessageRecord; assistantMessage: AiChatMessageRecord }
-            | { type: "error"; error: string; code?: string };
+            | {
+                type: "error";
+                error: string;
+                code?: string;
+                retryAfterSeconds?: number;
+                resetsAt?: string;
+                limitType?: "minute" | "daily" | "quota";
+              };
 
           if (ev.type === "status") {
             enqueueStatus(ev.label, ev.favicons);
@@ -1328,7 +1393,7 @@ export function AiTutorDrawer({
             if (ev.code === "OFFLINE") {
               markOfflineInClient("no-internet", true);
             }
-            throw new ChatRequestError(ev.error || "AI request failed", ev.code);
+            throw new ChatRequestError(ev.error || "AI request failed", ev.code, ev);
           } else if (ev.type === "done") {
             finished = true;
             // Let buffered text stream smoothly to completion before locking in final structured message
@@ -1411,6 +1476,11 @@ export function AiTutorDrawer({
         void connectivity.recheck();
       }
 
+      const isRateLimit = err?.code === "RATE_LIMIT";
+      const refreshLabel = isRateLimit
+        ? formatRefreshLabel(err?.resetsAt, err?.retryAfterSeconds, err?.limitType)
+        : null;
+
       setFailedTurn({
         prompt: text,
         message:
@@ -1420,6 +1490,8 @@ export function AiTutorDrawer({
               ? "Message failed because the internet connection is offline or dropped mid-request. Your 3D anatomy models, Explore/Learn/Test modes, notes, and saved chat history still work offline."
               : err?.message || "Could not reach KORA AI",
         isOffline: netFail,
+        isRateLimit,
+        refreshLabel,
       });
     } finally {
       if (abortControllerRef.current === controller) {
@@ -1500,9 +1572,11 @@ export function AiTutorDrawer({
   if (typeof document === "undefined") return null;
 
   return createPortal(
-    <div className="fixed inset-0 z-[90]">
+    <div className={`fixed inset-0 z-[90] ${open ? "" : "pointer-events-none"}`}>
       <div
-        className="fixed inset-0 bg-slate-950/25 backdrop-blur-[1px]"
+        className={`fixed inset-0 bg-slate-950/25 backdrop-blur-[1px] transition-opacity duration-200 ease-out ${
+          visible ? "opacity-100" : "opacity-0 pointer-events-none"
+        }`}
         onClick={onClose}
         aria-hidden="true"
       />
@@ -1513,12 +1587,18 @@ export function AiTutorDrawer({
                 isolation: "isolate",
                 top: `${vv.offsetTop}px`,
                 height: `${vv.height}px`,
+                transitionTimingFunction: "cubic-bezier(0.22, 1, 0.36, 1)",
               }
-            : { isolation: "isolate" }
+            : {
+                isolation: "isolate",
+                transitionTimingFunction: "cubic-bezier(0.22, 1, 0.36, 1)",
+              }
         }
         onTouchStart={drawerSwipe.onTouchStart}
         onTouchEnd={drawerSwipe.onTouchEnd}
-        className={`fixed right-0 z-[91] ${vv.keyboardOpen ? "" : "inset-y-0"} bg-card/95 sm:bg-card/90 backdrop-blur-2xl sm:border-l border-border/80 sm:rounded-l-2xl shadow-2xl flex flex-col text-foreground transition-[width] duration-200 ${
+        className={`fixed right-0 z-[91] ${vv.keyboardOpen ? "" : "inset-y-0"} bg-card/95 sm:bg-card/90 backdrop-blur-2xl sm:border-l border-border/80 sm:rounded-l-2xl shadow-2xl flex flex-col text-foreground transition-[transform,opacity,width] duration-300 ${
+          visible ? "translate-x-0 opacity-100" : "translate-x-full opacity-0"
+        } ${
           expanded ? "w-full sm:w-[min(740px,96vw)]" : "w-full sm:w-[min(460px,92vw)]"
         }`}
         aria-label="KORA"
@@ -1759,9 +1839,15 @@ export function AiTutorDrawer({
             <AlertCircle className="w-4 h-4 shrink-0 mt-0.5" />
             <div className="space-y-1">
               <p className="font-semibold">Gemini API Key Needed</p>
-              <p className="opacity-90 leading-relaxed">
-                Paste your key into <code className="px-1 py-0.5 rounded bg-black/5">GEMINI_API_KEY=...</code> inside your <code className="px-1 py-0.5 rounded bg-black/5">.env</code> file, then click Check Key.
-              </p>
+              {status.hosted ? (
+                <p className="opacity-90 leading-relaxed">
+                  Add <code className="px-1 py-0.5 rounded bg-black/5">GEMINI_API_KEY</code> in Vercel → Project Settings → Environment Variables (Production &amp; Preview), redeploy once, then click Check Key.
+                </p>
+              ) : (
+                <p className="opacity-90 leading-relaxed">
+                  Paste your key into <code className="px-1 py-0.5 rounded bg-black/5">GEMINI_API_KEY=...</code> inside your <code className="px-1 py-0.5 rounded bg-black/5">.env</code> file, then click Check Key.
+                </p>
+              )}
             </div>
           </div>
           <button
@@ -2050,7 +2136,7 @@ export function AiTutorDrawer({
             </div>
             <div
               className={`w-full p-3.5 rounded-2xl border text-xs space-y-2 ${
-                failedTurn.isOffline
+                failedTurn.isOffline || failedTurn.isRateLimit
                   ? "bg-amber-50/90 dark:bg-amber-950/30 border-amber-200 dark:border-amber-800 text-amber-900 dark:text-amber-200"
                   : "bg-destructive/10 border-destructive/20 text-destructive"
               }`}
@@ -2063,9 +2149,18 @@ export function AiTutorDrawer({
                 )}
                 <div className="space-y-1 flex-1 min-w-0">
                   <p className="font-semibold">
-                    {failedTurn.isOffline ? "Couldn’t send — No internet connection" : "Message failed"}
+                    {failedTurn.isOffline
+                      ? "Couldn’t send — No internet connection"
+                      : failedTurn.isRateLimit
+                        ? "You’ve reached your AI limit"
+                        : "Message failed"}
                   </p>
                   <p className="leading-relaxed opacity-95">{failedTurn.message}</p>
+                  {failedTurn.refreshLabel && (
+                    <p className="inline-flex items-center px-2 py-0.5 rounded-full bg-black/5 dark:bg-white/10 text-[11px] font-medium">
+                      {failedTurn.refreshLabel}
+                    </p>
+                  )}
                 </div>
               </div>
               <div className="flex items-center gap-2 pt-0.5">
@@ -2122,8 +2217,8 @@ export function AiTutorDrawer({
             }}
             placeholder={
               liveCtx.selectedName
-                ? `Ask about ${liveCtx.selectedName}, paste a link, or check scores…`
-                : "Ask anything — paste a link, check sports, tables, equations, or quizzes…"
+                ? `Ask about ${liveCtx.selectedName}…`
+                : "Ask KORA anything…"
             }
             className="no-scrollbar flex-1 min-w-0 max-h-[130px] py-2.5 px-4 rounded-2xl bg-muted/60 border border-border text-[16px] sm:text-sm focus:outline-none focus:border-primary focus:bg-background transition-colors resize-none leading-relaxed"
           />

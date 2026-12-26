@@ -315,7 +315,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
         return res.status(400).json({ error: "Invalid chat payload", details: error.errors });
       }
       if (error instanceof GeminiServiceError) {
-        return res.status(error.statusCode).json({ error: error.message, code: error.code });
+        return res.status(error.statusCode).json({ error: error.message, code: error.code, ...(error.meta || {}) });
       }
       console.error("AI chat error:", error);
       res.status(500).json({ error: "Failed to process AI request" });
@@ -348,7 +348,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
       await runKoraAiChatStream({ ...parsed, userId: req.koraUserId }, sendEvent);
     } catch (error) {
       if (error instanceof GeminiServiceError) {
-        sendEvent({ type: "error", error: error.message, code: error.code });
+        sendEvent({ type: "error", error: error.message, code: error.code, ...(error.meta || {}) });
       } else {
         console.error("AI chat stream error:", error);
         sendEvent({ type: "error", error: "Failed to process AI request", code: "UPSTREAM" });
@@ -368,7 +368,7 @@ export async function registerRoutes(app: Express): Promise<Server> {
         return res.status(400).json({ error: "Invalid quiz answers payload", details: error.errors });
       }
       if (error instanceof GeminiServiceError) {
-        return res.status(error.statusCode).json({ error: error.message, code: error.code });
+        return res.status(error.statusCode).json({ error: error.message, code: error.code, ...(error.meta || {}) });
       }
       console.error("Quiz submit error:", error);
       res.status(500).json({ error: "Failed to grade quiz" });
