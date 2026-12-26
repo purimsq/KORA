@@ -1801,7 +1801,7 @@ export async function startAtlas(settings) {
     if (top < state.layer) setLayer(top);
   }
   function zoomCount(key, side) { return DATA.bones.filter(b => inScope(b) && inView(b, key, side)).length; }
-  const narrow = () => window.innerWidth <= 900;
+  const narrow = () => window.innerWidth <= 1080;
   let helpFor = null, dialog = null;   // the "?" whose box is open; the dialog that is up ('prefs', 'keys' or 'start'): see below
   // Phones: the view card and the settings are sheets from the bottom, one at a time ('view', 'settings' or null),
   // opened from their buttons under the model. On a desktop both are always there, down the sides.
@@ -2968,14 +2968,16 @@ export async function startAtlas(settings) {
   // uncovered area and fitted to it.
   const FADE_TOP = 0.5;   // (how long the dark bar's fade is at the top, as a share of its length under the model)
   function measureInsets() {
-    const w = window.innerWidth, h = window.innerHeight, wide = w > 900;
+    const w = window.innerWidth, h = window.innerHeight, wide = w > 1080;
     const vis = (el) => el && !el.hidden && el.offsetParent !== null;
     let top = 0, bottom = 0, left = 0, right = 0;
     const promptEl = $('prompt');
     if (!promptEl) return { w, h, top, bottom, left, right };
     const under = wide && card.place === 'bottom' && vis(promptEl);   // (Preferences: the name under the model, no card)
-    const tops = (under ? [] : ['prompt', 'stats']).concat(wide ? [] : ['rail']);
+    const tops = under ? [] : ['prompt', 'stats'];
     for (const id of tops) { const el = $(id); if (vis(el)) top = Math.max(top, el.getBoundingClientRect().bottom + 6); }
+    const brandEl = document.querySelector('.kora-studio .brand');
+    if (!wide && vis(brandEl)) top = Math.max(top, brandEl.getBoundingClientRect().bottom + 6);
     // Explore shows a few lines about the piece in the name card; Learn and Test don't. Reserve them either way, so the
     // body stays put when switching modes.
     if (wide && !under && $('pTip')?.hidden && $('review')?.hidden && vis(promptEl)) {

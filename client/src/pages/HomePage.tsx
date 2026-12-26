@@ -88,25 +88,25 @@ export default function HomePage() {
   };
 
   return (
-    <main className="min-h-[calc(100vh-4rem)] lg:h-[calc(100vh-4rem)] lg:overflow-hidden bg-background text-foreground relative">
+    <main className="kora-home-enter min-h-[calc(100vh-3.5rem)] md:h-[calc(100vh-4rem)] md:overflow-hidden bg-background text-foreground relative">
       <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 top-0 h-[420px] bg-[radial-gradient(55%_65%_at_72%_18%,hsl(var(--primary)/0.075),transparent)]"
       />
 
-      <div className="relative h-full max-w-7xl mx-auto px-6 lg:px-10 pt-5 lg:pt-7 pb-5 lg:pb-6 flex flex-col">
+      <div className="relative h-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 pt-4 sm:pt-5 lg:pt-7 pb-5 lg:pb-6 flex flex-col">
         {/* Top Editorial Row */}
-        <section className="flex flex-col lg:flex-row lg:items-end justify-between gap-5 pb-5 shrink-0">
-          <div className="space-y-1.5 max-w-xl">
-            <h1 className="text-3xl xl:text-[38px] font-semibold tracking-[-0.035em] leading-[1.1] text-foreground">
+        <section className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-5 pb-4 sm:pb-5 shrink-0">
+          <div className="space-y-1 sm:space-y-1.5 max-w-xl">
+            <h1 className="text-2xl sm:text-3xl xl:text-[38px] font-semibold tracking-[-0.035em] leading-[1.1] text-foreground">
               Human anatomy, in 3D.
             </h1>
-            <p className="text-[14px] text-muted-foreground leading-relaxed">
+            <p className="text-[13px] sm:text-[14px] text-muted-foreground leading-relaxed">
               Interactive 3D anatomical systems with active recall and spaced repetition.
             </p>
           </div>
 
-          <div className="flex flex-col lg:items-end gap-2.5 shrink-0 w-full lg:w-auto">
+          <div className="flex flex-col md:items-end gap-2 sm:gap-2.5 shrink-0 w-full md:w-auto">
             {/* Subtle inline mastery & review summary */}
             <div className="flex flex-wrap items-center gap-2.5 text-[12px] text-muted-foreground px-1">
               <span className="tabular-nums">
@@ -155,7 +155,7 @@ export default function HomePage() {
                     onChange={(e) => setFilter(e.target.value)}
                     placeholder="Search systems or structures…"
                     aria-label="Filter body systems"
-                    className="w-full h-10 pl-10 pr-12 rounded-full bg-card border border-border/80 shadow-xs hover:border-border focus:shadow-sm focus:outline-none focus:border-primary/70 text-[13.5px] text-foreground placeholder:text-muted-foreground/75 transition-all"
+                    className="w-full h-10 pl-10 pr-4 sm:pr-12 rounded-full bg-card border border-border/80 shadow-xs hover:border-border focus:shadow-sm focus:outline-none focus:border-primary/70 text-[16px] sm:text-[13.5px] text-foreground placeholder:text-muted-foreground/75 transition-all"
                   />
                   <kbd className="hidden sm:inline-flex items-center px-1.5 py-0.5 rounded-md bg-muted/70 border border-border/60 font-mono text-[10px] text-muted-foreground absolute right-3 pointer-events-none">
                     ⌘K
@@ -179,10 +179,10 @@ export default function HomePage() {
         {/* Main Split: Independently Scrollable Left System Menu (hidden scrollbar) + Fixed Compact Right 3D Specimen Stage */}
         <section
           aria-label="Anatomy systems"
-          className="flex-1 min-h-0 grid grid-cols-1 lg:grid-cols-12 lg:grid-rows-[minmax(0,1fr)] gap-8 lg:gap-12 border-t border-border/60 pt-2"
+          className="flex-1 min-h-0 grid grid-cols-1 md:grid-cols-12 md:grid-rows-[minmax(0,1fr)] gap-6 md:gap-8 lg:gap-12 border-t border-border/60 pt-2"
         >
           {/* Left Independently Scrollable Directory */}
-          <div className="lg:col-span-7 lg:h-full lg:overflow-y-auto lg:pr-2 divide-y divide-border/50 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+          <div className="md:col-span-7 md:h-full md:overflow-y-auto md:pr-2 divide-y divide-border/50 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
             {visibleModules.map(({ mod, index, mastered, due }) => {
               const isSelected = spotlight?.mod.id === mod.id;
               const pct = Math.min(100, Math.round((mastered / mod.totalStructures) * 100));
@@ -283,7 +283,7 @@ export default function HomePage() {
 
           {/* Right Fixed 3D Specimen Preview Stage */}
           {spotlight && (
-            <aside className="hidden lg:flex lg:col-span-5 h-full min-h-0 flex-col justify-between pt-2 pb-1">
+            <aside className="hidden md:flex md:col-span-5 h-full min-h-0 flex-col justify-between pt-2 pb-1">
               <div className="flex items-center justify-between gap-3 font-mono text-[11px] uppercase tracking-[0.12em] text-muted-foreground px-1 shrink-0">
                 <span className="truncate">
                   {spotlight.index} · {spotlight.mod.title}

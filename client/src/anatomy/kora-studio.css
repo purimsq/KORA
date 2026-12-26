@@ -42,6 +42,17 @@
   -webkit-font-smoothing: antialiased;
 }
 
+.kora-studio {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.26s cubic-bezier(0.22, 1, 0.36, 1), transform 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kora-studio.is-exiting {
+  opacity: 0;
+  transform: scale(0.985);
+  pointer-events: none;
+}
+
 .kora-studio *,
 .kora-studio *::before,
 .kora-studio *::after {
@@ -478,7 +489,7 @@ body.name-flat:not(.present) .card-fade {
   pointer-events: none;
   background: linear-gradient(to top, rgba(244, 247, 250, 0) 0, rgba(244, 247, 250, 0.72) calc(var(--run, 160px) * 0.65), rgba(244, 247, 250, 0.96) 100%);
 }
-@media (min-width: 901px) {
+@media (min-width: 1081px) {
   body.card-bottom .kora-studio .prompt { align-self: end; }
   body.name-flat .kora-studio .prompt { margin-top: 6px; }
   body.name-flat.card-bottom .kora-studio .prompt { margin: 0 0 8px; }
@@ -780,8 +791,11 @@ body.flank-in .kora-studio .flank.next { inset-inline-end: 8px; }
   background: var(--scan);
 }
 
-@media (min-width: 901px) {
+.kora-studio .panel-pane.kora-tab-hidden { display: none !important; }
+
+@media (min-width: 1081px) {
   .kora-studio .kora-tab-hidden { display: none !important; }
+  .kora-studio .compact-only { display: none !important; }
   .kora-studio .leftcol { grid-row: 2 / 4; }
   .kora-studio .panel { grid-row: 1 / 4; }
 }
@@ -1385,7 +1399,9 @@ body.flank-in .kora-studio .flank.next { inset-inline-end: 8px; }
   background: var(--line);
   margin: 0 2px;
 }
-.kora-studio .dock-row:has(#skipBtn[hidden]) .dock-sep { display: none; }
+.kora-studio .dock-row:has(#skipBtn[hidden]):not(:has(.kora-mob-end-btn)) .dock-sep { display: none; }
+.kora-studio .kora-dock-tools { display: contents; }
+.kora-studio .kora-tools-toggle { display: none; }
 .kora-studio .voice-btn i { width: 6px; height: 6px; border-radius: 50%; background: var(--muted); opacity: 0.55; }
 .kora-studio .voice-btn[aria-pressed="true"] i { background: var(--bad); opacity: 1; animation: kora-rec-blink 1.4s ease-in-out infinite; }
 @keyframes kora-rec-blink { 50% { opacity: 0.3; } }
@@ -1482,6 +1498,10 @@ body.flank-in .kora-studio .flank.next { inset-inline-end: 8px; }
 /* Clean Focus view */
 body.clean .kora-studio .panel,
 body.clean .kora-studio .leftcol,
+body.clean .kora-studio .kora-mob-drawer,
+body.clean .kora-studio .kora-sheet-scrim,
+body.clean .kora-studio .brand .kora-mob-actions,
+body.clean .kora-studio .brand .kora-mob-icon-btn,
 body.clean .kora-studio .dock .btn:not(#cleanExit),
 body.clean .kora-studio .dock .voice-btn,
 body.clean .kora-studio .dock .dock-sep,
@@ -1489,91 +1509,825 @@ body.clean .kora-studio .flank,
 body.clean .kora-studio .brand .sub { display: none !important; }
 .kora-studio #cleanExit { display: none; }
 body.clean .kora-studio #cleanExit { display: inline-flex; }
+body.clean .kora-studio .brand { background: transparent; border-color: transparent; box-shadow: none; backdrop-filter: none; }
 
 .kora-studio .close-sheet { display: none; justify-self: end; }
 .kora-studio .narrow-only { display: none; }
+.kora-studio .kora-sheet-scrim { display: none; }
 
-/* Responsive Narrow/Mobile Layout */
-@media (max-width: 900px) {
+/* =========================================================
+   Google Material 3 Mobile & Tablet Layout (<= 1080px)
+   Center viewport belongs strictly to the interactive 3D model
+   ========================================================= */
+@media (max-width: 1080px) {
+  .kora-studio .wide-only { display: none !important; }
+  .kora-studio .narrow-only { display: block; }
+
   .kora-studio .ui {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-rows: auto auto auto minmax(0, 1fr) auto;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
     gap: 8px;
-    padding-block: calc(env(safe-area-inset-top, 0px) + 12px) calc(env(safe-area-inset-bottom, 0px) + 12px);
-    padding-inline: 12px;
+    padding-block: calc(env(safe-area-inset-top, 0px) + 8px) calc(env(safe-area-inset-bottom, 0px) + 10px);
+    padding-inline: max(10px, env(safe-area-inset-left, 0px)) max(10px, env(safe-area-inset-right, 0px));
   }
-  .kora-studio .brand { grid-column: 1; grid-row: 1; justify-self: start; flex-direction: row; align-items: center; gap: 10px; background: transparent; backdrop-filter: none; border: 0; padding: 0; }
-  .kora-studio .prompt { grid-column: 1; grid-row: 2; align-self: stretch; margin-top: 0; width: 100%; padding: 10px 14px; }
-  .kora-studio .prompt.stepping { padding-inline: 42px; }
-  .kora-studio .flank { width: 32px; height: 36px; background: none; border-color: transparent; box-shadow: none; }
-  .kora-studio .flank.prev { inset-inline-start: 3px; }
-  .kora-studio .flank.next { inset-inline-end: 3px; }
-  .kora-studio .wide-only { display: none !important; }
-  .kora-studio .pname { font-size: calc(clamp(18px, 5vw, 24px) * var(--card-scale, 1)); }
-  .kora-studio .answer-line { font-size: max(16px, calc(20px * var(--card-scale, 1))); }
-  .kora-studio .leftcol { display: contents; background: none; border: 0; box-shadow: none; padding: 0; backdrop-filter: none; }
-  .kora-studio .rail {
+
+  /* Row 1: Compact Single-Row Floating Google App Bar */
+  .kora-studio .brand {
     grid-column: 1;
-    grid-row: 3;
+    grid-row: 1;
     width: 100%;
-    min-height: 0;
-    max-height: none;
-    overflow-x: auto;
-    overflow-y: hidden;
-    display: flex;
+    max-width: min(760px, 100%);
+    justify-self: center;
+    align-self: start;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 5px 7px;
+    min-height: 46px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid var(--line);
+    box-shadow: 0 2px 10px rgba(15, 23, 42, 0.06);
+  }
+  .kora-studio .kora-top-nav-pills {
     flex-wrap: nowrap;
+    gap: 4px;
+    flex: none;
+  }
+  .kora-studio .kora-back-btn {
+    padding: 4px 9px 4px 6px;
+    font-size: 12px;
+    background: transparent;
+    border-color: transparent;
+  }
+  .kora-studio .kora-back-btn:hover {
+    background: var(--surface-tint);
+    border-color: transparent;
+  }
+  .kora-studio .kora-module-title {
+    flex: 1 1 auto;
+    width: auto;
+    min-width: 0;
+  }
+  .kora-studio .mark {
+    font-size: 13.5px;
+    font-weight: 650;
+  }
+  .kora-studio .kora-mob-actions {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex: none;
+  }
+  .kora-studio .kora-mob-icon-btn {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    border: 0;
+    background: transparent;
+    color: var(--fg);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex: none;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .kora-studio .kora-mob-icon-btn:hover,
+  .kora-studio .kora-mob-icon-btn.is-active {
+    background: var(--surface-tint);
+    color: var(--scan);
+  }
+  .kora-studio .kora-mob-pill {
+    height: 32px;
+    padding: 0 10px;
+    border-radius: 999px;
+    border: 1px solid rgba(15, 23, 42, 0.09);
+    background: var(--surface-subtle);
+    color: var(--bone);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 550;
+    display: inline-flex;
+    align-items: center;
     gap: 5px;
-    padding: 0;
+    cursor: pointer;
+    transition: background-color 0.15s, border-color 0.15s, color 0.15s;
+  }
+  .kora-studio .kora-mob-pill.is-active {
+    background: var(--scan-soft);
+    border-color: rgba(15, 118, 110, 0.3);
+    color: var(--scan);
+  }
+
+  /* Row 2: Ultra-Compact Prompt HUD (leaves 65%+ center open for 3D specimen) */
+  .kora-studio .prompt {
+    grid-column: 1;
+    grid-row: 2;
+    align-self: start;
+    justify-self: center;
+    margin-top: 0;
+    width: min(560px, 100%);
+    padding: 8px 14px 9px;
+    border-radius: 18px;
+    gap: 4px;
+  }
+  .kora-studio .prompt.stepping { padding-inline: 38px; }
+  .kora-studio .prompt-head {
+    min-height: 20px;
+    padding-bottom: 4px;
+    gap: 8px;
+  }
+  .kora-studio .eyebrow {
+    font-size: 11px;
+    gap: 5px;
+  }
+  .kora-studio .stats {
+    gap: 7px;
+    font-size: 11.5px;
+  }
+  .kora-studio .flank {
+    width: 30px;
+    height: 34px;
+    background: none;
+    border-color: transparent;
+    box-shadow: none;
+  }
+  .kora-studio .flank.prev { inset-inline-start: 4px; }
+  .kora-studio .flank.next { inset-inline-end: 4px; }
+  .kora-studio .pname {
+    font-size: calc(clamp(16px, 4.4vw, 22px) * var(--card-scale, 1));
+    line-height: 1.2;
+    padding-block: 1px;
+  }
+  .kora-studio .phint { font-size: 11.5px; }
+  .kora-studio .ptip {
+    max-height: 76px;
+    overflow-y: auto;
+    scrollbar-width: none;
+    font-size: 12px;
+    line-height: 1.42;
+    padding: 6px 10px;
+    margin-top: 2px;
+  }
+  .kora-studio .ptip::-webkit-scrollbar { display: none; }
+  .kora-studio .pfoot { gap: 10px; margin-top: 2px; }
+  .kora-studio .pmeta { font-size: 11px; }
+  .kora-studio .answer { padding: 2px 0; gap: 6px; }
+  .kora-studio .answer-line {
+    max-width: 100%;
+    font-size: max(16px, calc(19px * var(--card-scale, 1)));
+  }
+  .kora-studio .btn.answer-help {
+    position: static;
+    transform: none;
+    margin-top: 2px;
+    padding: 4px 12px;
+    font-size: 11.5px;
+    background: var(--surface-tint);
+  }
+  .kora-studio .prompt.is-review {
+    width: min(560px, 100%);
+    max-height: min(64vh, 520px);
+    overflow-y: auto;
+    padding: 15px 16px;
+    border-radius: 20px;
+    scrollbar-width: none;
+  }
+  .kora-studio .prompt.is-review::-webkit-scrollbar { display: none; }
+  .kora-studio .res-score b { font-size: 38px; }
+  .kora-studio .res-actions .btn { padding: 9px 10px; font-size: 12.5px; }
+  .kora-studio .res-foot .rhint { display: none; }
+
+  /* Leftcol acts strictly as portal/container for on-demand overlays on <= 1080px */
+  .kora-studio .leftcol {
+    display: contents;
     background: none;
     border: 0;
     box-shadow: none;
+    padding: 0;
     backdrop-filter: none;
+  }
+
+  /* Expanding Top Google Search Overlay */
+  .kora-studio .kora-search-box { display: none; }
+  .kora-studio .kora-search-box.is-mob-open {
+    display: block;
+    position: fixed;
+    top: calc(env(safe-area-inset-top, 0px) + 8px);
+    left: max(10px, env(safe-area-inset-left, 0px));
+    right: max(10px, env(safe-area-inset-right, 0px));
+    max-width: 560px;
+    margin-inline: auto;
+    z-index: 56;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 6px;
+    box-shadow: 0 18px 46px rgba(15, 23, 42, 0.18);
+  }
+  .kora-studio .kora-search-box.is-mob-open #search {
+    height: 40px;
+    padding-right: 40px;
+    font-size: 16px;
+  }
+  .kora-studio .kora-search-close {
+    position: absolute;
+    right: 6px;
+    width: 30px;
+    height: 30px;
+    border-radius: 999px;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+  }
+  .kora-studio .kora-search-box.is-mob-open .results-list {
+    max-height: 46vh;
+    box-shadow: none;
+    border: 0;
+    margin-top: 4px;
+  }
+
+  /* On-demand Vertical Regions Dropdown Popover (#rail) */
+  .kora-studio .rail { display: none; }
+  .kora-studio .rail.is-mob-open {
+    display: grid;
+    position: fixed;
+    top: calc(env(safe-area-inset-top, 0px) + 60px);
+    left: max(10px, env(safe-area-inset-left, 0px));
+    right: max(10px, env(safe-area-inset-right, 0px));
+    max-width: 380px;
+    margin-inline: auto;
+    max-height: 62vh;
+    overflow-y: auto;
+    z-index: 55;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 10px 10px 12px;
+    box-shadow: 0 18px 46px rgba(15, 23, 42, 0.18);
+    align-content: start;
+    gap: 2px;
+  }
+
+  /* Slide-over Google Navigation Drawer */
+  .kora-studio .kora-mob-drawer {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: min(312px, 86vw);
+    z-index: 58;
+    background: #ffffff;
+    border-inline-end: 1px solid var(--line);
+    box-shadow: 16px 0 46px rgba(15, 23, 42, 0.18);
+    display: flex;
+    flex-direction: column;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 12px);
+    animation: kora-drawer-in 0.2s cubic-bezier(0.2, 0.9, 0.3, 1);
+  }
+  @keyframes kora-drawer-in {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+  }
+  .kora-studio .kora-mob-drawer-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 14px 16px;
+    border-bottom: 1px solid var(--line);
+  }
+  .kora-studio .kora-mob-drawer-body {
+    flex: 1 1 auto;
+    overflow-y: auto;
+    padding: 12px 12px 16px;
+    display: grid;
+    gap: 16px;
+    align-content: start;
     scrollbar-width: none;
   }
-  .kora-studio .rail-title { display: none; }
-  .kora-studio .rgroup,
-  .kora-studio .rail .rgroup.open .subs,
-  .kora-studio .rail .rhead { display: contents; }
-  .kora-studio .rail .rhead > button:not(.rtog) { flex: none; }
-  .kora-studio .rail .rtog { width: 24px; margin-inline-start: -3px; }
-  .kora-studio .rail .rail-head { display: contents; }
-  .kora-studio .rail button { flex: none; background: var(--panel); border: 1px solid var(--line); white-space: nowrap; }
-  .kora-studio .rail .rg { padding: 6px 11px; font-size: 12.5px; }
-  .kora-studio .rail .sb { padding: 6px 10px; font-size: 12px; }
-  .kora-studio .rail-review { display: contents; }
-  .kora-studio .rail .rg-due { order: -1; width: auto; margin-inline-end: 4px; }
-  .kora-studio .dock { grid-column: 1; grid-row: 5; margin-bottom: 0; }
-  .kora-studio #settingsBtn, .kora-studio #viewBtn { display: inline-flex; }
-  .kora-studio .panel, .kora-studio .viewcard {
+  .kora-studio .kora-mob-drawer-body::-webkit-scrollbar { display: none; }
+  .kora-studio .kora-drawer-section {
+    display: grid;
+    gap: 6px;
+  }
+  .kora-studio .kora-drawer-label {
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding-inline: 8px;
+  }
+  .kora-studio .kora-drawer-mode-pills {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    padding: 3px;
+    border-radius: 999px;
+    background: var(--surface-tint);
+  }
+  .kora-studio .kora-drawer-mode-btn {
+    padding: 7px 6px;
+    border-radius: 999px;
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 12.5px;
+    font-weight: 550;
+    cursor: pointer;
+  }
+  .kora-studio .kora-drawer-mode-btn.is-active {
+    background: #ffffff;
+    color: var(--scan);
+    font-weight: 650;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.1);
+  }
+  .kora-studio .kora-drawer-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 9px 10px;
+    border-radius: 12px;
+    border: 0;
+    background: transparent;
+    color: var(--fg);
+    font: inherit;
+    font-size: 13.5px;
+    font-weight: 500;
+    text-align: start;
+    cursor: pointer;
+    transition: background-color 0.15s;
+  }
+  .kora-studio .kora-drawer-item:hover { background: var(--surface-tint); }
+  .kora-studio .kora-drawer-systems { display: grid; gap: 2px; }
+  .kora-studio .kora-drawer-sys {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 10px;
+    border: 0;
+    background: transparent;
+    color: var(--fg);
+    font: inherit;
+    font-size: 13px;
+    text-align: start;
+    cursor: pointer;
+  }
+  .kora-studio .kora-drawer-sys:hover { background: var(--surface-tint); }
+  .kora-studio .kora-drawer-sys.is-current {
+    background: var(--scan-soft);
+    color: var(--scan);
+    font-weight: 600;
+  }
+
+  /* Row 4: Single-Line Floating Google Bottom Dock */
+  .kora-studio .dock {
+    grid-column: 1;
+    grid-row: 4;
+    margin-bottom: 0;
+    max-width: 100%;
+    position: relative;
+  }
+  .kora-studio .dock-row {
+    flex-wrap: nowrap;
+    max-width: calc(100vw - 20px);
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding: 4px 6px;
+    gap: 3px;
+  }
+  .kora-studio .dock-row::-webkit-scrollbar { display: none; }
+  .kora-studio .dock .btn,
+  .kora-studio .dock .voice-btn {
+    flex: none;
+    white-space: nowrap;
+    padding: 7px 11px;
+    font-size: 12.5px;
+  }
+  .kora-studio .kora-mob-end-btn {
+    background: rgba(220, 38, 38, 0.1) !important;
+    color: var(--bad) !important;
+    font-weight: 600 !important;
+  }
+  .kora-studio #settingsBtn,
+  .kora-studio #viewBtn { display: inline-flex; }
+
+  /* Backdrop Scrim behind Mobile/Tablet Sheets & Drawers */
+  body.sheet-open .kora-studio .kora-sheet-scrim,
+  body.view-open .kora-studio .kora-sheet-scrim,
+  .kora-studio.kora-mob-scrim-on .kora-sheet-scrim {
+    display: block;
     position: fixed;
-    left: 0; right: 0; bottom: 0;
+    inset: 0;
+    z-index: 46;
+    background: rgba(15, 23, 42, 0.24);
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+  }
+
+  /* Google Material 3 Bottom Sheets (#panel & #viewCard) */
+  .kora-studio .panel,
+  .kora-studio .viewcard {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
     width: auto;
-    max-height: 74vh;
-    overflow-y: auto;
-    z-index: 48;
+    max-width: 620px;
+    margin-inline: auto;
+    max-height: 78dvh;
+    z-index: 54;
     justify-self: stretch;
     background: var(--bg-lift);
     border: 1px solid var(--line);
-    border-radius: 20px 20px 0 0;
+    border-radius: 24px 24px 0 0;
     border-bottom: 0;
-    box-shadow: var(--shadow-ui);
-    padding-block: 18px calc(env(safe-area-inset-bottom, 0px) + 18px);
-    padding-left: max(18px, env(safe-area-inset-left, 0px));
-    padding-right: max(18px, env(safe-area-inset-right, 0px));
+    box-shadow: 0 -10px 38px rgba(15, 23, 42, 0.16);
+    padding-top: 10px;
+    padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
     transform: translateY(105%);
-    transition: transform 0.25s ease;
+    transition: transform 0.24s cubic-bezier(0.2, 0.9, 0.3, 1);
   }
-  .kora-studio .vc-head { display: flex; justify-content: space-between; align-items: center; }
-  .kora-studio .vc-head h3 { margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+  .kora-studio .panel {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    gap: 10px;
+  }
+  .kora-studio .viewcard {
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+  }
+  .kora-studio .panel .kora-sheet-handle,
+  .kora-studio .panel .kora-sheet-head,
+  .kora-studio .panel .sheet-tabs,
+  .kora-studio .panel .panel-foot {
+    flex: none;
+  }
+  .kora-studio .panel .panel-pane {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+  .kora-studio .panel .panel-pane::-webkit-scrollbar { display: none; }
+  .kora-studio .kora-sheet-handle {
+    width: 36px;
+    height: 4px;
+    border-radius: 999px;
+    background: rgba(15, 23, 42, 0.16);
+    margin: 0 auto 6px;
+    flex: none;
+  }
+  .kora-studio .kora-sheet-head,
+  .kora-studio .vc-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 4px;
+  }
+  .kora-studio .kora-sheet-title,
+  .kora-studio .vc-head h3 {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 650;
+    color: var(--bone);
+    letter-spacing: -0.01em;
+    text-transform: none;
+  }
   body.sheet-open .kora-studio .panel,
   body.view-open .kora-studio .viewcard { transform: none; }
   .kora-studio .panel .close-sheet,
-  .kora-studio .viewcard .close-sheet { display: inline-block; }
-  .kora-studio .zp-grid { grid-template-columns: repeat(auto-fill, minmax(108px, 1fr)); gap: 5px; }
-  .kora-studio .zchip { padding: 8px 10px; }
+  .kora-studio .viewcard .close-sheet {
+    display: inline-flex;
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    background: var(--surface-tint);
+  }
+  .kora-studio .zp-grid { grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 6px; }
+  .kora-studio .zchip { padding: 9px 10px; }
   .kora-studio .zchip kbd { display: none; }
-  .kora-studio .narrow-only { display: block; }
-  .kora-studio .res-score b { font-size: 46px; }
-  .kora-studio .res-actions .btn { padding: 9px 8px; font-size: 13px; }
-  .kora-studio .res-foot .rhint { display: none; }
+}
+
+/* Tablet refinements (641px - 1080px): keep inline tools in dock + roomy top/bottom pills */
+@media (min-width: 641px) and (max-width: 1080px) {
+  .kora-studio .rail.is-mob-open {
+    left: auto;
+    right: auto;
+    inset-inline-start: 16px;
+    width: 340px;
+  }
+}
+
+/* Phone refinements (<= 640px): ultra-compact top bar + upward Tools popover keeps 1 sleek dock line */
+@media (max-width: 640px) {
+  .kora-studio .kora-home-label { display: none; }
+  .kora-studio .kora-mob-pill { padding: 0 8px; font-size: 11.5px; }
+  .kora-studio .kora-tools-toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  .kora-studio .kora-tools-toggle.is-lit {
+    background: var(--scan-soft) !important;
+    color: var(--scan) !important;
+    font-weight: 600 !important;
+  }
+  .kora-studio .kora-tools-badge {
+    font-style: normal;
+    font-size: 10.5px;
+    font-weight: 700;
+    min-width: 16px;
+    height: 16px;
+    padding: 0 4px;
+    border-radius: 999px;
+    background: var(--scan);
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .kora-studio .kora-dock-tools { display: none; }
+  .kora-studio .kora-dock-tools.is-open {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    position: fixed;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 64px);
+    width: min(304px, calc(100vw - 24px));
+    padding: 10px;
+    z-index: 56;
+    background: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.2);
+  }
+  .kora-studio .kora-dock-tools.is-open .btn {
+    justify-content: center;
+    min-height: 38px;
+    border-radius: 12px;
+    background: var(--surface-subtle);
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    padding: 7px 10px;
+    font-size: 12.5px;
+  }
+  .kora-studio .kora-dock-tools.is-open .btn[aria-pressed="true"] {
+    background: var(--scan-soft);
+    border-color: rgba(15, 118, 110, 0.32);
+    color: var(--scan);
+  }
+  .kora-studio .panel-foot {
+    grid-template-columns: 1fr;
+  }
+  .kora-studio .prompt.is-review {
+    max-height: 60dvh;
+    padding: 12px 13px;
+    border-radius: 18px;
+    gap: 6px;
+  }
+  .kora-studio .review { gap: 10px; }
+  .kora-studio .res-score b { font-size: 30px; }
+  .kora-studio .res-score span { font-size: 15px; }
+  .kora-studio .res-pct-pill { font-size: 11.5px; padding: 3px 9px; }
+  .kora-studio .res-verdict { font-size: 12px; }
+  .kora-studio .res-tiles { gap: 6px; }
+  .kora-studio .res-tiles div { padding: 7px 8px; border-radius: 10px; }
+  .kora-studio .res-tiles span { font-size: 10px; }
+  .kora-studio .res-tiles b { font-size: 13.5px; }
+  .kora-studio .res-foot { font-size: 11px; gap: 10px; }
+  .kora-studio .res-actions { gap: 6px; }
+  .kora-studio .res-actions .btn { padding: 7px 10px; font-size: 11.5px; }
+}
+
+/* =========================================================
+   Floating Bottom-Right KORA AI Button (3D Viewer Only)
+   ========================================================= */
+.kora-studio .kora-floating-ai {
+  position: fixed;
+  bottom: 18px;
+  right: calc(304px + 18px);
+  z-index: 41;
+  height: 44px;
+  padding: 0 18px 0 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(15, 118, 110, 0.24);
+  background: rgba(255, 255, 255, 0.96);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  color: var(--scan);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+  overflow: hidden;
+  box-shadow:
+    0 2px 8px rgba(15, 23, 42, 0.06),
+    0 12px 28px -8px rgba(15, 118, 110, 0.22);
+  transition:
+    padding 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    gap 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    transform 0.16s ease,
+    box-shadow 0.16s ease,
+    background-color 0.16s ease;
+}
+.kora-studio .kora-floating-ai::before,
+.kora-studio .kora-floating-ai::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  opacity: 0;
+}
+.kora-studio .kora-floating-ai.is-intro-lap {
+  border-color: transparent;
+  background: rgba(15, 118, 110, 0.14);
+  animation: kora-ai-border-shimmer 2.9s ease-in-out 2.0s forwards;
+}
+.kora-studio .kora-floating-ai.is-intro-lap::before {
+  left: 50%;
+  top: 50%;
+  width: 240%;
+  aspect-ratio: 1;
+  z-index: 0;
+  opacity: 1;
+  background: conic-gradient(
+    from 0deg,
+    transparent 0deg 230deg,
+    rgba(16, 185, 129, 0.25) 268deg,
+    #10b981 304deg,
+    #34d399 326deg,
+    #0f766e 348deg,
+    transparent 360deg
+  );
+  transform: translate(-50%, -50%) rotate(0deg);
+  animation: kora-ai-border-lap 2.25s cubic-bezier(0.32, 0.04, 0.2, 1) forwards;
+}
+.kora-studio .kora-floating-ai.is-intro-lap::after {
+  inset: 1.75px;
+  border-radius: inherit;
+  background: rgba(255, 255, 255, 0.97);
+  z-index: 0;
+  opacity: 1;
+}
+@keyframes kora-ai-border-lap {
+  0% {
+    transform: translate(-50%, -50%) rotate(0deg);
+    opacity: 0;
+  }
+  8% {
+    opacity: 1;
+  }
+  82% {
+    transform: translate(-50%, -50%) rotate(700deg);
+    opacity: 1;
+  }
+  100% {
+    transform: translate(-50%, -50%) rotate(760deg);
+    opacity: 0;
+  }
+}
+@keyframes kora-ai-border-shimmer {
+  0% {
+    box-shadow:
+      0 0 0 1.5px rgba(16, 185, 129, 0.55),
+      0 0 16px rgba(16, 185, 129, 0.24),
+      0 12px 28px -8px rgba(15, 118, 110, 0.22);
+  }
+  38% {
+    box-shadow:
+      0 0 0 1.5px rgba(52, 211, 153, 0.85),
+      0 0 22px rgba(16, 185, 129, 0.34),
+      0 12px 28px -8px rgba(15, 118, 110, 0.24);
+  }
+  72% {
+    box-shadow:
+      0 0 0 1.2px rgba(16, 185, 129, 0.48),
+      0 0 12px rgba(16, 185, 129, 0.18),
+      0 12px 28px -8px rgba(15, 118, 110, 0.22);
+  }
+  100% {
+    box-shadow:
+      0 2px 8px rgba(15, 23, 42, 0.06),
+      0 12px 28px -8px rgba(15, 118, 110, 0.22);
+  }
+}
+.kora-studio .kora-floating-ai-label {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  max-width: 88px;
+  opacity: 1;
+  transition:
+    max-width 0.48s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.28s ease;
+}
+.kora-studio .kora-floating-ai.is-compact {
+  padding: 0 14px;
+  gap: 0;
+}
+.kora-studio .kora-floating-ai.is-compact .kora-floating-ai-label {
+  max-width: 0;
+  opacity: 0;
+}
+.kora-studio .kora-floating-ai:hover {
+  background: #ffffff;
+  transform: translateY(-1px);
+  box-shadow:
+    0 4px 12px rgba(15, 23, 42, 0.08),
+    0 16px 32px -8px rgba(15, 118, 110, 0.28);
+}
+.kora-studio .kora-floating-ai:active {
+  transform: translateY(0);
+}
+
+@media (min-width: 1081px) and (hover: hover) and (pointer: fine) {
+  .kora-studio .kora-floating-ai.is-compact:hover,
+  .kora-studio .kora-floating-ai.is-compact:focus-visible {
+    padding: 0 18px 0 14px;
+    gap: 7px;
+  }
+  .kora-studio .kora-floating-ai.is-compact:hover .kora-floating-ai-label,
+  .kora-studio .kora-floating-ai.is-compact:focus-visible .kora-floating-ai-label {
+    max-width: 88px;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 1080px) {
+  .kora-studio .kora-floating-ai {
+    right: max(16px, env(safe-area-inset-right, 0px));
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 16px);
+  }
+}
+
+@media (max-width: 920px) {
+  .kora-studio .kora-floating-ai {
+    right: max(12px, env(safe-area-inset-right, 0px));
+    bottom: calc(env(safe-area-inset-bottom, 0px) + 64px);
+    height: 42px;
+    padding: 0 16px 0 13px;
+    font-size: 12.5px;
+  }
+  .kora-studio .kora-floating-ai.is-compact {
+    padding: 0 13px;
+  }
+}
+
+body.clean .kora-studio .kora-floating-ai,
+body.sheet-open .kora-studio .kora-floating-ai,
+body.view-open .kora-studio .kora-floating-ai,
+.kora-studio.kora-mob-scrim-on .kora-floating-ai,
+.kora-studio.kora-ai-open .kora-floating-ai,
+.kora-studio.kora-kbd-open .kora-floating-ai {
+  display: none !important;
+}
+
+/* =========================================================
+   Virtual Keyboard Protection (WhatsApp-style visualViewport pinning)
+   ========================================================= */
+.kora-studio.kora-kbd-open .ui {
+  top: var(--vv-top, 0px);
+  height: var(--vv-h, 100dvh);
+  bottom: auto;
+}
+.kora-studio.kora-kbd-open .prompt {
+  align-self: start !important;
+  grid-row: 2 !important;
+  margin-top: 0 !important;
+}
+.kora-studio.kora-kbd-open .dock {
+  display: none !important;
+}
+.kora-studio.kora-kbd-open .kora-search-box.is-mob-open .results-list {
+  max-height: calc(var(--vv-h, 60vh) - 86px);
 }

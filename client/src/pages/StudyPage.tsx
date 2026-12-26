@@ -1,13 +1,37 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useLocation, useParams, useSearch } from "wouter";
-import { ArrowLeft, Brain, Flame, Search as SearchIcon, SlidersHorizontal, Keyboard, RotateCcw, Clock, Target, Compass, Flag, Sparkles } from "lucide-react";
+import {
+  ArrowLeft,
+  Brain,
+  ChevronDown,
+  Compass,
+  Flag,
+  Flame,
+  Keyboard,
+  Layers,
+  Menu,
+  RotateCcw,
+  Search as SearchIcon,
+  SlidersHorizontal,
+  Sparkles,
+  Target,
+  Trophy,
+  Wrench,
+  Clock,
+  X,
+} from "lucide-react";
 import { queryClient } from "@/lib/queryClient";
-import { ANATOMY_LANGS, getAnatomyModule, type AnatomyModuleMeta } from "@/anatomy/modules";
+import { ANATOMY_LANGS, ANATOMY_MODULES, getAnatomyModule, type AnatomyModuleMeta } from "@/anatomy/modules";
 import { openModuleStore, type SyncStore } from "@/anatomy/koraProgress";
 import { KoraLoader } from "@/components/KoraLoader";
 import { AiTutorDrawer } from "@/components/AiTutorDrawer";
 import { OnlineStatus } from "@/components/OnlineStatus";
 import { TestResultsPanel } from "@/components/TestResultsPanel";
+import {
+  useBackCloseLayer,
+  useSwipeGesture,
+  useVisualViewportMetrics,
+} from "@/hooks/useMobileViewport";
 import { usePreferences } from "@/hooks/usePreferences";
 import type { AiModelAction, StudioAiContext, TestResultRecord } from "@shared/schema";
 import { startAtlas } from "@/anatomy/engine/atlas.js";
@@ -67,6 +91,74 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
   const [pendingAiPrompt, setPendingAiPrompt] = useState<string | null>(null);
   const [leftTab, setLeftTab] = useState<"regions" | "view">("regions");
   const [rightTab, setRightTab] = useState<"study" | "results" | "options">("study");
+  const [aiFabExpanded, setAiFabExpanded] = useState(true);
+  const [exitingHome, setExitingHome] = useState(false);
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [mobileRegionsOpen, setMobileRegionsOpen] = useState(false);
+  const [mobileSearchOpen, setMobileSearchOpen] = useState(false);
+  const [mobileToolsOpen, setMobileToolsOpen] = useState(false);
+  const [studioHud, setStudioHud] = useState({
+    mode: "study" as "study" | "practice" | "test",
+    modeLabel: "Explore",
+    regionLabel: "Regions",
+    sessionActive: false,
+    toolsActiveCount: 0,
+    sheetOpen: false,
+    viewOpen: false,
+    cleanMode: false,
+    dialogOpen: false,
+  });
+  const studioRootRef = useRef<HTMLDivElement>(null);
+  const vv = useVisualViewportMetrics(true);
+  const studioRevealed = loaderPhase === "done";
+
+  useEffect(() => {
+    setAiFabExpanded(true);
+    if (!studioRevealed) return;
+    const t = window.setTimeout(() => setAiFabExpanded(false), 5000);
+    return () => window.clearTimeout(t);
+  }, [mod.id, studioRevealed]);
+
+  const promptSwipe = useSwipeGesture({
+    direction: "horizontal",
+    threshold: 52,
+    onSwipeLeft: () => {
+      const promptEl = document.getElementById("prompt");
+      if (promptEl?.classList.contains("stepping")) {
+        document.getElementById("nextBtn")?.click();
+      }
+    },
+    onSwipeRight: () => {
+      const promptEl = document.getElementById("prompt");
+      if (promptEl?.classList.contains("stepping")) {
+        document.getElementById("prevBtn")?.click();
+      }
+    },
+  });
+  const viewSheetSwipe = useSwipeGesture({
+    direction: "down",
+    threshold: 58,
+    onDismiss: () => {
+      if (window.innerWidth <= 1080) document.getElementById("closeView")?.click();
+    },
+  });
+  const panelSheetSwipe = useSwipeGesture({
+    direction: "down",
+    threshold: 58,
+    onDismiss: () => {
+      if (window.innerWidth <= 1080) document.getElementById("closeSheet")?.click();
+    },
+  });
+  const railSwipe = useSwipeGesture({
+    direction: "down",
+    threshold: 58,
+    onDismiss: () => setMobileRegionsOpen(false),
+  });
+  const drawerSwipe = useSwipeGesture({
+    direction: "left",
+    threshold: 56,
+    onDismiss: () => setMobileMenuOpen(false),
+  });
   const { data: prefData } = usePreferences();
   const storesRef = useRef<{ modStore?: SyncStore; sharedStore?: SyncStore }>({});
   const instanceRef = useRef<{
@@ -182,12 +274,26 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
               .catch(() => {});
           },
           onExit: () => {
+            if (cancelled) return;
+            setExitingHome(true);
+            const fadeTimer = new Promise<void>((resolve) => {
+              const id = window.setTimeout(resolve, 260);
+              ac.signal.addEventListener(
+                "abort",
+                () => {
+                  window.clearTimeout(id);
+                  resolve();
+                },
+                { once: true }
+              );
+            });
             void Promise.all([
               storesRef.current.modStore?.flush(),
               storesRef.current.sharedStore?.flush(),
+              fadeTimer,
             ]).finally(() => {
               void queryClient.invalidateQueries({ queryKey: ["/api/progress/summary"] });
-              setLocation("/");
+              if (!cancelled) setLocation("/");
             });
           },
         });
@@ -229,12 +335,174 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
     };
   }, [mod]);
 
+  useEffect(() => {
+    const root = studioRootRef.current;
+    if (!root) return;
+
+    const readActiveButtonText = (btn: Element | null) => {
+      if (!btn) return "";
+      const clone = btn.cloneNode(true) as HTMLElement;
+      clone.querySelectorAll("em, kbd").forEach((el) => el.remove());
+      return clone.textContent?.trim() || "";
+    };
+
+    const syncHud = () => {
+      const activeModeBtn = root.querySelector<HTMLButtonElement>('#modeSeg button[aria-pressed="true"]');
+      const modeVal = (activeModeBtn?.dataset.v as "study" | "practice" | "test") || "study";
+      const modeLabel = activeModeBtn?.textContent?.trim() || "Explore";
+      const pressedRegion = root.querySelector('#rail button[aria-pressed="true"]');
+      const regionLabel = readActiveButtonText(pressedRegion) || "Regions";
+      const endBtn = root.querySelector<HTMLElement>("#endPanelBtn");
+      const xrayOn = root.querySelector("#xrayBtn")?.getAttribute("aria-pressed") === "true";
+      const peelOn = root.querySelector("#peelBtn")?.getAttribute("aria-pressed") === "true";
+      const bonesEl = root.querySelector("#bonesBtn");
+      const bonesHidden = bonesEl ? bonesEl.getAttribute("aria-pressed") === "false" : false;
+      const unhideEl = root.querySelector<HTMLElement>("#unhideBtn");
+      const hasHidden = Boolean(unhideEl && !unhideEl.hidden);
+      const toolsActiveCount =
+        (xrayOn ? 1 : 0) + (peelOn ? 1 : 0) + (bonesHidden ? 1 : 0) + (hasHidden ? 1 : 0);
+      const dialogOpen = ["prefs", "keys", "start", "ready", "confirm"].some((id) => {
+        const el = document.getElementById(id);
+        return Boolean(el && !el.hidden);
+      });
+
+      setStudioHud({
+        mode: modeVal,
+        modeLabel,
+        regionLabel,
+        sessionActive: Boolean(endBtn && !endBtn.hidden),
+        toolsActiveCount,
+        sheetOpen: document.body.classList.contains("sheet-open"),
+        viewOpen: document.body.classList.contains("view-open"),
+        cleanMode: document.body.classList.contains("clean"),
+        dialogOpen,
+      });
+    };
+
+    syncHud();
+    const mo = new MutationObserver(() => syncHud());
+    mo.observe(root, {
+      subtree: true,
+      childList: true,
+      attributes: true,
+      attributeFilter: ["aria-pressed", "hidden", "class"],
+    });
+    const bodyMo = new MutationObserver(() => syncHud());
+    bodyMo.observe(document.body, {
+      attributes: true,
+      attributeFilter: ["class"],
+    });
+    return () => {
+      mo.disconnect();
+      bodyMo.disconnect();
+    };
+  }, [mod.id]);
+
+  // Hardware back button / mobile swipe-back support across every studio sheet, drawer, dialog & clean view
+  useBackCloseLayer(
+    studioHud.cleanMode,
+    () => document.getElementById("cleanExit")?.click(),
+    "kora-clean-view"
+  );
+  useBackCloseLayer(
+    studioHud.sheetOpen,
+    () => document.getElementById("closeSheet")?.click(),
+    "kora-study-sheet"
+  );
+  useBackCloseLayer(
+    studioHud.viewOpen,
+    () => document.getElementById("closeView")?.click(),
+    "kora-camera-sheet"
+  );
+  useBackCloseLayer(
+    studioHud.dialogOpen,
+    () => {
+      const pair: Array<[string, string]> = [
+        ["confirm", "confirmNo"],
+        ["ready", "readyClose"],
+        ["prefs", "prefsClose"],
+        ["keys", "keysClose"],
+        ["start", "startClose"],
+      ];
+      for (const [dlgId, closeId] of pair) {
+        const el = document.getElementById(dlgId);
+        if (el && !el.hidden) {
+          document.getElementById(closeId)?.click();
+          return;
+        }
+      }
+    },
+    "kora-studio-dialog"
+  );
+  useBackCloseLayer(mobileToolsOpen, () => setMobileToolsOpen(false), "kora-tools-popover");
+  useBackCloseLayer(mobileRegionsOpen, () => setMobileRegionsOpen(false), "kora-regions-popover");
+  useBackCloseLayer(mobileSearchOpen, () => setMobileSearchOpen(false), "kora-search-popover");
+  useBackCloseLayer(mobileMenuOpen, () => setMobileMenuOpen(false), "kora-nav-drawer");
+
+  useEffect(() => {
+    const closeAllCompactPopovers = () => {
+      setMobileMenuOpen(false);
+      setMobileRegionsOpen(false);
+      setMobileSearchOpen(false);
+      setMobileToolsOpen(false);
+    };
+    const onResize = () => {
+      if (window.innerWidth > 1080) closeAllCompactPopovers();
+    };
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape" && (mobileMenuOpen || mobileRegionsOpen || mobileSearchOpen || mobileToolsOpen)) {
+        closeAllCompactPopovers();
+      }
+    };
+    window.addEventListener("resize", onResize);
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener("resize", onResize);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [mobileMenuOpen, mobileRegionsOpen, mobileSearchOpen, mobileToolsOpen]);
+
+  const closeCompactPopovers = () => {
+    setMobileMenuOpen(false);
+    setMobileRegionsOpen(false);
+    setMobileSearchOpen(false);
+    setMobileToolsOpen(false);
+  };
+
+  const openPanelTabOnCompact = (tab: "study" | "results" | "options") => {
+    setRightTab(tab);
+    closeCompactPopovers();
+    if (document.body.classList.contains("view-open")) {
+      document.getElementById("closeView")?.click();
+    }
+    if (!document.body.classList.contains("sheet-open")) {
+      document.getElementById("settingsBtn")?.click();
+    }
+  };
+
+  const hasCompactScrim =
+    mobileMenuOpen || mobileRegionsOpen || mobileSearchOpen || mobileToolsOpen;
+
   return (
     <div
-      className={`kora-studio ${loaderPhase === "spinning" || loaderPhase === "forming" ? "is-entering" : ""}`}
+      ref={studioRootRef}
+      style={
+        {
+          "--vv-top": `${vv.offsetTop}px`,
+          "--vv-h": `${vv.height}px`,
+        } as React.CSSProperties
+      }
+      className={`kora-studio ${loaderPhase === "spinning" || loaderPhase === "forming" ? "is-entering" : ""} ${
+        exitingHome ? "is-exiting" : ""
+      } ${hasCompactScrim ? "kora-mob-scrim-on" : ""} ${vv.keyboardOpen ? "kora-kbd-open" : ""} ${aiOpen ? "kora-ai-open" : ""}`}
       data-module={mod.slug}
     >
-      <div id="stage">
+      <div
+        id="stage"
+        onPointerDown={() => {
+          if (hasCompactScrim) closeCompactPopovers();
+        }}
+      >
         <canvas
           id="c"
           tabIndex={0}
@@ -250,9 +518,25 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
       <div className="callout" id="callout" hidden />
 
       <div className="ui">
-        {/* Top-Left Brand + Home Control */}
+        {/* Top-Left Brand + Home Control (Desktop) / Compact Google App Bar (Mobile & Tablet) */}
         <div className="brand">
           <div className="kora-top-nav-pills">
+            <button
+              type="button"
+              className="compact-only kora-mob-icon-btn"
+              aria-label="Open menu"
+              aria-expanded={mobileMenuOpen}
+              onClick={() => {
+                setMobileRegionsOpen(false);
+                setMobileSearchOpen(false);
+                setMobileToolsOpen(false);
+                if (document.body.classList.contains("sheet-open")) document.getElementById("closeSheet")?.click();
+                if (document.body.classList.contains("view-open")) document.getElementById("closeView")?.click();
+                setMobileMenuOpen((v) => !v);
+              }}
+            >
+              <Menu className="w-4 h-4" />
+            </button>
             <a
               id="homeLink"
               href="/"
@@ -264,22 +548,71 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
               <span className="w-6 h-6 rounded-lg bg-primary/10 text-primary flex items-center justify-center">
                 <Brain className="w-3.5 h-3.5" />
               </span>
-              <span>Home</span>
+              <span className="kora-home-label">Home</span>
             </a>
             <OnlineStatus compact showWhenOnline={false} />
           </div>
+
           <div className="kora-module-title">
             <div className="mark" id="toolName">
               {mod.title}
             </div>
-            <div className="sub" data-i18n="sub">
+            <div className="sub wide-only" data-i18n="sub">
               {mod.focus}
             </div>
+          </div>
+
+          <div className="compact-only kora-mob-actions">
+            <button
+              type="button"
+              className={`kora-mob-pill ${mobileRegionsOpen ? "is-active" : ""}`}
+              aria-expanded={mobileRegionsOpen}
+              onClick={() => {
+                setMobileMenuOpen(false);
+                setMobileSearchOpen(false);
+                setMobileToolsOpen(false);
+                if (document.body.classList.contains("sheet-open")) document.getElementById("closeSheet")?.click();
+                if (document.body.classList.contains("view-open")) document.getElementById("closeView")?.click();
+                setMobileRegionsOpen((v) => !v);
+              }}
+              title="Filter body region"
+            >
+              <Layers className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate max-w-[92px] sm:max-w-[140px]">{studioHud.regionLabel}</span>
+              <ChevronDown className={`w-3 h-3 shrink-0 transition-transform ${mobileRegionsOpen ? "rotate-180" : ""}`} />
+            </button>
+
+            <button
+              type="button"
+              className={`kora-mob-icon-btn ${mobileSearchOpen ? "is-active" : ""}`}
+              aria-label="Search structures"
+              aria-expanded={mobileSearchOpen}
+              onClick={() => {
+                const next = !mobileSearchOpen;
+                setMobileMenuOpen(false);
+                setMobileRegionsOpen(false);
+                setMobileToolsOpen(false);
+                if (document.body.classList.contains("sheet-open")) document.getElementById("closeSheet")?.click();
+                if (document.body.classList.contains("view-open")) document.getElementById("closeView")?.click();
+                setMobileSearchOpen(next);
+                if (next) {
+                  window.setTimeout(() => document.getElementById("search")?.focus(), 40);
+                }
+              }}
+            >
+              <SearchIcon className="w-4 h-4" />
+            </button>
           </div>
         </div>
 
         {/* Top-Center Google Material Prompt HUD with Inline Accuracy, Time & Flame Streak */}
-        <div className="prompt" id="prompt" aria-live="polite">
+        <div
+          className="prompt"
+          id="prompt"
+          aria-live="polite"
+          onTouchStart={promptSwipe.onTouchStart}
+          onTouchEnd={promptSwipe.onTouchEnd}
+        >
           <button className="flank prev" id="prevBtn" type="button" aria-label="Previous" data-i18n-aria="prev">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M15 18l-6-6 6-6" />
@@ -332,6 +665,12 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
                 autoCorrect="off"
                 spellCheck={false}
                 enterKeyHint="go"
+                onFocus={(e) => {
+                  const el = e.currentTarget;
+                  window.setTimeout(() => {
+                    el.closest("#prompt")?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+                  }, 150);
+                }}
               />
             </div>
             <div className="answer-gloss" id="answerGloss" hidden />
@@ -348,10 +687,6 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
             <div className="pmeta" id="pMeta">
               &nbsp;
             </div>
-            <button className="btn kora-ai-btn" id="aiBtn" type="button" hidden>
-              <Sparkles className="w-3 h-3" aria-hidden="true" />
-              <span>Ask Kora</span>
-            </button>
           </div>
 
           <span className="pill" id="rBest" data-i18n="result_best" hidden>
@@ -422,7 +757,7 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
 
         {/* Left Drawer: Persistent Google Search Bar + Regions / Camera Tabs */}
         <div className="leftcol">
-          <div className="kora-search-box wide-only" id="searchBox">
+          <div className={`kora-search-box ${mobileSearchOpen ? "is-mob-open" : ""}`} id="searchBox">
             <div className="kora-search-wrap">
               <SearchIcon className="kora-search-icon" aria-hidden="true" />
               <input
@@ -432,8 +767,24 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
                 data-i18n-ph="search_ph"
                 autoComplete="off"
               />
+              <button
+                type="button"
+                className="compact-only kora-search-close"
+                aria-label="Close search"
+                onClick={() => setMobileSearchOpen(false)}
+              >
+                <X className="w-4 h-4" />
+              </button>
             </div>
-            <ul className="results-list" id="searchList" />
+            <ul
+              className="results-list"
+              id="searchList"
+              onClick={(e) => {
+                if ((e.target as HTMLElement).closest("button")) {
+                  setMobileSearchOpen(false);
+                }
+              }}
+            />
           </div>
 
           <div className="sheet-tabs wide-only" role="tablist" aria-label="Left workspace views">
@@ -456,10 +807,18 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
           </div>
 
           <nav
-            className={`rail ${leftTab !== "regions" ? "kora-tab-hidden" : ""}`}
+            className={`rail ${leftTab !== "regions" ? "kora-tab-hidden" : ""} ${mobileRegionsOpen ? "is-mob-open" : ""}`}
             id="rail"
             aria-label="Body regions"
             data-i18n-aria="rail_aria"
+            onTouchStart={railSwipe.onTouchStart}
+            onTouchEnd={railSwipe.onTouchEnd}
+            onClick={(e) => {
+              const target = e.target as HTMLElement;
+              if (target.closest("button") && !target.closest(".rtog")) {
+                setMobileRegionsOpen(false);
+              }
+            }}
           />
 
           <section
@@ -467,7 +826,10 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
             id="viewCard"
             aria-label="View"
             data-i18n-aria="view"
+            onTouchStart={viewSheetSwipe.onTouchStart}
+            onTouchEnd={viewSheetSwipe.onTouchEnd}
           >
+            <div className="kora-sheet-handle compact-only" aria-hidden="true" />
             <div className="vc-head">
               <h3 data-i18n="view">Camera</h3>
               <button className="btn close-sheet" id="closeView" type="button" data-i18n="done">
@@ -549,12 +911,23 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
         </div>
 
         {/* Right Panel: Study Controls + Options Tabs + Always-Visible Display/Shortcuts Footer */}
-        <aside className="panel" id="panel" aria-label="Settings" data-i18n-aria="panel_aria">
-          <button className="btn close-sheet" id="closeSheet" type="button" data-i18n="done">
-            Done
-          </button>
+        <aside
+          className="panel"
+          id="panel"
+          aria-label="Settings"
+          data-i18n-aria="panel_aria"
+          onTouchStart={panelSheetSwipe.onTouchStart}
+          onTouchEnd={panelSheetSwipe.onTouchEnd}
+        >
+          <div className="kora-sheet-handle compact-only" aria-hidden="true" />
+          <div className="kora-sheet-head compact-only">
+            <span className="kora-sheet-title">{studioHud.modeLabel}</span>
+            <button className="btn close-sheet" id="closeSheet" type="button" data-i18n="done">
+              Done
+            </button>
+          </div>
 
-          <div className="sheet-tabs wide-only kora-tabs-3" role="tablist" aria-label="Study, results, and options">
+          <div className="sheet-tabs kora-tabs-3" role="tablist" aria-label="Study, results, and options">
             <button
               type="button"
               role="tab"
@@ -678,6 +1051,9 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
             <TestResultsPanel
               moduleId={mod.id}
               onFocusStructure={(targetSlug, targetKey) => {
+                if (window.innerWidth <= 1080) {
+                  document.getElementById("closeSheet")?.click();
+                }
                 if (targetSlug === mod.slug) {
                   instanceRef.current?.focusStructure?.(targetKey);
                 } else {
@@ -685,6 +1061,9 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
                 }
               }}
               onAskKoraReview={(test: TestResultRecord) => {
+                if (window.innerWidth <= 1080) {
+                  document.getElementById("closeSheet")?.click();
+                }
                 const missed = test.details
                   .filter((d) => d.status === "incorrect" || d.status === "partial")
                   .slice(0, 6)
@@ -751,23 +1130,58 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
             <button className="btn dock-accent" id="skipBtn" type="button">
               Show me
             </button>
-            <span className="dock-sep" aria-hidden="true" />
-            <button className="btn" id="xrayBtn" type="button" aria-pressed="false" data-i18n="xray" data-i18n-title="xray_title">
-              X-ray
-            </button>
-            <button className="btn" id="peelBtn" type="button" aria-pressed="false" data-i18n="peel" data-i18n-title="peel_title">
-              Peel
-            </button>
-            {mod.hasBonesToggle && (
-              <button className="btn" id="bonesBtn" type="button" aria-pressed="true" data-i18n="bones_btn" data-i18n-title="bones_title">
-                {mod.bonesDefaultLabel || "Bones"}
+            {studioHud.sessionActive && (
+              <button
+                type="button"
+                className="compact-only btn danger kora-mob-end-btn"
+                onClick={() => document.getElementById("endPanelBtn")?.click()}
+                title="End test & view report"
+              >
+                <Flag className="w-3 h-3" aria-hidden="true" />
+                <span>End</span>
               </button>
             )}
-            <button className="btn" id="resetBtn" type="button" data-i18n="reset" data-i18n-title="reset_title">
-              Reset
-            </button>
-            <button className="btn" id="unhideBtn" type="button" hidden>
-              Show hidden
+            <span className="dock-sep" aria-hidden="true" />
+            <div
+              className={`kora-dock-tools ${mobileToolsOpen ? "is-open" : ""}`}
+              onClick={(e) => {
+                if ((e.target as HTMLElement).closest("#cleanBtn, #resetBtn")) {
+                  setMobileToolsOpen(false);
+                }
+              }}
+            >
+              <button className="btn" id="xrayBtn" type="button" aria-pressed="false" data-i18n="xray" data-i18n-title="xray_title">
+                X-ray
+              </button>
+              <button className="btn" id="peelBtn" type="button" aria-pressed="false" data-i18n="peel" data-i18n-title="peel_title">
+                Peel
+              </button>
+              {mod.hasBonesToggle && (
+                <button className="btn" id="bonesBtn" type="button" aria-pressed="true" data-i18n="bones_btn" data-i18n-title="bones_title">
+                  {mod.bonesDefaultLabel || "Bones"}
+                </button>
+              )}
+              <button className="btn" id="resetBtn" type="button" data-i18n="reset" data-i18n-title="reset_title">
+                Reset
+              </button>
+              <button className="btn" id="unhideBtn" type="button" hidden>
+                Show hidden
+              </button>
+              <button className="btn" id="cleanBtn" type="button" data-i18n="clean">
+                Clean view
+              </button>
+            </div>
+            <button
+              type="button"
+              className={`kora-tools-toggle btn ${mobileToolsOpen || studioHud.toolsActiveCount > 0 ? "is-lit" : ""}`}
+              aria-expanded={mobileToolsOpen}
+              onClick={() => setMobileToolsOpen((v) => !v)}
+            >
+              <Wrench className="w-3.5 h-3.5" aria-hidden="true" />
+              <span>Tools</span>
+              {studioHud.toolsActiveCount > 0 && (
+                <em className="kora-tools-badge">{studioHud.toolsActiveCount}</em>
+              )}
             </button>
             <button
               className="voice-btn"
@@ -780,20 +1194,180 @@ function StudyViewport({ mod }: { mod: AnatomyModuleMeta }) {
               <i />
               <span data-i18n="voice">Voice</span>
             </button>
-            <button className="btn wide-only" id="cleanBtn" type="button" data-i18n="clean">
-              Clean view
-            </button>
             <button className="btn" id="viewBtn" type="button" aria-controls="viewCard" data-i18n="view">
               View
             </button>
-            <button className="btn" id="settingsBtn" type="button" aria-controls="panel" data-i18n="settings">
-              Settings
+            <button className="btn" id="settingsBtn" type="button" aria-controls="panel">
+              <SlidersHorizontal className="w-3.5 h-3.5 compact-only" aria-hidden="true" />
+              <span data-i18n="settings">Study</span>
             </button>
             <button className="btn" id="cleanExit" type="button" data-i18n="exit_clean">
               Exit clean view
             </button>
           </div>
         </div>
+
+        {/* Floating Bottom-Right KORA AI Button inside 3D Viewer */}
+        <button
+          className={`kora-floating-ai ${!aiFabExpanded ? "is-compact" : ""} ${
+            studioRevealed && aiFabExpanded ? "is-intro-lap" : ""
+          }`}
+          id="aiBtn"
+          type="button"
+          hidden
+          title="Ask Kora"
+          aria-label="Ask Kora"
+        >
+          <Sparkles className="w-4 h-4 shrink-0 relative z-[1]" aria-hidden="true" />
+          <span className="kora-floating-ai-label relative z-[1]">Ask Kora</span>
+        </button>
+
+        {/* Scrim for Mobile & Tablet Bottom Sheets / Dropdowns */}
+        <div
+          className="kora-sheet-scrim"
+          aria-hidden="true"
+          onClick={() => {
+            closeCompactPopovers();
+            if (document.body.classList.contains("sheet-open")) document.getElementById("closeSheet")?.click();
+            if (document.body.classList.contains("view-open")) document.getElementById("closeView")?.click();
+          }}
+        />
+
+        {/* Slide-over Google Navigation Drawer (Mobile & Tablet Hamburger Menu) */}
+        {mobileMenuOpen && (
+          <aside
+            className="kora-mob-drawer compact-only"
+            aria-label="Navigation menu"
+            onTouchStart={drawerSwipe.onTouchStart}
+            onTouchEnd={drawerSwipe.onTouchEnd}
+          >
+            <div className="kora-mob-drawer-head">
+              <div className="flex items-center gap-2.5 min-w-0">
+                <span className="w-7 h-7 rounded-lg bg-primary/10 text-primary flex items-center justify-center shrink-0">
+                  <Brain className="w-4 h-4" />
+                </span>
+                <div className="min-w-0">
+                  <div className="text-sm font-bold tracking-tight text-foreground leading-none">KORA</div>
+                  <div className="text-[11px] text-muted-foreground truncate mt-0.5">{mod.title}</div>
+                </div>
+              </div>
+              <button
+                type="button"
+                className="kora-mob-icon-btn"
+                aria-label="Close menu"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+
+            <div className="kora-mob-drawer-body">
+              <div className="kora-drawer-section">
+                <span className="kora-drawer-label">Study Mode</span>
+                <div className="kora-drawer-mode-pills">
+                  {(
+                    [
+                      { v: "study", label: "Explore" },
+                      { v: "practice", label: "Learn" },
+                      { v: "test", label: "Test" },
+                    ] as const
+                  ).map((item) => (
+                    <button
+                      key={item.v}
+                      type="button"
+                      className={`kora-drawer-mode-btn ${studioHud.mode === item.v ? "is-active" : ""}`}
+                      onClick={() => {
+                        setMobileMenuOpen(false);
+                        document.querySelector<HTMLButtonElement>(`#modeSeg button[data-v="${item.v}"]`)?.click();
+                      }}
+                    >
+                      {item.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+
+              <div className="kora-drawer-section">
+                <span className="kora-drawer-label">Workspace</span>
+                <button
+                  type="button"
+                  className="kora-drawer-item"
+                  onClick={() => {
+                    closeCompactPopovers();
+                    document.getElementById("homeLink")?.click();
+                  }}
+                >
+                  <ArrowLeft className="w-4 h-4 text-muted-foreground" />
+                  <span>All Anatomy Systems (Home)</span>
+                </button>
+                <button
+                  type="button"
+                  className="kora-drawer-item"
+                  onClick={() => openPanelTabOnCompact("results")}
+                >
+                  <Trophy className="w-4 h-4 text-muted-foreground" />
+                  <span>Test & Quiz Results</span>
+                </button>
+                <button
+                  type="button"
+                  className="kora-drawer-item"
+                  onClick={() => openPanelTabOnCompact("options")}
+                >
+                  <Layers className="w-4 h-4 text-muted-foreground" />
+                  <span>Language & Credits</span>
+                </button>
+                <button
+                  type="button"
+                  className="kora-drawer-item"
+                  onClick={() => {
+                    closeCompactPopovers();
+                    document.getElementById("prefsBtn")?.click();
+                  }}
+                >
+                  <SlidersHorizontal className="w-4 h-4 text-muted-foreground" />
+                  <span>Display & Sound Preferences</span>
+                </button>
+                <button
+                  type="button"
+                  className="kora-drawer-item"
+                  onClick={() => {
+                    closeCompactPopovers();
+                    document.getElementById("cleanBtn")?.click();
+                  }}
+                >
+                  <Compass className="w-4 h-4 text-muted-foreground" />
+                  <span>Clean Focus View</span>
+                </button>
+              </div>
+
+              <div className="kora-drawer-section">
+                <span className="kora-drawer-label">Switch System</span>
+                <div className="kora-drawer-systems">
+                  {ANATOMY_MODULES.map((m) => (
+                    <button
+                      key={m.id}
+                      type="button"
+                      className={`kora-drawer-sys ${m.id === mod.id ? "is-current" : ""}`}
+                      onClick={() => {
+                        closeCompactPopovers();
+                        if (m.id === mod.id) return;
+                        void Promise.all([
+                          storesRef.current.modStore?.flush(),
+                          storesRef.current.sharedStore?.flush(),
+                        ]).finally(() => setLocation(`/study/${m.slug}`));
+                      }}
+                    >
+                      <span className="truncate">{m.title}</span>
+                      <span className="text-[11px] font-mono text-muted-foreground shrink-0">
+                        {m.totalStructures}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            </div>
+          </aside>
+        )}
       </div>
 
       <div className="toast" id="toast" role="status" />

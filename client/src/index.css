@@ -1208,3 +1208,25 @@
 .kora-msg-enter {
   animation: kora-msg-fade 0.22s ease-out both;
 }
+
+.katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-block: 4px;
+}
+
+@keyframes kora-home-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.kora-home-enter {
+  animation: kora-home-in 0.28s cubic-bezier(0.22, 1, 0.36, 1) both;
+}

@@ -37,9 +37,10 @@ export function koraSessionMiddleware(req: Request, res: Response, next: NextFun
   if (!uid || !UID_RE.test(uid)) {
     const headerUid = req.get('x-kora-user');
     uid = headerUid && UID_RE.test(headerUid) ? headerUid : randomUUID();
+    const isHttps = req.secure || req.get('x-forwarded-proto') === 'https';
     res.setHeader(
       'Set-Cookie',
-      `${COOKIE_NAME}=${encodeURIComponent(uid)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=31536000`
+      `${COOKIE_NAME}=${encodeURIComponent(uid)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=31536000${isHttps ? '; Secure' : ''}`
     );
   }
 

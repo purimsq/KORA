@@ -1,0 +1,16 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npx vite build",
+  "outputDirectory": "dist/public",
+  "functions": {
+    "api/[...route].ts": {
+      "includeFiles": "client/public/anatomy/modules/*/data.js"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/((?!api/|assets/|anatomy/|favicon\\.svg).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

@@ -52,6 +52,7 @@ let cachedCatalog: {
 function resolveModulesDir(): string {
   const candidates = [
     path.join(__dirname, '..', 'client', 'public', 'anatomy', 'modules'),
+    path.join(__dirname, '..', '..', 'client', 'public', 'anatomy', 'modules'),
     path.join(__dirname, 'public', 'anatomy', 'modules'),
     path.join(process.cwd(), 'client', 'public', 'anatomy', 'modules'),
     path.join(process.cwd(), 'dist', 'public', 'anatomy', 'modules'),

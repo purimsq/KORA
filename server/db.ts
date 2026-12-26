@@ -1,13 +1,17 @@
 import Database from 'better-sqlite3';
 import { fileURLToPath } from 'url';
 import { dirname, join } from 'path';
+import os from 'os';
 import fs from 'fs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 
-// Use KORA_DB_PATH when running in packaged Electron, else project root kora.db
-const dbPath = process.env.KORA_DB_PATH || join(__dirname, '..', 'kora.db');
+// Use KORA_DB_PATH (Electron), /tmp/kora.db on read-only Vercel serverless, else project root kora.db
+const isVercel = Boolean(process.env.VERCEL || process.env.VERCEL_ENV);
+const dbPath =
+  process.env.KORA_DB_PATH ||
+  (isVercel ? join(os.tmpdir(), 'kora.db') : join(__dirname, '..', 'kora.db'));
 const dbDir = dirname(dbPath);
 if (!fs.existsSync(dbDir)) {
   fs.mkdirSync(dbDir, { recursive: true });
@@ -15,7 +19,11 @@ if (!fs.existsSync(dbDir)) {
 
 export const db = new Database(dbPath);
 
-db.pragma('journal_mode = WAL');
+try {
+  db.pragma('journal_mode = WAL');
+} catch {
+  // Serverless / tmpfs filesystems may disallow WAL; default rollback journal works fine
+}
 db.pragma('foreign_keys = ON');
 
 function hasColumn(table: string, column: string): boolean {

@@ -63,18 +63,44 @@ function readDotEnv(): Record<string, string> {
   return merged;
 }
 
+function readProcessApiKey(): string {
+  return (
+    process.env.GEMINI_API_KEY ||
+    process.env.GOOGLE_GENERATIVE_AI_API_KEY ||
+    process.env.GOOGLE_API_KEY ||
+    ''
+  ).trim();
+}
+
 export function getGeminiStatus(): {
   configured: boolean;
   model: string;
   source: 'env' | 'dotenv' | 'missing';
 } {
-  const fileEnv = readDotEnv();
-  const envKey = (process.env.GEMINI_API_KEY || '').trim();
-  const fileKey = (fileEnv.GEMINI_API_KEY || '').trim();
-  // Prefer .env file on disk so edits to .env apply live without restarting the server
-  const apiKey = fileKey || envKey;
-  const model = (fileEnv.GEMINI_MODEL || process.env.GEMINI_MODEL || DEFAULT_MODEL).trim() || DEFAULT_MODEL;
-  const source = fileKey ? 'dotenv' : envKey ? 'env' : 'missing';
+  const isHostedEnv = Boolean(process.env.VERCEL || process.env.VERCEL_ENV);
+  const fileEnv = isHostedEnv ? {} : readDotEnv();
+  const envKey = readProcessApiKey();
+  const fileKey = (
+    fileEnv.GEMINI_API_KEY ||
+    fileEnv.GOOGLE_GENERATIVE_AI_API_KEY ||
+    fileEnv.GOOGLE_API_KEY ||
+    ''
+  ).trim();
+  // In hosted Vercel deployments, always use Vercel Environment Variables; locally allow hot-reloading .env edits
+  const apiKey = isHostedEnv ? (envKey || fileKey) : (fileKey || envKey);
+  const model = (
+    (isHostedEnv ? process.env.GEMINI_MODEL || fileEnv.GEMINI_MODEL : fileEnv.GEMINI_MODEL || process.env.GEMINI_MODEL) ||
+    DEFAULT_MODEL
+  ).trim() || DEFAULT_MODEL;
+  const source = isHostedEnv
+    ? envKey
+      ? 'env'
+      : 'missing'
+    : fileKey
+      ? 'dotenv'
+      : envKey
+        ? 'env'
+        : 'missing';
 
   return {
     configured: apiKey.length > 10,
@@ -84,8 +110,17 @@ export function getGeminiStatus(): {
 }
 
 function getApiKey(): string {
+  const isHostedEnv = Boolean(process.env.VERCEL || process.env.VERCEL_ENV);
+  const envKey = readProcessApiKey();
+  if (isHostedEnv) return envKey;
   const fileEnv = readDotEnv();
-  return (fileEnv.GEMINI_API_KEY || process.env.GEMINI_API_KEY || '').trim();
+  const fileKey = (
+    fileEnv.GEMINI_API_KEY ||
+    fileEnv.GOOGLE_GENERATIVE_AI_API_KEY ||
+    fileEnv.GOOGLE_API_KEY ||
+    ''
+  ).trim();
+  return fileKey || envKey;
 }
 
 const TOOL_DECLARATIONS: FunctionDeclaration[] = [

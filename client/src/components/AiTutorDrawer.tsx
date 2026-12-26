@@ -31,6 +31,11 @@ import {
   XCircle,
 } from "lucide-react";
 import { markOfflineInClient, useConnectivity } from "@/hooks/useConnectivity";
+import {
+  useBackCloseLayer,
+  useSwipeGesture,
+  useVisualViewportMetrics,
+} from "@/hooks/useMobileViewport";
 import { AiSportsBoard } from "@/components/AiSportsBoard";
 import { TestResultsPanel } from "@/components/TestResultsPanel";
 import { queryClient } from "@/lib/queryClient";
@@ -762,7 +767,7 @@ function AiQuizCard({
 
               {/* Interactive Input State (MCQ or Typed) */}
               {!isGraded && q.type === "mcq" && q.options && (
-                <div className="space-y-1.5 pl-7">
+                <div className="space-y-1.5 pl-4 sm:pl-7">
                   {q.options.map((opt, optIdx) => {
                     const selected = currentAns.selectedIndex === optIdx;
                     const letter = String.fromCharCode(65 + optIdx);
@@ -799,10 +804,16 @@ function AiQuizCard({
               )}
 
               {!isGraded && q.type === "text" && (
-                <div className="pl-7">
+                <div className="pl-4 sm:pl-7">
                   <textarea
                     rows={2}
                     value={currentAns.text || ""}
+                    onFocus={(e) => {
+                      const el = e.currentTarget;
+                      window.setTimeout(() => {
+                        el.scrollIntoView({ block: "center", behavior: "smooth" });
+                      }, 180);
+                    }}
                     onChange={(e) =>
                       setAnswers((prev) => ({
                         ...prev,
@@ -810,14 +821,14 @@ function AiQuizCard({
                       }))
                     }
                     placeholder={q.placeholder || "Type your answer for Kora to mark…"}
-                    className="w-full rounded-xl border border-border bg-muted/40 focus:bg-background focus:border-primary focus:outline-none px-3 py-2 text-[12.5px] resize-y min-h-[54px] transition-colors"
+                    className="w-full rounded-xl border border-border bg-muted/40 focus:bg-background focus:border-primary focus:outline-none px-3 py-2 text-[16px] sm:text-[12.5px] resize-y min-h-[54px] transition-colors"
                   />
                 </div>
               )}
 
               {/* Graded Result Feedback & Explanation */}
               {isGraded && res && (
-                <div className="pl-7 space-y-2">
+                <div className="pl-4 sm:pl-7 space-y-2">
                   <div className="rounded-xl bg-muted/45 border border-border/70 px-3 py-2 text-[12px] space-y-1">
                     <div className="flex flex-wrap gap-x-4 gap-y-0.5">
                       <span>
@@ -997,6 +1008,15 @@ export function AiTutorDrawer({
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [speakingId, setSpeakingId] = useState<string | null>(null);
   const [ctxSnapshot, setCtxSnapshot] = useState<StudioAiContext>(() => getContext());
+  const vv = useVisualViewportMetrics(open);
+  useBackCloseLayer(open, onClose, "kora-ai-drawer");
+  const drawerSwipe = useSwipeGesture({
+    direction: "right",
+    threshold: 72,
+    onDismiss: () => {
+      if (window.innerWidth <= 1080) onClose();
+    },
+  });
   const scrollEndRef = useRef<HTMLDivElement>(null);
   const textareaRef = useRef<HTMLTextAreaElement>(null);
   const streamTargetRef = useRef("");
@@ -1088,6 +1108,21 @@ export function AiTutorDrawer({
       scrollEndRef.current?.scrollIntoView({ behavior: "smooth" });
     }
   }, [messages, open, streamingText, liveStatus, failedTurn]);
+
+  useEffect(() => {
+    if (!open || !vv.keyboardOpen) return;
+    const active = document.activeElement;
+    if (active instanceof HTMLTextAreaElement && active !== textareaRef.current) {
+      const t = window.setTimeout(() => {
+        active.scrollIntoView({ block: "center", behavior: "smooth" });
+      }, 140);
+      return () => window.clearTimeout(t);
+    }
+    const t = window.setTimeout(() => {
+      scrollEndRef.current?.scrollIntoView({ block: "end", behavior: "smooth" });
+    }, 110);
+    return () => window.clearTimeout(t);
+  }, [open, vv.keyboardOpen, vv.height]);
 
   useEffect(() => {
     if (!open) return;
@@ -1463,14 +1498,20 @@ export function AiTutorDrawer({
 
   return (
     <aside
-      style={{ isolation: "isolate" }}
-      className={`fixed top-0 bottom-0 right-0 z-[60] bg-card/90 backdrop-blur-2xl border-l border-border/80 shadow-2xl flex flex-col text-foreground transition-[width] duration-200 ${
-        expanded ? "w-[min(740px,96vw)]" : "w-[min(450px,100vw)]"
+      style={{
+        isolation: "isolate",
+        top: `${vv.offsetTop}px`,
+        height: `${vv.height}px`,
+      }}
+      onTouchStart={drawerSwipe.onTouchStart}
+      onTouchEnd={drawerSwipe.onTouchEnd}
+      className={`fixed right-0 z-[60] bg-card/95 sm:bg-card/90 backdrop-blur-2xl sm:border-l border-border/80 sm:rounded-l-2xl shadow-2xl flex flex-col text-foreground transition-[width] duration-200 ${
+        expanded ? "w-full sm:w-[min(740px,96vw)]" : "w-full sm:w-[min(460px,92vw)]"
       }`}
       aria-label="KORA"
     >
       {/* Header */}
-      <div className="px-4 py-3.5 border-b border-border/70 bg-card/75 backdrop-blur-md flex items-center justify-between gap-2 shrink-0">
+      <div className="px-3.5 sm:px-4 pt-[calc(env(safe-area-inset-top,0px)+12px)] pb-3 border-b border-border/70 bg-card/75 backdrop-blur-md flex items-center justify-between gap-2 shrink-0">
         <div className="min-w-0">
           <h2 className="text-sm font-bold tracking-tight leading-tight">KORA</h2>
           <p className="text-[11.5px] text-muted-foreground truncate">
@@ -2050,7 +2091,7 @@ export function AiTutorDrawer({
           e.preventDefault();
           void handleSend();
         }}
-        className="p-3 border-t border-border/70 bg-card/75 backdrop-blur-md shrink-0 space-y-2"
+        className="px-3 pt-2.5 pb-[calc(env(safe-area-inset-bottom,0px)+10px)] border-t border-border/70 bg-card/75 backdrop-blur-md shrink-0 space-y-2"
       >
         <div className="flex items-end gap-2">
           <textarea
@@ -2071,7 +2112,7 @@ export function AiTutorDrawer({
                 ? `Ask about ${liveCtx.selectedName}, paste a link, or check scores…`
                 : "Ask anything — paste a link, check sports, tables, equations, or quizzes…"
             }
-            className="no-scrollbar flex-1 min-w-0 max-h-[130px] py-2.5 px-4 rounded-2xl bg-muted/60 border border-border text-sm focus:outline-none focus:border-primary focus:bg-background transition-colors resize-none leading-relaxed"
+            className="no-scrollbar flex-1 min-w-0 max-h-[130px] py-2.5 px-4 rounded-2xl bg-muted/60 border border-border text-[16px] sm:text-sm focus:outline-none focus:border-primary focus:bg-background transition-colors resize-none leading-relaxed"
           />
           {sending ? (
             <button
@@ -2096,10 +2137,12 @@ export function AiTutorDrawer({
           )}
         </div>
 
-        <div className="flex items-center justify-between px-1">
-          <span className="text-[10.5px] text-muted-foreground">Enter to send · Shift+Enter newline</span>
-          <span className="text-[10.5px] text-muted-foreground">Esc to close</span>
-        </div>
+        {!vv.keyboardOpen && (
+          <div className="hidden sm:flex items-center justify-between px-1">
+            <span className="text-[10.5px] text-muted-foreground">Enter to send · Shift+Enter newline</span>
+            <span className="text-[10.5px] text-muted-foreground">Esc to close</span>
+          </div>
+        )}
       </form>
     </aside>
   );

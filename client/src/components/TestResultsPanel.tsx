@@ -15,6 +15,7 @@ import {
   XCircle,
 } from "lucide-react";
 import { queryClient } from "@/lib/queryClient";
+import { useBackCloseLayer } from "@/hooks/useMobileViewport";
 import type { TestResultDetailItem, TestResultRecord } from "@shared/schema";
 
 interface TestResultsPanelProps {
@@ -115,6 +116,8 @@ export function TestResultsPanel({
     () => (selectedId ? allResults.find((r) => r.id === selectedId) ?? null : null),
     [allResults, selectedId]
   );
+
+  useBackCloseLayer(Boolean(selected), () => setSelectedId(null), "kora-test-results-modal");
 
   // Reset modal transient controls when switching/closing records
   useEffect(() => {
@@ -227,8 +230,10 @@ export function TestResultsPanel({
         </div>
       ) : (
         <div
-          className={`space-y-2 overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${
-            compact ? "max-h-[42vh]" : "max-h-[calc(100vh-200px)]"
+          className={`space-y-2 ${
+            compact
+              ? "max-h-[38vh] sm:max-h-[42vh] overflow-y-auto overscroll-contain touch-pan-y [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+              : "lg:max-h-[calc(100vh-210px)] lg:overflow-y-auto lg:[scrollbar-width:none] lg:[&::-webkit-scrollbar]:hidden"
           }`}
         >
           {results.map((r) => {
@@ -250,17 +255,17 @@ export function TestResultsPanel({
                 key={r.id}
                 type="button"
                 onClick={() => setSelectedId(r.id)}
-                className="group w-full text-left rounded-2xl border border-border/70 bg-background/90 hover:bg-muted/35 hover:border-border transition-all px-3.5 py-3 space-y-2"
+                className="group w-full text-left rounded-xl sm:rounded-2xl border border-border/70 bg-background/90 hover:bg-muted/35 hover:border-border transition-all px-3 py-2.5 sm:px-3.5 sm:py-3 space-y-1.5 sm:space-y-2"
               >
-                <div className="flex items-baseline justify-between gap-3">
-                  <span className="text-[13px] font-medium text-foreground truncate leading-snug">
+                <div className="flex items-baseline justify-between gap-2.5 sm:gap-3">
+                  <span className="text-[12.5px] sm:text-[13px] font-medium text-foreground truncate leading-snug">
                     {r.title}
                   </span>
-                  <div className="flex items-baseline gap-1.5 shrink-0 tabular-nums">
-                    <span className={`text-[13px] font-semibold ${tone.text}`}>
+                  <div className="flex items-baseline gap-1 sm:gap-1.5 shrink-0 tabular-nums">
+                    <span className={`text-[12.5px] sm:text-[13px] font-semibold ${tone.text}`}>
                       {r.percentage}%
                     </span>
-                    <span className="text-[11px] text-muted-foreground">
+                    <span className="text-[10.5px] sm:text-[11px] text-muted-foreground">
                       {r.score}/{r.total}
                     </span>
                   </div>
@@ -273,7 +278,7 @@ export function TestResultsPanel({
                   />
                 </div>
 
-                <div className="flex items-center justify-between gap-2 text-[11px] text-muted-foreground">
+                <div className="flex items-center justify-between gap-2 text-[10.5px] sm:text-[11px] text-muted-foreground">
                   <span className="truncate">
                     {metaParts.join(" · ")}
                     {r.attempts > 1 ? ` · Try ${r.attempts}` : ""}
@@ -290,7 +295,7 @@ export function TestResultsPanel({
         typeof document !== "undefined" &&
         createPortal(
           <div
-            className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/35 backdrop-blur-[2px] p-4 sm:p-6 animate-in fade-in duration-150"
+            className="fixed inset-0 z-[90] flex items-center justify-center bg-slate-950/35 backdrop-blur-[2px] p-2.5 sm:p-6 animate-in fade-in duration-150"
             onMouseDown={(e) => {
               if (e.target === e.currentTarget) setSelectedId(null);
             }}
@@ -298,25 +303,25 @@ export function TestResultsPanel({
             aria-modal="true"
             aria-label={`${selected.title} results`}
           >
-            <div className="w-full max-w-2xl max-h-[86vh] flex flex-col rounded-3xl bg-white dark:bg-card border border-slate-200/90 dark:border-border shadow-2xl overflow-hidden">
+            <div className="w-full max-w-2xl max-h-[90dvh] sm:max-h-[86vh] flex flex-col rounded-2xl sm:rounded-3xl bg-white dark:bg-card border border-slate-200/90 dark:border-border shadow-2xl overflow-hidden">
               {/* Modal Header */}
-              <div className="px-6 pt-5 pb-4 border-b border-border/60 space-y-3 shrink-0">
-                <div className="flex items-start justify-between gap-4">
-                  <div className="min-w-0 space-y-1">
-                    <p className="text-[11.5px] font-medium text-muted-foreground">
+              <div className="px-4 pt-3.5 pb-3 sm:px-6 sm:pt-5 sm:pb-4 border-b border-border/60 space-y-2 sm:space-y-3 shrink-0">
+                <div className="flex items-start justify-between gap-3 sm:gap-4">
+                  <div className="min-w-0 space-y-0.5 sm:space-y-1">
+                    <p className="text-[10.5px] sm:text-[11.5px] font-medium text-muted-foreground truncate">
                       {selected.source === "3d_test" ? "3D Test" : "AI Quiz"}
                       {selected.mode ? ` · ${selected.mode}` : ""}
-                      {selected.attempts > 1 ? ` · Attempt ${selected.attempts}` : ""}
+                      {selected.attempts > 1 ? ` · Try ${selected.attempts}` : ""}
                       {formatWhen(selected.updatedAt) ? ` · ${formatWhen(selected.updatedAt)}` : ""}
                     </p>
-                    <h2 className="text-[18px] font-semibold text-foreground tracking-tight leading-snug">
+                    <h2 className="text-[15px] sm:text-[18px] font-semibold text-foreground tracking-tight leading-snug line-clamp-2">
                       {selected.title}
                     </h2>
                   </div>
                   <button
                     type="button"
                     onClick={() => setSelectedId(null)}
-                    className="w-8 h-8 rounded-full inline-flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-muted/70 transition-colors shrink-0"
+                    className="w-7 h-7 sm:w-8 sm:h-8 rounded-full inline-flex items-center justify-center text-muted-foreground hover:text-foreground hover:bg-muted/70 transition-colors shrink-0"
                     aria-label="Close results"
                   >
                     <X className="w-4 h-4" />
@@ -324,33 +329,33 @@ export function TestResultsPanel({
                 </div>
 
                 {/* Clean Google-style Score Overview */}
-                <div className="flex flex-wrap items-center justify-between gap-4 pt-1">
-                  <div className="flex items-baseline gap-2.5 tabular-nums">
-                    <span className={`text-2xl font-semibold ${scoreTone(selected.percentage).text}`}>
+                <div className="flex flex-wrap items-center justify-between gap-2 sm:gap-4 pt-0.5">
+                  <div className="flex items-baseline gap-2 tabular-nums">
+                    <span className={`text-xl sm:text-2xl font-semibold ${scoreTone(selected.percentage).text}`}>
                       {selected.percentage}%
                     </span>
-                    <span className="text-sm text-muted-foreground font-medium">
+                    <span className="text-xs sm:text-sm text-muted-foreground font-medium">
                       {selected.score} of {selected.total} correct
                     </span>
                   </div>
 
-                  <div className="flex flex-wrap items-center gap-4 text-xs text-muted-foreground tabular-nums">
+                  <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-[11px] sm:text-xs text-muted-foreground tabular-nums">
                     {formatDuration(selected.durationMs) && (
-                      <span className="inline-flex items-center gap-1.5">
-                        <Clock className="w-3.5 h-3.5" />
+                      <span className="inline-flex items-center gap-1">
+                        <Clock className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
                         {formatDuration(selected.durationMs)}
                       </span>
                     )}
                     {selected.bestStreak > 0 && (
                       <span className="inline-flex items-center gap-1">
-                        <Flame className="w-3.5 h-3.5 text-amber-500" />
+                        <Flame className="w-3 h-3 sm:w-3.5 sm:h-3.5 text-amber-500" />
                         {selected.bestStreak} streak
                       </span>
                     )}
                   </div>
                 </div>
 
-                <div className="h-1.5 w-full rounded-full bg-muted overflow-hidden">
+                <div className="h-1 sm:h-1.5 w-full rounded-full bg-muted overflow-hidden">
                   <div
                     className={`h-full rounded-full ${scoreTone(selected.percentage).bar}`}
                     style={{ width: `${Math.max(3, Math.min(100, selected.percentage))}%` }}
@@ -360,8 +365,8 @@ export function TestResultsPanel({
 
               {/* Filter Tabs + Search */}
               {modalCounts && modalCounts.all > 0 && (
-                <div className="px-6 py-2.5 border-b border-border/50 bg-slate-50/75 dark:bg-muted/20 flex flex-wrap items-center justify-between gap-2.5 shrink-0">
-                  <div className="flex items-center gap-1">
+                <div className="px-4 py-2 sm:px-6 sm:py-2.5 border-b border-border/50 bg-slate-50/75 dark:bg-muted/20 flex flex-col sm:flex-row sm:items-center justify-between gap-2 shrink-0">
+                  <div className="flex items-center gap-1 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
                     {(
                       [
                         { id: "all", label: `All (${modalCounts.all})`, show: true },
@@ -376,7 +381,7 @@ export function TestResultsPanel({
                           key={tab.id}
                           type="button"
                           onClick={() => setAnswerFilter(tab.id)}
-                          className={`px-3 py-1 rounded-full text-xs font-medium transition-colors ${
+                          className={`whitespace-nowrap px-2.5 py-1 sm:px-3 rounded-full text-[11px] sm:text-xs font-medium transition-colors shrink-0 ${
                             answerFilter === tab.id
                               ? "bg-foreground text-background"
                               : "text-muted-foreground hover:text-foreground hover:bg-muted/70"
@@ -388,28 +393,28 @@ export function TestResultsPanel({
                   </div>
 
                   {selected.details.length > 6 && (
-                    <div className="relative flex-1 min-w-[170px] max-w-[230px]">
+                    <div className="relative w-full sm:flex-1 sm:min-w-[170px] sm:max-w-[230px]">
                       <Search className="w-3.5 h-3.5 text-muted-foreground absolute left-2.5 top-1/2 -translate-y-1/2 pointer-events-none" />
                       <input
                         type="text"
                         value={searchQuery}
                         onChange={(e) => setSearchQuery(e.target.value)}
                         placeholder="Filter answers…"
-                        className="w-full h-8 pl-8 pr-3 rounded-full border border-border/70 bg-background text-xs text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/20"
+                        className="w-full h-8 pl-8 pr-3 rounded-full border border-border/70 bg-background text-[16px] sm:text-xs text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary/20"
                       />
                     </div>
                   )}
                 </div>
               )}
 
-              {/* Spacious Answer List */}
-              <div className="flex-1 overflow-y-auto px-6 py-4 space-y-3 [scrollbar-width:thin]">
+              {/* Spacious Scrollable Answer List */}
+              <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain touch-pan-y px-3.5 py-3 sm:px-6 sm:py-4 space-y-2 sm:space-y-3 [scrollbar-width:thin]">
                 {selected.details.length === 0 ? (
-                  <p className="py-10 text-center text-sm text-muted-foreground">
+                  <p className="py-8 text-center text-xs sm:text-sm text-muted-foreground">
                     No individual answers were saved for this session.
                   </p>
                 ) : filteredDetails.length === 0 ? (
-                  <p className="py-10 text-center text-sm text-muted-foreground">
+                  <p className="py-8 text-center text-xs sm:text-sm text-muted-foreground">
                     No answers match that filter.
                   </p>
                 ) : (
@@ -421,16 +426,16 @@ export function TestResultsPanel({
                     return (
                       <div
                         key={`${d.id}-${idx}`}
-                        className="rounded-2xl border border-border/65 bg-background p-4 space-y-2.5"
+                        className="rounded-xl sm:rounded-2xl border border-border/65 bg-background p-3 sm:p-4 space-y-1.5 sm:space-y-2.5"
                       >
-                        <div className="flex items-start justify-between gap-3">
-                          <div className="flex items-start gap-2.5 min-w-0">
-                            <StatusIcon className={`w-4 h-4 shrink-0 mt-0.5 ${meta.textCls}`} />
+                        <div className="flex items-start justify-between gap-2 sm:gap-3">
+                          <div className="flex items-start gap-2 sm:gap-2.5 min-w-0">
+                            <StatusIcon className={`w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 mt-0.5 ${meta.textCls}`} />
                             <div className="min-w-0 space-y-0.5">
-                              <span className="text-[11px] font-medium text-muted-foreground tabular-nums">
-                                Question {originalNumber > 0 ? originalNumber : idx + 1} · {meta.label}
+                              <span className="text-[10px] sm:text-[11px] font-medium text-muted-foreground tabular-nums">
+                                Q{originalNumber > 0 ? originalNumber : idx + 1} · {meta.label}
                               </span>
-                              <p className="text-[13.5px] font-medium text-foreground leading-snug">
+                              <p className="text-[12.5px] sm:text-[13.5px] font-medium text-foreground leading-snug">
                                 {d.question}
                               </p>
                             </div>
@@ -443,53 +448,54 @@ export function TestResultsPanel({
                                 setSelectedId(null);
                                 onFocusStructure(d.moduleSlug!, d.structureKey!);
                               }}
-                              className="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-[11.5px] font-medium text-primary bg-primary/10 hover:bg-primary/15 transition-colors"
+                              className="shrink-0 inline-flex items-center gap-1 px-2 sm:px-3 py-1 sm:py-1.5 rounded-full text-[10.5px] sm:text-[11.5px] font-medium text-primary bg-primary/10 hover:bg-primary/15 transition-colors"
                             >
-                              <Box className="w-3.5 h-3.5" />
-                              <span>View in 3D</span>
+                              <Box className="w-3 h-3 sm:w-3.5 sm:h-3.5" />
+                              <span className="sm:hidden">3D</span>
+                              <span className="hidden sm:inline">View in 3D</span>
                             </button>
                           )}
                         </div>
 
                         {d.status === "correct" ? (
-                          <div className="pl-6 text-[12.5px] text-foreground/85">
+                          <div className="pl-0 sm:pl-6 text-[11.5px] sm:text-[12.5px] text-foreground/85">
                             <span className="text-muted-foreground">Answered: </span>
                             <span className="font-medium text-emerald-700 dark:text-emerald-400">
                               {d.userAnswer}
                             </span>
                           </div>
                         ) : d.status === "unreached" ? (
-                          <div className="pl-6 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[12.5px]">
-                            <div className="rounded-xl bg-muted/45 px-3 py-2">
-                              <span className="block text-[10.5px] font-medium text-muted-foreground mb-0.5">
+                          <div className="pl-0 sm:pl-6 grid grid-cols-2 gap-1.5 sm:gap-2.5 text-[11.5px] sm:text-[12.5px]">
+                            <div className="rounded-lg sm:rounded-xl bg-muted/45 px-2.5 py-1.5 sm:px-3 sm:py-2 min-w-0">
+                              <span className="block text-[9.5px] sm:text-[10.5px] font-medium text-muted-foreground mb-0.5">
                                 Status
                               </span>
-                              <span className="text-muted-foreground">Not reached before exit</span>
+                              <span className="text-muted-foreground break-words">Skipped on exit</span>
                             </div>
-                            <div className="rounded-xl bg-emerald-500/10 px-3 py-2">
-                              <span className="block text-[10.5px] font-medium text-emerald-700/80 dark:text-emerald-400/80 mb-0.5">
-                                Expected answer
+                            <div className="rounded-lg sm:rounded-xl bg-emerald-500/10 px-2.5 py-1.5 sm:px-3 sm:py-2 min-w-0">
+                              <span className="block text-[9.5px] sm:text-[10.5px] font-medium text-emerald-700/80 dark:text-emerald-400/80 mb-0.5">
+                                Expected
                               </span>
-                              <span className="font-medium text-emerald-800 dark:text-emerald-300">
+                              <span className="font-medium text-emerald-800 dark:text-emerald-300 break-words">
                                 {d.correctAnswer}
                               </span>
                             </div>
                           </div>
                         ) : (
-                          <div className="pl-6 grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-[12.5px]">
-                            <div className="rounded-xl bg-rose-500/10 px-3 py-2">
-                              <span className="block text-[10.5px] font-medium text-rose-700/80 dark:text-rose-400/80 mb-0.5">
+                          <div className="pl-0 sm:pl-6 grid grid-cols-2 gap-1.5 sm:gap-2.5 text-[11.5px] sm:text-[12.5px]">
+                            <div className="rounded-lg sm:rounded-xl bg-rose-500/10 px-2.5 py-1.5 sm:px-3 sm:py-2 min-w-0">
+                              <span className="block text-[9.5px] sm:text-[10.5px] font-medium text-rose-700/80 dark:text-rose-400/80 mb-0.5">
                                 Your answer
                               </span>
-                              <span className="font-medium text-rose-800 dark:text-rose-300">
+                              <span className="font-medium text-rose-800 dark:text-rose-300 break-words">
                                 {d.userAnswer || "—"}
                               </span>
                             </div>
-                            <div className="rounded-xl bg-emerald-500/10 px-3 py-2">
-                              <span className="block text-[10.5px] font-medium text-emerald-700/80 dark:text-emerald-400/80 mb-0.5">
-                                Correct answer
+                            <div className="rounded-lg sm:rounded-xl bg-emerald-500/10 px-2.5 py-1.5 sm:px-3 sm:py-2 min-w-0">
+                              <span className="block text-[9.5px] sm:text-[10.5px] font-medium text-emerald-700/80 dark:text-emerald-400/80 mb-0.5">
+                                Correct
                               </span>
-                              <span className="font-medium text-emerald-800 dark:text-emerald-300">
+                              <span className="font-medium text-emerald-800 dark:text-emerald-300 break-words">
                                 {d.correctAnswer}
                               </span>
                             </div>
@@ -497,7 +503,7 @@ export function TestResultsPanel({
                         )}
 
                         {(d.feedback || d.explanation) && (
-                          <p className="pl-6 text-[12px] leading-relaxed text-muted-foreground">
+                          <p className="pl-0 sm:pl-6 text-[11px] sm:text-[12px] leading-snug sm:leading-relaxed text-muted-foreground">
                             {d.feedback || d.explanation}
                           </p>
                         )}
@@ -508,21 +514,21 @@ export function TestResultsPanel({
               </div>
 
               {/* Modal Footer */}
-              <div className="px-6 py-3.5 border-t border-border/60 bg-slate-50/60 dark:bg-muted/15 flex items-center justify-between gap-3 shrink-0">
+              <div className="px-4 py-2.5 sm:px-6 sm:py-3.5 border-t border-border/60 bg-slate-50/60 dark:bg-muted/15 flex items-center justify-between gap-2 sm:gap-3 shrink-0">
                 <div>
                   {confirmDelete ? (
-                    <div className="inline-flex items-center gap-2">
+                    <div className="inline-flex items-center gap-1.5 sm:gap-2">
                       <button
                         type="button"
                         onClick={() => void handleDelete(selected.id)}
-                        className="px-3 py-1.5 rounded-full text-xs font-medium bg-destructive text-destructive-foreground hover:opacity-90 transition-opacity"
+                        className="px-2.5 py-1 sm:px-3 sm:py-1.5 rounded-full text-[11px] sm:text-xs font-medium bg-destructive text-destructive-foreground hover:opacity-90 transition-opacity"
                       >
                         Confirm delete
                       </button>
                       <button
                         type="button"
                         onClick={() => setConfirmDelete(false)}
-                        className="px-2.5 py-1.5 rounded-full text-xs font-medium text-muted-foreground hover:text-foreground transition-colors"
+                        className="px-2 py-1 sm:px-2.5 sm:py-1.5 rounded-full text-[11px] sm:text-xs font-medium text-muted-foreground hover:text-foreground transition-colors"
                       >
                         Cancel
                       </button>
@@ -531,7 +537,7 @@ export function TestResultsPanel({
                     <button
                       type="button"
                       onClick={() => setConfirmDelete(true)}
-                      className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-medium text-muted-foreground hover:text-destructive hover:bg-destructive/10 transition-colors"
+                      className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-full text-[11px] sm:text-xs font-medium text-muted-foreground hover:text-destructive hover:bg-destructive/10 transition-colors"
                     >
                       <Trash2 className="w-3.5 h-3.5" />
                       <span>Delete</span>
@@ -539,11 +545,11 @@ export function TestResultsPanel({
                   )}
                 </div>
 
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-1.5 sm:gap-2">
                   <button
                     type="button"
                     onClick={() => setSelectedId(null)}
-                    className="px-4 py-2 rounded-full text-xs font-medium text-muted-foreground hover:text-foreground hover:bg-muted/70 transition-colors"
+                    className="px-3 py-1.5 sm:px-4 sm:py-2 rounded-full text-[11.5px] sm:text-xs font-medium text-muted-foreground hover:text-foreground hover:bg-muted/70 transition-colors"
                   >
                     Close
                   </button>
@@ -555,10 +561,11 @@ export function TestResultsPanel({
                         setSelectedId(null);
                         onAskKoraReview(target);
                       }}
-                      className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full text-xs font-medium bg-primary text-primary-foreground hover:opacity-90 transition-opacity shadow-xs"
+                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 sm:px-4 sm:py-2 rounded-full text-[11.5px] sm:text-xs font-medium bg-primary text-primary-foreground hover:opacity-90 transition-opacity shadow-xs"
                     >
                       <Sparkles className="w-3.5 h-3.5" />
-                      <span>Ask Kora to review</span>
+                      <span className="sm:hidden">Ask Kora</span>
+                      <span className="hidden sm:inline">Ask Kora to review</span>
                     </button>
                   )}
                 </div>
