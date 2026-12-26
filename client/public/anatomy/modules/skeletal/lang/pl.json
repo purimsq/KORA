@@ -1,0 +1,1003 @@
+{
+	"ui": {
+		"canvas_aria": "Szkielet w 3D. Przeciągnij, aby obrócić, przewiń lub uszczypnij, aby przybliżyć, kliknij kość, aby ją wybrać.",
+		"loading_name": "Szkielet",
+		"sub": "Poznaj wszystkie kości ciała",
+		"review_hint": "Kliknij dowolną kość, aby zobaczyć jej nazwę.",
+		"voice_title": "Polecenia głosowe (V), tylko po angielsku. Powiedz obszar, np. „left foot”, „spine” lub „whole body”.",
+		"left_title": "Lewa strona samego szkieletu",
+		"right_title": "Prawa strona samego szkieletu",
+		"look_left_title": "Spójrz na lewą stronę szkieletu",
+		"look_right_title": "Spójrz na prawą stronę szkieletu",
+		"xray_title": "Patrz przez kości i klikaj te ukryte w innych (X)",
+		"peel_title": "Kliknij kość, aby ją ukryć i zobaczyć, co jest pod nią. Shift+klik działa tak samo.",
+		"view_hint_narrow": "Przybliżenie przesuwa tylko kamerę; quiz trwa dalej. Rentgen pozwala dotknąć kości ukrytych w innych. Tryb ukrywania ukrywa dotkniętą kość.",
+		"bones": "Kości",
+		"set_names": "60 nazw",
+		"set_all": "Wszystkie 206",
+		"set_hint_names": "60 różnych nazw kości. Nazwa wspólna dla kilku kości (żebra, kręgi, paliczki, lewa i prawa) jest pytana tylko raz.",
+		"set_hint_all": "Wszystkie 206 kości po kolei: każde żebro, każdy kręg i każdy paliczek, po lewej i po prawej.",
+		"find_bone": "Znajdź kość",
+		"search_ph": "np. haczykowata, 7. żebro, T4",
+		"what_all": "Przejście do wszystkich 206 kości",
+		"what_names": "Przejście do 60 nazw",
+		"ctx_tooth": "To ząb. Zęby nie są kośćmi, więc nie należą do 206.",
+		"ctx_cartilage": "To chrząstka żebrowa, która łączy żebro z mostkiem. To nie jest kość.",
+		"ctx_disc": "To krążek chrząstki między kośćmi, a nie kość.",
+		"ctx_other": "To nie jest żadna z 206 kości.",
+		"thats_the_reveal": "Kliknięto: {name}. Kliknij świecącą kość.",
+		"show_hidden": {
+			"one": "Pokaż {n} ukrytą kość",
+			"few": "Pokaż {n} ukryte kości",
+			"many": "Pokaż {n} ukrytych kości",
+			"other": "Pokaż {n} ukrytych kości"
+		},
+		"zoom_head": "Głowa",
+		"zoom_ears": "Uszy",
+		"zoom_spine": "Kręgosłup",
+		"zoom_ribcage": "Żebra",
+		"zoom_cervical": "Odcinek szyjny",
+		"zoom_thoracic": "Odcinek piersiowy",
+		"zoom_lumbar": "Odcinek lędźwiowy",
+		"one_ear": [
+			"Lewe ucho",
+			"Prawe ucho"
+		],
+		"voice_listening": "Słucham… powiedz „left foot”, „spine”, „whole body”",
+		"study_meta": "{i} z {n} · ← → aby przejść dalej, lub kliknij kość",
+		"no_bones": "Brak kości w tym wyborze",
+		"reveal_eyebrow": "Oto ona. Kliknij świecącą kość",
+		"hint_study": "Przechodź przez kości strzałkami lub kliknij dowolną, aby zobaczyć jej nazwę. Bez punktów.",
+		"hint_practice": "Znajdź każdą kość. Błędy wracają kilka pytań później, aż odpowiesz dobrze.",
+		"hint_test": "Każda kość raz, na czas, bez pomocy. Najlepszy wynik zapisuje się w tej przeglądarce.",
+		"hints_hint_on": "Nazwy zawierają potoczne podpowiedzi, np. „Kość jarzmowa (kość policzkowa)” i „5. kość śródręcza (mały palec)”.",
+		"hints_hint_off": "Tylko nazwy anatomiczne, np. „Kość jarzmowa” i „Paliczek dalszy 5. palca stopy”. Palce liczy się od kciuka i palucha (1.).",
+		"toast_hints_off": "Podpowiedzi wyłączone: tylko nazwy anatomiczne",
+		"peel_on": "Tryb ukrywania włączony: kliknięcie kości ją ukrywa.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> przybliżenie (ponownie: lewa, potem prawa strona) · <kbd>Esc</kbd> wyczyść wybór, potem oddal · <kbd>V</kbd> polecenia głosowe · <kbd>H</kbd> podpowiedzi · <kbd>X</kbd> rentgen · <kbd>C</kbd> czysty widok · <kbd>R</kbd> resetuj widok"
+	},
+	"units": {
+		"frontal": [
+			"Kość czołowa"
+		],
+		"parietal_l": [
+			"Kość ciemieniowa lewa"
+		],
+		"parietal_r": [
+			"Kość ciemieniowa prawa"
+		],
+		"temporal_l": [
+			"Kość skroniowa lewa"
+		],
+		"temporal_r": [
+			"Kość skroniowa prawa"
+		],
+		"occipital": [
+			"Kość potyliczna"
+		],
+		"sphenoid": [
+			"Kość klinowa"
+		],
+		"ethmoid": [
+			"Kość sitowa"
+		],
+		"nasal_l": [
+			"Kość nosowa lewa"
+		],
+		"nasal_r": [
+			"Kość nosowa prawa"
+		],
+		"lacrimal_l": [
+			"Kość łzowa lewa"
+		],
+		"lacrimal_r": [
+			"Kość łzowa prawa"
+		],
+		"zygomatic_l": [
+			"Kość jarzmowa lewa (kość policzkowa)",
+			"Kość jarzmowa lewa"
+		],
+		"zygomatic_r": [
+			"Kość jarzmowa prawa (kość policzkowa)",
+			"Kość jarzmowa prawa"
+		],
+		"maxilla_l": [
+			"Szczęka lewa (górna szczęka)",
+			"Szczęka lewa"
+		],
+		"maxilla_r": [
+			"Szczęka prawa (górna szczęka)",
+			"Szczęka prawa"
+		],
+		"palatine_l": [
+			"Kość podniebienna lewa"
+		],
+		"palatine_r": [
+			"Kość podniebienna prawa"
+		],
+		"inf_concha_l": [
+			"Małżowina nosowa dolna lewa"
+		],
+		"inf_concha_r": [
+			"Małżowina nosowa dolna prawa"
+		],
+		"vomer": [
+			"Lemiesz"
+		],
+		"mandible": [
+			"Żuchwa (dolna szczęka)",
+			"Żuchwa"
+		],
+		"hyoid": [
+			"Kość gnykowa"
+		],
+		"malleus_l": [
+			"Młoteczek lewy"
+		],
+		"incus_l": [
+			"Kowadełko lewe"
+		],
+		"stapes_l": [
+			"Strzemiączko lewe"
+		],
+		"malleus_r": [
+			"Młoteczek prawy"
+		],
+		"incus_r": [
+			"Kowadełko prawe"
+		],
+		"stapes_r": [
+			"Strzemiączko prawe"
+		],
+		"c1": [
+			"Kręg szczytowy (C1, atlas)",
+			"Kręg szczytowy (C1)"
+		],
+		"c2": [
+			"Kręg obrotowy (C2)"
+		],
+		"c3": [
+			"Kręg C3"
+		],
+		"c4": [
+			"Kręg C4"
+		],
+		"c5": [
+			"Kręg C5"
+		],
+		"c6": [
+			"Kręg C6"
+		],
+		"c7": [
+			"Kręg C7"
+		],
+		"t1": [
+			"Kręg T1"
+		],
+		"t2": [
+			"Kręg T2"
+		],
+		"t3": [
+			"Kręg T3"
+		],
+		"t4": [
+			"Kręg T4"
+		],
+		"t5": [
+			"Kręg T5"
+		],
+		"t6": [
+			"Kręg T6"
+		],
+		"t7": [
+			"Kręg T7"
+		],
+		"t8": [
+			"Kręg T8"
+		],
+		"t9": [
+			"Kręg T9"
+		],
+		"t10": [
+			"Kręg T10"
+		],
+		"t11": [
+			"Kręg T11"
+		],
+		"t12": [
+			"Kręg T12"
+		],
+		"l1": [
+			"Kręg L1"
+		],
+		"l2": [
+			"Kręg L2"
+		],
+		"l3": [
+			"Kręg L3"
+		],
+		"l4": [
+			"Kręg L4"
+		],
+		"l5": [
+			"Kręg L5"
+		],
+		"sternum": [
+			"Mostek"
+		],
+		"rib1_l": [
+			"1. żebro lewe"
+		],
+		"rib1_r": [
+			"1. żebro prawe"
+		],
+		"rib2_l": [
+			"2. żebro lewe"
+		],
+		"rib2_r": [
+			"2. żebro prawe"
+		],
+		"rib3_l": [
+			"3. żebro lewe"
+		],
+		"rib3_r": [
+			"3. żebro prawe"
+		],
+		"rib4_l": [
+			"4. żebro lewe"
+		],
+		"rib4_r": [
+			"4. żebro prawe"
+		],
+		"rib5_l": [
+			"5. żebro lewe"
+		],
+		"rib5_r": [
+			"5. żebro prawe"
+		],
+		"rib6_l": [
+			"6. żebro lewe"
+		],
+		"rib6_r": [
+			"6. żebro prawe"
+		],
+		"rib7_l": [
+			"7. żebro lewe"
+		],
+		"rib7_r": [
+			"7. żebro prawe"
+		],
+		"rib8_l": [
+			"8. żebro lewe"
+		],
+		"rib8_r": [
+			"8. żebro prawe"
+		],
+		"rib9_l": [
+			"9. żebro lewe"
+		],
+		"rib9_r": [
+			"9. żebro prawe"
+		],
+		"rib10_l": [
+			"10. żebro lewe"
+		],
+		"rib10_r": [
+			"10. żebro prawe"
+		],
+		"rib11_l": [
+			"11. żebro lewe"
+		],
+		"rib11_r": [
+			"11. żebro prawe"
+		],
+		"rib12_l": [
+			"12. żebro lewe"
+		],
+		"rib12_r": [
+			"12. żebro prawe"
+		],
+		"hip_l": [
+			"Kość miedniczna lewa"
+		],
+		"hip_r": [
+			"Kość miedniczna prawa"
+		],
+		"sacrum": [
+			"Kość krzyżowa"
+		],
+		"coccyx": [
+			"Kość guziczna (kość ogonowa)",
+			"Kość guziczna"
+		],
+		"clavicle_l": [
+			"Obojczyk lewy"
+		],
+		"clavicle_r": [
+			"Obojczyk prawy"
+		],
+		"scapula_l": [
+			"Łopatka lewa"
+		],
+		"scapula_r": [
+			"Łopatka prawa"
+		],
+		"humerus_l": [
+			"Kość ramienna lewa"
+		],
+		"humerus_r": [
+			"Kość ramienna prawa"
+		],
+		"radius_l": [
+			"Kość promieniowa lewa"
+		],
+		"radius_r": [
+			"Kość promieniowa prawa"
+		],
+		"ulna_l": [
+			"Kość łokciowa lewa"
+		],
+		"ulna_r": [
+			"Kość łokciowa prawa"
+		],
+		"scaphoid_l": [
+			"Kość łódeczkowata lewa"
+		],
+		"lunate_l": [
+			"Kość księżycowata lewa"
+		],
+		"triquetrum_l": [
+			"Kość trójgraniasta lewa"
+		],
+		"pisiform_l": [
+			"Kość grochowata lewa"
+		],
+		"hamate_l": [
+			"Kość haczykowata lewa"
+		],
+		"capitate_l": [
+			"Kość główkowata lewa"
+		],
+		"trapezoid_l": [
+			"Kość czworoboczna mniejsza lewa"
+		],
+		"trapezium_l": [
+			"Kość czworoboczna większa lewa"
+		],
+		"mc1_l": [
+			"1. kość śródręcza lewa (kciuk)",
+			"1. kość śródręcza lewa"
+		],
+		"mc2_l": [
+			"2. kość śródręcza lewa (palec wskazujący)",
+			"2. kość śródręcza lewa"
+		],
+		"mc3_l": [
+			"3. kość śródręcza lewa (palec środkowy)",
+			"3. kość śródręcza lewa"
+		],
+		"mc4_l": [
+			"4. kość śródręcza lewa (palec serdeczny)",
+			"4. kość śródręcza lewa"
+		],
+		"mc5_l": [
+			"5. kość śródręcza lewa (mały palec)",
+			"5. kość śródręcza lewa"
+		],
+		"pph1_hand_l": [
+			"Paliczek bliższy lewy — kciuk",
+			"Paliczek bliższy 1. palca ręki lewej"
+		],
+		"pph2_hand_l": [
+			"Paliczek bliższy lewy — palec wskazujący",
+			"Paliczek bliższy 2. palca ręki lewej"
+		],
+		"pph3_hand_l": [
+			"Paliczek bliższy lewy — palec środkowy",
+			"Paliczek bliższy 3. palca ręki lewej"
+		],
+		"pph4_hand_l": [
+			"Paliczek bliższy lewy — palec serdeczny",
+			"Paliczek bliższy 4. palca ręki lewej"
+		],
+		"pph5_hand_l": [
+			"Paliczek bliższy lewy — mały palec",
+			"Paliczek bliższy 5. palca ręki lewej"
+		],
+		"mph2_hand_l": [
+			"Paliczek środkowy lewy — palec wskazujący",
+			"Paliczek środkowy 2. palca ręki lewej"
+		],
+		"mph3_hand_l": [
+			"Paliczek środkowy lewy — palec środkowy",
+			"Paliczek środkowy 3. palca ręki lewej"
+		],
+		"mph4_hand_l": [
+			"Paliczek środkowy lewy — palec serdeczny",
+			"Paliczek środkowy 4. palca ręki lewej"
+		],
+		"mph5_hand_l": [
+			"Paliczek środkowy lewy — mały palec",
+			"Paliczek środkowy 5. palca ręki lewej"
+		],
+		"dph1_hand_l": [
+			"Paliczek dalszy lewy — kciuk",
+			"Paliczek dalszy 1. palca ręki lewej"
+		],
+		"dph2_hand_l": [
+			"Paliczek dalszy lewy — palec wskazujący",
+			"Paliczek dalszy 2. palca ręki lewej"
+		],
+		"dph3_hand_l": [
+			"Paliczek dalszy lewy — palec środkowy",
+			"Paliczek dalszy 3. palca ręki lewej"
+		],
+		"dph4_hand_l": [
+			"Paliczek dalszy lewy — palec serdeczny",
+			"Paliczek dalszy 4. palca ręki lewej"
+		],
+		"dph5_hand_l": [
+			"Paliczek dalszy lewy — mały palec",
+			"Paliczek dalszy 5. palca ręki lewej"
+		],
+		"scaphoid_r": [
+			"Kość łódeczkowata prawa"
+		],
+		"lunate_r": [
+			"Kość księżycowata prawa"
+		],
+		"triquetrum_r": [
+			"Kość trójgraniasta prawa"
+		],
+		"pisiform_r": [
+			"Kość grochowata prawa"
+		],
+		"hamate_r": [
+			"Kość haczykowata prawa"
+		],
+		"capitate_r": [
+			"Kość główkowata prawa"
+		],
+		"trapezoid_r": [
+			"Kość czworoboczna mniejsza prawa"
+		],
+		"trapezium_r": [
+			"Kość czworoboczna większa prawa"
+		],
+		"mc1_r": [
+			"1. kość śródręcza prawa (kciuk)",
+			"1. kość śródręcza prawa"
+		],
+		"mc2_r": [
+			"2. kość śródręcza prawa (palec wskazujący)",
+			"2. kość śródręcza prawa"
+		],
+		"mc3_r": [
+			"3. kość śródręcza prawa (palec środkowy)",
+			"3. kość śródręcza prawa"
+		],
+		"mc4_r": [
+			"4. kość śródręcza prawa (palec serdeczny)",
+			"4. kość śródręcza prawa"
+		],
+		"mc5_r": [
+			"5. kość śródręcza prawa (mały palec)",
+			"5. kość śródręcza prawa"
+		],
+		"pph1_hand_r": [
+			"Paliczek bliższy prawy — kciuk",
+			"Paliczek bliższy 1. palca ręki prawej"
+		],
+		"pph2_hand_r": [
+			"Paliczek bliższy prawy — palec wskazujący",
+			"Paliczek bliższy 2. palca ręki prawej"
+		],
+		"pph3_hand_r": [
+			"Paliczek bliższy prawy — palec środkowy",
+			"Paliczek bliższy 3. palca ręki prawej"
+		],
+		"pph4_hand_r": [
+			"Paliczek bliższy prawy — palec serdeczny",
+			"Paliczek bliższy 4. palca ręki prawej"
+		],
+		"pph5_hand_r": [
+			"Paliczek bliższy prawy — mały palec",
+			"Paliczek bliższy 5. palca ręki prawej"
+		],
+		"mph2_hand_r": [
+			"Paliczek środkowy prawy — palec wskazujący",
+			"Paliczek środkowy 2. palca ręki prawej"
+		],
+		"mph3_hand_r": [
+			"Paliczek środkowy prawy — palec środkowy",
+			"Paliczek środkowy 3. palca ręki prawej"
+		],
+		"mph4_hand_r": [
+			"Paliczek środkowy prawy — palec serdeczny",
+			"Paliczek środkowy 4. palca ręki prawej"
+		],
+		"mph5_hand_r": [
+			"Paliczek środkowy prawy — mały palec",
+			"Paliczek środkowy 5. palca ręki prawej"
+		],
+		"dph1_hand_r": [
+			"Paliczek dalszy prawy — kciuk",
+			"Paliczek dalszy 1. palca ręki prawej"
+		],
+		"dph2_hand_r": [
+			"Paliczek dalszy prawy — palec wskazujący",
+			"Paliczek dalszy 2. palca ręki prawej"
+		],
+		"dph3_hand_r": [
+			"Paliczek dalszy prawy — palec środkowy",
+			"Paliczek dalszy 3. palca ręki prawej"
+		],
+		"dph4_hand_r": [
+			"Paliczek dalszy prawy — palec serdeczny",
+			"Paliczek dalszy 4. palca ręki prawej"
+		],
+		"dph5_hand_r": [
+			"Paliczek dalszy prawy — mały palec",
+			"Paliczek dalszy 5. palca ręki prawej"
+		],
+		"femur_l": [
+			"Kość udowa lewa"
+		],
+		"femur_r": [
+			"Kość udowa prawa"
+		],
+		"patella_l": [
+			"Rzepka lewa"
+		],
+		"patella_r": [
+			"Rzepka prawa"
+		],
+		"tibia_l": [
+			"Kość piszczelowa lewa (piszczel)",
+			"Kość piszczelowa lewa"
+		],
+		"tibia_r": [
+			"Kość piszczelowa prawa (piszczel)",
+			"Kość piszczelowa prawa"
+		],
+		"fibula_l": [
+			"Kość strzałkowa lewa"
+		],
+		"fibula_r": [
+			"Kość strzałkowa prawa"
+		],
+		"talus_l": [
+			"Kość skokowa lewa"
+		],
+		"calcaneus_l": [
+			"Kość piętowa lewa"
+		],
+		"navicular_l": [
+			"Kość łódkowata lewa"
+		],
+		"med_cuneiform_l": [
+			"Kość klinowata przyśrodkowa lewa"
+		],
+		"int_cuneiform_l": [
+			"Kość klinowata pośrednia lewa"
+		],
+		"lat_cuneiform_l": [
+			"Kość klinowata boczna lewa"
+		],
+		"cuboid_l": [
+			"Kość sześcienna lewa"
+		],
+		"mt1_l": [
+			"1. kość śródstopia lewa (paluch)",
+			"1. kość śródstopia lewa"
+		],
+		"mt2_l": [
+			"2. kość śródstopia lewa (2. palec stopy)",
+			"2. kość śródstopia lewa"
+		],
+		"mt3_l": [
+			"3. kość śródstopia lewa (3. palec stopy)",
+			"3. kość śródstopia lewa"
+		],
+		"mt4_l": [
+			"4. kość śródstopia lewa (4. palec stopy)",
+			"4. kość śródstopia lewa"
+		],
+		"mt5_l": [
+			"5. kość śródstopia lewa (mały palec stopy)",
+			"5. kość śródstopia lewa"
+		],
+		"pph1_foot_l": [
+			"Paliczek bliższy lewy — paluch",
+			"Paliczek bliższy 1. palca stopy lewej"
+		],
+		"pph2_foot_l": [
+			"Paliczek bliższy lewy — 2. palec stopy",
+			"Paliczek bliższy 2. palca stopy lewej"
+		],
+		"pph3_foot_l": [
+			"Paliczek bliższy lewy — 3. palec stopy",
+			"Paliczek bliższy 3. palca stopy lewej"
+		],
+		"pph4_foot_l": [
+			"Paliczek bliższy lewy — 4. palec stopy",
+			"Paliczek bliższy 4. palca stopy lewej"
+		],
+		"pph5_foot_l": [
+			"Paliczek bliższy lewy — mały palec stopy",
+			"Paliczek bliższy 5. palca stopy lewej"
+		],
+		"mph2_foot_l": [
+			"Paliczek środkowy lewy — 2. palec stopy",
+			"Paliczek środkowy 2. palca stopy lewej"
+		],
+		"mph3_foot_l": [
+			"Paliczek środkowy lewy — 3. palec stopy",
+			"Paliczek środkowy 3. palca stopy lewej"
+		],
+		"mph4_foot_l": [
+			"Paliczek środkowy lewy — 4. palec stopy",
+			"Paliczek środkowy 4. palca stopy lewej"
+		],
+		"mph5_foot_l": [
+			"Paliczek środkowy lewy — mały palec stopy",
+			"Paliczek środkowy 5. palca stopy lewej"
+		],
+		"dph1_foot_l": [
+			"Paliczek dalszy lewy — paluch",
+			"Paliczek dalszy 1. palca stopy lewej"
+		],
+		"dph2_foot_l": [
+			"Paliczek dalszy lewy — 2. palec stopy",
+			"Paliczek dalszy 2. palca stopy lewej"
+		],
+		"dph3_foot_l": [
+			"Paliczek dalszy lewy — 3. palec stopy",
+			"Paliczek dalszy 3. palca stopy lewej"
+		],
+		"dph4_foot_l": [
+			"Paliczek dalszy lewy — 4. palec stopy",
+			"Paliczek dalszy 4. palca stopy lewej"
+		],
+		"dph5_foot_l": [
+			"Paliczek dalszy lewy — mały palec stopy",
+			"Paliczek dalszy 5. palca stopy lewej"
+		],
+		"talus_r": [
+			"Kość skokowa prawa"
+		],
+		"calcaneus_r": [
+			"Kość piętowa prawa"
+		],
+		"navicular_r": [
+			"Kość łódkowata prawa"
+		],
+		"med_cuneiform_r": [
+			"Kość klinowata przyśrodkowa prawa"
+		],
+		"int_cuneiform_r": [
+			"Kość klinowata pośrednia prawa"
+		],
+		"lat_cuneiform_r": [
+			"Kość klinowata boczna prawa"
+		],
+		"cuboid_r": [
+			"Kość sześcienna prawa"
+		],
+		"mt1_r": [
+			"1. kość śródstopia prawa (paluch)",
+			"1. kość śródstopia prawa"
+		],
+		"mt2_r": [
+			"2. kość śródstopia prawa (2. palec stopy)",
+			"2. kość śródstopia prawa"
+		],
+		"mt3_r": [
+			"3. kość śródstopia prawa (3. palec stopy)",
+			"3. kość śródstopia prawa"
+		],
+		"mt4_r": [
+			"4. kość śródstopia prawa (4. palec stopy)",
+			"4. kość śródstopia prawa"
+		],
+		"mt5_r": [
+			"5. kość śródstopia prawa (mały palec stopy)",
+			"5. kość śródstopia prawa"
+		],
+		"pph1_foot_r": [
+			"Paliczek bliższy prawy — paluch",
+			"Paliczek bliższy 1. palca stopy prawej"
+		],
+		"pph2_foot_r": [
+			"Paliczek bliższy prawy — 2. palec stopy",
+			"Paliczek bliższy 2. palca stopy prawej"
+		],
+		"pph3_foot_r": [
+			"Paliczek bliższy prawy — 3. palec stopy",
+			"Paliczek bliższy 3. palca stopy prawej"
+		],
+		"pph4_foot_r": [
+			"Paliczek bliższy prawy — 4. palec stopy",
+			"Paliczek bliższy 4. palca stopy prawej"
+		],
+		"pph5_foot_r": [
+			"Paliczek bliższy prawy — mały palec stopy",
+			"Paliczek bliższy 5. palca stopy prawej"
+		],
+		"mph2_foot_r": [
+			"Paliczek środkowy prawy — 2. palec stopy",
+			"Paliczek środkowy 2. palca stopy prawej"
+		],
+		"mph3_foot_r": [
+			"Paliczek środkowy prawy — 3. palec stopy",
+			"Paliczek środkowy 3. palca stopy prawej"
+		],
+		"mph4_foot_r": [
+			"Paliczek środkowy prawy — 4. palec stopy",
+			"Paliczek środkowy 4. palca stopy prawej"
+		],
+		"mph5_foot_r": [
+			"Paliczek środkowy prawy — mały palec stopy",
+			"Paliczek środkowy 5. palca stopy prawej"
+		],
+		"dph1_foot_r": [
+			"Paliczek dalszy prawy — paluch",
+			"Paliczek dalszy 1. palca stopy prawej"
+		],
+		"dph2_foot_r": [
+			"Paliczek dalszy prawy — 2. palec stopy",
+			"Paliczek dalszy 2. palca stopy prawej"
+		],
+		"dph3_foot_r": [
+			"Paliczek dalszy prawy — 3. palec stopy",
+			"Paliczek dalszy 3. palca stopy prawej"
+		],
+		"dph4_foot_r": [
+			"Paliczek dalszy prawy — 4. palec stopy",
+			"Paliczek dalszy 4. palca stopy prawej"
+		],
+		"dph5_foot_r": [
+			"Paliczek dalszy prawy — mały palec stopy",
+			"Paliczek dalszy 5. palca stopy prawej"
+		]
+	},
+	"groups": {
+		"frontal": [
+			"Kość czołowa"
+		],
+		"parietal": [
+			"Kość ciemieniowa"
+		],
+		"temporal": [
+			"Kość skroniowa"
+		],
+		"occipital": [
+			"Kość potyliczna"
+		],
+		"sphenoid": [
+			"Kość klinowa"
+		],
+		"ethmoid": [
+			"Kość sitowa"
+		],
+		"nasal": [
+			"Kość nosowa"
+		],
+		"lacrimal": [
+			"Kość łzowa"
+		],
+		"zygomatic": [
+			"Kość jarzmowa (kość policzkowa)",
+			"Kość jarzmowa"
+		],
+		"maxilla": [
+			"Szczęka (górna szczęka)",
+			"Szczęka"
+		],
+		"palatine": [
+			"Kość podniebienna"
+		],
+		"inf_concha": [
+			"Małżowina nosowa dolna"
+		],
+		"vomer": [
+			"Lemiesz"
+		],
+		"mandible": [
+			"Żuchwa (dolna szczęka)",
+			"Żuchwa"
+		],
+		"hyoid": [
+			"Kość gnykowa"
+		],
+		"malleus": [
+			"Młoteczek"
+		],
+		"incus": [
+			"Kowadełko"
+		],
+		"stapes": [
+			"Strzemiączko"
+		],
+		"atlas": [
+			"Kręg szczytowy (C1, atlas)",
+			"Kręg szczytowy (C1)"
+		],
+		"axis": [
+			"Kręg obrotowy (C2)"
+		],
+		"cervical": [
+			"Kręg szyjny (C3–C7)"
+		],
+		"thoracic": [
+			"Kręg piersiowy (T1–T12)"
+		],
+		"lumbar": [
+			"Kręg lędźwiowy (L1–L5)"
+		],
+		"sternum": [
+			"Mostek"
+		],
+		"rib": [
+			"Żebro"
+		],
+		"hip": [
+			"Kość miedniczna"
+		],
+		"sacrum": [
+			"Kość krzyżowa"
+		],
+		"coccyx": [
+			"Kość guziczna (kość ogonowa)",
+			"Kość guziczna"
+		],
+		"clavicle": [
+			"Obojczyk"
+		],
+		"scapula": [
+			"Łopatka"
+		],
+		"humerus": [
+			"Kość ramienna"
+		],
+		"radius": [
+			"Kość promieniowa"
+		],
+		"ulna": [
+			"Kość łokciowa"
+		],
+		"scaphoid": [
+			"Kość łódeczkowata"
+		],
+		"lunate": [
+			"Kość księżycowata"
+		],
+		"triquetrum": [
+			"Kość trójgraniasta"
+		],
+		"pisiform": [
+			"Kość grochowata"
+		],
+		"hamate": [
+			"Kość haczykowata"
+		],
+		"capitate": [
+			"Kość główkowata"
+		],
+		"trapezoid": [
+			"Kość czworoboczna mniejsza"
+		],
+		"trapezium": [
+			"Kość czworoboczna większa"
+		],
+		"metacarpal": [
+			"Kość śródręcza"
+		],
+		"proximal_ph_hand": [
+			"Paliczek bliższy (ręka)"
+		],
+		"middle_ph_hand": [
+			"Paliczek środkowy (ręka)"
+		],
+		"distal_ph_hand": [
+			"Paliczek dalszy (ręka)"
+		],
+		"femur": [
+			"Kość udowa"
+		],
+		"patella": [
+			"Rzepka"
+		],
+		"tibia": [
+			"Kość piszczelowa (piszczel)",
+			"Kość piszczelowa"
+		],
+		"fibula": [
+			"Kość strzałkowa"
+		],
+		"talus": [
+			"Kość skokowa"
+		],
+		"calcaneus": [
+			"Kość piętowa"
+		],
+		"navicular": [
+			"Kość łódkowata"
+		],
+		"med_cuneiform": [
+			"Kość klinowata przyśrodkowa"
+		],
+		"int_cuneiform": [
+			"Kość klinowata pośrednia"
+		],
+		"lat_cuneiform": [
+			"Kość klinowata boczna"
+		],
+		"cuboid": [
+			"Kość sześcienna"
+		],
+		"metatarsal": [
+			"Kość śródstopia"
+		],
+		"proximal_ph_foot": [
+			"Paliczek bliższy (stopa)"
+		],
+		"middle_ph_foot": [
+			"Paliczek środkowy (stopa)"
+		],
+		"distal_ph_foot": [
+			"Paliczek dalszy (stopa)"
+		]
+	},
+	"regions": {
+		"head": "Głowa",
+		"torso": "Tułów",
+		"arm": "Ręka",
+		"hand": "Dłoń",
+		"leg": "Noga",
+		"foot": "Stopa"
+	},
+	"subs": {
+		"cranium": "Mózgoczaszka",
+		"face": "Twarz i żuchwa",
+		"ear": "Ucho",
+		"spine": "Kręgosłup",
+		"ribcage": "Klatka piersiowa",
+		"pelvis": "Miednica",
+		"shoulder": "Bark",
+		"armbones": "Ramię i przedramię",
+		"carpals": "Nadgarstek",
+		"metacarpals": "Śródręcze",
+		"fingers": "Palce",
+		"thigh": "Udo i kolano",
+		"lowerleg": "Podudzie",
+		"tarsals": "Stęp (kostka)",
+		"metatarsals": "Śródstopie",
+		"toes": "Palce stopy"
+	},
+	"tips": {
+		"all": "206 kości w typowym szkielecie dorosłego.",
+		"head": "29 kości: 22 w czaszce, 6 w uszach i kość gnykowa.",
+		"cranium": "Mózgoczaszka ma 8 kości: czołową, potyliczną, klinową, sitową oraz dwie ciemieniowe i dwie skroniowe.",
+		"face": "14 kości twarzy: nosowe, łzowe, jarzmowe, szczęki, podniebienne i małżowiny nosowe dolne (parami) oraz lemiesz i żuchwa. Kość gnykowa leży pod żuchwą i nie styka się z żadną inną kością.",
+		"ear": "Młoteczek, kowadełko i strzemiączko przenoszą dźwięk z błony bębenkowej do ucha wewnętrznego. Strzemiączko to najmniejsza kość w ciele.",
+		"torso": "53 kości: 24 kręgi, 24 żebra, mostek i miednica (2 kości miedniczne, kość krzyżowa, kość guziczna).",
+		"spine": "7 kręgów szyjnych, 12 piersiowych, 5 lędźwiowych. C1 (kręg szczytowy, atlas) dźwiga głowę; C2 (kręg obrotowy) pozwala jej się obracać.",
+		"ribcage": "Żebra 1–7 to żebra prawdziwe (łączą się wprost z mostkiem), 8–10 żebra rzekome (przez chrząstkę), 11–12 żebra wolne.",
+		"pelvis": "Każda kość miedniczna to trzy zrośnięte kości: biodrowa, kulszowa i łonowa. Kość krzyżowa to 5 zrośniętych kręgów; kość guziczna zwykle 4.",
+		"arm": "10 kości: obojczyk, łopatka, kość ramienna, promieniowa i łokciowa po każdej stronie.",
+		"shoulder": "Obojczyk i łopatka tworzą obręcz barkową. Obojczyk to jedyne kostne połączenie ręki z tułowiem.",
+		"armbones": "Kość promieniowa leży po stronie kciuka. Kość łokciowa tworzy szpic łokcia.",
+		"hand": "27 kości w każdej dłoni: 8 kości nadgarstka, 5 kości śródręcza, 14 paliczków.",
+		"carpals": "Szereg bliższy (przy przedramieniu), od kciuka do małego palca: łódeczkowata, księżycowata, trójgraniasta, grochowata. Szereg dalszy (przy palcach), od małego palca do kciuka: haczykowata, główkowata, czworoboczna mniejsza, czworoboczna większa.",
+		"metacarpals": "Kości śródręcza numeruje się od 1 do 5, zaczynając od kciuka.",
+		"fingers": "Każdy palec ma paliczek bliższy, środkowy i dalszy. Kciuk nie ma paliczka środkowego, więc każda dłoń ma ich 14.",
+		"leg": "8 kości: kość udowa, rzepka, kość piszczelowa i strzałkowa po każdej stronie.",
+		"thigh": "Kość udowa to najdłuższa i najmocniejsza kość w ciele. Rzepka to największa kość trzeszczkowa, czyli taka, która rośnie w ścięgnie.",
+		"lowerleg": "Kość piszczelowa dźwiga ciężar ciała. Kość strzałkowa to cienka kość po zewnętrznej stronie podudzia.",
+		"foot": "26 kości w każdej stopie: 7 kości stępu, 5 kości śródstopia, 14 paliczków.",
+		"tarsals": "7 kości: skokowa, piętowa, łódkowata, sześcienna i trzy klinowate (przyśrodkowa, pośrednia, boczna).",
+		"metatarsals": "Kości śródstopia numeruje się od 1 do 5, zaczynając od palucha.",
+		"toes": "Jak w dłoni: paliczki bliższe, środkowe i dalsze, bez paliczka środkowego w paluchu. 14 w każdej stopie."
+	}
+}

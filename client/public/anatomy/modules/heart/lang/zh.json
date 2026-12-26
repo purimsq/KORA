@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "3D 心脏和血管。拖动旋转，滚动或双指缩放，点击血管即可选中。",
+		"loading_name": "心脏和血管",
+		"sub": "认识心脏及其血管",
+		"review_hint": "点击任意血管查看名称。",
+		"voice_title": "语音命令（V），仅限英语。说出一个部位，例如“heart”“left arm”“head”或“whole body”。",
+		"layer_2": "动脉",
+		"layer_3": "瓣膜",
+		"layer_1_title": "动脉、静脉和心脏",
+		"layer_2_title": "隐藏静脉：只看动脉和心壁",
+		"layer_3_title": "隐藏血管和心壁：只看里面的瓣膜和乳头肌",
+		"xray_title": "透视一切，点击下面的血管（X）",
+		"peel_title": "点击血管将其隐藏，看看下面经过的结构。Shift 加点击也一样。",
+		"bones_title": "显示或隐藏血管穿过的骨骼和脑（B）",
+		"view_hint_narrow": "缩放只移动镜头，测验照常进行。X 光让你隔着前面的一切点到血管。隐藏模式会隐藏你点到的血管。",
+		"bones": "血管",
+		"set_names": "主要 81",
+		"set_all": "全部 250",
+		"set_hint_names": "解剖课按名称教授的 81 个部分：心房、心室和瓣膜，大血管，以及头部、躯干和四肢的主要动脉和静脉。血管的任何分支都算作该血管。",
+		"set_hint_all": "模型中的每条血管、分支和瓣叶，共 250 个，逐一提问。",
+		"find_bone": "查找血管",
+		"search_ph": "例如：主动脉、颈静脉、股",
+		"what_all": "切换到全部 250",
+		"what_names": "切换到主要 81",
+		"ctx_cns": "这是{name}。它的各部分在 Brain Atlas 里。",
+		"ctx_organ": "这是{name}，不是血管。",
+		"ctx_other": "这不是血管。",
+		"thats_the_reveal": "这是{name}。点击发光的部分。",
+		"zoom_heart": "心脏",
+		"zoom_brain": "脑",
+		"zoom_thigh": "大腿",
+		"zoom_face": "面部",
+		"one_hand": [
+			"左前臂和手",
+			"右前臂和手"
+		],
+		"voice_listening": "正在聆听…… 说“heart”“left arm”“head”“whole body”",
+		"study_meta": "第 {i} / {n} 个 · ← → 移动，点击任意血管，Esc 取消选择",
+		"peek_meta": "不在主要组中：把“血管”切换到全部 250 才会考到它 · ← → 返回列表",
+		"no_bones": "此选择中没有血管",
+		"reveal_eyebrow": "在这里。点击发光的部分",
+		"hint_study": "用方向键逐一浏览血管，或点击任意血管查看名称、起源和供应或引流的范围。Esc 取消选择。不计分。",
+		"hint_practice": "找出每条血管。答错的会在几题后再次出现，直到答对为止。小血管很细：点在旁边一点也能选中。瓣膜在心脏里面：用 X 光或“瓣膜”图层。",
+		"hint_test": "每条血管一次，计时，无提示。你的最佳成绩保存在此浏览器中。",
+		"hints_hint_on": "名称附带血管的作用，例如“桡动脉（手腕的脉搏）”和“肘正中静脉（肘部抽血的静脉）”。",
+		"hints_hint_off": "只有解剖学名称，例如“桡动脉”和“肘正中静脉”。",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> 缩放（再按一次为左侧，然后右侧）· <kbd>Esc</kbd> 取消选择，然后缩小 · <kbd>V</kbd> 语音命令 · <kbd>L</kbd> 图层 · <kbd>H</kbd> 提示 · <kbd>X</kbd> X 光 · <kbd>B</kbd> 骨骼 · <kbd>C</kbd> 简洁视图 · <kbd>R</kbd> 重置视图",
+		"peel_on": "隐藏模式已开启：点击血管会将其隐藏。",
+		"layer_toast": [
+			"全部：动脉、静脉和心脏",
+			"动脉和心脏：已隐藏静脉",
+			"瓣膜：只有心脏内部"
+		],
+		"drains": "引流：",
+		"receives": "接收：",
+		"sends": "泵向：",
+		"between": "位于："
+	},
+	"units": {
+		"ra": [
+			"右心房（接收来自全身的蓝色血液）",
+			"右心房"
+		],
+		"rv": [
+			"右心室（泵向肺部）",
+			"右心室"
+		],
+		"la": [
+			"左心房（接收来自肺的红色血液）",
+			"左心房"
+		],
+		"lv": [
+			"左心室（泵向全身，壁最厚）",
+			"左心室"
+		],
+		"pap_ant_rv": [
+			"右心室前乳头肌",
+			"右心室前乳头肌"
+		],
+		"pap_inf_rv": [
+			"右心室下乳头肌",
+			"右心室下乳头肌"
+		],
+		"pap_sept_rv": [
+			"右心室隔侧乳头肌",
+			"右心室隔侧乳头肌"
+		],
+		"pap_inf_lv": [
+			"左心室下乳头肌",
+			"左心室下乳头肌"
+		],
+		"leaflet_lc": [
+			"主动脉瓣左冠瓣",
+			"左冠瓣"
+		],
+		"leaflet_rc": [
+			"主动脉瓣右冠瓣",
+			"右冠瓣"
+		],
+		"leaflet_nc": [
+			"主动脉瓣无冠瓣（后面的那个）",
+			"无冠瓣"
+		],
+		"pv_ant": [
+			"肺动脉瓣前瓣",
+			"肺动脉瓣前半月瓣"
+		],
+		"pv_left": [
+			"肺动脉瓣左瓣",
+			"肺动脉瓣左半月瓣"
+		],
+		"pv_right": [
+			"肺动脉瓣右瓣",
+			"肺动脉瓣右半月瓣"
+		],
+		"tri_septal": [
+			"三尖瓣隔侧尖",
+			"三尖瓣隔侧尖"
+		],
+		"tri_inf": [
+			"三尖瓣下尖（后尖）",
+			"三尖瓣下尖"
+		],
+		"mitral_post": [
+			"二尖瓣后尖",
+			"二尖瓣后尖"
+		],
+		"lca_main": [
+			"左冠状动脉（左主干）",
+			"左冠状动脉"
+		],
+		"lad": [
+			"前室间支（LAD，“寡妇制造者”）",
+			"前室间支（LAD）"
+		],
+		"cx": [
+			"旋支（绕心脏左侧）",
+			"旋支"
+		],
+		"rca": [
+			"右冠状动脉（右侧和下面，心脏的起搏点）",
+			"右冠状动脉"
+		],
+		"coronary_sinus": [
+			"冠状窦（把心脏自身的静脉血收集到右心房）",
+			"冠状窦"
+		],
+		"great_cardiac_v": [
+			"心大静脉（伴 LAD 走行，再绕到后面）",
+			"心大静脉"
+		],
+		"middle_cardiac_v": [
+			"心中静脉（心室之间的后沟）",
+			"心中静脉"
+		],
+		"inf_lv_v": [
+			"左心室下静脉（左室后静脉）",
+			"左心室下静脉"
+		],
+		"asc_aorta": [
+			"升主动脉（第一段，发出冠状动脉）",
+			"升主动脉"
+		],
+		"aortic_arch": [
+			"主动脉弓（发出通往头和上肢的三条分支）",
+			"主动脉弓"
+		],
+		"pulmonary_trunk": [
+			"肺动脉干（来自右心室的蓝色血液，分为左右两支）",
+			"肺动脉干"
+		],
+		"pulm_artery": [
+			"肺动脉（每侧肺一条）",
+			"肺动脉"
+		],
+		"lobar_pa": [
+			"右肺叶动脉（上、中、下）",
+			"右肺叶动脉"
+		],
+		"segmental_pa": [
+			"肺段动脉（每个肺段一条）",
+			"肺段动脉"
+		],
+		"sup_pv": [
+			"上肺静脉"
+		],
+		"inf_pv": [
+			"下肺静脉"
+		],
+		"segmental_pv": [
+			"肺静脉的分支（每个肺段一条）",
+			"肺段静脉"
+		],
+		"svc": [
+			"上腔静脉（送回头部和上肢的血液）",
+			"上腔静脉"
+		],
+		"ivc": [
+			"下腔静脉（送回膈以下的血液）",
+			"下腔静脉"
+		],
+		"common_carotid": [
+			"颈总动脉（颈部的脉搏）",
+			"颈总动脉"
+		],
+		"ext_carotid": [
+			"颈外动脉（面部、头皮、下颌）",
+			"颈外动脉"
+		],
+		"int_carotid": [
+			"颈内动脉（到脑和眼，在颈部不分支）",
+			"颈内动脉"
+		],
+		"vertebral_a": [
+			"椎动脉（穿过颈椎的孔上行到脑）",
+			"椎动脉"
+		],
+		"asc_pharyngeal": [
+			"咽升动脉（咽喉，颈动脉最细的分支）",
+			"咽升动脉"
+		],
+		"thyrocervical_trunk": [
+			"甲状颈干（锁骨下动脉发出的短干）",
+			"甲状颈干"
+		],
+		"inferior_thyroid": [
+			"甲状腺下动脉（甲状腺和甲状旁腺）",
+			"甲状腺下动脉"
+		],
+		"transverse_cervical": [
+			"颈横动脉（横过颈部到斜方肌）",
+			"颈横动脉"
+		],
+		"costocervical": [
+			"肋颈干（颈深部肌肉和上两个肋间隙）",
+			"肋颈干"
+		],
+		"int_jugular": [
+			"颈内静脉（脑的主要回流，在颈动脉旁）",
+			"颈内静脉"
+		],
+		"ext_jugular": [
+			"颈外静脉（颈部侧面能看到的那条）",
+			"颈外静脉"
+		],
+		"ant_jugular": [
+			"颈前静脉（颈前部）",
+			"颈前静脉"
+		],
+		"vertebral_v": [
+			"椎静脉（伴椎动脉）",
+			"椎静脉"
+		],
+		"sup_thyroid_v": [
+			"甲状腺上静脉"
+		],
+		"lingual_v": [
+			"舌静脉（舌）",
+			"舌静脉"
+		],
+		"facial_a_trunk": [
+			"面动脉（在咬肌前方的下颌上可摸到）",
+			"面动脉"
+		],
+		"labial_a": [
+			"唇动脉（嘴唇）",
+			"唇动脉"
+		],
+		"angular_a": [
+			"内眦动脉（面动脉的末端，在鼻和眼旁）",
+			"内眦动脉"
+		],
+		"submental_a": [
+			"颏下动脉（下巴下方）",
+			"颏下动脉"
+		],
+		"stemporal_trunk": [
+			"颞浅动脉（在太阳穴上方，耳前可摸到）",
+			"颞浅动脉"
+		],
+		"frontal_branch": [
+			"颞浅动脉额支（前额）",
+			"颞浅动脉额支"
+		],
+		"transverse_facial": [
+			"面横动脉（在颧骨下方横过面颊）",
+			"面横动脉"
+		],
+		"occipital_a": [
+			"枕动脉（后头皮）",
+			"枕动脉"
+		],
+		"maxillary_trunk": [
+			"上颌动脉（从颞下颌关节后方进入面部深处）",
+			"上颌动脉"
+		],
+		"inferior_alveolar": [
+			"下牙槽动脉（穿过下颌骨到下牙和下巴）",
+			"下牙槽动脉"
+		],
+		"deep_temporal": [
+			"颞深动脉（颞肌）",
+			"颞深动脉"
+		],
+		"buccal_a": [
+			"颊动脉（面颊）",
+			"颊动脉"
+		],
+		"post_sup_alveolar": [
+			"上牙槽后动脉（上后牙）",
+			"上牙槽后动脉"
+		],
+		"infraorbital": [
+			"眶下动脉（面颊和上前牙）",
+			"眶下动脉"
+		],
+		"palatine_a": [
+			"腭动脉（口腔顶部）",
+			"腭动脉"
+		],
+		"sphenopalatine": [
+			"蝶腭动脉（鼻腔，鼻出血的动脉）",
+			"蝶腭动脉"
+		],
+		"pterygoid_canal_a": [
+			"翼管动脉",
+			"翼管动脉"
+		],
+		"middle_meningeal": [
+			"脑膜中动脉（硬脑膜，太阳穴处颅骨骨折时撕裂）",
+			"脑膜中动脉"
+		],
+		"ophthalmic_trunk": [
+			"眼动脉（颈内动脉的第一支，进入眼眶）",
+			"眼动脉"
+		],
+		"central_retinal": [
+			"视网膜中央动脉（视网膜唯一的血供）",
+			"视网膜中央动脉"
+		],
+		"ciliary_a": [
+			"睫状动脉（眼球壁）",
+			"睫状动脉"
+		],
+		"lacrimal_a": [
+			"泪腺动脉（泪腺）",
+			"泪腺动脉"
+		],
+		"ethmoidal_a": [
+			"筛动脉（鼻腔顶部）",
+			"筛动脉"
+		],
+		"supraorbital_a": [
+			"眶上动脉（前额，出眼眶上方）",
+			"眶上动脉"
+		],
+		"supratrochlear_a": [
+			"滑车上动脉（前额，靠近中线）",
+			"滑车上动脉"
+		],
+		"facial_v_trunk": [
+			"面静脉（伴面动脉，无静脉瓣）",
+			"面静脉"
+		],
+		"angular_v": [
+			"内眦静脉（内眼角，与海绵窦相通）",
+			"内眦静脉"
+		],
+		"labial_v": [
+			"唇静脉（嘴唇）",
+			"唇静脉"
+		],
+		"submental_v": [
+			"颏下静脉（下巴下方）",
+			"颏下静脉"
+		],
+		"retromandibular_v": [
+			"下颌后静脉（下颌后方，在腮腺内）",
+			"下颌后静脉"
+		],
+		"stemporal_v": [
+			"颞浅静脉（太阳穴）",
+			"颞浅静脉"
+		],
+		"maxillary_v": [
+			"上颌静脉（面部深处）",
+			"上颌静脉"
+		],
+		"occipital_v": [
+			"枕静脉（后头皮）",
+			"枕静脉"
+		],
+		"post_auricular_v": [
+			"耳后静脉（耳后）",
+			"耳后静脉"
+		],
+		"ophthalmic_v": [
+			"眼静脉（从眼眶到海绵窦）",
+			"眼静脉"
+		],
+		"basilar": [
+			"基底动脉（两条椎动脉汇合，在脑桥下方走行）",
+			"基底动脉"
+		],
+		"pontine_branches": [
+			"基底动脉脑桥支（进入脑桥的细小分支）",
+			"基底动脉脑桥支"
+		],
+		"aca_trunk": [
+			"大脑前动脉（在两半球之间向前上方走行）",
+			"大脑前动脉"
+		],
+		"pericallosal": [
+			"胼周动脉（沿胼胝体上面）",
+			"胼周动脉"
+		],
+		"callosomarginal": [
+			"胼缘动脉（额叶内侧面）",
+			"胼缘动脉"
+		],
+		"orbitofrontal_a": [
+			"眶额支（额叶下面）",
+			"大脑前动脉眶额支"
+		],
+		"acom": [
+			"前交通动脉（连接两条大脑前动脉的短动脉，最常见的动脉瘤部位）",
+			"前交通动脉"
+		],
+		"mca_m1": [
+			"大脑中动脉 M1 段（主干，向外侧沟走行）",
+			"大脑中动脉（M1）"
+		],
+		"mca_m2": [
+			"大脑中动脉 M2 段（岛叶支，在外侧沟深处）",
+			"大脑中动脉（M2）"
+		],
+		"mca_m3": [
+			"大脑中动脉 M3 段（出外侧沟到表面）",
+			"大脑中动脉（M3）"
+		],
+		"mca_cortical": [
+			"大脑中动脉皮质支（额、顶、颞）",
+			"大脑中动脉皮质支"
+		],
+		"striate": [
+			"豆纹动脉（细小的深穿支，高血压时出血的那些）",
+			"外侧纹状体动脉"
+		],
+		"pca_trunk": [
+			"大脑后动脉（绕中脑到脑的后部）",
+			"大脑后动脉"
+		],
+		"pca_branches": [
+			"大脑后动脉枕支（视觉皮质）",
+			"大脑后动脉枕支"
+		],
+		"pcom": [
+			"后交通动脉（连接颈内动脉系和椎基底动脉系）",
+			"后交通动脉"
+		],
+		"sca": [
+			"小脑上动脉（小脑上面）",
+			"小脑上动脉"
+		],
+		"aica": [
+			"小脑下前动脉（AICA，小脑前下面和内耳）",
+			"小脑下前动脉"
+		],
+		"pica": [
+			"小脑下后动脉（PICA，小脑后部和延髓外侧）",
+			"小脑下后动脉"
+		],
+		"ant_spinal": [
+			"脊髓前动脉（沿脊髓前面下行）",
+			"脊髓前动脉"
+		],
+		"sss": [
+			"上矢状窦（沿颅顶从前到后）",
+			"上矢状窦"
+		],
+		"iss": [
+			"下矢状窦（大脑镰下缘）",
+			"下矢状窦"
+		],
+		"straight_sinus": [
+			"直窦（把下矢状窦连到颅后部）",
+			"直窦"
+		],
+		"transverse_sinus": [
+			"横窦（沿颅后部横行）",
+			"横窦"
+		],
+		"sigmoid_sinus": [
+			"乙状窦（呈 S 形弯曲下行到颈内静脉）",
+			"乙状窦"
+		],
+		"cavernous_sinus": [
+			"海绵窦（在垂体旁，颈内动脉和眼的神经从中穿过）",
+			"海绵窦"
+		],
+		"intercavernous": [
+			"海绵间窦（绕垂体连接两侧海绵窦）",
+			"海绵间窦"
+		],
+		"petrosal_sinuses": [
+			"岩窦（沿颞骨岩部）",
+			"岩窦"
+		],
+		"occipital_sinus": [
+			"枕窦（较小，在颅底后部）",
+			"枕窦"
+		],
+		"basilar_plexus": [
+			"基底静脉丛（斜坡上的静脉网）",
+			"基底静脉丛"
+		],
+		"brachiocephalic_trunk": [
+			"头臂干（主动脉弓的第一支，到右上肢和头的右侧）",
+			"头臂干"
+		],
+		"subclavian_a": [
+			"锁骨下动脉（在锁骨下方通往上肢）",
+			"锁骨下动脉"
+		],
+		"thoracic_aorta": [
+			"胸主动脉（胸部的降主动脉，在脊柱左侧）",
+			"胸主动脉"
+		],
+		"post_intercostal_a": [
+			"肋间后动脉（来自主动脉，每根肋骨下一条）",
+			"肋间后动脉"
+		],
+		"sup_phrenic_a": [
+			"膈上动脉（膈的上面）",
+			"膈上动脉"
+		],
+		"int_thoracic_trunk": [
+			"胸廓内动脉（沿胸骨旁胸壁内面下行）",
+			"胸廓内动脉"
+		],
+		"sup_epigastric_a": [
+			"腹壁上动脉（进入腹直肌鞘）",
+			"腹壁上动脉"
+		],
+		"musculophrenic_a": [
+			"肌膈动脉（沿肋弓到膈）",
+			"肌膈动脉"
+		],
+		"brachiocephalic_v": [
+			"头臂静脉（颈内静脉＋锁骨下静脉，两侧汇合成上腔静脉）",
+			"头臂静脉"
+		],
+		"subclavian_v": [
+			"锁骨下静脉（上肢的血液，在锁骨下方）",
+			"锁骨下静脉"
+		],
+		"azygos_v": [
+			"奇静脉（沿脊柱右侧上行注入上腔静脉）",
+			"奇静脉"
+		],
+		"hemiazygos_v": [
+			"半奇静脉（左侧，胸部下段）",
+			"半奇静脉"
+		],
+		"acc_hemiazygos_v": [
+			"副半奇静脉（左侧，胸部上段）",
+			"副半奇静脉"
+		],
+		"sup_intercostal_v": [
+			"肋间上静脉（上方的肋间隙）",
+			"肋间上静脉"
+		],
+		"subcostal_v": [
+			"肋下静脉（最后一根肋骨下方）",
+			"肋下静脉"
+		],
+		"asc_lumbar_v": [
+			"腰升静脉（把腰静脉连到奇静脉系）",
+			"腰升静脉"
+		],
+		"int_thoracic_v": [
+			"胸廓内静脉（伴动脉，注入头臂静脉）",
+			"胸廓内静脉"
+		],
+		"sup_phrenic_v": [
+			"右膈上静脉"
+		],
+		"abdominal_aorta": [
+			"腹主动脉（从膈到 L4 分叉）",
+			"腹主动脉"
+		],
+		"celiac_trunk": [
+			"腹腔干（短而粗，第一个不成对分支，在 T12）",
+			"腹腔干"
+		],
+		"left_gastric": [
+			"胃左动脉（胃小弯）",
+			"胃左动脉"
+		],
+		"splenic_a": [
+			"脾动脉（沿胰腺蜿蜒到脾）",
+			"脾动脉"
+		],
+		"hepatic_a": [
+			"肝总动脉和肝固有动脉（肝）",
+			"肝动脉"
+		],
+		"gastroduodenal": [
+			"胃十二指肠动脉（在十二指肠后方，可被溃疡侵蚀）",
+			"胃十二指肠动脉"
+		],
+		"sma_trunk": [
+			"肠系膜上动脉（在 L1，呈扇形进入肠系膜）",
+			"肠系膜上动脉"
+		],
+		"ileocolic": [
+			"回结肠动脉（盲肠、阑尾、回肠末端）",
+			"回结肠动脉"
+		],
+		"right_colic": [
+			"右结肠动脉（升结肠）",
+			"右结肠动脉"
+		],
+		"middle_colic": [
+			"中结肠动脉（横结肠）",
+			"中结肠动脉"
+		],
+		"inf_pancreaticoduodenal": [
+			"胰十二指肠下动脉（胰头和十二指肠）",
+			"胰十二指肠下动脉"
+		],
+		"ima_trunk": [
+			"肠系膜下动脉（在 L3，到左半结肠）",
+			"肠系膜下动脉"
+		],
+		"left_colic": [
+			"左结肠动脉（降结肠）",
+			"左结肠动脉"
+		],
+		"sigmoid_a": [
+			"乙状结肠动脉（乙状结肠）",
+			"乙状结肠动脉"
+		],
+		"sup_rectal": [
+			"直肠上动脉（肠系膜下动脉的末端，直肠）",
+			"直肠上动脉"
+		],
+		"marginal_a": [
+			"边缘动脉（Drummond 边缘动脉，沿结肠连接所有结肠动脉）",
+			"边缘动脉"
+		],
+		"renal_a_trunk": [
+			"肾动脉（右侧的从下腔静脉后方经过）",
+			"肾动脉"
+		],
+		"renal_divisions": [
+			"肾动脉前支和后支",
+			"肾动脉分支"
+		],
+		"intrarenal_a": [
+			"肾内动脉（段动脉和叶间动脉，在肾内）",
+			"肾内动脉"
+		],
+		"gonadal_a": [
+			"睾丸动脉（性腺动脉，细长，直接发自主动脉）",
+			"睾丸动脉"
+		],
+		"inf_suprarenal": [
+			"肾上腺下动脉（肾上腺，发自肾动脉）",
+			"肾上腺下动脉"
+		],
+		"inf_phrenic_a": [
+			"膈下动脉（膈的下面）",
+			"膈下动脉"
+		],
+		"lumbar_a": [
+			"腰动脉（从主动脉后面发出四对）",
+			"腰动脉"
+		],
+		"renal_v": [
+			"肾静脉（左侧的较长，从肠系膜上动脉下方穿过）",
+			"肾静脉"
+		],
+		"intrarenal_v": [
+			"肾内静脉（在肾内）",
+			"肾内静脉"
+		],
+		"hepatic_v": [
+			"肝静脉（从肝到下腔静脉，就在膈下方）",
+			"肝静脉"
+		],
+		"gonadal_v": [
+			"睾丸静脉（性腺静脉，左侧注入肾静脉）",
+			"睾丸静脉"
+		],
+		"lumbar_v": [
+			"腰静脉（注入下腔静脉）",
+			"腰静脉"
+		],
+		"portal_v": [
+			"肝门静脉（肠道的全部血液，送入肝）",
+			"肝门静脉"
+		],
+		"smv": [
+			"肠系膜上静脉（小肠和右半结肠）",
+			"肠系膜上静脉"
+		],
+		"splenic_v": [
+			"脾静脉（在胰腺后方，与肠系膜上静脉汇合成门静脉）",
+			"脾静脉"
+		],
+		"imv": [
+			"肠系膜下静脉（左半结肠，注入脾静脉）",
+			"肠系膜下静脉"
+		],
+		"portal_tribs": [
+			"门静脉系属支（结肠、乙状结肠和胃网膜静脉）",
+			"门静脉属支"
+		],
+		"common_iliac_a": [
+			"髂总动脉（主动脉的两条终支）",
+			"髂总动脉"
+		],
+		"external_iliac_a": [
+			"髂外动脉（沿骨盆边缘，延续为股动脉）",
+			"髂外动脉"
+		],
+		"int_iliac_trunk": [
+			"髂内动脉（进入盆腔，分前干和后干）",
+			"髂内动脉"
+		],
+		"sup_gluteal_a": [
+			"臀上动脉（穿出坐骨大切迹到臀部）",
+			"臀上动脉"
+		],
+		"inf_gluteal_a": [
+			"臀下动脉（臀部下方）",
+			"臀下动脉"
+		],
+		"obturator_a": [
+			"闭孔动脉（穿过闭孔管到大腿内侧）",
+			"闭孔动脉"
+		],
+		"int_pudendal_a": [
+			"阴部内动脉（会阴和外生殖器）",
+			"阴部内动脉"
+		],
+		"iliolumbar_a": [
+			"髂腰动脉（返回髂窝和下背部）",
+			"髂腰动脉"
+		],
+		"penile_a": [
+			"阴茎的动脉（背动脉和深动脉）",
+			"阴茎动脉"
+		],
+		"inf_epigastric_a": [
+			"腹壁下动脉（在腹直肌后方上行，疝的标志）",
+			"腹壁下动脉"
+		],
+		"median_sacral": [
+			"骶正中动脉（主动脉的尾巴，沿骶骨下行）",
+			"骶正中动脉"
+		],
+		"common_iliac_v": [
+			"髂总静脉（两侧在 L5 汇合成下腔静脉）",
+			"髂总静脉"
+		],
+		"external_iliac_v": [
+			"髂外静脉（股静脉延续入骨盆）",
+			"髂外静脉"
+		],
+		"int_iliac_v_trunk": [
+			"髂内静脉（引流盆腔）",
+			"髂内静脉"
+		],
+		"gluteal_v": [
+			"臀静脉（臀部）",
+			"臀静脉"
+		],
+		"int_pudendal_v": [
+			"阴部内静脉（会阴）",
+			"阴部内静脉"
+		],
+		"lateral_sacral_v": [
+			"骶外侧静脉（骶骨前面）",
+			"骶外侧静脉"
+		],
+		"iliolumbar_v": [
+			"髂腰静脉"
+		],
+		"penile_v": [
+			"阴茎背静脉（深和浅）",
+			"阴茎背静脉"
+		],
+		"inf_epigastric_v": [
+			"腹壁下静脉"
+		],
+		"axillary_trunk": [
+			"腋动脉（锁骨下动脉在第一肋处改名，穿过腋窝）",
+			"腋动脉"
+		],
+		"thoracoacromial": [
+			"胸肩峰动脉（到胸部和肩部肌肉的短干）",
+			"胸肩峰动脉"
+		],
+		"lateral_thoracic_a": [
+			"胸外侧动脉（沿胸侧壁下行，乳房）",
+			"胸外侧动脉"
+		],
+		"subscapular_a": [
+			"肩胛下动脉（及其旋肩胛支和胸背支）",
+			"肩胛下动脉"
+		],
+		"circumflex_humeral": [
+			"旋肱动脉（绕肱骨外科颈）",
+			"旋肱动脉"
+		],
+		"suprascapular_a": [
+			"肩胛上动脉（越过肩胛切迹到肩胛骨的肌肉）",
+			"肩胛上动脉"
+		],
+		"brachial_trunk": [
+			"肱动脉（上臂内侧，在肘窝横纹处可摸到）",
+			"肱动脉"
+		],
+		"deep_brachial": [
+			"肱深动脉（伴桡神经绕到后面螺旋走行）",
+			"肱深动脉"
+		],
+		"collateral_a": [
+			"肘关节侧副动脉（关节周围的血管网）",
+			"上臂侧副动脉"
+		],
+		"cephalic_v": [
+			"头静脉（上臂外侧，沿沟上行到肩）",
+			"头静脉"
+		],
+		"basilic_v": [
+			"贵要静脉（上臂内侧，延续为腋静脉）",
+			"贵要静脉"
+		],
+		"median_cubital": [
+			"肘正中静脉（肘部抽血的静脉）",
+			"肘正中静脉"
+		],
+		"axillary_v": [
+			"腋静脉（腋窝，延续为锁骨下静脉）",
+			"腋静脉"
+		],
+		"brachial_v": [
+			"肱静脉（两条，在动脉两侧）",
+			"肱静脉"
+		],
+		"circumflex_humeral_v": [
+			"旋肱静脉"
+		],
+		"subscapular_v": [
+			"肩胛下静脉（伴旋肩胛静脉和胸背静脉）",
+			"肩胛下静脉"
+		],
+		"lateral_thoracic_v": [
+			"胸外侧静脉"
+		],
+		"suprascapular_v": [
+			"肩胛上静脉（肩胛骨上方）",
+			"肩胛上静脉"
+		],
+		"radial_trunk": [
+			"桡动脉（前臂拇指侧，在手腕可摸到）",
+			"桡动脉"
+		],
+		"palmar_carpal_r": [
+			"桡动脉掌侧腕支",
+			"桡动脉掌侧腕支"
+		],
+		"dorsal_carpal_arch": [
+			"腕背弓（手腕背面的血管网）",
+			"腕背动脉网"
+		],
+		"deep_palmar_arch": [
+			"掌深弓（主要来自桡动脉，在肌腱下方）",
+			"掌深弓"
+		],
+		"ulnar_trunk": [
+			"尺动脉（前臂小指侧）",
+			"尺动脉"
+		],
+		"ulnar_recurrent": [
+			"尺侧返动脉（返回肘部）",
+			"尺侧返动脉"
+		],
+		"common_interosseous": [
+			"骨间总动脉（较短，发自尺动脉）",
+			"骨间总动脉"
+		],
+		"post_interosseous": [
+			"骨间后动脉（前臂背面）",
+			"骨间后动脉"
+		],
+		"dorsal_carpal_u": [
+			"尺动脉腕背支",
+			"尺动脉腕背支"
+		],
+		"superficial_palmar_arch": [
+			"掌浅弓（主要来自尺动脉，就在手掌皮下）",
+			"掌浅弓"
+		],
+		"digital_a_hand": [
+			"手指动脉（沿每根手指的两侧）",
+			"手指动脉"
+		],
+		"forearm_deep_v": [
+			"桡静脉和尺静脉（深静脉，成对，伴动脉）",
+			"桡静脉和尺静脉"
+		],
+		"median_antebrachial_v": [
+			"前臂正中静脉（前臂前面中间）",
+			"前臂正中静脉"
+		],
+		"dorsal_venous_network": [
+			"手背静脉网（头静脉和贵要静脉的起点）",
+			"手背静脉网"
+		],
+		"palmar_venous": [
+			"掌静脉弓（伴动脉弓）",
+			"掌静脉弓"
+		],
+		"femoral_trunk": [
+			"股动脉（髂外动脉在腹股沟韧带下方改名）",
+			"股动脉"
+		],
+		"deep_femoral": [
+			"股深动脉（大腿肌肉的大部分）",
+			"股深动脉"
+		],
+		"circumflex_femoral": [
+			"旋股动脉（绕股骨颈，内侧的供应股骨头）",
+			"旋股动脉"
+		],
+		"perforating_a": [
+			"穿动脉（穿过大收肌到腘绳肌）",
+			"穿动脉"
+		],
+		"superficial_femoral_br": [
+			"股动脉浅支（腹壁浅动脉和阴部外动脉）",
+			"股动脉浅支"
+		],
+		"femoral_v": [
+			"股静脉（腹股沟处在股动脉内侧）",
+			"股静脉"
+		],
+		"deep_femoral_v": [
+			"股深静脉（大腿深部的静脉）",
+			"股深静脉"
+		],
+		"great_saphenous": [
+			"大隐静脉（下肢内侧，从踝到腹股沟，最长的静脉，用于搭桥）",
+			"大隐静脉"
+		],
+		"circumflex_femoral_v": [
+			"旋股静脉"
+		],
+		"external_pudendal_v": [
+			"阴部外静脉（注入大隐静脉）",
+			"阴部外静脉"
+		],
+		"superficial_epigastric_v": [
+			"腹壁浅静脉（下腹部皮肤，注入大隐静脉）",
+			"腹壁浅静脉"
+		],
+		"perforating_v": [
+			"穿静脉（连接浅静脉和深静脉）",
+			"穿静脉"
+		],
+		"popliteal_a": [
+			"腘动脉（膝后，腘窝里最深的结构）",
+			"腘动脉"
+		],
+		"genicular_a": [
+			"膝动脉（膝周围的血管网）",
+			"膝动脉"
+		],
+		"anterior_tibial": [
+			"胫前动脉（穿过骨间膜，沿小腿前面下行）",
+			"胫前动脉"
+		],
+		"post_tibial_trunk": [
+			"胫后动脉（沿小腿后面下行，到内踝后方）",
+			"胫后动脉"
+		],
+		"calcaneal_pt": [
+			"胫后动脉跟支（足跟）",
+			"胫后动脉跟支"
+		],
+		"fibular_a": [
+			"腓动脉（沿腓骨旁小腿外侧下行）",
+			"腓动脉"
+		],
+		"dp_trunk": [
+			"足背动脉（胫前动脉越过足背的延续）",
+			"足背动脉"
+		],
+		"lateral_tarsal": [
+			"跗外侧动脉（横过足背）",
+			"跗外侧动脉"
+		],
+		"arcuate_a": [
+			"弓状动脉和跖背动脉（从足背到脚趾）",
+			"弓状动脉和跖背动脉"
+		],
+		"deep_plantar_a": [
+			"足底深动脉（钻入第一、二跖骨之间，完成足底弓）",
+			"足底深动脉"
+		],
+		"medial_plantar_a": [
+			"足底内侧动脉（足底内侧）",
+			"足底内侧动脉"
+		],
+		"lateral_plantar_a": [
+			"足底外侧动脉（足底外侧，再弯曲形成足底弓）",
+			"足底外侧动脉"
+		],
+		"plantar_arch": [
+			"足底弓和趾动脉（在足底深处，通往脚趾）",
+			"足底弓和趾足底动脉"
+		],
+		"popliteal_v": [
+			"腘静脉（膝后，在动脉和神经之间）",
+			"腘静脉"
+		],
+		"small_saphenous": [
+			"小隐静脉（沿小腿后面上行注入腘静脉）",
+			"小隐静脉"
+		],
+		"deep_leg_v": [
+			"小腿深静脉（胫静脉和腓静脉，与动脉成对，深静脉血栓的起点）",
+			"小腿深静脉"
+		],
+		"genicular_v": [
+			"膝静脉（膝周围）",
+			"膝静脉"
+		],
+		"dorsal_venous_arch": [
+			"足背静脉弓（大隐静脉和小隐静脉的起点）",
+			"足背静脉弓"
+		],
+		"plantar_v": [
+			"足底静脉（足底的泵，每走一步都被挤压）",
+			"足底静脉"
+		]
+	},
+	"groups": {
+		"ra": [
+			"右心房（接收来自全身的蓝色血液）",
+			"右心房"
+		],
+		"rv": [
+			"右心室（泵向肺部）",
+			"右心室"
+		],
+		"la": [
+			"左心房（接收来自肺的红色血液）",
+			"左心房"
+		],
+		"lv": [
+			"左心室（泵向全身，壁最厚）",
+			"左心室"
+		],
+		"papillary": [
+			"乳头肌（借腱索保持瓣叶关闭）",
+			"乳头肌"
+		],
+		"aortic_valve": [
+			"主动脉瓣（三个瓣叶，左心室到主动脉）",
+			"主动脉瓣"
+		],
+		"pulmonary_valve": [
+			"肺动脉瓣（三个瓣叶，右心室到肺动脉干）",
+			"肺动脉瓣"
+		],
+		"tricuspid": [
+			"三尖瓣（右房室瓣）",
+			"三尖瓣"
+		],
+		"mitral": [
+			"二尖瓣（左房室瓣，僧帽瓣）",
+			"二尖瓣"
+		],
+		"lca": [
+			"左冠状动脉（左心室的大部分）",
+			"左冠状动脉"
+		],
+		"rca": [
+			"右冠状动脉（右侧和下面，心脏的起搏点）",
+			"右冠状动脉"
+		],
+		"coronary_sinus": [
+			"冠状窦（把心脏自身的静脉血收集到右心房）",
+			"冠状窦"
+		],
+		"cardiac_veins": [
+			"心静脉（心大、心中和心下静脉）",
+			"心静脉"
+		],
+		"asc_aorta": [
+			"升主动脉（第一段，发出冠状动脉）",
+			"升主动脉"
+		],
+		"aortic_arch": [
+			"主动脉弓（发出通往头和上肢的三条分支）",
+			"主动脉弓"
+		],
+		"pulmonary_trunk": [
+			"肺动脉干（来自右心室的蓝色血液，分为左右两支）",
+			"肺动脉干"
+		],
+		"pulmonary_arteries": [
+			"肺动脉（把蓝色血液送到肺）",
+			"肺动脉"
+		],
+		"pulmonary_veins": [
+			"肺静脉（四条，把红色血液送回左心房）",
+			"肺静脉"
+		],
+		"svc": [
+			"上腔静脉（送回头部和上肢的血液）",
+			"上腔静脉"
+		],
+		"ivc": [
+			"下腔静脉（送回膈以下的血液）",
+			"下腔静脉"
+		],
+		"common_carotid": [
+			"颈总动脉（颈部的脉搏）",
+			"颈总动脉"
+		],
+		"ext_carotid": [
+			"颈外动脉（面部、头皮、下颌）",
+			"颈外动脉"
+		],
+		"int_carotid": [
+			"颈内动脉（到脑和眼，在颈部不分支）",
+			"颈内动脉"
+		],
+		"vertebral_a": [
+			"椎动脉（穿过颈椎的孔上行到脑）",
+			"椎动脉"
+		],
+		"asc_pharyngeal": [
+			"咽升动脉（咽喉，颈动脉最细的分支）",
+			"咽升动脉"
+		],
+		"thyrocervical": [
+			"甲状颈干及其分支",
+			"甲状颈干"
+		],
+		"costocervical": [
+			"肋颈干（颈深部肌肉和上两个肋间隙）",
+			"肋颈干"
+		],
+		"int_jugular": [
+			"颈内静脉（脑的主要回流，在颈动脉旁）",
+			"颈内静脉"
+		],
+		"ext_jugular": [
+			"颈外静脉（颈部侧面能看到的那条）",
+			"颈外静脉"
+		],
+		"ant_jugular": [
+			"颈前静脉（颈前部）",
+			"颈前静脉"
+		],
+		"vertebral_v": [
+			"椎静脉（伴椎动脉）",
+			"椎静脉"
+		],
+		"sup_thyroid_v": [
+			"甲状腺上静脉"
+		],
+		"lingual_v": [
+			"舌静脉（舌）",
+			"舌静脉"
+		],
+		"facial_a": [
+			"面动脉（绕过下颌蜿蜒到眼角）",
+			"面动脉"
+		],
+		"sup_temporal": [
+			"颞浅动脉（耳前的脉搏）",
+			"颞浅动脉"
+		],
+		"occipital_a": [
+			"枕动脉（后头皮）",
+			"枕动脉"
+		],
+		"maxillary": [
+			"上颌动脉（面部深处：下颌、牙齿、鼻、腭）",
+			"上颌动脉"
+		],
+		"middle_meningeal": [
+			"脑膜中动脉（硬脑膜，太阳穴处颅骨骨折时撕裂）",
+			"脑膜中动脉"
+		],
+		"ophthalmic": [
+			"眼动脉（眼和前额）",
+			"眼动脉"
+		],
+		"facial_v": [
+			"面静脉（把面部血液引流到颈内静脉）",
+			"面静脉"
+		],
+		"retromandibular_v": [
+			"下颌后静脉（下颌后方，在腮腺内）",
+			"下颌后静脉"
+		],
+		"stemporal_v": [
+			"颞浅静脉（太阳穴）",
+			"颞浅静脉"
+		],
+		"maxillary_v": [
+			"上颌静脉（面部深处）",
+			"上颌静脉"
+		],
+		"occipital_v": [
+			"枕静脉（后头皮）",
+			"枕静脉"
+		],
+		"post_auricular_v": [
+			"耳后静脉（耳后）",
+			"耳后静脉"
+		],
+		"ophthalmic_v": [
+			"眼静脉（从眼眶到海绵窦）",
+			"眼静脉"
+		],
+		"basilar": [
+			"基底动脉（两条椎动脉汇合，在脑桥下方走行）",
+			"基底动脉"
+		],
+		"pontine_branches": [
+			"基底动脉脑桥支（进入脑桥的细小分支）",
+			"基底动脉脑桥支"
+		],
+		"aca": [
+			"大脑前动脉（额叶内侧面，下肢）",
+			"大脑前动脉"
+		],
+		"acom": [
+			"前交通动脉（连接两条大脑前动脉的短动脉，最常见的动脉瘤部位）",
+			"前交通动脉"
+		],
+		"mca": [
+			"大脑中动脉（大脑外侧面，最常发生卒中的动脉）",
+			"大脑中动脉"
+		],
+		"pca": [
+			"大脑后动脉（枕叶，视觉）",
+			"大脑后动脉"
+		],
+		"pcom": [
+			"后交通动脉（连接颈内动脉系和椎基底动脉系）",
+			"后交通动脉"
+		],
+		"cerebellar": [
+			"小脑动脉（小脑上、小脑下前、小脑下后）",
+			"小脑动脉"
+		],
+		"ant_spinal": [
+			"脊髓前动脉（沿脊髓前面下行）",
+			"脊髓前动脉"
+		],
+		"dural_sinuses": [
+			"硬脑膜窦（脑的引流通道）",
+			"硬脑膜窦"
+		],
+		"brachiocephalic_trunk": [
+			"头臂干（主动脉弓的第一支，到右上肢和头的右侧）",
+			"头臂干"
+		],
+		"subclavian_a": [
+			"锁骨下动脉（在锁骨下方通往上肢）",
+			"锁骨下动脉"
+		],
+		"thoracic_aorta": [
+			"胸主动脉（胸部的降主动脉，在脊柱左侧）",
+			"胸主动脉"
+		],
+		"post_intercostal_a": [
+			"肋间后动脉（来自主动脉，每根肋骨下一条）",
+			"肋间后动脉"
+		],
+		"sup_phrenic_a": [
+			"膈上动脉（膈的上面）",
+			"膈上动脉"
+		],
+		"internal_thoracic": [
+			"胸廓内动脉（胸骨后方，搭桥手术用的动脉）",
+			"胸廓内动脉"
+		],
+		"brachiocephalic_v": [
+			"头臂静脉（颈内静脉＋锁骨下静脉，两侧汇合成上腔静脉）",
+			"头臂静脉"
+		],
+		"subclavian_v": [
+			"锁骨下静脉（上肢的血液，在锁骨下方）",
+			"锁骨下静脉"
+		],
+		"azygos": [
+			"奇静脉系（把胸壁的血液引流到上腔静脉）",
+			"奇静脉系"
+		],
+		"int_thoracic_v": [
+			"胸廓内静脉（伴动脉，注入头臂静脉）",
+			"胸廓内静脉"
+		],
+		"sup_phrenic_v": [
+			"右膈上静脉"
+		],
+		"abdominal_aorta": [
+			"腹主动脉（从膈到 L4 分叉）",
+			"腹主动脉"
+		],
+		"celiac": [
+			"腹腔干（胃、肝、脾、胰）",
+			"腹腔干"
+		],
+		"sma": [
+			"肠系膜上动脉（小肠和右半结肠）",
+			"肠系膜上动脉"
+		],
+		"ima": [
+			"肠系膜下动脉（左半结肠和直肠）",
+			"肠系膜下动脉"
+		],
+		"renal_a": [
+			"肾动脉（每侧肾一条，各占心输出量的五分之一）",
+			"肾动脉"
+		],
+		"gonadal_a": [
+			"睾丸动脉（性腺动脉，细长，直接发自主动脉）",
+			"睾丸动脉"
+		],
+		"inf_suprarenal": [
+			"肾上腺下动脉（肾上腺，发自肾动脉）",
+			"肾上腺下动脉"
+		],
+		"inf_phrenic_a": [
+			"膈下动脉（膈的下面）",
+			"膈下动脉"
+		],
+		"lumbar_a": [
+			"腰动脉（从主动脉后面发出四对）",
+			"腰动脉"
+		],
+		"renal_v": [
+			"肾静脉（左侧的较长，从肠系膜上动脉下方穿过）",
+			"肾静脉"
+		],
+		"intrarenal_v": [
+			"肾内静脉（在肾内）",
+			"肾内静脉"
+		],
+		"hepatic_v": [
+			"肝静脉（从肝到下腔静脉，就在膈下方）",
+			"肝静脉"
+		],
+		"gonadal_v": [
+			"睾丸静脉（性腺静脉，左侧注入肾静脉）",
+			"睾丸静脉"
+		],
+		"lumbar_v": [
+			"腰静脉（注入下腔静脉）",
+			"腰静脉"
+		],
+		"portal": [
+			"肝门静脉系（把肠道血液送到肝）",
+			"肝门静脉系"
+		],
+		"common_iliac_a": [
+			"髂总动脉（主动脉的两条终支）",
+			"髂总动脉"
+		],
+		"external_iliac_a": [
+			"髂外动脉（沿骨盆边缘，延续为股动脉）",
+			"髂外动脉"
+		],
+		"internal_iliac": [
+			"髂内动脉（盆腔脏器和臀部）",
+			"髂内动脉"
+		],
+		"inf_epigastric_a": [
+			"腹壁下动脉（在腹直肌后方上行，疝的标志）",
+			"腹壁下动脉"
+		],
+		"median_sacral": [
+			"骶正中动脉（主动脉的尾巴，沿骶骨下行）",
+			"骶正中动脉"
+		],
+		"common_iliac_v": [
+			"髂总静脉（两侧在 L5 汇合成下腔静脉）",
+			"髂总静脉"
+		],
+		"external_iliac_v": [
+			"髂外静脉（股静脉延续入骨盆）",
+			"髂外静脉"
+		],
+		"internal_iliac_v": [
+			"髂内静脉（及其属支）",
+			"髂内静脉"
+		],
+		"penile_v": [
+			"阴茎背静脉（深和浅）",
+			"阴茎背静脉"
+		],
+		"inf_epigastric_v": [
+			"腹壁下静脉"
+		],
+		"axillary": [
+			"腋动脉（穿过腋窝）",
+			"腋动脉"
+		],
+		"brachial": [
+			"肱动脉（量血压时绑袖带的动脉）",
+			"肱动脉"
+		],
+		"cephalic_v": [
+			"头静脉（上臂外侧，沿沟上行到肩）",
+			"头静脉"
+		],
+		"basilic_v": [
+			"贵要静脉（上臂内侧，延续为腋静脉）",
+			"贵要静脉"
+		],
+		"median_cubital": [
+			"肘正中静脉（肘部抽血的静脉）",
+			"肘正中静脉"
+		],
+		"axillary_v": [
+			"腋静脉（腋窝，延续为锁骨下静脉）",
+			"腋静脉"
+		],
+		"brachial_v": [
+			"肱静脉（两条，在动脉两侧）",
+			"肱静脉"
+		],
+		"circumflex_humeral_v": [
+			"旋肱静脉"
+		],
+		"subscapular_v": [
+			"肩胛下静脉（伴旋肩胛静脉和胸背静脉）",
+			"肩胛下静脉"
+		],
+		"lateral_thoracic_v": [
+			"胸外侧静脉"
+		],
+		"suprascapular_v": [
+			"肩胛上静脉（肩胛骨上方）",
+			"肩胛上静脉"
+		],
+		"radial": [
+			"桡动脉（手腕的脉搏）",
+			"桡动脉"
+		],
+		"ulnar": [
+			"尺动脉（前臂内侧，手掌的大部分）",
+			"尺动脉"
+		],
+		"digital_a_hand": [
+			"手指动脉（沿每根手指的两侧）",
+			"手指动脉"
+		],
+		"forearm_deep_v": [
+			"桡静脉和尺静脉（深静脉，成对，伴动脉）",
+			"桡静脉和尺静脉"
+		],
+		"median_antebrachial_v": [
+			"前臂正中静脉（前臂前面中间）",
+			"前臂正中静脉"
+		],
+		"dorsal_venous_network": [
+			"手背静脉网（头静脉和贵要静脉的起点）",
+			"手背静脉网"
+		],
+		"palmar_venous": [
+			"掌静脉弓（伴动脉弓）",
+			"掌静脉弓"
+		],
+		"femoral": [
+			"股动脉（腹股沟的脉搏）",
+			"股动脉"
+		],
+		"femoral_v": [
+			"股静脉（腹股沟处在股动脉内侧）",
+			"股静脉"
+		],
+		"deep_femoral_v": [
+			"股深静脉（大腿深部的静脉）",
+			"股深静脉"
+		],
+		"great_saphenous": [
+			"大隐静脉（下肢内侧，从踝到腹股沟，最长的静脉，用于搭桥）",
+			"大隐静脉"
+		],
+		"circumflex_femoral_v": [
+			"旋股静脉"
+		],
+		"external_pudendal_v": [
+			"阴部外静脉（注入大隐静脉）",
+			"阴部外静脉"
+		],
+		"superficial_epigastric_v": [
+			"腹壁浅静脉（下腹部皮肤，注入大隐静脉）",
+			"腹壁浅静脉"
+		],
+		"perforating_v": [
+			"穿静脉（连接浅静脉和深静脉）",
+			"穿静脉"
+		],
+		"popliteal_a": [
+			"腘动脉（膝后，腘窝里最深的结构）",
+			"腘动脉"
+		],
+		"genicular_a": [
+			"膝动脉（膝周围的血管网）",
+			"膝动脉"
+		],
+		"anterior_tibial": [
+			"胫前动脉（穿过骨间膜，沿小腿前面下行）",
+			"胫前动脉"
+		],
+		"post_tibial": [
+			"胫后动脉（内踝后方）",
+			"胫后动脉"
+		],
+		"fibular_a": [
+			"腓动脉（沿腓骨旁小腿外侧下行）",
+			"腓动脉"
+		],
+		"dorsalis_pedis": [
+			"足背动脉（足背的脉搏）",
+			"足背动脉"
+		],
+		"plantar": [
+			"足底动脉（足底：足底内侧、外侧动脉和足底弓）",
+			"足底动脉"
+		],
+		"popliteal_v": [
+			"腘静脉（膝后，在动脉和神经之间）",
+			"腘静脉"
+		],
+		"small_saphenous": [
+			"小隐静脉（沿小腿后面上行注入腘静脉）",
+			"小隐静脉"
+		],
+		"deep_leg_v": [
+			"小腿深静脉（胫静脉和腓静脉，与动脉成对，深静脉血栓的起点）",
+			"小腿深静脉"
+		],
+		"genicular_v": [
+			"膝静脉（膝周围）",
+			"膝静脉"
+		],
+		"dorsal_venous_arch": [
+			"足背静脉弓（大隐静脉和小隐静脉的起点）",
+			"足背静脉弓"
+		],
+		"plantar_v": [
+			"足底静脉（足底的泵，每走一步都被挤压）",
+			"足底静脉"
+		]
+	},
+	"regions": {
+		"heart": "心脏",
+		"head": "头颈部",
+		"torso": "躯干",
+		"arm": "手臂",
+		"leg": "腿"
+	},
+	"subs": {
+		"chambers": "心房和心室",
+		"valves": "瓣膜",
+		"coronary": "冠状血管",
+		"great": "大血管",
+		"neck": "颈部",
+		"face": "面部",
+		"brain": "脑",
+		"chest": "胸部",
+		"abdomen": "腹部",
+		"pelvis": "盆部",
+		"shoulder": "肩和上臂",
+		"forearm": "前臂和手",
+		"thigh": "髋和大腿",
+		"lowerleg": "小腿和足"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "右顶骨",
+		"b_parietal_bone_l": "左顶骨",
+		"b_frontal_bone": "额骨",
+		"b_occipital_bone": "枕骨",
+		"b_sphenoid_bone": "蝶骨",
+		"b_temporal_bone_r": "右颞骨",
+		"b_ethmoid_bone": "筛骨",
+		"b_inferior_nasal_concha_bone_r": "右下鼻甲",
+		"b_lacrimal_bone_r": "右泪骨",
+		"b_nasal_bone_r": "右鼻骨",
+		"b_maxilla_r": "右上颌骨",
+		"b_palatine_bone_r": "右腭骨",
+		"b_zygomatic_bone_r": "右颧骨",
+		"b_mandible": "下颌骨",
+		"b_hyoid_bone": "舌骨",
+		"b_malleus_r": "右锤骨",
+		"b_incus_r": "右砧骨",
+		"b_stapes_r": "右镫骨",
+		"b_atlas_c1": "寰椎（C1）",
+		"b_vertebra_c6": "第6颈椎",
+		"b_vertebra_c3": "第3颈椎",
+		"b_vertebra_c5": "第5颈椎",
+		"b_vertebra_c7": "第7颈椎",
+		"b_vertebra_c4": "第4颈椎",
+		"b_vertebra_t2": "第2胸椎",
+		"b_vertebra_t3": "第3胸椎",
+		"b_vertebra_t4": "第4胸椎",
+		"b_vertebra_t5": "第5胸椎",
+		"b_vertebra_t6": "第6胸椎",
+		"b_vertebra_t7": "第7胸椎",
+		"b_vertebra_t9": "第9胸椎",
+		"b_vertebra_t10": "第10胸椎",
+		"b_vertebra_t11": "第11胸椎",
+		"b_vertebra_t12": "第12胸椎",
+		"b_vertebra_t8": "第8胸椎",
+		"b_vertebra_t1": "第1胸椎",
+		"b_vertebra_l1": "第1腰椎",
+		"b_vertebra_l2": "第2腰椎",
+		"b_vertebra_l4": "第4腰椎",
+		"b_vertebra_l5": "第5腰椎",
+		"b_vertebra_l3": "第3腰椎",
+		"b_coccyx": "尾骨",
+		"b_fifth_rib_r": "右第5肋",
+		"b_first_rib_r": "右第1肋",
+		"b_fourth_rib_r": "右第4肋",
+		"b_second_rib_r": "右第2肋",
+		"b_seventh_rib_r": "右第7肋",
+		"b_sixth_rib_r": "右第6肋",
+		"b_third_rib_r": "右第3肋",
+		"b_eleventh_rib_r": "右第11肋",
+		"b_twelfth_rib_r": "右第12肋",
+		"b_eighth_rib_r": "右第8肋",
+		"b_ninth_rib_r": "右第9肋",
+		"b_tenth_rib_r": "右第10肋",
+		"b_manubrium_of_sternum": "胸骨柄",
+		"b_xiphoid_process": "剑突",
+		"b_body_of_sternum": "胸骨体",
+		"b_clavicle_r": "右锁骨",
+		"b_humerus_r": "右肱骨",
+		"b_patella_r": "右髌骨",
+		"b_talus_r": "右距骨",
+		"b_calcaneus_r": "右跟骨",
+		"b_navicular_bone_r": "右足舟骨",
+		"b_cuboid_bone_r": "右骰骨",
+		"b_intermediate_cuneiform_bone_r": "右中间楔骨",
+		"b_lateral_cuneiform_bone_r": "右外侧楔骨",
+		"b_medial_cuneiform_bone_r": "右内侧楔骨",
+		"b_first_metatarsal_bone_r": "右第1跖骨",
+		"b_fifth_metatarsal_bone_r": "右第5跖骨",
+		"b_second_metatarsal_bone_r": "右第2跖骨",
+		"b_third_metatarsal_bone_r": "右第3跖骨",
+		"b_fourth_metatarsal_bone_r": "右第4跖骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "右第5趾远节趾骨",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "右第1趾远节趾骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "右第4趾远节趾骨",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "右第2趾远节趾骨",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "右第3趾远节趾骨",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "右第2趾中节趾骨",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "右第3趾中节趾骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "右第4趾中节趾骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "右第5趾中节趾骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "右第1趾近节趾骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "右第2趾近节趾骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "右第3趾近节趾骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "右第4趾近节趾骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "右第5趾近节趾骨",
+		"b_sesamoid_bones_of_foot_r": "右足籽骨",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "右第1指远节指骨",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "右第2指远节指骨",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "右第3指远节指骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "右第4指远节指骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "右第5指远节指骨",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "右第2指中节指骨",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "右第3指中节指骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "右第4指中节指骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "右第5指中节指骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "右第1指近节指骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "右第2指近节指骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "右第3指近节指骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "右第4指近节指骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "右第5指近节指骨",
+		"b_first_metacarpal_bone_r": "右第1掌骨",
+		"b_second_metacarpal_bone_r": "右第2掌骨",
+		"b_third_metacarpal_bone_r": "右第3掌骨",
+		"b_fourth_metacarpal_bone_r": "右第4掌骨",
+		"b_fifth_metacarpal_bone_r": "右第5掌骨",
+		"b_capitate_bone_r": "右头状骨",
+		"b_hamate_bone_r": "右钩骨",
+		"b_lunate_bone_r": "右月骨",
+		"b_pisiform_bone_r": "右豌豆骨",
+		"b_scaphoid_bone_r": "右手舟骨",
+		"b_trapezium_bone_r": "右大多角骨",
+		"b_trapezoid_bone_r": "右小多角骨",
+		"b_triquetrum_bone_r": "右三角骨",
+		"b_axis_c2": "枢椎（C2）",
+		"b_scapula_r": "右肩胛骨",
+		"b_radius_r": "右桡骨",
+		"b_ulna_r": "右尺骨",
+		"b_femur_r": "右股骨",
+		"b_hip_bone_r": "右髋骨",
+		"b_tibia_r": "右胫骨",
+		"b_fibula_r": "右腓骨",
+		"b_sacrum": "骶骨",
+		"b_temporal_bone_l": "左颞骨",
+		"b_inferior_nasal_concha_bone_l": "左下鼻甲",
+		"b_lacrimal_bone_l": "左泪骨",
+		"b_nasal_bone_l": "左鼻骨",
+		"b_vomer": "犁骨",
+		"b_maxilla_l": "左上颌骨",
+		"b_palatine_bone_l": "左腭骨",
+		"b_zygomatic_bone_l": "左颧骨",
+		"b_malleus_l": "左锤骨",
+		"b_incus_l": "左砧骨",
+		"b_stapes_l": "左镫骨",
+		"b_fifth_rib_l": "左第5肋",
+		"b_first_rib_l": "左第1肋",
+		"b_fourth_rib_l": "左第4肋",
+		"b_second_rib_l": "左第2肋",
+		"b_seventh_rib_l": "左第7肋",
+		"b_sixth_rib_l": "左第6肋",
+		"b_third_rib_l": "左第3肋",
+		"b_eleventh_rib_l": "左第11肋",
+		"b_twelfth_rib_l": "左第12肋",
+		"b_ninth_rib_l": "左第9肋",
+		"b_tenth_rib_l": "左第10肋",
+		"b_clavicle_l": "左锁骨",
+		"b_humerus_l": "左肱骨",
+		"b_patella_l": "左髌骨",
+		"b_talus_l": "左距骨",
+		"b_calcaneus_l": "左跟骨",
+		"b_navicular_bone_l": "左足舟骨",
+		"b_cuboid_bone_l": "左骰骨",
+		"b_intermediate_cuneiform_bone_l": "左中间楔骨",
+		"b_lateral_cuneiform_bone_l": "左外侧楔骨",
+		"b_medial_cuneiform_bone_l": "左内侧楔骨",
+		"b_first_metatarsal_bone_l": "左第1跖骨",
+		"b_fifth_metatarsal_bone_l": "左第5跖骨",
+		"b_second_metatarsal_bone_l": "左第2跖骨",
+		"b_third_metatarsal_bone_l": "左第3跖骨",
+		"b_fourth_metatarsal_bone_l": "左第4跖骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "左第5趾远节趾骨",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "左第1趾远节趾骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "左第4趾远节趾骨",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "左第2趾远节趾骨",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "左第3趾远节趾骨",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "左第2趾中节趾骨",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "左第3趾中节趾骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "左第4趾中节趾骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "左第5趾中节趾骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "左第1趾近节趾骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "左第2趾近节趾骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "左第3趾近节趾骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "左第4趾近节趾骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "左第5趾近节趾骨",
+		"b_sesamoid_bones_of_foot_l": "左足籽骨",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "左第1指远节指骨",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "左第2指远节指骨",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "左第3指远节指骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "左第4指远节指骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "左第5指远节指骨",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "左第2指中节指骨",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "左第3指中节指骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "左第4指中节指骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "左第5指中节指骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "左第1指近节指骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "左第2指近节指骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "左第3指近节指骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "左第4指近节指骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "左第5指近节指骨",
+		"b_first_metacarpal_bone_l": "左第1掌骨",
+		"b_second_metacarpal_bone_l": "左第2掌骨",
+		"b_third_metacarpal_bone_l": "左第3掌骨",
+		"b_fourth_metacarpal_bone_l": "左第4掌骨",
+		"b_fifth_metacarpal_bone_l": "左第5掌骨",
+		"b_capitate_bone_l": "左头状骨",
+		"b_hamate_bone_l": "左钩骨",
+		"b_lunate_bone_l": "左月骨",
+		"b_pisiform_bone_l": "左豌豆骨",
+		"b_scaphoid_bone_l": "左手舟骨",
+		"b_trapezium_bone_l": "左大多角骨",
+		"b_trapezoid_bone_l": "左小多角骨",
+		"b_triquetrum_bone_l": "左三角骨",
+		"b_scapula_l": "左肩胛骨",
+		"b_radius_l": "左桡骨",
+		"b_ulna_l": "左尺骨",
+		"b_femur_l": "左股骨",
+		"b_hip_bone_l": "左髋骨",
+		"b_tibia_l": "左胫骨",
+		"b_fibula_l": "左腓骨",
+		"b_eighth_rib_l": "左第8肋",
+		"brain": "脑",
+		"t_lower_canine_l": "下颌左侧尖牙",
+		"t_lower_canine_r": "下颌右侧尖牙",
+		"t_lower_first_molar_tooth_l": "下颌左侧第一磨牙",
+		"t_lower_first_molar_tooth_r": "下颌右侧第一磨牙",
+		"t_lower_first_premolar_l": "下颌左侧第一前磨牙",
+		"t_lower_first_premolar_r": "下颌右侧第一前磨牙",
+		"t_lower_lateral_incisor_l": "下颌左侧侧切牙",
+		"t_lower_lateral_incisor_r": "下颌右侧侧切牙",
+		"t_lower_medial_incisor_l": "下颌左侧中切牙",
+		"t_lower_medial_incisor_r": "下颌右侧中切牙",
+		"t_lower_second_molar_tooth_l": "下颌左侧第二磨牙",
+		"t_lower_second_molar_tooth_r": "下颌右侧第二磨牙",
+		"t_lower_second_premolar_l": "下颌左侧第二前磨牙",
+		"t_lower_second_premolar_r": "下颌右侧第二前磨牙",
+		"t_upper_canine_l": "上颌左侧尖牙",
+		"t_upper_canine_r": "上颌右侧尖牙",
+		"t_upper_first_molar_tooth_l": "上颌左侧第一磨牙",
+		"t_upper_first_molar_tooth_r": "上颌右侧第一磨牙",
+		"t_upper_first_premolar_l": "上颌左侧第一前磨牙",
+		"t_upper_first_premolar_r": "上颌右侧第一前磨牙",
+		"t_upper_lateral_incisor_l": "上颌左侧侧切牙",
+		"t_upper_lateral_incisor_r": "上颌右侧侧切牙",
+		"t_upper_medial_incisor_l": "上颌左侧中切牙",
+		"t_upper_medial_incisor_r": "上颌右侧中切牙",
+		"t_upper_second_molar_tooth_l": "上颌左侧第二磨牙",
+		"t_upper_second_molar_tooth_r": "上颌右侧第二磨牙",
+		"t_upper_second_premolar_l": "上颌左侧第二前磨牙",
+		"t_upper_second_premolar_r": "上颌右侧第二前磨牙"
+	},
+	"notes": {
+		"ra": {
+			"receives": "来自全身的缺氧血，经上、下腔静脉回流；以及来自心肌自身的缺氧血，经冠状窦回流。",
+			"sends": "经三尖瓣进入右心室。其壁内有窦房结，即心脏的起搏点。",
+			"injury": "心房颤动：心房不再收缩，而是颤动；左心耳内可形成血栓，引起卒中。"
+		},
+		"rv": {
+			"receives": "来自右心房的缺氧血，经三尖瓣流入。",
+			"sends": "经肺动脉瓣进入肺动脉干，再流向肺。其壁比左心室壁薄：肺循环是低压回路。",
+			"injury": "肺动脉压力过高时（肺动脉高压；由肺部疾病引起时称肺源性心脏病），或肺内出现大块血栓后，右心室会衰竭：颈静脉怒张，双腿水肿。"
+		},
+		"la": {
+			"receives": "来自肺的富氧血，经四条肺静脉流入。左心房构成心脏后面的大部分。",
+			"sends": "经二尖瓣进入左心室。",
+			"injury": "二尖瓣反流或狭窄时扩大；心房颤动时，血栓就在左心耳内形成。"
+		},
+		"lv": {
+			"receives": "来自左心房的富氧血，经二尖瓣流入。",
+			"sends": "经主动脉瓣进入主动脉，再流向全身。其壁厚约为右心室壁的三倍；它构成心尖，心跳就在心尖处触及。",
+			"injury": "心肌梗死主要损伤左心室壁。大多数心力衰竭是左心室衰竭：泵血无力（射血分数降低）或充盈不良。"
+		},
+		"papillary": {
+			"receives": "从心室壁突起的指状肌肉，通过称为腱索的细索与瓣叶相连。",
+			"sends": "心室收缩时乳头肌随之收紧，使瓣叶不会翻回心房。",
+			"injury": "心肌梗死后数日内，乳头肌可能断裂：瓣膜突然反流，数小时内发生心力衰竭。"
+		},
+		"pap_ant_rv": {
+			"receives": "起自右心室前壁；三个乳头肌中最大的一个。",
+			"sends": "发出腱索，连到三尖瓣的前尖和下尖。"
+		},
+		"pap_inf_rv": {
+			"receives": "起自右心室底部。",
+			"sends": "发出腱索，连到三尖瓣的下尖和隔侧尖。"
+		},
+		"pap_sept_rv": {
+			"receives": "起自室间隔的一个小乳头肌，靠近通往肺动脉干的流出道。",
+			"sends": "发出腱索，连到三尖瓣的隔侧尖和前尖。"
+		},
+		"pap_inf_lv": {
+			"receives": "左心室两个大乳头肌之一（前乳头肌不在此模型中）。",
+			"sends": "发出腱索，连到二尖瓣的两个瓣叶。",
+			"injury": "它只有单一血供，大多数人来自右冠状动脉，因此下壁心肌梗死可使其断裂。"
+		},
+		"aortic_valve": {
+			"between": "左心室和升主动脉之间。",
+			"supplies": "三个半月形瓣叶（左冠瓣、右冠瓣和无冠瓣），心室舒张时充盈并迅速关闭，产生第二心音。冠状动脉开口于其中两个瓣叶的正上方。",
+			"injury": "随年龄增长而狭窄（主动脉瓣狭窄）：粗糙的杂音、胸痛、气促、晕厥；可通过外科手术或经导管（TAVI）置换。"
+		},
+		"leaflet_lc": {
+			"between": "左心室和主动脉之间；左侧的瓣叶。",
+			"supplies": "左冠状动脉起自该瓣叶的袋状窦。"
+		},
+		"leaflet_rc": {
+			"between": "左心室和主动脉之间；前方的瓣叶。",
+			"supplies": "右冠状动脉起自该瓣叶的袋状窦。"
+		},
+		"leaflet_nc": {
+			"between": "左心室和主动脉之间；后方的瓣叶，其上方没有冠状动脉。",
+			"supplies": "紧贴房间隔，靠近房室结和房室束。"
+		},
+		"pulmonary_valve": {
+			"between": "右心室和肺动脉干之间。",
+			"supplies": "三个半月形瓣叶（前瓣、左瓣和右瓣）。它比主动脉瓣稍晚关闭，吸气时关闭得更晚，因此第二心音分裂为两部分。",
+			"injury": "部分儿童生来即狭窄（肺动脉瓣狭窄），可单独出现，也可作为法洛四联症的一部分；常用球囊扩张。"
+		},
+		"tricuspid": {
+			"between": "右心房和右心室之间。",
+			"supplies": "三个瓣叶（前尖、隔侧尖和下尖；前尖不在此模型中），由来自乳头肌的腱索牵拉。心室收缩时关闭，构成第一心音的一部分。",
+			"injury": "右心室扩张时（如肺动脉高压）会出现反流；注射吸毒者的瓣膜受感染（心内膜炎）时也会如此。"
+		},
+		"tri_septal": {
+			"between": "右心房和右心室之间；贴着室间隔的瓣叶。",
+			"supplies": "心脏的传导束（希氏束）在其附着处附近经过。"
+		},
+		"tri_inf": {
+			"between": "右心房和右心室之间；位于下方偏后的瓣叶（下尖或后尖）。",
+			"supplies": "主要由来自下乳头肌的腱索牵拉。"
+		},
+		"mitral": {
+			"between": "左心房和左心室之间。",
+			"supplies": "两个瓣叶：较大的前尖和较小的后尖（此模型中只有后尖），故称二尖瓣，形似主教的法冠。关闭时产生第一心音。",
+			"injury": "脱垂（瓣叶松软）很常见，通常无害；风湿热可使其形成瘢痕而变窄（二尖瓣狭窄）；心肌梗死后以及心脏扩大时会出现反流。"
+		},
+		"mitral_post": {
+			"between": "左心房和左心室之间；较小的后方瓣叶，分为三个扇叶。",
+			"supplies": "最常发生脱垂的瓣叶。"
+		},
+		"lca": {
+			"from": "主动脉，起自主动脉瓣正上方的左冠状动脉窦。左主干很短，随即分为前室间支（左前降支，LAD）和旋支。",
+			"supplies": "心脏的前面和左侧：左心室的大部分、室间隔的前三分之二、左心房，以及传导系统束支的大部分。",
+			"injury": "左主干阻塞是最危险的心肌梗死；此处的病变常采用搭桥手术治疗。"
+		},
+		"lca_main": {
+			"from": "主动脉的左冠状动脉窦；长 1–2 厘米，位于肺动脉干后方。",
+			"supplies": "分为前室间支（LAD）和旋支。"
+		},
+		"lad": {
+			"from": "左主干，沿前室间沟下行至心尖。",
+			"supplies": "左心室前壁和室间隔的前三分之二（经室间隔支），包括右束支。",
+			"injury": "心肌梗死中最常阻塞的动脉；其起始处附近的阻塞被称为“寡妇制造者”。前壁心肌坏死，并可继发心脏传导阻滞。"
+		},
+		"cx": {
+			"from": "左主干，沿心房与心室之间的冠状沟绕向左侧。",
+			"supplies": "左心室侧壁和后壁，以及左心房。约十分之一的人，它还发出后室间支，供应室间隔后部和房室结（左优势型）。"
+		},
+		"rca": {
+			"from": "主动脉，起自右冠状动脉窦；沿心房与心室之间的冠状沟绕向右侧，大多数人再沿后室间沟下行，成为后室间支（右优势型）。",
+			"supplies": "右心房和右心室；大多数人还包括左心室下壁、室间隔的后三分之一，以及窦房结和房室结。",
+			"injury": "阻塞会引起下壁心肌梗死，常伴心率缓慢和心脏传导阻滞，因为窦房结和房室结失去了血供。"
+		},
+		"coronary_sinus": {
+			"from": "心大静脉在心房与心室之间的冠状沟后部扩大而成；开口于右心房，位于下腔静脉口旁。",
+			"drains": "心脏自身静脉血的大部分：心大静脉、心中静脉、心小静脉和左心室下静脉。",
+			"injury": "在心力衰竭的再同步化治疗中，将一根起搏电极导线经冠状窦送入一条心静脉，从外面起搏左心室。"
+		},
+		"cardiac_veins": {
+			"from": "心脏表面的静脉，伴冠状动脉走行，注入冠状窦。",
+			"drains": "心肌本身。",
+			"injury": "心脏手术中，心脏停搏液（使心脏停跳并加以保护的溶液）可经冠状窦逆行灌注到这些静脉中。"
+		},
+		"great_cardiac_v": {
+			"from": "起于心尖，伴前室间支（LAD）上行，然后在冠状沟内绕向左侧，延续为冠状窦。",
+			"drains": "两侧心室的前部和室间隔。"
+		},
+		"middle_cardiac_v": {
+			"from": "伴后室间支沿后室间沟上行，注入冠状窦。",
+			"drains": "两侧心室的后部。"
+		},
+		"inf_lv_v": {
+			"from": "沿左心室后面上行，注入冠状窦。",
+			"drains": "左心室的下面。"
+		},
+		"asc_aorta": {
+			"from": "左心室，经主动脉瓣发出；长约 5 厘米，位于心包内，在肺动脉干后方向右上方走行。",
+			"supplies": "只有两条冠状动脉，起自其根部三个膨大（主动脉窦）中的两个。",
+			"injury": "马方综合征患者和主动脉瓣只有两个瓣叶（二叶式）者，可扩张成动脉瘤；其壁撕裂（夹层）是外科急症，表现为突发的撕裂样胸痛。"
+		},
+		"aortic_arch": {
+			"from": "升主动脉，越过左主支气管和左肺动脉，向左后方弓形弯曲，位于气管左侧；在 T4 水平延续为胸主动脉。",
+			"supplies": "从其顶部依次发出三条分支：头臂干、左颈总动脉和左锁骨下动脉。动脉韧带（胎儿动脉导管的遗迹）把弓的下面系于左肺动脉。",
+			"injury": "主动脉缩窄：紧接左锁骨下动脉之后的狭窄；上肢血压高，下肢脉搏弱。突然减速（如车祸）会在主动脉弓末端、动脉韧带旁撕裂主动脉。"
+		},
+		"pulmonary_trunk": {
+			"from": "右心室，经肺动脉瓣发出；长约 5 厘米，位于升主动脉前方，然后在主动脉弓下方分为左、右肺动脉。",
+			"supplies": "把缺氧血送到两肺。它与其分支是成人体内唯一输送缺氧血的动脉。",
+			"injury": "大块血栓嵌在其分叉处（骑跨栓）可使循环停止；其内压力升高即肺动脉高压。"
+		},
+		"pulmonary_arteries": {
+			"from": "肺动脉干，每侧肺一条，在主支气管旁经肺门入肺，先逐叶、再逐段分支。",
+			"supplies": "肺泡周围的毛细血管，血液在此摄取氧气；肺组织本身由支气管动脉供血。图中画成蓝色，这是表示含缺氧血血管的常用颜色。",
+			"injury": "肺栓塞：来自下肢静脉的血栓经右心上行，嵌顿在肺叶动脉或肺段动脉内，引起突发气促、胸痛和低氧。"
+		},
+		"pulm_artery": {
+			"from": "肺动脉干的分叉处；右肺动脉较长，从升主动脉和上腔静脉后方经过。",
+			"supplies": "每条供应一整侧肺。"
+		},
+		"lobar_pa": {
+			"from": "右肺动脉，右肺三个肺叶各一条。",
+			"supplies": "右肺的上叶、中叶和下叶（左肺的两条肺叶动脉与其肺段动脉画在一起）。"
+		},
+		"segmental_pa": {
+			"from": "肺叶动脉，每个支气管肺段一条，与该段的支气管伴行。",
+			"supplies": "支气管肺段：右肺十个，左肺八到十个。"
+		},
+		"pulmonary_veins": {
+			"from": "每侧肺两条（上、下各一），从肺门直接进入左心房后部。",
+			"drains": "来自肺的富氧血。它们是成人体内唯一输送富氧血的静脉，因此画成红色。",
+			"injury": "心房颤动通常起源于这些静脉汇入左心房处的异位电活动灶；消融术用一圈瘢痕将其隔离。"
+		},
+		"sup_pv": {
+			"from": "来自上叶（右侧还有中叶），进入左心房顶部。",
+			"drains": "每侧肺的上叶，以及右肺的中叶。"
+		},
+		"inf_pv": {
+			"from": "来自下叶，进入左心房后下部。",
+			"drains": "每侧肺的下叶。"
+		},
+		"segmental_pv": {
+			"from": "在肺段之间走行，不与支气管伴行，汇合成上、下肺静脉。",
+			"drains": "每侧肺的各个肺段。"
+		},
+		"svc": {
+			"from": "左、右头臂静脉在右第1肋软骨后方汇合而成；下行 7 厘米，注入右心房上部。奇静脉呈弓形注入其后壁。",
+			"drains": "膈以上除心和肺以外的一切：头、颈、上肢和胸壁。",
+			"injury": "肺癌压迫上腔静脉时，面部和上肢肿胀、发紫发红，颈静脉怒张（上腔静脉阻塞）。中心静脉导管的尖端位于其下端。"
+		},
+		"ivc": {
+			"from": "左、右髂总静脉在 L5 汇合而成；沿主动脉右侧上行，经肝后面的沟，在 T8 水平穿过膈，进入右心房底部。",
+			"drains": "膈以下的一切：下肢、盆部、肾、性腺和肝（肝经肝静脉把胃肠道的血液带来）。",
+			"injury": "妊娠晚期，孕妇仰卧时子宫压迫下腔静脉，会感到头晕欲倒。可在其中放置滤器，拦截来自下肢的血栓。"
+		},
+		"common_carotid": {
+			"from": "右侧起自头臂干，左侧直接起自主动脉弓；在颈动脉鞘内与颈内静脉和迷走神经一起，沿气管旁上行。",
+			"supplies": "在甲状软骨上缘（C4）分为颈外动脉和颈内动脉；自身不发出分支。分叉处有颈动脉窦（血压感受器）和颈动脉体（氧感受器）。",
+			"injury": "在喉旁可摸到的脉搏；按压颈动脉窦可使心跳减慢。分叉处的斑块可把血栓送到脑。"
+		},
+		"ext_carotid": {
+			"from": "颈总动脉在 C4 发出，向上穿过腮腺，到达下颌颈后方。",
+			"supplies": "面部、头皮、上下颌、舌、咽喉和甲状腺，通过八条分支：甲状腺上动脉、咽升动脉、舌动脉、面动脉、枕动脉、耳后动脉，以及两条终支上颌动脉和颞浅动脉（甲状腺上动脉、舌动脉和耳后动脉不在此模型中）。",
+			"injury": "面部和头皮受伤时其分支出血很多，但这条动脉可以结扎：对侧会接替供血。"
+		},
+		"int_carotid": {
+			"from": "颈总动脉在 C4 发出，沿颈部直行向上、不发分支，经颞骨的颈动脉管和海绵窦进入颅内。",
+			"supplies": "脑的前三分之二（经大脑前动脉和大脑中动脉）和眼（眼动脉）。",
+			"injury": "卒中的常见来源：起始处的斑块或其壁撕裂（夹层）会把血栓送到脑。颈动脉内膜切除术可清除斑块。"
+		},
+		"vertebral_a": {
+			"from": "锁骨下动脉第一段，向上穿过 C6 至 C1 横突上的孔，绕过寰椎后方，经枕骨大孔入颅。",
+			"supplies": "脊髓（脊髓前动脉）和小脑下面（小脑下后动脉）。两条椎动脉随后汇合成基底动脉，供应脑干、小脑和脑的后部。",
+			"injury": "颈部突然扭转，有时是颈部推拿，可撕裂其壁（夹层）：导致年轻人发生脑干或小脑卒中。"
+		},
+		"asc_pharyngeal": {
+			"from": "颈外动脉内侧，靠近其起始处；最细的分支。",
+			"supplies": "咽、软腭、中耳和部分硬脑膜。"
+		},
+		"thyrocervical": {
+			"from": "锁骨下动脉第一段，在前斜角肌内侧缘发出的一条短而粗的干。",
+			"supplies": "甲状腺、颈部肌肉和肩胛骨的肌肉，通过甲状腺下动脉、颈横动脉和肩胛上动脉。"
+		},
+		"thyrocervical_trunk": {
+			"from": "锁骨下动脉，在椎动脉旁发出。",
+			"supplies": "随即分为甲状腺下动脉、颈横动脉和肩胛上动脉。"
+		},
+		"inferior_thyroid": {
+			"from": "甲状颈干，在颈动脉鞘后方向上、向内弯曲。",
+			"supplies": "甲状腺下部、甲状旁腺、喉和食管。",
+			"injury": "喉返神经在其分支间穿行：甲状腺手术中的一个风险。"
+		},
+		"transverse_cervical": {
+			"from": "甲状颈干，在斜角肌和臂丛前方横过颈根部。",
+			"supplies": "斜方肌（浅支）和沿肩胛骨内侧缘的肌肉（深支）。"
+		},
+		"costocervical": {
+			"from": "锁骨下动脉后面，越过肺尖向后呈弓形走行。",
+			"supplies": "颈深部肌肉（颈深动脉）和上两个肋间隙（最上肋间动脉）。"
+		},
+		"int_jugular": {
+			"from": "乙状窦，经颈静脉孔出颅；在颈动脉鞘内沿颈部下行，在锁骨内侧端后方与锁骨下静脉汇合成头臂静脉。",
+			"drains": "脑、面部（经面静脉和下颌后静脉）和颈部。",
+			"injury": "其搏动（颈静脉搏动）反映右心的压力。它是放置中心静脉导管和透析导管的标准部位。"
+		},
+		"ext_jugular": {
+			"from": "下颌后静脉与耳后静脉在下颌角后方汇合而成；斜行越过胸锁乳突肌表面下行，注入锁骨下静脉。",
+			"drains": "头皮和面部侧面。",
+			"injury": "人用力或喊叫时颈部鼓起的那条静脉；右心衰竭时会怒张。"
+		},
+		"ant_jugular": {
+			"from": "颏下的小静脉，沿颈部正中线两侧下行，注入颈外静脉或锁骨下静脉。",
+			"drains": "颈前部。"
+		},
+		"vertebral_v": {
+			"from": "颈部椎动脉周围的静脉丛，向下穿过横突孔，注入头臂静脉。",
+			"drains": "颈深部肌肉和椎静脉丛。"
+		},
+		"sup_thyroid_v": {
+			"from": "甲状腺上部，注入颈内静脉。",
+			"drains": "甲状腺上部和喉。"
+		},
+		"lingual_v": {
+			"from": "舌，注入颈内静脉。",
+			"drains": "舌和口底。"
+		},
+		"facial_a": {
+			"from": "颈外动脉，在舌动脉稍上方发出；绕到下颌下方，在咬肌前方越过下颌骨下缘，然后蜿蜒向上，经口旁到达内眦。",
+			"supplies": "扁桃体（扁桃体支）、下颌下腺、口唇（唇动脉）、鼻和内眦（内眦动脉），以及颏部（颏下动脉）。",
+			"injury": "在咬肌前方的下颌骨下缘可摸到其搏动。面部血供丰富，因此面部伤口出血多，但愈合好。"
+		},
+		"facial_a_trunk": {
+			"from": "颈外动脉，在咬肌前方钩绕下颌骨。",
+			"supplies": "面部，经其唇支、鼻外侧支和内眦支。"
+		},
+		"labial_a": {
+			"from": "面动脉在口角处发出，上唇和下唇各进入一条。",
+			"supplies": "口唇；两侧的唇动脉在中线处相连，所以嘴唇割伤时，伤口两侧都会出血。"
+		},
+		"angular_a": {
+			"from": "面动脉的末端，沿鼻旁上行。",
+			"supplies": "鼻侧面和内眦，并在内眦处与眼动脉相通。"
+		},
+		"submental_a": {
+			"from": "面动脉在下颌下方发出，沿下颌舌骨肌向前。",
+			"supplies": "口底和颏部。"
+		},
+		"sup_temporal": {
+			"from": "颈外动脉较小的终支，在耳前从腮腺上端穿出，越过颞部上行。",
+			"supplies": "颞部和前额的头皮（额支）、耳上方的头皮（顶支）、面部侧面（面横动脉）和耳。",
+			"injury": "在耳前即可摸到其搏动。老年人患巨细胞动脉炎时，它发炎并有压痛（头痛、咀嚼时颌部疼痛、有失明风险）：对它做活检即可确诊。"
+		},
+		"stemporal_trunk": {
+			"from": "颈外动脉在腮腺内发出，在耳前上行。",
+			"supplies": "颞部的头皮。"
+		},
+		"frontal_branch": {
+			"from": "颞浅动脉在耳上方发出，向前越过前额。",
+			"supplies": "前额和头皮前部；常在颞部看到的那条迂曲的动脉。"
+		},
+		"transverse_facial": {
+			"from": "颞浅动脉在腮腺内发出，在颧骨与腮腺导管之间向前横过面颊。",
+			"supplies": "腮腺、咬肌和面颊皮肤。"
+		},
+		"occipital_a": {
+			"from": "颈外动脉后面，沿二腹肌下缘走行，经乳突内侧颅骨上的沟，然后越过后头部上行。",
+			"supplies": "后头皮、胸锁乳突肌和颈深部肌肉。"
+		},
+		"maxillary": {
+			"from": "颈外动脉较大的终支，起于下颌颈后方，向前经颞下窝到达上颌骨后方的翼腭窝。",
+			"supplies": "面部深处：下牙和颏部（下牙槽动脉）、硬脑膜（脑膜中动脉）、咀嚼肌（颞深动脉、咬肌支和翼肌支）、面颊（颊动脉）、上牙（上牙槽后动脉、眶下动脉）、腭（腭动脉）和鼻（蝶腭动脉）。",
+			"injury": "其蝶腭支是鼻腔后部严重鼻出血的常见来源；其脑膜中支在颞部颅骨骨折时被撕裂。"
+		},
+		"maxillary_trunk": {
+			"from": "颈外动脉在下颌后方发出，走行于下颌颈与蝶下颌韧带之间。",
+			"supplies": "经颞下窝进入翼腭窝，沿途发出所有面部深处的分支。"
+		},
+		"inferior_alveolar": {
+			"from": "上颌动脉，与下牙槽神经一起向下进入下颌孔。",
+			"supplies": "下牙和下颌骨，在颏部穿出成为颏支；其下颌舌骨肌支供应下颌舌骨肌，即口底的肌肉。"
+		},
+		"deep_temporal": {
+			"from": "上颌动脉，在颞肌深面沿颅骨上行。",
+			"supplies": "颞肌。"
+		},
+		"buccal_a": {
+			"from": "上颌动脉，向前到达颊肌。",
+			"supplies": "颊肌以及面颊的皮肤和黏膜。"
+		},
+		"post_sup_alveolar": {
+			"from": "上颌动脉，沿上颌骨后面下行。",
+			"supplies": "上颌磨牙和前磨牙、其牙龈以及上颌窦。"
+		},
+		"infraorbital": {
+			"from": "上颌动脉，穿过眶底，在眼下方穿出。",
+			"supplies": "上前牙、下睑、鼻侧面和上唇。"
+		},
+		"palatine_a": {
+			"from": "上颌动脉在翼腭窝内发出，沿翼腭管下行。",
+			"supplies": "硬腭（腭大动脉）和软腭（腭小动脉）。",
+			"injury": "从腭部取组织做牙龈移植时，必须避开腭大动脉。"
+		},
+		"sphenopalatine": {
+			"from": "上颌动脉的末端，经蝶腭孔进入鼻腔后部。",
+			"supplies": "鼻腔黏膜：外侧壁（鼻后外侧支）和鼻中隔（鼻后中隔支）。",
+			"injury": "鼻腔后部的鼻出血大多来自它；压迫无法止血时，可结扎该动脉，或经导管将其堵塞（栓塞）。"
+		},
+		"pterygoid_canal_a": {
+			"from": "上颌动脉在翼腭窝内发出，向后穿过翼管。",
+			"supplies": "咽上部、咽鼓管和鼓室。"
+		},
+		"middle_meningeal": {
+			"from": "上颌动脉在下颌后方发出，向上经棘孔入颅；在颞骨和顶骨内面的沟中呈扇形分支。",
+			"supplies": "硬脑膜和颅骨；不供应脑本身。",
+			"injury": "颞部（翼点）受到打击可将其撕裂：形成硬膜外血肿，即颅骨与硬脑膜之间的血凝块，可在中间清醒期之后致死。属外科急症。"
+		},
+		"ophthalmic": {
+			"from": "颈内动脉刚离开海绵窦处发出，在视神经下方向前经视神经管进入眼眶。",
+			"supplies": "眼（视网膜中央动脉和睫状动脉）、泪腺、眼肌、眼睑、鼻腔顶部（筛动脉）和前额（眶上动脉和滑车上动脉）。",
+			"injury": "它或其视网膜中央支内的血栓会导致单眼突然失明（视力恢复时为一过性黑矇，不恢复时为视网膜动脉阻塞）。"
+		},
+		"ophthalmic_trunk": {
+			"from": "颈内动脉，穿过视神经管。",
+			"supplies": "眼眶内的一切结构，以及前额。"
+		},
+		"central_retinal": {
+			"from": "眼动脉，进入视神经，沿其中央到达眼球后部。",
+			"supplies": "视网膜内层；这是它们唯一的血供。",
+			"injury": "其内的血栓会导致单眼突然、无痛性失明。用检眼镜看到的动脉就是它的分支。"
+		},
+		"ciliary_a": {
+			"from": "眼动脉，在视神经周围穿入眼球后部。",
+			"supplies": "脉络膜、视网膜外层、睫状体和虹膜。"
+		},
+		"lacrimal_a": {
+			"from": "眼动脉，沿眼眶外侧壁走行。",
+			"supplies": "泪腺、眼睑外侧部和结膜。"
+		},
+		"ethmoidal_a": {
+			"from": "眼动脉，经眼眶内侧壁上的筛前孔和筛后孔。",
+			"supplies": "筛小房、鼻腔顶部和鼻中隔，以及颅前部的硬脑膜。",
+			"injury": "筛前动脉参与供应鼻中隔前部，大多数普通鼻出血就始于此处。"
+		},
+		"supraorbital_a": {
+			"from": "眼动脉，经眼眶上缘的切迹穿出。",
+			"supplies": "前额和头皮前部。"
+		},
+		"supratrochlear_a": {
+			"from": "眼动脉，在眼眶内上角穿出。",
+			"supplies": "前额中部。"
+		},
+		"facial_v": {
+			"from": "在内眦处起始为内眦静脉，在面动脉后方下行至下颌。在此与下颌后静脉前支汇合（成为面总静脉），最后注入颈内静脉。",
+			"drains": "面部：眼睑、鼻、唇、面颊和颏部。",
+			"injury": "其中的血液可双向流动，并经内眦静脉和眼静脉与海绵窦相通，因此鼻附近的感染（“危险三角”）可扩散到颅内。"
+		},
+		"facial_v_trunk": {
+			"from": "内眦静脉，在面动脉后方沿面部下行，注入颈内静脉。",
+			"drains": "面部。"
+		},
+		"angular_v": {
+			"from": "滑车上静脉和眶上静脉在内眦处汇合而成；延续为面静脉。",
+			"drains": "前额和眼睑；它与眼上静脉相通，进而与海绵窦相通。"
+		},
+		"labial_v": {
+			"from": "口唇，注入面静脉。",
+			"drains": "口唇。"
+		},
+		"submental_v": {
+			"from": "颏下，注入面静脉。",
+			"drains": "颏部和口底。"
+		},
+		"retromandibular_v": {
+			"from": "颞浅静脉和上颌静脉在腮腺内汇合而成，在下颌后方下行；分为前支（注入面静脉）和后支（注入颈外静脉）。",
+			"drains": "颞部、面部深处和腮腺。",
+			"injury": "腮腺手术的标志：面神经的各分支就位于其浅面。"
+		},
+		"stemporal_v": {
+			"from": "颞部头皮，在耳前下行，注入下颌后静脉。",
+			"drains": "头皮侧部。"
+		},
+		"maxillary_v": {
+			"from": "颞下窝内的翼静脉丛，向后在腮腺内与颞浅静脉汇合。",
+			"drains": "面部深处、咀嚼肌和鼻。"
+		},
+		"occipital_v": {
+			"from": "后头皮，向下注入颈深静脉和椎静脉。",
+			"drains": "后头皮。"
+		},
+		"post_auricular_v": {
+			"from": "耳后，下行与下颌后静脉汇合成颈外静脉。",
+			"drains": "耳后的头皮。"
+		},
+		"ophthalmic_v": {
+			"from": "眼眶，向后经眶上裂注入海绵窦。",
+			"drains": "眼球、眼肌和眼睑；眼上静脉与面部的内眦静脉相通。",
+			"injury": "面部感染到达海绵窦的通路。"
+		},
+		"basilar": {
+			"from": "两条椎动脉在脑桥下缘汇合而成；沿脑桥前面正中的沟上行，分为两条大脑后动脉。",
+			"supplies": "脑桥（脑桥支）、内耳和小脑前部（小脑下前动脉）、小脑上部（小脑上动脉），并经大脑后动脉供应脑的后部。",
+			"injury": "阻塞它的血栓可引起闭锁综合征：意识清醒，但除眼睛外全身都不能动。"
+		},
+		"pontine_branches": {
+			"from": "基底动脉两侧发出的许多细小分支。",
+			"supplies": "脑桥。",
+			"injury": "其中一支阻塞会引起小血管（腔隙性）卒中。"
+		},
+		"aca": {
+			"from": "颈内动脉较小的终支，在视神经上方向前、向内走行，经前交通动脉与对侧同名动脉相连，然后在中线处越过胼胝体向上、向后走行。",
+			"supplies": "额叶和顶叶的内侧面，包括运动区和感觉区的下肢代表区。",
+			"injury": "此处卒中使对侧下肢比上肢更无力，并可引起淡漠和失禁。"
+		},
+		"aca_trunk": {
+			"from": "颈内动脉，在视神经上方向前走向中线。",
+			"supplies": "脑内侧面的前部。"
+		},
+		"pericallosal": {
+			"from": "大脑前动脉，沿胼胝体上面向后走行。",
+			"supplies": "胼胝体和顶叶内侧面。"
+		},
+		"callosomarginal": {
+			"from": "大脑前动脉，在扣带沟内向上、向后走行。",
+			"supplies": "额叶内侧部和中央旁小叶（下肢代表区）。"
+		},
+		"orbitofrontal_a": {
+			"from": "大脑前动脉近起始处发出，向前在额叶下面走行。",
+			"supplies": "额叶的眶面。"
+		},
+		"acom": {
+			"from": "连接两条大脑前动脉的短血管，位于视交叉前方；构成大脑动脉环（Willis 环）的前部。",
+			"supplies": "一侧颈动脉阻塞时，另一侧颈动脉可经它同时供应脑前部的左右两半。",
+			"injury": "浆果样动脉瘤最常见的部位。其破裂是典型的蛛网膜下腔出血：突发的剧烈头痛，“一生中最严重的头痛”。"
+		},
+		"mca": {
+			"from": "颈内动脉较大的终支，沿外侧沟向外走行，然后越过岛叶，到达大脑半球的外侧面。",
+			"supplies": "额叶、顶叶和颞叶外侧面的大部分（面部、上肢、语言和听觉区），并经其深部的豆纹动脉供应内囊和基底核。",
+			"injury": "最常见的卒中：对侧面部和上肢无力、麻木；若在左侧，伴语言能力丧失（失语），若在右侧，伴一侧忽略。M1 主干内的血栓可经导管取出（取栓术）。"
+		},
+		"mca_m1": {
+			"from": "颈内动脉，向外走向外侧沟；即 M1（蝶骨段）。",
+			"supplies": "发出豆纹动脉；此处阻塞会引起范围最大的大脑中动脉卒中。"
+		},
+		"mca_m2": {
+			"from": "M1 主干在外侧沟内分支，越过岛叶走行；即 M2（岛叶段）。",
+			"supplies": "岛叶。"
+		},
+		"mca_m3": {
+			"from": "M2 分支经外侧沟的唇缘转向外；即 M3（岛盖段）。",
+			"supplies": "岛盖，即覆盖岛叶的各脑叶部分。"
+		},
+		"mca_cortical": {
+			"from": "M3 段，在大脑半球外侧面展开分布（M4）。",
+			"supplies": "额叶（前额叶、中央前、中央）、顶叶（中央后、顶后、角回）和颞叶（颞前、颞中、颞后、颞枕）皮质。"
+		},
+		"striate": {
+			"from": "M1 段，穿过前穿质直行向上。",
+			"supplies": "内囊、壳核和尾状核。",
+			"injury": "高血压时它们可破裂（脑深部出血），或在腔隙性卒中时阻塞（单纯运动无力）。"
+		},
+		"pca": {
+			"from": "基底动脉的末端，在动眼神经稍上方绕中脑走行，在颞叶下方向后到达枕叶。",
+			"supplies": "枕叶（视觉皮质）、颞叶下面、丘脑和中脑。",
+			"injury": "此处卒中会使对侧半个视野失明（同向偏盲），有时患者自己并未察觉。"
+		},
+		"pca_trunk": {
+			"from": "基底动脉的分叉处，绕中脑走行。",
+			"supplies": "中脑、丘脑和颞叶下面。"
+		},
+		"pca_branches": {
+			"from": "大脑后动脉，在枕叶下方发出。",
+			"supplies": "视觉皮质（枕内侧动脉的距状沟支）和顶叶后部。"
+		},
+		"pcom": {
+			"from": "颈内动脉，向后与大脑后动脉相连；构成大脑动脉环的两侧。",
+			"supplies": "连接前循环（颈动脉）和后循环（基底动脉）；发出细小分支到丘脑和视束。",
+			"injury": "其上的动脉瘤可压迫动眼神经：上睑下垂、瞳孔散大、眼球转向下外方。"
+		},
+		"cerebellar": {
+			"from": "共三对：小脑下后动脉起自椎动脉，小脑下前动脉和小脑上动脉起自基底动脉。",
+			"supplies": "小脑，每条还供应相邻的脑干。",
+			"injury": "阻塞会引起眩晕、呕吐和同侧动作笨拙；小脑下后动脉阻塞会引起延髓外侧（Wallenberg）综合征。"
+		},
+		"sca": {
+			"from": "基底动脉顶端，就在大脑后动脉下方，向后绕中脑走行。",
+			"supplies": "小脑上部和脑桥上部；三叉神经痛时，压迫三叉神经的血管常常是它。"
+		},
+		"aica": {
+			"from": "基底动脉下段，向外绕脑桥走向内耳道。",
+			"supplies": "小脑前下面、脑桥下部，并经迷路动脉供应内耳。",
+			"injury": "此处卒中可引起突发耳聋，并伴眩晕。"
+		},
+		"pica": {
+			"from": "椎动脉在汇入基底动脉之前发出，绕延髓走行。",
+			"supplies": "小脑后下面和延髓外侧。",
+			"injury": "延髓外侧（Wallenberg）综合征：眩晕、声音嘶哑、吞咽困难、霍纳综合征，以及同侧面部和对侧躯体的痛觉和温度觉丧失。"
+		},
+		"ant_spinal": {
+			"from": "两条椎动脉各发出一小支，汇合成一条血管，沿脊髓前面下行。",
+			"supplies": "脊髓全长的前三分之二，沿途有节段动脉加强。",
+			"injury": "脊髓前动脉综合征：病变平面以下瘫痪，痛觉和温度觉丧失，而位置觉保留。"
+		},
+		"dural_sinuses": {
+			"from": "硬脑膜两层之间的管道，没有静脉瓣：上矢状窦沿颅顶走行，下矢状窦和直窦位于中线，横窦和乙状窦绕颅后部，海绵窦位于垂体两旁。它们汇入颈内静脉。",
+			"drains": "脑（经大脑静脉）、脑膜，并经导静脉引流头皮；上矢状窦还吸收脑脊液。",
+			"injury": "可形成血栓（静脉窦血栓形成），尤其在妊娠和分娩前后以及服用口服避孕药时：头痛、癫痫发作、颅内压升高。感染可从面部扩散到海绵窦。"
+		},
+		"sss": {
+			"from": "颅前部，沿大脑镰上缘向后到颅后部（窦汇），通常转为右横窦。",
+			"drains": "脑的上部和脑脊液（经蛛网膜颗粒）。",
+			"injury": "此处血栓是最常见的静脉窦血栓。"
+		},
+		"iss": {
+			"from": "大脑镰下方的游离缘，向后与大脑大静脉汇合成直窦。",
+			"drains": "大脑半球的内侧面。"
+		},
+		"straight_sinus": {
+			"from": "下矢状窦和大脑大静脉（Galen 静脉），沿大脑镰与小脑幕的连接处向后到达窦汇。",
+			"drains": "脑深部：丘脑和基底核。"
+		},
+		"transverse_sinus": {
+			"from": "颅后部的窦汇，沿小脑幕边缘、在枕骨上的沟内向外侧走行。",
+			"drains": "矢状窦和直窦，以及脑的后部。"
+		},
+		"sigmoid_sinus": {
+			"from": "横窦，在颞骨乳突部内面的 S 形沟内向下弯曲，到达颈静脉孔，在此延续为颈内静脉。",
+			"drains": "同侧所有其他静脉窦。",
+			"injury": "中耳感染可经乳突扩散到乙状窦（乙状窦血栓形成）。"
+		},
+		"cavernous_sinus": {
+			"from": "位于垂体和蝶骨体两侧，经岩窦向后引流。颈内动脉和展神经从窦内穿过；脑神经 III、IV、V1 和 V2 位于其壁内。",
+			"drains": "眼眶（经眼静脉）、面部（经内眦静脉）和脑的下面。",
+			"injury": "此处感染或血栓形成：眼睛肿胀突出，眼肌麻痹。颈动脉在窦内破裂会造成搏动性红眼（颈动脉海绵窦瘘）。"
+		},
+		"intercavernous": {
+			"from": "在垂体柄前、后横过中线，把两侧海绵窦连成一个环。",
+			"drains": "垂体。",
+			"injury": "经蝶窦垂体手术时挡在手术路径上。"
+		},
+		"petrosal_sinuses": {
+			"from": "海绵窦后部，沿颞骨岩部的上缘（岩上窦）和下缘（岩下窦），到达横窦、乙状窦和颈静脉球。",
+			"drains": "海绵窦和内耳。",
+			"injury": "从岩下窦采血，用于查找通过分泌 ACTH 而促使皮质醇过多的垂体肿瘤（库欣病）。"
+		},
+		"occipital_sinus": {
+			"from": "枕骨大孔后缘，沿小脑镰上行至窦汇。",
+			"drains": "小脑后部和椎静脉丛。"
+		},
+		"basilar_plexus": {
+			"from": "斜坡（垂体后方的斜面）上的静脉网，连接两侧岩下窦。",
+			"drains": "海绵窦，向下引流到椎静脉丛。"
+		},
+		"brachiocephalic_trunk": {
+			"from": "主动脉弓的第一条也是最大的分支，在胸骨柄后方向右上方走行，在右胸锁关节后方分叉。",
+			"supplies": "右锁骨下动脉（右上肢）和右颈总动脉（头颈部右侧）。左侧没有头臂干：左颈总动脉和左锁骨下动脉直接起自主动脉弓。",
+			"injury": "可被气管切开套管磨蚀：导致大量血液涌入气管。"
+		},
+		"subclavian_a": {
+			"from": "右侧起自头臂干，左侧直接起自主动脉弓；在前斜角肌后方呈弓形越过肺尖和第1肋，在第1肋外侧缘延续为腋动脉。",
+			"supplies": "上肢（延续为腋动脉）、脑（椎动脉）、胸壁（胸廓内动脉）、甲状腺和肩部（甲状颈干）以及颈深部（肋颈干）。",
+			"injury": "胸廓出口综合征时在第1肋与锁骨之间受压。其起始处附近狭窄时，上肢可经椎动脉逆向“偷”血（锁骨下动脉盗血）。"
+		},
+		"thoracic_aorta": {
+			"from": "主动脉弓在 T4 延续而来，在心脏和食管后方沿椎体左侧下行，在 T12 穿过膈。",
+			"supplies": "胸壁（九对肋间后动脉和肋下动脉）、支气管、食管、心包和膈的上面（膈上动脉）。",
+			"injury": "可撕裂（夹层）或膨出（动脉瘤）；夹层可切断供应脊髓的分支，使双下肢瘫痪。"
+		},
+		"post_intercostal_a": {
+			"from": "胸主动脉后面，下九个肋间隙各一条（上两条来自肋颈干）；沿每根肋骨下缘的沟走行，静脉在上，神经在下。",
+			"supplies": "胸壁的肌肉和皮肤、肋骨、脊髓（脊支）和乳房。",
+			"injury": "胸腔引流管紧贴肋骨上缘插入，以避开这些动脉。主动脉缩窄时它们扩张，在 X 线片上使肋骨出现切迹。"
+		},
+		"sup_phrenic_a": {
+			"from": "胸主动脉下段，向下到膈的细小分支。",
+			"supplies": "膈的上面。"
+		},
+		"internal_thoracic": {
+			"from": "锁骨下动脉，在胸骨边缘外侧一横指处、肋软骨后方下行，在第六肋间隙分为腹壁上动脉和肌膈动脉。",
+			"supplies": "胸前壁（肋间前支）、乳房、心包、上腹壁（腹壁上动脉）和膈（肌膈动脉）。",
+			"injury": "左胸廓内动脉是冠状动脉搭桥的首选移植血管：保留其上端的连接，把它向下摆放并缝接到前室间支（LAD）上，常可保持通畅数十年。"
+		},
+		"int_thoracic_trunk": {
+			"from": "锁骨下动脉，沿胸前壁内面下行。",
+			"supplies": "肋间前支，供应前部的肋间隙和乳房。"
+		},
+		"sup_epigastric_a": {
+			"from": "胸廓内动脉在第六肋间隙发出，向下进入腹直肌鞘。",
+			"supplies": "腹直肌上部，在脐附近与腹壁下动脉相接。"
+		},
+		"musculophrenic_a": {
+			"from": "胸廓内动脉，沿肋弓内面走行。",
+			"supplies": "下部的肋间隙和膈。"
+		},
+		"brachiocephalic_v": {
+			"from": "颈内静脉和锁骨下静脉在胸锁关节后方汇合而成；左侧较长，在胸骨柄后方横过，与右侧汇合成上腔静脉。",
+			"drains": "每条引流同侧的头、颈和上肢，另外还有甲状腺（甲状腺下静脉）、胸壁（胸廓内静脉）和椎静脉。",
+			"injury": "左头臂静脉可在胸骨与主动脉弓之间受压；中心静脉导管会经过两侧头臂静脉。"
+		},
+		"subclavian_v": {
+			"from": "腋静脉在第1肋处改名而来，位于前斜角肌前方（动脉在其后方），与颈内静脉汇合成头臂静脉。",
+			"drains": "上肢、肩部和胸壁；它接收颈外静脉，左侧还接收胸导管。",
+			"injury": "放置中心静脉导管的经典部位（锁骨下方）；上肢过度用力后（Paget–Schroetter 综合征）或起搏器导线周围可形成血栓。"
+		},
+		"azygos": {
+			"from": "右侧：奇静脉，起自腰升静脉和肋下静脉，沿脊柱右侧上行，呈弓形越过右肺根，注入上腔静脉。左侧：半奇静脉（下部）和副半奇静脉（上部），横过脊柱汇入奇静脉。",
+			"drains": "两侧的肋间后静脉、食管、支气管和心包；也是下腔静脉与上腔静脉之间的旁路。",
+			"injury": "下腔静脉阻塞时，奇静脉系把下半身的血液送回心脏。它在食管下段与胃静脉的交通在肝病时会扩张成静脉曲张。"
+		},
+		"azygos_v": {
+			"from": "右腰升静脉和右肋下静脉，在主动脉旁向上穿过膈，在 T4 呈弓形注入上腔静脉后壁。",
+			"drains": "右侧肋间后静脉、半奇静脉、食管和支气管。",
+			"injury": "奇静脉弓是胸部 X 线片上的标志；任一腔静脉阻塞时它都会扩张。"
+		},
+		"hemiazygos_v": {
+			"from": "左腰升静脉和左肋下静脉，沿脊柱左侧上行，在 T9 从主动脉后方横过，汇入奇静脉。",
+			"drains": "左侧下部的肋间后静脉。"
+		},
+		"acc_hemiazygos_v": {
+			"from": "左侧上部的肋间静脉，沿脊柱左侧下行，在 T7–T8 横过中线汇入奇静脉。",
+			"drains": "左侧第四至第八肋间隙。"
+		},
+		"sup_intercostal_v": {
+			"from": "第二至第四肋间隙；右侧注入奇静脉，左侧越过主动脉弓注入左头臂静脉。",
+			"drains": "上部的肋间隙。"
+		},
+		"subcostal_v": {
+			"from": "第十二肋下方的间隙，注入奇静脉（右侧）或半奇静脉（左侧）。",
+			"drains": "胸壁的最下部。"
+		},
+		"asc_lumbar_v": {
+			"from": "髂总静脉，沿腰椎横突前面上行，延续为奇静脉（右侧）和半奇静脉（左侧）。",
+			"drains": "腰静脉；下腔静脉阻塞时的一条长距离旁路。"
+		},
+		"int_thoracic_v": {
+			"from": "伴胸廓内动脉，由肌膈静脉和腹壁上静脉汇合，上行注入头臂静脉。",
+			"drains": "胸前壁、乳房和上腹壁。"
+		},
+		"sup_phrenic_v": {
+			"from": "膈的上面，注入奇静脉。",
+			"drains": "膈。"
+		},
+		"abdominal_aorta": {
+			"from": "胸主动脉，在 T12 穿过膈，在脊柱前方中线偏左下行，在 L4（脐的水平）分为两条髂总动脉。",
+			"supplies": "三条不成对的分支到消化管（腹腔干在 T12，肠系膜上动脉在 L1，肠系膜下动脉在 L3），成对的分支到肾上腺、肾（L1–2）和性腺，以及膈（膈下动脉）、腹后壁（腰动脉）和骶骨（骶正中动脉）。",
+			"injury": "随年龄增长可膨出成动脉瘤，在脐上方可摸到搏动性肿块；破裂通常致命，因此许多国家对 65 岁起的男性进行筛查。"
+		},
+		"celiac": {
+			"from": "主动脉前面，就在膈下方（T12），一条长约 1 厘米的干，随即分为三支。",
+			"supplies": "前肠（食管下段、胃、十二指肠前半、肝、胆囊和胰）和脾，通过胃左动脉、脾动脉和肝总动脉。",
+			"injury": "可被膈的正中弓状韧带压迫；消化性溃疡时其分支会出血。"
+		},
+		"celiac_trunk": {
+			"from": "主动脉，在 T12 发出。",
+			"supplies": "分为胃左动脉、脾动脉和肝总动脉。"
+		},
+		"left_gastric": {
+			"from": "腹腔干，上行至胃食管连接处，然后沿胃小弯走行。",
+			"supplies": "食管下段和胃小弯，与胃右动脉相接。"
+		},
+		"splenic_a": {
+			"from": "腹腔干，沿胰上缘迂曲向左到达脾。",
+			"supplies": "脾、胰体和胰尾，以及胃大弯（胃短动脉和胃网膜左动脉）。",
+			"injury": "人体内最迂曲的动脉。其动脉瘤是消化道动脉中最常见的动脉瘤，可破裂，尤其在妊娠期。"
+		},
+		"hepatic_a": {
+			"from": "腹腔干，沿胰上缘向右（肝总动脉），然后在小网膜游离缘内与胆总管和门静脉一起上行（肝固有动脉），进入肝。",
+			"supplies": "肝（提供肝血流的四分之一，却提供约一半的氧；其余由门静脉带来）、胆囊（胆囊动脉）、胃（胃右动脉）以及十二指肠和胰（胃十二指肠动脉）。",
+			"injury": "与门静脉一起钳夹，以控制肝出血（Pringle 手法）。"
+		},
+		"gastroduodenal": {
+			"from": "肝总动脉，在十二指肠第一段后方下行。",
+			"supplies": "十二指肠和胰头（胰十二指肠上动脉）以及胃大弯（胃网膜右动脉）。",
+			"injury": "十二指肠后壁溃疡可侵蚀它：引起汹涌的大出血。"
+		},
+		"sma": {
+			"from": "主动脉前面，在 L1、腹腔干稍下方发出，在胰后方下行，越过十二指肠第三段进入肠系膜根。",
+			"supplies": "中肠：十二指肠其余部分、整个小肠、阑尾、盲肠、升结肠和横结肠的三分之二。",
+			"injury": "其内血栓可在数小时内使小肠坏死（肠系膜缺血：疼痛剧烈，但体格检查发现很少）。它还可把十二指肠或左肾静脉压向主动脉。"
+		},
+		"sma_trunk": {
+			"from": "主动脉，在 L1 发出，在肠系膜内呈扇形展开。",
+			"supplies": "约 15 条空肠和回肠分支（不在此模型中），以及回结肠动脉、右结肠动脉和中结肠动脉。"
+		},
+		"ileocolic": {
+			"from": "肠系膜上动脉右侧最低的分支，向下到右髂窝。",
+			"supplies": "回肠末端、盲肠、阑尾（阑尾动脉）和升结肠起始部。",
+			"injury": "阑尾切除术时要结扎阑尾动脉。它是终动脉，因此肿胀的阑尾可失去血供、坏死并穿孔。"
+		},
+		"right_colic": {
+			"from": "肠系膜上动脉右侧（常起自回结肠动脉），横行到升结肠。",
+			"supplies": "升结肠。"
+		},
+		"middle_colic": {
+			"from": "肠系膜上动脉前面，在胰下方发出，进入横结肠系膜。",
+			"supplies": "横结肠；其左支在边缘动脉中与左结肠动脉相接。"
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "肠系膜上动脉的第一条分支，向后上方到胰头。",
+			"supplies": "胰头和十二指肠下部，与来自腹腔干的胰十二指肠上动脉相接：这是前肠与中肠血供之间的联系。"
+		},
+		"ima": {
+			"from": "主动脉前面，在 L3 发出，比主动脉分叉处高几厘米，在腹膜后向左下方走行。",
+			"supplies": "后肠：横结肠的后三分之一、降结肠、乙状结肠和直肠上部，通过左结肠动脉、乙状结肠动脉和直肠上动脉。",
+			"injury": "结肠脾曲是肠系膜上、下动脉供血区的交界处，血压下降时最先受损（缺血性结肠炎）。"
+		},
+		"ima_trunk": {
+			"from": "主动脉，在 L3 发出。",
+			"supplies": "发出左结肠动脉、乙状结肠动脉和直肠上动脉。"
+		},
+		"left_colic": {
+			"from": "肠系膜下动脉，向左上方走行；分为到结肠脾曲的升支和一条降支。",
+			"supplies": "降结肠和横结肠左端。"
+		},
+		"sigmoid_a": {
+			"from": "肠系膜下动脉，二到四条分支进入乙状结肠系膜。",
+			"supplies": "乙状结肠。"
+		},
+		"sup_rectal": {
+			"from": "肠系膜下动脉的延续，越过左髂总血管进入盆腔。",
+			"supplies": "直肠上部，与直肠中、下动脉相接；其分支供应肛垫。"
+		},
+		"marginal_a": {
+			"from": "沿结肠内侧缘连续不断的动脉弓，由各结肠动脉形成。",
+			"supplies": "整个结肠，连接肠系膜上动脉和肠系膜下动脉，使一方可代替另一方供血。",
+			"injury": "在结肠脾曲处细小或缺如，这是血压下降时结肠最易受损的部位。"
+		},
+		"renal_a": {
+			"from": "主动脉两侧，在 L1–2、肠系膜上动脉稍下方发出；右肾动脉较长，从下腔静脉后方经过。每条在肾门处分为前支和后支，再分为段动脉。",
+			"supplies": "肾、肾上腺（肾上腺下动脉）和输尿管。两侧合计接受心输出量的五分之一。",
+			"injury": "狭窄（动脉粥样硬化，或年轻女性的纤维肌性发育不良）会导致高血压和肾脏缩小。"
+		},
+		"renal_a_trunk": {
+			"from": "主动脉，在 L1–2 发出，位于肾静脉后方。",
+			"supplies": "在肾门处分为前支和后支。"
+		},
+		"renal_divisions": {
+			"from": "肾动脉，在肾门处分出。",
+			"supplies": "前支供应肾五个肾段中的四个，后支供应后段；两者之间有一个几乎无血管的平面。"
+		},
+		"intrarenal_a": {
+			"from": "前支和后支，先成为段动脉，再成为肾锥体之间的叶间动脉。",
+			"supplies": "每条段动脉供应肾的一个段，彼此没有重叠：一条阻塞，其所供肾段即坏死。"
+		},
+		"gonadal_a": {
+			"from": "主动脉前面，在肾动脉稍下方发出；细长，沿腹后壁越过输尿管下行至腹股沟管深环，再沿精索下行至睾丸（女性的卵巢动脉则走向盆腔内的卵巢）。",
+			"supplies": "睾丸和附睾（女性为卵巢和输卵管）。",
+			"injury": "睾丸的淋巴沿这条动脉的路径引流到主动脉旁淋巴结，因此睾丸肿瘤会转移到那里，而不是腹股沟。"
+		},
+		"inf_suprarenal": {
+			"from": "肾动脉，上行至肾上腺。",
+			"supplies": "肾上腺，与肾上腺上动脉和肾上腺中动脉共同供血。"
+		},
+		"inf_phrenic_a": {
+			"from": "主动脉在膈的正下方发出（或起自腹腔干）。",
+			"supplies": "膈的下面和肾上腺（肾上腺上动脉）。"
+		},
+		"lumbar_a": {
+			"from": "主动脉后面，共四对，像肋间动脉一样绕腰椎两侧走行。",
+			"supplies": "背部肌肉、脊髓及其被膜，以及腹壁。",
+			"injury": "植入覆膜支架后，它可继续向动脉瘤囊内充血（II 型内漏）。"
+		},
+		"renal_v": {
+			"from": "每侧肾的肾门，位于肾动脉前方，在 L1–2 注入下腔静脉。左肾静脉长三倍，从主动脉前方、主动脉与肠系膜上动脉之间横过，并接收左性腺静脉和左肾上腺静脉。",
+			"drains": "肾；左侧还引流性腺和肾上腺。",
+			"injury": "左肾静脉可在主动脉与肠系膜上动脉之间受压（胡桃夹综合征）；肾肿瘤可沿它长入下腔静脉。"
+		},
+		"intrarenal_v": {
+			"from": "肾锥体之间，在肾门处汇合成肾静脉。",
+			"drains": "肾。"
+		},
+		"hepatic_v": {
+			"from": "三条大静脉（右、中、左），从肝的上部直接注入膈正下方的下腔静脉；没有任何部分位于肝外。",
+			"drains": "肝：门静脉和肝动脉带入的全部血液。",
+			"injury": "布加（Budd–Chiari）综合征时发生阻塞：肝脏肿大、疼痛，腹腔积液。"
+		},
+		"gonadal_v": {
+			"from": "睾丸，以蔓状静脉丛沿精索上行，再沿腹后壁上行：右侧注入下腔静脉，左侧注入左肾静脉。",
+			"drains": "睾丸（女性的卵巢静脉引流卵巢）。",
+			"injury": "左侧以直角注入压力较高的静脉，所以精索静脉曲张大多发生在左侧。"
+		},
+		"lumbar_v": {
+			"from": "腹后壁，共四对，注入下腔静脉后壁和腰升静脉。",
+			"drains": "背部肌肉和椎静脉丛。"
+		},
+		"portal": {
+			"from": "肠系膜上静脉和脾静脉在胰颈后方汇合。门静脉在小网膜游离缘内、胆总管和肝动脉后方上行，其分支终止于肝血窦。它连接两个毛细血管床（肠道和肝），没有静脉瓣。",
+			"drains": "从食管下段到直肠上部的整个消化道，以及脾、胰和胆囊：把富含营养的血液送到肝进行处理。",
+			"injury": "肝硬化使其压力升高（门静脉高压）：血液绕道，经食管静脉曲张（可发生致命出血）、脐周和直肠回流，腹腔内充满液体（腹水）。"
+		},
+		"portal_v": {
+			"from": "胰颈后方，上行 8 厘米到肝门，分为左、右支。",
+			"drains": "肠道、脾和胰，把血液送到肝进行处理。图中画成紫色，这是门静脉系统的常用颜色。",
+			"injury": "经肝内建立的分流（TIPS）把它与一条肝静脉连通，以降低门静脉压力。肝硬化和胰腺炎时其内可形成血栓。"
+		},
+		"smv": {
+			"from": "小肠和右半结肠，在肠系膜上动脉右侧沿肠系膜根上行，在胰后方与脾静脉汇合。",
+			"drains": "空肠、回肠、盲肠、阑尾、升结肠和横结肠，以及胰头。"
+		},
+		"splenic_v": {
+			"from": "脾，在胰后方走行（比脾动脉直），与肠系膜上静脉汇合；它通常接收肠系膜下静脉。",
+			"drains": "脾、胰体和胰尾，以及胃。",
+			"injury": "胰腺炎或胰腺癌可使其形成血栓：脾肿大，静脉曲张只出现在胃。"
+		},
+		"imv": {
+			"from": "直肠上部和左半结肠，在腹膜后沿左侧上行，注入脾静脉（有时注入肠系膜上静脉）。",
+			"drains": "直肠上部、乙状结肠和降结肠。"
+		},
+		"portal_tribs": {
+			"from": "与同名动脉伴行：结肠静脉和乙状结肠静脉注入肠系膜静脉，胃网膜静脉沿胃大弯注入脾静脉和肠系膜上静脉。",
+			"drains": "结肠和胃。"
+		},
+		"common_iliac_a": {
+			"from": "主动脉在 L4 的分叉，向下外侧走行约 5 厘米到骨盆上口，在骶髂关节前方分为髂外动脉和髂内动脉。输尿管越过其分叉处。",
+			"supplies": "自身不供应任何结构，只分出两条髂动脉：下肢（髂外）和盆部（髂内）。",
+			"injury": "此处斑块会引起行走时臀部和大腿疼痛；可经腹股沟在其内放置支架。"
+		},
+		"external_iliac_a": {
+			"from": "髂总动脉，沿骨盆上口在腰大肌上走行，从腹股沟韧带下方穿过，在此延续为股动脉。",
+			"supplies": "下肢（延续为股动脉），以及腹壁下动脉（腹壁）和旋髂深动脉（髋骨）。",
+			"injury": "狭窄会引起行走时大腿疼痛（间歇性跛行），腹股沟脉搏减弱。"
+		},
+		"internal_iliac": {
+			"from": "髂总动脉，在骶髂关节前方向下进入盆腔；分为前干（脏器、臀部和会阴）和后干（臀部和盆后壁）。",
+			"supplies": "膀胱、直肠和生殖器官（女性为子宫和阴道）、臀部（臀动脉）、大腿内侧（闭孔动脉）和会阴（阴部内动脉）。",
+			"injury": "骨盆骨折或分娩后发生严重盆腔出血时，可将其结扎或用弹簧圈堵塞止血。"
+		},
+		"int_iliac_trunk": {
+			"from": "髂总动脉在骨盆上口处发出，深入盆腔 4 厘米。",
+			"supplies": "前干：盆腔脏器、闭孔动脉、阴部内动脉和臀下动脉。后干：髂腰动脉、骶外侧动脉和臀上动脉。"
+		},
+		"sup_gluteal_a": {
+			"from": "髂内动脉后干，经梨状肌上方的坐骨大孔出盆腔。",
+			"supplies": "臀中肌、臀小肌、阔筋膜张肌和髋关节。",
+			"injury": "骨盆骨折时可被撕裂。臀部注射选在外上部，以避开它和坐骨神经。"
+		},
+		"inf_gluteal_a": {
+			"from": "髂内动脉前干，与坐骨神经一起经梨状肌下方的坐骨大孔穿出。",
+			"supplies": "臀大肌、髋关节后部和腘绳肌上部。"
+		},
+		"obturator_a": {
+			"from": "髂内动脉前干，沿盆腔侧壁走行，经闭孔管穿出。",
+			"supplies": "大腿内侧的内收肌群和股骨头（经股骨头韧带）。",
+			"injury": "多达三分之一的人，它改由腹壁下动脉发出并越过耻骨（“死亡冠”），是疝修补和盆腔手术中的风险。"
+		},
+		"int_pudendal_a": {
+			"from": "髂内动脉前干，经梨状肌下方出盆腔，绕过坐骨棘，经坐骨小孔进入会阴。",
+			"supplies": "会阴：肛管、会阴的肌肉和皮肤，以及阴茎或阴蒂的勃起组织。"
+		},
+		"iliolumbar_a": {
+			"from": "髂内动脉后干，在腰大肌后方向上返出盆腔。",
+			"supplies": "髂肌和髂窝（髂支）、腰大肌和腰方肌（腰支）以及椎管（脊支）。"
+		},
+		"penile_a": {
+			"from": "阴部内动脉在会阴内发出：阴茎深动脉进入每侧阴茎海绵体中央，阴茎背动脉沿阴茎背面走行。",
+			"supplies": "勃起组织（阴茎深动脉，扩张时引起勃起）以及皮肤和阴茎头（阴茎背动脉）。",
+			"injury": "治疗勃起功能障碍的药物使这些动脉的平滑肌松弛；动脉狭窄是勃起功能障碍的常见原因。"
+		},
+		"inf_epigastric_a": {
+			"from": "髂外动脉在腹股沟韧带稍上方发出，在腹直肌后方向内上方走行，与腹壁上动脉相接。",
+			"supplies": "腹直肌下部和腹壁。",
+			"injury": "区分腹股沟疝的标志：直疝从其内侧膨出，斜疝从其外侧膨出。腹腔镜穿刺套管位置不当时可伤及它。"
+		},
+		"median_sacral": {
+			"from": "主动脉后面，在其分叉处稍上方发出，沿中线越过骶骨下行。",
+			"supplies": "骶骨、尾骨和直肠后部。"
+		},
+		"common_iliac_v": {
+			"from": "髂外静脉和髂内静脉在骶髂关节前方汇合而成；两条髂总静脉在 L5、右髂总动脉后方汇合成下腔静脉。",
+			"drains": "同侧的下肢和盆部。",
+			"injury": "左髂总静脉被右髂总动脉压向脊柱（May–Thurner 综合征），这是深静脉血栓形成更常见于左下肢的原因之一。"
+		},
+		"external_iliac_v": {
+			"from": "股静脉在腹股沟韧带下方改名而来，沿骨盆上口在动脉内侧走行。",
+			"drains": "下肢和下腹壁（腹壁下静脉）。"
+		},
+		"internal_iliac_v": {
+			"from": "来自盆腔脏器、臀部和会阴的属支，在髂内动脉后方汇合成一条短干，与髂外静脉汇合。",
+			"drains": "膀胱、直肠、前列腺或子宫和阴道、臀部（臀静脉）和会阴（阴部内静脉）。其静脉丛与椎静脉相通。",
+			"injury": "前列腺癌可经其与椎静脉之间无瓣膜的交通转移到脊柱。"
+		},
+		"int_iliac_v_trunk": {
+			"from": "盆腔静脉丛，在骨盆上口处与髂外静脉汇合。",
+			"drains": "盆部。"
+		},
+		"gluteal_v": {
+			"from": "臀部，与臀动脉一起经坐骨大孔返回盆腔。",
+			"drains": "臀肌和大腿后部。"
+		},
+		"int_pudendal_v": {
+			"from": "会阴，沿阴部内动脉返回盆腔。",
+			"drains": "肛管、会阴，以及阴茎或阴蒂的深静脉。"
+		},
+		"lateral_sacral_v": {
+			"from": "骶骨前面，与骶外侧动脉伴行。",
+			"drains": "骶管及其静脉丛。"
+		},
+		"iliolumbar_v": {
+			"from": "髂窝和下背部，注入髂总静脉。",
+			"drains": "髂肌、腰大肌和腰方肌。"
+		},
+		"penile_v": {
+			"from": "沿阴茎背面：阴茎背深静脉在深筋膜下方注入前列腺静脉丛，阴茎背浅静脉在皮肤内注入阴部外静脉。",
+			"drains": "勃起组织（深静脉）和皮肤（浅静脉）。",
+			"injury": "阴茎环正是通过阻断阴茎背深静脉来维持勃起。"
+		},
+		"inf_epigastric_v": {
+			"from": "在腹直肌后方与腹壁下动脉伴行，注入髂外静脉。",
+			"drains": "下腹壁。"
+		},
+		"axillary": {
+			"from": "锁骨下动脉在第1肋外侧缘改名而来，在胸小肌后方穿过腋窝（胸小肌将其分为三段），到达大圆肌下缘，在此延续为肱动脉。被臂丛各束包绕。",
+			"supplies": "肩部区域：胸壁和乳房（胸肩峰动脉和胸外侧动脉）、肩胛骨（肩胛下动脉）以及肩关节和三角肌（旋肱动脉）。",
+			"injury": "肩关节脱位和肱骨颈骨折时可被撕裂或牵拉；肩胛动脉网使血液可绕过阻塞处流动。"
+		},
+		"axillary_trunk": {
+			"from": "锁骨下动脉在第1肋处延续而来，沿腋窝下行到大圆肌。",
+			"supplies": "六条分支，然后延续为肱动脉。"
+		},
+		"thoracoacromial": {
+			"from": "腋动脉第二段，穿过锁胸筋膜，随即分为四支。",
+			"supplies": "胸肌（胸肌支）、三角肌、肩峰和锁骨。"
+		},
+		"lateral_thoracic_a": {
+			"from": "腋动脉第二段，沿胸小肌在胸侧壁下行。",
+			"supplies": "前锯肌、胸肌和乳房外侧部。"
+		},
+		"subscapular_a": {
+			"from": "腋动脉第三段，最大的分支，沿肩胛下肌下行。",
+			"supplies": "肩胛下肌、肩胛骨背面（旋肩胛动脉，经三边孔）和背阔肌（胸背动脉）。",
+			"injury": "胸背动脉供应乳房重建所用的背阔肌皮瓣。"
+		},
+		"circumflex_humeral": {
+			"from": "腋动脉第三段，绕肱骨外科颈；旋肱后动脉较大，与腋神经伴行。",
+			"supplies": "三角肌、肩关节和肱骨头。",
+			"injury": "外科颈骨折时与腋神经一起被撕裂。"
+		},
+		"suprascapular_a": {
+			"from": "甲状颈干，向后横过颈部，越过肩胛上横韧带（神经从其下方经过），到达肩胛骨背面。",
+			"supplies": "冈上肌、冈下肌和肩关节；参与构成肩胛动脉网。"
+		},
+		"brachial": {
+			"from": "腋动脉在大圆肌处改名而来，与正中神经一起沿上臂内侧下行，在肘前方经肱二头肌腱膜深面，在桡骨颈处分为桡动脉和尺动脉。",
+			"supplies": "上臂：肱三头肌和上臂后部（肱深动脉）、肱二头肌和肱肌、肱骨和肘部（侧副动脉）。",
+			"injury": "血压计袖带压迫的就是它；在肘窝内侧可摸到其搏动。儿童肱骨髁上骨折时可受损：手部发凉，若漏诊可发生 Volkmann 缺血性挛缩。"
+		},
+		"brachial_trunk": {
+			"from": "腋动脉，沿上臂内侧下行至肘窝横纹。",
+			"supplies": "上臂，然后分为桡动脉和尺动脉。"
+		},
+		"deep_brachial": {
+			"from": "肱动脉近起始处发出，与桡神经一起在桡神经沟内螺旋绕肱骨后面走行。",
+			"supplies": "肱三头肌和上臂后部；在肘部终为桡侧副动脉和中副动脉。"
+		},
+		"collateral_a": {
+			"from": "肱动脉和肱深动脉在肘上方发出，与来自下方的返支相接。",
+			"supplies": "肘关节，并形成绕过肘关节的旁路，使肘部弯曲时前臂仍能获得血液。"
+		},
+		"cephalic_v": {
+			"from": "手背静脉网的外侧端，沿前臂拇指侧、上臂外侧以及三角肌与胸大肌之间的沟上行，在锁骨下方穿入深部，注入腋静脉。",
+			"drains": "手、前臂和上臂的外侧。",
+			"injury": "用于前臂留置针和腕部透析内瘘；三角肌胸大肌间沟是起搏器导线的置入处。"
+		},
+		"basilic_v": {
+			"from": "手背静脉网的内侧端，沿前臂小指侧和上臂内侧上行，在上臂中段穿过深筋膜，与肱静脉汇合成腋静脉。",
+			"drains": "手、前臂和上臂的内侧。",
+			"injury": "两条静脉中更粗、更直的一条：用于 PICC 导管（经外周静脉置入的中心静脉导管）和上臂内瘘。"
+		},
+		"median_cubital": {
+			"from": "在肘前方从头静脉连到贵要静脉的一条短交通静脉，位于肱二头肌腱膜上。",
+			"drains": "连通两个浅静脉系统。",
+			"injury": "抽血和献血用的静脉：粗、固定，并有腱膜把它与肱动脉隔开。"
+		},
+		"axillary_v": {
+			"from": "贵要静脉和肱静脉在大圆肌处汇合而成，在动脉内侧上行穿过腋窝，在第1肋处延续为锁骨下静脉。",
+			"drains": "整个上肢（在其末端附近接收头静脉）和胸侧壁。",
+			"injury": "乳腺癌手术中，它标志腋窝淋巴结清扫的上界。导管和起搏器导线周围可形成血栓。"
+		},
+		"brachial_v": {
+			"from": "桡静脉和尺静脉在肘部汇合而成，两条静脉分列肱动脉两侧，注入腋静脉。",
+			"drains": "上臂深部。"
+		},
+		"circumflex_humeral_v": {
+			"from": "与旋肱动脉伴行绕肱骨颈，注入腋静脉。",
+			"drains": "肩部。"
+		},
+		"subscapular_v": {
+			"from": "与肩胛下动脉及其分支伴行，注入腋静脉。",
+			"drains": "肩胛骨背面和背阔肌。"
+		},
+		"lateral_thoracic_v": {
+			"from": "沿胸侧壁纵行，注入腋静脉。",
+			"drains": "胸侧壁和乳房。"
+		},
+		"suprascapular_v": {
+			"from": "与肩胛上动脉伴行，注入颈外静脉或锁骨下静脉。",
+			"drains": "肩胛骨背面。"
+		},
+		"radial": {
+			"from": "肱动脉较小的终支，在肱桡肌深面沿前臂拇指侧下行，越过腕部（可在此摸到脉搏），在拇指肌腱深面绕到背侧，经鼻烟窝，再从第一、二掌骨之间进入手掌，形成掌深弓。",
+			"supplies": "前臂拇指侧、腕部（腕支）、手背（腕背动脉网）和手掌深部（掌深弓及掌心动脉）。",
+			"injury": "最常用来摸脉搏的动脉，在腕部可摸到；也是采血做血气分析、心导管检查和建立透析内瘘所用的动脉。使用桡动脉前，用 Allen 试验检查单靠尺动脉能否供应整只手。"
+		},
+		"radial_trunk": {
+			"from": "肱动脉在肘部发出，沿前臂拇指侧下行。",
+			"supplies": "前臂拇指侧，然后以掌深弓供应手掌。"
+		},
+		"palmar_carpal_r": {
+			"from": "桡动脉在腕部发出，横过腕骨前面。",
+			"supplies": "腕关节，与尺动脉的掌侧腕支相接。"
+		},
+		"dorsal_carpal_arch": {
+			"from": "桡动脉在鼻烟窝处发出的分支，与来自尺动脉和骨间动脉的分支一起横过腕背。",
+			"supplies": "腕背，并经掌背动脉供应手指背面。"
+		},
+		"deep_palmar_arch": {
+			"from": "进入手掌的桡动脉与尺动脉深支吻合而成；比掌浅弓靠近腕部一横指，位于屈肌腱深面的掌骨上。",
+			"supplies": "掌心动脉（汇入指掌侧总动脉），以及拇指和示指（拇主要动脉和示指桡侧动脉）。"
+		},
+		"ulnar": {
+			"from": "肱动脉较大的终支，与尺神经一起在前臂小指侧深部下行，在豌豆骨旁越过腕部（Guyon 管），进入手掌成为掌浅弓。",
+			"supplies": "前臂深部（骨间总动脉）、腕部和大部分手指（掌浅弓以及指掌侧总动脉和指掌侧固有动脉）。",
+			"injury": "把手掌根部当锤子使用时会受损（小鱼际锤击综合征）：动脉内形成血栓，环指和小指发凉、苍白、疼痛。"
+		},
+		"ulnar_trunk": {
+			"from": "肱动脉在肘部发出，沿前臂内侧下行。",
+			"supplies": "前臂，然后延续为掌浅弓。"
+		},
+		"ulnar_recurrent": {
+			"from": "尺动脉在肘下方发出，向上返回到关节内侧。",
+			"supplies": "肘部，与尺侧副动脉相接。"
+		},
+		"common_interosseous": {
+			"from": "尺动脉在肘下方发出，一条短干，分为骨间前动脉和骨间后动脉。",
+			"supplies": "骨间膜两侧的前臂深部。"
+		},
+		"post_interosseous": {
+			"from": "骨间总动脉，经骨间膜上缘向后；其返支向上返回肘部。",
+			"supplies": "前臂伸肌。"
+		},
+		"dorsal_carpal_u": {
+			"from": "尺动脉在腕部发出，绕到背侧加入腕背动脉网。",
+			"supplies": "腕背和小指。"
+		},
+		"superficial_palmar_arch": {
+			"from": "尺动脉在手掌内延续而成，由桡动脉的一条分支补全；位于掌腱膜深面，平伸直拇指时虎口的水平。",
+			"supplies": "三条指掌侧总动脉到指蹼，再分为沿手指走行的指掌侧固有动脉。",
+			"injury": "手掌伤口可将其切断：由于两侧都有血液供应，断开的动脉弓两端都会出血。"
+		},
+		"digital_a_hand": {
+			"from": "掌动脉弓（指掌侧动脉，每根手指两侧各一条）和腕背动脉网（掌背动脉和指背动脉）。",
+			"supplies": "手指：指掌侧动脉是主要血供，与指神经伴行。",
+			"injury": "两条指掌侧动脉中有一条就足以保住手指存活，因此外科医生再植断指时至少要接通一条。"
+		},
+		"forearm_deep_v": {
+			"from": "与桡动脉和尺动脉并行的成对静脉（伴行静脉），从掌静脉弓上行到肘部，在此汇合成肱静脉。",
+			"drains": "前臂深部和手。"
+		},
+		"median_antebrachial_v": {
+			"from": "掌静脉丛，沿前臂前面中间上行，注入贵要静脉或肘正中静脉。",
+			"drains": "手掌和前臂前面。"
+		},
+		"dorsal_venous_network": {
+			"from": "指背静脉在手背汇合成静脉网，在拇指侧延续为头静脉，在小指侧延续为贵要静脉。",
+			"drains": "手指和手背。",
+			"injury": "放置留置针的常用部位：这里的静脉容易看见，但容易滑动，也容易淤青。"
+		},
+		"palmar_venous": {
+			"from": "与掌动脉弓伴行，接收指掌侧静脉，注入桡静脉和尺静脉。",
+			"drains": "手掌和手指。"
+		},
+		"femoral": {
+			"from": "髂外动脉经腹股沟韧带下方时改名而来，位于腹股沟中点（耻骨联合与髂前上棘之间的中点）；沿股三角（由外向内依次为神经、动脉、静脉）和收肌管下行，穿过收肌腱裂孔，延续为腘动脉。",
+			"supplies": "大腿：股深动脉（大部分大腿肌肉和股骨）、旋股动脉（髋部），以及到腹股沟皮肤和下腹部的小分支。",
+			"injury": "腹股沟处的脉搏；做血管造影和心导管检查时穿刺的动脉。常在收肌管内阻塞，吸烟者尤甚：行走时小腿疼痛（间歇性跛行）。"
+		},
+		"femoral_trunk": {
+			"from": "髂外动脉在腹股沟韧带下方延续而来，沿大腿下行至收肌腱裂孔。",
+			"supplies": "股深动脉和大腿；然后延续为腘动脉。"
+		},
+		"deep_femoral": {
+			"from": "股动脉后面，在韧带下方 4 厘米处发出，在股动脉后方、耻骨肌与长收肌之间下行。",
+			"supplies": "大腿的大部分：内收肌、腘绳肌（穿动脉）和股骨，以及旋股动脉。",
+			"injury": "股动脉在更低处阻塞时，靠它维持下肢存活；股骨干骨折时出血很多。"
+		},
+		"circumflex_femoral": {
+			"from": "股深动脉（有时为股动脉），绕股骨颈走行：旋股内侧动脉在耻骨肌与髂腰肌之间向后，旋股外侧动脉在缝匠肌深面向外。",
+			"supplies": "髋关节以及股骨头和股骨颈（主要是旋股内侧动脉，经沿股骨颈上行的支持带动脉）；旋股外侧动脉供应股四头肌和膝部（降支）。",
+			"injury": "移位的股骨颈骨折会撕断支持带动脉，股骨头可坏死（缺血性坏死），因此老年人常置换股骨头，而不是用螺钉固定。"
+		},
+		"perforating_a": {
+			"from": "股深动脉，三到四条分支在靠近股骨处穿过大收肌。",
+			"supplies": "腘绳肌、大腿后部和股骨干。"
+		},
+		"superficial_femoral_br": {
+			"from": "股动脉在腹股沟韧带稍下方发出的小分支，向上越过韧带并向内走行。",
+			"supplies": "下腹部皮肤（腹壁浅动脉）以及腹股沟和外生殖器的皮肤（阴部外动脉）。"
+		},
+		"femoral_v": {
+			"from": "腘静脉在收肌腱裂孔处改名而来，在动脉后方沿收肌管上行，在股三角内位于动脉内侧，在腹股沟韧带下方延续为髂外静脉。它接收股深静脉和大隐静脉。",
+			"drains": "整个下肢。",
+			"injury": "蔓延到股静脉的深静脉血栓最容易脱落到肺。紧急情况下用于放置中心静脉导管，穿刺点就在股动脉搏动的内侧。"
+		},
+		"deep_femoral_v": {
+			"from": "大腿的穿静脉和旋股静脉，在腹股沟稍下方注入股静脉。",
+			"drains": "大腿深部。"
+		},
+		"great_saphenous": {
+			"from": "足背静脉弓的内侧端，经内踝前方，沿小腿内侧上行，在髌骨后方一掌宽处经过，再沿大腿内侧上行，穿过筋膜上的隐静脉裂孔，在腹股沟韧带下方 4 厘米处注入股静脉。",
+			"drains": "小腿和大腿内侧的皮肤、下腹部和外生殖器（经其在腹股沟处的属支）。",
+			"injury": "人体最长的静脉，用作心脏搭桥的移植血管。其静脉瓣功能不全会导致静脉曲张。在踝部可切开它建立紧急通路；隐神经与它伴行。"
+		},
+		"circumflex_femoral_v": {
+			"from": "与旋股动脉伴行绕股骨颈，注入股深静脉或股静脉。",
+			"drains": "髋部。"
+		},
+		"external_pudendal_v": {
+			"from": "外生殖器和腹股沟，在大隐静脉末端附近注入大隐静脉。",
+			"drains": "外生殖器和下腹部的皮肤。"
+		},
+		"superficial_epigastric_v": {
+			"from": "下腹壁，在隐静脉裂孔处注入大隐静脉。",
+			"drains": "下腹部皮肤；与胸部静脉相通，并经脐与门静脉系统相通。"
+		},
+		"perforating_v": {
+			"from": "穿过深筋膜、连接浅静脉（大隐静脉和小隐静脉系统）与深静脉的短静脉，其静脉瓣只允许血液向内流动。",
+			"drains": "把血液从浅静脉引入深静脉。",
+			"injury": "穿静脉瓣膜关闭不全时把血液向外推，导致静脉曲张和小腿溃疡。"
+		},
+		"popliteal_a": {
+			"from": "股动脉在收肌腱裂孔处改名而来，沿膝后直行向下，是腘窝内最深的结构（由深至浅依次为动脉、静脉、神经），在腘肌下缘分为胫前动脉和胫后动脉。",
+			"supplies": "膝关节（五条膝动脉）和小腿肌肉（腓肠动脉）。",
+			"injury": "其搏动不易摸到。此处的动脉瘤是四肢最常见的动脉瘤，可形成血栓，切断小腿的血供。膝关节脱位时可被撕裂。"
+		},
+		"genicular_a": {
+			"from": "腘动脉：上、下两对（内侧和外侧）绕膝关节走行，中间一条进入关节；它们与来自股动脉的膝降动脉一起，在髌骨上形成血管网（髌网）。",
+			"supplies": "膝关节、交叉韧带（膝中动脉）和髌骨；屈膝时形成绕过腘动脉的旁路。"
+		},
+		"anterior_tibial": {
+			"from": "腘动脉较小的终支，向前穿过骨间膜上端的空隙，在骨间膜前面、胫骨前肌与踇长伸肌之间下行，越过踝部，延续为足背动脉。",
+			"supplies": "小腿前部（伸肌骨筋膜室）和踝部。",
+			"injury": "胫骨骨折后，其所在的骨筋膜室（小腿前部）最常发生骨筋膜室综合征。早期征象是剧烈疼痛，牵拉足趾时加重；脉搏通常仍可摸到。"
+		},
+		"post_tibial": {
+			"from": "腘动脉较大的终支，与胫神经一起在比目鱼肌深面沿小腿后部下行，在屈肌腱之间经内踝后方（神经紧贴其后方），在屈肌支持带深面分为足底内侧动脉和足底外侧动脉。",
+			"supplies": "小腿后部（并经腓动脉供应小腿外侧）、足跟（跟支）和足底。",
+			"injury": "在内踝与跟腱之间的中点可摸到；是糖尿病患者和吸烟者常查的两处足部脉搏之一。"
+		},
+		"post_tibial_trunk": {
+			"from": "腘动脉在腘肌下方延续而来，沿小腿下行至内踝后方。",
+			"supplies": "小腿，然后分为足底动脉。"
+		},
+		"calcaneal_pt": {
+			"from": "胫后动脉在踝上方发出，向后到足跟。",
+			"supplies": "足跟脂肪垫和足跟皮肤。",
+			"injury": "胫后动脉有病变时，足跟溃疡愈合不良。"
+		},
+		"fibular_a": {
+			"from": "胫后动脉在膝下方发出，在踇长屈肌深面、靠近腓骨沿小腿后部下行，终为分布到足跟外侧的跟支。",
+			"supplies": "小腿外侧（经肌间隔供应腓骨肌）、腓骨和足跟外侧；一条穿支供应踝前部。",
+			"injury": "糖尿病患者的下肢中，它常常是最后一条仍保持通畅的动脉；用于颌骨重建的腓骨瓣以它为蒂切取。"
+		},
+		"dorsalis_pedis": {
+			"from": "胫前动脉在踝部改名而来，在踇长伸肌腱外侧越过足背，从第一、二跖骨之间穿下（足底深动脉），补全足底弓。",
+			"supplies": "足背（跗外侧动脉和弓状动脉、跖背动脉和趾背动脉）和足底弓。",
+			"injury": "另一处足部脉搏，在足背、大脚趾的肌腱旁可摸到；有些健康人完全摸不到。"
+		},
+		"dp_trunk": {
+			"from": "胫前动脉在踝部延续而来，越过足背。",
+			"supplies": "发出跗外侧动脉和弓状动脉，然后穿入足底。"
+		},
+		"lateral_tarsal": {
+			"from": "足背动脉在踝附近发出，在趾短伸肌深面向外走行。",
+			"supplies": "外侧的跗骨和趾短伸肌。"
+		},
+		"arcuate_a": {
+			"from": "足背动脉在跖骨底处发出，在跖骨上方向外弯曲；其跖背动脉走向趾蹼，再分为趾背动脉。",
+			"supplies": "足背和足趾背面。"
+		},
+		"deep_plantar_a": {
+			"from": "足背动脉的末端，在第一、二跖骨之间直行向下进入足底。",
+			"supplies": "与足底外侧动脉吻合，补全足底弓，并供应踇趾。"
+		},
+		"plantar": {
+			"from": "胫后动脉在内踝后方的屈肌支持带深面分叉：足底内侧动脉沿足底内侧走行，足底外侧动脉横过足底到外侧，再向内弯回形成足底弓，并与来自足背的足底深动脉相接。",
+			"supplies": "足底和足趾：足底弓发出跖足底动脉，再分为足趾的趾动脉。",
+			"injury": "足底由胫后动脉供血，因此该动脉阻塞时（糖尿病中常见），足底溃疡愈合不良。"
+		},
+		"medial_plantar_a": {
+			"from": "胫后动脉在屈肌支持带深面发出的较小分支，在踇展肌深面沿足底内侧走行。",
+			"supplies": "足底内侧和踇趾。"
+		},
+		"lateral_plantar_a": {
+			"from": "胫后动脉的较大分支，斜行横过足底到第五跖骨底，然后向内弯曲形成足底弓。",
+			"supplies": "足底外侧和外侧各趾；以及足底弓。"
+		},
+		"plantar_arch": {
+			"from": "足底外侧动脉横过跖骨底弯曲而成，由足底深动脉补全；四条跖足底动脉向前走行，与跖背动脉相通（穿支），再分为趾足底总动脉和趾足底固有动脉。",
+			"supplies": "足趾和足底前部。"
+		},
+		"popliteal_v": {
+			"from": "胫前静脉和胫后静脉在腘肌下缘汇合而成，在腘窝内位于动脉（深）与胫神经（浅）之间上行，在收肌腱裂孔处延续为股静脉。它接收小隐静脉。",
+			"drains": "膝以下的整个下肢。",
+			"injury": "用超声检查有无血栓（深静脉血栓形成）的深静脉之一；腘窝囊肿（Baker 囊肿）可压迫它。"
+		},
+		"small_saphenous": {
+			"from": "足背静脉弓的外侧端，经外踝后方，与腓肠神经一起沿小腿后面正中上行，穿过筋膜，在膝后注入腘静脉。",
+			"drains": "足外侧和小腿后面的皮肤。",
+			"injury": "其静脉瓣功能不全会导致小腿后面的静脉曲张；剥脱该静脉时，旁边的腓肠神经有受损风险。"
+		},
+		"deep_leg_v": {
+			"from": "与胫前动脉、胫后动脉和腓动脉并行的成对静脉，从足部上行，汇合成腘静脉；有静脉瓣，每走一步都会被小腿肌泵挤空。",
+			"drains": "小腿深部和足。",
+			"injury": "深静脉血栓形成通常始于此处（在小腿，发生于长期不动、手术、长途飞行之后，或服用口服避孕药时）；血栓向上延伸超过膝部时，可脱落到肺。"
+		},
+		"genicular_v": {
+			"from": "与膝动脉伴行绕膝，注入腘静脉。",
+			"drains": "膝关节。"
+		},
+		"dorsal_venous_arch": {
+			"from": "足趾的趾背静脉和跖背静脉在足背跖骨上方汇合成弓；其内侧端延续为大隐静脉，外侧端延续为小隐静脉。",
+			"drains": "足趾和足背。",
+			"injury": "在足背可以看到，上肢静脉无法使用时用于放置留置针。"
+		},
+		"plantar_v": {
+			"from": "趾足底静脉和跖足底静脉汇入足底深静脉弓，再形成足底内侧静脉和足底外侧静脉，经内踝后方注入胫后静脉。",
+			"drains": "足底。",
+			"injury": "足底静脉丛是一个泵：每走一步都被挤压，把血液沿下肢向上推，这是步行有助于预防深静脉血栓形成的原因之一。"
+		}
+	}
+}

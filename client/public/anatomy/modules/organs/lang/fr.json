@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "Organes en 3D. Faites glisser pour pivoter, faites défiler ou pincez pour zoomer, cliquez sur un organe pour le sélectionner.",
+		"rail_aria": "Appareils et systèmes",
+		"loading_name": "Organes",
+		"sub": "Apprenez tous les organes du corps",
+		"review_hint": "Cliquez sur un organe pour voir son nom.",
+		"voice_title": "Commandes vocales (V), en anglais seulement. Dites une zone, par exemple « head », « chest », « abdomen », « pelvis » ou « whole body ».",
+		"body": "Corps",
+		"body_m": "Homme",
+		"body_f": "Femme",
+		"body_m_title": "Organes reproducteurs masculins et urètre (G)",
+		"body_f_title": "Organes reproducteurs féminins (G)",
+		"layer_2": "Profonds",
+		"layer_1_title": "Tous les organes (L)",
+		"layer_2_title": "Masquer les organes superficiels (poumons, foie, estomac, intestin grêle, côlon) pour voir ce qui est derrière (L)",
+		"xray_title": "Voir à travers les organes et cliquer sur ceux de derrière (X)",
+		"peel_title": "Cliquez sur un organe pour le masquer et voir ce qui est derrière. Maj+clic fait de même.",
+		"bones_title": "Afficher ou masquer le squelette autour des organes (B)",
+		"view_hint_narrow": "Le zoom ne déplace que la caméra ; le quiz continue. Profonds masque les organes superficiels. Les rayons X permettent de toucher les organes cachés derrière d’autres. Le mode masquer cache l’organe touché.",
+		"bones": "Organes",
+		"set_names": "Principaux {n}",
+		"set_all": "Tous {n}",
+		"set_hint_names": "Les {n} organes qu’un cours d’initiation à l’anatomie demande de connaître, dans cinq appareils.",
+		"set_hint_all": "Chaque partie du modèle, {n} au total : les lobes des poumons et du foie, les parties du pharynx, de l’hypophyse et du pénis, le col de l’utérus, et plus.",
+		"find_bone": "Trouver un organe",
+		"search_ph": "ex. foie, trachée, surrénale",
+		"credit": "Modèles 3D : {za}, d’après {bp} © The Database Center for Life Science, {cc} ; organes pelviens féminins du {hra}, {ccby}. Réalisé par @samplesize_1.",
+		"what_all": "Passer à l’ensemble complet",
+		"what_names": "Passer à l’ensemble principal",
+		"what_body": "Changer de corps ({body})",
+		"ctx_bone": "Cela fait partie du squelette, pas un organe. Le Bone Atlas a les 206 os.",
+		"ctx_heart": "C’est le cœur. Il n’est pas dans cet atlas ; un Heart Atlas est prévu.",
+		"ctx_muscle": "C’est le diaphragme, le muscle de la respiration entre le thorax et l’abdomen. Le Muscle Atlas l’a.",
+		"ctx_other": "Ce n’est pas l’un des organes.",
+		"thats_the_reveal": "Cliqué : {name}. Cliquez sur l’organe qui brille.",
+		"show_hidden": {
+			"one": "Afficher {n} organe masqué",
+			"other": "Afficher {n} organes masqués"
+		},
+		"voice_listening": "À l’écoute… dites « head », « chest », « abdomen », « pelvis », « whole body »",
+		"study_meta": "{i} sur {n} · ← → pour avancer, ou cliquez sur un organe",
+		"no_bones": "Aucun organe dans cette sélection",
+		"reveal_eyebrow": "Le voici. Cliquez sur l’organe qui brille",
+		"whole_body": "Tous les appareils",
+		"hint_study": "Parcourez les organes avec les flèches ou cliquez sur l’un d’eux pour voir son nom et son rôle. Sans score.",
+		"hint_practice": "Trouvez chaque organe. Les erreurs reviennent quelques questions plus tard jusqu’à la bonne réponse.",
+		"hint_test": "Chaque organe une fois, chronométré, sans aide. Votre meilleur score est enregistré dans ce navigateur.",
+		"hints_hint_on": "Les noms incluent les noms courants, comme « Trachée (conduit de l’air) » et « Utérus (matrice) ».",
+		"hints_hint_off": "Noms anatomiques seulement, comme « Trachée » et « Utérus ».",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> zoom (encore pour gauche, puis droite) · <kbd>Échap</kbd> effacer la sélection, puis dézoomer · <kbd>L</kbd> organes profonds · <kbd>G</kbd> homme / femme · <kbd>V</kbd> voix · <kbd>H</kbd> indices · <kbd>X</kbd> rayons X · <kbd>B</kbd> os · <kbd>C</kbd> vue épurée · <kbd>R</kbd> réinitialiser la vue",
+		"peel_on": "Mode masquer activé : cliquer sur un organe le masque.",
+		"layer_toast": [
+			"Couches : tous les organes",
+			"Couches : organes profonds seulement"
+		],
+		"body_toast": [
+			"Corps d’homme",
+			"Corps de femme"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Cavité nasale"
+		],
+		"nasal_septum": [
+			"Septum nasal (cloison entre les narines)",
+			"Septum nasal"
+		],
+		"conchae": [
+			"Cornets nasaux inférieurs (cornets)",
+			"Cornets nasaux inférieurs"
+		],
+		"frontal_sinus": [
+			"Sinus frontal"
+		],
+		"sphenoid_sinus": [
+			"Sinus sphénoïdal"
+		],
+		"ethmoid_cells": [
+			"Sinus ethmoïdaux (cellules ethmoïdales)",
+			"Cellules ethmoïdales"
+		],
+		"nasopharynx": [
+			"Nasopharynx"
+		],
+		"oropharynx": [
+			"Oropharynx"
+		],
+		"laryngopharynx": [
+			"Laryngopharynx (hypopharynx)",
+			"Laryngopharynx"
+		],
+		"epiglottis": [
+			"Épiglotte"
+		],
+		"thyroid_cartilage": [
+			"Cartilage thyroïde (pomme d’Adam)",
+			"Cartilage thyroïde"
+		],
+		"cricoid_cartilage": [
+			"Cartilage cricoïde"
+		],
+		"arytenoid_cartilages": [
+			"Cartilages aryténoïdes"
+		],
+		"trachea": [
+			"Trachée (conduit de l’air)",
+			"Trachée"
+		],
+		"main_bronchus_r": [
+			"Bronche principale droite"
+		],
+		"main_bronchus_l": [
+			"Bronche principale gauche"
+		],
+		"lobar_bronchi": [
+			"Bronches lobaires (bronches secondaires)",
+			"Bronches lobaires"
+		],
+		"segmental_bronchi": [
+			"Bronches segmentaires (bronches tertiaires)",
+			"Bronches segmentaires"
+		],
+		"lung_r_sup": [
+			"Lobe supérieur du poumon droit"
+		],
+		"lung_r_mid": [
+			"Lobe moyen du poumon droit"
+		],
+		"lung_r_inf": [
+			"Lobe inférieur du poumon droit"
+		],
+		"lung_l_sup": [
+			"Lobe supérieur du poumon gauche"
+		],
+		"lung_l_inf": [
+			"Lobe inférieur du poumon gauche"
+		],
+		"tongue": [
+			"Langue"
+		],
+		"soft_palate": [
+			"Voile du palais"
+		],
+		"uvula": [
+			"Luette"
+		],
+		"oesophagus": [
+			"Œsophage (conduit des aliments)",
+			"Œsophage"
+		],
+		"stomach": [
+			"Estomac"
+		],
+		"duodenum": [
+			"Duodénum"
+		],
+		"jejunum": [
+			"Jéjunum"
+		],
+		"ileum": [
+			"Iléon"
+		],
+		"appendix": [
+			"Appendice (appendice vermiforme)",
+			"Appendice vermiforme"
+		],
+		"ascending_colon": [
+			"Côlon ascendant (avec le cæcum)",
+			"Côlon ascendant"
+		],
+		"transverse_colon": [
+			"Côlon transverse"
+		],
+		"descending_colon": [
+			"Côlon descendant"
+		],
+		"sigmoid_colon": [
+			"Côlon sigmoïde"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Glandes parotides"
+		],
+		"submandibular": [
+			"Glandes submandibulaires"
+		],
+		"sublingual": [
+			"Glandes sublinguales"
+		],
+		"liver_right": [
+			"Lobe droit du foie"
+		],
+		"liver_left": [
+			"Lobe gauche du foie"
+		],
+		"liver_quadrate": [
+			"Lobe carré du foie"
+		],
+		"liver_caudate": [
+			"Lobe caudé du foie"
+		],
+		"gallbladder": [
+			"Vésicule biliaire"
+		],
+		"bile_duct": [
+			"Canal cholédoque (voie biliaire principale)",
+			"Canal cholédoque"
+		],
+		"pancreas": [
+			"Pancréas"
+		],
+		"kidney_r": [
+			"Rein droit"
+		],
+		"renal_pelvis_r": [
+			"Bassinet droit"
+		],
+		"kidney_l": [
+			"Rein gauche"
+		],
+		"renal_pelvis_l": [
+			"Bassinet gauche"
+		],
+		"ureters": [
+			"Uretères"
+		],
+		"bladder": [
+			"Vessie"
+		],
+		"urethra": [
+			"Urètre"
+		],
+		"testes": [
+			"Testicules (gonades mâles)",
+			"Testicules"
+		],
+		"epididymis": [
+			"Épididyme"
+		],
+		"ductus_deferens": [
+			"Canal déférent (vas deferens)",
+			"Canal déférent"
+		],
+		"seminal_vesicles": [
+			"Vésicules séminales (glandes séminales)",
+			"Vésicules séminales"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"corpus_cavernosum": [
+			"Corps caverneux"
+		],
+		"corpus_spongiosum": [
+			"Corps spongieux"
+		],
+		"glans": [
+			"Gland"
+		],
+		"ovaries": [
+			"Ovaires"
+		],
+		"uterine_tubes": [
+			"Trompes utérines (trompes de Fallope)",
+			"Trompes utérines"
+		],
+		"uterus_body": [
+			"Corps de l’utérus"
+		],
+		"cervix": [
+			"Col de l’utérus (col utérin)",
+			"Col de l’utérus"
+		],
+		"vagina": [
+			"Vagin"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"adenohypophysis": [
+			"Adénohypophyse (antéhypophyse)",
+			"Adénohypophyse"
+		],
+		"neurohypophysis": [
+			"Neurohypophyse (posthypophyse)",
+			"Neurohypophyse"
+		],
+		"pineal": [
+			"Glande pinéale"
+		],
+		"thyroid": [
+			"Glande thyroïde"
+		],
+		"parathyroid_sup": [
+			"Glandes parathyroïdes supérieures"
+		],
+		"parathyroid_inf": [
+			"Glandes parathyroïdes inférieures"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Glandes surrénales (glandes adrénales)",
+			"Glandes surrénales"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Cavité nasale"
+		],
+		"nasal_septum": [
+			"Septum nasal (cloison entre les narines)",
+			"Septum nasal"
+		],
+		"conchae": [
+			"Cornets nasaux inférieurs (cornets)",
+			"Cornets nasaux inférieurs"
+		],
+		"frontal_sinus": [
+			"Sinus frontal"
+		],
+		"sphenoid_sinus": [
+			"Sinus sphénoïdal"
+		],
+		"ethmoid_cells": [
+			"Sinus ethmoïdaux (cellules ethmoïdales)",
+			"Cellules ethmoïdales"
+		],
+		"pharynx": [
+			"Pharynx (gorge)",
+			"Pharynx"
+		],
+		"epiglottis": [
+			"Épiglotte"
+		],
+		"thyroid_cartilage": [
+			"Cartilage thyroïde (pomme d’Adam)",
+			"Cartilage thyroïde"
+		],
+		"cricoid_cartilage": [
+			"Cartilage cricoïde"
+		],
+		"arytenoid_cartilages": [
+			"Cartilages aryténoïdes"
+		],
+		"trachea": [
+			"Trachée (conduit de l’air)",
+			"Trachée"
+		],
+		"bronchi": [
+			"Bronches (arbre bronchique)",
+			"Bronches"
+		],
+		"lung_r": [
+			"Poumon droit"
+		],
+		"lung_l": [
+			"Poumon gauche"
+		],
+		"tongue": [
+			"Langue"
+		],
+		"soft_palate": [
+			"Voile du palais"
+		],
+		"uvula": [
+			"Luette"
+		],
+		"oesophagus": [
+			"Œsophage (conduit des aliments)",
+			"Œsophage"
+		],
+		"stomach": [
+			"Estomac"
+		],
+		"duodenum": [
+			"Duodénum"
+		],
+		"jejunum": [
+			"Jéjunum"
+		],
+		"ileum": [
+			"Iléon"
+		],
+		"appendix": [
+			"Appendice (appendice vermiforme)",
+			"Appendice vermiforme"
+		],
+		"ascending_colon": [
+			"Côlon ascendant (avec le cæcum)",
+			"Côlon ascendant"
+		],
+		"transverse_colon": [
+			"Côlon transverse"
+		],
+		"descending_colon": [
+			"Côlon descendant"
+		],
+		"sigmoid_colon": [
+			"Côlon sigmoïde"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Glandes parotides"
+		],
+		"submandibular": [
+			"Glandes submandibulaires"
+		],
+		"sublingual": [
+			"Glandes sublinguales"
+		],
+		"liver": [
+			"Foie"
+		],
+		"gallbladder": [
+			"Vésicule biliaire"
+		],
+		"bile_duct": [
+			"Canal cholédoque (voie biliaire principale)",
+			"Canal cholédoque"
+		],
+		"pancreas": [
+			"Pancréas"
+		],
+		"kidney_r": [
+			"Rein droit"
+		],
+		"kidney_l": [
+			"Rein gauche"
+		],
+		"ureters": [
+			"Uretères"
+		],
+		"bladder": [
+			"Vessie"
+		],
+		"urethra": [
+			"Urètre"
+		],
+		"testes": [
+			"Testicules (gonades mâles)",
+			"Testicules"
+		],
+		"epididymis": [
+			"Épididyme"
+		],
+		"ductus_deferens": [
+			"Canal déférent (vas deferens)",
+			"Canal déférent"
+		],
+		"seminal_vesicles": [
+			"Vésicules séminales (glandes séminales)",
+			"Vésicules séminales"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"penis": [
+			"Pénis"
+		],
+		"ovaries": [
+			"Ovaires"
+		],
+		"uterine_tubes": [
+			"Trompes utérines (trompes de Fallope)",
+			"Trompes utérines"
+		],
+		"uterus": [
+			"Utérus (matrice)",
+			"Utérus"
+		],
+		"vagina": [
+			"Vagin"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"pituitary": [
+			"Hypophyse (glande pituitaire)",
+			"Hypophyse"
+		],
+		"pineal": [
+			"Glande pinéale"
+		],
+		"thyroid": [
+			"Glande thyroïde"
+		],
+		"parathyroids": [
+			"Glandes parathyroïdes"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Glandes surrénales (glandes adrénales)",
+			"Glandes surrénales"
+		]
+	},
+	"regions": {
+		"respiratory": "Respiratoire",
+		"digestive": "Digestif",
+		"urinary": "Urinaire",
+		"reproductive": "Reproducteur",
+		"endocrine": "Endocrinien"
+	},
+	"subs": {
+		"nose": "Nez et sinus",
+		"pharynx": "Pharynx",
+		"larynx": "Larynx",
+		"airways": "Trachée et bronches",
+		"lungs": "Poumons",
+		"mouth": "Bouche",
+		"oesophagus": "Pharynx et œsophage",
+		"stomach": "Estomac",
+		"small": "Intestin grêle",
+		"large": "Gros intestin",
+		"accessory": "Organes annexes",
+		"kidneys": "Reins",
+		"ureters": "Uretères",
+		"bladder": "Vessie et urètre",
+		"testes": "Testicules et voies",
+		"male_glands": "Prostate et vésicules",
+		"penis": "Pénis",
+		"ovaries": "Ovaires et trompes",
+		"uterus": "Utérus et vagin",
+		"brain_glands": "Encéphale",
+		"neck_glands": "Cou et thorax",
+		"abdominal_glands": "Abdomen et bassin"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "Réchauffe, humidifie et filtre l’air que tu inspires, et abrite dans son toit les récepteurs de l’odorat."
+		},
+		"nasal_septum": {
+			"does": "Divise la cavité nasale en deux moitiés, gauche et droite ; il est formé de cartilage à l’avant et d’os plus en arrière."
+		},
+		"conchae": {
+			"does": "Lames osseuses enroulées qui font tourbillonner l’air entrant, pour qu’il touche une plus grande surface de la muqueuse chaude et humide."
+		},
+		"frontal_sinus": {
+			"does": "Une cavité aérienne dans l’os frontal qui contribue à alléger le crâne ; elle se draine dans la cavité nasale."
+		},
+		"sphenoid_sinus": {
+			"does": "Une cavité aérienne située profondément derrière le nez, juste sous l’hypophyse ; elle se draine dans la cavité nasale."
+		},
+		"ethmoid_cells": {
+			"does": "Un nid d’abeilles de petites cavités aériennes entre les yeux, qui se drainent dans la cavité nasale."
+		},
+		"pharynx": {
+			"does": "Un conduit musculaire qui mène l’air vers le larynx et les aliments vers l’œsophage."
+		},
+		"nasopharynx": {
+			"does": "La partie haute du pharynx, derrière le nez ; seul l’air y passe. Les conduits qui mènent aux oreilles moyennes (trompes d’Eustache) s’ouvrent ici."
+		},
+		"oropharynx": {
+			"does": "La partie moyenne du pharynx, derrière la bouche ; l’air et les aliments y passent tous les deux."
+		},
+		"laryngopharynx": {
+			"does": "La partie basse du pharynx, où l’air entre dans le larynx et les aliments dans l’œsophage."
+		},
+		"epiglottis": {
+			"does": "Un clapet en forme de feuille qui se rabat sur les voies aériennes quand tu avales, pour que les aliments descendent dans l’œsophage."
+		},
+		"thyroid_cartilage": {
+			"does": "Le plus grand cartilage du larynx ; il protège les cordes vocales, et sa saillie antérieure forme la pomme d’Adam."
+		},
+		"cricoid_cartilage": {
+			"does": "Un anneau de cartilage à la base du larynx ; le seul anneau cartilagineux complet des voies aériennes."
+		},
+		"arytenoid_cartilages": {
+			"does": "Deux petites pyramides de cartilage posées sur le cartilage cricoïde ; les cordes vocales s’y attachent, et elles pivotent pour ouvrir et fermer l’espace entre les cordes."
+		},
+		"trachea": {
+			"does": "Conduit l’air du larynx aux bronches ; des anneaux de cartilage en forme de C la maintiennent ouverte."
+		},
+		"bronchi": {
+			"does": "Les voies aériennes ramifiées qui conduisent l’air dans les poumons : deux bronches principales, puis les bronches lobaires et segmentaires, jusqu’aux minuscules bronchioles."
+		},
+		"main_bronchus_r": {
+			"does": "Conduit l’air vers le poumon droit. Elle est plus large, plus courte et plus verticale que la gauche, si bien que les objets inhalés s’y coincent plus souvent."
+		},
+		"main_bronchus_l": {
+			"does": "Conduit l’air vers le poumon gauche. Plus longue, plus étroite et plus horizontale que la droite, elle passe sous la crosse de l’aorte."
+		},
+		"lobar_bronchi": {
+			"does": "Une bronche pour chaque lobe du poumon : trois à droite, deux à gauche."
+		},
+		"segmental_bronchi": {
+			"does": "Une bronche pour chaque segment bronchopulmonaire : dix dans le poumon droit, huit à dix dans le gauche."
+		},
+		"bile_duct": {
+			"does": "Conduit la bile du foie et de la vésicule biliaire jusqu’au duodénum ; près de sa terminaison, il rejoint généralement le canal pancréatique."
+		},
+		"ductus_deferens": {
+			"does": "Un conduit musculaire qui transporte les spermatozoïdes depuis l’épididyme, en remontant par l’aine puis en redescendant derrière la vessie, jusqu’au canal éjaculateur."
+		},
+		"lung_r": {
+			"does": "Fait passer l’oxygène dans le sang et élimine le dioxyde de carbone (échanges gazeux). Le poumon droit a trois lobes et il est plus grand que le gauche."
+		},
+		"lung_l": {
+			"does": "Fait passer l’oxygène dans le sang et élimine le dioxyde de carbone (échanges gazeux). Le poumon gauche a deux lobes et une échancrure qui laisse de la place au cœur."
+		},
+		"lung_r_sup": {
+			"does": "Le lobe le plus haut du poumon droit."
+		},
+		"lung_r_mid": {
+			"does": "Le petit lobe moyen, présent seulement à droite ; le poumon gauche n’en a pas."
+		},
+		"lung_r_inf": {
+			"does": "Le lobe le plus bas et le plus grand du poumon droit, qui repose sur le diaphragme."
+		},
+		"lung_l_sup": {
+			"does": "Le lobe supérieur du poumon gauche ; sa pointe inférieure en forme de langue (la lingula) s’incurve sous l’échancrure du cœur."
+		},
+		"lung_l_inf": {
+			"does": "Le lobe inférieur du poumon gauche, qui repose sur le diaphragme."
+		},
+		"tongue": {
+			"does": "Déplace les aliments pour la mastication et la déglutition, aide à articuler la parole et porte la plupart des bourgeons gustatifs."
+		},
+		"soft_palate": {
+			"does": "La partie molle et postérieure du toit de la bouche ; elle se soulève quand tu avales pour fermer l’accès au nez."
+		},
+		"uvula": {
+			"does": "Le petit lobe qui pend du voile du palais ; il aide à fermer l’accès au nez quand tu avales."
+		},
+		"oesophagus": {
+			"does": "Un conduit musculaire qui pousse les aliments avalés du pharynx jusqu’à l’estomac en une dizaine de secondes."
+		},
+		"stomach": {
+			"does": "Une poche extensible qui brasse les aliments avec de l’acide et des enzymes, transformant un repas en chyme liquide."
+		},
+		"duodenum": {
+			"does": "La première partie de l’intestin grêle, en forme de C ; la bile et le suc pancréatique s’y déversent."
+		},
+		"jejunum": {
+			"does": "La partie moyenne de l’intestin grêle, où la plupart des nutriments sont absorbés."
+		},
+		"ileum": {
+			"does": "La dernière et la plus longue partie de l’intestin grêle ; il absorbe la vitamine B12 et les sels biliaires, puis se jette dans le cæcum."
+		},
+		"appendix": {
+			"does": "Un diverticule de la taille d’un doigt, issu du cæcum et riche en tissu immunitaire ; son inflammation s’appelle l’appendicite."
+		},
+		"ascending_colon": {
+			"does": "Fait remonter les résidus le long du côté droit de l’abdomen depuis le cæcum, la première partie du gros intestin, où se déverse l’intestin grêle."
+		},
+		"transverse_colon": {
+			"does": "Traverse l’abdomen de droite à gauche sous l’estomac ; il absorbe l’eau et le sel des résidus."
+		},
+		"descending_colon": {
+			"does": "Descend le long du côté gauche de l’abdomen et stocke les selles à mesure qu’elles deviennent plus fermes."
+		},
+		"sigmoid_colon": {
+			"does": "La dernière courbe du côlon, en forme de S, qui mène au rectum."
+		},
+		"rectum": {
+			"does": "Retient les selles jusqu’à la défécation ; quand il se distend, tu ressens le besoin de le vider."
+		},
+		"parotid": {
+			"does": "Les plus grosses glandes salivaires, devant les oreilles ; elles produisent une salive aqueuse riche en amylase."
+		},
+		"submandibular": {
+			"does": "Des glandes salivaires sous la mâchoire ; elles produisent la majeure partie de la salive au repos."
+		},
+		"sublingual": {
+			"does": "Les plus petites des glandes salivaires principales, sous la langue ; leur salive est surtout du mucus."
+		},
+		"liver": {
+			"does": "Traite les nutriments absorbés, débarrasse le sang des toxines, stocke le glycogène et fabrique la bile."
+		},
+		"liver_right": {
+			"does": "Le grand lobe droit ; l’essentiel de la masse du foie."
+		},
+		"liver_left": {
+			"does": "Le lobe gauche, plus petit, qui s’étend vers la gauche jusqu’à recouvrir l’estomac."
+		},
+		"liver_quadrate": {
+			"does": "Un petit lobe carré sur la face inférieure, à côté de la vésicule biliaire."
+		},
+		"liver_caudate": {
+			"does": "Un petit lobe sur la face postérieure du foie, à côté de la veine cave inférieure."
+		},
+		"gallbladder": {
+			"does": "Stocke et concentre la bile venue du foie, et la libère dans le duodénum après un repas gras."
+		},
+		"pancreas": {
+			"does": "Fabrique des enzymes digestives pour l’intestin grêle, ainsi que l’insuline et le glucagon qui contrôlent la glycémie."
+		},
+		"kidney_r": {
+			"does": "Filtre le sang pour produire l’urine, en équilibrant l’eau, les sels et l’acidité ; produit aussi des hormones pour la pression artérielle et les globules rouges. Situé un peu plus bas que le gauche, sous le foie."
+		},
+		"kidney_l": {
+			"does": "Filtre le sang pour produire l’urine, en équilibrant l’eau, les sels et l’acidité ; produit aussi des hormones pour la pression artérielle et les globules rouges. Situé un peu plus haut que le droit, près de la rate."
+		},
+		"renal_pelvis_r": {
+			"does": "L’entonnoir à l’intérieur du rein qui recueille l’urine et se prolonge par l’uretère."
+		},
+		"renal_pelvis_l": {
+			"does": "L’entonnoir à l’intérieur du rein qui recueille l’urine et se prolonge par l’uretère."
+		},
+		"ureters": {
+			"does": "Des conduits musculaires qui poussent l’urine de chaque rein jusqu’à la vessie."
+		},
+		"bladder": {
+			"does": "Une poche musculaire extensible qui stocke l’urine, environ un demi-litre, jusqu’à ce que tu la vides."
+		},
+		"urethra": {
+			"does": "Évacue l’urine hors de la vessie ; chez l’homme, il transporte aussi le sperme."
+		},
+		"testes": {
+			"does": "Produisent les spermatozoïdes et l’hormone testostérone. Ils pendent dans le scrotum pour rester un peu plus frais que le corps."
+		},
+		"epididymis": {
+			"does": "Un tube enroulé à l’arrière de chaque testicule, où les spermatozoïdes mûrissent et sont stockés."
+		},
+		"seminal_vesicles": {
+			"does": "Produisent la plus grande partie du liquide séminal, riche en fructose pour nourrir les spermatozoïdes."
+		},
+		"prostate": {
+			"does": "Une glande de la taille d’une noix sous la vessie, qui ajoute un liquide laiteux au sperme ; l’urètre la traverse."
+		},
+		"penis": {
+			"does": "Évacue le sperme et l’urine ; trois cylindres de tissu spongieux se remplissent de sang lors de l’érection."
+		},
+		"corpus_cavernosum": {
+			"does": "Deux cylindres spongieux le long de la face supérieure du pénis, qui se remplissent de sang pendant l’érection."
+		},
+		"corpus_spongiosum": {
+			"does": "Le cylindre spongieux le long de la face inférieure du pénis, autour de l’urètre ; il maintient l’urètre ouvert pendant l’érection."
+		},
+		"glans": {
+			"does": "La tête sensible du pénis, l’extrémité renflée du corps spongieux."
+		},
+		"ovaries": {
+			"does": "Stockent les ovules, en libèrent un environ une fois par mois, et produisent des œstrogènes et de la progestérone."
+		},
+		"uterine_tubes": {
+			"does": "Captent l’ovule libéré par l’ovaire et le conduisent jusqu’à l’utérus ; la fécondation a généralement lieu dans la trompe."
+		},
+		"uterus": {
+			"does": "C’est là que l’ovule fécondé s’implante et que le bébé se développe ; sa paroi musculaire se contracte pendant l’accouchement."
+		},
+		"uterus_body": {
+			"does": "La partie principale de l’utérus, surmontée du fond utérin en forme de dôme ; sa muqueuse se détache à chaque menstruation."
+		},
+		"cervix": {
+			"does": "Le col étroit de l’utérus, qui s’ouvre dans le vagin ; il se dilate pendant l’accouchement."
+		},
+		"vagina": {
+			"does": "Le canal musculaire qui va du col de l’utérus à l’extérieur : le canal de l’accouchement, et la voie d’écoulement du flux menstruel."
+		},
+		"hypothalamus": {
+			"does": "Le centre de contrôle du cerveau pour les hormones, la faim, la soif et la température ; il commande l’hypophyse."
+		},
+		"pituitary": {
+			"does": "La « glande maîtresse », sous le cerveau ; ses hormones contrôlent la thyroïde, les glandes surrénales, les testicules ou les ovaires, la croissance et l’équilibre hydrique."
+		},
+		"adenohypophysis": {
+			"does": "Le lobe antérieur : il produit l’hormone de croissance, la prolactine et les hormones qui contrôlent la thyroïde, les glandes surrénales et les testicules ou les ovaires."
+		},
+		"neurohypophysis": {
+			"does": "Le lobe postérieur : il libère l’ocytocine et l’hormone antidiurétique (vasopressine), toutes deux fabriquées dans l’hypothalamus."
+		},
+		"pineal": {
+			"does": "Produit la mélatonine, qui aide à régler le cycle veille-sommeil ; elle se trouve au plus profond du cerveau."
+		},
+		"thyroid": {
+			"does": "Une glande en forme de papillon sur la face avant de la trachée ; ses hormones règlent le rythme du métabolisme du corps."
+		},
+		"parathyroids": {
+			"does": "En général quatre glandes de la taille d’un petit pois, à l’arrière de la thyroïde ; leur hormone augmente le taux de calcium dans le sang."
+		},
+		"parathyroid_sup": {
+			"does": "La paire supérieure, à l’arrière des lobes de la thyroïde."
+		},
+		"parathyroid_inf": {
+			"does": "La paire inférieure, près du bas des lobes de la thyroïde."
+		},
+		"thymus": {
+			"does": "L’organe où mûrissent les lymphocytes T du système immunitaire, derrière le sternum. Volumineux chez l’enfant, il régresse après la puberté."
+		},
+		"adrenals": {
+			"does": "Produisent le cortisol, l’aldostérone et l’adrénaline ; il y en a une au sommet de chaque rein."
+		}
+	}
+}

@@ -1,0 +1,2364 @@
+{
+	"ui": {
+		"canvas_aria": "3D পেশি। ঘোরাতে টানুন, জুম করতে স্ক্রল বা পিঞ্চ করুন, বেছে নিতে কোনো পেশিতে ক্লিক করুন।",
+		"loading_name": "পেশি",
+		"sub": "শরীরের প্রতিটি পেশি শিখুন",
+		"review_hint": "নাম দেখতে যেকোনো পেশিতে ক্লিক করুন।",
+		"voice_title": "ভয়েস কমান্ড (V), শুধু ইংরেজিতে। একটি অংশের নাম বলুন, যেমন “left leg”, “back”, “glutes” বা “whole body”।",
+		"layer_2": "মাঝের",
+		"layer_3": "গভীর",
+		"layer_4": "সবচেয়ে গভীর",
+		"layer_1_title": "প্রতিটি পেশি (L)",
+		"layer_2_title": "বাইরের পেশিগুলো সরান (L)",
+		"layer_3_title": "শুধু গভীর পেশি (L)",
+		"layer_4_title": "শুধু সবচেয়ে ভেতরের পেশি, গভীরগুলোর নিচে, যেমন psoas (L)",
+		"xray_title": "পেশির ভেতর দিয়ে দেখুন আর নিচের পেশিতে ক্লিক করুন (X)",
+		"peel_title": "কোনো পেশি লুকিয়ে তার নিচে কী আছে দেখতে তাতে ক্লিক করুন। Shift-ক্লিকেও একই হয়।",
+		"bones_title": "পেশির নিচের কঙ্কাল দেখান বা লুকান (B)",
+		"view_hint_narrow": "জুম শুধু ক্যামেরা সরায়; কুইজ চলতে থাকে। স্তর বাইরের পেশি সরিয়ে দেয়। এক্স-রে দিয়ে নিচের পেশিতে চাপ দিতে পারেন। লুকানোর মোড যে পেশিতে চাপ দেন সেটি লুকায়।",
+		"bones": "পেশি",
+		"set_names": "প্রধান 112",
+		"set_all": "সব 208",
+		"set_hint_names": "যে 112টি পেশি শারীরস্থানের প্রাথমিক কোর্সে জানতে হয়।",
+		"set_hint_all": "মডেলের প্রতিটি পেশি, মোট 208টি, deltoid, triceps, hamstrings আর অন্যদের মাথাগুলো আলাদা করে জিজ্ঞাসা করা হয়।",
+		"find_bone": "পেশি খুঁজুন",
+		"search_ph": "যেমন lats, soleus, rotator cuff",
+		"what_all": "সব 208-এ যাওয়া",
+		"what_names": "প্রধান 112-এ যাওয়া",
+		"ctx_tooth": "এটি একটি দাঁত, পেশি নয়।",
+		"ctx_cartilage": "এটি costal cartilage, যা পাঁজরকে sternum-এর সঙ্গে জোড়ে। এটি পেশি নয়।",
+		"ctx_disc": "এটি দুই কশেরুকার মাঝের cartilage-এর চাকতি, পেশি নয়।",
+		"ctx_other": "এটি পেশিগুলোর একটি নয়।",
+		"thats_the_reveal": "এটি {name}। জ্বলজ্বলে পেশিতে ক্লিক করুন।",
+		"show_hidden": {
+			"one": "লুকানো {n}টি পেশি দেখান",
+			"other": "লুকানো {n}টি পেশি দেখান"
+		},
+		"zoom_head": "মাথা",
+		"zoom_abs": "পেট",
+		"zoom_back": "পিঠ",
+		"zoom_shoulders": "কাঁধ",
+		"zoom_glutes": "নিতম্ব",
+		"zoom_thighs": "ঊরু",
+		"zoom_calves": "পায়ের ডিম",
+		"zoom_face": "মুখমণ্ডল",
+		"one_thigh": [
+			"বাম ঊরু",
+			"ডান ঊরু"
+		],
+		"one_calf": [
+			"বাম পায়ের ডিম",
+			"ডান পায়ের ডিম"
+		],
+		"voice_listening": "শুনছি… বলুন “left leg”, “back”, “glutes”, “whole body”",
+		"study_meta": "{n}-এর মধ্যে {i} · এগোতে ← →, বা যেকোনো পেশিতে ক্লিক করুন",
+		"no_bones": "এই বাছাইয়ে কোনো পেশি নেই",
+		"reveal_eyebrow": "এই যে। জ্বলজ্বলে পেশিতে ক্লিক করুন",
+		"hint_study": "তীর দিয়ে প্রতিটি পেশি পার হন, বা নাম আর কাজ দেখতে যেকোনো পেশিতে ক্লিক করুন। কোনো স্কোর নেই।",
+		"hint_practice": "প্রতিটি পেশি খুঁজুন। ভুলগুলো কয়েকটি প্রশ্ন পরে ফিরে আসে যতক্ষণ না ঠিক হয়।",
+		"hint_test": "প্রতিটি পেশি একবার, সময় ধরে, সাহায্য ছাড়া। আপনার সেরা স্কোর এই ব্রাউজারে রাখা হয়।",
+		"hints_hint_on": "নামের সঙ্গে প্রচলিত আর জিমের নামও থাকে, যেমন “Latissimus dorsi (lats)” আর “Gastrocnemius (পায়ের ডিম)”।",
+		"hints_hint_off": "শুধু শারীরস্থানিক নাম, যেমন “Latissimus dorsi” আর “Gastrocnemius”।",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> জুম (বামের জন্য আবার, তারপর ডান) · <kbd>Esc</kbd> বাছাই মুছুন, তারপর জুম আউট · <kbd>L</kbd> একটি স্তর সরান · <kbd>V</kbd> ভয়েস কমান্ড · <kbd>H</kbd> ইঙ্গিত · <kbd>X</kbd> এক্স-রে · <kbd>B</kbd> হাড় · <kbd>C</kbd> পরিষ্কার দৃশ্য · <kbd>R</kbd> দৃশ্য রিসেট",
+		"peel_on": "লুকানোর মোড চালু: পেশিতে ক্লিক করলে সেটি লুকায়।",
+		"layer_toast": [
+			"স্তর: সব পেশি",
+			"স্তর: বাইরের পেশি সরানো",
+			"স্তর: শুধু গভীর পেশি",
+			"স্তর: শুধু সবচেয়ে ভেতরের পেশি"
+		],
+		"trained": "যে ব্যায়ামে কাজ করে:"
+	},
+	"units": {
+		"frontalis": [
+			"Frontalis (কপালের পেশি)",
+			"Frontalis"
+		],
+		"occipitalis": [
+			"Occipitalis"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi (চোখ বন্ধ করে)",
+			"Orbicularis oculi"
+		],
+		"corrugator": [
+			"Corrugator supercilii (ভ্রু কোঁচকায়)",
+			"Corrugator supercilii"
+		],
+		"procerus": [
+			"Procerus"
+		],
+		"nasalis": [
+			"Nasalis"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi"
+		],
+		"lls": [
+			"Levator labii superioris"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor"
+		],
+		"zyg_major": [
+			"Zygomaticus major (হাসির পেশি)",
+			"Zygomaticus major"
+		],
+		"lao": [
+			"Levator anguli oris"
+		],
+		"risorius": [
+			"Risorius"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris (ঠোঁটের পেশি)",
+			"Orbicularis oris"
+		],
+		"buccinator": [
+			"Buccinator (গালের পেশি)",
+			"Buccinator"
+		],
+		"dao": [
+			"Depressor anguli oris"
+		],
+		"dli": [
+			"Depressor labii inferioris"
+		],
+		"mentalis": [
+			"Mentalis (থুতনির পেশি)",
+			"Mentalis"
+		],
+		"lps": [
+			"Levator palpebrae superioris (চোখের পাতা তোলে)",
+			"Levator palpebrae superioris"
+		],
+		"sup_rectus": [
+			"Superior rectus"
+		],
+		"inf_rectus": [
+			"Inferior rectus"
+		],
+		"med_rectus": [
+			"Medial rectus"
+		],
+		"lat_rectus": [
+			"Lateral rectus"
+		],
+		"sup_oblique": [
+			"Superior oblique"
+		],
+		"inf_oblique": [
+			"Inferior oblique"
+		],
+		"masseter": [
+			"Masseter (চোয়ালের পেশি)",
+			"Masseter"
+		],
+		"temporalis": [
+			"Temporalis"
+		],
+		"med_pterygoid": [
+			"Medial pterygoid"
+		],
+		"lat_pterygoid": [
+			"Lateral pterygoid"
+		],
+		"genioglossus": [
+			"Genioglossus (জিভের পেশি)",
+			"Genioglossus"
+		],
+		"hyoglossus": [
+			"Hyoglossus (জিভের পেশি)",
+			"Hyoglossus"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoid"
+		],
+		"digastric": [
+			"Digastric"
+		],
+		"mylohyoid": [
+			"Mylohyoid"
+		],
+		"stylohyoid": [
+			"Stylohyoid"
+		],
+		"geniohyoid": [
+			"Geniohyoid"
+		],
+		"sternohyoid": [
+			"Sternohyoid"
+		],
+		"omohyoid": [
+			"Omohyoid"
+		],
+		"sternothyroid": [
+			"Sternothyroid"
+		],
+		"thyrohyoid": [
+			"Thyrohyoid"
+		],
+		"scalene_ant": [
+			"Anterior scalene"
+		],
+		"scalene_mid": [
+			"Middle scalene"
+		],
+		"scalene_post": [
+			"Posterior scalene"
+		],
+		"longus_colli": [
+			"Longus colli"
+		],
+		"longus_capitis": [
+			"Longus capitis"
+		],
+		"rca": [
+			"Rectus capitis anterior"
+		],
+		"rcl": [
+			"Rectus capitis lateralis"
+		],
+		"sup_constrictor": [
+			"Superior pharyngeal constrictor"
+		],
+		"mid_constrictor": [
+			"Middle pharyngeal constrictor"
+		],
+		"inf_constrictor": [
+			"Inferior pharyngeal constrictor"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus"
+		],
+		"cricothyroid": [
+			"Cricothyroid"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoid"
+		],
+		"oblique_arytenoid": [
+			"Oblique arytenoid, aryepiglottic part"
+		],
+		"transverse_arytenoid": [
+			"Transverse arytenoid"
+		],
+		"lat_cricoarytenoid": [
+			"Lateral cricoarytenoid"
+		],
+		"post_cricoarytenoid": [
+			"Posterior cricoarytenoid"
+		],
+		"pec_major_clav": [
+			"Pectoralis major, clavicular head (বুকের ওপরের অংশ)",
+			"Pectoralis major, clavicular head"
+		],
+		"pec_major_stern": [
+			"Pectoralis major, sternocostal head (pecs)",
+			"Pectoralis major, sternocostal head"
+		],
+		"pec_minor": [
+			"Pectoralis minor"
+		],
+		"subclavius": [
+			"Subclavius"
+		],
+		"serratus_ant": [
+			"Serratus anterior (বক্সারের পেশি)",
+			"Serratus anterior"
+		],
+		"ext_intercostals": [
+			"External intercostals"
+		],
+		"int_intercostals": [
+			"Internal intercostals"
+		],
+		"innermost_intercostals": [
+			"Innermost intercostals"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis"
+		],
+		"levatores_costarum": [
+			"Levatores costarum"
+		],
+		"diaphragm": [
+			"Diaphragm (শ্বাসের পেশি)",
+			"Diaphragm"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis (six-pack)",
+			"Rectus abdominis"
+		],
+		"ext_oblique": [
+			"External oblique (obliques)",
+			"External oblique"
+		],
+		"int_oblique": [
+			"Internal oblique (obliques)",
+			"Internal oblique"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis (গভীর কোর)",
+			"Transversus abdominis"
+		],
+		"pyramidalis": [
+			"Pyramidalis"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum"
+		],
+		"trap_upper": [
+			"Upper trapezius (upper traps)",
+			"Upper trapezius"
+		],
+		"trap_middle": [
+			"Middle trapezius (middle traps)",
+			"Middle trapezius"
+		],
+		"trap_lower": [
+			"Lower trapezius (lower traps)",
+			"Lower trapezius"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi (lats)",
+			"Latissimus dorsi"
+		],
+		"rhomboid_major": [
+			"Rhomboid major (rhomboids)",
+			"Rhomboid major"
+		],
+		"rhomboid_minor": [
+			"Rhomboid minor (rhomboids)",
+			"Rhomboid minor"
+		],
+		"levator_scapulae": [
+			"Levator scapulae"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior"
+		],
+		"splenius_capitis": [
+			"Splenius capitis"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis"
+		],
+		"iliocostalis_lumb": [
+			"Iliocostalis lumborum (erector spinae)",
+			"Iliocostalis lumborum"
+		],
+		"iliocostalis_thor": [
+			"Iliocostalis thoracis (erector spinae)",
+			"Iliocostalis thoracis"
+		],
+		"iliocostalis_cerv": [
+			"Iliocostalis cervicis (erector spinae)",
+			"Iliocostalis cervicis"
+		],
+		"longissimus_thor": [
+			"Longissimus thoracis (erector spinae)",
+			"Longissimus thoracis"
+		],
+		"longissimus_cerv": [
+			"Longissimus cervicis (erector spinae)",
+			"Longissimus cervicis"
+		],
+		"longissimus_cap": [
+			"Longissimus capitis (erector spinae)",
+			"Longissimus capitis"
+		],
+		"spinalis_thor": [
+			"Spinalis thoracis (erector spinae)",
+			"Spinalis thoracis"
+		],
+		"spinalis_cerv": [
+			"Spinalis cervicis (erector spinae)",
+			"Spinalis cervicis"
+		],
+		"semispinalis_thor": [
+			"Semispinalis thoracis"
+		],
+		"semispinalis_cerv": [
+			"Semispinalis cervicis"
+		],
+		"semispinalis_cap": [
+			"Semispinalis capitis"
+		],
+		"multifidus": [
+			"Multifidus"
+		],
+		"rotatores": [
+			"Rotatores"
+		],
+		"interspinales": [
+			"Interspinales"
+		],
+		"intertransversarii": [
+			"Intertransversarii"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior"
+		],
+		"levator_ani": [
+			"Levator ani"
+		],
+		"coccygeus": [
+			"Coccygeus"
+		],
+		"ext_anal_sphincter": [
+			"External anal sphincter"
+		],
+		"delt_ant": [
+			"Anterior deltoid (front delt, কাঁধের সামনের অংশ)",
+			"Anterior deltoid"
+		],
+		"delt_mid": [
+			"Middle deltoid (side delt, কাঁধের পাশের অংশ)",
+			"Middle deltoid"
+		],
+		"delt_post": [
+			"Posterior deltoid (rear delt, কাঁধের পেছনের অংশ)",
+			"Posterior deltoid"
+		],
+		"supraspinatus": [
+			"Supraspinatus (rotator cuff)",
+			"Supraspinatus"
+		],
+		"infraspinatus": [
+			"Infraspinatus (rotator cuff)",
+			"Infraspinatus"
+		],
+		"teres_minor": [
+			"Teres minor (rotator cuff)",
+			"Teres minor"
+		],
+		"subscapularis": [
+			"Subscapularis (rotator cuff)",
+			"Subscapularis"
+		],
+		"teres_major": [
+			"Teres major"
+		],
+		"biceps_long": [
+			"Biceps brachii, long head (biceps)",
+			"Biceps brachii, long head"
+		],
+		"biceps_short": [
+			"Biceps brachii, short head (biceps)",
+			"Biceps brachii, short head"
+		],
+		"brachialis": [
+			"Brachialis"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis"
+		],
+		"triceps_long": [
+			"Triceps brachii, long head (triceps)",
+			"Triceps brachii, long head"
+		],
+		"triceps_lat": [
+			"Triceps brachii, lateral head (triceps)",
+			"Triceps brachii, lateral head"
+		],
+		"triceps_med": [
+			"Triceps brachii, medial head (triceps)",
+			"Triceps brachii, medial head"
+		],
+		"pronator_teres": [
+			"Pronator teres"
+		],
+		"fcr": [
+			"Flexor carpi radialis (কবজি ভাঁজ করে)",
+			"Flexor carpi radialis"
+		],
+		"palmaris_longus": [
+			"Palmaris longus"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris (কবজি ভাঁজ করে)",
+			"Flexor carpi ulnaris"
+		],
+		"fds": [
+			"Flexor digitorum superficialis (আঙুল ভাঁজ করে)",
+			"Flexor digitorum superficialis"
+		],
+		"fdp": [
+			"Flexor digitorum profundus (আঙুল ভাঁজ করে)",
+			"Flexor digitorum profundus"
+		],
+		"fpl": [
+			"Flexor pollicis longus"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus"
+		],
+		"brachioradialis": [
+			"Brachioradialis"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus (কবজি সোজা করে)",
+			"Extensor carpi radialis longus"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis (কবজি সোজা করে)",
+			"Extensor carpi radialis brevis"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum (আঙুল সোজা করে)",
+			"Extensor digitorum"
+		],
+		"edm": [
+			"Extensor digiti minimi"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris (কবজি সোজা করে)",
+			"Extensor carpi ulnaris"
+		],
+		"anconeus": [
+			"Anconeus"
+		],
+		"supinator": [
+			"Supinator"
+		],
+		"apl": [
+			"Abductor pollicis longus"
+		],
+		"epb": [
+			"Extensor pollicis brevis"
+		],
+		"epl": [
+			"Extensor pollicis longus"
+		],
+		"extensor_indicis": [
+			"Extensor indicis"
+		],
+		"apb": [
+			"Abductor pollicis brevis (বুড়ো আঙুলের মাংসল অংশ)",
+			"Abductor pollicis brevis"
+		],
+		"fpb": [
+			"Flexor pollicis brevis (বুড়ো আঙুলের মাংসল অংশ)",
+			"Flexor pollicis brevis"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis (বুড়ো আঙুলের মাংসল অংশ)",
+			"Opponens pollicis"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis"
+		],
+		"adm_hand": [
+			"Abductor digiti minimi (hand) (কড়ে আঙুলের মাংসল অংশ)",
+			"Abductor digiti minimi (hand)"
+		],
+		"fdm_hand": [
+			"Flexor digiti minimi brevis (hand) (কড়ে আঙুলের মাংসল অংশ)",
+			"Flexor digiti minimi brevis (hand)"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi (কড়ে আঙুলের মাংসল অংশ)",
+			"Opponens digiti minimi"
+		],
+		"lumbricals_hand": [
+			"Lumbricals (hand)"
+		],
+		"dorsal_interossei_hand": [
+			"Dorsal interossei (hand)"
+		],
+		"palmar_interossei": [
+			"Palmar interossei"
+		],
+		"glute_max": [
+			"Gluteus maximus (glutes)",
+			"Gluteus maximus"
+		],
+		"glute_med": [
+			"Gluteus medius (glutes)",
+			"Gluteus medius"
+		],
+		"glute_min": [
+			"Gluteus minimus (glutes)",
+			"Gluteus minimus"
+		],
+		"tfl": [
+			"Tensor fasciae latae"
+		],
+		"piriformis": [
+			"Piriformis"
+		],
+		"sup_gemellus": [
+			"Superior gemellus"
+		],
+		"obturator_internus": [
+			"Obturator internus"
+		],
+		"inf_gemellus": [
+			"Inferior gemellus"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris"
+		],
+		"obturator_externus": [
+			"Obturator externus"
+		],
+		"iliacus": [
+			"Iliacus (নিতম্ব ভাঁজ করে)",
+			"Iliacus"
+		],
+		"psoas_major": [
+			"Psoas major (নিতম্ব ভাঁজ করে)",
+			"Psoas major"
+		],
+		"rectus_femoris": [
+			"Rectus femoris (quads)",
+			"Rectus femoris"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis (quads)",
+			"Vastus lateralis"
+		],
+		"vastus_medialis": [
+			"Vastus medialis (quads)",
+			"Vastus medialis"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius (quads)",
+			"Vastus intermedius"
+		],
+		"sartorius": [
+			"Sartorius"
+		],
+		"gracilis": [
+			"Gracilis (ঊরুর ভেতরের দিক)",
+			"Gracilis"
+		],
+		"pectineus": [
+			"Pectineus (ঊরুর ভেতরের দিক)",
+			"Pectineus"
+		],
+		"adductor_longus": [
+			"Adductor longus (ঊরুর ভেতরের দিক)",
+			"Adductor longus"
+		],
+		"adductor_brevis": [
+			"Adductor brevis (ঊরুর ভেতরের দিক)",
+			"Adductor brevis"
+		],
+		"adductor_magnus": [
+			"Adductor magnus (ঊরুর ভেতরের দিক)",
+			"Adductor magnus"
+		],
+		"biceps_femoris_long": [
+			"Biceps femoris, long head (hamstrings)",
+			"Biceps femoris, long head"
+		],
+		"biceps_femoris_short": [
+			"Biceps femoris, short head (hamstrings)",
+			"Biceps femoris, short head"
+		],
+		"semitendinosus": [
+			"Semitendinosus (hamstrings)",
+			"Semitendinosus"
+		],
+		"semimembranosus": [
+			"Semimembranosus (hamstrings)",
+			"Semimembranosus"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior (নলার সামনের পেশি)",
+			"Tibialis anterior"
+		],
+		"edl": [
+			"Extensor digitorum longus"
+		],
+		"ehl": [
+			"Extensor hallucis longus"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius"
+		],
+		"fibularis_longus": [
+			"Fibularis longus (peroneus longus)",
+			"Fibularis longus"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis (peroneus brevis)",
+			"Fibularis brevis"
+		],
+		"gastroc_med": [
+			"Gastrocnemius, medial head (পায়ের ডিম)",
+			"Gastrocnemius, medial head"
+		],
+		"gastroc_lat": [
+			"Gastrocnemius, lateral head (পায়ের ডিম)",
+			"Gastrocnemius, lateral head"
+		],
+		"soleus": [
+			"Soleus (পায়ের ডিম)",
+			"Soleus"
+		],
+		"plantaris": [
+			"Plantaris"
+		],
+		"popliteus": [
+			"Popliteus"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior"
+		],
+		"fdl": [
+			"Flexor digitorum longus"
+		],
+		"fhl": [
+			"Flexor hallucis longus"
+		],
+		"edb": [
+			"Extensor digitorum brevis"
+		],
+		"ehb": [
+			"Extensor hallucis brevis"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis"
+		],
+		"fdb": [
+			"Flexor digitorum brevis"
+		],
+		"adm_foot": [
+			"Abductor digiti minimi (foot)"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae"
+		],
+		"lumbricals_foot": [
+			"Lumbricals (foot)"
+		],
+		"fhb": [
+			"Flexor hallucis brevis"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis"
+		],
+		"fdm_foot": [
+			"Flexor digiti minimi brevis (foot)"
+		],
+		"odm_foot": [
+			"Opponens digiti minimi (foot)"
+		],
+		"dorsal_interossei_foot": [
+			"Dorsal interossei (foot)"
+		],
+		"plantar_interossei": [
+			"Plantar interossei"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"Frontalis (কপালের পেশি)",
+			"Frontalis"
+		],
+		"occipitalis": [
+			"Occipitalis"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi (চোখ বন্ধ করে)",
+			"Orbicularis oculi"
+		],
+		"corrugator": [
+			"Corrugator supercilii (ভ্রু কোঁচকায়)",
+			"Corrugator supercilii"
+		],
+		"procerus": [
+			"Procerus"
+		],
+		"nasalis": [
+			"Nasalis"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi"
+		],
+		"lls": [
+			"Levator labii superioris"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor"
+		],
+		"zyg_major": [
+			"Zygomaticus major (হাসির পেশি)",
+			"Zygomaticus major"
+		],
+		"lao": [
+			"Levator anguli oris"
+		],
+		"risorius": [
+			"Risorius"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris (ঠোঁটের পেশি)",
+			"Orbicularis oris"
+		],
+		"buccinator": [
+			"Buccinator (গালের পেশি)",
+			"Buccinator"
+		],
+		"dao": [
+			"Depressor anguli oris"
+		],
+		"dli": [
+			"Depressor labii inferioris"
+		],
+		"mentalis": [
+			"Mentalis (থুতনির পেশি)",
+			"Mentalis"
+		],
+		"lps": [
+			"Levator palpebrae superioris (চোখের পাতা তোলে)",
+			"Levator palpebrae superioris"
+		],
+		"sup_rectus": [
+			"Superior rectus"
+		],
+		"inf_rectus": [
+			"Inferior rectus"
+		],
+		"med_rectus": [
+			"Medial rectus"
+		],
+		"lat_rectus": [
+			"Lateral rectus"
+		],
+		"sup_oblique": [
+			"Superior oblique"
+		],
+		"inf_oblique": [
+			"Inferior oblique"
+		],
+		"masseter": [
+			"Masseter (চোয়ালের পেশি)",
+			"Masseter"
+		],
+		"temporalis": [
+			"Temporalis"
+		],
+		"med_pterygoid": [
+			"Medial pterygoid"
+		],
+		"lat_pterygoid": [
+			"Lateral pterygoid"
+		],
+		"genioglossus": [
+			"Genioglossus (জিভের পেশি)",
+			"Genioglossus"
+		],
+		"hyoglossus": [
+			"Hyoglossus (জিভের পেশি)",
+			"Hyoglossus"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoid"
+		],
+		"digastric": [
+			"Digastric"
+		],
+		"mylohyoid": [
+			"Mylohyoid"
+		],
+		"stylohyoid": [
+			"Stylohyoid"
+		],
+		"geniohyoid": [
+			"Geniohyoid"
+		],
+		"sternohyoid": [
+			"Sternohyoid"
+		],
+		"omohyoid": [
+			"Omohyoid"
+		],
+		"sternothyroid": [
+			"Sternothyroid"
+		],
+		"thyrohyoid": [
+			"Thyrohyoid"
+		],
+		"scalene_ant": [
+			"Anterior scalene"
+		],
+		"scalene_mid": [
+			"Middle scalene"
+		],
+		"scalene_post": [
+			"Posterior scalene"
+		],
+		"longus_colli": [
+			"Longus colli"
+		],
+		"longus_capitis": [
+			"Longus capitis"
+		],
+		"rca": [
+			"Rectus capitis anterior"
+		],
+		"rcl": [
+			"Rectus capitis lateralis"
+		],
+		"sup_constrictor": [
+			"Superior pharyngeal constrictor"
+		],
+		"mid_constrictor": [
+			"Middle pharyngeal constrictor"
+		],
+		"inf_constrictor": [
+			"Inferior pharyngeal constrictor"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus"
+		],
+		"cricothyroid": [
+			"Cricothyroid"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoid"
+		],
+		"oblique_arytenoid": [
+			"Oblique arytenoid, aryepiglottic part"
+		],
+		"transverse_arytenoid": [
+			"Transverse arytenoid"
+		],
+		"lat_cricoarytenoid": [
+			"Lateral cricoarytenoid"
+		],
+		"post_cricoarytenoid": [
+			"Posterior cricoarytenoid"
+		],
+		"pec_major": [
+			"Pectoralis major (pecs)",
+			"Pectoralis major"
+		],
+		"pec_minor": [
+			"Pectoralis minor"
+		],
+		"subclavius": [
+			"Subclavius"
+		],
+		"serratus_ant": [
+			"Serratus anterior (বক্সারের পেশি)",
+			"Serratus anterior"
+		],
+		"ext_intercostals": [
+			"External intercostals"
+		],
+		"int_intercostals": [
+			"Internal intercostals"
+		],
+		"innermost_intercostals": [
+			"Innermost intercostals"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis"
+		],
+		"levatores_costarum": [
+			"Levatores costarum"
+		],
+		"diaphragm": [
+			"Diaphragm (শ্বাসের পেশি)",
+			"Diaphragm"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis (six-pack)",
+			"Rectus abdominis"
+		],
+		"ext_oblique": [
+			"External oblique (obliques)",
+			"External oblique"
+		],
+		"int_oblique": [
+			"Internal oblique (obliques)",
+			"Internal oblique"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis (গভীর কোর)",
+			"Transversus abdominis"
+		],
+		"pyramidalis": [
+			"Pyramidalis"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum"
+		],
+		"trapezius": [
+			"Trapezius (traps)",
+			"Trapezius"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi (lats)",
+			"Latissimus dorsi"
+		],
+		"rhomboid_major": [
+			"Rhomboid major (rhomboids)",
+			"Rhomboid major"
+		],
+		"rhomboid_minor": [
+			"Rhomboid minor (rhomboids)",
+			"Rhomboid minor"
+		],
+		"levator_scapulae": [
+			"Levator scapulae"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior"
+		],
+		"splenius_capitis": [
+			"Splenius capitis"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis"
+		],
+		"iliocostalis": [
+			"Iliocostalis (erector spinae)",
+			"Iliocostalis"
+		],
+		"longissimus": [
+			"Longissimus (erector spinae)",
+			"Longissimus"
+		],
+		"spinalis": [
+			"Spinalis (erector spinae)",
+			"Spinalis"
+		],
+		"semispinalis": [
+			"Semispinalis"
+		],
+		"multifidus": [
+			"Multifidus"
+		],
+		"rotatores": [
+			"Rotatores"
+		],
+		"interspinales": [
+			"Interspinales"
+		],
+		"intertransversarii": [
+			"Intertransversarii"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior"
+		],
+		"levator_ani": [
+			"Levator ani"
+		],
+		"coccygeus": [
+			"Coccygeus"
+		],
+		"ext_anal_sphincter": [
+			"External anal sphincter"
+		],
+		"deltoid": [
+			"Deltoid (delts)",
+			"Deltoid"
+		],
+		"supraspinatus": [
+			"Supraspinatus (rotator cuff)",
+			"Supraspinatus"
+		],
+		"infraspinatus": [
+			"Infraspinatus (rotator cuff)",
+			"Infraspinatus"
+		],
+		"teres_minor": [
+			"Teres minor (rotator cuff)",
+			"Teres minor"
+		],
+		"subscapularis": [
+			"Subscapularis (rotator cuff)",
+			"Subscapularis"
+		],
+		"teres_major": [
+			"Teres major"
+		],
+		"biceps": [
+			"Biceps brachii (biceps)",
+			"Biceps brachii"
+		],
+		"brachialis": [
+			"Brachialis"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis"
+		],
+		"triceps": [
+			"Triceps brachii (triceps)",
+			"Triceps brachii"
+		],
+		"pronator_teres": [
+			"Pronator teres"
+		],
+		"fcr": [
+			"Flexor carpi radialis (কবজি ভাঁজ করে)",
+			"Flexor carpi radialis"
+		],
+		"palmaris_longus": [
+			"Palmaris longus"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris (কবজি ভাঁজ করে)",
+			"Flexor carpi ulnaris"
+		],
+		"fds": [
+			"Flexor digitorum superficialis (আঙুল ভাঁজ করে)",
+			"Flexor digitorum superficialis"
+		],
+		"fdp": [
+			"Flexor digitorum profundus (আঙুল ভাঁজ করে)",
+			"Flexor digitorum profundus"
+		],
+		"fpl": [
+			"Flexor pollicis longus"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus"
+		],
+		"brachioradialis": [
+			"Brachioradialis"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus (কবজি সোজা করে)",
+			"Extensor carpi radialis longus"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis (কবজি সোজা করে)",
+			"Extensor carpi radialis brevis"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum (আঙুল সোজা করে)",
+			"Extensor digitorum"
+		],
+		"edm": [
+			"Extensor digiti minimi"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris (কবজি সোজা করে)",
+			"Extensor carpi ulnaris"
+		],
+		"anconeus": [
+			"Anconeus"
+		],
+		"supinator": [
+			"Supinator"
+		],
+		"apl": [
+			"Abductor pollicis longus"
+		],
+		"epb": [
+			"Extensor pollicis brevis"
+		],
+		"epl": [
+			"Extensor pollicis longus"
+		],
+		"extensor_indicis": [
+			"Extensor indicis"
+		],
+		"apb": [
+			"Abductor pollicis brevis (বুড়ো আঙুলের মাংসল অংশ)",
+			"Abductor pollicis brevis"
+		],
+		"fpb": [
+			"Flexor pollicis brevis (বুড়ো আঙুলের মাংসল অংশ)",
+			"Flexor pollicis brevis"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis (বুড়ো আঙুলের মাংসল অংশ)",
+			"Opponens pollicis"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis"
+		],
+		"adm_hand": [
+			"Abductor digiti minimi (hand) (কড়ে আঙুলের মাংসল অংশ)",
+			"Abductor digiti minimi (hand)"
+		],
+		"fdm_hand": [
+			"Flexor digiti minimi brevis (hand) (কড়ে আঙুলের মাংসল অংশ)",
+			"Flexor digiti minimi brevis (hand)"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi (কড়ে আঙুলের মাংসল অংশ)",
+			"Opponens digiti minimi"
+		],
+		"lumbricals_hand": [
+			"Lumbricals (hand)"
+		],
+		"dorsal_interossei_hand": [
+			"Dorsal interossei (hand)"
+		],
+		"palmar_interossei": [
+			"Palmar interossei"
+		],
+		"glute_max": [
+			"Gluteus maximus (glutes)",
+			"Gluteus maximus"
+		],
+		"glute_med": [
+			"Gluteus medius (glutes)",
+			"Gluteus medius"
+		],
+		"glute_min": [
+			"Gluteus minimus (glutes)",
+			"Gluteus minimus"
+		],
+		"tfl": [
+			"Tensor fasciae latae"
+		],
+		"piriformis": [
+			"Piriformis"
+		],
+		"sup_gemellus": [
+			"Superior gemellus"
+		],
+		"obturator_internus": [
+			"Obturator internus"
+		],
+		"inf_gemellus": [
+			"Inferior gemellus"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris"
+		],
+		"obturator_externus": [
+			"Obturator externus"
+		],
+		"iliacus": [
+			"Iliacus (নিতম্ব ভাঁজ করে)",
+			"Iliacus"
+		],
+		"psoas_major": [
+			"Psoas major (নিতম্ব ভাঁজ করে)",
+			"Psoas major"
+		],
+		"rectus_femoris": [
+			"Rectus femoris (quads)",
+			"Rectus femoris"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis (quads)",
+			"Vastus lateralis"
+		],
+		"vastus_medialis": [
+			"Vastus medialis (quads)",
+			"Vastus medialis"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius (quads)",
+			"Vastus intermedius"
+		],
+		"sartorius": [
+			"Sartorius"
+		],
+		"gracilis": [
+			"Gracilis (ঊরুর ভেতরের দিক)",
+			"Gracilis"
+		],
+		"pectineus": [
+			"Pectineus (ঊরুর ভেতরের দিক)",
+			"Pectineus"
+		],
+		"adductor_longus": [
+			"Adductor longus (ঊরুর ভেতরের দিক)",
+			"Adductor longus"
+		],
+		"adductor_brevis": [
+			"Adductor brevis (ঊরুর ভেতরের দিক)",
+			"Adductor brevis"
+		],
+		"adductor_magnus": [
+			"Adductor magnus (ঊরুর ভেতরের দিক)",
+			"Adductor magnus"
+		],
+		"biceps_femoris": [
+			"Biceps femoris (hamstrings)",
+			"Biceps femoris"
+		],
+		"semitendinosus": [
+			"Semitendinosus (hamstrings)",
+			"Semitendinosus"
+		],
+		"semimembranosus": [
+			"Semimembranosus (hamstrings)",
+			"Semimembranosus"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior (নলার সামনের পেশি)",
+			"Tibialis anterior"
+		],
+		"edl": [
+			"Extensor digitorum longus"
+		],
+		"ehl": [
+			"Extensor hallucis longus"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius"
+		],
+		"fibularis_longus": [
+			"Fibularis longus (peroneus longus)",
+			"Fibularis longus"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis (peroneus brevis)",
+			"Fibularis brevis"
+		],
+		"gastrocnemius": [
+			"Gastrocnemius (পায়ের ডিম)",
+			"Gastrocnemius"
+		],
+		"soleus": [
+			"Soleus (পায়ের ডিম)",
+			"Soleus"
+		],
+		"plantaris": [
+			"Plantaris"
+		],
+		"popliteus": [
+			"Popliteus"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior"
+		],
+		"fdl": [
+			"Flexor digitorum longus"
+		],
+		"fhl": [
+			"Flexor hallucis longus"
+		],
+		"edb": [
+			"Extensor digitorum brevis"
+		],
+		"ehb": [
+			"Extensor hallucis brevis"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis"
+		],
+		"fdb": [
+			"Flexor digitorum brevis"
+		],
+		"adm_foot": [
+			"Abductor digiti minimi (foot)"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae"
+		],
+		"lumbricals_foot": [
+			"Lumbricals (foot)"
+		],
+		"fhb": [
+			"Flexor hallucis brevis"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis"
+		],
+		"fdm_foot": [
+			"Flexor digiti minimi brevis (foot)"
+		],
+		"odm_foot": [
+			"Opponens digiti minimi (foot)"
+		],
+		"dorsal_interossei_foot": [
+			"Dorsal interossei (foot)"
+		],
+		"plantar_interossei": [
+			"Plantar interossei"
+		]
+	},
+	"regions": {
+		"head": "মাথা",
+		"neck": "ঘাড়",
+		"torso": "ধড়",
+		"arm": "বাহু",
+		"leg": "পা"
+	},
+	"subs": {
+		"face": "মুখমণ্ডল",
+		"eye": "চোখ",
+		"jaw": "চোয়াল ও জিভ",
+		"neck": "ঘাড়",
+		"throat": "গলা",
+		"chest": "বুক",
+		"abs": "পেট",
+		"back": "পিঠের ওপরের অংশ",
+		"deepback": "পিঠের গভীর অংশ",
+		"pelvicfloor": "Pelvic floor",
+		"shoulder": "কাঁধ",
+		"upperarm": "বাহুর ওপরের অংশ",
+		"forearm": "কনুই থেকে কবজি",
+		"hand": "হাত",
+		"hip": "নিতম্ব ও glutes",
+		"thigh": "ঊরু",
+		"lowerleg": "পায়ের নিচের অংশ",
+		"foot": "পায়ের পাতা"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "Frontal bone",
+		"b_parietal_l": "Left parietal bone",
+		"b_parietal_r": "Right parietal bone",
+		"b_temporal_l": "Left temporal bone",
+		"b_temporal_r": "Right temporal bone",
+		"b_occipital": "Occipital bone",
+		"b_sphenoid": "Sphenoid bone",
+		"b_ethmoid": "Ethmoid bone",
+		"b_nasal_l": "Left nasal bone",
+		"b_nasal_r": "Right nasal bone",
+		"b_lacrimal_l": "Left lacrimal bone",
+		"b_lacrimal_r": "Right lacrimal bone",
+		"b_zygomatic_l": "Left zygomatic bone (cheekbone)",
+		"b_zygomatic_r": "Right zygomatic bone (cheekbone)",
+		"b_maxilla_l": "Left maxilla (upper jaw)",
+		"b_maxilla_r": "Right maxilla (upper jaw)",
+		"b_palatine_l": "Left palatine bone",
+		"b_palatine_r": "Right palatine bone",
+		"b_inf_concha_l": "Left inferior nasal concha",
+		"b_inf_concha_r": "Right inferior nasal concha",
+		"b_vomer": "Vomer",
+		"b_mandible": "Mandible (lower jaw)",
+		"b_hyoid": "Hyoid bone",
+		"b_malleus_l": "Left malleus (hammer)",
+		"b_malleus_r": "Right malleus (hammer)",
+		"b_incus_l": "Left incus (anvil)",
+		"b_incus_r": "Right incus (anvil)",
+		"b_stapes_l": "Left stapes (stirrup)",
+		"b_stapes_r": "Right stapes (stirrup)",
+		"b_c1": "Atlas (C1)",
+		"b_c2": "Axis (C2)",
+		"b_c3": "C3 vertebra",
+		"b_c4": "C4 vertebra",
+		"b_c5": "C5 vertebra",
+		"b_c6": "C6 vertebra",
+		"b_c7": "C7 vertebra",
+		"b_t1": "T1 vertebra",
+		"b_t2": "T2 vertebra",
+		"b_t3": "T3 vertebra",
+		"b_t4": "T4 vertebra",
+		"b_t5": "T5 vertebra",
+		"b_t6": "T6 vertebra",
+		"b_t7": "T7 vertebra",
+		"b_t8": "T8 vertebra",
+		"b_t9": "T9 vertebra",
+		"b_t10": "T10 vertebra",
+		"b_t11": "T11 vertebra",
+		"b_t12": "T12 vertebra",
+		"b_l1": "L1 vertebra",
+		"b_l2": "L2 vertebra",
+		"b_l3": "L3 vertebra",
+		"b_l4": "L4 vertebra",
+		"b_l5": "L5 vertebra",
+		"b_sternum": "Sternum (breastbone)",
+		"b_rib1_l": "Left 1st rib",
+		"b_rib1_r": "Right 1st rib",
+		"b_rib2_l": "Left 2nd rib",
+		"b_rib2_r": "Right 2nd rib",
+		"b_rib3_l": "Left 3rd rib",
+		"b_rib3_r": "Right 3rd rib",
+		"b_rib4_l": "Left 4th rib",
+		"b_rib4_r": "Right 4th rib",
+		"b_rib5_l": "Left 5th rib",
+		"b_rib5_r": "Right 5th rib",
+		"b_rib6_l": "Left 6th rib",
+		"b_rib6_r": "Right 6th rib",
+		"b_rib7_l": "Left 7th rib",
+		"b_rib7_r": "Right 7th rib",
+		"b_rib8_l": "Left 8th rib",
+		"b_rib8_r": "Right 8th rib",
+		"b_rib9_l": "Left 9th rib",
+		"b_rib9_r": "Right 9th rib",
+		"b_rib10_l": "Left 10th rib",
+		"b_rib10_r": "Right 10th rib",
+		"b_rib11_l": "Left 11th rib",
+		"b_rib11_r": "Right 11th rib",
+		"b_rib12_l": "Left 12th rib",
+		"b_rib12_r": "Right 12th rib",
+		"b_hip_l": "Left hip bone (coxal bone)",
+		"b_hip_r": "Right hip bone (coxal bone)",
+		"b_sacrum": "Sacrum",
+		"b_coccyx": "Coccyx (tailbone)",
+		"b_clavicle_l": "Left clavicle (collarbone)",
+		"b_clavicle_r": "Right clavicle (collarbone)",
+		"b_scapula_l": "Left scapula (shoulder blade)",
+		"b_scapula_r": "Right scapula (shoulder blade)",
+		"b_humerus_l": "Left humerus",
+		"b_humerus_r": "Right humerus",
+		"b_radius_l": "Left radius",
+		"b_radius_r": "Right radius",
+		"b_ulna_l": "Left ulna",
+		"b_ulna_r": "Right ulna",
+		"b_scaphoid_l": "Left scaphoid",
+		"b_scaphoid_r": "Right scaphoid",
+		"b_lunate_l": "Left lunate",
+		"b_lunate_r": "Right lunate",
+		"b_triquetrum_l": "Left triquetrum",
+		"b_triquetrum_r": "Right triquetrum",
+		"b_pisiform_l": "Left pisiform",
+		"b_pisiform_r": "Right pisiform",
+		"b_hamate_l": "Left hamate",
+		"b_hamate_r": "Right hamate",
+		"b_capitate_l": "Left capitate",
+		"b_capitate_r": "Right capitate",
+		"b_trapezoid_l": "Left trapezoid",
+		"b_trapezoid_r": "Right trapezoid",
+		"b_trapezium_l": "Left trapezium",
+		"b_trapezium_r": "Right trapezium",
+		"b_mc1_l": "Left 1st metacarpal (thumb)",
+		"b_mc1_r": "Right 1st metacarpal (thumb)",
+		"b_mc2_l": "Left 2nd metacarpal (index finger)",
+		"b_mc2_r": "Right 2nd metacarpal (index finger)",
+		"b_mc3_l": "Left 3rd metacarpal (middle finger)",
+		"b_mc3_r": "Right 3rd metacarpal (middle finger)",
+		"b_mc4_l": "Left 4th metacarpal (ring finger)",
+		"b_mc4_r": "Right 4th metacarpal (ring finger)",
+		"b_mc5_l": "Left 5th metacarpal (little finger)",
+		"b_mc5_r": "Right 5th metacarpal (little finger)",
+		"b_pph1_hand_l": "Left proximal phalanx — thumb",
+		"b_pph1_hand_r": "Right proximal phalanx — thumb",
+		"b_pph2_hand_l": "Left proximal phalanx — index finger",
+		"b_pph2_hand_r": "Right proximal phalanx — index finger",
+		"b_pph3_hand_l": "Left proximal phalanx — middle finger",
+		"b_pph3_hand_r": "Right proximal phalanx — middle finger",
+		"b_pph4_hand_l": "Left proximal phalanx — ring finger",
+		"b_pph4_hand_r": "Right proximal phalanx — ring finger",
+		"b_pph5_hand_l": "Left proximal phalanx — little finger",
+		"b_pph5_hand_r": "Right proximal phalanx — little finger",
+		"b_mph2_hand_l": "Left middle phalanx — index finger",
+		"b_mph2_hand_r": "Right middle phalanx — index finger",
+		"b_mph3_hand_l": "Left middle phalanx — middle finger",
+		"b_mph3_hand_r": "Right middle phalanx — middle finger",
+		"b_mph4_hand_l": "Left middle phalanx — ring finger",
+		"b_mph4_hand_r": "Right middle phalanx — ring finger",
+		"b_mph5_hand_l": "Left middle phalanx — little finger",
+		"b_mph5_hand_r": "Right middle phalanx — little finger",
+		"b_dph1_hand_l": "Left distal phalanx — thumb",
+		"b_dph1_hand_r": "Right distal phalanx — thumb",
+		"b_dph2_hand_l": "Left distal phalanx — index finger",
+		"b_dph2_hand_r": "Right distal phalanx — index finger",
+		"b_dph3_hand_l": "Left distal phalanx — middle finger",
+		"b_dph3_hand_r": "Right distal phalanx — middle finger",
+		"b_dph4_hand_l": "Left distal phalanx — ring finger",
+		"b_dph4_hand_r": "Right distal phalanx — ring finger",
+		"b_dph5_hand_l": "Left distal phalanx — little finger",
+		"b_dph5_hand_r": "Right distal phalanx — little finger",
+		"b_femur_l": "Left femur (thigh bone)",
+		"b_femur_r": "Right femur (thigh bone)",
+		"b_patella_l": "Left patella (kneecap)",
+		"b_patella_r": "Right patella (kneecap)",
+		"b_tibia_l": "Left tibia (shin bone)",
+		"b_tibia_r": "Right tibia (shin bone)",
+		"b_fibula_l": "Left fibula",
+		"b_fibula_r": "Right fibula",
+		"b_talus_l": "Left talus",
+		"b_talus_r": "Right talus",
+		"b_calcaneus_l": "Left calcaneus (heel bone)",
+		"b_calcaneus_r": "Right calcaneus (heel bone)",
+		"b_navicular_l": "Left navicular",
+		"b_navicular_r": "Right navicular",
+		"b_med_cuneiform_l": "Left medial cuneiform",
+		"b_med_cuneiform_r": "Right medial cuneiform",
+		"b_int_cuneiform_l": "Left intermediate cuneiform",
+		"b_int_cuneiform_r": "Right intermediate cuneiform",
+		"b_lat_cuneiform_l": "Left lateral cuneiform",
+		"b_lat_cuneiform_r": "Right lateral cuneiform",
+		"b_cuboid_l": "Left cuboid",
+		"b_cuboid_r": "Right cuboid",
+		"b_mt1_l": "Left 1st metatarsal (big toe)",
+		"b_mt1_r": "Right 1st metatarsal (big toe)",
+		"b_mt2_l": "Left 2nd metatarsal (2nd toe)",
+		"b_mt2_r": "Right 2nd metatarsal (2nd toe)",
+		"b_mt3_l": "Left 3rd metatarsal (3rd toe)",
+		"b_mt3_r": "Right 3rd metatarsal (3rd toe)",
+		"b_mt4_l": "Left 4th metatarsal (4th toe)",
+		"b_mt4_r": "Right 4th metatarsal (4th toe)",
+		"b_mt5_l": "Left 5th metatarsal (little toe)",
+		"b_mt5_r": "Right 5th metatarsal (little toe)",
+		"b_pph1_foot_l": "Left proximal phalanx — big toe",
+		"b_pph1_foot_r": "Right proximal phalanx — big toe",
+		"b_pph2_foot_l": "Left proximal phalanx — 2nd toe",
+		"b_pph2_foot_r": "Right proximal phalanx — 2nd toe",
+		"b_pph3_foot_l": "Left proximal phalanx — 3rd toe",
+		"b_pph3_foot_r": "Right proximal phalanx — 3rd toe",
+		"b_pph4_foot_l": "Left proximal phalanx — 4th toe",
+		"b_pph4_foot_r": "Right proximal phalanx — 4th toe",
+		"b_pph5_foot_l": "Left proximal phalanx — little toe",
+		"b_pph5_foot_r": "Right proximal phalanx — little toe",
+		"b_mph2_foot_l": "Left middle phalanx — 2nd toe",
+		"b_mph2_foot_r": "Right middle phalanx — 2nd toe",
+		"b_mph3_foot_l": "Left middle phalanx — 3rd toe",
+		"b_mph3_foot_r": "Right middle phalanx — 3rd toe",
+		"b_mph4_foot_l": "Left middle phalanx — 4th toe",
+		"b_mph4_foot_r": "Right middle phalanx — 4th toe",
+		"b_mph5_foot_l": "Left middle phalanx — little toe",
+		"b_mph5_foot_r": "Right middle phalanx — little toe",
+		"b_dph1_foot_l": "Left distal phalanx — big toe",
+		"b_dph1_foot_r": "Right distal phalanx — big toe",
+		"b_dph2_foot_l": "Left distal phalanx — 2nd toe",
+		"b_dph2_foot_r": "Right distal phalanx — 2nd toe",
+		"b_dph3_foot_l": "Left distal phalanx — 3rd toe",
+		"b_dph3_foot_r": "Right distal phalanx — 3rd toe",
+		"b_dph4_foot_l": "Left distal phalanx — 4th toe",
+		"b_dph4_foot_r": "Right distal phalanx — 4th toe",
+		"b_dph5_foot_l": "Left distal phalanx — little toe",
+		"b_dph5_foot_r": "Right distal phalanx — little toe"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "ভ্রু ওপরে তোলে আর কপালে ভাঁজ ফেলে, যেমন অবাক হলে।"
+		},
+		"occipitalis": {
+			"does": "frontalis-এর সঙ্গে মিলে মাথার চামড়া পেছনে টানে।"
+		},
+		"temporoparietalis": {
+			"does": "মাথার চামড়া টানটান করে; কানের ওপরে একটি পাতলা পাত।"
+		},
+		"orbicularis_oculi": {
+			"does": "চোখের পাতা বন্ধ করে: পলক ফেলতে আলতো করে, চোখ শক্ত করে বুজতে জোরে।"
+		},
+		"corrugator": {
+			"does": "ভ্রু দুটিকে নিচে আর কাছাকাছি টানে, যেমন ভ্রুকুটি করলে।"
+		},
+		"procerus": {
+			"does": "ভ্রুর ভেতরের প্রান্ত নিচে টানে, ফলে নাকের গোড়ায় ভাঁজ পড়ে।"
+		},
+		"nasalis": {
+			"does": "নাসারন্ধ্র সরু করে আর ফোলায়।"
+		},
+		"depressor_septi": {
+			"does": "নাকের ডগা নিচে টানে।"
+		},
+		"llsan": {
+			"does": "ওপরের ঠোঁট তোলে আর নাকের পাটা ফোলায়, যেমন দাঁত খিঁচিয়ে গরগর করার সময়।"
+		},
+		"lls": {
+			"does": "ওপরের ঠোঁট তোলে।"
+		},
+		"zyg_minor": {
+			"does": "ওপরের ঠোঁট তোলে, ফলে ওপরের দাঁত দেখা যায়।"
+		},
+		"zyg_major": {
+			"does": "মুখের কোণ ওপরে আর বাইরের দিকে টানে; হাসির প্রধান পেশি।"
+		},
+		"lao": {
+			"does": "মুখের কোণ তোলে।"
+		},
+		"risorius": {
+			"does": "মুখের কোণ পাশের দিকে টানে, যেমন মুখ বিকৃত করলে।"
+		},
+		"orbicularis_oris": {
+			"does": "ঠোঁট বন্ধ করে আর গোল করে কুঁচকায়, যেমন চুমু খাওয়ার সময়।"
+		},
+		"buccinator": {
+			"does": "চিবানো বা ফুঁ দেওয়ার সময় গালকে দাঁতের সঙ্গে চেপে ধরে।"
+		},
+		"dao": {
+			"does": "মুখের কোণ নিচে টানে, যেমন দুঃখী মুখে।"
+		},
+		"dli": {
+			"does": "নিচের ঠোঁট নিচে টানে।"
+		},
+		"mentalis": {
+			"does": "থুতনি তোলে ও তাতে ভাঁজ ফেলে আর নিচের ঠোঁট বাইরে ঠেলে দেয়, যেমন অভিমানে ঠোঁট ফোলালে।"
+		},
+		"lps": {
+			"does": "ওপরের চোখের পাতা তোলে।"
+		},
+		"sup_rectus": {
+			"does": "চোখকে ওপরের দিকে (আর সামান্য ভেতরের দিকে) ঘোরায়।"
+		},
+		"inf_rectus": {
+			"does": "চোখকে নিচের দিকে (আর সামান্য ভেতরের দিকে) ঘোরায়।"
+		},
+		"med_rectus": {
+			"does": "চোখকে ভেতরের দিকে, নাকের দিকে ঘোরায়।"
+		},
+		"lat_rectus": {
+			"does": "চোখকে বাইরের দিকে, নাক থেকে দূরে ঘোরায়।"
+		},
+		"sup_oblique": {
+			"does": "চোখকে নিচে আর বাইরের দিকে ঘোরায়। এর কণ্ডরা একটি কপিকলের মধ্য দিয়ে যায়, যার নাম trochlea।"
+		},
+		"inf_oblique": {
+			"does": "চোখকে ওপরে আর বাইরের দিকে ঘোরায়।"
+		},
+		"masseter": {
+			"does": "চোয়াল বন্ধ করে; চিবানোর প্রধান পেশি, আর আকারের তুলনায় খুব শক্তিশালী।"
+		},
+		"temporalis": {
+			"does": "চোয়াল বন্ধ করে আর পেছনে টানে।"
+		},
+		"med_pterygoid": {
+			"does": "চোয়াল বন্ধ করে আর চিবানোর সময় তাকে এপাশ-ওপাশ নাড়ায়।"
+		},
+		"lat_pterygoid": {
+			"does": "চোয়াল খোলে আর তাকে সামনে এবং এপাশ-ওপাশ নাড়ায়।"
+		},
+		"genioglossus": {
+			"does": "জিভ বাইরে বের করে; জিভের বেশির ভাগ অংশ এটি দিয়েই তৈরি।"
+		},
+		"hyoglossus": {
+			"does": "জিভকে নিচে আর পেছনে টানে।"
+		},
+		"platysma": {
+			"does": "গলার চামড়া টানটান করে আর মুখের কোণ নিচে টানে।"
+		},
+		"scm": {
+			"does": "মাথাকে উল্টো দিকে ঘোরায়; বাম আর ডান পেশি একসঙ্গে ঘাড়কে সামনে ঝোঁকায়।"
+		},
+		"digastric": {
+			"does": "চোয়াল খোলে আর গেলার সময় hyoid হাড় তোলে।"
+		},
+		"mylohyoid": {
+			"does": "গেলার সময় মুখগহ্বরের তলা আর hyoid হাড় ওপরে তোলে।"
+		},
+		"stylohyoid": {
+			"does": "গেলার সময় hyoid হাড়কে ওপরে আর পেছনে টানে।"
+		},
+		"geniohyoid": {
+			"does": "hyoid হাড়কে সামনে আর ওপরে টানে।"
+		},
+		"sternohyoid": {
+			"does": "গেলার পরে hyoid হাড়কে নিচে টানে।"
+		},
+		"omohyoid": {
+			"does": "hyoid হাড়কে নিচে টানে। এর দুটি পেশিময় অংশ (belly) আছে, যা একটি কণ্ডরা দিয়ে জোড়া।"
+		},
+		"sternothyroid": {
+			"does": "larynx-কে (স্বরযন্ত্র) নিচে টানে।"
+		},
+		"thyrohyoid": {
+			"does": "hyoid হাড়কে নিচে টানে, অথবা larynx-কে ওপরে তোলে।"
+		},
+		"scalene_ant": {
+			"does": "ঘাড়কে পাশে কাত করে আর জোরে শ্বাস নেওয়ার সময় প্রথম পাঁজর তোলে।"
+		},
+		"scalene_mid": {
+			"does": "ঘাড়কে পাশে কাত করে আর প্রথম পাঁজর তোলে।"
+		},
+		"scalene_post": {
+			"does": "ঘাড়কে পাশে কাত করে আর দ্বিতীয় পাঁজর তোলে।"
+		},
+		"longus_colli": {
+			"does": "ঘাড়কে সামনে ঝোঁকায়।"
+		},
+		"longus_capitis": {
+			"does": "মাথা আর ঘাড়কে সামনে ঝোঁকায়।"
+		},
+		"rca": {
+			"does": "মাথা সামনের দিকে নোয়ায়।"
+		},
+		"rcl": {
+			"does": "মাথা পাশে কাত করে।"
+		},
+		"sup_constrictor": {
+			"does": "গেলার সময় খাবারকে চেপে গলা দিয়ে নিচে নামায়; তিনটির মধ্যে সবচেয়ে ওপরেরটি।"
+		},
+		"mid_constrictor": {
+			"does": "গেলার সময় খাবারকে চেপে গলা দিয়ে নিচে নামায়; তিনটির মধ্যে মাঝেরটি।"
+		},
+		"inf_constrictor": {
+			"does": "গেলার সময় খাবারকে চেপে গলা দিয়ে নিচে নামায়; তিনটির মধ্যে সবচেয়ে নিচেরটি।"
+		},
+		"stylopharyngeus": {
+			"does": "গেলার সময় গলাকে ওপরে তোলে আর চওড়া করে।"
+		},
+		"palatopharyngeus": {
+			"does": "গেলার সময় গলাকে ওপরে তোলে আর নাকের পথ বন্ধ করতে সাহায্য করে।"
+		},
+		"cricothyroid": {
+			"does": "কণ্ঠস্বরের সুর চড়াতে vocal cord দুটিকে টানটান করে।"
+		},
+		"thyroarytenoid": {
+			"does": "vocal cord দুটিকে খাটো আর ঢিলা করে, ফলে সুর নামে।"
+		},
+		"oblique_arytenoid": {
+			"does": "গেলার সময় larynx-এর প্রবেশপথ সরু করে, যাতে খাবার শ্বাসনালিতে না যায়।"
+		},
+		"transverse_arytenoid": {
+			"does": "vocal cord দুটিকে কাছাকাছি আনে।"
+		},
+		"lat_cricoarytenoid": {
+			"does": "কথা বলার জন্য vocal cord দুটিকে কাছাকাছি আনে।"
+		},
+		"post_cricoarytenoid": {
+			"does": "শ্বাসপথ খুলতে vocal cord দুটিকে দুদিকে টেনে সরায়; এ কাজ করে একমাত্র এই পেশিই।"
+		},
+		"pec_major": {
+			"does": "বাহুকে শরীরের সামনে দিয়ে আড়াআড়ি টানে আর ভেতরের দিকে ঘোরায়।",
+			"trained": "বেঞ্চ প্রেস, পুশ-আপ, ফ্লাই।"
+		},
+		"pec_major_clav": {
+			"does": "বাহুকে সামনের দিকে আর শরীরের সামনে দিয়ে আড়াআড়ি তোলে।",
+			"trained": "ইনক্লাইন প্রেস, পুশ-আপ।"
+		},
+		"pec_major_stern": {
+			"does": "বাহুকে নিচে আর শরীরের সামনে দিয়ে আড়াআড়ি টানে।",
+			"trained": "বেঞ্চ প্রেস, ডিপস।"
+		},
+		"pec_minor": {
+			"does": "scapula-কে সামনে আর নিচে টানে।"
+		},
+		"subclavius": {
+			"does": "কণ্ঠার হাড়কে নিচে আর ভেতরের দিকে টেনে স্থির রাখে।"
+		},
+		"serratus_ant": {
+			"does": "scapula-কে পাঁজরের গা বেয়ে সামনে টানে আর বাহু মাথার ওপরে তুলতে সাহায্য করে।",
+			"trained": "পুশ-আপ, ঘুষি।"
+		},
+		"ext_intercostals": {
+			"does": "শ্বাস নিতে পাঁজর তোলে।"
+		},
+		"int_intercostals": {
+			"does": "জোরে শ্বাস ছাড়তে পাঁজর নিচে টানে।"
+		},
+		"innermost_intercostals": {
+			"does": "পাঁজর নাড়াতে internal intercostals-কে সাহায্য করে।"
+		},
+		"transversus_thoracis": {
+			"does": "পাঁজরের সামনের অংশ নিচে টানে, ফলে আপনার শ্বাস ছাড়তে সুবিধা হয়।"
+		},
+		"levatores_costarum": {
+			"does": "পাঁজর তোলে।"
+		},
+		"diaphragm": {
+			"does": "চ্যাপ্টা হয়ে ফুসফুসে বাতাস টেনে আনে; শ্বাসের প্রধান পেশি।"
+		},
+		"rectus_abdominis": {
+			"does": "ধড়কে সামনে ঝোঁকায়, যেমন সিট-আপে।",
+			"trained": "ক্রাঞ্চ, লেগ রেইজ, প্ল্যাঙ্ক।"
+		},
+		"ext_oblique": {
+			"does": "ধড়কে পাশে কাত করে আর উল্টো দিকে মোচড়ায়।",
+			"trained": "সাইড প্ল্যাঙ্ক, উডচপ।"
+		},
+		"int_oblique": {
+			"does": "ধড়কে পাশে কাত করে আর একই দিকে মোচড়ায়।",
+			"trained": "সাইড প্ল্যাঙ্ক, উডচপ।"
+		},
+		"transversus_abdominis": {
+			"does": "পেট ভেতরে টানে আর মেরুদণ্ডকে শক্ত করে ধরে রাখে।",
+			"trained": "প্ল্যাঙ্ক, স্টমাক ভ্যাকুয়াম।"
+		},
+		"pyramidalis": {
+			"does": "linea alba-কে টানটান করে। কিছু মানুষের এটি থাকে না।"
+		},
+		"quadratus_lumborum": {
+			"does": "ধড়কে পাশে কাত করে আর একই দিকের নিতম্ব তোলে।",
+			"trained": "সাইড প্ল্যাঙ্ক, স্যুটকেস ক্যারি।"
+		},
+		"trapezius": {
+			"does": "scapula দুটিকে তোলে, নামায়, পেছনে টানে আর ঘোরায়।",
+			"trained": "শ্রাগ, রো, ফেস পুল।"
+		},
+		"trap_upper": {
+			"does": "কাঁধ ঝাঁকায় আর মাথা পেছনে হেলাতে সাহায্য করে।",
+			"trained": "শ্রাগ।"
+		},
+		"trap_middle": {
+			"does": "scapula দুটিকে কাছাকাছি টানে।",
+			"trained": "রো, ফেস পুল।"
+		},
+		"trap_lower": {
+			"does": "scapula দুটিকে নিচে টানে আর বাহু ওপরে ওঠার সময় সেগুলোকে ঘোরায়।",
+			"trained": "Y-রেইজ, পুল-আপ।"
+		},
+		"lat_dorsi": {
+			"does": "বাহুকে নিচে ও পেছনে শরীরের দিকে টানে আর ভেতরের দিকে ঘোরায়।",
+			"trained": "পুল-আপ, ল্যাট পুলডাউন, রো।"
+		},
+		"rhomboid_major": {
+			"does": "scapula-কে মেরুদণ্ডের দিকে টানে।",
+			"trained": "রো।"
+		},
+		"rhomboid_minor": {
+			"does": "scapula-কে মেরুদণ্ডের দিকে টানে।",
+			"trained": "রো।"
+		},
+		"levator_scapulae": {
+			"does": "scapula তোলে আর ঘাড়কে পাশে কাত করে।",
+			"trained": "শ্রাগ।"
+		},
+		"serratus_post_sup": {
+			"does": "ওপরের দিকের পাঁজর তোলে, ফলে আপনার শ্বাস নিতে সুবিধা হয়।"
+		},
+		"serratus_post_inf": {
+			"does": "নিচের দিকের পাঁজর নিচে আর পেছনে টানে।"
+		},
+		"splenius_capitis": {
+			"does": "মাথা পেছনে হেলায় আর একই দিকে ঘোরায়।"
+		},
+		"splenius_cervicis": {
+			"does": "ঘাড় সোজা করে আর একই দিকে ঘোরায়।"
+		},
+		"iliocostalis": {
+			"does": "পিঠ সোজা করে আর পাশে কাত করে; erector spinae-র বাইরের স্তম্ভ।",
+			"trained": "ডেডলিফট, ব্যাক এক্সটেনশন।"
+		},
+		"longissimus": {
+			"does": "পিঠ আর ঘাড় সোজা করে; erector spinae-র মাঝের স্তম্ভ।",
+			"trained": "ডেডলিফট, ব্যাক এক্সটেনশন।"
+		},
+		"spinalis": {
+			"does": "মেরুদণ্ড সোজা করে; erector spinae-র ভেতরের স্তম্ভ।",
+			"trained": "ডেডলিফট, ব্যাক এক্সটেনশন।"
+		},
+		"semispinalis": {
+			"does": "পিঠের ওপরের অংশ আর ঘাড় সোজা করে এবং সেগুলোকে উল্টো দিকে ঘোরায়।"
+		},
+		"semispinalis_cap": {
+			"does": "মাথা পেছনে হেলায়; ঘাড়ের পেছনের পুরু পেশি, splenius-এর নিচে।"
+		},
+		"multifidus": {
+			"does": "প্রতিটি কশেরুকাকে স্থির রাখে আর মেরুদণ্ড সোজা করে; দেহভঙ্গির জন্য গুরুত্বপূর্ণ।"
+		},
+		"rotatores": {
+			"does": "কশেরুকাগুলোকে স্থির রাখে আর ঘোরায়।"
+		},
+		"interspinales": {
+			"does": "মেরুদণ্ড সোজা করতে সাহায্য করে।"
+		},
+		"intertransversarii": {
+			"does": "মেরুদণ্ডকে পাশে কাত করতে সাহায্য করে।"
+		},
+		"rcp_major": {
+			"does": "মাথা পেছনে হেলায় আর একই দিকে ঘোরায়।"
+		},
+		"rcp_minor": {
+			"does": "মাথা পেছনে হেলায়।"
+		},
+		"oc_superior": {
+			"does": "মাথা পেছনে আর পাশে হেলায়।"
+		},
+		"oc_inferior": {
+			"does": "প্রথম কশেরুকাকে (atlas) দ্বিতীয়টির (axis) ওপর ঘুরিয়ে মাথাকে একই দিকে ঘোরায়।"
+		},
+		"levator_ani": {
+			"does": "শ্রোণির অঙ্গগুলোকে ধরে রাখে আর প্রস্রাব ও মল নিয়ন্ত্রণে সাহায্য করে।",
+			"trained": "কেগেল ব্যায়াম।"
+		},
+		"coccygeus": {
+			"does": "pelvic floor-কে ধরে রাখে আর লেজের হাড়কে সামনে টানে।"
+		},
+		"ext_anal_sphincter": {
+			"does": "মলদ্বার বন্ধ রাখে, যতক্ষণ না আপনি তা খোলার সিদ্ধান্ত নেন।"
+		},
+		"deltoid": {
+			"does": "বাহুকে সামনে, পাশে আর পেছনে তোলে।",
+			"trained": "ওভারহেড প্রেস, ল্যাটারাল রেইজ।"
+		},
+		"delt_ant": {
+			"does": "বাহুকে সামনের দিকে তোলে।",
+			"trained": "ওভারহেড প্রেস, ফ্রন্ট রেইজ।"
+		},
+		"delt_mid": {
+			"does": "বাহুকে পাশে বাইরের দিকে তোলে।",
+			"trained": "ল্যাটারাল রেইজ।"
+		},
+		"delt_post": {
+			"does": "বাহুকে পেছনে টানে।",
+			"trained": "রিভার্স ফ্লাই, ফেস পুল।"
+		},
+		"supraspinatus": {
+			"does": "বাহুকে পাশে তোলার শুরুটা করে আর কাঁধকে স্থির রাখে।",
+			"trained": "স্ক্যাপশন রেইজ।"
+		},
+		"infraspinatus": {
+			"does": "বাহুকে বাইরের দিকে ঘোরায় আর কাঁধকে স্থির রাখে।",
+			"trained": "এক্সটার্নাল রোটেশন, ফেস পুল।"
+		},
+		"teres_minor": {
+			"does": "বাহুকে বাইরের দিকে ঘোরায় আর কাঁধকে স্থির রাখে।",
+			"trained": "এক্সটার্নাল রোটেশন।"
+		},
+		"subscapularis": {
+			"does": "বাহুকে ভেতরের দিকে ঘোরায় আর কাঁধকে স্থির রাখে।",
+			"trained": "ইন্টারনাল রোটেশন।"
+		},
+		"teres_major": {
+			"does": "বাহুকে নিচে ও পেছনে টানে আর ভেতরের দিকে ঘোরায়।",
+			"trained": "রো, পুল-আপ।"
+		},
+		"biceps": {
+			"does": "কনুই ভাঁজ করে আর হাতের তালু ওপরের দিকে ঘোরায়।",
+			"trained": "কার্ল, চিন-আপ।"
+		},
+		"biceps_long": {
+			"does": "কনুই ভাঁজ করে আর হাতের তালু ওপরের দিকে ঘোরায়। এর কণ্ডরা কাঁধের অস্থিসন্ধির ভেতর দিয়ে, বাহুর হাড়ের মাথার ওপর দিয়ে যায়।",
+			"trained": "কার্ল, চিন-আপ।"
+		},
+		"biceps_short": {
+			"does": "কনুই ভাঁজ করে আর হাতের তালু ওপরের দিকে ঘোরায়।",
+			"trained": "কার্ল, চিন-আপ।"
+		},
+		"brachialis": {
+			"does": "কনুই ভাঁজ করে, হাতের তালু যেদিকেই থাকুক।",
+			"trained": "হ্যামার কার্ল, রিভার্স কার্ল।"
+		},
+		"coracobrachialis": {
+			"does": "বাহুকে সামনে আর শরীরের দিকে তোলে।"
+		},
+		"triceps": {
+			"does": "কনুই সোজা করে।",
+			"trained": "পুশ-ডাউন, ডিপস, ক্লোজ-গ্রিপ বেঞ্চ প্রেস।"
+		},
+		"triceps_long": {
+			"does": "কনুই সোজা করে আর বাহুকে পেছনে টানে; একমাত্র মাথা যা কাঁধ পেরিয়ে যায়।",
+			"trained": "ওভারহেড এক্সটেনশন।"
+		},
+		"triceps_lat": {
+			"does": "কনুই সোজা করে।",
+			"trained": "পুশ-ডাউন, ডিপস।"
+		},
+		"triceps_med": {
+			"does": "কনুই সোজা করে।",
+			"trained": "পুশ-ডাউন, ডিপস।"
+		},
+		"pronator_teres": {
+			"does": "হাতের তালু নিচের দিকে ঘোরায় আর কনুই ভাঁজ করতে সাহায্য করে।"
+		},
+		"fcr": {
+			"does": "কবজি ভাঁজ করে আর বুড়ো আঙুলের দিকে হেলায়।",
+			"trained": "রিস্ট কার্ল।"
+		},
+		"palmaris_longus": {
+			"does": "কবজি ভাঁজ করে। প্রায় প্রতি 7 জনে 1 জনের এটি থাকে না।"
+		},
+		"fcu": {
+			"does": "কবজি ভাঁজ করে আর কড়ে আঙুলের দিকে হেলায়।",
+			"trained": "রিস্ট কার্ল।"
+		},
+		"fds": {
+			"does": "আঙুলগুলোকে মাঝের গাঁটে ভাঁজ করে।",
+			"trained": "ফার্মার্স ক্যারি, ডেড হ্যাং।"
+		},
+		"fdp": {
+			"does": "আঙুলের ডগা ভাঁজ করে; এ কাজ করে একমাত্র এই পেশিই।",
+			"trained": "ফার্মার্স ক্যারি, ডেড হ্যাং।"
+		},
+		"fpl": {
+			"does": "বুড়ো আঙুলের ডগা ভাঁজ করে।"
+		},
+		"pronator_quadratus": {
+			"does": "হাতের তালু নিচের দিকে ঘোরায়; এ কাজের প্রধান পেশি।"
+		},
+		"brachioradialis": {
+			"does": "কনুই ভাঁজ করে, সবচেয়ে জোরে যখন বুড়ো আঙুল ওপরের দিকে থাকে।",
+			"trained": "হ্যামার কার্ল।"
+		},
+		"ecrl": {
+			"does": "কবজিকে পেছনের দিকে বাঁকায় আর বুড়ো আঙুলের দিকে হেলায়।",
+			"trained": "রিভার্স রিস্ট কার্ল।"
+		},
+		"ecrb": {
+			"does": "কবজিকে পেছনের দিকে বাঁকায়; টেনিস এলবোতে সবচেয়ে বেশি জড়িত থাকে এই পেশি।"
+		},
+		"extensor_digitorum": {
+			"does": "আঙুলগুলো সোজা করে আর কবজিকে পেছনের দিকে বাঁকায়।",
+			"trained": "রাবার ব্যান্ড ফিঙ্গার এক্সটেনশন, রিভার্স রিস্ট কার্ল।"
+		},
+		"edm": {
+			"does": "কড়ে আঙুল সোজা করে।"
+		},
+		"ecu": {
+			"does": "কবজিকে পেছনের দিকে বাঁকায় আর কড়ে আঙুলের দিকে হেলায়।",
+			"trained": "রিভার্স রিস্ট কার্ল।"
+		},
+		"anconeus": {
+			"does": "কনুই সোজা করতে সাহায্য করে আর কনুইকে স্থির রাখে।"
+		},
+		"supinator": {
+			"does": "হাতের তালু ওপরের দিকে ঘোরায়।"
+		},
+		"apl": {
+			"does": "বুড়ো আঙুলকে তালু থেকে দূরে, পাশের দিকে সরায়।"
+		},
+		"epb": {
+			"does": "বুড়ো আঙুলকে তার গোড়ায় সোজা করে।"
+		},
+		"epl": {
+			"does": "বুড়ো আঙুলের ডগা সোজা করে, যেমন থাম্বস-আপ দেখানোর সময়।"
+		},
+		"extensor_indicis": {
+			"does": "তর্জনী সোজা করে, কিছু নির্দেশ করে দেখানোর জন্য।"
+		},
+		"apb": {
+			"does": "বুড়ো আঙুলকে তালু থেকে দূরে সরায়।"
+		},
+		"fpb": {
+			"does": "বুড়ো আঙুলকে তার গোড়ায় ভাঁজ করে।"
+		},
+		"opponens_pollicis": {
+			"does": "বুড়ো আঙুলকে তালুর ওপর দিয়ে এনে অন্য আঙুলের ডগার সঙ্গে মেলায়।"
+		},
+		"adductor_pollicis": {
+			"does": "বুড়ো আঙুলকে তালুর সঙ্গে টেনে চেপে ধরে, যেমন চিমটি দিয়ে ধরার সময়।"
+		},
+		"adm_hand": {
+			"does": "কড়ে আঙুলকে অন্য আঙুলগুলো থেকে দূরে ছড়িয়ে দেয়।"
+		},
+		"fdm_hand": {
+			"does": "কড়ে আঙুলকে তার গোড়ায় ভাঁজ করে।"
+		},
+		"odm_hand": {
+			"does": "কড়ে আঙুলকে বুড়ো আঙুলের দিকে এনে তালুকে বাটির মতো করে।"
+		},
+		"lumbricals_hand": {
+			"does": "আঙুল সোজা রেখে গোড়ার গাঁটগুলো ভাঁজ করে, যেমন ট্রে ধরার সময়।"
+		},
+		"dorsal_interossei_hand": {
+			"does": "আঙুলগুলোকে ছড়িয়ে দেয়।"
+		},
+		"palmar_interossei": {
+			"does": "আঙুলগুলোকে কাছাকাছি আনে। এগুলো তিনটি: তর্জনী, অনামিকা আর কড়ে আঙুলের জন্য; মডেলে শুধু কড়ে আঙুলেরটি আছে, বাকি দুটি সেটি দেখে আঁকা।"
+		},
+		"glute_max": {
+			"does": "নিতম্ব সোজা করে, যেমন উঠে দাঁড়ানো বা ওপরে চড়ার সময়; শরীরের সবচেয়ে বড় পেশি।",
+			"trained": "স্কোয়াট, হিপ থ্রাস্ট, ডেডলিফট।"
+		},
+		"glute_med": {
+			"does": "ঊরুকে পাশে বাইরের দিকে সরায় আর হাঁটার সময় দুই দিকের নিতম্ব সমান উচ্চতায় রাখে।",
+			"trained": "ব্যান্ডেড সাইড ওয়াক, পাশ ফিরে শুয়ে লেগ রেইজ।"
+		},
+		"glute_min": {
+			"does": "ঊরুকে পাশে বাইরের দিকে সরায় আর ভেতরের দিকে ঘোরায়।",
+			"trained": "ব্যান্ডেড সাইড ওয়াক।"
+		},
+		"tfl": {
+			"does": "ঊরুকে সামনে ও বাইরের দিকে তোলে, আর iliotibial band (IT band)-কে টানটান করে।"
+		},
+		"piriformis": {
+			"does": "ঊরুকে বাইরের দিকে ঘোরায়।"
+		},
+		"sup_gemellus": {
+			"does": "ঊরুকে বাইরের দিকে ঘোরাতে সাহায্য করে।"
+		},
+		"obturator_internus": {
+			"does": "ঊরুকে বাইরের দিকে ঘোরায় আর নিতম্বকে স্থির রাখে।"
+		},
+		"inf_gemellus": {
+			"does": "ঊরুকে বাইরের দিকে ঘোরাতে সাহায্য করে।"
+		},
+		"quadratus_femoris": {
+			"does": "ঊরুকে বাইরের দিকে ঘোরায়।"
+		},
+		"obturator_externus": {
+			"does": "ঊরুকে বাইরের দিকে ঘোরায়।"
+		},
+		"iliacus": {
+			"does": "ঊরুকে বুকের দিকে তোলে।",
+			"trained": "হ্যাংগিং নি রেইজ।"
+		},
+		"psoas_major": {
+			"does": "ঊরুকে বুকের দিকে তোলে আর ধড়কে সামনে ঝোঁকাতে সাহায্য করে।",
+			"trained": "হ্যাংগিং লেগ রেইজ।"
+		},
+		"rectus_femoris": {
+			"does": "হাঁটু সোজা করে আর ঊরু তোলে; quads-এর মধ্যে একমাত্র এটিই নিতম্ব পেরিয়ে যায়।",
+			"trained": "স্কোয়াট, লেগ এক্সটেনশন।"
+		},
+		"vastus_lateralis": {
+			"does": "হাঁটু সোজা করে; quads-এর মধ্যে সবচেয়ে বড়।",
+			"trained": "স্কোয়াট, লেগ প্রেস।"
+		},
+		"vastus_medialis": {
+			"does": "হাঁটু সোজা করে; হাঁটুর ভেতরের দিকের ওপরে জলের ফোঁটার মতো আকারের ফোলা অংশ।",
+			"trained": "স্কোয়াট, লাঞ্জ।"
+		},
+		"vastus_intermedius": {
+			"does": "হাঁটু সোজা করে; এটি rectus femoris-এর নিচে থাকে।",
+			"trained": "স্কোয়াট, লেগ প্রেস।"
+		},
+		"sartorius": {
+			"does": "নিতম্ব আর হাঁটু ভাঁজ করে এবং ঊরুকে বাইরের দিকে ঘোরায়, যেমন আসন করে বসার সময়; শরীরের সবচেয়ে লম্বা পেশি।"
+		},
+		"gracilis": {
+			"does": "ঊরুকে ভেতরের দিকে টানে আর হাঁটু ভাঁজ করতে সাহায্য করে।"
+		},
+		"pectineus": {
+			"does": "ঊরুকে ভেতরের দিকে আর সামনে টানে।"
+		},
+		"adductor_longus": {
+			"does": "ঊরুকে ভেতরের দিকে টানে।",
+			"trained": "কোপেনহেগেন প্ল্যাঙ্ক, অ্যাডাক্টর মেশিন।"
+		},
+		"adductor_brevis": {
+			"does": "ঊরুকে ভেতরের দিকে টানে।",
+			"trained": "অ্যাডাক্টর মেশিন।"
+		},
+		"adductor_magnus": {
+			"does": "ঊরুকে ভেতরের দিকে টানে আর নিতম্ব সোজা করতে সাহায্য করে।",
+			"trained": "স্কোয়াট, অ্যাডাক্টর মেশিন।"
+		},
+		"biceps_femoris": {
+			"does": "হাঁটু ভাঁজ করে আর নিতম্ব সোজা করে।",
+			"trained": "রোমানিয়ান ডেডলিফট, লেগ কার্ল।"
+		},
+		"biceps_femoris_long": {
+			"does": "হাঁটু ভাঁজ করে আর নিতম্ব সোজা করে।",
+			"trained": "রোমানিয়ান ডেডলিফট, লেগ কার্ল।"
+		},
+		"biceps_femoris_short": {
+			"does": "হাঁটু ভাঁজ করে; hamstrings-এর একমাত্র অংশ যা নিতম্ব পেরোয় না।",
+			"trained": "লেগ কার্ল।"
+		},
+		"semitendinosus": {
+			"does": "হাঁটু ভাঁজ করে আর নিতম্ব সোজা করে।",
+			"trained": "রোমানিয়ান ডেডলিফট, লেগ কার্ল।"
+		},
+		"semimembranosus": {
+			"does": "হাঁটু ভাঁজ করে আর নিতম্ব সোজা করে।",
+			"trained": "রোমানিয়ান ডেডলিফট, লেগ কার্ল।"
+		},
+		"tibialis_anterior": {
+			"does": "পায়ের পাতাকে নলার দিকে তোলে আর পায়ের তলাকে ভেতরের দিকে হেলায়।",
+			"trained": "টিবিয়ালিস রেইজ।"
+		},
+		"edl": {
+			"does": "পায়ের ছোট চারটি আঙুল আর পায়ের পাতা তোলে।"
+		},
+		"ehl": {
+			"does": "পায়ের বুড়ো আঙুল তোলে।"
+		},
+		"fibularis_tertius": {
+			"does": "পায়ের পাতা তোলে আর পায়ের তলাকে বাইরের দিকে হেলায়।"
+		},
+		"fibularis_longus": {
+			"does": "পায়ের পাতা নিচের দিকে নামায়, পায়ের তলাকে বাইরের দিকে হেলায় আর পায়ের খিলান ধরে রাখে।"
+		},
+		"fibularis_brevis": {
+			"does": "পায়ের পাতা নিচের দিকে নামায় আর পায়ের তলাকে বাইরের দিকে হেলায়।"
+		},
+		"gastrocnemius": {
+			"does": "গোড়ালি তুলে পায়ের পাতা নিচের দিকে নামায় আর হাঁটু ভাঁজ করতে সাহায্য করে।",
+			"trained": "স্ট্যান্ডিং কাফ রেইজ, লাফানো।"
+		},
+		"gastroc_med": {
+			"does": "গোড়ালি তুলে পায়ের পাতা নিচের দিকে নামায় আর হাঁটু ভাঁজ করতে সাহায্য করে।",
+			"trained": "স্ট্যান্ডিং কাফ রেইজ।"
+		},
+		"gastroc_lat": {
+			"does": "গোড়ালি তুলে পায়ের পাতা নিচের দিকে নামায় আর হাঁটু ভাঁজ করতে সাহায্য করে।",
+			"trained": "স্ট্যান্ডিং কাফ রেইজ।"
+		},
+		"soleus": {
+			"does": "পায়ের পাতা নিচের দিকে নামায়, সবচেয়ে বেশি হাঁটু ভাঁজ থাকলে, আর দাঁড়িয়ে থাকার সময় আপনাকে স্থির রাখে।",
+			"trained": "সিটেড কাফ রেইজ।"
+		},
+		"plantaris": {
+			"does": "পায়ের পাতা নিচের দিকে নামাতে পায়ের ডিমের পেশিগুলোকে সাহায্য করে। খুব লম্বা কণ্ডরাওয়ালা একটি ছোট পেশি; কিছু মানুষের এটি থাকে না।"
+		},
+		"popliteus": {
+			"does": "সোজা অবস্থায় আটকে থাকা হাঁটুর তালা খুলে দেয়, যাতে হাঁটু ভাঁজ হতে পারে।"
+		},
+		"tibialis_posterior": {
+			"does": "পায়ের পাতা নিচের দিকে নামায়, পায়ের তলাকে ভেতরের দিকে হেলায় আর পায়ের খিলান ধরে রাখে।"
+		},
+		"fdl": {
+			"does": "পায়ের ছোট চারটি আঙুল নিচের দিকে মুড়ে নেয়।"
+		},
+		"fhl": {
+			"does": "পায়ের বুড়ো আঙুল নিচের দিকে মুড়ে নেয় আর হাঁটার সময় মাটি ঠেলে এগোতে সাহায্য করে।"
+		},
+		"edb": {
+			"does": "পায়ের 2য় থেকে 4র্থ আঙুল তোলে।"
+		},
+		"ehb": {
+			"does": "পায়ের বুড়ো আঙুলকে তার গোড়ায় তোলে।"
+		},
+		"abductor_hallucis": {
+			"does": "পায়ের বুড়ো আঙুলকে অন্য আঙুলগুলো থেকে দূরে সরায় আর পায়ের খিলান ধরে রাখে।"
+		},
+		"fdb": {
+			"does": "পায়ের ছোট চারটি আঙুলকে মাঝের গাঁটে ভাঁজ করে।"
+		},
+		"adm_foot": {
+			"does": "পায়ের কড়ে আঙুলকে অন্য আঙুলগুলো থেকে দূরে সরায়।"
+		},
+		"quadratus_plantae": {
+			"does": "পায়ের ছোট চারটি আঙুল মুড়ে নিতে flexor digitorum longus-কে সাহায্য করে।"
+		},
+		"lumbricals_foot": {
+			"does": "ডগা সোজা রেখে পায়ের আঙুলগুলোকে তাদের গোড়ায় ভাঁজ করে। এগুলো চারটি, দ্বিতীয় থেকে পঞ্চম আঙুলের জন্য; মডেলে শুধু প্রথমটি আছে, বাকি তিনটি সেটি দেখে আঁকা।"
+		},
+		"fhb": {
+			"does": "পায়ের বুড়ো আঙুলকে তার গোড়ায় ভাঁজ করে।"
+		},
+		"adductor_hallucis": {
+			"does": "পায়ের বুড়ো আঙুলকে অন্য আঙুলগুলোর দিকে টানে।"
+		},
+		"fdm_foot": {
+			"does": "পায়ের কড়ে আঙুলকে তার গোড়ায় ভাঁজ করে।"
+		},
+		"odm_foot": {
+			"does": "পঞ্চম metatarsal-কে নিচে আর ভেতরের দিকে টানে। কিছু মানুষের এটি থাকে না।"
+		},
+		"dorsal_interossei_foot": {
+			"does": "পায়ের আঙুলগুলোকে ছড়িয়ে দেয়।"
+		},
+		"plantar_interossei": {
+			"does": "পায়ের আঙুলগুলোকে কাছাকাছি আনে।"
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "এটি Achilles (calcaneal) tendon। এটি পায়ের ডিমের পেশিগুলোকে গোড়ালির হাড়ের সঙ্গে জোড়ে। এটি পেশি নয়।",
+		"it_band": "এটি iliotibial band (IT band), ঊরুর বাইরের দিক বরাবর নেমে যাওয়া fascia-র একটি পুরু ফিতে। এটি পেশি নয়।",
+		"epicranial_aponeurosis": "এটি epicranial aponeurosis, করোটির ওপরে কণ্ডরার একটি পাত, যা frontalis আর occipitalis-কে জোড়ে। এটি পেশি নয়।",
+		"linea_alba": "এটি linea alba, পেটের মাঝখান বরাবর নেমে যাওয়া কণ্ডরার একটি ফিতে। এটি পেশি নয়।",
+		"inguinal_ligament": "এটি inguinal ligament, যা নিতম্বের হাড়ের সামনের উঁচু বিন্দু থেকে pubic হাড় পর্যন্ত যায়। এটি পেশি নয়।"
+	}
+}

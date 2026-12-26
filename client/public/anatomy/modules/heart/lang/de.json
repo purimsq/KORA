@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "Herz und Blutgefäße in 3D. Ziehen zum Drehen, scrollen oder zusammenziehen zum Zoomen, auf ein Gefäß klicken, um es auszuwählen.",
+		"loading_name": "Herz & Gefäße",
+		"sub": "Lerne das Herz und seine Gefäße",
+		"review_hint": "Klicke auf ein Gefäß, um seinen Namen zu sehen.",
+		"voice_title": "Sprachbefehle (V), nur auf Englisch. Sag einen Bereich, z. B. „heart“, „left arm“, „head“ oder „whole body“.",
+		"layer_2": "Arterien",
+		"layer_3": "Klappen",
+		"layer_1_title": "Arterien, Venen und das Herz",
+		"layer_2_title": "Venen ausblenden: die Arterien und die Herzwand",
+		"layer_3_title": "Gefäße und Herzwand ausblenden: die Klappen und Papillarmuskeln im Inneren",
+		"xray_title": "Durch alles hindurchsehen und auf das Gefäß darunter klicken (X)",
+		"peel_title": "Klicke auf ein Gefäß, um es auszublenden und zu sehen, was darunter verläuft. Umschalt+Klick geht auch.",
+		"bones_title": "Skelett und Gehirn, durch die die Gefäße ziehen, ein- oder ausblenden (B)",
+		"view_hint_narrow": "Zoomen bewegt nur die Kamera; das Quiz läuft weiter. Röntgen lässt dich ein Gefäß durch alles davor antippen. Ausblenden versteckt das angetippte Gefäß.",
+		"bones": "Gefäße",
+		"set_names": "Wichtigste 81",
+		"set_all": "Alle 250",
+		"set_hint_names": "Die 81 Teile, die Anatomiekurse beim Namen lehren: die Herzhöhlen und Klappen, die großen Gefäße und die wichtigsten Arterien und Venen von Kopf, Rumpf und Gliedmaßen. Jeder Ast eines Gefäßes zählt für das Gefäß.",
+		"set_hint_all": "Jedes Gefäß, jeder Ast und jedes Klappensegel im Modell, 250 insgesamt, einzeln abgefragt.",
+		"find_bone": "Finde ein Gefäß",
+		"search_ph": "z. B. Aorta, jugularis, femoralis",
+		"what_all": "Der Wechsel zu allen 250",
+		"what_names": "Der Wechsel zu den wichtigsten 81",
+		"ctx_cns": "Das ist: {name}. Der Brain Atlas hat seine Teile.",
+		"ctx_organ": "Das ist: {name}. Es gehört nicht zu den Gefäßen.",
+		"ctx_other": "Das gehört nicht zu den Gefäßen.",
+		"thats_the_reveal": "Angeklickt: {name}. Klicke auf das leuchtende Teil.",
+		"zoom_heart": "Herz",
+		"zoom_brain": "Gehirn",
+		"zoom_thigh": "Oberschenkel",
+		"zoom_face": "Gesicht",
+		"one_hand": [
+			"Linker Unterarm & Hand",
+			"Rechter Unterarm & Hand"
+		],
+		"voice_listening": "Ich höre zu … sag „heart“, „left arm“, „head“, „whole body“",
+		"study_meta": "{i} von {n} · ← → zum Weitergehen, auf ein Gefäß klicken, Esc zum Aufheben",
+		"peek_meta": "Nicht bei den wichtigsten: stell Gefäße auf Alle 250, um danach gefragt zu werden · ← → zurück zur Liste",
+		"no_bones": "Keine Gefäße in dieser Auswahl",
+		"reveal_eyebrow": "Hier ist es. Klicke auf das leuchtende Teil",
+		"hint_study": "Geh mit den Pfeiltasten durch die Gefäße oder klicke auf eines, um seinen Namen, seinen Ursprung und sein Versorgungs- oder Abflussgebiet zu sehen. Esc hebt die Auswahl auf. Ohne Wertung.",
+		"hint_practice": "Finde jedes Gefäß. Fehler kommen ein paar Fragen später wieder, bis du sie richtig hast. Kleine Gefäße sind dünn: ein Klick knapp daneben trifft auch. Die Klappen liegen im Herzen: nutze Röntgen oder die Schicht Klappen.",
+		"hint_test": "Jedes Gefäß einmal, auf Zeit, ohne Hilfe. Deine Bestleistung wird in diesem Browser gespeichert.",
+		"hints_hint_on": "Namen sagen, was das Gefäß tut, z. B. „Arteria radialis (Speichenarterie; der Puls am Handgelenk)“ und „Vena mediana cubiti (die Blutabnahmevene in der Ellenbeuge)“.",
+		"hints_hint_off": "Nur anatomische Namen, z. B. „Arteria radialis“ und „Vena mediana cubiti“.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> Zoom (nochmal für links, dann rechts) · <kbd>Esc</kbd> Auswahl aufheben, dann herauszoomen · <kbd>V</kbd> Sprachbefehle · <kbd>L</kbd> Schichten · <kbd>H</kbd> Hinweise · <kbd>X</kbd> Röntgen · <kbd>B</kbd> Knochen · <kbd>C</kbd> klare Ansicht · <kbd>R</kbd> Ansicht zurücksetzen",
+		"peel_on": "Ausblenden an: Ein Klick auf ein Gefäß blendet es aus.",
+		"layer_toast": [
+			"Alles: Arterien, Venen und das Herz",
+			"Arterien und das Herz: Venen ausgeblendet",
+			"Klappen: nur das Innere des Herzens"
+		],
+		"drains": "Drainiert:",
+		"receives": "Empfängt:",
+		"sends": "Pumpt in:",
+		"between": "Zwischen:"
+	},
+	"units": {
+		"ra": [
+			"Rechter Vorhof (nimmt das blaue Blut aus dem Körper auf)",
+			"Rechter Vorhof"
+		],
+		"rv": [
+			"Rechte Herzkammer (pumpt in die Lunge)",
+			"Rechte Herzkammer"
+		],
+		"la": [
+			"Linker Vorhof (nimmt das rote Blut aus der Lunge auf)",
+			"Linker Vorhof"
+		],
+		"lv": [
+			"Linke Herzkammer (pumpt in den ganzen Körper; die dickste Wand)",
+			"Linke Herzkammer"
+		],
+		"pap_ant_rv": [
+			"Musculus papillaris anterior ventriculi dextri",
+			"Musculus papillaris anterior ventriculi dextri"
+		],
+		"pap_inf_rv": [
+			"Musculus papillaris inferior ventriculi dextri",
+			"Musculus papillaris inferior ventriculi dextri"
+		],
+		"pap_sept_rv": [
+			"Musculus papillaris septalis ventriculi dextri",
+			"Musculus papillaris septalis ventriculi dextri"
+		],
+		"pap_inf_lv": [
+			"Musculus papillaris inferior ventriculi sinistri",
+			"Musculus papillaris inferior ventriculi sinistri"
+		],
+		"leaflet_lc": [
+			"Valvula coronaria sinistra valvae aortae (linke Koronartasche)",
+			"Valvula coronaria sinistra valvae aortae"
+		],
+		"leaflet_rc": [
+			"Valvula coronaria dextra valvae aortae (rechte Koronartasche)",
+			"Valvula coronaria dextra valvae aortae"
+		],
+		"leaflet_nc": [
+			"Valvula non coronaria valvae aortae (akoronare Tasche, die hintere)",
+			"Valvula non coronaria valvae aortae"
+		],
+		"pv_ant": [
+			"Valvula semilunaris anterior valvae trunci pulmonalis",
+			"Valvula semilunaris anterior valvae trunci pulmonalis"
+		],
+		"pv_left": [
+			"Valvula semilunaris sinistra valvae trunci pulmonalis",
+			"Valvula semilunaris sinistra valvae trunci pulmonalis"
+		],
+		"pv_right": [
+			"Valvula semilunaris dextra valvae trunci pulmonalis",
+			"Valvula semilunaris dextra valvae trunci pulmonalis"
+		],
+		"tri_septal": [
+			"Cuspis septalis valvae tricuspidalis",
+			"Cuspis septalis valvae tricuspidalis"
+		],
+		"tri_inf": [
+			"Cuspis inferior valvae tricuspidalis (hinteres Segel)",
+			"Cuspis inferior valvae tricuspidalis"
+		],
+		"mitral_post": [
+			"Cuspis posterior valvae mitralis (hinteres Mitralsegel)",
+			"Cuspis posterior valvae mitralis"
+		],
+		"lca_main": [
+			"Linke Koronararterie (Hauptstamm)",
+			"Linke Koronararterie"
+		],
+		"lad": [
+			"Ramus interventricularis anterior (RIVA, der „Witwenmacher“)",
+			"Ramus interventricularis anterior"
+		],
+		"cx": [
+			"Ramus circumflexus arteriae coronariae sinistrae (RCX; umrundet die linke Herzseite)",
+			"Ramus circumflexus arteriae coronariae sinistrae"
+		],
+		"rca": [
+			"Rechte Koronararterie (rechte Seite und Unterseite; der Schrittmacher des Herzens)",
+			"Rechte Koronararterie"
+		],
+		"coronary_sinus": [
+			"Koronarsinus (sammelt das venöse Blut des Herzens selbst in den rechten Vorhof)",
+			"Koronarsinus"
+		],
+		"great_cardiac_v": [
+			"Vena cardiaca magna (läuft mit dem RIVA, dann nach hinten herum)",
+			"Vena cardiaca magna"
+		],
+		"middle_cardiac_v": [
+			"Vena cardiaca media (die hintere Furche zwischen den Kammern)",
+			"Vena cardiaca media"
+		],
+		"inf_lv_v": [
+			"Vena ventriculi sinistri inferior (hintere Vene)",
+			"Vena ventriculi sinistri inferior"
+		],
+		"asc_aorta": [
+			"Aorta ascendens (erster Abschnitt; gibt die Koronararterien ab)",
+			"Aorta ascendens"
+		],
+		"aortic_arch": [
+			"Aortenbogen (gibt die drei Äste zu Kopf und Armen ab)",
+			"Aortenbogen"
+		],
+		"pulmonary_trunk": [
+			"Truncus pulmonalis (Lungenschlagader; blaues Blut aus der rechten Kammer, teilt sich links und rechts)",
+			"Truncus pulmonalis"
+		],
+		"pulm_artery": [
+			"Lungenarterie (eine zu jedem Lungenflügel)",
+			"Lungenarterie"
+		],
+		"lobar_pa": [
+			"Arteriae lobares pulmonis dextri (obere, mittlere, untere)",
+			"Arteriae lobares pulmonis dextri"
+		],
+		"segmental_pa": [
+			"Arteriae segmentales pulmonis (eine pro Lungensegment)",
+			"Arteriae segmentales pulmonis"
+		],
+		"sup_pv": [
+			"Obere Lungenvene"
+		],
+		"inf_pv": [
+			"Untere Lungenvene"
+		],
+		"segmental_pv": [
+			"Venae segmentales pulmonis (eine pro Lungensegment)",
+			"Venae segmentales pulmonis"
+		],
+		"svc": [
+			"Obere Hohlvene (bringt das Blut aus Kopf und Armen zurück)",
+			"Obere Hohlvene"
+		],
+		"ivc": [
+			"Untere Hohlvene (bringt das Blut von unterhalb des Zwerchfells zurück)",
+			"Untere Hohlvene"
+		],
+		"common_carotid": [
+			"Arteria carotis communis (gemeinsame Halsschlagader; der Puls am Hals)",
+			"Arteria carotis communis"
+		],
+		"ext_carotid": [
+			"Arteria carotis externa (äußere Halsschlagader; Gesicht, Kopfhaut, Kiefer)",
+			"Arteria carotis externa"
+		],
+		"int_carotid": [
+			"Arteria carotis interna (innere Halsschlagader; zu Gehirn und Auge, keine Äste am Hals)",
+			"Arteria carotis interna"
+		],
+		"vertebral_a": [
+			"Arteria vertebralis (Wirbelarterie; durch die Löcher der Halswirbel hinauf zum Gehirn)",
+			"Arteria vertebralis"
+		],
+		"asc_pharyngeal": [
+			"Arteria pharyngea ascendens (Rachen; der dünnste Ast der Karotis)",
+			"Arteria pharyngea ascendens"
+		],
+		"thyrocervical_trunk": [
+			"Truncus thyrocervicalis (kurzer Stamm aus der Schlüsselbeinarterie)",
+			"Truncus thyrocervicalis"
+		],
+		"inferior_thyroid": [
+			"Arteria thyroidea inferior (Schilddrüse und Nebenschilddrüsen)",
+			"Arteria thyroidea inferior"
+		],
+		"transverse_cervical": [
+			"Arteria transversa colli (quer über den Hals zum Trapezius)",
+			"Arteria transversa colli"
+		],
+		"costocervical": [
+			"Truncus costocervicalis (tiefe Nackenmuskeln und die obersten zwei Zwischenrippenräume)",
+			"Truncus costocervicalis"
+		],
+		"int_jugular": [
+			"Vena jugularis interna (innere Drosselvene; der Hauptabfluss des Gehirns, neben der Karotis)",
+			"Vena jugularis interna"
+		],
+		"ext_jugular": [
+			"Vena jugularis externa (äußere Drosselvene; die man seitlich am Hals sieht)",
+			"Vena jugularis externa"
+		],
+		"ant_jugular": [
+			"Vena jugularis anterior (vorn am Hals)",
+			"Vena jugularis anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebralis (mit der Wirbelarterie)",
+			"Vena vertebralis"
+		],
+		"sup_thyroid_v": [
+			"Vena thyroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingualis (Zunge)",
+			"Vena lingualis"
+		],
+		"facial_a_trunk": [
+			"Arteria facialis (Gesichtsarterie; am Unterkiefer vor dem Masseter tastbar)",
+			"Arteria facialis"
+		],
+		"labial_a": [
+			"Arteriae labiales (Lippen)",
+			"Arteriae labiales"
+		],
+		"angular_a": [
+			"Arteria angularis (Ende der Gesichtsarterie, an Nase und Auge)",
+			"Arteria angularis"
+		],
+		"submental_a": [
+			"Arteria submentalis (unter dem Kinn)",
+			"Arteria submentalis"
+		],
+		"stemporal_trunk": [
+			"Arteria temporalis superficialis (Schläfenarterie; über der Schläfe, vor dem Ohr tastbar)",
+			"Arteria temporalis superficialis"
+		],
+		"frontal_branch": [
+			"Ramus frontalis arteriae temporalis superficialis (Stirn)",
+			"Ramus frontalis arteriae temporalis superficialis"
+		],
+		"transverse_facial": [
+			"Arteria transversa faciei (quer über die Wange, unter dem Jochbein)",
+			"Arteria transversa faciei"
+		],
+		"occipital_a": [
+			"Arteria occipitalis (Hinterhaupt-Kopfhaut)",
+			"Arteria occipitalis"
+		],
+		"maxillary_trunk": [
+			"Arteria maxillaris (hinter dem Kiefergelenk ins tiefe Gesicht)",
+			"Arteria maxillaris"
+		],
+		"inferior_alveolar": [
+			"Arteria alveolaris inferior (durch den Unterkiefer zu den unteren Zähnen und zum Kinn)",
+			"Arteria alveolaris inferior"
+		],
+		"deep_temporal": [
+			"Arteriae temporales profundae (Schläfenmuskel)",
+			"Arteriae temporales profundae"
+		],
+		"buccal_a": [
+			"Arteria buccalis (Wange)",
+			"Arteria buccalis"
+		],
+		"post_sup_alveolar": [
+			"Arteria alveolaris superior posterior (obere Backenzähne)",
+			"Arteria alveolaris superior posterior"
+		],
+		"infraorbital": [
+			"Arteria infraorbitalis (Wange und obere Frontzähne)",
+			"Arteria infraorbitalis"
+		],
+		"palatine_a": [
+			"Arteriae palatinae (Gaumen)",
+			"Arteriae palatinae"
+		],
+		"sphenopalatine": [
+			"Arteria sphenopalatina (Nase; die Nasenbluten-Arterie)",
+			"Arteria sphenopalatina"
+		],
+		"pterygoid_canal_a": [
+			"Arteria canalis pterygoidei",
+			"Arteria canalis pterygoidei"
+		],
+		"middle_meningeal": [
+			"Arteria meningea media (harte Hirnhaut; reißt bei Schädelbrüchen an der Schläfe)",
+			"Arteria meningea media"
+		],
+		"ophthalmic_trunk": [
+			"Arteria ophthalmica (erster Ast der inneren Halsschlagader, in die Augenhöhle)",
+			"Arteria ophthalmica"
+		],
+		"central_retinal": [
+			"Arteria centralis retinae (die einzige Versorgung der Netzhaut)",
+			"Arteria centralis retinae"
+		],
+		"ciliary_a": [
+			"Arteriae ciliares (Wand des Augapfels)",
+			"Arteriae ciliares"
+		],
+		"lacrimal_a": [
+			"Arteria lacrimalis (Tränendrüse)",
+			"Arteria lacrimalis"
+		],
+		"ethmoidal_a": [
+			"Arteriae ethmoidales (Nasendach)",
+			"Arteriae ethmoidales"
+		],
+		"supraorbital_a": [
+			"Arteria supraorbitalis (Stirn, über der Augenhöhle)",
+			"Arteria supraorbitalis"
+		],
+		"supratrochlear_a": [
+			"Arteria supratrochlearis (Stirn, nahe der Mittellinie)",
+			"Arteria supratrochlearis"
+		],
+		"facial_v_trunk": [
+			"Vena facialis (Gesichtsvene; folgt der Gesichtsarterie, ohne Klappen)",
+			"Vena facialis"
+		],
+		"angular_v": [
+			"Vena angularis (innerer Augenwinkel; verbunden mit dem Sinus cavernosus)",
+			"Vena angularis"
+		],
+		"labial_v": [
+			"Venae labiales (Lippen)",
+			"Venae labiales"
+		],
+		"submental_v": [
+			"Vena submentalis (unter dem Kinn)",
+			"Vena submentalis"
+		],
+		"retromandibular_v": [
+			"Vena retromandibularis (hinter dem Unterkiefer, in der Ohrspeicheldrüse)",
+			"Vena retromandibularis"
+		],
+		"stemporal_v": [
+			"Venae temporales superficiales (Schläfe)",
+			"Venae temporales superficiales"
+		],
+		"maxillary_v": [
+			"Venae maxillares (tiefes Gesicht)",
+			"Venae maxillares"
+		],
+		"occipital_v": [
+			"Vena occipitalis (Hinterhaupt-Kopfhaut)",
+			"Vena occipitalis"
+		],
+		"post_auricular_v": [
+			"Vena auricularis posterior (hinter dem Ohr)",
+			"Vena auricularis posterior"
+		],
+		"ophthalmic_v": [
+			"Venae ophthalmicae (von der Augenhöhle zum Sinus cavernosus)",
+			"Venae ophthalmicae"
+		],
+		"basilar": [
+			"Arteria basilaris (die beiden Wirbelarterien vereint, unter der Brücke)",
+			"Arteria basilaris"
+		],
+		"pontine_branches": [
+			"Arteriae pontis (winzige Zweige in die Brücke)",
+			"Arteriae pontis"
+		],
+		"aca_trunk": [
+			"Arteria cerebri anterior (nach vorn und oben zwischen den Hemisphären)",
+			"Arteria cerebri anterior"
+		],
+		"pericallosal": [
+			"Arteria pericallosa (entlang der Oberseite des Balkens)",
+			"Arteria pericallosa"
+		],
+		"callosomarginal": [
+			"Arteria callosomarginalis (Innenfläche des Stirnlappens)",
+			"Arteria callosomarginalis"
+		],
+		"orbitofrontal_a": [
+			"Rami orbitofrontales arteriae cerebri anterioris (Unterseite des Stirnlappens)",
+			"Rami orbitofrontales arteriae cerebri anterioris"
+		],
+		"acom": [
+			"Arteria communicans anterior (kurze Verbindung der beiden vorderen Hirnarterien; häufigster Ort für Aneurysmen)",
+			"Arteria communicans anterior"
+		],
+		"mca_m1": [
+			"Pars sphenoidalis arteriae cerebri mediae (M1, der Stamm, bis zur Sylvischen Furche)",
+			"Pars sphenoidalis arteriae cerebri mediae (M1)"
+		],
+		"mca_m2": [
+			"Pars insularis arteriae cerebri mediae (M2, Inselsegment, tief in der Sylvischen Furche)",
+			"Pars insularis arteriae cerebri mediae (M2)"
+		],
+		"mca_m3": [
+			"Pars terminalis arteriae cerebri mediae (M3, aus der Furche hinaus an die Oberfläche)",
+			"Pars terminalis arteriae cerebri mediae (M3)"
+		],
+		"mca_cortical": [
+			"Rami corticales arteriae cerebri mediae (frontal, parietal und temporal)",
+			"Rami corticales arteriae cerebri mediae"
+		],
+		"striate": [
+			"Arteriae centrales anterolaterales (Lentikulostriatarterien; winzige tiefe Äste, die bei Bluthochdruck bluten)",
+			"Arteriae centrales anterolaterales"
+		],
+		"pca_trunk": [
+			"Arteria cerebri posterior (um das Mittelhirn herum zum Hinterhaupt)",
+			"Arteria cerebri posterior"
+		],
+		"pca_branches": [
+			"Rami occipitales arteriae cerebri posterioris (Sehrinde)",
+			"Rami occipitales arteriae cerebri posterioris"
+		],
+		"pcom": [
+			"Arteria communicans posterior (verbindet Karotis- und Basilarissystem)",
+			"Arteria communicans posterior"
+		],
+		"sca": [
+			"Arteria superior cerebelli (Oberseite des Kleinhirns)",
+			"Arteria superior cerebelli"
+		],
+		"aica": [
+			"Arteria inferior anterior cerebelli (AICA; vordere Unterseite des Kleinhirns, Innenohr)",
+			"Arteria inferior anterior cerebelli"
+		],
+		"pica": [
+			"Arteria inferior posterior cerebelli (PICA; Rückseite des Kleinhirns und Seite der Medulla)",
+			"Arteria inferior posterior cerebelli"
+		],
+		"ant_spinal": [
+			"Arteria spinalis anterior (vorn am Rückenmark entlang)",
+			"Arteria spinalis anterior"
+		],
+		"sss": [
+			"Sinus sagittalis superior (entlang des Schädeldachs, von vorn nach hinten)",
+			"Sinus sagittalis superior"
+		],
+		"iss": [
+			"Sinus sagittalis inferior (Unterrand der Hirnsichel)",
+			"Sinus sagittalis inferior"
+		],
+		"straight_sinus": [
+			"Sinus rectus (verbindet den unteren Sagittalsinus mit dem Hinterhaupt)",
+			"Sinus rectus"
+		],
+		"transverse_sinus": [
+			"Sinus transversus (quer am Hinterhaupt entlang)",
+			"Sinus transversus"
+		],
+		"sigmoid_sinus": [
+			"Sinus sigmoideus (S-Kurve hinab zur inneren Drosselvene)",
+			"Sinus sigmoideus"
+		],
+		"cavernous_sinus": [
+			"Sinus cavernosus (neben der Hypophyse; Karotis und Augennerven ziehen hindurch)",
+			"Sinus cavernosus"
+		],
+		"intercavernous": [
+			"Sinus intercavernosi (verbinden die beiden Sinus cavernosi um die Hypophyse)",
+			"Sinus intercavernosi"
+		],
+		"petrosal_sinuses": [
+			"Sinus petrosi (entlang der Felsenbeinpyramide)",
+			"Sinus petrosi"
+		],
+		"occipital_sinus": [
+			"Sinus occipitalis (klein, hinten am Schädelboden)",
+			"Sinus occipitalis"
+		],
+		"basilar_plexus": [
+			"Plexus basilaris (Netz auf dem Clivus)",
+			"Plexus basilaris"
+		],
+		"brachiocephalic_trunk": [
+			"Truncus brachiocephalicus (erster Ast des Bogens; zum rechten Arm und zur rechten Kopfseite)",
+			"Truncus brachiocephalicus"
+		],
+		"subclavian_a": [
+			"Arteria subclavia (Schlüsselbeinarterie; unter dem Schlüsselbein auf dem Weg zum Arm)",
+			"Arteria subclavia"
+		],
+		"thoracic_aorta": [
+			"Aorta thoracica (absteigende Aorta im Brustkorb, links der Wirbelsäule)",
+			"Aorta thoracica"
+		],
+		"post_intercostal_a": [
+			"Arteriae intercostales posteriores (aus der Aorta, eine unter jeder Rippe)",
+			"Arteriae intercostales posteriores"
+		],
+		"sup_phrenic_a": [
+			"Arteriae phrenicae superiores (Oberseite des Zwerchfells)",
+			"Arteriae phrenicae superiores"
+		],
+		"int_thoracic_trunk": [
+			"Arteria thoracica interna (innen an der Brustwand neben dem Brustbein hinab)",
+			"Arteria thoracica interna"
+		],
+		"sup_epigastric_a": [
+			"Arteria epigastrica superior (in die Rektusscheide)",
+			"Arteria epigastrica superior"
+		],
+		"musculophrenic_a": [
+			"Arteria musculophrenica (entlang des Rippenbogens zum Zwerchfell)",
+			"Arteria musculophrenica"
+		],
+		"brachiocephalic_v": [
+			"Vena brachiocephalica (Drosselvene plus Schlüsselbeinvene; beide bilden die obere Hohlvene)",
+			"Vena brachiocephalica"
+		],
+		"subclavian_v": [
+			"Vena subclavia (Schlüsselbeinvene; das Blut des Arms, unter dem Schlüsselbein)",
+			"Vena subclavia"
+		],
+		"azygos_v": [
+			"Vena azygos (rechts der Wirbelsäule hinauf in die obere Hohlvene)",
+			"Vena azygos"
+		],
+		"hemiazygos_v": [
+			"Vena hemiazygos (links, unterer Brustkorb)",
+			"Vena hemiazygos"
+		],
+		"acc_hemiazygos_v": [
+			"Vena hemiazygos accessoria (links, oberer Brustkorb)",
+			"Vena hemiazygos accessoria"
+		],
+		"sup_intercostal_v": [
+			"Vena intercostalis superior (die obersten Zwischenrippenräume)",
+			"Vena intercostalis superior"
+		],
+		"subcostal_v": [
+			"Vena subcostalis (unter der letzten Rippe)",
+			"Vena subcostalis"
+		],
+		"asc_lumbar_v": [
+			"Vena lumbalis ascendens (verbindet die Lumbalvenen mit dem Azygossystem)",
+			"Vena lumbalis ascendens"
+		],
+		"int_thoracic_v": [
+			"Venae thoracicae internae (mit der Arterie, in die Vena brachiocephalica)",
+			"Venae thoracicae internae"
+		],
+		"sup_phrenic_v": [
+			"Vena phrenica superior dextra"
+		],
+		"abdominal_aorta": [
+			"Aorta abdominalis (vom Zwerchfell bis zur Gabelung bei L4)",
+			"Aorta abdominalis"
+		],
+		"celiac_trunk": [
+			"Truncus coeliacus (kurz und weit; erster unpaarer Ast, bei Th12)",
+			"Truncus coeliacus"
+		],
+		"left_gastric": [
+			"Arteria gastrica sinistra (kleine Magenkurvatur)",
+			"Arteria gastrica sinistra"
+		],
+		"splenic_a": [
+			"Arteria splenica (schlängelt sich am Pankreas entlang zur Milz)",
+			"Arteria splenica"
+		],
+		"hepatic_a": [
+			"Arteriae hepaticae (A. hepatica communis und propria; die Leber)",
+			"Arteriae hepaticae"
+		],
+		"gastroduodenal": [
+			"Arteria gastroduodenalis (hinter dem Zwölffingerdarm; wird von Geschwüren angefressen)",
+			"Arteria gastroduodenalis"
+		],
+		"sma_trunk": [
+			"Arteria mesenterica superior (bei L1, fächert sich ins Gekröse)",
+			"Arteria mesenterica superior"
+		],
+		"ileocolic": [
+			"Arteria ileocolica (Blinddarm, Wurmfortsatz, Ende des Ileums)",
+			"Arteria ileocolica"
+		],
+		"right_colic": [
+			"Arteria colica dextra (aufsteigendes Kolon)",
+			"Arteria colica dextra"
+		],
+		"middle_colic": [
+			"Arteria colica media (Querkolon)",
+			"Arteria colica media"
+		],
+		"inf_pancreaticoduodenal": [
+			"Arteriae pancreaticoduodenales inferiores (Pankreaskopf und Zwölffingerdarm)",
+			"Arteriae pancreaticoduodenales inferiores"
+		],
+		"ima_trunk": [
+			"Arteria mesenterica inferior (bei L3, zum linken Kolon)",
+			"Arteria mesenterica inferior"
+		],
+		"left_colic": [
+			"Arteria colica sinistra (absteigendes Kolon)",
+			"Arteria colica sinistra"
+		],
+		"sigmoid_a": [
+			"Arteriae sigmoideae (Sigma)",
+			"Arteriae sigmoideae"
+		],
+		"sup_rectal": [
+			"Arteria rectalis superior (Ende der A. mesenterica inferior; der Mastdarm)",
+			"Arteria rectalis superior"
+		],
+		"marginal_a": [
+			"Arteria marginalis coli (Drummond-Arkade; verbindet alle Kolonarterien entlang des Kolons)",
+			"Arteria marginalis coli"
+		],
+		"renal_a_trunk": [
+			"Arteria renalis (Nierenarterie; die rechte zieht hinter der unteren Hohlvene vorbei)",
+			"Arteria renalis"
+		],
+		"renal_divisions": [
+			"Rami anterior et posterior arteriae renalis (vorderer und hinterer Ast der Nierenarterie)",
+			"Rami arteriae renalis"
+		],
+		"intrarenal_a": [
+			"Arteriae intrarenales (Segment- und Interlobärarterien, in der Niere)",
+			"Arteriae intrarenales"
+		],
+		"gonadal_a": [
+			"Arteria testicularis (Keimdrüsenarterie; lang, direkt aus der Aorta)",
+			"Arteria testicularis"
+		],
+		"inf_suprarenal": [
+			"Arteria suprarenalis inferior (Nebenniere, aus der Nierenarterie)",
+			"Arteria suprarenalis inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteria phrenica inferior (Unterseite des Zwerchfells)",
+			"Arteria phrenica inferior"
+		],
+		"lumbar_a": [
+			"Arteriae lumbales (vier Paare von der Rückseite der Aorta)",
+			"Arteriae lumbales"
+		],
+		"renal_v": [
+			"Vena renalis (Nierenvene; die linke ist lang und kreuzt unter der A. mesenterica superior)",
+			"Vena renalis"
+		],
+		"intrarenal_v": [
+			"Venae intrarenales (in der Niere)",
+			"Venae intrarenales"
+		],
+		"hepatic_v": [
+			"Venae hepaticae (Lebervenen; die Leber in die untere Hohlvene, direkt unter dem Zwerchfell)",
+			"Venae hepaticae"
+		],
+		"gonadal_v": [
+			"Vena testicularis (Keimdrüsenvene; die linke mündet in die Nierenvene)",
+			"Vena testicularis"
+		],
+		"lumbar_v": [
+			"Venae lumbales (in die untere Hohlvene)",
+			"Venae lumbales"
+		],
+		"portal_v": [
+			"Vena portae hepatis (Pfortader; das ganze Darmblut in die Leber)",
+			"Vena portae hepatis"
+		],
+		"smv": [
+			"Vena mesenterica superior (Dünndarm und rechtes Kolon)",
+			"Vena mesenterica superior"
+		],
+		"splenic_v": [
+			"Vena splenica (hinter dem Pankreas, bildet mit der V. mesenterica superior die Pfortader)",
+			"Vena splenica"
+		],
+		"imv": [
+			"Vena mesenterica inferior (linkes Kolon, in die Milzvene)",
+			"Vena mesenterica inferior"
+		],
+		"portal_tribs": [
+			"Radices venae portae hepatis (Kolon-, Sigma- und gastroomentale Venen)",
+			"Radices venae portae hepatis"
+		],
+		"common_iliac_a": [
+			"Arteria iliaca communis (die beiden Endäste der Aorta)",
+			"Arteria iliaca communis"
+		],
+		"external_iliac_a": [
+			"Arteria iliaca externa (entlang des Beckenrings; wird zur Oberschenkelarterie)",
+			"Arteria iliaca externa"
+		],
+		"int_iliac_trunk": [
+			"Arteria iliaca interna (ins Becken; vorderer und hinterer Stamm)",
+			"Arteria iliaca interna"
+		],
+		"sup_gluteal_a": [
+			"Arteria glutea superior (durch die Incisura ischiadica major zum Gesäß)",
+			"Arteria glutea superior"
+		],
+		"inf_gluteal_a": [
+			"Arteria glutea inferior (unteres Gesäß)",
+			"Arteria glutea inferior"
+		],
+		"obturator_a": [
+			"Arteria obturatoria (durch den Canalis obturatorius zur Oberschenkelinnenseite)",
+			"Arteria obturatoria"
+		],
+		"int_pudendal_a": [
+			"Arteria pudenda interna (Damm und Genitalien)",
+			"Arteria pudenda interna"
+		],
+		"iliolumbar_a": [
+			"Arteria iliolumbalis (zurück hinauf zur Darmbeingrube und zum unteren Rücken)",
+			"Arteria iliolumbalis"
+		],
+		"penile_a": [
+			"Arteriae penis (dorsal und tief)",
+			"Arteriae penis"
+		],
+		"inf_epigastric_a": [
+			"Arteria epigastrica inferior (hinter dem geraden Bauchmuskel hinauf; die Hernien-Landmarke)",
+			"Arteria epigastrica inferior"
+		],
+		"median_sacral": [
+			"Arteria sacralis mediana (der Schwanz der Aorta, am Kreuzbein hinab)",
+			"Arteria sacralis mediana"
+		],
+		"common_iliac_v": [
+			"Vena iliaca communis (die beiden vereinigen sich bei L5 zur unteren Hohlvene)",
+			"Vena iliaca communis"
+		],
+		"external_iliac_v": [
+			"Vena iliaca externa (die Oberschenkelvene, ins Becken fortgesetzt)",
+			"Vena iliaca externa"
+		],
+		"int_iliac_v_trunk": [
+			"Vena iliaca interna (leitet das Becken ab)",
+			"Vena iliaca interna"
+		],
+		"gluteal_v": [
+			"Venae gluteae (Gesäß)",
+			"Venae gluteae"
+		],
+		"int_pudendal_v": [
+			"Vena pudenda interna (Damm)",
+			"Vena pudenda interna"
+		],
+		"lateral_sacral_v": [
+			"Venae sacrales laterales (Vorderseite des Kreuzbeins)",
+			"Venae sacrales laterales"
+		],
+		"iliolumbar_v": [
+			"Vena iliolumbalis"
+		],
+		"penile_v": [
+			"Venae dorsales penis (tiefe und oberflächliche)",
+			"Venae dorsales penis"
+		],
+		"inf_epigastric_v": [
+			"Vena epigastrica inferior"
+		],
+		"axillary_trunk": [
+			"Arteria axillaris (Achselarterie; die Schlüsselbeinarterie ab der ersten Rippe, durch die Achsel)",
+			"Arteria axillaris"
+		],
+		"thoracoacromial": [
+			"Arteria thoracoacromialis (kurzer Stamm zu Brust- und Schultermuskeln)",
+			"Arteria thoracoacromialis"
+		],
+		"lateral_thoracic_a": [
+			"Arteria thoracica lateralis (seitlich am Brustkorb hinab; die Brust)",
+			"Arteria thoracica lateralis"
+		],
+		"subscapular_a": [
+			"Arteria subscapularis (mit ihren Ästen A. circumflexa scapulae und thoracodorsalis)",
+			"Arteria subscapularis"
+		],
+		"circumflex_humeral": [
+			"Arteriae circumflexae humeri (um den Oberarmhals)",
+			"Arteriae circumflexae humeri"
+		],
+		"suprascapular_a": [
+			"Arteria suprascapularis (über die Incisura scapulae zu den Schulterblattmuskeln)",
+			"Arteria suprascapularis"
+		],
+		"brachial_trunk": [
+			"Arteria brachialis (Oberarmarterie; Innenseite des Oberarms, in der Ellenbeuge tastbar)",
+			"Arteria brachialis"
+		],
+		"deep_brachial": [
+			"Arteria profunda brachii (tiefe Oberarmarterie; spiralt mit dem N. radialis um die Rückseite)",
+			"Arteria profunda brachii"
+		],
+		"collateral_a": [
+			"Arteriae collaterales brachii (das Netz um das Gelenk)",
+			"Arteriae collaterales brachii"
+		],
+		"cephalic_v": [
+			"Vena cephalica (Außenseite des Arms, durch die Rinne zur Schulter)",
+			"Vena cephalica"
+		],
+		"basilic_v": [
+			"Vena basilica (Innenseite des Arms; wird zur Achselvene)",
+			"Vena basilica"
+		],
+		"median_cubital": [
+			"Vena mediana cubiti (die Blutabnahmevene in der Ellenbeuge)",
+			"Vena mediana cubiti"
+		],
+		"axillary_v": [
+			"Vena axillaris (Achselvene; wird zur Schlüsselbeinvene)",
+			"Vena axillaris"
+		],
+		"brachial_v": [
+			"Venae brachiales (paarig, beiderseits der Arterie)",
+			"Venae brachiales"
+		],
+		"circumflex_humeral_v": [
+			"Venae circumflexae humeri"
+		],
+		"subscapular_v": [
+			"Vena subscapularis (mit der Vena circumflexa scapulae und thoracodorsalis)",
+			"Vena subscapularis"
+		],
+		"lateral_thoracic_v": [
+			"Vena thoracica lateralis"
+		],
+		"suprascapular_v": [
+			"Vena suprascapularis (über das Schulterblatt)",
+			"Vena suprascapularis"
+		],
+		"radial_trunk": [
+			"Arteria radialis (Speichenarterie; Daumenseite des Unterarms, am Handgelenk tastbar)",
+			"Arteria radialis"
+		],
+		"palmar_carpal_r": [
+			"Ramus carpalis palmaris arteriae radialis",
+			"Ramus carpalis palmaris arteriae radialis"
+		],
+		"dorsal_carpal_arch": [
+			"Rete carpale dorsale (Netz auf dem Handgelenkrücken)",
+			"Rete carpale dorsale"
+		],
+		"deep_palmar_arch": [
+			"Arcus palmaris profundus (vor allem aus der Speichenarterie, unter den Sehnen)",
+			"Arcus palmaris profundus"
+		],
+		"ulnar_trunk": [
+			"Arteria ulnaris (Ellenarterie; Kleinfingerseite des Unterarms)",
+			"Arteria ulnaris"
+		],
+		"ulnar_recurrent": [
+			"Arteria recurrens ulnaris (zurück hinauf zum Ellenbogen)",
+			"Arteria recurrens ulnaris"
+		],
+		"common_interosseous": [
+			"Arteria interossea communis (kurz, aus der Ellenarterie)",
+			"Arteria interossea communis"
+		],
+		"post_interosseous": [
+			"Arteria interossea posterior (Unterarmrückseite)",
+			"Arteria interossea posterior"
+		],
+		"dorsal_carpal_u": [
+			"Ramus carpalis dorsalis arteriae ulnaris",
+			"Ramus carpalis dorsalis arteriae ulnaris"
+		],
+		"superficial_palmar_arch": [
+			"Arcus palmaris superficialis (vor allem aus der Ellenarterie, direkt unter der Handfläche)",
+			"Arcus palmaris superficialis"
+		],
+		"digital_a_hand": [
+			"Arteriae digitales manus (an beiden Seiten jedes Fingers)",
+			"Arteriae digitales manus"
+		],
+		"forearm_deep_v": [
+			"Venae radiales et ulnares (tief, paarig, mit den Arterien)",
+			"Venae radiales et ulnares"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana antebrachii (Mitte der Unterarmvorderseite)",
+			"Vena mediana antebrachii"
+		],
+		"dorsal_venous_network": [
+			"Rete venosum dorsale manus (wo die Venae cephalica und basilica beginnen)",
+			"Rete venosum dorsale manus"
+		],
+		"palmar_venous": [
+			"Arcus venosi palmares (mit den Arterienbögen)",
+			"Arcus venosi palmares"
+		],
+		"femoral_trunk": [
+			"Arteria femoralis (Oberschenkelarterie; die A. iliaca externa ab dem Leistenband)",
+			"Arteria femoralis"
+		],
+		"deep_femoral": [
+			"Arteria profunda femoris (tiefe Oberschenkelarterie; die meisten Oberschenkelmuskeln)",
+			"Arteria profunda femoris"
+		],
+		"circumflex_femoral": [
+			"Arteriae circumflexae femoris (um den Schenkelhals; die mediale versorgt den Hüftkopf)",
+			"Arteriae circumflexae femoris"
+		],
+		"perforating_a": [
+			"Arteriae perforantes (durch den Adductor magnus zu den Beinbeugern)",
+			"Arteriae perforantes"
+		],
+		"superficial_femoral_br": [
+			"Rami superficiales arteriae femoralis (epigastrische und äußere Schamarterien)",
+			"Rami superficiales arteriae femoralis"
+		],
+		"femoral_v": [
+			"Vena femoralis (Oberschenkelvene; innen neben der Arterie in der Leiste)",
+			"Vena femoralis"
+		],
+		"deep_femoral_v": [
+			"Vena profunda femoris (tiefe Oberschenkelvene)",
+			"Vena profunda femoris"
+		],
+		"great_saphenous": [
+			"Vena saphena magna (große Rosenvene; Beininnenseite vom Knöchel zur Leiste, die längste Vene, für Bypässe genutzt)",
+			"Vena saphena magna"
+		],
+		"circumflex_femoral_v": [
+			"Venae circumflexae femoris"
+		],
+		"external_pudendal_v": [
+			"Venae pudendae externae (in die große Rosenvene)",
+			"Venae pudendae externae"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigastrica superficialis (Haut des Unterbauchs, in die große Rosenvene)",
+			"Vena epigastrica superficialis"
+		],
+		"perforating_v": [
+			"Venae perforantes (verbinden die oberflächlichen mit den tiefen Venen)",
+			"Venae perforantes"
+		],
+		"popliteal_a": [
+			"Arteria poplitea (Kniekehlenarterie; das Tiefste in der Kniekehle)",
+			"Arteria poplitea"
+		],
+		"genicular_a": [
+			"Arteriae geniculares (das Netz um das Knie)",
+			"Arteriae geniculares"
+		],
+		"anterior_tibial": [
+			"Arteria tibialis anterior (durch die Membrana interossea, vorn am Schienbein hinab)",
+			"Arteria tibialis anterior"
+		],
+		"post_tibial_trunk": [
+			"Arteria tibialis posterior (an der Wadenrückseite hinab, hinter dem Innenknöchel)",
+			"Arteria tibialis posterior"
+		],
+		"calcaneal_pt": [
+			"Rami calcanei arteriae tibialis posterioris (Ferse)",
+			"Rami calcanei arteriae tibialis posterioris"
+		],
+		"fibular_a": [
+			"Arteria fibularis (Peronealarterie; außen an der Wade neben dem Wadenbein hinab)",
+			"Arteria fibularis"
+		],
+		"dp_trunk": [
+			"Arteria dorsalis pedis (Fußrückenarterie; die A. tibialis anterior über den Fußrücken fortgesetzt)",
+			"Arteria dorsalis pedis"
+		],
+		"lateral_tarsal": [
+			"Arteria tarsalis lateralis (quer über den Fußrücken)",
+			"Arteria tarsalis lateralis"
+		],
+		"arcuate_a": [
+			"Arteria arcuata et arteriae metatarsales dorsales (vom Fußrücken zu den Zehen)",
+			"Arteria arcuata et arteriae metatarsales dorsales"
+		],
+		"deep_plantar_a": [
+			"Arteria plantaris profunda (taucht zwischen den ersten beiden Mittelfußknochen ab und schließt den Plantarbogen)",
+			"Arteria plantaris profunda"
+		],
+		"medial_plantar_a": [
+			"Arteria plantaris medialis (innere Fußsohle)",
+			"Arteria plantaris medialis"
+		],
+		"lateral_plantar_a": [
+			"Arteria plantaris lateralis (äußere Fußsohle, dann quer als Plantarbogen)",
+			"Arteria plantaris lateralis"
+		],
+		"plantar_arch": [
+			"Arcus plantaris et arteriae digitales plantares (tief in der Fußsohle, bis zu den Zehen)",
+			"Arcus plantaris et arteriae digitales plantares"
+		],
+		"popliteal_v": [
+			"Vena poplitea (Kniekehlenvene; zwischen Arterie und Nerv)",
+			"Vena poplitea"
+		],
+		"small_saphenous": [
+			"Vena saphena parva (kleine Rosenvene; an der Wadenrückseite hinauf in die Kniekehlenvene)",
+			"Vena saphena parva"
+		],
+		"deep_leg_v": [
+			"Venae profundae cruris (Schienbein- und Wadenbeinvenen, paarig mit den Arterien; hier beginnen Thrombosen)",
+			"Venae profundae cruris"
+		],
+		"genicular_v": [
+			"Venae geniculares (rund ums Knie)",
+			"Venae geniculares"
+		],
+		"dorsal_venous_arch": [
+			"Arcus venosus dorsalis pedis (wo die große und kleine Rosenvene beginnen)",
+			"Arcus venosus dorsalis pedis"
+		],
+		"plantar_v": [
+			"Venae plantares (die Pumpe der Fußsohle, bei jedem Schritt ausgepresst)",
+			"Venae plantares"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Rechter Vorhof (nimmt das blaue Blut aus dem Körper auf)",
+			"Rechter Vorhof"
+		],
+		"rv": [
+			"Rechte Herzkammer (pumpt in die Lunge)",
+			"Rechte Herzkammer"
+		],
+		"la": [
+			"Linker Vorhof (nimmt das rote Blut aus der Lunge auf)",
+			"Linker Vorhof"
+		],
+		"lv": [
+			"Linke Herzkammer (pumpt in den ganzen Körper; die dickste Wand)",
+			"Linke Herzkammer"
+		],
+		"papillary": [
+			"Papillarmuskeln (halten die Klappensegel über ihre Sehnenfäden geschlossen)",
+			"Papillarmuskeln"
+		],
+		"aortic_valve": [
+			"Aortenklappe (drei Taschen, von der linken Kammer in die Aorta)",
+			"Aortenklappe"
+		],
+		"pulmonary_valve": [
+			"Pulmonalklappe (drei Taschen, von der rechten Kammer in den Truncus pulmonalis)",
+			"Pulmonalklappe"
+		],
+		"tricuspid": [
+			"Trikuspidalklappe (rechte Segelklappe)",
+			"Trikuspidalklappe"
+		],
+		"mitral": [
+			"Mitralklappe (linke Segelklappe, zweizipflig)",
+			"Mitralklappe"
+		],
+		"lca": [
+			"Linke Koronararterie (der größte Teil der linken Kammer)",
+			"Linke Koronararterie"
+		],
+		"rca": [
+			"Rechte Koronararterie (rechte Seite und Unterseite; der Schrittmacher des Herzens)",
+			"Rechte Koronararterie"
+		],
+		"coronary_sinus": [
+			"Koronarsinus (sammelt das venöse Blut des Herzens selbst in den rechten Vorhof)",
+			"Koronarsinus"
+		],
+		"cardiac_veins": [
+			"Herzvenen (große, mittlere und untere)",
+			"Herzvenen"
+		],
+		"asc_aorta": [
+			"Aorta ascendens (erster Abschnitt; gibt die Koronararterien ab)",
+			"Aorta ascendens"
+		],
+		"aortic_arch": [
+			"Aortenbogen (gibt die drei Äste zu Kopf und Armen ab)",
+			"Aortenbogen"
+		],
+		"pulmonary_trunk": [
+			"Truncus pulmonalis (Lungenschlagader; blaues Blut aus der rechten Kammer, teilt sich links und rechts)",
+			"Truncus pulmonalis"
+		],
+		"pulmonary_arteries": [
+			"Lungenarterien (blaues Blut zur Lunge)",
+			"Lungenarterien"
+		],
+		"pulmonary_veins": [
+			"Lungenvenen (vier, rotes Blut zurück zum linken Vorhof)",
+			"Lungenvenen"
+		],
+		"svc": [
+			"Obere Hohlvene (bringt das Blut aus Kopf und Armen zurück)",
+			"Obere Hohlvene"
+		],
+		"ivc": [
+			"Untere Hohlvene (bringt das Blut von unterhalb des Zwerchfells zurück)",
+			"Untere Hohlvene"
+		],
+		"common_carotid": [
+			"Arteria carotis communis (gemeinsame Halsschlagader; der Puls am Hals)",
+			"Arteria carotis communis"
+		],
+		"ext_carotid": [
+			"Arteria carotis externa (äußere Halsschlagader; Gesicht, Kopfhaut, Kiefer)",
+			"Arteria carotis externa"
+		],
+		"int_carotid": [
+			"Arteria carotis interna (innere Halsschlagader; zu Gehirn und Auge, keine Äste am Hals)",
+			"Arteria carotis interna"
+		],
+		"vertebral_a": [
+			"Arteria vertebralis (Wirbelarterie; durch die Löcher der Halswirbel hinauf zum Gehirn)",
+			"Arteria vertebralis"
+		],
+		"asc_pharyngeal": [
+			"Arteria pharyngea ascendens (Rachen; der dünnste Ast der Karotis)",
+			"Arteria pharyngea ascendens"
+		],
+		"thyrocervical": [
+			"Truncus thyrocervicalis und seine Äste",
+			"Truncus thyrocervicalis"
+		],
+		"costocervical": [
+			"Truncus costocervicalis (tiefe Nackenmuskeln und die obersten zwei Zwischenrippenräume)",
+			"Truncus costocervicalis"
+		],
+		"int_jugular": [
+			"Vena jugularis interna (innere Drosselvene; der Hauptabfluss des Gehirns, neben der Karotis)",
+			"Vena jugularis interna"
+		],
+		"ext_jugular": [
+			"Vena jugularis externa (äußere Drosselvene; die man seitlich am Hals sieht)",
+			"Vena jugularis externa"
+		],
+		"ant_jugular": [
+			"Vena jugularis anterior (vorn am Hals)",
+			"Vena jugularis anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebralis (mit der Wirbelarterie)",
+			"Vena vertebralis"
+		],
+		"sup_thyroid_v": [
+			"Vena thyroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingualis (Zunge)",
+			"Vena lingualis"
+		],
+		"facial_a": [
+			"Arteria facialis (Gesichtsarterie; windet sich über den Unterkiefer zum Augenwinkel)",
+			"Arteria facialis"
+		],
+		"sup_temporal": [
+			"Arteria temporalis superficialis (Schläfenarterie; der Puls vor dem Ohr)",
+			"Arteria temporalis superficialis"
+		],
+		"occipital_a": [
+			"Arteria occipitalis (Hinterhaupt-Kopfhaut)",
+			"Arteria occipitalis"
+		],
+		"maxillary": [
+			"Arteria maxillaris (tiefes Gesicht: Kiefer, Zähne, Nase, Gaumen)",
+			"Arteria maxillaris"
+		],
+		"middle_meningeal": [
+			"Arteria meningea media (harte Hirnhaut; reißt bei Schädelbrüchen an der Schläfe)",
+			"Arteria meningea media"
+		],
+		"ophthalmic": [
+			"Arteria ophthalmica (Auge und Stirn)",
+			"Arteria ophthalmica"
+		],
+		"facial_v": [
+			"Vena facialis (Gesichtsvene; leitet das Gesicht in die innere Drosselvene ab)",
+			"Vena facialis"
+		],
+		"retromandibular_v": [
+			"Vena retromandibularis (hinter dem Unterkiefer, in der Ohrspeicheldrüse)",
+			"Vena retromandibularis"
+		],
+		"stemporal_v": [
+			"Venae temporales superficiales (Schläfe)",
+			"Venae temporales superficiales"
+		],
+		"maxillary_v": [
+			"Venae maxillares (tiefes Gesicht)",
+			"Venae maxillares"
+		],
+		"occipital_v": [
+			"Vena occipitalis (Hinterhaupt-Kopfhaut)",
+			"Vena occipitalis"
+		],
+		"post_auricular_v": [
+			"Vena auricularis posterior (hinter dem Ohr)",
+			"Vena auricularis posterior"
+		],
+		"ophthalmic_v": [
+			"Venae ophthalmicae (von der Augenhöhle zum Sinus cavernosus)",
+			"Venae ophthalmicae"
+		],
+		"basilar": [
+			"Arteria basilaris (die beiden Wirbelarterien vereint, unter der Brücke)",
+			"Arteria basilaris"
+		],
+		"pontine_branches": [
+			"Arteriae pontis (winzige Zweige in die Brücke)",
+			"Arteriae pontis"
+		],
+		"aca": [
+			"Arteria cerebri anterior (Innenseite des Stirnlappens; Beine)",
+			"Arteria cerebri anterior"
+		],
+		"acom": [
+			"Arteria communicans anterior (kurze Verbindung der beiden vorderen Hirnarterien; häufigster Ort für Aneurysmen)",
+			"Arteria communicans anterior"
+		],
+		"mca": [
+			"Arteria cerebri media (Außenfläche des Gehirns; die typische Schlaganfallarterie)",
+			"Arteria cerebri media"
+		],
+		"pca": [
+			"Arteria cerebri posterior (Hinterhauptslappen; Sehen)",
+			"Arteria cerebri posterior"
+		],
+		"pcom": [
+			"Arteria communicans posterior (verbindet Karotis- und Basilarissystem)",
+			"Arteria communicans posterior"
+		],
+		"cerebellar": [
+			"Arteriae cerebelli (obere, vordere untere, hintere untere)",
+			"Arteriae cerebelli"
+		],
+		"ant_spinal": [
+			"Arteria spinalis anterior (vorn am Rückenmark entlang)",
+			"Arteria spinalis anterior"
+		],
+		"dural_sinuses": [
+			"Sinus durae matris (die Abflusskanäle des Gehirns)",
+			"Sinus durae matris"
+		],
+		"brachiocephalic_trunk": [
+			"Truncus brachiocephalicus (erster Ast des Bogens; zum rechten Arm und zur rechten Kopfseite)",
+			"Truncus brachiocephalicus"
+		],
+		"subclavian_a": [
+			"Arteria subclavia (Schlüsselbeinarterie; unter dem Schlüsselbein auf dem Weg zum Arm)",
+			"Arteria subclavia"
+		],
+		"thoracic_aorta": [
+			"Aorta thoracica (absteigende Aorta im Brustkorb, links der Wirbelsäule)",
+			"Aorta thoracica"
+		],
+		"post_intercostal_a": [
+			"Arteriae intercostales posteriores (aus der Aorta, eine unter jeder Rippe)",
+			"Arteriae intercostales posteriores"
+		],
+		"sup_phrenic_a": [
+			"Arteriae phrenicae superiores (Oberseite des Zwerchfells)",
+			"Arteriae phrenicae superiores"
+		],
+		"internal_thoracic": [
+			"Arteria thoracica interna (hinter dem Brustbein; die Bypass-Arterie)",
+			"Arteria thoracica interna"
+		],
+		"brachiocephalic_v": [
+			"Vena brachiocephalica (Drosselvene plus Schlüsselbeinvene; beide bilden die obere Hohlvene)",
+			"Vena brachiocephalica"
+		],
+		"subclavian_v": [
+			"Vena subclavia (Schlüsselbeinvene; das Blut des Arms, unter dem Schlüsselbein)",
+			"Vena subclavia"
+		],
+		"azygos": [
+			"Systema azygos (leitet die Brustwand in die obere Hohlvene ab)",
+			"Systema azygos"
+		],
+		"int_thoracic_v": [
+			"Venae thoracicae internae (mit der Arterie, in die Vena brachiocephalica)",
+			"Venae thoracicae internae"
+		],
+		"sup_phrenic_v": [
+			"Vena phrenica superior dextra"
+		],
+		"abdominal_aorta": [
+			"Aorta abdominalis (vom Zwerchfell bis zur Gabelung bei L4)",
+			"Aorta abdominalis"
+		],
+		"celiac": [
+			"Truncus coeliacus (Magen, Leber, Milz, Bauchspeicheldrüse)",
+			"Truncus coeliacus"
+		],
+		"sma": [
+			"Arteria mesenterica superior (Dünndarm und rechtes Kolon)",
+			"Arteria mesenterica superior"
+		],
+		"ima": [
+			"Arteria mesenterica inferior (linkes Kolon und Mastdarm)",
+			"Arteria mesenterica inferior"
+		],
+		"renal_a": [
+			"Arteria renalis (Nierenarterie; eine pro Niere, je ein Fünftel des Herzzeitvolumens)",
+			"Arteria renalis"
+		],
+		"gonadal_a": [
+			"Arteria testicularis (Keimdrüsenarterie; lang, direkt aus der Aorta)",
+			"Arteria testicularis"
+		],
+		"inf_suprarenal": [
+			"Arteria suprarenalis inferior (Nebenniere, aus der Nierenarterie)",
+			"Arteria suprarenalis inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteria phrenica inferior (Unterseite des Zwerchfells)",
+			"Arteria phrenica inferior"
+		],
+		"lumbar_a": [
+			"Arteriae lumbales (vier Paare von der Rückseite der Aorta)",
+			"Arteriae lumbales"
+		],
+		"renal_v": [
+			"Vena renalis (Nierenvene; die linke ist lang und kreuzt unter der A. mesenterica superior)",
+			"Vena renalis"
+		],
+		"intrarenal_v": [
+			"Venae intrarenales (in der Niere)",
+			"Venae intrarenales"
+		],
+		"hepatic_v": [
+			"Venae hepaticae (Lebervenen; die Leber in die untere Hohlvene, direkt unter dem Zwerchfell)",
+			"Venae hepaticae"
+		],
+		"gonadal_v": [
+			"Vena testicularis (Keimdrüsenvene; die linke mündet in die Nierenvene)",
+			"Vena testicularis"
+		],
+		"lumbar_v": [
+			"Venae lumbales (in die untere Hohlvene)",
+			"Venae lumbales"
+		],
+		"portal": [
+			"Systema portale hepaticum (Pfortadersystem; Darmblut zur Leber)",
+			"Systema portale hepaticum"
+		],
+		"common_iliac_a": [
+			"Arteria iliaca communis (die beiden Endäste der Aorta)",
+			"Arteria iliaca communis"
+		],
+		"external_iliac_a": [
+			"Arteria iliaca externa (entlang des Beckenrings; wird zur Oberschenkelarterie)",
+			"Arteria iliaca externa"
+		],
+		"internal_iliac": [
+			"Arteria iliaca interna (Beckenorgane und Gesäß)",
+			"Arteria iliaca interna"
+		],
+		"inf_epigastric_a": [
+			"Arteria epigastrica inferior (hinter dem geraden Bauchmuskel hinauf; die Hernien-Landmarke)",
+			"Arteria epigastrica inferior"
+		],
+		"median_sacral": [
+			"Arteria sacralis mediana (der Schwanz der Aorta, am Kreuzbein hinab)",
+			"Arteria sacralis mediana"
+		],
+		"common_iliac_v": [
+			"Vena iliaca communis (die beiden vereinigen sich bei L5 zur unteren Hohlvene)",
+			"Vena iliaca communis"
+		],
+		"external_iliac_v": [
+			"Vena iliaca externa (die Oberschenkelvene, ins Becken fortgesetzt)",
+			"Vena iliaca externa"
+		],
+		"internal_iliac_v": [
+			"Vena iliaca interna (und ihre Zuflüsse)",
+			"Vena iliaca interna"
+		],
+		"penile_v": [
+			"Venae dorsales penis (tiefe und oberflächliche)",
+			"Venae dorsales penis"
+		],
+		"inf_epigastric_v": [
+			"Vena epigastrica inferior"
+		],
+		"axillary": [
+			"Arteria axillaris (Achselarterie; durch die Achselhöhle)",
+			"Arteria axillaris"
+		],
+		"brachial": [
+			"Arteria brachialis (Oberarmarterie; die Arterie der Blutdruckmanschette)",
+			"Arteria brachialis"
+		],
+		"cephalic_v": [
+			"Vena cephalica (Außenseite des Arms, durch die Rinne zur Schulter)",
+			"Vena cephalica"
+		],
+		"basilic_v": [
+			"Vena basilica (Innenseite des Arms; wird zur Achselvene)",
+			"Vena basilica"
+		],
+		"median_cubital": [
+			"Vena mediana cubiti (die Blutabnahmevene in der Ellenbeuge)",
+			"Vena mediana cubiti"
+		],
+		"axillary_v": [
+			"Vena axillaris (Achselvene; wird zur Schlüsselbeinvene)",
+			"Vena axillaris"
+		],
+		"brachial_v": [
+			"Venae brachiales (paarig, beiderseits der Arterie)",
+			"Venae brachiales"
+		],
+		"circumflex_humeral_v": [
+			"Venae circumflexae humeri"
+		],
+		"subscapular_v": [
+			"Vena subscapularis (mit der Vena circumflexa scapulae und thoracodorsalis)",
+			"Vena subscapularis"
+		],
+		"lateral_thoracic_v": [
+			"Vena thoracica lateralis"
+		],
+		"suprascapular_v": [
+			"Vena suprascapularis (über das Schulterblatt)",
+			"Vena suprascapularis"
+		],
+		"radial": [
+			"Arteria radialis (Speichenarterie; der Puls am Handgelenk)",
+			"Arteria radialis"
+		],
+		"ulnar": [
+			"Arteria ulnaris (Ellenarterie; Innenseite des Unterarms, der größte Teil der Handfläche)",
+			"Arteria ulnaris"
+		],
+		"digital_a_hand": [
+			"Arteriae digitales manus (an beiden Seiten jedes Fingers)",
+			"Arteriae digitales manus"
+		],
+		"forearm_deep_v": [
+			"Venae radiales et ulnares (tief, paarig, mit den Arterien)",
+			"Venae radiales et ulnares"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana antebrachii (Mitte der Unterarmvorderseite)",
+			"Vena mediana antebrachii"
+		],
+		"dorsal_venous_network": [
+			"Rete venosum dorsale manus (wo die Venae cephalica und basilica beginnen)",
+			"Rete venosum dorsale manus"
+		],
+		"palmar_venous": [
+			"Arcus venosi palmares (mit den Arterienbögen)",
+			"Arcus venosi palmares"
+		],
+		"femoral": [
+			"Arteria femoralis (Oberschenkelarterie; der Puls in der Leiste)",
+			"Arteria femoralis"
+		],
+		"femoral_v": [
+			"Vena femoralis (Oberschenkelvene; innen neben der Arterie in der Leiste)",
+			"Vena femoralis"
+		],
+		"deep_femoral_v": [
+			"Vena profunda femoris (tiefe Oberschenkelvene)",
+			"Vena profunda femoris"
+		],
+		"great_saphenous": [
+			"Vena saphena magna (große Rosenvene; Beininnenseite vom Knöchel zur Leiste, die längste Vene, für Bypässe genutzt)",
+			"Vena saphena magna"
+		],
+		"circumflex_femoral_v": [
+			"Venae circumflexae femoris"
+		],
+		"external_pudendal_v": [
+			"Venae pudendae externae (in die große Rosenvene)",
+			"Venae pudendae externae"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigastrica superficialis (Haut des Unterbauchs, in die große Rosenvene)",
+			"Vena epigastrica superficialis"
+		],
+		"perforating_v": [
+			"Venae perforantes (verbinden die oberflächlichen mit den tiefen Venen)",
+			"Venae perforantes"
+		],
+		"popliteal_a": [
+			"Arteria poplitea (Kniekehlenarterie; das Tiefste in der Kniekehle)",
+			"Arteria poplitea"
+		],
+		"genicular_a": [
+			"Arteriae geniculares (das Netz um das Knie)",
+			"Arteriae geniculares"
+		],
+		"anterior_tibial": [
+			"Arteria tibialis anterior (durch die Membrana interossea, vorn am Schienbein hinab)",
+			"Arteria tibialis anterior"
+		],
+		"post_tibial": [
+			"Arteria tibialis posterior (hinter dem Innenknöchel)",
+			"Arteria tibialis posterior"
+		],
+		"fibular_a": [
+			"Arteria fibularis (Peronealarterie; außen an der Wade neben dem Wadenbein hinab)",
+			"Arteria fibularis"
+		],
+		"dorsalis_pedis": [
+			"Arteria dorsalis pedis (Fußrückenarterie; der Puls auf dem Fußrücken)",
+			"Arteria dorsalis pedis"
+		],
+		"plantar": [
+			"Arteriae plantares (Fußsohle: mediale und laterale Plantararterie, Plantarbogen)",
+			"Arteriae plantares"
+		],
+		"popliteal_v": [
+			"Vena poplitea (Kniekehlenvene; zwischen Arterie und Nerv)",
+			"Vena poplitea"
+		],
+		"small_saphenous": [
+			"Vena saphena parva (kleine Rosenvene; an der Wadenrückseite hinauf in die Kniekehlenvene)",
+			"Vena saphena parva"
+		],
+		"deep_leg_v": [
+			"Venae profundae cruris (Schienbein- und Wadenbeinvenen, paarig mit den Arterien; hier beginnen Thrombosen)",
+			"Venae profundae cruris"
+		],
+		"genicular_v": [
+			"Venae geniculares (rund ums Knie)",
+			"Venae geniculares"
+		],
+		"dorsal_venous_arch": [
+			"Arcus venosus dorsalis pedis (wo die große und kleine Rosenvene beginnen)",
+			"Arcus venosus dorsalis pedis"
+		],
+		"plantar_v": [
+			"Venae plantares (die Pumpe der Fußsohle, bei jedem Schritt ausgepresst)",
+			"Venae plantares"
+		]
+	},
+	"regions": {
+		"heart": "Herz",
+		"head": "Kopf & Hals",
+		"torso": "Rumpf",
+		"arm": "Arm",
+		"leg": "Bein"
+	},
+	"subs": {
+		"chambers": "Herzhöhlen",
+		"valves": "Klappen",
+		"coronary": "Herzkranzgefäße",
+		"great": "Große Gefäße",
+		"neck": "Hals",
+		"face": "Gesicht & Kopfhaut",
+		"brain": "Gehirn",
+		"chest": "Brust",
+		"abdomen": "Bauch",
+		"pelvis": "Becken",
+		"shoulder": "Schulter & Oberarm",
+		"forearm": "Unterarm & Hand",
+		"thigh": "Hüfte & Oberschenkel",
+		"lowerleg": "Unterschenkel & Fuß"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Os parietale rechts (Scheitelbein)",
+		"b_parietal_bone_l": "Os parietale links (Scheitelbein)",
+		"b_frontal_bone": "Os frontale (Stirnbein)",
+		"b_occipital_bone": "Os occipitale (Hinterhauptsbein)",
+		"b_sphenoid_bone": "Os sphenoidale (Keilbein)",
+		"b_temporal_bone_r": "Os temporale rechts (Schläfenbein)",
+		"b_ethmoid_bone": "Os ethmoidale (Siebbein)",
+		"b_inferior_nasal_concha_bone_r": "Concha nasalis inferior rechts (untere Nasenmuschel)",
+		"b_lacrimal_bone_r": "Os lacrimale rechts (Tränenbein)",
+		"b_nasal_bone_r": "Os nasale rechts (Nasenbein)",
+		"b_maxilla_r": "Maxilla rechts (Oberkiefer)",
+		"b_palatine_bone_r": "Os palatinum rechts (Gaumenbein)",
+		"b_zygomatic_bone_r": "Os zygomaticum rechts (Jochbein)",
+		"b_mandible": "Mandibula (Unterkiefer)",
+		"b_hyoid_bone": "Os hyoideum (Zungenbein)",
+		"b_malleus_r": "Malleus rechts (Hammer)",
+		"b_incus_r": "Incus rechts (Amboss)",
+		"b_stapes_r": "Stapes rechts (Steigbügel)",
+		"b_atlas_c1": "Atlas (C1)",
+		"b_vertebra_c6": "Vertebra C6 (Halswirbel)",
+		"b_vertebra_c3": "Vertebra C3 (Halswirbel)",
+		"b_vertebra_c5": "Vertebra C5 (Halswirbel)",
+		"b_vertebra_c7": "Vertebra C7 (Halswirbel)",
+		"b_vertebra_c4": "Vertebra C4 (Halswirbel)",
+		"b_vertebra_t2": "Vertebra Th2 (Brustwirbel)",
+		"b_vertebra_t3": "Vertebra Th3 (Brustwirbel)",
+		"b_vertebra_t4": "Vertebra Th4 (Brustwirbel)",
+		"b_vertebra_t5": "Vertebra Th5 (Brustwirbel)",
+		"b_vertebra_t6": "Vertebra Th6 (Brustwirbel)",
+		"b_vertebra_t7": "Vertebra Th7 (Brustwirbel)",
+		"b_vertebra_t9": "Vertebra Th9 (Brustwirbel)",
+		"b_vertebra_t10": "Vertebra Th10 (Brustwirbel)",
+		"b_vertebra_t11": "Vertebra Th11 (Brustwirbel)",
+		"b_vertebra_t12": "Vertebra Th12 (Brustwirbel)",
+		"b_vertebra_t8": "Vertebra Th8 (Brustwirbel)",
+		"b_vertebra_t1": "Vertebra Th1 (Brustwirbel)",
+		"b_vertebra_l1": "Vertebra L1 (Lendenwirbel)",
+		"b_vertebra_l2": "Vertebra L2 (Lendenwirbel)",
+		"b_vertebra_l4": "Vertebra L4 (Lendenwirbel)",
+		"b_vertebra_l5": "Vertebra L5 (Lendenwirbel)",
+		"b_vertebra_l3": "Vertebra L3 (Lendenwirbel)",
+		"b_coccyx": "Os coccygis (Steißbein)",
+		"b_fifth_rib_r": "5. Rippe rechts",
+		"b_first_rib_r": "1. Rippe rechts",
+		"b_fourth_rib_r": "4. Rippe rechts",
+		"b_second_rib_r": "2. Rippe rechts",
+		"b_seventh_rib_r": "7. Rippe rechts",
+		"b_sixth_rib_r": "6. Rippe rechts",
+		"b_third_rib_r": "3. Rippe rechts",
+		"b_eleventh_rib_r": "11. Rippe rechts",
+		"b_twelfth_rib_r": "12. Rippe rechts",
+		"b_eighth_rib_r": "8. Rippe rechts",
+		"b_ninth_rib_r": "9. Rippe rechts",
+		"b_tenth_rib_r": "10. Rippe rechts",
+		"b_manubrium_of_sternum": "Handgriff des Brustbeins",
+		"b_xiphoid_process": "Schwertfortsatz",
+		"b_body_of_sternum": "Brustbeinkörper",
+		"b_clavicle_r": "Clavicula rechts (Schlüsselbein)",
+		"b_humerus_r": "Humerus rechts (Oberarmknochen)",
+		"b_patella_r": "Patella rechts (Kniescheibe)",
+		"b_talus_r": "Talus rechts (Sprungbein)",
+		"b_calcaneus_r": "Calcaneus rechts (Fersenbein)",
+		"b_navicular_bone_r": "Os naviculare rechts (Kahnbein)",
+		"b_cuboid_bone_r": "Os cuboideum rechts (Würfelbein)",
+		"b_intermediate_cuneiform_bone_r": "Os cuneiforme intermedium rechts (mittleres Keilbein)",
+		"b_lateral_cuneiform_bone_r": "Os cuneiforme laterale rechts (äußeres Keilbein)",
+		"b_medial_cuneiform_bone_r": "Os cuneiforme mediale rechts (inneres Keilbein)",
+		"b_first_metatarsal_bone_r": "Os metatarsale I rechts (Großzehe)",
+		"b_fifth_metatarsal_bone_r": "Os metatarsale V rechts (kleine Zehe)",
+		"b_second_metatarsal_bone_r": "Os metatarsale II rechts (2. Zehe)",
+		"b_third_metatarsal_bone_r": "Os metatarsale III rechts (3. Zehe)",
+		"b_fourth_metatarsal_bone_r": "Os metatarsale IV rechts (4. Zehe)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Phalanx distalis rechts — kleine Zehe",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Phalanx distalis rechts — Großzehe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Phalanx distalis rechts — 4. Zehe",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Phalanx distalis rechts — 2. Zehe",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Phalanx distalis rechts — 3. Zehe",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Phalanx media rechts — 2. Zehe",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Phalanx media rechts — 3. Zehe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Phalanx media rechts — 4. Zehe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Phalanx media rechts — kleine Zehe",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Phalanx proximalis rechts — Großzehe",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Phalanx proximalis rechts — 2. Zehe",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Phalanx proximalis rechts — 3. Zehe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Phalanx proximalis rechts — 4. Zehe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Phalanx proximalis rechts — kleine Zehe",
+		"b_sesamoid_bones_of_foot_r": "Sesambeine des rechten Fußes",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Phalanx distalis rechts — Daumen",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Phalanx distalis rechts — Zeigefinger",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Phalanx distalis rechts — Mittelfinger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Phalanx distalis rechts — Ringfinger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Phalanx distalis rechts — kleiner Finger",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Phalanx media rechts — Zeigefinger",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Phalanx media rechts — Mittelfinger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Phalanx media rechts — Ringfinger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Phalanx media rechts — kleiner Finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Phalanx proximalis rechts — Daumen",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Phalanx proximalis rechts — Zeigefinger",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Phalanx proximalis rechts — Mittelfinger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Phalanx proximalis rechts — Ringfinger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Phalanx proximalis rechts — kleiner Finger",
+		"b_first_metacarpal_bone_r": "Os metacarpale I rechts (Daumen)",
+		"b_second_metacarpal_bone_r": "Os metacarpale II rechts (Zeigefinger)",
+		"b_third_metacarpal_bone_r": "Os metacarpale III rechts (Mittelfinger)",
+		"b_fourth_metacarpal_bone_r": "Os metacarpale IV rechts (Ringfinger)",
+		"b_fifth_metacarpal_bone_r": "Os metacarpale V rechts (kleiner Finger)",
+		"b_capitate_bone_r": "Os capitatum rechts (Kopfbein)",
+		"b_hamate_bone_r": "Os hamatum rechts (Hakenbein)",
+		"b_lunate_bone_r": "Os lunatum rechts (Mondbein)",
+		"b_pisiform_bone_r": "Os pisiforme rechts (Erbsenbein)",
+		"b_scaphoid_bone_r": "Os scaphoideum rechts (Kahnbein)",
+		"b_trapezium_bone_r": "Os trapezium rechts (großes Vielecksbein)",
+		"b_trapezoid_bone_r": "Os trapezoideum rechts (kleines Vielecksbein)",
+		"b_triquetrum_bone_r": "Os triquetrum rechts (Dreiecksbein)",
+		"b_axis_c2": "Axis (C2)",
+		"b_scapula_r": "Scapula rechts (Schulterblatt)",
+		"b_radius_r": "Radius rechts (Speiche)",
+		"b_ulna_r": "Ulna rechts (Elle)",
+		"b_femur_r": "Femur rechts (Oberschenkelknochen)",
+		"b_hip_bone_r": "Os coxae rechts (Hüftbein)",
+		"b_tibia_r": "Tibia rechts (Schienbein)",
+		"b_fibula_r": "Fibula rechts (Wadenbein)",
+		"b_sacrum": "Os sacrum (Kreuzbein)",
+		"b_temporal_bone_l": "Os temporale links (Schläfenbein)",
+		"b_inferior_nasal_concha_bone_l": "Concha nasalis inferior links (untere Nasenmuschel)",
+		"b_lacrimal_bone_l": "Os lacrimale links (Tränenbein)",
+		"b_nasal_bone_l": "Os nasale links (Nasenbein)",
+		"b_vomer": "Vomer (Pflugscharbein)",
+		"b_maxilla_l": "Maxilla links (Oberkiefer)",
+		"b_palatine_bone_l": "Os palatinum links (Gaumenbein)",
+		"b_zygomatic_bone_l": "Os zygomaticum links (Jochbein)",
+		"b_malleus_l": "Malleus links (Hammer)",
+		"b_incus_l": "Incus links (Amboss)",
+		"b_stapes_l": "Stapes links (Steigbügel)",
+		"b_fifth_rib_l": "5. Rippe links",
+		"b_first_rib_l": "1. Rippe links",
+		"b_fourth_rib_l": "4. Rippe links",
+		"b_second_rib_l": "2. Rippe links",
+		"b_seventh_rib_l": "7. Rippe links",
+		"b_sixth_rib_l": "6. Rippe links",
+		"b_third_rib_l": "3. Rippe links",
+		"b_eleventh_rib_l": "11. Rippe links",
+		"b_twelfth_rib_l": "12. Rippe links",
+		"b_ninth_rib_l": "9. Rippe links",
+		"b_tenth_rib_l": "10. Rippe links",
+		"b_clavicle_l": "Clavicula links (Schlüsselbein)",
+		"b_humerus_l": "Humerus links (Oberarmknochen)",
+		"b_patella_l": "Patella links (Kniescheibe)",
+		"b_talus_l": "Talus links (Sprungbein)",
+		"b_calcaneus_l": "Calcaneus links (Fersenbein)",
+		"b_navicular_bone_l": "Os naviculare links (Kahnbein)",
+		"b_cuboid_bone_l": "Os cuboideum links (Würfelbein)",
+		"b_intermediate_cuneiform_bone_l": "Os cuneiforme intermedium links (mittleres Keilbein)",
+		"b_lateral_cuneiform_bone_l": "Os cuneiforme laterale links (äußeres Keilbein)",
+		"b_medial_cuneiform_bone_l": "Os cuneiforme mediale links (inneres Keilbein)",
+		"b_first_metatarsal_bone_l": "Os metatarsale I links (Großzehe)",
+		"b_fifth_metatarsal_bone_l": "Os metatarsale V links (kleine Zehe)",
+		"b_second_metatarsal_bone_l": "Os metatarsale II links (2. Zehe)",
+		"b_third_metatarsal_bone_l": "Os metatarsale III links (3. Zehe)",
+		"b_fourth_metatarsal_bone_l": "Os metatarsale IV links (4. Zehe)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Phalanx distalis links — kleine Zehe",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Phalanx distalis links — Großzehe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Phalanx distalis links — 4. Zehe",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Phalanx distalis links — 2. Zehe",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Phalanx distalis links — 3. Zehe",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Phalanx media links — 2. Zehe",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Phalanx media links — 3. Zehe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Phalanx media links — 4. Zehe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Phalanx media links — kleine Zehe",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Phalanx proximalis links — Großzehe",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Phalanx proximalis links — 2. Zehe",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Phalanx proximalis links — 3. Zehe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Phalanx proximalis links — 4. Zehe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Phalanx proximalis links — kleine Zehe",
+		"b_sesamoid_bones_of_foot_l": "Sesambeine des linken Fußes",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Phalanx distalis links — Daumen",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Phalanx distalis links — Zeigefinger",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Phalanx distalis links — Mittelfinger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Phalanx distalis links — Ringfinger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Phalanx distalis links — kleiner Finger",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Phalanx media links — Zeigefinger",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Phalanx media links — Mittelfinger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Phalanx media links — Ringfinger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Phalanx media links — kleiner Finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Phalanx proximalis links — Daumen",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Phalanx proximalis links — Zeigefinger",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Phalanx proximalis links — Mittelfinger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Phalanx proximalis links — Ringfinger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Phalanx proximalis links — kleiner Finger",
+		"b_first_metacarpal_bone_l": "Os metacarpale I links (Daumen)",
+		"b_second_metacarpal_bone_l": "Os metacarpale II links (Zeigefinger)",
+		"b_third_metacarpal_bone_l": "Os metacarpale III links (Mittelfinger)",
+		"b_fourth_metacarpal_bone_l": "Os metacarpale IV links (Ringfinger)",
+		"b_fifth_metacarpal_bone_l": "Os metacarpale V links (kleiner Finger)",
+		"b_capitate_bone_l": "Os capitatum links (Kopfbein)",
+		"b_hamate_bone_l": "Os hamatum links (Hakenbein)",
+		"b_lunate_bone_l": "Os lunatum links (Mondbein)",
+		"b_pisiform_bone_l": "Os pisiforme links (Erbsenbein)",
+		"b_scaphoid_bone_l": "Os scaphoideum links (Kahnbein)",
+		"b_trapezium_bone_l": "Os trapezium links (großes Vielecksbein)",
+		"b_trapezoid_bone_l": "Os trapezoideum links (kleines Vielecksbein)",
+		"b_triquetrum_bone_l": "Os triquetrum links (Dreiecksbein)",
+		"b_scapula_l": "Scapula links (Schulterblatt)",
+		"b_radius_l": "Radius links (Speiche)",
+		"b_ulna_l": "Ulna links (Elle)",
+		"b_femur_l": "Femur links (Oberschenkelknochen)",
+		"b_hip_bone_l": "Os coxae links (Hüftbein)",
+		"b_tibia_l": "Tibia links (Schienbein)",
+		"b_fibula_l": "Fibula links (Wadenbein)",
+		"b_eighth_rib_l": "8. Rippe links",
+		"brain": "Gehirn",
+		"t_lower_canine_l": "Unterer linker Eckzahn",
+		"t_lower_canine_r": "Unterer rechter Eckzahn",
+		"t_lower_first_molar_tooth_l": "Unterer linker erster Molar",
+		"t_lower_first_molar_tooth_r": "Unterer rechter erster Molar",
+		"t_lower_first_premolar_l": "Unterer linker erster Prämolar",
+		"t_lower_first_premolar_r": "Unterer rechter erster Prämolar",
+		"t_lower_lateral_incisor_l": "Unterer linker seitlicher Schneidezahn",
+		"t_lower_lateral_incisor_r": "Unterer rechter seitlicher Schneidezahn",
+		"t_lower_medial_incisor_l": "Unterer linker mittlerer Schneidezahn",
+		"t_lower_medial_incisor_r": "Unterer rechter mittlerer Schneidezahn",
+		"t_lower_second_molar_tooth_l": "Unterer linker zweiter Molar",
+		"t_lower_second_molar_tooth_r": "Unterer rechter zweiter Molar",
+		"t_lower_second_premolar_l": "Unterer linker zweiter Prämolar",
+		"t_lower_second_premolar_r": "Unterer rechter zweiter Prämolar",
+		"t_upper_canine_l": "Oberer linker Eckzahn",
+		"t_upper_canine_r": "Oberer rechter Eckzahn",
+		"t_upper_first_molar_tooth_l": "Oberer linker erster Molar",
+		"t_upper_first_molar_tooth_r": "Oberer rechter erster Molar",
+		"t_upper_first_premolar_l": "Oberer linker erster Prämolar",
+		"t_upper_first_premolar_r": "Oberer rechter erster Prämolar",
+		"t_upper_lateral_incisor_l": "Oberer linker seitlicher Schneidezahn",
+		"t_upper_lateral_incisor_r": "Oberer rechter seitlicher Schneidezahn",
+		"t_upper_medial_incisor_l": "Oberer linker mittlerer Schneidezahn",
+		"t_upper_medial_incisor_r": "Oberer rechter mittlerer Schneidezahn",
+		"t_upper_second_molar_tooth_l": "Oberer linker zweiter Molar",
+		"t_upper_second_molar_tooth_r": "Oberer rechter zweiter Molar",
+		"t_upper_second_premolar_l": "Oberer linker zweiter Prämolar",
+		"t_upper_second_premolar_r": "Oberer rechter zweiter Prämolar"
+	},
+	"notes": {
+		"ra": {
+			"receives": "Sauerstoffarmes Blut aus dem ganzen Körper über die obere und die untere Hohlvene und aus dem Herzmuskel selbst über den Koronarsinus.",
+			"sends": "Durch die Trikuspidalklappe in die rechte Herzkammer. In seiner Wand liegt der Sinusknoten, der Schrittmacher des Herzens.",
+			"injury": "Vorhofflimmern: Die Vorhöfe zittern, statt sich zusammenzuziehen; im linken Herzohr können sich Gerinnsel bilden und Schlaganfälle verursachen."
+		},
+		"rv": {
+			"receives": "Sauerstoffarmes Blut aus dem rechten Vorhof, durch die Trikuspidalklappe.",
+			"sends": "Durch die Pulmonalklappe in den Truncus pulmonalis und weiter zur Lunge. Ihre Wand ist dünner als die der linken Herzkammer: Die Lunge ist ein Niederdruckkreislauf.",
+			"injury": "Versagt bei hohem Druck in den Lungenarterien (pulmonale Hypertonie; Cor pulmonale, wenn eine Lungenkrankheit die Ursache ist) oder nach einem großen Gerinnsel in der Lunge: Die Halsvenen treten hervor, und die Beine schwellen an."
+		},
+		"la": {
+			"receives": "Sauerstoffreiches Blut aus der Lunge über die vier Lungenvenen. Er bildet den größten Teil der Rückseite des Herzens.",
+			"sends": "Durch die Mitralklappe in die linke Herzkammer.",
+			"injury": "Vergrößert sich, wenn die Mitralklappe undicht oder verengt ist; in seinem Herzohr bilden sich bei Vorhofflimmern die Gerinnsel."
+		},
+		"lv": {
+			"receives": "Sauerstoffreiches Blut aus dem linken Vorhof, durch die Mitralklappe.",
+			"sends": "Durch die Aortenklappe in die Aorta und durch den ganzen Körper. Ihre Wand ist etwa dreimal so dick wie die der rechten Herzkammer, und sie bildet die Herzspitze, an der man den Herzschlag tastet.",
+			"injury": "Herzinfarkte schädigen meist ihre Wand. Die meisten Fälle von Herzinsuffizienz sind ein Versagen der linken Herzkammer: Sie pumpt schwach (niedrige Ejektionsfraktion) oder füllt sich schlecht."
+		},
+		"papillary": {
+			"receives": "Fingerförmige Muskeln, die sich aus den Kammerwänden erheben und über dünne Fäden, die Chordae tendineae (Sehnenfäden), mit den Klappensegeln verbunden sind.",
+			"sends": "Sie spannen sich an, wenn sich die Kammer zusammenzieht, damit die Segel nicht in den Vorhof zurückschlagen.",
+			"injury": "Einer kann in den Tagen nach einem Herzinfarkt reißen: Die Klappe wird plötzlich undicht, und das Herz versagt innerhalb von Stunden."
+		},
+		"pap_ant_rv": {
+			"receives": "Von der Vorderwand der rechten Herzkammer; der größte der drei.",
+			"sends": "Sehnenfäden zum vorderen und zum unteren Segel der Trikuspidalklappe."
+		},
+		"pap_inf_rv": {
+			"receives": "Vom Boden der rechten Herzkammer.",
+			"sends": "Sehnenfäden zum unteren und zum septalen Segel der Trikuspidalklappe."
+		},
+		"pap_sept_rv": {
+			"receives": "Ein kleiner vom Septum, nahe dem Ausflusstrakt zum Truncus pulmonalis.",
+			"sends": "Sehnenfäden zum septalen und zum vorderen Segel der Trikuspidalklappe."
+		},
+		"pap_inf_lv": {
+			"receives": "Einer der beiden großen Papillarmuskeln der linken Herzkammer (der vordere ist nicht in diesem Modell).",
+			"sends": "Sehnenfäden zu beiden Mitralsegeln.",
+			"injury": "Er wird nur von einer Arterie versorgt, bei den meisten Menschen von der rechten Koronararterie, daher kann er bei einem Hinterwandinfarkt reißen."
+		},
+		"aortic_valve": {
+			"between": "Der linken Herzkammer und der Aorta ascendens.",
+			"supplies": "Drei halbmondförmige Taschen (linkskoronare, rechtskoronare und akoronare), die sich füllen und zuschlagen, wenn die Kammer erschlafft: der zweite Herzton. Die Koronararterien entspringen direkt über zweien von ihnen.",
+			"injury": "Verengt sich im Alter (Aortenklappenstenose): ein raues Herzgeräusch, Brustschmerz, Atemnot, Ohnmacht; sie wird operativ oder per Katheter (TAVI) ersetzt."
+		},
+		"leaflet_lc": {
+			"between": "Der linken Herzkammer und der Aorta; die linke Tasche.",
+			"supplies": "In ihrer Ausbuchtung (Sinus) entspringt die linke Koronararterie."
+		},
+		"leaflet_rc": {
+			"between": "Der linken Herzkammer und der Aorta; die vordere Tasche.",
+			"supplies": "In ihrer Ausbuchtung entspringt die rechte Koronararterie."
+		},
+		"leaflet_nc": {
+			"between": "Der linken Herzkammer und der Aorta; die hintere Tasche, über der keine Koronararterie entspringt.",
+			"supplies": "Liegt dem Vorhofseptum an, nahe dem AV-Knoten und dem His-Bündel."
+		},
+		"pulmonary_valve": {
+			"between": "Der rechten Herzkammer und dem Truncus pulmonalis.",
+			"supplies": "Drei halbmondförmige Taschen (vordere, linke und rechte). Sie schließt etwas nach der Aortenklappe und beim Einatmen noch später, daher spaltet sich der zweite Herzton in zwei.",
+			"injury": "Bei manchen Kindern von Geburt an verengt (Pulmonalstenose), allein oder als Teil einer Fallot-Tetralogie; oft wird sie mit einem Ballon aufgedehnt."
+		},
+		"tricuspid": {
+			"between": "Dem rechten Vorhof und der rechten Herzkammer.",
+			"supplies": "Drei Segel (vorderes, septales und unteres; das vordere ist nicht in diesem Modell), gehalten von Sehnenfäden der Papillarmuskeln. Schließt, wenn sich die Kammer zusammenzieht: Teil des ersten Herztons.",
+			"injury": "Wird undicht, wenn sich die rechte Kammer dehnt (etwa bei pulmonaler Hypertonie), und wenn sich bei Menschen, die Drogen spritzen, eine Infektion auf der Klappe ansiedelt (Endokarditis)."
+		},
+		"tri_septal": {
+			"between": "Dem rechten Vorhof und der rechten Kammer; das Segel am Septum.",
+			"supplies": "Das Erregungsleitungsbündel des Herzens (His-Bündel) verläuft nahe seinem Ansatz."
+		},
+		"tri_inf": {
+			"between": "Dem rechten Vorhof und der rechten Kammer; das untere, hintere Segel (Cuspis inferior oder posterior).",
+			"supplies": "Wird vor allem von Sehnenfäden des unteren Papillarmuskels gehalten."
+		},
+		"mitral": {
+			"between": "Dem linken Vorhof und der linken Herzkammer.",
+			"supplies": "Zwei Segel, ein großes vorderes und ein kleineres hinteres (nur das hintere ist in diesem Modell): die Bikuspidalklappe, geformt wie die Mitra eines Bischofs. Schließt mit dem ersten Herzton.",
+			"injury": "Ein Prolaps (ein schlaffes Segel) ist häufig und meist harmlos; rheumatisches Fieber vernarbt sie zur Enge (Mitralstenose); Undichtigkeiten folgen auf Herzinfarkte und treten bei vergrößerten Herzen auf."
+		},
+		"mitral_post": {
+			"between": "Dem linken Vorhof und der linken Kammer; das kleinere, hintere Segel, mit drei Wölbungen (Scallops).",
+			"supplies": "Das Segel, das am häufigsten prolabiert."
+		},
+		"lca": {
+			"from": "Die Aorta, aus dem linken Sinus aortae direkt über der Aortenklappe. Ein kurzer Hauptstamm, der sich in den Ramus interventricularis anterior (RIVA, auch LAD) und den Ramus circumflexus teilt.",
+			"supplies": "Die Vorderseite und die linke Seite des Herzens: den größten Teil der linken Herzkammer, die vorderen zwei Drittel des Septums, den linken Vorhof und den größten Teil der Tawara-Schenkel des Erregungsleitungssystems.",
+			"injury": "Ein Verschluss im Hauptstamm ist der gefährlichste Herzinfarkt; Erkrankungen hier werden oft mit einer Bypassoperation behandelt."
+		},
+		"lca_main": {
+			"from": "Der linke Sinus aortae; 1–2 cm lang, hinter dem Truncus pulmonalis.",
+			"supplies": "Teilt sich in den Ramus interventricularis anterior (RIVA) und den Ramus circumflexus."
+		},
+		"lad": {
+			"from": "Der Hauptstamm; in der vorderen Furche zwischen den Kammern hinab zur Herzspitze.",
+			"supplies": "Die Vorderwand der linken Herzkammer und die vorderen zwei Drittel des Septums (Septaläste), einschließlich des rechten Tawara-Schenkels.",
+			"injury": "Die Arterie, die bei Herzinfarkten am häufigsten verschlossen ist; ein Verschluss nahe ihrem Ursprung ist „der Witwenmacher“. Die Vorderwand stirbt ab, und ein AV-Block kann folgen."
+		},
+		"cx": {
+			"from": "Der Hauptstamm; um die linke Seite herum in der Furche zwischen Vorhof und Kammer.",
+			"supplies": "Die Seiten- und Hinterwand der linken Herzkammer und den linken Vorhof. Bei etwa einem von zehn Menschen gibt er auch den Ramus interventricularis posterior ab, der den hinteren Teil des Septums und den AV-Knoten versorgt (Linksversorgungstyp)."
+		},
+		"rca": {
+			"from": "Die Aorta, aus dem rechten Sinus aortae; um die rechte Seite herum in der Furche zwischen Vorhof und Kammer, dann bei den meisten Menschen als Ramus interventricularis posterior in der hinteren Furche hinab (Rechtsversorgungstyp).",
+			"supplies": "Den rechten Vorhof und die rechte Kammer und bei den meisten Menschen die Unterseite der linken Herzkammer, das hintere Drittel des Septums sowie Sinusknoten und AV-Knoten.",
+			"injury": "Ein Verschluss verursacht einen Hinterwandinfarkt, oft mit langsamem Herzschlag und AV-Block, weil die Knoten ihre Blutversorgung verlieren."
+		},
+		"coronary_sinus": {
+			"from": "Die V. cardiaca magna, die sich in der hinteren Furche zwischen Vorhof und Kammer erweitert; mündet in den rechten Vorhof neben der Mündung der unteren Hohlvene.",
+			"drains": "Den größten Teil des venösen Blutes des Herzens selbst: die Vv. cardiacae magna, media und parva und die V. ventriculi sinistri inferior.",
+			"injury": "Bei der Resynchronisationstherapie gegen Herzinsuffizienz wird eine Schrittmachersonde durch ihn in eine Herzvene vorgeschoben, um die linke Herzkammer von außen zu stimulieren."
+		},
+		"cardiac_veins": {
+			"from": "Venen auf der Herzoberfläche, die mit den Koronararterien verlaufen, in den Koronarsinus.",
+			"drains": "Den Herzmuskel selbst.",
+			"injury": "Bei Herzoperationen kann Kardioplegie (eine Lösung, die das Herz stillstellt und schützt) rückwärts über den Koronarsinus in diese Venen geleitet werden."
+		},
+		"great_cardiac_v": {
+			"from": "Beginnt an der Herzspitze und steigt neben dem Ramus interventricularis anterior (RIVA) auf, wendet sich dann in der Furche zwischen Vorhof und Kammer nach links herum und wird zum Koronarsinus.",
+			"drains": "Die Vorderseite beider Kammern und das Septum."
+		},
+		"middle_cardiac_v": {
+			"from": "In der hinteren Furche zwischen den Kammern neben dem Ramus interventricularis posterior hinauf, in den Koronarsinus.",
+			"drains": "Die Rückseite beider Kammern."
+		},
+		"inf_lv_v": {
+			"from": "An der Rückseite der linken Herzkammer hinauf in den Koronarsinus.",
+			"drains": "Die Unterseite der linken Herzkammer."
+		},
+		"asc_aorta": {
+			"from": "Die linke Herzkammer, durch die Aortenklappe; etwa 5 cm lang, innerhalb des Herzbeutels, nach oben und rechts hinter dem Truncus pulmonalis.",
+			"supplies": "Nur die beiden Koronararterien, die aus zwei der drei Ausbuchtungen (Sinus aortae) an ihrer Wurzel entspringen.",
+			"injury": "Erweitert sich zum Aneurysma beim Marfan-Syndrom und bei einer Aortenklappe mit nur zwei Taschen (bikuspide Aortenklappe); ein Einriss ihrer Wand (Dissektion) ist ein chirurgischer Notfall, mit plötzlichem, reißendem Brustschmerz."
+		},
+		"aortic_arch": {
+			"from": "Die Aorta ascendens, die sich nach hinten und links über den linken Hauptbronchus und die linke Lungenarterie wölbt, links der Luftröhre; wird auf Höhe von Th4 zur Aorta thoracica.",
+			"supplies": "Drei Äste von seiner Oberseite, der Reihe nach: den Truncus brachiocephalicus, die A. carotis communis sinistra und die A. subclavia sinistra. Das Lig. arteriosum (der Rest des fetalen Ductus arteriosus) bindet seine Unterseite an die linke Lungenarterie.",
+			"injury": "Aortenisthmusstenose (Koarktation): eine Verengung direkt hinter der A. subclavia sinistra; hoher Blutdruck in den Armen, schwache Pulse in den Beinen. Eine plötzliche Abbremsung, etwa bei einem Autounfall, reißt die Aorta dort ein, wo der Bogen endet, neben dem Lig. arteriosum."
+		},
+		"pulmonary_trunk": {
+			"from": "Die rechte Herzkammer, durch die Pulmonalklappe; etwa 5 cm lang, vor der Aorta ascendens, dann teilt er sich unter dem Bogen in die rechte und die linke Lungenarterie.",
+			"supplies": "Sauerstoffarmes Blut zu beiden Lungenflügeln. Zusammen mit seinen Ästen die einzige Arterie des Erwachsenen, die sauerstoffarmes Blut führt.",
+			"injury": "Ein großes Gerinnsel, das sich an seiner Gabelung festsetzt (reitender Embolus), kann den Kreislauf zum Stillstand bringen; erhöhter Druck in ihm ist die pulmonale Hypertonie."
+		},
+		"pulmonary_arteries": {
+			"from": "Der Truncus pulmonalis, je eine zu jedem Lungenflügel; sie treten am Hilus neben dem Hauptbronchus ein und teilen sich Lappen für Lappen, dann Segment für Segment.",
+			"supplies": "Die Kapillaren um die Alveolen, wo das Blut Sauerstoff aufnimmt; das Lungengewebe selbst wird von den Bronchialarterien versorgt. Blau dargestellt, in der üblichen Farbe für Gefäße mit sauerstoffarmem Blut.",
+			"injury": "Lungenembolie: Ein Gerinnsel aus einer Beinvene wandert durch das rechte Herz und setzt sich in einer Lappen- oder Segmentarterie fest; die Folgen sind plötzliche Atemnot, Brustschmerz und ein niedriger Sauerstoffgehalt."
+		},
+		"pulm_artery": {
+			"from": "Die Gabelung des Truncus pulmonalis; die rechte ist länger und zieht hinter der Aorta ascendens und der oberen Hohlvene vorbei.",
+			"supplies": "Jede einen ganzen Lungenflügel."
+		},
+		"lobar_pa": {
+			"from": "Die rechte Lungenarterie, je eine zu jedem der drei Lappen der rechten Lunge.",
+			"supplies": "Ober-, Mittel- und Unterlappen der rechten Lunge (die beiden Lappenarterien der linken Lunge sind mit ihren Segmentarterien dargestellt)."
+		},
+		"segmental_pa": {
+			"from": "Die Lappenarterien, eine für jedes bronchopulmonale Segment, zusammen mit dessen Bronchus.",
+			"supplies": "Die bronchopulmonalen Segmente: zehn in der rechten Lunge, acht bis zehn in der linken."
+		},
+		"pulmonary_veins": {
+			"from": "Zwei aus jedem Lungenflügel (eine obere und eine untere), vom Lungenhilus direkt in die Rückseite des linken Vorhofs.",
+			"drains": "Sauerstoffreiches Blut aus der Lunge. Die einzigen Venen des Erwachsenen, die sauerstoffreiches Blut führen, deshalb sind sie rot dargestellt.",
+			"injury": "Vorhofflimmern geht meist von versprengten elektrischen Herden dort aus, wo diese Venen in den linken Vorhof münden; eine Ablation isoliert sie mit einem Narbenring."
+		},
+		"sup_pv": {
+			"from": "Aus dem Oberlappen (rechts auch aus dem Mittellappen) in das Dach des linken Vorhofs.",
+			"drains": "Den Oberlappen jeder Lunge und den Mittellappen der rechten Lunge."
+		},
+		"inf_pv": {
+			"from": "Aus dem Unterlappen in den unteren hinteren Teil des linken Vorhofs.",
+			"drains": "Den Unterlappen jeder Lunge."
+		},
+		"segmental_pv": {
+			"from": "Zwischen den Segmenten, nicht mit den Bronchien, und vereinigen sich zur oberen und zur unteren Lungenvene.",
+			"drains": "Die Segmente jeder Lunge."
+		},
+		"svc": {
+			"from": "Die beiden Vv. brachiocephalicae, die sich hinter dem ersten rechten Rippenknorpel vereinigen; 7 cm hinab in das Dach des rechten Vorhofs. Die V. azygos mündet im Bogen in ihre Rückseite.",
+			"drains": "Alles oberhalb des Zwerchfells außer Herz und Lunge: Kopf, Hals, Arme und Brustwand.",
+			"injury": "Ein Lungenkrebs, der auf sie drückt, verursacht ein geschwollenes, violett-rotes Gesicht und geschwollene Arme mit hervortretenden Halsvenen (obere Einflussstauung). Die Spitzen zentraler Venenkatheter liegen an ihrem unteren Ende."
+		},
+		"ivc": {
+			"from": "Die beiden Vv. iliacae communes, die sich auf Höhe von L5 vereinigen; rechts neben der Aorta hinauf, in einer Rinne an der Rückseite der Leber, und auf Höhe von Th8 durch das Zwerchfell in den Boden des rechten Vorhofs.",
+			"drains": "Alles unterhalb des Zwerchfells: Beine, Becken, Nieren, Keimdrüsen und die Leber (die über die Vv. hepaticae das Blut des Darms heranführt).",
+			"injury": "Spät in der Schwangerschaft drückt die Gebärmutter auf sie, wenn die Frau auf dem Rücken liegt, und sie fühlt sich einer Ohnmacht nahe. Ein Filter kann in sie eingesetzt werden, um Gerinnsel aus den Beinen abzufangen."
+		},
+		"common_carotid": {
+			"from": "Die rechte aus dem Truncus brachiocephalicus, die linke direkt aus dem Aortenbogen; neben der Luftröhre den Hals hinauf, in der Karotisscheide zusammen mit der V. jugularis interna und dem N. vagus.",
+			"supplies": "Teilt sich am Oberrand des Schildknorpels (C4) in die A. carotis externa und die A. carotis interna; keine eigenen Äste. An der Gabelung liegen der Karotissinus (Blutdrucksensor) und das Glomus caroticum (Sauerstoffsensor).",
+			"injury": "Der Puls, den man neben dem Kehlkopf tastet; Druck auf den Sinus kann das Herz verlangsamen. Plaques an der Gabelung können Gerinnsel ins Gehirn schicken."
+		},
+		"ext_carotid": {
+			"from": "Die A. carotis communis auf Höhe von C4; durch die Ohrspeicheldrüse hinauf bis hinter das Collum mandibulae.",
+			"supplies": "Gesicht, Kopfhaut, Kiefer, Zunge, Rachen und Schilddrüse, über acht Äste: A. thyroidea superior, A. pharyngea ascendens, A. lingualis, A. facialis, A. occipitalis, A. auricularis posterior und ihre beiden Endäste, A. maxillaris und A. temporalis superficialis (A. thyroidea superior, A. lingualis und A. auricularis posterior sind nicht in diesem Modell).",
+			"injury": "Ihre Äste bluten bei Gesichts- und Kopfhautwunden stark, aber die Arterie kann unterbunden werden: Die Gegenseite übernimmt."
+		},
+		"int_carotid": {
+			"from": "Die A. carotis communis auf Höhe von C4; ohne Äste gerade den Hals hinauf, durch den Canalis caroticus im Schläfenbein und den Sinus cavernosus in den Schädel.",
+			"supplies": "Die vorderen zwei Drittel des Gehirns (als A. cerebri anterior und A. cerebri media) und das Auge (A. ophthalmica).",
+			"injury": "Eine häufige Ursache von Schlaganfällen: Plaques an ihrem Ursprung oder ein Einriss ihrer Wand (Dissektion) schicken Gerinnsel hinauf ins Gehirn. Die Karotis-Endarteriektomie entfernt die Plaque."
+		},
+		"vertebral_a": {
+			"from": "Der erste Abschnitt der A. subclavia; durch die Löcher in den Querfortsätzen von C6 bis C1 hinauf, um die Rückseite des Atlas herum und durch das Foramen magnum.",
+			"supplies": "Das Rückenmark (A. spinalis anterior) und die Unterseite des Kleinhirns (A. inferior posterior cerebelli). Dann vereinigen sich beide zur A. basilaris, die den Hirnstamm, das Kleinhirn und den hinteren Teil des Gehirns versorgt.",
+			"injury": "Eine plötzliche Drehung des Halses, manchmal eine Manipulation an der Halswirbelsäule, kann ihre Wand einreißen (Dissektion): ein Schlaganfall in Hirnstamm oder Kleinhirn bei einem jungen Menschen."
+		},
+		"asc_pharyngeal": {
+			"from": "Die Innenseite der A. carotis externa, nahe ihrem Ursprung; der kleinste Ast.",
+			"supplies": "Den Rachen, das Gaumensegel, das Mittelohr und einen Teil der Dura."
+		},
+		"thyrocervical": {
+			"from": "Der erste Abschnitt der A. subclavia; ein kurzer, dicker Stamm am Innenrand des M. scalenus anterior.",
+			"supplies": "Die Schilddrüse, die Halsmuskeln und die Schulterblattmuskeln, über die A. thyroidea inferior, die A. transversa colli und die A. suprascapularis."
+		},
+		"thyrocervical_trunk": {
+			"from": "Die A. subclavia, neben der A. vertebralis.",
+			"supplies": "Teilt sich sofort in die A. thyroidea inferior, die A. transversa colli und die A. suprascapularis."
+		},
+		"inferior_thyroid": {
+			"from": "Der Truncus thyrocervicalis; biegt hinter der Karotisscheide nach oben und innen.",
+			"supplies": "Den unteren Teil der Schilddrüse, die Nebenschilddrüsen, den Kehlkopf und die Speiseröhre.",
+			"injury": "Der N. laryngeus recurrens windet sich zwischen ihren Ästen hindurch: eine Gefahr bei Schilddrüsenoperationen."
+		},
+		"transverse_cervical": {
+			"from": "Der Truncus thyrocervicalis; quer über den Halsansatz, vor den Skalenusmuskeln und dem Plexus brachialis.",
+			"supplies": "Den M. trapezius (oberflächlicher Ast) und die Muskeln am Innenrand des Schulterblatts (tiefer Ast)."
+		},
+		"costocervical": {
+			"from": "Die Rückseite der A. subclavia; bogenförmig nach hinten über die Pleurakuppel.",
+			"supplies": "Die tiefen Nackenmuskeln (A. cervicalis profunda) und die ersten beiden Zwischenrippenräume (A. intercostalis suprema)."
+		},
+		"int_jugular": {
+			"from": "Der Sinus sigmoideus; durch das Foramen jugulare aus dem Schädel, in der Karotisscheide den Hals hinab; vereinigt sich hinter dem inneren Ende des Schlüsselbeins mit der V. subclavia zur V. brachiocephalica.",
+			"drains": "Das Gehirn, das Gesicht (über die V. facialis und die V. retromandibularis) und den Hals.",
+			"injury": "Ihr Puls (der Jugularvenenpuls) zeigt den Druck im rechten Herzen. Sie ist ein Standardzugang für zentrale Venenkatheter und Dialysekatheter."
+		},
+		"ext_jugular": {
+			"from": "Die V. retromandibularis und die V. auricularis posterior, die sich hinter dem Kieferwinkel vereinigen; schräg über den M. sternocleidomastoideus hinab in die V. subclavia.",
+			"drains": "Die Kopfhaut und die Seite des Gesichts.",
+			"injury": "Die Vene, die am Hals hervortritt, wenn man presst oder schreit; bei Rechtsherzinsuffizienz schwillt sie an."
+		},
+		"ant_jugular": {
+			"from": "Kleine Venen unter dem Kinn; beiderseits der Mittellinie den Hals hinab in die V. jugularis externa oder die V. subclavia.",
+			"drains": "Die Vorderseite des Halses."
+		},
+		"vertebral_v": {
+			"from": "Ein Geflecht um die A. vertebralis im Hals; durch die Foramina transversaria hinab in die V. brachiocephalica.",
+			"drains": "Die tiefen Nackenmuskeln und die Venengeflechte der Wirbelsäule."
+		},
+		"sup_thyroid_v": {
+			"from": "Der obere Teil der Schilddrüse; in die V. jugularis interna.",
+			"drains": "Den oberen Teil der Schilddrüse und den Kehlkopf."
+		},
+		"lingual_v": {
+			"from": "Die Zunge; in die V. jugularis interna.",
+			"drains": "Die Zunge und den Mundboden."
+		},
+		"facial_a": {
+			"from": "Die A. carotis externa, direkt oberhalb der A. lingualis; zieht in einer Schlinge unter dem Unterkiefer hindurch, vor dem M. masseter über seinen Unterrand und windet sich dann am Mund vorbei hinauf zum inneren Augenwinkel.",
+			"supplies": "Die Gaumenmandel (R. tonsillaris), die Unterkieferspeicheldrüse, die Lippen (Aa. labiales), die Nase und den inneren Augenwinkel (A. angularis) und das Kinn (A. submentalis).",
+			"injury": "Ihr Puls ist am Unterrand des Unterkiefers vor dem M. masseter tastbar. Wegen der reichen Blutversorgung des Gesichts bluten Wunden dort stark und heilen gut."
+		},
+		"facial_a_trunk": {
+			"from": "Die A. carotis externa; biegt sich vor dem M. masseter hakenförmig über den Unterkiefer.",
+			"supplies": "Das Gesicht, über die Aa. labiales, den R. nasalis lateralis und die A. angularis."
+		},
+		"labial_a": {
+			"from": "Die A. facialis an den Mundwinkeln; je eine Arterie in jede Lippe.",
+			"supplies": "Die Lippen; die Arterien beider Seiten verbinden sich in der Mittellinie, daher blutet eine Schnittwunde der Lippe von beiden Seiten des Schnitts."
+		},
+		"angular_a": {
+			"from": "Das Ende der A. facialis; neben der Nase hinauf.",
+			"supplies": "Die Seite der Nase und den inneren Augenwinkel, wo sie mit der A. ophthalmica in Verbindung steht."
+		},
+		"submental_a": {
+			"from": "Die A. facialis unter dem Unterkiefer; nach vorn entlang des M. mylohyoideus.",
+			"supplies": "Den Mundboden und das Kinn."
+		},
+		"sup_temporal": {
+			"from": "Der kleinere Endast der A. carotis externa; oben aus der Ohrspeicheldrüse heraus, vor dem Ohr und über die Schläfe hinauf.",
+			"supplies": "Die Kopfhaut an Schläfe und Stirn (R. frontalis) und oberhalb des Ohrs (R. parietalis), die Seite des Gesichts (A. transversa faciei) und das Ohr.",
+			"injury": "Ihr Puls ist direkt vor dem Ohr tastbar. Bei älteren Menschen ist sie bei Riesenzellarteriitis entzündet und druckschmerzhaft (Kopfschmerz, Kieferschmerz beim Kauen, Gefahr der Erblindung): Eine Biopsie aus ihr sichert die Diagnose."
+		},
+		"stemporal_trunk": {
+			"from": "Die A. carotis externa in der Ohrspeicheldrüse; vor dem Ohr hinauf.",
+			"supplies": "Die Kopfhaut an der Schläfe."
+		},
+		"frontal_branch": {
+			"from": "Die A. temporalis superficialis oberhalb des Ohrs; nach vorn über die Stirn.",
+			"supplies": "Die Stirn und den vorderen Teil der Kopfhaut; die geschlängelte Arterie, die man oft an der Schläfe sieht."
+		},
+		"transverse_facial": {
+			"from": "Die A. temporalis superficialis in der Ohrspeicheldrüse; nach vorn quer über die Wange zwischen Jochbein und Ohrspeicheldrüsengang.",
+			"supplies": "Die Ohrspeicheldrüse, den M. masseter und die Haut der Wange."
+		},
+		"occipital_a": {
+			"from": "Die Rückseite der A. carotis externa; am Unterrand des M. digastricus entlang, in einer Rinne am Schädel innen vom Warzenfortsatz, dann über den Hinterkopf hinauf.",
+			"supplies": "Den hinteren Teil der Kopfhaut, den M. sternocleidomastoideus und die tiefen Nackenmuskeln."
+		},
+		"maxillary": {
+			"from": "Der größere Endast der A. carotis externa; hinter dem Collum mandibulae nach vorn durch die Fossa infratemporalis in die Fossa pterygopalatina hinter dem Oberkiefer.",
+			"supplies": "Das tiefe Gesicht: die unteren Zähne und das Kinn (A. alveolaris inferior), die Dura (A. meningea media), die Kaumuskeln (Aa. temporales profundae, A. masseterica und Rr. pterygoidei), die Wange (A. buccalis), die oberen Zähne (A. alveolaris superior posterior, A. infraorbitalis), den Gaumen (Aa. palatinae) und die Nase (A. sphenopalatina).",
+			"injury": "Ihr Ast, die A. sphenopalatina, ist die übliche Quelle für starkes Nasenbluten aus dem hinteren Nasenraum; ihr Ast, die A. meningea media, reißt bei Schädelbrüchen an der Schläfe."
+		},
+		"maxillary_trunk": {
+			"from": "Die A. carotis externa hinter dem Unterkiefer, zwischen dem Collum mandibulae und dem Lig. sphenomandibulare.",
+			"supplies": "Verläuft durch die Fossa infratemporalis in die Fossa pterygopalatina und gibt unterwegs alle Äste für das tiefe Gesicht ab."
+		},
+		"inferior_alveolar": {
+			"from": "Die A. maxillaris; hinab in das Foramen mandibulae, zusammen mit dem N. alveolaris inferior.",
+			"supplies": "Die unteren Zähne und den Unterkiefer; sie tritt am Kinn als R. mentalis aus; ihr R. mylohyoideus versorgt den M. mylohyoideus, den Muskel des Mundbodens."
+		},
+		"deep_temporal": {
+			"from": "Die A. maxillaris; unter dem M. temporalis am Schädel hinauf.",
+			"supplies": "Den M. temporalis."
+		},
+		"buccal_a": {
+			"from": "Die A. maxillaris; nach vorn auf den M. buccinator.",
+			"supplies": "Den M. buccinator sowie die Haut und die Schleimhaut der Wange."
+		},
+		"post_sup_alveolar": {
+			"from": "Die A. maxillaris; an der Rückseite des Oberkiefers hinab.",
+			"supplies": "Die oberen Molaren und Prämolaren, ihr Zahnfleisch und die Kieferhöhle."
+		},
+		"infraorbital": {
+			"from": "Die A. maxillaris; durch den Boden der Augenhöhle und unterhalb des Auges heraus.",
+			"supplies": "Die oberen Frontzähne, das Unterlid, die Seite der Nase und die Oberlippe."
+		},
+		"palatine_a": {
+			"from": "Die A. maxillaris in der Fossa pterygopalatina; durch den Canalis palatinus hinab.",
+			"supplies": "Den harten Gaumen (A. palatina major) und den weichen Gaumen (Aa. palatinae minores).",
+			"injury": "Die A. palatina major muss geschont werden, wenn für ein Zahnfleischtransplantat Gewebe vom Gaumen entnommen wird."
+		},
+		"sphenopalatine": {
+			"from": "Das Ende der A. maxillaris; durch das Foramen sphenopalatinum in den hinteren Nasenraum.",
+			"supplies": "Die Nasenschleimhaut: die Seitenwand (Aa. nasales posteriores laterales) und das Septum (Rr. septales posteriores).",
+			"injury": "Das meiste Nasenbluten aus dem hinteren Nasenraum stammt aus ihr; wenn Druck es nicht stillt, wird die Arterie unterbunden oder über einen Katheter verschlossen (embolisiert)."
+		},
+		"pterygoid_canal_a": {
+			"from": "Die A. maxillaris in der Fossa pterygopalatina; nach hinten durch den Canalis pterygoideus.",
+			"supplies": "Den oberen Teil des Rachens, die Ohrtrompete und die Paukenhöhle."
+		},
+		"middle_meningeal": {
+			"from": "Die A. maxillaris hinter dem Unterkiefer; durch das Foramen spinosum hinauf in den Schädel; fächert sich in Rinnen an der Innenseite von Schläfen- und Scheitelbein auf.",
+			"supplies": "Die Dura und die Schädelknochen; nicht das Gehirn selbst.",
+			"injury": "Ein Schlag gegen die Schläfe (Pterion) kann sie zerreißen: ein Epiduralhämatom, ein Blutgerinnsel zwischen Schädel und Dura, das nach einem freien Intervall zum Tod führen kann. Ein chirurgischer Notfall."
+		},
+		"ophthalmic": {
+			"from": "Die A. carotis interna, gerade wenn sie den Sinus cavernosus verlässt; nach vorn durch den Canalis opticus unter dem Sehnerv in die Augenhöhle.",
+			"supplies": "Das Auge (A. centralis retinae und Aa. ciliares), die Tränendrüse, die Augenmuskeln, die Lider, das Nasendach (Aa. ethmoidales) und die Stirn (A. supraorbitalis und A. supratrochlearis).",
+			"injury": "Ein Gerinnsel in ihr oder in ihrem Ast, der A. centralis retinae, verursacht einen plötzlichen Sehverlust auf einem Auge (Amaurosis fugax, wenn er vorübergeht, ein retinaler Arterienverschluss, wenn nicht)."
+		},
+		"ophthalmic_trunk": {
+			"from": "Die A. carotis interna; durch den Canalis opticus.",
+			"supplies": "Alles in der Augenhöhle und die Stirn."
+		},
+		"central_retinal": {
+			"from": "Die A. ophthalmica; in den Sehnerv und in seiner Mitte bis zur Rückseite des Augapfels.",
+			"supplies": "Die inneren Schichten der Netzhaut; ihre einzige Blutversorgung.",
+			"injury": "Ein Gerinnsel in ihr verursacht eine plötzliche, schmerzlose Erblindung auf einem Auge. Ihre Äste sind die Arterien, die man mit dem Augenspiegel sieht."
+		},
+		"ciliary_a": {
+			"from": "Die A. ophthalmica; sie durchbohren die Rückseite des Augapfels rund um den Sehnerv.",
+			"supplies": "Die Aderhaut, die äußere Netzhaut, den Ziliarkörper und die Iris."
+		},
+		"lacrimal_a": {
+			"from": "Die A. ophthalmica; entlang der Außenwand der Augenhöhle.",
+			"supplies": "Die Tränendrüse, die äußeren Teile der Lider und die Bindehaut."
+		},
+		"ethmoidal_a": {
+			"from": "Die A. ophthalmica; durch den vorderen und den hinteren Canalis ethmoidalis in der Innenwand der Augenhöhle.",
+			"supplies": "Die Siebbeinzellen, das Dach und das Septum der Nase und die Dura des vorderen Schädels.",
+			"injury": "Die A. ethmoidalis anterior trägt zur Versorgung des vorderen Septums bei, wo das meiste gewöhnliche Nasenbluten beginnt."
+		},
+		"supraorbital_a": {
+			"from": "Die A. ophthalmica; durch die Kerbe am Oberrand der Augenhöhle heraus.",
+			"supplies": "Die Stirn und den vorderen Teil der Kopfhaut."
+		},
+		"supratrochlear_a": {
+			"from": "Die A. ophthalmica; am inneren oberen Winkel der Augenhöhle heraus.",
+			"supplies": "Die Mitte der Stirn."
+		},
+		"facial_v": {
+			"from": "Beginnt als V. angularis am inneren Augenwinkel und zieht hinter der A. facialis hinab zum Unterkiefer. Dort vereinigt sie sich mit dem vorderen Ast der V. retromandibularis (als V. facialis communis) und mündet in die V. jugularis interna.",
+			"drains": "Das Gesicht: Lider, Nase, Lippen, Wange und Kinn.",
+			"injury": "Das Blut in ihr kann in beide Richtungen fließen, und sie ist über die V. angularis und die Vv. ophthalmicae mit dem Sinus cavernosus verbunden, daher kann sich eine Infektion nahe der Nase (das „Gefahrendreieck“) in den Schädel ausbreiten."
+		},
+		"facial_v_trunk": {
+			"from": "Die V. angularis; hinter der A. facialis das Gesicht hinab, in die V. jugularis interna.",
+			"drains": "Das Gesicht."
+		},
+		"angular_v": {
+			"from": "Die V. supratrochlearis und die V. supraorbitalis, die sich am inneren Augenwinkel vereinigen; wird zur V. facialis.",
+			"drains": "Die Stirn und die Lider; sie ist mit der V. ophthalmica superior und so mit dem Sinus cavernosus verbunden."
+		},
+		"labial_v": {
+			"from": "Die Lippen; in die V. facialis.",
+			"drains": "Die Lippen."
+		},
+		"submental_v": {
+			"from": "Unter dem Kinn; in die V. facialis.",
+			"drains": "Das Kinn und den Mundboden."
+		},
+		"retromandibular_v": {
+			"from": "Die V. temporalis superficialis und die V. maxillaris, die sich in der Ohrspeicheldrüse vereinigen; hinter dem Unterkiefer hinab; teilt sich in einen vorderen Ast (zur V. facialis) und einen hinteren (zur V. jugularis externa).",
+			"drains": "Die Schläfe, das tiefe Gesicht und die Ohrspeicheldrüse.",
+			"injury": "Eine Landmarke in der Parotischirurgie: Die Äste des N. facialis liegen direkt oberflächlich von ihr."
+		},
+		"stemporal_v": {
+			"from": "Die Kopfhaut der Schläfe; vor dem Ohr hinab in die V. retromandibularis.",
+			"drains": "Die Seite der Kopfhaut."
+		},
+		"maxillary_v": {
+			"from": "Der Plexus pterygoideus in der Fossa infratemporalis; nach hinten, wo sie sich in der Ohrspeicheldrüse mit der V. temporalis superficialis vereinigt.",
+			"drains": "Das tiefe Gesicht, die Kaumuskeln und die Nase."
+		},
+		"occipital_v": {
+			"from": "Der hintere Teil der Kopfhaut; hinab in die tiefen Halsvenen und die V. vertebralis.",
+			"drains": "Den hinteren Teil der Kopfhaut."
+		},
+		"post_auricular_v": {
+			"from": "Hinter dem Ohr; hinab, wo sie sich mit der V. retromandibularis zur V. jugularis externa vereinigt.",
+			"drains": "Die Kopfhaut hinter dem Ohr."
+		},
+		"ophthalmic_v": {
+			"from": "Die Augenhöhle; nach hinten durch die Fissura orbitalis superior in den Sinus cavernosus.",
+			"drains": "Den Augapfel, die Augenmuskeln und die Lider; die obere ist mit der V. angularis im Gesicht verbunden.",
+			"injury": "Der Weg, auf dem Infektionen des Gesichts den Sinus cavernosus erreichen."
+		},
+		"basilar": {
+			"from": "Die beiden Aa. vertebrales, die sich am Unterrand der Brücke vereinigen; in der Mittelrinne an der Vorderseite der Brücke hinauf, wo sie sich in die beiden Aa. cerebri posteriores teilt.",
+			"supplies": "Die Brücke (Aa. pontis), das Innenohr und den vorderen Teil des Kleinhirns (A. inferior anterior cerebelli), die Oberseite des Kleinhirns (A. superior cerebelli) und über die Aa. cerebri posteriores den hinteren Teil des Gehirns.",
+			"injury": "Ein Gerinnsel, das sie verschließt, kann ein Locked-in-Syndrom verursachen: wach, aber unfähig, irgendetwas außer den Augen zu bewegen."
+		},
+		"pontine_branches": {
+			"from": "Die Seiten der A. basilaris; viele winzige Zweige.",
+			"supplies": "Die Brücke.",
+			"injury": "Der Verschluss eines dieser Zweige verursacht einen Schlaganfall der kleinen Gefäße (lakunärer Infarkt)."
+		},
+		"aca": {
+			"from": "Der kleinere Endast der A. carotis interna; nach vorn und innen über den Sehnerv, durch die A. communicans anterior mit der Gegenseite verbunden, dann in der Mittellinie nach oben und hinten über den Balken.",
+			"supplies": "Die Innenfläche von Stirn- und Scheitellappen, einschließlich des Beinareals der motorischen und der sensiblen Rinde.",
+			"injury": "Ein Schlaganfall hier schwächt das Bein der Gegenseite stärker als den Arm und kann Antriebslosigkeit und Inkontinenz verursachen."
+		},
+		"aca_trunk": {
+			"from": "Die A. carotis interna; nach vorn über den Sehnerv zur Mittellinie.",
+			"supplies": "Den vorderen Teil der Innenfläche des Gehirns."
+		},
+		"pericallosal": {
+			"from": "Die A. cerebri anterior; nach hinten entlang der Oberseite des Balkens.",
+			"supplies": "Den Balken und die Innenfläche des Scheitellappens."
+		},
+		"callosomarginal": {
+			"from": "Die A. cerebri anterior; im Sulcus cinguli nach oben und hinten.",
+			"supplies": "Die Innenfläche des Stirnlappens und den Lobulus paracentralis (das Beinareal)."
+		},
+		"orbitofrontal_a": {
+			"from": "Die A. cerebri anterior nahe ihrem Ursprung; nach vorn unter den Stirnlappen.",
+			"supplies": "Die orbitale Fläche des Stirnlappens."
+		},
+		"acom": {
+			"from": "Eine kurze Verbindung zwischen den beiden Aa. cerebri anteriores, vor dem Chiasma opticum; der vordere Teil des Circulus arteriosus Willisii.",
+			"supplies": "Erlaubt einer A. carotis, beide Hälften des vorderen Gehirns zu versorgen, wenn die andere verschlossen ist.",
+			"injury": "Der häufigste Ort eines beerenförmigen Aneurysmas. Seine Ruptur ist die klassische Subarachnoidalblutung: ein plötzlicher, heftiger Kopfschmerz, „der schlimmste des Lebens“."
+		},
+		"mca": {
+			"from": "Der größere Endast der A. carotis interna; seitwärts entlang der Sylvischen Furche, dann über die Insel und hinaus auf die Seitenfläche der Hemisphäre.",
+			"supplies": "Den größten Teil der Außenfläche von Stirn-, Scheitel- und Schläfenlappen (Areale für Gesicht, Arm, Sprache und Hören) und über ihre tiefen Äste, die Aa. centrales anterolaterales, die Capsula interna und die Basalganglien.",
+			"injury": "Der häufigste Schlaganfall: Gesicht und Arm der Gegenseite sind schwach und taub, mit Sprachverlust (Aphasie), wenn links, oder Vernachlässigung einer Seite (Neglect), wenn rechts. Gerinnsel in ihrem M1-Stamm können mit einem Katheter herausgezogen werden (Thrombektomie)."
+		},
+		"mca_m1": {
+			"from": "Die A. carotis interna; seitwärts zur Sylvischen Furche; das M1-Segment (Pars sphenoidalis).",
+			"supplies": "Gibt die Aa. centrales anterolaterales ab; ein Verschluss hier verursacht die größten Schlaganfälle im Gebiet der A. cerebri media."
+		},
+		"mca_m2": {
+			"from": "Der M1-Stamm, der sich in der Sylvischen Furche teilt und über die Insel zieht; das M2-Segment (Pars insularis).",
+			"supplies": "Die Insel."
+		},
+		"mca_m3": {
+			"from": "Die M2-Äste, die sich zwischen den Lippen der Sylvischen Furche nach außen wenden; das M3-Segment (operkulärer Abschnitt).",
+			"supplies": "Die Opercula, die Teile der Lappen, die die Insel bedecken."
+		},
+		"mca_cortical": {
+			"from": "Die M3-Segmente, die sich über die Seitenfläche der Hemisphäre ausbreiten (M4).",
+			"supplies": "Die frontale (präfrontale, präzentrale, zentrale), parietale (postzentrale, hintere parietale, angulare) und temporale (vordere, mittlere, hintere temporale, temporookzipitale) Rinde."
+		},
+		"striate": {
+			"from": "Das M1-Segment; gerade nach oben durch die Substantia perforata anterior.",
+			"supplies": "Die Capsula interna, das Putamen und den Nucleus caudatus.",
+			"injury": "Sie können bei Bluthochdruck platzen (eine tiefe Hirnblutung) oder sich bei lakunären Infarkten verschließen (rein motorische Schwäche)."
+		},
+		"pca": {
+			"from": "Das Ende der A. basilaris; um das Mittelhirn herum, direkt oberhalb des N. oculomotorius, nach hinten unter dem Schläfenlappen zum Hinterhauptslappen.",
+			"supplies": "Den Hinterhauptslappen (die Sehrinde), die Unterseite des Schläfenlappens, den Thalamus und das Mittelhirn.",
+			"injury": "Ein Schlaganfall hier lässt die Hälfte des Gesichtsfelds auf der Gegenseite erblinden (homonyme Hemianopsie), manchmal ohne dass der Patient es bemerkt."
+		},
+		"pca_trunk": {
+			"from": "Die Gabelung der A. basilaris; um das Mittelhirn herum.",
+			"supplies": "Das Mittelhirn, den Thalamus und die Unterseite des Schläfenlappens."
+		},
+		"pca_branches": {
+			"from": "Die A. cerebri posterior unter dem Hinterhauptslappen.",
+			"supplies": "Die Sehrinde (R. calcarinus der A. occipitalis medialis) und den hinteren Teil des Scheitellappens."
+		},
+		"pcom": {
+			"from": "Die A. carotis interna; nach hinten zur A. cerebri posterior; die Seiten des Circulus arteriosus Willisii.",
+			"supplies": "Verbindet den vorderen (Karotis-) und den hinteren (Basilaris-)Kreislauf; kleine Äste zum Thalamus und zum Tractus opticus.",
+			"injury": "Ein Aneurysma an ihr kann auf den N. oculomotorius drücken: ein herabhängendes Lid, eine weite Pupille und ein Auge, das nach unten und außen gewendet ist."
+		},
+		"cerebellar": {
+			"from": "Drei Paare: die A. inferior posterior aus den Aa. vertebrales, die A. inferior anterior und die A. superior aus der A. basilaris.",
+			"supplies": "Das Kleinhirn, jeweils mit dem angrenzenden Hirnstamm.",
+			"injury": "Ein Verschluss verursacht Drehschwindel, Erbrechen und Ungeschicklichkeit auf derselben Seite; ein Verschluss der A. inferior posterior führt zum lateralen Medulla-oblongata-Syndrom (Wallenberg-Syndrom)."
+		},
+		"sca": {
+			"from": "Der obere Teil der A. basilaris, direkt unterhalb der A. cerebri posterior; nach hinten um das Mittelhirn.",
+			"supplies": "Die Oberseite des Kleinhirns und den oberen Teil der Brücke; oft das Gefäß, das bei der Trigeminusneuralgie auf den N. trigeminus drückt."
+		},
+		"aica": {
+			"from": "Der untere Teil der A. basilaris; seitwärts um die Brücke zum Meatus acusticus internus.",
+			"supplies": "Die vordere Unterseite des Kleinhirns, den unteren Teil der Brücke und über die A. labyrinthi das Innenohr.",
+			"injury": "Ein Schlaganfall in ihrem Gebiet kann eine plötzliche Taubheit zusammen mit Drehschwindel verursachen."
+		},
+		"pica": {
+			"from": "Die A. vertebralis, kurz bevor sie in die A. basilaris übergeht; windet sich um die Medulla oblongata.",
+			"supplies": "Die hintere Unterseite des Kleinhirns und die Seite der Medulla oblongata.",
+			"injury": "Laterales Medulla-oblongata-Syndrom (Wallenberg-Syndrom): Drehschwindel, Heiserkeit, Schluckstörungen, Horner-Syndrom und Verlust des Schmerz- und Temperaturempfindens im Gesicht auf derselben Seite und am Körper auf der Gegenseite."
+		},
+		"ant_spinal": {
+			"from": "Zwei Zweige aus den Aa. vertebrales, die sich zu einem Gefäß vereinigen; an der Vorderseite des Rückenmarks hinab.",
+			"supplies": "Die vorderen zwei Drittel des Rückenmarks auf ganzer Länge, unterwegs durch Segmentarterien verstärkt.",
+			"injury": "Arteria-spinalis-anterior-Syndrom: Lähmung und Verlust des Schmerz- und Temperaturempfindens unterhalb der betroffenen Höhe, bei erhaltenem Lagesinn."
+		},
+		"dural_sinuses": {
+			"from": "Kanäle zwischen den beiden Blättern der Dura, ohne Klappen: der Sinus sagittalis superior am Schädeldach entlang, der Sinus sagittalis inferior und der Sinus rectus in der Mittellinie, Sinus transversus und Sinus sigmoideus hinten herum und die Sinus cavernosi neben der Hypophyse. Sie münden in die Vv. jugulares internae.",
+			"drains": "Das Gehirn (über die Hirnvenen), die Hirnhäute und über die Vv. emissariae die Kopfhaut; der Sinus sagittalis superior nimmt außerdem den Liquor cerebrospinalis auf.",
+			"injury": "Können thrombosieren (Sinusvenenthrombose), besonders rund um Schwangerschaft und Geburt und unter der Antibabypille: Kopfschmerz, Krampfanfälle, erhöhter Druck im Schädel. Infektionen breiten sich vom Gesicht in den Sinus cavernosus aus."
+		},
+		"sss": {
+			"from": "Die Vorderseite des Schädels; nach hinten am Oberrand der Hirnsichel bis zur Rückseite des Schädels (Confluens sinuum), wo er meist in den rechten Sinus transversus übergeht.",
+			"drains": "Den oberen Teil des Gehirns und den Liquor cerebrospinalis (über die Arachnoidalzotten).",
+			"injury": "Eine Thrombose hier ist die häufigste Sinusvenenthrombose."
+		},
+		"iss": {
+			"from": "Der freie Unterrand der Hirnsichel; nach hinten, wo er sich mit der V. magna cerebri zum Sinus rectus vereinigt.",
+			"drains": "Die Innenfläche der Hemisphären."
+		},
+		"straight_sinus": {
+			"from": "Der Sinus sagittalis inferior und die V. magna cerebri (Galen-Vene); nach hinten entlang der Verbindung von Hirnsichel und Tentorium zum Confluens sinuum.",
+			"drains": "Das tiefe Gehirn: den Thalamus und die Basalganglien."
+		},
+		"transverse_sinus": {
+			"from": "Der Confluens sinuum am Hinterhaupt; seitwärts in einer Rinne am Hinterhauptsbein entlang des Rands des Tentoriums.",
+			"drains": "Die Sinus sagittales und den Sinus rectus sowie den hinteren Teil des Gehirns."
+		},
+		"sigmoid_sinus": {
+			"from": "Der Sinus transversus; biegt in einer S-förmigen Rinne an der Innenseite des Warzenteils des Schläfenbeins hinab zum Foramen jugulare, wo er zur V. jugularis interna wird.",
+			"drains": "Alle anderen Sinus seiner Seite.",
+			"injury": "Eine Mittelohrentzündung kann sich über den Warzenfortsatz auf ihn ausbreiten (Sinus-sigmoideus-Thrombose)."
+		},
+		"cavernous_sinus": {
+			"from": "Beiderseits der Hypophyse und des Keilbeinkörpers; fließt über die Sinus petrosi nach hinten ab. Die A. carotis interna und der N. abducens ziehen durch ihn hindurch; die Nerven III, IV, V1 und V2 liegen in seiner Wand.",
+			"drains": "Die Augenhöhle (Vv. ophthalmicae), das Gesicht (über die V. angularis) und die Unterseite des Gehirns.",
+			"injury": "Infektion oder Gerinnsel hier: ein geschwollenes, hervortretendes Auge mit gelähmten Augenmuskeln. Ein Einriss der Karotis in ihm verursacht ein pulsierendes, rotes Auge (Karotis-Sinus-cavernosus-Fistel)."
+		},
+		"intercavernous": {
+			"from": "Quer über die Mittellinie vor und hinter dem Hypophysenstiel; sie verbinden die beiden Sinus cavernosi zu einem Ring.",
+			"drains": "Die Hypophyse.",
+			"injury": "Stehen bei transsphenoidalen Hypophysenoperationen im Weg."
+		},
+		"petrosal_sinuses": {
+			"from": "Die Rückseite des Sinus cavernosus; entlang der oberen (superior) und der unteren (inferior) Kante der Felsenbeinpyramide zum Sinus transversus, zum Sinus sigmoideus und zum Bulbus venae jugularis.",
+			"drains": "Den Sinus cavernosus und das Innenohr.",
+			"injury": "Aus den Sinus petrosi inferiores wird Blut entnommen, um einen Hypophysentumor zu finden, der durch ACTH-Bildung zu viel Cortisol verursacht (Morbus Cushing)."
+		},
+		"occipital_sinus": {
+			"from": "Die Rückseite des Foramen magnum; an der Falx cerebelli hinauf zum Confluens sinuum.",
+			"drains": "Den hinteren Teil des Kleinhirns und den Plexus venosus vertebralis."
+		},
+		"basilar_plexus": {
+			"from": "Ein Netz auf dem Clivus (dem Abhang hinter der Hypophyse), das die beiden Sinus petrosi inferiores verbindet.",
+			"drains": "Die Sinus cavernosi, hinab zum Plexus venosus vertebralis."
+		},
+		"brachiocephalic_trunk": {
+			"from": "Der erste und größte Ast des Aortenbogens; nach oben und rechts hinter dem Handgriff des Brustbeins, teilt sich hinter dem rechten Sternoklavikulargelenk.",
+			"supplies": "Die rechte A. subclavia (rechter Arm) und die rechte A. carotis communis (rechte Seite von Kopf und Hals). Links gibt es keinen: Die linke A. carotis communis und die linke A. subclavia gehen direkt vom Bogen ab.",
+			"injury": "Kann von einer Trachealkanüle arrodiert werden: eine massive Blutung in die Luftröhre."
+		},
+		"subclavian_a": {
+			"from": "Die rechte aus dem Truncus brachiocephalicus, die linke direkt aus dem Bogen; zieht im Bogen über die Pleurakuppel und die erste Rippe hinter dem M. scalenus anterior und wird am Außenrand der ersten Rippe zur A. axillaris.",
+			"supplies": "Den Arm (als A. axillaris), das Gehirn (A. vertebralis), die Brustwand (A. thoracica interna), Schilddrüse und Schulter (Truncus thyrocervicalis) und den tiefen Nacken (Truncus costocervicalis).",
+			"injury": "Wird beim Thoracic-outlet-Syndrom zwischen erster Rippe und Schlüsselbein eingeklemmt. Eine Verengung nahe ihrem Ursprung kann dazu führen, dass der Arm Blut rückwärts aus der A. vertebralis abzieht (Subclavian-Steal-Syndrom)."
+		},
+		"thoracic_aorta": {
+			"from": "Der Bogen auf Höhe von Th4; links an den Wirbelkörpern hinab, hinter dem Herzen und der Speiseröhre, auf Höhe von Th12 durch das Zwerchfell.",
+			"supplies": "Die Brustwand (neun Paar Aa. intercostales posteriores und die Aa. subcostales), die Bronchien, die Speiseröhre, den Herzbeutel und die Oberseite des Zwerchfells (Aa. phrenicae superiores).",
+			"injury": "Kann einreißen (Dissektion) oder sich ausbuchten (Aneurysma); eine Dissektion kann die Äste zum Rückenmark abschneiden und die Beine lähmen."
+		},
+		"post_intercostal_a": {
+			"from": "Die Rückseite der Aorta thoracica, je eine für jeden der unteren neun Zwischenrippenräume (die oberen beiden stammen aus dem Truncus costocervicalis); in der Rinne unter jeder Rippe, mit der Vene darüber und dem Nerv darunter.",
+			"supplies": "Die Muskeln und die Haut der Brustwand, die Rippen, das Rückenmark (Rr. spinales) und die Brust.",
+			"injury": "Eine Thoraxdrainage wird direkt oberhalb einer Rippe gelegt, um sie zu verfehlen. Bei Aortenisthmusstenose sind sie erweitert und erzeugen im Röntgenbild Rippenusuren."
+		},
+		"sup_phrenic_a": {
+			"from": "Der untere Teil der Aorta thoracica; kleine Zweige hinab auf das Zwerchfell.",
+			"supplies": "Die Oberseite des Zwerchfells."
+		},
+		"internal_thoracic": {
+			"from": "Die A. subclavia; hinter den Rippenknorpeln eine Fingerbreite neben dem Rand des Brustbeins hinab, teilt sich im sechsten Zwischenrippenraum in die A. epigastrica superior und die A. musculophrenica.",
+			"supplies": "Die vordere Brustwand (Rr. intercostales anteriores), die Brust, den Herzbeutel, die obere Bauchwand (A. epigastrica superior) und das Zwerchfell (A. musculophrenica).",
+			"injury": "Die linke ist das bevorzugte Gefäß für einen Koronarbypass: Oben noch angeschlossen, wird sie heruntergeschwenkt und an den Ramus interventricularis anterior (RIVA) genäht und bleibt oft jahrzehntelang offen."
+		},
+		"int_thoracic_trunk": {
+			"from": "Die A. subclavia; an der Innenseite der vorderen Brustwand hinab.",
+			"supplies": "Über Rr. intercostales anteriores die vorderen Zwischenrippenräume und die Brust."
+		},
+		"sup_epigastric_a": {
+			"from": "Die A. thoracica interna im sechsten Zwischenrippenraum; hinab in die Rektusscheide.",
+			"supplies": "Den oberen Teil des M. rectus abdominis; trifft sich um den Nabel herum mit der A. epigastrica inferior."
+		},
+		"musculophrenic_a": {
+			"from": "Die A. thoracica interna; an der Innenseite des Rippenbogens entlang.",
+			"supplies": "Die unteren Zwischenrippenräume und das Zwerchfell."
+		},
+		"brachiocephalic_v": {
+			"from": "Die V. jugularis interna und die V. subclavia, die sich hinter dem Sternoklavikulargelenk vereinigen; die linke ist länger und zieht hinter dem Handgriff des Brustbeins hinüber, wo sie sich mit der rechten zur oberen Hohlvene vereinigt.",
+			"drains": "Jede eine Seite von Kopf, Hals und Arm, dazu die Schilddrüse (Vv. thyroideae inferiores), die Brustwand (Vv. thoracicae internae) und die Vv. vertebrales.",
+			"injury": "Die linke kann zwischen Brustbein und Aortenbogen eingeengt werden; zentrale Venenkatheter verlaufen durch beide."
+		},
+		"subclavian_v": {
+			"from": "Die V. axillaris, die an der ersten Rippe ihren Namen wechselt; vor dem M. scalenus anterior (die Arterie verläuft dahinter); vereinigt sich mit der V. jugularis interna zur V. brachiocephalica.",
+			"drains": "Den Arm, die Schulter und die Brustwand; sie nimmt die V. jugularis externa und links den Ductus thoracicus auf.",
+			"injury": "Ein klassischer Zugang für zentrale Venenkatheter (unterhalb des Schlüsselbeins); in ihr bilden sich Gerinnsel nach starker Armbelastung (Paget-von-Schroetter-Syndrom) oder um eine Schrittmachersonde."
+		},
+		"azygos": {
+			"from": "Rechts: die V. azygos, aus der V. lumbalis ascendens und der V. subcostalis rechts an der Wirbelsäule hinauf, im Bogen über die rechte Lungenwurzel in die obere Hohlvene. Links: die V. hemiazygos (unten) und die V. hemiazygos accessoria (oben), die über die Wirbelsäule hinüber in die V. azygos münden.",
+			"drains": "Die Vv. intercostales posteriores beider Seiten, die Speiseröhre, die Bronchien und den Herzbeutel; eine Umgehung zwischen unterer und oberer Hohlvene.",
+			"injury": "Ist die untere Hohlvene verschlossen, bringt das Azygossystem das Blut der unteren Körperhälfte zum Herzen. Seine Verbindungen mit den Magenvenen an der unteren Speiseröhre schwellen bei Lebererkrankungen zu Varizen an."
+		},
+		"azygos_v": {
+			"from": "Die rechte V. lumbalis ascendens und die rechte V. subcostalis; neben der Aorta durch das Zwerchfell hinauf, im Bogen auf Höhe von Th4 in die Rückseite der oberen Hohlvene.",
+			"drains": "Die rechten Vv. intercostales posteriores, die Hemiazygosvenen, die Speiseröhre und die Bronchien.",
+			"injury": "Ihr Bogen ist eine Landmarke im Röntgenbild des Thorax; sie schwillt an, wenn eine der beiden Hohlvenen verschlossen ist."
+		},
+		"hemiazygos_v": {
+			"from": "Die linke V. lumbalis ascendens und die linke V. subcostalis; links an der Wirbelsäule hinauf, kreuzt auf Höhe von Th9 hinter der Aorta zur V. azygos.",
+			"drains": "Die unteren linken Vv. intercostales posteriores."
+		},
+		"acc_hemiazygos_v": {
+			"from": "Die oberen linken Interkostalvenen; links an der Wirbelsäule hinab, kreuzt auf Höhe von Th7–Th8 zur V. azygos.",
+			"drains": "Den vierten bis achten linken Zwischenrippenraum."
+		},
+		"sup_intercostal_v": {
+			"from": "Der zweite bis vierte Zwischenrippenraum; die rechte in die V. azygos, die linke über den Bogen in die linke V. brachiocephalica.",
+			"drains": "Die oberen Zwischenrippenräume."
+		},
+		"subcostal_v": {
+			"from": "Der Raum unter der zwölften Rippe; in die V. azygos (rechts) oder die V. hemiazygos (links).",
+			"drains": "Den untersten Teil der Brustwand."
+		},
+		"asc_lumbar_v": {
+			"from": "Die V. iliaca communis; vor den Querfortsätzen der Lendenwirbel hinauf, wird zur V. azygos (rechts) und zur V. hemiazygos (links).",
+			"drains": "Die Vv. lumbales; ein langer Umgehungsweg, wenn die untere Hohlvene verschlossen ist."
+		},
+		"int_thoracic_v": {
+			"from": "Mit der A. thoracica interna, aus der V. musculophrenica und der V. epigastrica superior, hinauf in die V. brachiocephalica.",
+			"drains": "Die Vorderseite der Brustwand, die Brust und die obere Bauchwand."
+		},
+		"sup_phrenic_v": {
+			"from": "Die Oberseite des Zwerchfells; in die V. azygos.",
+			"drains": "Das Zwerchfell."
+		},
+		"abdominal_aorta": {
+			"from": "Die Aorta thoracica; auf Höhe von Th12 durch das Zwerchfell, links der Mittellinie vor der Wirbelsäule hinab, teilt sich auf Höhe von L4 (in Nabelhöhe) in die beiden Aa. iliacae communes.",
+			"supplies": "Über drei unpaare Äste den Darm (Truncus coeliacus bei Th12, A. mesenterica superior bei L1, A. mesenterica inferior bei L3), über paarige Äste die Nebennieren, die Nieren (L1–2) und die Keimdrüsen, dazu das Zwerchfell (A. phrenica inferior), die hintere Bauchwand (Aa. lumbales) und das Kreuzbein (A. sacralis mediana).",
+			"injury": "Buchtet sich im Alter zu einem Aneurysma aus, das als pulsierende Schwellung oberhalb des Nabels tastbar ist; eine Ruptur endet meist tödlich, deshalb bieten viele Länder Männern ab 65 Jahren ein Screening an."
+		},
+		"celiac": {
+			"from": "Die Vorderseite der Aorta direkt unterhalb des Zwerchfells (Th12); ein etwa 1 cm langer Stamm, der sich sofort in drei Äste teilt.",
+			"supplies": "Den Vorderdarm (untere Speiseröhre, Magen, erste Hälfte des Zwölffingerdarms, Leber, Gallenblase und Bauchspeicheldrüse) und die Milz, über die A. gastrica sinistra, die A. splenica und die A. hepatica communis.",
+			"injury": "Kann vom Lig. arcuatum medianum des Zwerchfells eingeengt werden; seine Äste bluten bei peptischen Geschwüren."
+		},
+		"celiac_trunk": {
+			"from": "Die Aorta auf Höhe von Th12.",
+			"supplies": "Teilt sich in die A. gastrica sinistra, die A. splenica und die A. hepatica communis."
+		},
+		"left_gastric": {
+			"from": "Der Truncus coeliacus; hinauf zum Übergang von Speiseröhre und Magen, dann entlang der kleinen Kurvatur des Magens.",
+			"supplies": "Die untere Speiseröhre und die kleine Kurvatur des Magens; trifft sich mit der A. gastrica dextra."
+		},
+		"splenic_a": {
+			"from": "Der Truncus coeliacus; schlängelt sich am Oberrand der Bauchspeicheldrüse nach links zur Milz.",
+			"supplies": "Die Milz, Körper und Schwanz der Bauchspeicheldrüse und die große Kurvatur des Magens (Aa. gastricae breves und A. gastroomentalis sinistra).",
+			"injury": "Die am stärksten geschlängelte Arterie des Körpers. Ihre Aneurysmen sind die häufigsten an den Darmarterien und können reißen, besonders in der Schwangerschaft."
+		},
+		"hepatic_a": {
+			"from": "Der Truncus coeliacus; nach rechts am Oberrand der Bauchspeicheldrüse (A. hepatica communis), dann im freien Rand des kleinen Netzes (A. hepatica propria) zusammen mit Gallengang und Pfortader hinauf in die Leber.",
+			"supplies": "Die Leber (ein Viertel ihres Blutes, aber etwa die Hälfte ihres Sauerstoffs; die Pfortader bringt den Rest), die Gallenblase (A. cystica), den Magen (A. gastrica dextra) sowie Zwölffingerdarm und Bauchspeicheldrüse (A. gastroduodenalis).",
+			"injury": "Wird zusammen mit der Pfortader abgeklemmt, um Blutungen aus der Leber zu beherrschen (Pringle-Manöver)."
+		},
+		"gastroduodenal": {
+			"from": "Die A. hepatica communis; hinter dem ersten Abschnitt des Zwölffingerdarms hinab.",
+			"supplies": "Den Zwölffingerdarm und den Kopf der Bauchspeicheldrüse (A. pancreaticoduodenalis superior) und die große Kurvatur des Magens (A. gastroomentalis dextra).",
+			"injury": "Ein Zwölffingerdarmgeschwür an der Hinterwand kann sie arrodieren: eine sturzartige Blutung."
+		},
+		"sma": {
+			"from": "Die Vorderseite der Aorta auf Höhe von L1, direkt unterhalb des Truncus coeliacus; hinter der Bauchspeicheldrüse hinab und über den dritten Abschnitt des Zwölffingerdarms in die Wurzel des Mesenteriums.",
+			"supplies": "Den Mitteldarm: den Rest des Zwölffingerdarms, den gesamten Dünndarm, den Wurmfortsatz, den Blinddarm, das aufsteigende Kolon und zwei Drittel des Querkolons.",
+			"injury": "Ein Gerinnsel in ihr lässt den Dünndarm innerhalb von Stunden absterben (Mesenterialischämie: starke Schmerzen, aber wenig Befund bei der Untersuchung). Sie kann auch den Zwölffingerdarm oder die linke Nierenvene gegen die Aorta drücken."
+		},
+		"sma_trunk": {
+			"from": "Die Aorta auf Höhe von L1; fächert sich im Mesenterium auf.",
+			"supplies": "Etwa 15 Äste zu Jejunum und Ileum (nicht in diesem Modell) sowie die A. ileocolica, die A. colica dextra und die A. colica media."
+		},
+		"ileocolic": {
+			"from": "Der unterste rechte Ast der A. mesenterica superior; hinab zur rechten Fossa iliaca.",
+			"supplies": "Das Ende des Ileums, den Blinddarm, den Wurmfortsatz (A. appendicularis) und den Anfang des aufsteigenden Kolons.",
+			"injury": "Die A. appendicularis wird bei einer Appendektomie unterbunden. Sie ist eine Endarterie, daher kann ein geschwollener Wurmfortsatz seine Blutversorgung verlieren, absterben und platzen."
+		},
+		"right_colic": {
+			"from": "Die rechte Seite der A. mesenterica superior (oft aus der A. ileocolica); hinüber zum aufsteigenden Kolon.",
+			"supplies": "Das aufsteigende Kolon."
+		},
+		"middle_colic": {
+			"from": "Die Vorderseite der A. mesenterica superior direkt unterhalb der Bauchspeicheldrüse; in das Mesocolon transversum.",
+			"supplies": "Das Querkolon; ihr linker Ast trifft sich in der A. marginalis coli mit der A. colica sinistra."
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "Der erste Ast der A. mesenterica superior; zurück hinauf zum Kopf der Bauchspeicheldrüse.",
+			"supplies": "Den Kopf der Bauchspeicheldrüse und den unteren Zwölffingerdarm; verbindet sich mit der A. pancreaticoduodenalis superior aus dem Truncus coeliacus: die Verbindung zwischen den Versorgungsgebieten von Vorderdarm und Mitteldarm."
+		},
+		"ima": {
+			"from": "Die Vorderseite der Aorta auf Höhe von L3, wenige Zentimeter oberhalb ihrer Gabelung; hinter dem Bauchfell nach unten und links.",
+			"supplies": "Den Hinterdarm: das letzte Drittel des Querkolons, das absteigende Kolon, das Sigma und den oberen Mastdarm, über die A. colica sinistra, die Aa. sigmoideae und die A. rectalis superior.",
+			"injury": "Das Kolon an der linken Kolonflexur, wo die Gebiete der A. mesenterica superior und inferior aneinandergrenzen, leidet als Erstes, wenn der Blutdruck fällt (ischämische Kolitis)."
+		},
+		"ima_trunk": {
+			"from": "Die Aorta auf Höhe von L3.",
+			"supplies": "Gibt die A. colica sinistra, die Aa. sigmoideae und die A. rectalis superior ab."
+		},
+		"left_colic": {
+			"from": "Die A. mesenterica inferior; nach oben und links; teilt sich in einen aufsteigenden Ast zur linken Kolonflexur und einen absteigenden.",
+			"supplies": "Das absteigende Kolon und das linke Ende des Querkolons."
+		},
+		"sigmoid_a": {
+			"from": "Die A. mesenterica inferior; zwei bis vier Äste in das Mesocolon sigmoideum.",
+			"supplies": "Das Sigma."
+		},
+		"sup_rectal": {
+			"from": "Die Fortsetzung der A. mesenterica inferior; über die linke A. und V. iliaca communis ins Becken.",
+			"supplies": "Den oberen Mastdarm; trifft sich mit der A. rectalis media und inferior; ihre Äste versorgen die Hämorrhoidalpolster."
+		},
+		"marginal_a": {
+			"from": "Eine durchgehende Arkade am inneren Rand des Kolons, gebildet von den Kolonarterien.",
+			"supplies": "Das gesamte Kolon; verbindet die A. mesenterica superior und inferior, sodass eine für die andere einspringen kann.",
+			"injury": "An der linken Kolonflexur dünn oder fehlend; dieser Teil des Kolons ist am stärksten gefährdet, wenn der Blutdruck fällt."
+		},
+		"renal_a": {
+			"from": "Die Seiten der Aorta auf Höhe von L1–2, direkt unterhalb der A. mesenterica superior; die rechte ist länger und zieht hinter der unteren Hohlvene vorbei. Jede teilt sich am Hilus in einen vorderen und einen hinteren Ast, dann in Segmentarterien.",
+			"supplies": "Die Niere, die Nebenniere (A. suprarenalis inferior) und den Harnleiter. Zusammen erhalten sie ein Fünftel des Herzzeitvolumens.",
+			"injury": "Eine Verengung (Atherosklerose oder, bei jungen Frauen, fibromuskuläre Dysplasie) verursacht Bluthochdruck und eine kleine Niere."
+		},
+		"renal_a_trunk": {
+			"from": "Die Aorta auf Höhe von L1–2; hinter der Nierenvene.",
+			"supplies": "Teilt sich am Hilus in einen vorderen und einen hinteren Ast."
+		},
+		"renal_divisions": {
+			"from": "Die A. renalis am Hilus.",
+			"supplies": "Der vordere Ast versorgt vier der fünf Segmente der Niere, der hintere Ast das hintere; zwischen ihnen liegt eine nahezu blutleere Ebene."
+		},
+		"intrarenal_a": {
+			"from": "Der vordere und der hintere Ast, als Segment- und dann Interlobärarterien zwischen den Pyramiden.",
+			"supplies": "Jede Segmentarterie versorgt ein Segment der Niere, ohne Überlappung: Wird eine verschlossen, stirbt ihr Segment ab."
+		},
+		"gonadal_a": {
+			"from": "Die Vorderseite der Aorta direkt unterhalb der Nierenarterien; lang und dünn, an der hinteren Bauchwand über den Harnleiter hinab zum inneren Leistenring und im Samenstrang hinab zum Hoden (bei Frauen zieht die A. ovarica zum Eierstock im Becken).",
+			"supplies": "Den Hoden und den Nebenhoden (bei Frauen den Eierstock und den Eileiter).",
+			"injury": "Die Lymphe des Hodens fließt zu Lymphknoten neben der Aorta, entlang des Verlaufs dieser Arterie, daher streut ein Hodentumor dorthin und nicht in die Leiste."
+		},
+		"inf_suprarenal": {
+			"from": "Die A. renalis; hinauf zur Nebenniere.",
+			"supplies": "Die Nebenniere (Glandula suprarenalis), zusammen mit der A. suprarenalis superior und media."
+		},
+		"inf_phrenic_a": {
+			"from": "Die Aorta direkt unter dem Zwerchfell (oder der Truncus coeliacus).",
+			"supplies": "Die Unterseite des Zwerchfells und die Nebenniere (A. suprarenalis superior)."
+		},
+		"lumbar_a": {
+			"from": "Die Rückseite der Aorta, vier Paare; um die Seiten der Lendenwirbel herum wie die Interkostalarterien.",
+			"supplies": "Die Rückenmuskeln, das Rückenmark und seine Hüllen sowie die Bauchwand.",
+			"injury": "Können einen Aneurysmasack nach der Versorgung mit einem Stentgraft weiter füllen (Typ-II-Endoleak)."
+		},
+		"renal_v": {
+			"from": "Der Hilus jeder Niere, vor der A. renalis; auf Höhe von L1–2 in die untere Hohlvene. Die linke ist dreimal so lang, kreuzt vor der Aorta, zwischen ihr und der A. mesenterica superior, und nimmt die linke Keimdrüsenvene und die linke V. suprarenalis auf.",
+			"drains": "Die Niere; links auch die Keimdrüse und die Nebenniere.",
+			"injury": "Die linke kann zwischen Aorta und A. mesenterica superior eingeklemmt werden (Nussknacker-Syndrom); ein Nierentumor kann in ihr bis in die untere Hohlvene wachsen."
+		},
+		"intrarenal_v": {
+			"from": "Zwischen den Pyramiden der Niere; vereinigen sich am Hilus zur V. renalis.",
+			"drains": "Die Niere."
+		},
+		"hepatic_v": {
+			"from": "Drei große Venen (rechte, mittlere, linke) aus dem oberen Teil der Leber, direkt in die untere Hohlvene knapp unterhalb des Zwerchfells; kein Teil von ihnen liegt außerhalb der Leber.",
+			"drains": "Die Leber: das gesamte Blut, das Pfortader und A. hepatica heranführen.",
+			"injury": "Beim Budd-Chiari-Syndrom verschlossen: eine geschwollene, schmerzhafte Leber und Flüssigkeit im Bauch."
+		},
+		"gonadal_v": {
+			"from": "Der Hoden; als Plexus pampiniformis im Samenstrang hinauf, dann an der hinteren Bauchwand entlang: die rechte in die untere Hohlvene, die linke in die linke Nierenvene.",
+			"drains": "Den Hoden (bei Frauen drainiert die V. ovarica den Eierstock).",
+			"injury": "Die linke mündet im rechten Winkel in eine Vene mit höherem Druck, daher liegen die meisten Varikozelen links."
+		},
+		"lumbar_v": {
+			"from": "Die hintere Bauchwand, vier Paare; in die Rückseite der unteren Hohlvene und in die Vv. lumbales ascendentes.",
+			"drains": "Die Rückenmuskeln und die Venengeflechte der Wirbelsäule."
+		},
+		"portal": {
+			"from": "Die V. mesenterica superior und die V. splenica vereinigen sich hinter dem Hals der Bauchspeicheldrüse. Die Pfortader zieht im freien Rand des kleinen Netzes hinauf, hinter Gallengang und A. hepatica, und ihre Äste enden in den Sinusoiden der Leber. Sie verbindet zwei Kapillarbetten (Darm und Leber) und hat keine Klappen.",
+			"drains": "Den gesamten Darm von der unteren Speiseröhre bis zum oberen Mastdarm, dazu Milz, Bauchspeicheldrüse und Gallenblase: nährstoffreiches Blut zur Verarbeitung in die Leber.",
+			"injury": "Eine Zirrhose erhöht den Druck in ihr (portale Hypertension): Das Blut nimmt Umwege über Varizen in der Speiseröhre (die tödlich bluten können), um den Nabel und im Mastdarm, und Flüssigkeit füllt den Bauch (Aszites)."
+		},
+		"portal_v": {
+			"from": "Hinter dem Hals der Bauchspeicheldrüse; 8 cm hinauf zur Leberpforte, wo sie sich in einen rechten und einen linken Ast teilt.",
+			"drains": "Darm, Milz und Bauchspeicheldrüse, zur Verarbeitung in die Leber geleitet. Violett dargestellt, in der üblichen Farbe für das Pfortadersystem.",
+			"injury": "Ein durch die Leber angelegter Shunt (TIPS) verbindet sie mit einer Lebervene, um den Pfortaderdruck zu senken. Bei Zirrhose und Pankreatitis kann sie thrombosieren."
+		},
+		"smv": {
+			"from": "Dünndarm und rechtes Kolon; in der Wurzel des Mesenteriums rechts neben der A. mesenterica superior hinauf, vereinigt sich hinter der Bauchspeicheldrüse mit der V. splenica.",
+			"drains": "Jejunum, Ileum, Blinddarm, Wurmfortsatz, aufsteigendes und Querkolon sowie den Kopf der Bauchspeicheldrüse."
+		},
+		"splenic_v": {
+			"from": "Die Milz; hinter der Bauchspeicheldrüse (gerader als die Arterie) zur V. mesenterica superior; sie nimmt meist die V. mesenterica inferior auf.",
+			"drains": "Die Milz, Körper und Schwanz der Bauchspeicheldrüse und den Magen.",
+			"injury": "Eine Pankreatitis oder ein Pankreaskrebs kann sie thrombosieren lassen: eine vergrößerte Milz und Varizen nur im Magen."
+		},
+		"imv": {
+			"from": "Oberer Mastdarm und linkes Kolon; links hinter dem Bauchfell hinauf in die V. splenica (manchmal in die V. mesenterica superior).",
+			"drains": "Den oberen Mastdarm, das Sigma und das absteigende Kolon."
+		},
+		"portal_tribs": {
+			"from": "Mit den entsprechenden Arterien: die Kolon- und Sigmavenen in die Mesenterialvenen, die Vv. gastroomentales entlang der großen Kurvatur des Magens in die V. splenica und die V. mesenterica superior.",
+			"drains": "Das Kolon und den Magen."
+		},
+		"common_iliac_a": {
+			"from": "Die Gabelung der Aorta auf Höhe von L4; etwa 5 cm nach unten und außen bis zum Beckenrand, teilt sich vor dem Iliosakralgelenk in die A. iliaca externa und die A. iliaca interna. Der Harnleiter kreuzt die Gabelung.",
+			"supplies": "Nichts Eigenes außer den beiden Iliakalarterien: das Bein (externa) und das Becken (interna).",
+			"injury": "Plaques hier verursachen Gesäß- und Oberschenkelschmerzen beim Gehen; über die Leiste können Stents in sie eingesetzt werden."
+		},
+		"external_iliac_a": {
+			"from": "Die A. iliaca communis; am Beckenrand entlang auf dem M. psoas, unter dem Leistenband hindurch, wo sie zur A. femoralis wird.",
+			"supplies": "Das Bein (als A. femoralis), dazu die A. epigastrica inferior (Bauchwand) und die A. circumflexa ilium profunda (Hüftbein).",
+			"injury": "Eine Verengung verursacht Oberschenkelschmerzen beim Gehen (Claudicatio) und einen schwachen Leistenpuls."
+		},
+		"internal_iliac": {
+			"from": "Die A. iliaca communis; vor dem Iliosakralgelenk hinab ins Becken; teilt sich in einen vorderen Stamm (die Organe, das Gesäß und der Damm) und einen hinteren (das Gesäß und die hintere Wand).",
+			"supplies": "Die Harnblase, den Mastdarm und die Geschlechtsorgane (bei Frauen Gebärmutter und Scheide), das Gesäß (Aa. gluteae), die Oberschenkelinnenseite (A. obturatoria) und den Damm (A. pudenda interna).",
+			"injury": "Wird unterbunden oder mit Coils verschlossen, um schwere Blutungen im Becken zu stillen, bei einem Beckenbruch oder nach einer Geburt."
+		},
+		"int_iliac_trunk": {
+			"from": "Die A. iliaca communis am Beckenrand; 4 cm ins Becken.",
+			"supplies": "Vorderer Stamm: die Beckenorgane, A. obturatoria, A. pudenda interna und A. glutea inferior. Hinterer Stamm: A. iliolumbalis, Aa. sacrales laterales und A. glutea superior."
+		},
+		"sup_gluteal_a": {
+			"from": "Der hintere Stamm der A. iliaca interna; durch das Foramen ischiadicum majus oberhalb des M. piriformis aus dem Becken.",
+			"supplies": "Den M. gluteus medius und minimus, den M. tensor fasciae latae und das Hüftgelenk.",
+			"injury": "Reißt bei Beckenbrüchen. Injektionen werden in den oberen äußeren Teil des Gesäßes gesetzt, um ihr und dem N. ischiadicus auszuweichen."
+		},
+		"inf_gluteal_a": {
+			"from": "Der vordere Stamm der A. iliaca interna; durch das Foramen ischiadicum majus unterhalb des M. piriformis, zusammen mit dem N. ischiadicus.",
+			"supplies": "Den M. gluteus maximus, die Rückseite der Hüfte und den oberen Teil der ischiokruralen Muskeln."
+		},
+		"obturator_a": {
+			"from": "Der vordere Stamm der A. iliaca interna; an der Seitenwand des Beckens entlang und durch den Canalis obturatorius hinaus.",
+			"supplies": "Die Adduktoren an der Oberschenkelinnenseite und den Hüftkopf (über das Lig. capitis femoris).",
+			"injury": "Bei bis zu einem Drittel der Menschen entspringt sie stattdessen aus der A. epigastrica inferior und kreuzt das Schambein (die „Corona mortis“), eine Gefahr bei Hernien- und Beckenoperationen."
+		},
+		"int_pudendal_a": {
+			"from": "Der vordere Stamm der A. iliaca interna; unterhalb des M. piriformis aus dem Becken, um die Spina ischiadica herum und durch das Foramen ischiadicum minus in den Damm.",
+			"supplies": "Den Damm: den Analkanal, die Muskeln und die Haut des Damms und die Schwellkörper von Penis oder Klitoris."
+		},
+		"iliolumbar_a": {
+			"from": "Der hintere Stamm der A. iliaca interna; hinter dem M. psoas zurück nach oben aus dem Becken.",
+			"supplies": "Den M. iliacus und die Fossa iliaca (R. iliacus), den M. psoas und den M. quadratus lumborum (R. lumbalis) und den Wirbelkanal (R. spinalis)."
+		},
+		"penile_a": {
+			"from": "Die A. pudenda interna im Damm: die A. profunda penis in die Mitte jedes Corpus cavernosum, die A. dorsalis penis entlang der Oberseite des Penis.",
+			"supplies": "Das Schwellgewebe (Aa. profundae penis, deren Erweiterung die Erektion auslöst) sowie die Haut und die Eichel (Aa. dorsales penis).",
+			"injury": "Medikamente gegen erektile Dysfunktion entspannen die glatte Muskulatur dieser Arterien; verengte Arterien sind eine häufige Ursache der erektilen Dysfunktion."
+		},
+		"inf_epigastric_a": {
+			"from": "Die A. iliaca externa direkt oberhalb des Leistenbands; nach oben und innen hinter den M. rectus abdominis, wo sie auf die A. epigastrica superior trifft.",
+			"supplies": "Den unteren Teil des M. rectus abdominis und die Bauchwand.",
+			"injury": "Die Landmarke, an der man Leistenhernien unterscheidet: Eine direkte Hernie wölbt sich auf ihrer inneren (medialen) Seite vor, eine indirekte auf ihrer äußeren (lateralen). Kann von einem schlecht platzierten laparoskopischen Trokar getroffen werden."
+		},
+		"median_sacral": {
+			"from": "Die Rückseite der Aorta direkt oberhalb ihrer Gabelung; in der Mittellinie über das Kreuzbein hinab.",
+			"supplies": "Das Kreuzbein, das Steißbein und die Rückseite des Mastdarms."
+		},
+		"common_iliac_v": {
+			"from": "Die V. iliaca externa und die V. iliaca interna, die sich vor dem Iliosakralgelenk vereinigen; die beiden Vv. iliacae communes vereinigen sich auf Höhe von L5 hinter der rechten A. iliaca communis zur unteren Hohlvene.",
+			"drains": "Bein und Becken einer Seite.",
+			"injury": "Die linke wird von der rechten A. iliaca communis gegen die Wirbelsäule gedrückt (May-Thurner-Syndrom), ein Grund, warum tiefe Venenthrombosen im linken Bein häufiger sind."
+		},
+		"external_iliac_v": {
+			"from": "Die V. femoralis, die unter dem Leistenband ihren Namen wechselt; am Beckenrand entlang, innen neben der Arterie.",
+			"drains": "Das Bein und die untere Bauchwand (V. epigastrica inferior)."
+		},
+		"internal_iliac_v": {
+			"from": "Zuflüsse aus den Beckenorganen, dem Gesäß und dem Damm, die sich hinter der A. iliaca interna zu einem kurzen Stamm vereinigen, der sich mit der V. iliaca externa verbindet.",
+			"drains": "Die Harnblase, den Mastdarm, die Prostata bzw. Gebärmutter und Scheide, das Gesäß (Vv. gluteae) und den Damm (V. pudenda interna). Ihre Geflechte sind mit den Wirbelvenen verbunden.",
+			"injury": "Prostatakrebs kann über ihre klappenlosen Verbindungen zu den Wirbelvenen die Wirbelsäule erreichen."
+		},
+		"int_iliac_v_trunk": {
+			"from": "Die Venengeflechte des Beckens; vereinigt sich am Beckenrand mit der V. iliaca externa.",
+			"drains": "Das Becken."
+		},
+		"gluteal_v": {
+			"from": "Das Gesäß; zusammen mit den Aa. gluteae durch das Foramen ischiadicum majus zurück ins Becken.",
+			"drains": "Die Gesäßmuskeln und die Rückseite des Oberschenkels."
+		},
+		"int_pudendal_v": {
+			"from": "Der Damm; entlang der A. pudenda interna zurück ins Becken.",
+			"drains": "Den Analkanal, den Damm und die tiefen Venen von Penis oder Klitoris."
+		},
+		"lateral_sacral_v": {
+			"from": "Die Vorderseite des Kreuzbeins, mit den Aa. sacrales laterales.",
+			"drains": "Den Sakralkanal und sein Venengeflecht."
+		},
+		"iliolumbar_v": {
+			"from": "Die Fossa iliaca und der untere Rücken; in die V. iliaca communis.",
+			"drains": "Den M. iliacus, den M. psoas und den M. quadratus lumborum."
+		},
+		"penile_v": {
+			"from": "Entlang der Oberseite des Penis: die V. dorsalis profunda penis unter der tiefen Faszie in den Plexus venosus prostaticus, die oberflächlichen Vv. dorsales in der Haut in die Vv. pudendae externae.",
+			"drains": "Das Schwellgewebe (tiefe Vene) und die Haut (oberflächliche Venen).",
+			"injury": "Die V. dorsalis profunda ist das Gefäß, das ein Penisring abdrückt, um eine Erektion zu halten."
+		},
+		"inf_epigastric_v": {
+			"from": "Mit der A. epigastrica inferior hinter dem M. rectus abdominis; in die V. iliaca externa.",
+			"drains": "Die untere Bauchwand."
+		},
+		"axillary": {
+			"from": "Die A. subclavia, die am Außenrand der ersten Rippe ihren Namen wechselt; durch die Achselhöhle hinter dem M. pectoralis minor (der sie in drei Abschnitte teilt) bis zum Unterrand des M. teres major, wo sie zur A. brachialis wird. Umgeben von den Faszikeln des Plexus brachialis.",
+			"supplies": "Die Schulterregion: die Brustwand und die Brust (A. thoracoacromialis und A. thoracica lateralis), das Schulterblatt (A. subscapularis) sowie das Schultergelenk und den M. deltoideus (Aa. circumflexae humeri).",
+			"injury": "Wird bei Schulterluxationen und Frakturen des Humerushalses zerrissen oder überdehnt; die Skapula-Anastomose lässt Blut um einen Verschluss herumfließen."
+		},
+		"axillary_trunk": {
+			"from": "Die A. subclavia an der ersten Rippe; durch die Achsel hinab bis zum M. teres major.",
+			"supplies": "Sechs Äste, dann die A. brachialis."
+		},
+		"thoracoacromial": {
+			"from": "Der zweite Abschnitt der A. axillaris; durchbohrt die Fascia clavipectoralis und teilt sich sofort in vier Äste.",
+			"supplies": "Die Brustmuskeln (Rr. pectorales), den M. deltoideus, das Akromion und das Schlüsselbein."
+		},
+		"lateral_thoracic_a": {
+			"from": "Der zweite Abschnitt der A. axillaris; seitlich am Brustkorb entlang des M. pectoralis minor hinab.",
+			"supplies": "Den M. serratus anterior, die Brustmuskeln und die Seite der Brust."
+		},
+		"subscapular_a": {
+			"from": "Der dritte Abschnitt der A. axillaris, ihr größter Ast; am M. subscapularis entlang hinab.",
+			"supplies": "Den M. subscapularis, die Rückseite des Schulterblatts (A. circumflexa scapulae, durch die mediale Achsellücke) und den M. latissimus dorsi (A. thoracodorsalis).",
+			"injury": "Die A. thoracodorsalis versorgt den Latissimus-dorsi-Lappen, der zur Brustrekonstruktion verwendet wird."
+		},
+		"circumflex_humeral": {
+			"from": "Der dritte Abschnitt der A. axillaris; um das Collum chirurgicum des Humerus herum; die hintere ist größer und verläuft mit dem N. axillaris.",
+			"supplies": "Den M. deltoideus, das Schultergelenk und den Humeruskopf.",
+			"injury": "Reißt zusammen mit dem N. axillaris bei Frakturen des Collum chirurgicum."
+		},
+		"suprascapular_a": {
+			"from": "Der Truncus thyrocervicalis; nach hinten quer über den Hals, über das Lig. transversum scapulae superius (der Nerv zieht darunter) auf die Rückseite des Schulterblatts.",
+			"supplies": "Den M. supraspinatus, den M. infraspinatus und das Schultergelenk; Teil der Skapula-Anastomose."
+		},
+		"brachial": {
+			"from": "Die A. axillaris, die am M. teres major ihren Namen wechselt; an der Innenseite des Oberarms mit dem N. medianus hinab, vor dem Ellenbogen unter der Aponeurosis bicipitalis, teilt sich auf Höhe des Radiushalses in die A. radialis und die A. ulnaris.",
+			"supplies": "Den Oberarm: den M. triceps und die Rückseite des Oberarms (A. profunda brachii), den M. biceps und den M. brachialis, den Humerus und den Ellenbogen (Aa. collaterales).",
+			"injury": "Die Blutdruckmanschette drückt sie ab; ihr Puls ist in der Ellenbeuge tastbar. Bei Kindern wird sie bei suprakondylären Frakturen verletzt: eine kalte Hand und, wenn es übersehen wird, eine Volkmann-Kontraktur."
+		},
+		"brachial_trunk": {
+			"from": "Die A. axillaris; an der Innenseite des Oberarms hinab bis zur Ellenbeuge.",
+			"supplies": "Den Oberarm, dann die A. radialis und die A. ulnaris."
+		},
+		"deep_brachial": {
+			"from": "Die A. brachialis nahe ihrem Ursprung; windet sich mit dem N. radialis im Sulcus nervi radialis spiralig um die Rückseite des Humerus.",
+			"supplies": "Den M. triceps und die Rückseite des Oberarms; endet am Ellenbogen als A. collateralis radialis und A. collateralis media."
+		},
+		"collateral_a": {
+			"from": "Die A. brachialis und die A. profunda brachii oberhalb des Ellenbogens; treffen sich mit den rückläufigen Ästen von unten.",
+			"supplies": "Das Ellenbogengelenk und eine Umgehung um es herum, sodass der Unterarm auch bei gebeugtem Ellenbogen sein Blut behält."
+		},
+		"cephalic_v": {
+			"from": "Das äußere Ende des Rete venosum dorsale manus; an der Daumenseite des Unterarms, an der Außenseite des Oberarms und in der Rinne zwischen M. deltoideus und M. pectoralis major hinauf, taucht unterhalb des Schlüsselbeins in die Tiefe und mündet in die V. axillaris.",
+			"drains": "Die Außenseite von Hand, Unterarm und Oberarm.",
+			"injury": "Wird für Venenkanülen am Unterarm und für Dialyseshunts am Handgelenk genutzt; im Sulcus deltoideopectoralis werden Schrittmachersonden eingeführt."
+		},
+		"basilic_v": {
+			"from": "Das innere Ende des Rete venosum dorsale; an der Kleinfingerseite des Unterarms und an der Innenseite des Oberarms hinauf, durchbohrt auf halber Höhe die tiefe Faszie und vereinigt sich mit den Vv. brachiales zur V. axillaris.",
+			"drains": "Die Innenseite von Hand, Unterarm und Oberarm.",
+			"injury": "Die größere, geradere der beiden Venen: genutzt für PICC-Katheter (peripher eingeführte zentrale Katheter) und Dialyseshunts am Oberarm."
+		},
+		"median_cubital": {
+			"from": "Eine kurze Verbindung quer über die Vorderseite des Ellenbogens von der V. cephalica zur V. basilica, auf der Aponeurosis bicipitalis.",
+			"drains": "Verbindet die beiden oberflächlichen Systeme.",
+			"injury": "Die Vene für Blutabnahmen und Blutspenden: groß, gut fixiert und durch die Aponeurose von der A. brachialis getrennt."
+		},
+		"axillary_v": {
+			"from": "Die V. basilica und die Vv. brachiales, die sich am M. teres major vereinigen; an der Innenseite der Arterie durch die Achsel hinauf, wird an der ersten Rippe zur V. subclavia.",
+			"drains": "Den ganzen Arm (nahe ihrem Ende nimmt sie die V. cephalica auf) und die Seite des Brustkorbs.",
+			"injury": "Markiert bei Brustkrebsoperationen die obere Grenze der Lymphknotenausräumung in der Achsel. Um Katheter und Schrittmachersonden können sich in ihr Gerinnsel bilden."
+		},
+		"brachial_v": {
+			"from": "Die Vv. radiales und ulnares, die sich am Ellenbogen vereinigen; zwei Venen beiderseits der A. brachialis, in die V. axillaris.",
+			"drains": "Den tiefen Oberarm."
+		},
+		"circumflex_humeral_v": {
+			"from": "Mit den Arterien um den Humerushals herum; in die V. axillaris.",
+			"drains": "Die Schulter."
+		},
+		"subscapular_v": {
+			"from": "Mit der A. subscapularis und ihren Ästen; in die V. axillaris.",
+			"drains": "Die Rückseite des Schulterblatts und den M. latissimus dorsi."
+		},
+		"lateral_thoracic_v": {
+			"from": "Seitlich am Brustkorb hinab; in die V. axillaris.",
+			"drains": "Die Seite des Brustkorbs und die Brust."
+		},
+		"suprascapular_v": {
+			"from": "Mit der A. suprascapularis; in die V. jugularis externa oder die V. subclavia.",
+			"drains": "Die Rückseite des Schulterblatts."
+		},
+		"radial": {
+			"from": "Der kleinere Endast der A. brachialis; an der Daumenseite des Unterarms unter dem M. brachioradialis hinab, über das Handgelenk (wo man den Puls tastet), unter den Daumensehnen um die Rückseite herum durch die Tabatière und zwischen den ersten beiden Mittelhandknochen in die Hohlhand, wo sie den Arcus palmaris profundus bildet.",
+			"supplies": "Die Daumenseite des Unterarms, das Handgelenk (Rr. carpales), den Handrücken (Rete carpale dorsale) und die tiefe Hohlhand (Arcus palmaris profundus, mit den Aa. metacarpales palmares).",
+			"injury": "Der übliche Puls, am Handgelenk getastet; die Arterie für Blutgasanalysen, Herzkatheteruntersuchungen und Dialyseshunts. Der Allen-Test prüft, ob die A. ulnaris allein die Hand versorgen kann, bevor die A. radialis genutzt wird."
+		},
+		"radial_trunk": {
+			"from": "Die A. brachialis am Ellenbogen; an der Daumenseite des Unterarms hinab.",
+			"supplies": "Die Daumenseite des Unterarms, dann als Arcus palmaris profundus die Hohlhand."
+		},
+		"palmar_carpal_r": {
+			"from": "Die A. radialis am Handgelenk; quer über die Vorderseite der Handwurzel.",
+			"supplies": "Das Handgelenk; trifft sich mit dem R. carpalis palmaris der A. ulnaris."
+		},
+		"dorsal_carpal_arch": {
+			"from": "Die A. radialis in der Tabatière, mit Ästen der A. ulnaris und der Aa. interosseae; quer über den Handgelenkrücken.",
+			"supplies": "Den Handgelenkrücken und über die Aa. metacarpales dorsales die Rückseiten der Finger."
+		},
+		"deep_palmar_arch": {
+			"from": "Die A. radialis, die in die Hohlhand eintritt, mit dem tiefen Ast der A. ulnaris; eine Fingerbreite näher am Handgelenk als der oberflächliche Bogen, auf den Mittelhandknochen unter den Beugesehnen.",
+			"supplies": "Die Aa. metacarpales palmares, die sich mit den Aa. digitales palmares communes verbinden, sowie Daumen und Zeigefinger (A. princeps pollicis und A. radialis indicis)."
+		},
+		"ulnar": {
+			"from": "Der größere Endast der A. brachialis; tief an der Kleinfingerseite des Unterarms mit dem N. ulnaris hinab, über das Handgelenk neben dem Erbsenbein (Guyon-Loge) in die Hohlhand als Arcus palmaris superficialis.",
+			"supplies": "Den tiefen Unterarm (A. interossea communis), das Handgelenk und die meisten Finger (Arcus palmaris superficialis und die Aa. digitales palmares communes und propriae).",
+			"injury": "Wird geschädigt, wenn der Handballen als Hammer benutzt wird (Hypothenar-Hammer-Syndrom): Die Arterie thrombosiert, und Ring- und Kleinfinger werden kalt, blass und schmerzhaft."
+		},
+		"ulnar_trunk": {
+			"from": "Die A. brachialis am Ellenbogen; an der Innenseite des Unterarms hinab.",
+			"supplies": "Den Unterarm, dann den Arcus palmaris superficialis."
+		},
+		"ulnar_recurrent": {
+			"from": "Die A. ulnaris direkt unterhalb des Ellenbogens; zurück hinauf zur Innenseite des Gelenks.",
+			"supplies": "Den Ellenbogen; trifft sich mit den Aa. collaterales ulnares."
+		},
+		"common_interosseous": {
+			"from": "Die A. ulnaris direkt unterhalb des Ellenbogens; ein kurzer Stamm, der sich in die A. interossea anterior und posterior teilt.",
+			"supplies": "Den tiefen Unterarm beiderseits der Membrana interossea."
+		},
+		"post_interosseous": {
+			"from": "Die A. interossea communis; nach hinten über den Oberrand der Membrana interossea; ihr rückläufiger Ast zieht zurück hinauf zum Ellenbogen.",
+			"supplies": "Die Streckmuskeln des Unterarms."
+		},
+		"dorsal_carpal_u": {
+			"from": "Die A. ulnaris am Handgelenk; um die Rückseite herum zum Rete carpale dorsale.",
+			"supplies": "Den Handgelenkrücken und den kleinen Finger."
+		},
+		"superficial_palmar_arch": {
+			"from": "Die A. ulnaris in der Hohlhand, vervollständigt durch einen Ast der A. radialis; direkt unter der Palmaraponeurose auf Höhe der Schwimmhaut des abgespreizten Daumens.",
+			"supplies": "Drei Aa. digitales palmares communes zu den Fingerzwischenräumen, die sich in die Aa. digitales palmares propriae entlang der Finger teilen.",
+			"injury": "Wird bei Schnittwunden der Hohlhand verletzt: Ein durchtrennter Bogen blutet aus beiden Enden, weil er von beiden Seiten gespeist wird."
+		},
+		"digital_a_hand": {
+			"from": "Die Hohlhandbögen (Aa. digitales palmares, je eine an jeder Seite jedes Fingers) und das Rete carpale dorsale (Aa. metacarpales dorsales und Aa. digitales dorsales).",
+			"supplies": "Die Finger: Die palmaren sind die Hauptversorgung und verlaufen neben den Fingernerven.",
+			"injury": "Eine ihrer beiden Aa. digitales palmares reicht aus, um einen Finger am Leben zu erhalten, daher schließen Chirurgen beim Wiederannähen eines abgetrennten Fingers (Replantation) mindestens eine an."
+		},
+		"forearm_deep_v": {
+			"from": "Venenpaare (Venae comitantes) neben der A. radialis und der A. ulnaris, von den Arcus venosi palmares hinauf zum Ellenbogen, wo sie sich zu den Vv. brachiales vereinigen.",
+			"drains": "Den tiefen Unterarm und die Hand."
+		},
+		"median_antebrachial_v": {
+			"from": "Der Plexus venosus palmaris; in der Mitte der Unterarmvorderseite hinauf in die V. basilica oder die V. mediana cubiti.",
+			"drains": "Die Hohlhand und die Vorderseite des Unterarms."
+		},
+		"dorsal_venous_network": {
+			"from": "Die Vv. digitales dorsales, die sich auf dem Handrücken zu einem Netz vereinigen, das an der Daumenseite zur V. cephalica und an der Kleinfingerseite zur V. basilica wird.",
+			"drains": "Die Finger und den Handrücken.",
+			"injury": "Eine häufige Stelle für eine Venenkanüle: Ihre Venen sind gut zu sehen, aber sie verrutschen leicht, und es entstehen leicht Blutergüsse."
+		},
+		"palmar_venous": {
+			"from": "Mit den arteriellen Hohlhandbögen, aus den Vv. digitales palmares, in die Vv. radiales und ulnares.",
+			"drains": "Die Hohlhand und die Finger."
+		},
+		"femoral": {
+			"from": "Die A. iliaca externa, die beim Durchtritt unter dem Leistenband ihren Namen wechselt, am Mittelpunkt der Leiste (auf halbem Weg zwischen Schambeinfuge und vorderem oberem Darmbeinstachel); durch das Trigonum femorale (Nerv, Arterie, Vene, von außen nach innen) und den Adduktorenkanal hinab, durch den Hiatus adductorius, wo sie zur A. poplitea wird.",
+			"supplies": "Den Oberschenkel: die A. profunda femoris (die meisten Oberschenkelmuskeln und den Femur), die Aa. circumflexae femoris (Hüfte) und kleine Äste zur Haut der Leiste und zum Unterbauch.",
+			"injury": "Der Leistenpuls; die Arterie, die für Angiographien und Herzkatheteruntersuchungen punktiert wird. Oft im Adduktorenkanal verschlossen, besonders bei Rauchern: Wadenschmerzen beim Gehen (Claudicatio)."
+		},
+		"femoral_trunk": {
+			"from": "Die A. iliaca externa unter dem Leistenband; den Oberschenkel hinab bis zum Hiatus adductorius.",
+			"supplies": "Die A. profunda femoris und den Oberschenkel; dann die A. poplitea."
+		},
+		"deep_femoral": {
+			"from": "Die Rückseite der A. femoralis 4 cm unterhalb des Leistenbands; hinter ihr zwischen M. pectineus und M. adductor longus hinab.",
+			"supplies": "Den größten Teil des Oberschenkels: die Adduktoren, die ischiokruralen Muskeln (Aa. perforantes) und den Femur, dazu die Aa. circumflexae femoris.",
+			"injury": "Hält das Bein am Leben, wenn die A. femoralis weiter unten verschlossen ist; blutet bei Frakturen des Femurschafts stark."
+		},
+		"circumflex_femoral": {
+			"from": "Die A. profunda femoris (manchmal die A. femoralis); um den Schenkelhals herum: die mediale nach hinten zwischen M. pectineus und M. iliopsoas, die laterale nach außen unter dem M. sartorius.",
+			"supplies": "Das Hüftgelenk sowie Kopf und Hals des Femurs (vor allem die mediale, über Retinakulumarterien am Hals hinauf); die laterale versorgt den M. quadriceps und das Knie (R. descendens).",
+			"injury": "Eine verschobene Schenkelhalsfraktur zerreißt die Retinakulumarterien, und der Hüftkopf kann absterben (avaskuläre Nekrose), daher wird bei älteren Menschen der Kopf oft ersetzt, statt mit Schrauben fixiert zu werden."
+		},
+		"perforating_a": {
+			"from": "Die A. profunda femoris; drei oder vier Äste, die den M. adductor magnus nahe am Femur durchbohren.",
+			"supplies": "Die ischiokruralen Muskeln und die Rückseite des Oberschenkels sowie den Femurschaft."
+		},
+		"superficial_femoral_br": {
+			"from": "Die A. femoralis direkt unterhalb des Leistenbands; kleine Äste nach oben über das Band und nach innen.",
+			"supplies": "Die Haut des Unterbauchs (A. epigastrica superficialis) sowie der Leiste und der Genitalien (Aa. pudendae externae)."
+		},
+		"femoral_v": {
+			"from": "Die V. poplitea, die am Hiatus adductorius ihren Namen wechselt; im Adduktorenkanal hinter der Arterie hinauf und durch das Trigonum femorale an ihrer Innenseite; wird unter dem Leistenband zur V. iliaca externa. Sie nimmt die V. profunda femoris und die V. saphena magna auf.",
+			"drains": "Das ganze Bein.",
+			"injury": "Eine tiefe Venenthrombose, die bis in sie reicht, wird am ehesten in die Lunge verschleppt. Im Notfall für zentrale Venenkatheter genutzt, direkt innen neben dem Femoralispuls."
+		},
+		"deep_femoral_v": {
+			"from": "Die Vv. perforantes und circumflexae des Oberschenkels; direkt unterhalb der Leiste in die V. femoralis.",
+			"drains": "Den tiefen Oberschenkel."
+		},
+		"great_saphenous": {
+			"from": "Das innere Ende des Arcus venosus dorsalis pedis; vor dem Innenknöchel, an der Innenseite des Unterschenkels eine Handbreit hinter der Kniescheibe und an der Innenseite des Oberschenkels hinauf, durch den Hiatus saphenus der Faszie in die V. femoralis 4 cm unterhalb des Leistenbands.",
+			"drains": "Die Haut an der Innenseite von Unterschenkel und Oberschenkel, den Unterbauch und die Genitalien (über ihre Zuflüsse in der Leiste).",
+			"injury": "Die längste Vene des Körpers, die für Bypässe am Herzen entnommen wird. Versagende Klappen in ihr verursachen Krampfadern. Am Knöchel kann sie für einen Notfallzugang freigelegt werden; der N. saphenus verläuft neben ihr."
+		},
+		"circumflex_femoral_v": {
+			"from": "Mit den Arterien um den Schenkelhals herum; in die V. profunda femoris oder die V. femoralis.",
+			"drains": "Die Hüftregion."
+		},
+		"external_pudendal_v": {
+			"from": "Die Genitalien und die Leiste; nahe ihrem Ende in die V. saphena magna.",
+			"drains": "Die Haut der Genitalien und des Unterbauchs."
+		},
+		"superficial_epigastric_v": {
+			"from": "Die untere Bauchwand; am Hiatus saphenus in die V. saphena magna.",
+			"drains": "Die Haut des Unterbauchs; verbunden mit den Brustwandvenen und über den Nabel mit dem Pfortadersystem."
+		},
+		"perforating_v": {
+			"from": "Kurze Venen, die von den oberflächlichen Venen (Systeme der V. saphena magna und parva) durch die tiefe Faszie zu den tiefen Venen ziehen, mit Klappen, die nur einen Fluss nach innen zulassen.",
+			"drains": "Blut aus den oberflächlichen in die tiefen Venen.",
+			"injury": "Undichte Perforansvenen drücken Blut nach außen und verursachen Krampfadern und Unterschenkelgeschwüre."
+		},
+		"popliteal_a": {
+			"from": "Die A. femoralis, die am Hiatus adductorius ihren Namen wechselt; gerade durch die Kniekehle hinab als tiefste Struktur der Fossa poplitea (Arterie, Vene, Nerv von tief nach oberflächlich), teilt sich am Unterrand des M. popliteus in die A. tibialis anterior und die A. tibialis posterior.",
+			"supplies": "Das Kniegelenk (fünf Aa. geniculares) und die Wadenmuskeln (Aa. surales).",
+			"injury": "Ihr Puls ist schwer zu tasten. Aneurysmen hier sind die häufigsten an den Gliedmaßen und können thrombosieren, wodurch der Unterschenkel von der Blutzufuhr abgeschnitten wird. Reißt bei Knieluxationen."
+		},
+		"genicular_a": {
+			"from": "Die A. poplitea: ein oberes und ein unteres Paar (medial und lateral), die sich um das Knie winden, und die mittlere ins Gelenk; sie treffen sich in einem Netz über der Kniescheibe (Rete patellae), zusammen mit der A. descendens genus aus der A. femoralis.",
+			"supplies": "Das Kniegelenk, die Kreuzbänder (A. media genus) und die Kniescheibe; eine Umgehung um die A. poplitea, wenn das Knie gebeugt ist."
+		},
+		"anterior_tibial": {
+			"from": "Der kleinere Endast der A. poplitea; nach vorn durch eine Lücke am oberen Ende der Membrana interossea, an ihrer Vorderseite zwischen M. tibialis anterior und M. extensor hallucis longus hinab, über das Sprunggelenk, wo sie zur A. dorsalis pedis wird.",
+			"supplies": "Die Vorderseite des Unterschenkels (die Extensorenloge) und das Sprunggelenk.",
+			"injury": "Ihre Loge (die Vorderseite des Unterschenkels) ist nach einem Unterschenkelbruch am häufigsten vom Kompartmentsyndrom betroffen. Das frühe Zeichen ist starker Schmerz, der bei Dehnung der Zehen zunimmt; der Puls ist meist noch tastbar."
+		},
+		"post_tibial": {
+			"from": "Der größere Endast der A. poplitea; an der Rückseite der Wade unter dem M. soleus mit dem N. tibialis hinab, hinter dem Innenknöchel zwischen den Beugesehnen (der Nerv direkt dahinter), teilt sich unter dem Retinaculum musculorum flexorum in die A. plantaris medialis und die A. plantaris lateralis.",
+			"supplies": "Die Rückseite der Wade (und über die A. fibularis die Außenseite der Wade), die Ferse (Rr. calcanei) und die Fußsohle.",
+			"injury": "Tastbar auf halbem Weg zwischen Innenknöchel und Achillessehne; einer der beiden Fußpulse, die bei Menschen mit Diabetes und bei Rauchern geprüft werden."
+		},
+		"post_tibial_trunk": {
+			"from": "Die A. poplitea unterhalb des M. popliteus; die Wade hinab bis hinter den Innenknöchel.",
+			"supplies": "Die Wade, dann die Aa. plantares."
+		},
+		"calcaneal_pt": {
+			"from": "Die A. tibialis posterior direkt oberhalb des Sprunggelenks; nach hinten zur Ferse.",
+			"supplies": "Das Fersenpolster und die Haut der Ferse.",
+			"injury": "Ist die A. tibialis posterior erkrankt, heilt ein Fersengeschwür schlecht."
+		},
+		"fibular_a": {
+			"from": "Die A. tibialis posterior direkt unterhalb des Knies; an der Rückseite der Wade dicht am Wadenbein unter dem M. flexor hallucis longus hinab, endet in Rr. calcanei zur äußeren Ferse.",
+			"supplies": "Die Außenseite der Wade (Fibularismuskeln, durch das Septum), das Wadenbein und die äußere Ferse; ein R. perforans versorgt die Vorderseite des Sprunggelenks.",
+			"injury": "Bei Menschen mit Diabetes oft die letzte offene Arterie im Unterschenkel; der Fibulalappen zur Kieferrekonstruktion wird an ihr gehoben."
+		},
+		"dorsalis_pedis": {
+			"from": "Die A. tibialis anterior, die am Sprunggelenk ihren Namen wechselt; über den Fußrücken direkt lateral der Sehne des M. extensor hallucis longus, zwischen den ersten beiden Mittelfußknochen hindurch (A. plantaris profunda), um den Plantarbogen zu vervollständigen.",
+			"supplies": "Den Fußrücken (A. tarsalis lateralis und A. arcuata, Aa. metatarsales dorsales und Aa. digitales dorsales) und den Plantarbogen.",
+			"injury": "Der andere Fußpuls, auf dem Fußrücken neben der Großzehensehne tastbar; bei manchen gesunden Menschen ist er gar nicht zu tasten."
+		},
+		"dp_trunk": {
+			"from": "Die A. tibialis anterior am Sprunggelenk; über den Fußrücken.",
+			"supplies": "Gibt die A. tarsalis lateralis und die A. arcuata ab und taucht dann in die Fußsohle."
+		},
+		"lateral_tarsal": {
+			"from": "Die A. dorsalis pedis nahe dem Sprunggelenk; nach außen unter dem kurzen Zehenstrecker.",
+			"supplies": "Die äußeren Fußwurzelknochen und den M. extensor digitorum brevis."
+		},
+		"arcuate_a": {
+			"from": "Die A. dorsalis pedis an der Basis der Mittelfußknochen; bogenförmig nach außen über sie hinweg; ihre Aa. metatarsales dorsales ziehen zu den Zehenzwischenräumen und teilen sich in Aa. digitales dorsales.",
+			"supplies": "Den Fußrücken und die Zehenrücken."
+		},
+		"deep_plantar_a": {
+			"from": "Das Ende der A. dorsalis pedis; gerade nach unten zwischen erstem und zweitem Mittelfußknochen in die Fußsohle.",
+			"supplies": "Vervollständigt den Plantarbogen, indem sie sich mit der A. plantaris lateralis verbindet, und versorgt die Großzehe."
+		},
+		"plantar": {
+			"from": "Die A. tibialis posterior, die sich unter dem Retinaculum musculorum flexorum hinter dem Innenknöchel teilt: die A. plantaris medialis entlang der inneren Fußsohle, die A. plantaris lateralis quer zur Außenseite und dann als Plantarbogen zurück nach innen, ergänzt durch die A. plantaris profunda vom Fußrücken.",
+			"supplies": "Die Fußsohle und die Zehen: Der Plantarbogen gibt Aa. metatarsales plantares ab, die sich in die Zehenarterien teilen.",
+			"injury": "Die Fußsohle wird von der A. tibialis posterior versorgt, daher heilen Geschwüre an der Sohle schlecht, wenn diese Arterie verschlossen ist (wie oft bei Diabetes)."
+		},
+		"medial_plantar_a": {
+			"from": "Die A. tibialis posterior unter dem Retinaculum musculorum flexorum, der kleinere Ast; an der inneren Fußsohle unter dem M. abductor hallucis entlang.",
+			"supplies": "Die innere Fußsohle und die Großzehe."
+		},
+		"lateral_plantar_a": {
+			"from": "Die A. tibialis posterior, der größere Ast; schräg über die Fußsohle zur Basis des fünften Mittelfußknochens, dann als Plantarbogen nach innen gebogen.",
+			"supplies": "Die äußere Fußsohle und die kleinen Zehen; den Plantarbogen."
+		},
+		"plantar_arch": {
+			"from": "Die A. plantaris lateralis, die sich über die Basen der Mittelfußknochen biegt, vervollständigt durch die A. plantaris profunda; vier Aa. metatarsales plantares ziehen nach vorn, verbinden sich mit den dorsalen (Rr. perforantes) und teilen sich in die Aa. digitales plantares communes und propriae.",
+			"supplies": "Die Zehen und den vorderen Teil der Fußsohle."
+		},
+		"popliteal_v": {
+			"from": "Die Vv. tibiales anteriores und posteriores, die sich am Unterrand des M. popliteus vereinigen; durch die Kniekehle hinauf zwischen der Arterie (tief) und dem N. tibialis (oberflächlich), wird am Hiatus adductorius zur V. femoralis. Sie nimmt die V. saphena parva auf.",
+			"drains": "Das ganze Bein unterhalb des Knies.",
+			"injury": "Eine der tiefen Venen, die per Ultraschall auf ein Gerinnsel (tiefe Venenthrombose) untersucht werden; eine Baker-Zyste kann auf sie drücken."
+		},
+		"small_saphenous": {
+			"from": "Das äußere Ende des Arcus venosus dorsalis pedis; hinter dem Außenknöchel, in der Mittellinie der Wade mit dem N. suralis hinauf, durchbohrt die Faszie und mündet hinter dem Knie in die V. poplitea.",
+			"drains": "Die Haut des äußeren Fußes und der Rückseite der Wade.",
+			"injury": "Ihre versagenden Klappen verursachen Krampfadern an der Rückseite der Wade; der N. suralis neben ihr ist gefährdet, wenn die Vene gestrippt wird."
+		},
+		"deep_leg_v": {
+			"from": "Venenpaare neben der A. tibialis anterior, der A. tibialis posterior und der A. fibularis, vom Fuß hinauf, wo sie sich zur V. poplitea vereinigen; mit Klappen versehen und bei jedem Schritt von der Wadenmuskelpumpe leergedrückt.",
+			"drains": "Die tiefe Wade und den Fuß.",
+			"injury": "Hier beginnen tiefe Venenthrombosen meist (in der Wade, nach Immobilität, Operationen, langen Flügen oder unter der Antibabypille); Gerinnsel, die über das Knie hinauf wachsen, können in die Lunge verschleppt werden."
+		},
+		"genicular_v": {
+			"from": "Mit den Aa. geniculares um das Knie herum; in die V. poplitea.",
+			"drains": "Das Kniegelenk."
+		},
+		"dorsal_venous_arch": {
+			"from": "Die Vv. digitales und metatarsales dorsales der Zehen, die sich in einem Bogen über den Mittelfußknochen auf dem Fußrücken vereinigen; sein inneres Ende wird zur V. saphena magna, sein äußeres zur V. saphena parva.",
+			"drains": "Die Zehen und den Fußrücken.",
+			"injury": "Auf dem Fußrücken sichtbar und für Venenkanülen genutzt, wenn die Armvenen nicht nutzbar sind."
+		},
+		"plantar_v": {
+			"from": "Die Vv. digitales und metatarsales plantares in einen tiefen Plantarbogen, dann die Vv. plantares mediales und laterales hinter dem Innenknöchel in die Vv. tibiales posteriores.",
+			"drains": "Die Fußsohle.",
+			"injury": "Das plantare Venengeflecht ist eine Pumpe: Bei jedem Schritt ausgepresst, drückt es Blut das Bein hinauf; ein Grund, warum Gehen hilft, tiefen Venenthrombosen vorzubeugen."
+		}
+	}
+}

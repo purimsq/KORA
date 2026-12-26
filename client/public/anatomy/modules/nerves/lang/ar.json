@@ -1,0 +1,1739 @@
+{
+	"ui": {
+		"canvas_aria": "أعصاب ثلاثية الأبعاد. اسحب للتدوير، ومرّر أو اقرص للتكبير، وانقر على عصب لتحديده.",
+		"loading_name": "الأعصاب",
+		"sub": "تعلّم كل عصب في الجسم",
+		"review_hint": "انقر على أي عصب لترى اسمه.",
+		"voice_title": "الأوامر الصوتية (V)، بالإنجليزية فقط. قل منطقة، مثل “left arm” أو “head” أو “spine” أو “whole body”.",
+		"layer_2": "الكل",
+		"layer_3": "الكل",
+		"layer_1_title": "",
+		"layer_2_title": "",
+		"xray_title": "انظر عبر كل شيء وانقر على العصب تحته (X)",
+		"peel_title": "انقر على عصب لإخفائه ورؤية ما يمر تحته. Shift مع النقر يفعل الشيء نفسه.",
+		"bones_title": "إظهار الهيكل العظمي والدماغ والأعضاء التي تمر بها الأعصاب أو إخفاؤها (B)",
+		"view_hint_narrow": "التكبير يحرّك الكاميرا فقط؛ والأسئلة مستمرة. الأشعة السينية تتيح لمس عصب عبر أي شيء أمامه. وضع التقشير يخفي العصب الذي تلمسه.",
+		"bones": "الأعصاب",
+		"set_names": "الرئيسية 50",
+		"set_all": "الكل 127",
+		"set_hint_names": "الأعصاب الـ50 التي تدرّسها مقررات التشريح بأسمائها: الأعصاب القحفية الـ12، والضفائر، وأعصاب الأطراف الكبيرة. أي فرع من العصب يُحتسب له.",
+		"set_hint_all": "كل عصب وفرع في النموذج، 127 في المجموع، يُسأل عنها واحدًا واحدًا.",
+		"find_bone": "ابحث عن عصب",
+		"search_ph": "مثلًا: vagus، sciatic، median",
+		"what_all": "الانتقال إلى الـ127 كلها",
+		"what_names": "الانتقال إلى الـ50 الرئيسية",
+		"ctx_cns": "هذا: {name}. أجزاؤه في Brain Atlas.",
+		"ctx_organ": "هذا: {name}. ليس من الأعصاب.",
+		"ctx_other": "هذا ليس من الأعصاب.",
+		"thats_the_reveal": "هذا: {name}. انقر على العصب المضيء.",
+		"zoom_spine": "العمود الفقري",
+		"zoom_trunk": "الجذع",
+		"zoom_plexus": "الضفيرة",
+		"zoom_thigh": "الورك والفخذ",
+		"zoom_face": "الوجه والفك",
+		"one_plexus": [
+			"الضفيرة اليسرى",
+			"الضفيرة اليمنى"
+		],
+		"voice_listening": "أستمع… قل “left arm” أو “head” أو “spine” أو “whole body” (بالإنجليزية)",
+		"study_meta": "{i} من {n} · ← → للتنقل، وانقر على أي عصب، وEsc للإلغاء",
+		"peek_meta": "ليس في المجموعة الرئيسية: اضبط الأعصاب على الكل 127 لتُسأل عنه · ← → للعودة إلى القائمة",
+		"no_bones": "لا أعصاب في هذا الاختيار",
+		"reveal_eyebrow": "ها هو. انقر على العصب المضيء",
+		"hint_study": "تنقّل بين الأعصاب بالأسهم أو انقر على أي عصب لترى اسمه ومن أين يخرج وما يغذيه. Esc يلغي التحديد. بلا نقاط.",
+		"hint_practice": "جد كل عصب. الأخطاء تعود بعد بضعة أسئلة حتى تصيبها. الأعصاب رفيعة: يمكنك النقر بجانب العصب قليلًا وستصيبه.",
+		"hint_test": "كل عصب مرة واحدة، مع احتساب الوقت، وبلا مساعدة. تُحفظ أفضل نتيجة لك في هذا المتصفح.",
+		"hints_hint_on": "الأسماء تقول وظيفة العصب، مثل “Ulnar nerve (عصب “صعقة المرفق”)” و“Trochlear nerve (IV، يوجّه النظر إلى الأسفل والداخل)”.",
+		"hints_hint_off": "الأسماء التشريحية وحدها، مثل “Ulnar nerve” و“Trochlear nerve (IV)”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> التكبير (مرة أخرى لليسار، ثم لليمين) · <kbd>Esc</kbd> إلغاء التحديد، ثم التصغير · <kbd>V</kbd> الأوامر الصوتية · <kbd>H</kbd> التلميحات · <kbd>X</kbd> الأشعة السينية · <kbd>B</kbd> العظام · <kbd>C</kbd> عرض نظيف · <kbd>R</kbd> إعادة العرض",
+		"peel_on": "وضع التقشير مفعّل: النقر على عصب يخفيه.",
+		"layer_toast": [
+			"",
+			"",
+			""
+		],
+		"injury": "الإصابة:"
+	},
+	"units": {
+		"cn1": [
+			"Olfactory nerve (I، الشم)",
+			"Olfactory nerve (I)"
+		],
+		"cn2": [
+			"Optic nerve (II، البصر)",
+			"Optic nerve (II)"
+		],
+		"cn3": [
+			"Oculomotor nerve (III، معظم حركات العين)",
+			"Oculomotor nerve (III)"
+		],
+		"cn4": [
+			"Trochlear nerve (IV، يوجّه النظر إلى الأسفل والداخل)",
+			"Trochlear nerve (IV)"
+		],
+		"cn5": [
+			"Trigeminal nerve (V، الجذع)",
+			"Trigeminal nerve (V)"
+		],
+		"cn5_sensory_root": [
+			"Sensory root of the trigeminal nerve",
+			"Sensory root of trigeminal nerve"
+		],
+		"cn5_motor_root": [
+			"Motor root of the trigeminal nerve",
+			"Motor root of trigeminal nerve"
+		],
+		"cn6": [
+			"Abducens nerve (VI، يوجّه النظر إلى الخارج)",
+			"Abducens nerve (VI)"
+		],
+		"cn7": [
+			"Facial nerve (VII، الجذع)",
+			"Facial nerve (VII)"
+		],
+		"chorda_tympani": [
+			"Chorda tympani (فرع التذوق من العصب الوجهي)",
+			"Chorda tympani"
+		],
+		"cn8": [
+			"Vestibulocochlear nerve (VIII، الجذع)",
+			"Vestibulocochlear nerve (VIII)"
+		],
+		"vestibular_n": [
+			"Vestibular nerve (التوازن)",
+			"Vestibular nerve"
+		],
+		"cochlear_n": [
+			"Cochlear nerve (السمع)",
+			"Cochlear nerve"
+		],
+		"cn9": [
+			"Glossopharyngeal nerve (IX، البلعوم والتذوق في مؤخرة اللسان)",
+			"Glossopharyngeal nerve (IX)"
+		],
+		"cn10": [
+			"Vagus nerve (X، “العصب الجوّال” إلى القلب والأمعاء)",
+			"Vagus nerve (X)"
+		],
+		"cn11": [
+			"Accessory nerve (XI، يرفع الكتفين ويدير الرأس)",
+			"Accessory nerve (XI)"
+		],
+		"cn12": [
+			"Hypoglossal nerve (XII، يحرّك اللسان)",
+			"Hypoglossal nerve (XII)"
+		],
+		"ophthalmic_n": [
+			"Ophthalmic nerve (V1)",
+			"Ophthalmic nerve"
+		],
+		"maxillary_n": [
+			"Maxillary nerve (V2)",
+			"Maxillary nerve"
+		],
+		"meningeal_maxillary": [
+			"Meningeal branch of the maxillary nerve",
+			"Meningeal branch of maxillary nerve"
+		],
+		"mandibular_ant_div": [
+			"Anterior division of the mandibular nerve (إلى عضلات المضغ)",
+			"Anterior division of mandibular nerve"
+		],
+		"mandibular_post_div": [
+			"Posterior division of the mandibular nerve (إلى اللسان والأسنان والذقن)",
+			"Posterior division of mandibular nerve"
+		],
+		"buccal_n": [
+			"Buccal nerve (الخد)",
+			"Buccal nerve"
+		],
+		"lingual_n": [
+			"Lingual nerve (إحساس اللسان)",
+			"Lingual nerve"
+		],
+		"inferior_alveolar": [
+			"Inferior alveolar nerve (الأسنان السفلية، “عصب طبيب الأسنان”)",
+			"Inferior alveolar nerve"
+		],
+		"mental_n": [
+			"Mental nerve (الذقن والشفة السفلى)",
+			"Mental nerve"
+		],
+		"n_mylohyoid": [
+			"Nerve to the mylohyoid (أرضية الفم)",
+			"Nerve to mylohyoid"
+		],
+		"anterior_root": [
+			"Anterior roots of the spinal nerves (حركية، خارجة من الحبل الشوكي)",
+			"Anterior roots of spinal nerves"
+		],
+		"posterior_root": [
+			"Posterior roots of the spinal nerves (حسية، داخلة إلى الحبل الشوكي)",
+			"Posterior roots of spinal nerves"
+		],
+		"cauda_equina": [
+			"Cauda equina (“ذيل الفرس” من الجذور تحت الحبل الشوكي)",
+			"Cauda equina"
+		],
+		"intercostal_nn": [
+			"Intercostal nerves (بين الأضلاع)",
+			"Intercostal nerves"
+		],
+		"sympathetic_trunk": [
+			"Sympathetic trunk"
+		],
+		"sympathetic_ganglia": [
+			"Ganglia of the sympathetic trunk (الخرزات على السلسلة)",
+			"Ganglia of sympathetic trunk"
+		],
+		"sympathetic_nn": [
+			"Sympathetic nerves (فروع من الجذع)",
+			"Sympathetic nerves"
+		],
+		"iliohypogastric": [
+			"Iliohypogastric nerve (جدار أسفل البطن)",
+			"Iliohypogastric nerve"
+		],
+		"ilioinguinal": [
+			"Ilioinguinal nerve (المغبن)",
+			"Ilioinguinal nerve"
+		],
+		"genitofemoral_n": [
+			"Genitofemoral nerve (الجذع)",
+			"Genitofemoral nerve"
+		],
+		"genital_br": [
+			"Genital branch of the genitofemoral nerve",
+			"Genital branch of genitofemoral nerve"
+		],
+		"femoral_br_gf": [
+			"Femoral branch of the genitofemoral nerve (الجلد تحت ثنية المغبن)",
+			"Femoral branch of genitofemoral nerve"
+		],
+		"pudendal": [
+			"Pudendal nerve (العجان)",
+			"Pudendal nerve"
+		],
+		"bp_roots": [
+			"Roots of the brachial plexus (C5–T1)",
+			"Roots of brachial plexus"
+		],
+		"bp_sup_trunk": [
+			"Superior trunk of the brachial plexus (C5–C6)",
+			"Superior trunk of brachial plexus"
+		],
+		"bp_mid_trunk": [
+			"Middle trunk of the brachial plexus (C7)",
+			"Middle trunk of brachial plexus"
+		],
+		"bp_inf_trunk": [
+			"Inferior trunk of the brachial plexus (C8–T1)",
+			"Inferior trunk of brachial plexus"
+		],
+		"bp_sup_ant": [
+			"Anterior division of the superior trunk",
+			"Anterior division of superior trunk"
+		],
+		"bp_sup_post": [
+			"Posterior division of the superior trunk",
+			"Posterior division of superior trunk"
+		],
+		"bp_mid_ant": [
+			"Anterior division of the middle trunk",
+			"Anterior division of middle trunk"
+		],
+		"bp_mid_post": [
+			"Posterior division of the middle trunk",
+			"Posterior division of middle trunk"
+		],
+		"bp_inf_ant": [
+			"Anterior division of the inferior trunk",
+			"Anterior division of inferior trunk"
+		],
+		"bp_inf_post": [
+			"Posterior division of the inferior trunk",
+			"Posterior division of inferior trunk"
+		],
+		"posterior_cord": [
+			"Posterior cord of the brachial plexus (يعطي العصب الكعبري والعصب الإبطي)",
+			"Posterior cord of brachial plexus"
+		],
+		"dorsal_scapular": [
+			"Dorsal scapular nerve (المعينية)",
+			"Dorsal scapular nerve"
+		],
+		"long_thoracic": [
+			"Long thoracic nerve (serratus anterior، الكتف المجنّحة)",
+			"Long thoracic nerve"
+		],
+		"suprascapular": [
+			"Suprascapular nerve (supraspinatus و infraspinatus)",
+			"Suprascapular nerve"
+		],
+		"subclavian_n": [
+			"Subclavian nerve (العضلة subclavius)",
+			"Subclavian nerve"
+		],
+		"lateral_pectoral": [
+			"Lateral pectoral nerve (الصدرية الكبرى)",
+			"Lateral pectoral nerve"
+		],
+		"medial_pectoral": [
+			"Medial pectoral nerve (الصدرية الصغرى والكبرى)",
+			"Medial pectoral nerve"
+		],
+		"sup_subscapular": [
+			"Superior subscapular nerve (subscapularis)",
+			"Superior subscapular nerve"
+		],
+		"inf_subscapular": [
+			"Inferior subscapular nerve (subscapularis و teres major)",
+			"Inferior subscapular nerve"
+		],
+		"thoracodorsal": [
+			"Thoracodorsal nerve (المجنص)",
+			"Thoracodorsal nerve"
+		],
+		"axillary_n": [
+			"Axillary nerve (الجذع)",
+			"Axillary nerve"
+		],
+		"axillary_muscular": [
+			"Muscular branches of the axillary nerve (الدالية، teres minor)",
+			"Muscular branches of axillary nerve"
+		],
+		"sup_lat_brachial_cut": [
+			"Superior lateral brachial cutaneous nerve (الجلد فوق الدالية)",
+			"Superior lateral brachial cutaneous nerve"
+		],
+		"musculocutaneous_n": [
+			"Musculocutaneous nerve (الجذع)",
+			"Musculocutaneous nerve"
+		],
+		"lat_antebrachial_cut": [
+			"Lateral antebrachial cutaneous nerve (جلد الجهة الخارجية للساعد)",
+			"Lateral antebrachial cutaneous nerve"
+		],
+		"median_n": [
+			"Median nerve (الجذع)",
+			"Median nerve"
+		],
+		"ulnar_n": [
+			"Ulnar nerve (الجذع)",
+			"Ulnar nerve"
+		],
+		"radial_n": [
+			"Radial nerve (الجذع)",
+			"Radial nerve"
+		],
+		"radial_muscular": [
+			"Muscular branches of the radial nerve (العضلة ثلاثية الرؤوس)",
+			"Muscular branches of radial nerve"
+		],
+		"inf_lat_brachial_cut": [
+			"Inferior lateral brachial cutaneous nerve (جلد الجهة الخارجية لأسفل العضد)",
+			"Inferior lateral brachial cutaneous nerve"
+		],
+		"post_antebrachial_cut": [
+			"Posterior antebrachial cutaneous nerve (جلد خلف الساعد)",
+			"Posterior antebrachial cutaneous nerve"
+		],
+		"medial_brachial_cut": [
+			"Medial brachial cutaneous nerve (جلد الجهة الداخلية للعضد)",
+			"Medial brachial cutaneous nerve"
+		],
+		"med_antebrachial_cut_n": [
+			"Medial antebrachial cutaneous nerve (الجذع)",
+			"Medial antebrachial cutaneous nerve"
+		],
+		"med_antebrachial_ant": [
+			"Anterior branch of the medial antebrachial cutaneous nerve",
+			"Anterior branch of medial antebrachial cutaneous nerve"
+		],
+		"med_antebrachial_post": [
+			"Posterior branch of the medial antebrachial cutaneous nerve",
+			"Posterior branch of medial antebrachial cutaneous nerve"
+		],
+		"ant_interosseous": [
+			"Anterior interosseous nerve (قابضات الساعد العميقة)",
+			"Anterior interosseous nerve"
+		],
+		"median_muscular": [
+			"Muscular branches of the median nerve (قابضات الساعد، عضلات الإبهام)",
+			"Muscular branches of median nerve"
+		],
+		"palmar_br_median": [
+			"Palmar branch of the median nerve (جلد راحة اليد)",
+			"Palmar branch of median nerve"
+		],
+		"common_palmar_median": [
+			"Common palmar digital branches of the median nerve",
+			"Common palmar digital branches of median nerve"
+		],
+		"proper_palmar_median": [
+			"Proper palmar digital branches of the median nerve (من الإبهام حتى نصف البنصر)",
+			"Proper palmar digital branches of median nerve"
+		],
+		"median_ulnar_comm": [
+			"Communicating branch between the median and ulnar nerves",
+			"Communicating branch of median nerve with ulnar nerve"
+		],
+		"ulnar_muscular": [
+			"Muscular branches of the ulnar nerve (flexor carpi ulnaris)",
+			"Muscular branches of ulnar nerve"
+		],
+		"palmar_br_ulnar": [
+			"Palmar branch of the ulnar nerve",
+			"Palmar branch of ulnar nerve"
+		],
+		"dorsal_br_ulnar": [
+			"Dorsal branch of the ulnar nerve (ظهر اليد)",
+			"Dorsal branch of ulnar nerve"
+		],
+		"dorsal_digital_ulnar": [
+			"Dorsal digital branches of the ulnar nerve",
+			"Dorsal digital branches of ulnar nerve"
+		],
+		"superficial_br_ulnar": [
+			"Superficial branch of the ulnar nerve (جلد جهة الخنصر)",
+			"Superficial branch of ulnar nerve"
+		],
+		"deep_br_ulnar": [
+			"Deep branch of the ulnar nerve (عضلات اليد الصغيرة)",
+			"Deep branch of ulnar nerve"
+		],
+		"common_palmar_ulnar": [
+			"Common palmar digital branches of the ulnar nerve",
+			"Common palmar digital branches of ulnar nerve"
+		],
+		"proper_palmar_ulnar": [
+			"Proper palmar digital branches of the ulnar nerve (الخنصر ونصف البنصر)",
+			"Proper palmar digital branches of ulnar nerve"
+		],
+		"deep_br_radial": [
+			"Deep branch of the radial nerve (إلى داخل العضلة supinator)",
+			"Deep branch of radial nerve"
+		],
+		"post_interosseous": [
+			"Posterior interosseous nerve (باسطات الساعد)",
+			"Posterior interosseous nerve"
+		],
+		"superficial_br_radial": [
+			"Superficial branch of the radial nerve (ظهر جهة الإبهام)",
+			"Superficial branch of radial nerve"
+		],
+		"dorsal_digital_radial": [
+			"Dorsal digital branches of the radial nerve",
+			"Dorsal digital branches of radial nerve"
+		],
+		"femoral_n": [
+			"Femoral nerve (الجذع)",
+			"Femoral nerve"
+		],
+		"ant_cut_femoral": [
+			"Anterior cutaneous branches of the femoral nerve (جلد مقدمة الفخذ)",
+			"Anterior cutaneous branches of femoral nerve"
+		],
+		"lat_fem_cut": [
+			"Lateral femoral cutaneous nerve (جلد الجهة الخارجية للفخذ)",
+			"Lateral femoral cutaneous nerve"
+		],
+		"obturator_n": [
+			"Obturator nerve (الجذع)",
+			"Obturator nerve"
+		],
+		"obturator_ant": [
+			"Anterior branch of the obturator nerve",
+			"Anterior branch of obturator nerve"
+		],
+		"obturator_post": [
+			"Posterior branch of the obturator nerve",
+			"Posterior branch of obturator nerve"
+		],
+		"sciatic": [
+			"Sciatic nerve (العصب الكبير النازل في خلف الفخذ)",
+			"Sciatic nerve"
+		],
+		"post_fem_cut_n": [
+			"Posterior femoral cutaneous nerve (الجذع)",
+			"Posterior femoral cutaneous nerve"
+		],
+		"post_fem_cut_ant_root": [
+			"Anterior root of the posterior femoral cutaneous nerve",
+			"Anterior root of posterior femoral cutaneous nerve"
+		],
+		"post_fem_cut_post_root": [
+			"Posterior root of the posterior femoral cutaneous nerve",
+			"Posterior root of posterior femoral cutaneous nerve"
+		],
+		"superior_gluteal": [
+			"Superior gluteal nerve (glute med و min، عصب “هبوط الحوض”)",
+			"Superior gluteal nerve"
+		],
+		"n_piriformis": [
+			"Nerve to the piriformis",
+			"Nerve to piriformis"
+		],
+		"n_quadratus_femoris": [
+			"Nerve to the quadratus femoris",
+			"Nerve to quadratus femoris"
+		],
+		"saphenous_n": [
+			"Saphenous nerve (الجذع)",
+			"Saphenous nerve"
+		],
+		"infrapatellar_saph": [
+			"Infrapatellar branch of the saphenous nerve (الجلد تحت الرضفة)",
+			"Infrapatellar branch of saphenous nerve"
+		],
+		"medial_crural_cut": [
+			"Medial crural cutaneous branches of the saphenous nerve (جلد الجهة الداخلية للساق)",
+			"Medial crural cutaneous branches of saphenous nerve"
+		],
+		"tibial_n": [
+			"Tibial nerve (الجذع)",
+			"Tibial nerve"
+		],
+		"medial_sural_cut": [
+			"Medial sural cutaneous nerve (يخرج من العصب الظنبوبي وينضم إلى العصب الربلي)",
+			"Medial sural cutaneous nerve"
+		],
+		"common_fibular_n": [
+			"Common fibular nerve (الجذع، حول عنق الشظية)",
+			"Common fibular nerve"
+		],
+		"sural_comm": [
+			"Sural communicating branch of the common fibular nerve",
+			"Sural communicating branch of common fibular nerve"
+		],
+		"sural_n": [
+			"Sural nerve (الجذع)",
+			"Sural nerve"
+		],
+		"superficial_fibular_n": [
+			"Superficial fibular nerve (الجذع)",
+			"Superficial fibular nerve"
+		],
+		"deep_fibular_n": [
+			"Deep fibular nerve (الجذع)",
+			"Deep fibular nerve"
+		],
+		"deep_fibular_muscular": [
+			"Muscular branches of the deep fibular nerve (tibialis anterior، باسطات الأصابع)",
+			"Muscular branches of deep fibular nerve"
+		],
+		"medial_dorsal_cut_foot": [
+			"Medial dorsal cutaneous nerve of the foot",
+			"Medial dorsal cutaneous nerve of foot"
+		],
+		"intermediate_dorsal_cut_foot": [
+			"Intermediate dorsal cutaneous nerve of the foot",
+			"Intermediate dorsal cutaneous nerve of foot"
+		],
+		"dorsal_digital_sup_fib": [
+			"Dorsal digital branches of the superficial fibular nerve",
+			"Dorsal digital branches of superficial fibular nerve"
+		],
+		"dorsal_digital_deep_fib": [
+			"Dorsal digital branches of the deep fibular nerve (الوترة بين الإبهام والإصبع الثانية)",
+			"Dorsal digital branches of deep fibular nerve"
+		],
+		"medial_plantar_n": [
+			"Medial plantar nerve (الجذع)",
+			"Medial plantar nerve"
+		],
+		"common_plantar_medial": [
+			"Common plantar digital branches of the medial plantar nerve",
+			"Common plantar digital branches of medial plantar nerve"
+		],
+		"proper_plantar_medial": [
+			"Proper plantar digital branches of the medial plantar nerve (من الإبهام حتى نصف الإصبع الرابعة)",
+			"Proper plantar digital branches of medial plantar nerve"
+		],
+		"lateral_plantar_n": [
+			"Lateral plantar nerve (الجذع)",
+			"Lateral plantar nerve"
+		],
+		"common_plantar_lateral": [
+			"Common plantar digital branches of the lateral plantar nerve",
+			"Common plantar digital branches of lateral plantar nerve"
+		],
+		"proper_plantar_lateral": [
+			"Proper plantar digital branches of the lateral plantar nerve (الخنصر ونصف الإصبع الرابعة)",
+			"Proper plantar digital branches of lateral plantar nerve"
+		]
+	},
+	"groups": {
+		"cn1": [
+			"Olfactory nerve (I، الشم)",
+			"Olfactory nerve (I)"
+		],
+		"cn2": [
+			"Optic nerve (II، البصر)",
+			"Optic nerve (II)"
+		],
+		"cn3": [
+			"Oculomotor nerve (III، معظم حركات العين)",
+			"Oculomotor nerve (III)"
+		],
+		"cn4": [
+			"Trochlear nerve (IV، يوجّه النظر إلى الأسفل والداخل)",
+			"Trochlear nerve (IV)"
+		],
+		"trigeminal": [
+			"Trigeminal nerve (V، إحساس الوجه والمضغ)",
+			"Trigeminal nerve (V)"
+		],
+		"cn6": [
+			"Abducens nerve (VI، يوجّه النظر إلى الخارج)",
+			"Abducens nerve (VI)"
+		],
+		"facial": [
+			"Facial nerve (VII، حركة الوجه والتذوق)",
+			"Facial nerve (VII)"
+		],
+		"vestibulocochlear": [
+			"Vestibulocochlear nerve (VIII، السمع والتوازن)",
+			"Vestibulocochlear nerve (VIII)"
+		],
+		"cn9": [
+			"Glossopharyngeal nerve (IX، البلعوم والتذوق في مؤخرة اللسان)",
+			"Glossopharyngeal nerve (IX)"
+		],
+		"cn10": [
+			"Vagus nerve (X، “العصب الجوّال” إلى القلب والأمعاء)",
+			"Vagus nerve (X)"
+		],
+		"cn11": [
+			"Accessory nerve (XI، يرفع الكتفين ويدير الرأس)",
+			"Accessory nerve (XI)"
+		],
+		"cn12": [
+			"Hypoglossal nerve (XII، يحرّك اللسان)",
+			"Hypoglossal nerve (XII)"
+		],
+		"ophthalmic": [
+			"Ophthalmic nerve (V1، الجبهة والعين)",
+			"Ophthalmic nerve"
+		],
+		"maxillary": [
+			"Maxillary nerve (V2، الخد والأسنان العلوية)",
+			"Maxillary nerve"
+		],
+		"mandibular": [
+			"Mandibular nerve (V3، الفك والأسنان السفلية وعضلات المضغ)",
+			"Mandibular nerve"
+		],
+		"spinal_roots": [
+			"Roots of the spinal nerves",
+			"Roots of spinal nerves"
+		],
+		"cauda_equina": [
+			"Cauda equina (“ذيل الفرس” من الجذور تحت الحبل الشوكي)",
+			"Cauda equina"
+		],
+		"intercostal_nn": [
+			"Intercostal nerves (بين الأضلاع)",
+			"Intercostal nerves"
+		],
+		"sympathetic": [
+			"Sympathetic trunk (سلسلة “الكرّ أو الفرّ”)",
+			"Sympathetic trunk"
+		],
+		"iliohypogastric": [
+			"Iliohypogastric nerve (جدار أسفل البطن)",
+			"Iliohypogastric nerve"
+		],
+		"ilioinguinal": [
+			"Ilioinguinal nerve (المغبن)",
+			"Ilioinguinal nerve"
+		],
+		"genitofemoral": [
+			"Genitofemoral nerve"
+		],
+		"pudendal": [
+			"Pudendal nerve (العجان)",
+			"Pudendal nerve"
+		],
+		"bp_roots": [
+			"Roots of the brachial plexus (C5–T1)",
+			"Roots of brachial plexus"
+		],
+		"bp_trunks": [
+			"Trunks of the brachial plexus (العلوي والأوسط والسفلي)",
+			"Trunks of brachial plexus"
+		],
+		"posterior_cord": [
+			"Posterior cord of the brachial plexus (يعطي العصب الكعبري والعصب الإبطي)",
+			"Posterior cord of brachial plexus"
+		],
+		"dorsal_scapular": [
+			"Dorsal scapular nerve (المعينية)",
+			"Dorsal scapular nerve"
+		],
+		"long_thoracic": [
+			"Long thoracic nerve (serratus anterior، الكتف المجنّحة)",
+			"Long thoracic nerve"
+		],
+		"suprascapular": [
+			"Suprascapular nerve (supraspinatus و infraspinatus)",
+			"Suprascapular nerve"
+		],
+		"subclavian_n": [
+			"Subclavian nerve (العضلة subclavius)",
+			"Subclavian nerve"
+		],
+		"pectoral_nn": [
+			"Pectoral nerves (الإنسي والوحشي)",
+			"Pectoral nerves"
+		],
+		"subscapular_nn": [
+			"Subscapular and thoracodorsal nerves",
+			"Subscapular nerves"
+		],
+		"axillary": [
+			"Axillary nerve (الدالية وجلد الكتف)",
+			"Axillary nerve"
+		],
+		"musculocutaneous": [
+			"Musculocutaneous nerve (عصب العضلة ذات الرأسين)",
+			"Musculocutaneous nerve"
+		],
+		"median": [
+			"Median nerve (عصب النفق الرسغي)",
+			"Median nerve"
+		],
+		"ulnar": [
+			"Ulnar nerve (عصب “صعقة المرفق”)",
+			"Ulnar nerve"
+		],
+		"radial": [
+			"Radial nerve (عصب “تدلّي الرسغ”)",
+			"Radial nerve"
+		],
+		"medial_brachial_cut": [
+			"Medial brachial cutaneous nerve (جلد الجهة الداخلية للعضد)",
+			"Medial brachial cutaneous nerve"
+		],
+		"med_antebrachial_cut": [
+			"Medial antebrachial cutaneous nerve (جلد الجهة الداخلية للساعد)",
+			"Medial antebrachial cutaneous nerve"
+		],
+		"femoral": [
+			"Femoral nerve (عصب العضلة رباعية الرؤوس)",
+			"Femoral nerve"
+		],
+		"lat_fem_cut": [
+			"Lateral femoral cutaneous nerve (جلد الجهة الخارجية للفخذ)",
+			"Lateral femoral cutaneous nerve"
+		],
+		"obturator": [
+			"Obturator nerve (عصب الفخذ الداخلية)",
+			"Obturator nerve"
+		],
+		"sciatic": [
+			"Sciatic nerve (العصب الكبير النازل في خلف الفخذ)",
+			"Sciatic nerve"
+		],
+		"post_fem_cut": [
+			"Posterior femoral cutaneous nerve (جلد خلف الفخذ)",
+			"Posterior femoral cutaneous nerve"
+		],
+		"superior_gluteal": [
+			"Superior gluteal nerve (glute med و min، عصب “هبوط الحوض”)",
+			"Superior gluteal nerve"
+		],
+		"n_piriformis": [
+			"Nerve to the piriformis",
+			"Nerve to piriformis"
+		],
+		"n_quadratus_femoris": [
+			"Nerve to the quadratus femoris",
+			"Nerve to quadratus femoris"
+		],
+		"saphenous": [
+			"Saphenous nerve (جلد الجهة الداخلية للساق)",
+			"Saphenous nerve"
+		],
+		"tibial": [
+			"Tibial nerve (الربلة وباطن القدم)",
+			"Tibial nerve"
+		],
+		"common_fibular": [
+			"Common fibular nerve (عصب “تدلّي القدم”)",
+			"Common fibular nerve"
+		],
+		"sural": [
+			"Sural nerve (جلد الجهة الخارجية للكاحل)",
+			"Sural nerve"
+		],
+		"superficial_fibular": [
+			"Superficial fibular nerve (جلد ظهر القدم)",
+			"Superficial fibular nerve"
+		],
+		"deep_fibular": [
+			"Deep fibular nerve (يرفع القدم)",
+			"Deep fibular nerve"
+		],
+		"medial_plantar": [
+			"Medial plantar nerve (الجهة الداخلية لباطن القدم)",
+			"Medial plantar nerve"
+		],
+		"lateral_plantar": [
+			"Lateral plantar nerve (الجهة الخارجية لباطن القدم)",
+			"Lateral plantar nerve"
+		]
+	},
+	"regions": {
+		"head": "الرأس والعنق",
+		"torso": "الجذع",
+		"arm": "الذراع",
+		"leg": "الساق"
+	},
+	"subs": {
+		"cranial": "الأعصاب القحفية",
+		"face": "الوجه والفك",
+		"spine": "الحبل الشوكي وجذوره",
+		"chest": "الصدر",
+		"pelvis": "البطن والحوض",
+		"plexus": "Brachial plexus",
+		"upperarm": "الكتف والعضد",
+		"hand": "الساعد واليد",
+		"thigh": "الورك والفخذ",
+		"lowerleg": "أسفل الساق",
+		"foot": "القدم"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "right parietal bone",
+		"b_parietal_bone_l": "left parietal bone",
+		"b_frontal_bone": "frontal bone",
+		"b_occipital_bone": "occipital bone",
+		"b_sphenoid_bone": "sphenoid bone",
+		"b_temporal_bone_r": "right temporal bone",
+		"b_ethmoid_bone": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"b_maxilla_r": "right maxilla",
+		"b_palatine_bone_r": "right palatine bone",
+		"b_zygomatic_bone_r": "right zygomatic bone",
+		"b_mandible": "mandible",
+		"b_hyoid_bone": "hyoid bone",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"b_atlas_c1": "atlas (C1)",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"b_vertebra_c4": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"b_vertebra_t8": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"b_vertebra_l3": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_first_rib_r": "right first rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_sixth_rib_r": "right sixth rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"b_manubrium_of_sternum": "manubrium of sternum",
+		"b_xiphoid_process": "xiphoid process",
+		"b_body_of_sternum": "body of sternum",
+		"b_clavicle_r": "right clavicle",
+		"b_humerus_r": "right humerus",
+		"b_patella_r": "right patella",
+		"b_talus_r": "right talus",
+		"b_calcaneus_r": "right calcaneus",
+		"b_navicular_bone_r": "right navicular bone",
+		"b_cuboid_bone_r": "right cuboid bone",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform bone",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform bone",
+		"b_first_metatarsal_bone_r": "right first metatarsal bone",
+		"b_fifth_metatarsal_bone_r": "right fifth metatarsal bone",
+		"b_second_metatarsal_bone_r": "right second metatarsal bone",
+		"b_third_metatarsal_bone_r": "right third metatarsal bone",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of index finger",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "right proximal phalanx of middle finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of little finger",
+		"b_first_metacarpal_bone_r": "right first metacarpal bone",
+		"b_second_metacarpal_bone_r": "right second metacarpal bone",
+		"b_third_metacarpal_bone_r": "right third metacarpal bone",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal bone",
+		"b_capitate_bone_r": "right capitate bone",
+		"b_hamate_bone_r": "right hamate bone",
+		"b_lunate_bone_r": "right lunate bone",
+		"b_pisiform_bone_r": "right pisiform bone",
+		"b_scaphoid_bone_r": "right scaphoid bone",
+		"b_trapezium_bone_r": "right trapezium bone",
+		"b_trapezoid_bone_r": "right trapezoid bone",
+		"b_triquetrum_bone_r": "right triquetrum bone",
+		"b_axis_c2": "axis (C2)",
+		"b_scapula_r": "right scapula",
+		"b_radius_r": "right radius",
+		"b_ulna_r": "right ulna",
+		"b_femur_r": "right femur",
+		"b_hip_bone_r": "right hip bone",
+		"b_tibia_r": "right tibia",
+		"b_fibula_r": "right fibula",
+		"b_sacrum": "sacrum",
+		"b_temporal_bone_l": "left temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"b_maxilla_l": "left maxilla",
+		"b_palatine_bone_l": "left palatine bone",
+		"b_zygomatic_bone_l": "left zygomatic bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"b_fifth_rib_l": "left fifth rib",
+		"b_first_rib_l": "left first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_sixth_rib_l": "left sixth rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"b_clavicle_l": "left clavicle",
+		"b_humerus_l": "left humerus",
+		"b_patella_l": "left patella",
+		"b_talus_l": "left talus",
+		"b_calcaneus_l": "left calcaneus",
+		"b_navicular_bone_l": "left navicular bone",
+		"b_cuboid_bone_l": "left cuboid bone",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform bone",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform bone",
+		"b_first_metatarsal_bone_l": "left first metatarsal bone",
+		"b_fifth_metatarsal_bone_l": "left fifth metatarsal bone",
+		"b_second_metatarsal_bone_l": "left second metatarsal bone",
+		"b_third_metatarsal_bone_l": "left third metatarsal bone",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of index finger",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "left proximal phalanx of middle finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of little finger",
+		"b_first_metacarpal_bone_l": "left first metacarpal bone",
+		"b_second_metacarpal_bone_l": "left second metacarpal bone",
+		"b_third_metacarpal_bone_l": "left third metacarpal bone",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal bone",
+		"b_capitate_bone_l": "left capitate bone",
+		"b_hamate_bone_l": "left hamate bone",
+		"b_lunate_bone_l": "left lunate bone",
+		"b_pisiform_bone_l": "left pisiform bone",
+		"b_scaphoid_bone_l": "left scaphoid bone",
+		"b_trapezium_bone_l": "left trapezium bone",
+		"b_trapezoid_bone_l": "left trapezoid bone",
+		"b_triquetrum_bone_l": "left triquetrum bone",
+		"b_scapula_l": "left scapula",
+		"b_radius_l": "left radius",
+		"b_ulna_l": "left ulna",
+		"b_femur_l": "left femur",
+		"b_hip_bone_l": "left hip bone",
+		"b_tibia_l": "left tibia",
+		"b_fibula_l": "left fibula",
+		"b_eighth_rib_l": "left eighth rib",
+		"spinal_dura": "dural sac around the spinal cord",
+		"eyeball_l": "left eyeball",
+		"eyeball_r": "right eyeball",
+		"cornea_l": "left cornea",
+		"cornea_r": "right cornea",
+		"cochlea_l": "left cochlea (inner ear)",
+		"cochlea_r": "right cochlea (inner ear)",
+		"vestibule_l": "left vestibule (inner ear)",
+		"vestibule_r": "right vestibule (inner ear)",
+		"brain": "brain",
+		"t_lower_canine_l": "left lower canine",
+		"t_lower_canine_r": "right lower canine",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_upper_canine_l": "left upper canine",
+		"t_upper_canine_r": "right upper canine",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_second_premolar_r": "right upper second premolar"
+	},
+	"notes": {
+		"cn1": {
+			"from": "‏olfactory bulb، تحت frontal lobe؛ وتمر أليافه عبر الثقوب في cribriform plate.",
+			"supplies": "الشم: بطانة سقف الأنف.",
+			"injury": "يتمزق عند cribriform plate في إصابات الرأس التي تهزّ الدماغ: فقدان حاسة الشم."
+		},
+		"cn2": {
+			"from": "‏retina، ثم إلى الخلف عبر optic canal حتى optic chiasm.",
+			"supplies": "البصر. وهو في الحقيقة سبيل عصبي تابع للدماغ، تغلّفه meninges.",
+			"injury": "تنتفخ نهايته عند العين (optic disc) حين يرتفع الضغط داخل الجمجمة (وذمة حليمة العصب البصري)؛ والتهابه (التهاب العصب البصري)، المرتبط غالبًا بالتصلب المتعدد، يُغبّش البصر."
+		},
+		"cn3": {
+			"from": "‏midbrain، ثم إلى الأمام عبر superior orbital fissure.",
+			"supplies": "أربع من العضلات الست التي تحرّك العين (كلها عدا lateral rectus وsuperior oblique)، ورافعة الجفن، والعضلات التي تُضيّق الحدقة وتضبط تركيز العدسة.",
+			"injury": "يسبب شلله تدلّي الجفن وانحراف العين إلى الأسفل والخارج؛ وإذا صاحبه اتساع الحدقة دلّ ذلك على ضغط على العصب."
+		},
+		"cn4": {
+			"from": "مؤخرة midbrain: وهو العصب القحفي الوحيد الذي يخرج من الخلف، وأرفع الأعصاب القحفية، وأطولها مسارًا داخل الجمجمة.",
+			"supplies": "عضلة واحدة: superior oblique، التي تدير العين إلى الأسفل (بأقصى قوة حين تنظر العين إلى الداخل نحو الأنف) وتلفّها إلى الداخل.",
+			"injury": "يسبب شلله ازدواج الرؤية عند النظر إلى الأسفل، كما عند نزول الدرج؛ ويميل الرأس بعيدًا عن الجهة المصابة."
+		},
+		"trigeminal": {
+			"from": "جانب pons، بجذر حسي كبير وجذر حركي صغير؛ وينقسم إلى ophthalmic nerve وmaxillary nerve وmandibular nerve.",
+			"supplies": "الإحساس في الوجه والأسنان وبطانة الفم والأنف وdura؛ وعضلات المضغ.",
+			"injury": "ألم العصب ثلاثي التوائم: نوبات ألم طاعن في الوجه يثيرها اللمس أو المضغ. ويصيب الهربس النطاقي ophthalmic division أكثر من غيره."
+		},
+		"cn5": {
+			"from": "جانب pons، متجهًا إلى الأمام حتى trigeminal ganglion.",
+			"supplies": "الجذع الذي يحمل الأقسام الثلاثة كلها."
+		},
+		"cn5_sensory_root": {
+			"from": "‏pons إلى trigeminal ganglion.",
+			"supplies": "الجذر الكبير: يدخل منه إحساس الوجه كله."
+		},
+		"cn5_motor_root": {
+			"from": "‏pons، مارًّا تحت العقدة إلى mandibular nerve.",
+			"supplies": "الجذر الصغير: الألياف الحركية لعضلات المضغ."
+		},
+		"cn6": {
+			"from": "ملتقى pons وmedulla، بمسار طويل داخل الجمجمة.",
+			"supplies": "عضلة واحدة: lateral rectus، التي تدير العين إلى الخارج.",
+			"injury": "كثيرًا ما يكون أول عصب يتعطل حين يرتفع الضغط داخل الجمجمة: لا تستطيع العين الدوران إلى الخارج، ويرى الشخص الأشياء مزدوجة."
+		},
+		"facial": {
+			"from": "ملتقى pons وmedulla، عبر internal acoustic meatus وfacial canal، ثم يخرج من stylomastoid foramen.",
+			"supplies": "كل عضلات تعابير الوجه؛ والتذوق في الثلثين الأماميين من اللسان؛ والدموع واللعاب.",
+			"injury": "شلل بيل: يتدلّى جانب كامل من الوجه، بما فيه الجبهة، ولا تستطيع العين أن تنغلق، وقد يتغير التذوق."
+		},
+		"cn7": {
+			"from": "‏brainstem إلى الوجه، عبر temporal bone.",
+			"supplies": "الجذع، قبل أن يتفرّع كالمروحة عبر الغدة النكفية إلى الوجه."
+		},
+		"chorda_tympani": {
+			"from": "‏facial nerve داخل temporal bone، عابرًا الوجه الداخلي لطبلة الأذن لينضم إلى lingual nerve.",
+			"supplies": "التذوق في الثلثين الأماميين من اللسان، والغدد اللعابية تحت الفك وتحت اللسان."
+		},
+		"vestibulocochlear": {
+			"from": "ملتقى pons وmedulla، داخلًا إلى internal acoustic meatus بجانب facial nerve.",
+			"supplies": "السمع (الجزء القوقعي) والتوازن (الجزء الدهليزي).",
+			"injury": "يسبب الورم الشفاني الدهليزي (الورم العصبي السمعي) الذي ينشأ عليه فقدانَ السمع وطنينًا في أذن واحدة؛ ويسبب التهابه (التهاب العصب الدهليزي) دوارًا دورانيًّا."
+		},
+		"cn8": {
+			"from": "‏brainstem إلى الأذن الداخلية.",
+			"supplies": "الجذع، قبل أن ينقسم ليصل إلى cochlea وأعضاء التوازن."
+		},
+		"vestibular_n": {
+			"from": "‏vestibule وsemicircular canals.",
+			"supplies": "التوازن: أي الاتجاهات هو الأعلى، وكيف يدور الرأس."
+		},
+		"cochlear_n": {
+			"from": "‏cochlea.",
+			"supplies": "السمع."
+		},
+		"cn9": {
+			"from": "‏medulla، ثم يخرج من jugular foramen.",
+			"supplies": "الإحساس والتذوق في الثلث الخلفي من اللسان، والإحساس في الحلق (لمنعكس التهوّع)، والغدة النكفية، وعضلة واحدة من عضلات البلع (stylopharyngeus)، ومستشعرات ضغط الدم في carotid artery.",
+			"injury": "نادرًا ما يُصاب وحده؛ وعلامته فقدان منعكس التهوّع في تلك الجهة."
+		},
+		"cn10": {
+			"from": "‏medulla، خارجًا من jugular foramen، ثم نازلًا في العنق إلى الصدر والبطن.",
+			"supplies": "الحنجرة وعضلات البلع؛ وإمداد “الراحة والهضم” (نظير الودي) إلى القلب والرئتين والأمعاء، حتى ثلثي طول القولون المستعرض.",
+			"injury": "قد يتضرر فرعه recurrent laryngeal nerve في جراحات الغدة الدرقية والصدر: بحّة في الصوت."
+		},
+		"cn11": {
+			"from": "الجزء العلوي من الحبل الشوكي، صعودًا عبر foramen magnum ثم خروجًا من jugular foramen.",
+			"supplies": "عضلتان: sternocleidomastoid (تدير الرأس) وtrapezius (ترفع الكتفين).",
+			"injury": "يُقطع في جراحات العنق، مثل أخذ خزعة من عقدة لمفاوية في جانب العنق: فتهبط الكتف ويضعف رفعها."
+		},
+		"cn12": {
+			"from": "‏medulla، خارجًا من hypoglossal canal.",
+			"supplies": "كل عضلات اللسان عدا واحدة (palatoglossus، التي يغذّيها vagus nerve).",
+			"injury": "يجعل شلله اللسانَ ينحرف نحو الجهة المصابة عند إخراجه."
+		},
+		"ophthalmic": {
+			"from": "‏trigeminal ganglion، عبر superior orbital fissure.",
+			"supplies": "الإحساس في الجبهة وفروة الرأس والجفن العلوي وcornea وجسر الأنف وطرفه ومقدمة بطانة الأنف.",
+			"injury": "القسم الأكثر إصابة بالهربس النطاقي؛ وقد يؤدي خدر cornea إلى تقرّحات."
+		},
+		"ophthalmic_n": {
+			"from": "‏trigeminal ganglion إلى محجر العين.",
+			"supplies": "القسم الأول والأصغر، وهو حسي فقط."
+		},
+		"maxillary": {
+			"from": "‏trigeminal ganglion، عبر foramen rotundum.",
+			"supplies": "الإحساس في الخد والجفن السفلي والشفة العليا والأسنان واللثة العلوية والحنك ومعظم بطانة الأنف.",
+			"injury": "يخدّره أطباء الأسنان عند علاج الأسنان العلوية؛ ويتضرر في كسور عظم الوجنة (خدر في الخد)."
+		},
+		"maxillary_n": {
+			"from": "‏trigeminal ganglion إلى pterygopalatine fossa.",
+			"supplies": "القسم الثاني، وهو حسي فقط."
+		},
+		"meningeal_maxillary": {
+			"from": "‏maxillary nerve، داخل الجمجمة، قبل أن يخرج عبر foramen rotundum.",
+			"supplies": "الإحساس في dura في middle cranial fossa."
+		},
+		"mandibular": {
+			"from": "‏trigeminal ganglion، عبر foramen ovale؛ وهو القسم الوحيد الذي يحوي أليافًا حركية.",
+			"supplies": "الإحساس في الفك والأسنان السفلية والشفة السفلى والذقن وبطانة الخد ومقدمة اللسان؛ وعضلات المضغ.",
+			"injury": "فرعه inferior alveolar nerve هو العصب الذي يخدّره طبيب الأسنان لعلاج الأسنان السفلية؛ وخدر الشفة السفلى بعد جراحة ضرس العقل يعني أن هذا الفرع قد أُصيب."
+		},
+		"mandibular_ant_div": {
+			"from": "‏mandibular nerve، أسفل foramen ovale مباشرة.",
+			"supplies": "حركي في معظمه: masseter وtemporalis وlateral pterygoid؛ إضافة إلى buccal nerve للإحساس في الخد."
+		},
+		"mandibular_post_div": {
+			"from": "‏mandibular nerve، أسفل foramen ovale مباشرة.",
+			"supplies": "حسي في معظمه: lingual nerve وinferior alveolar nerve وauriculotemporal nerve."
+		},
+		"buccal_n": {
+			"from": "القسم الأمامي من mandibular nerve.",
+			"supplies": "الإحساس في الخد، من الداخل والخارج. ولا ينبغي الخلط بينه وبين buccal branches من facial nerve، التي تحرّك الخد."
+		},
+		"lingual_n": {
+			"from": "القسم الخلفي من mandibular nerve، وينضم إليه chorda tympani.",
+			"supplies": "الإحساس في الثلثين الأماميين من اللسان وفي أرضية الفم؛ ويحمل ألياف التذوق من facial nerve."
+		},
+		"inferior_alveolar": {
+			"from": "القسم الخلفي من mandibular nerve، داخلًا إلى mandibular canal.",
+			"supplies": "الأسنان واللثة السفلية، ثم يخرج من mental foramen باسم mental nerve.",
+			"injury": "العصب الذي يُخدَّر لعلاج الأسنان السفلية؛ ويُصاب في خلع ضرس العقل وكسور الفك (خدر في الشفة السفلى والذقن)."
+		},
+		"mental_n": {
+			"from": "‏inferior alveolar nerve، خارجًا من mental foramen.",
+			"supplies": "الإحساس في الذقن والشفة السفلى."
+		},
+		"n_mylohyoid": {
+			"from": "‏inferior alveolar nerve، قبل أن يدخل الفك.",
+			"supplies": "‏mylohyoid والبطن الأمامي لعضلة digastric: أرضية الفم."
+		},
+		"spinal_roots": {
+			"from": "كل قطعة من الحبل الشوكي، بجذرين في كل جانب: أمامي (حركي) وخلفي (حسي، وعليه عقدته)، يتحدان في عصب شوكي واحد عند intervertebral foramen.",
+			"supplies": "جلد العنق والجذع والأطراف وعضلاتها: 31 زوجًا من الأعصاب الشوكية.",
+			"injury": "يضغط الانزلاق الغضروفي (فتق القرص) على جذر: ألم ووخز نزولًا في الطرف ضمن شريط الجلد الذي يغذّيه ذلك الجذر (عِرق النسا، في حالة L5 أو S1)."
+		},
+		"anterior_root": {
+			"from": "مقدمة الحبل الشوكي، جذر واحد لكل قطعة.",
+			"supplies": "يحمل الألياف الحركية من الحبل الشوكي إلى العضلات."
+		},
+		"posterior_root": {
+			"from": "مؤخرة الحبل الشوكي، جذر واحد لكل قطعة، وفيه انتفاخ هو posterior (dorsal) root ganglion.",
+			"supplies": "يحمل الإحساس إلى الحبل الشوكي: اللمس والألم والحرارة والوضع."
+		},
+		"cauda_equina": {
+			"from": "نهاية الحبل الشوكي، الذي ينتهي عند مستوى L1 تقريبًا لدى البالغين؛ وتواصل الجذور القطنية والعجزية نزولها حتى مخارجها.",
+			"supplies": "الساقان والمثانة والأمعاء والعجان.",
+			"injury": "متلازمة ذيل الفرس: يضغط انزلاق غضروفي كبير على الحزمة، فيسبب خدرًا في منطقة السَّرج، وضعفًا في الساقين، وفقدان التحكم في المثانة والأمعاء. وهي حالة جراحية طارئة."
+		},
+		"intercostal_nn": {
+			"from": "‏anterior rami للأعصاب الشوكية الصدرية، من T1 إلى T11، واحد في كل مسافة بين ضلعين.",
+			"supplies": "‏intercostal muscles وجلد جدار الصدر وبطانته؛ وتواصل السفلية منها سيرها إلى الأمام لتصل إلى عضلات جدار البطن وجلده.",
+			"injury": "تُصاب في كسور الأضلاع وجراحات الصدر؛ ويتبع الهربس النطاقي شريط الجلد الخاص بعصب واحد حول الصدر على هيئة حزام من البثور."
+		},
+		"sympathetic": {
+			"from": "سلسلتان بجانب أجسام الفقرات، من قاعدة الجمجمة إلى coccyx. تتلقيان أليافًا من الحبل الشوكي عند T1–L2، وترسلان فروعًا واصلة إلى كل عصب شوكي.",
+			"supplies": "“الكرّ أو الفرّ”: حدقتا العينين ومعدل ضربات القلب والأوعية الدموية والغدد العرقية، والأمعاء عبر splanchnic nerves.",
+			"injury": "متلازمة هورنر عند تضرر الجزء العنقي (أورام قمة الرئة، إصابات العنق): تدلّي الجفن، وصِغر الحدقة، وجفاف الوجه في تلك الجهة."
+		},
+		"sympathetic_trunk": {
+			"from": "بجانب العمود الفقري، من قاعدة الجمجمة إلى coccyx.",
+			"supplies": "السلسلة نفسها، تحمل الألياف الودية صعودًا ونزولًا في الجسم."
+		},
+		"sympathetic_ganglia": {
+			"from": "على امتداد الجذع، عقدة واحدة تقريبًا لكل قطعة شوكية (وتندمج في العنق في ثلاث).",
+			"supplies": "حيث تتشابك معظم الألياف الودية القادمة من الحبل الشوكي مع الخلايا العصبية التي تصل إلى الأعضاء والجلد."
+		},
+		"sympathetic_nn": {
+			"from": "العقد الصدرية في الجذع.",
+			"supplies": "‏splanchnic nerves والفروع الواصلة: الإمداد الودي إلى الأمعاء والأعصاب الشوكية."
+		},
+		"iliohypogastric": {
+			"from": "‏L1، أعلى lumbar plexus، يلتفّ حول الخاصرة بين عضلات البطن.",
+			"supplies": "عضلات أسفل البطن، والجلد فوق المغبن وعلى الجهة الخارجية للورك.",
+			"injury": "يُصاب في عمليات إصلاح الفتق وعمليات الزائدة الدودية: ألم حارق فوق المغبن."
+		},
+		"ilioinguinal": {
+			"from": "‏L1، أسفل iliohypogastric nerve مباشرة، عبر inguinal canal.",
+			"supplies": "عضلات أسفل البطن، وجلد المغبن وأعلى الجهة الداخلية للفخذ ومقدمة الأعضاء التناسلية.",
+			"injury": "أكثر الأعصاب إصابةً في عمليات إصلاح الفتق الإربي: ألم وخدر في المغبن."
+		},
+		"genitofemoral": {
+			"from": "‏L1–L2، نازلًا على مقدمة psoas، وينقسم إلى فرع تناسلي وفرع فخذي.",
+			"supplies": "‏cremaster muscle وجلد كيس الصفن أو الشفرين؛ وجلد أعلى الفخذ تحت ثنية المغبن.",
+			"injury": "يُصاب في جراحات الفتق والحوض: ألم في المغبن وأعلى الفخذ. وفرعه التناسلي هو الشق الحركي من المنعكس المشمري."
+		},
+		"genitofemoral_n": {
+			"from": "‏L1–L2، على psoas.",
+			"supplies": "الجذع، قبل أن ينقسم."
+		},
+		"genital_br": {
+			"from": "‏genitofemoral nerve، عبر inguinal canal.",
+			"supplies": "‏cremaster muscle وجلد كيس الصفن أو الشفرين الكبيرين."
+		},
+		"femoral_br_gf": {
+			"from": "‏genitofemoral nerve، تحت inguinal ligament بجانب femoral artery.",
+			"supplies": "رقعة من الجلد في أعلى مقدمة الفخذ."
+		},
+		"pudendal": {
+			"from": "‏S2–S4 من sacral plexus، يخرج من الحوض عبر greater sciatic foramen، ويلتفّ حول ischial spine، ثم يدخل عبر lesser sciatic foramen إلى العجان.",
+			"supplies": "العجان: المصرّتان الإراديتان (الخارجيتان) للشرج والإحليل، وقاع الحوض، والإحساس في الأعضاء التناسلية.",
+			"injury": "ينضغط من الجلوس ساعات طويلة على مقعد الدراجة (خدر)؛ ويُخدَّر بإحصار pudendal nerve أثناء الولادة."
+		},
+		"bp_roots": {
+			"from": "‏anterior rami للأعصاب C5 وC6 وC7 وC8 وT1، بين عضلات scalene.",
+			"supplies": "الذراع كلها، عبر الجذوع والأقسام والحبال.",
+			"injury": "تنقلع الجذور من الحبل الشوكي في حوادث الدراجات النارية والولادات العسيرة؛ وإصابة الجذور العلوية (C5–C6) تُحدث ذراع “بقشيش النادل” (شلل إرب)."
+		},
+		"bp_trunks": {
+			"from": "الجذور، في العنق: يكوّن C5 وC6 معًا superior trunk، ويكوّن C7 middle trunk، ويكوّن C8 وT1 inferior trunk.",
+			"supplies": "ينقسم كل جذع إلى anterior division وposterior division؛ تذهب الأمامية إلى مقدمة الذراع، والخلفية إلى مؤخرتها.",
+			"injury": "يتمطّط superior trunk حين يُباعَد بين الرأس والكتف بقوة؛ ويضغط على inferior trunk ضلعٌ عنقية أو ورمٌ في قمة الرئة (ضعف عضلات اليد وضمورها)."
+		},
+		"bp_sup_trunk": {
+			"from": "‏C5 وC6.",
+			"supplies": "يخرج منه suprascapular nerve وsubclavian nerve؛ وتغذّي أقسامه lateral cord وposterior cord."
+		},
+		"bp_mid_trunk": {
+			"from": "‏C7 وحده.",
+			"supplies": "تغذّي أقسامه lateral cord وposterior cord."
+		},
+		"bp_inf_trunk": {
+			"from": "‏C8 وT1، متقوّسًا فوق الضلع الأول.",
+			"supplies": "تغذّي أقسامه medial cord وposterior cord: ومن هنا يمر إمداد عضلات اليد الصغيرة."
+		},
+		"bp_sup_ant": {
+			"from": "‏superior trunk.",
+			"supplies": "ينضم إلى anterior division من middle trunk ليكوّنا lateral cord."
+		},
+		"bp_sup_post": {
+			"from": "‏superior trunk.",
+			"supplies": "أحد الأقسام الثلاثة التي تكوّن posterior cord."
+		},
+		"bp_mid_ant": {
+			"from": "‏middle trunk.",
+			"supplies": "ينضم إلى anterior division من superior trunk ليكوّنا lateral cord."
+		},
+		"bp_mid_post": {
+			"from": "‏middle trunk.",
+			"supplies": "أحد الأقسام الثلاثة التي تكوّن posterior cord."
+		},
+		"bp_inf_ant": {
+			"from": "‏inferior trunk.",
+			"supplies": "يستمر بوصفه medial cord."
+		},
+		"bp_inf_post": {
+			"from": "‏inferior trunk.",
+			"supplies": "أحد الأقسام الثلاثة التي تكوّن posterior cord."
+		},
+		"posterior_cord": {
+			"from": "‏posterior divisions من الجذوع الثلاثة كلها، خلف axillary artery.",
+			"supplies": "مؤخرة الذراع: axillary nerve وradial nerve، إضافة إلى subscapular nerves وthoracodorsal nerve.",
+			"injury": "ينضغط بعكاز تحت الإبط: ضعف deltoid وtriceps، وتدلّي الرسغ."
+		},
+		"dorsal_scapular": {
+			"from": "جذر C5، مخترقًا middle scalene.",
+			"supplies": "‏rhomboids وlevator scapulae، التي تسحب لوح الكتف إلى الداخل والأعلى.",
+			"injury": "قد ينحبس حيث يخترق middle scalene: فتضعف rhomboids ويبتعد لوح الكتف عن العمود الفقري."
+		},
+		"long_thoracic": {
+			"from": "جذور C5 وC6 وC7، نازلًا على جانب الصدر فوق serratus anterior.",
+			"supplies": "عضلة واحدة: serratus anterior، التي تُبقي لوح الكتف منبسطًا على الصدر وتديره لرفع الذراع.",
+			"injury": "يتضرر في جراحات الثدي وبفعل الأحزمة الثقيلة: يبرز لوح الكتف (لوح الكتف المجنّح) عندما تدفع الذراع إلى الأمام."
+		},
+		"suprascapular": {
+			"from": "‏superior trunk، عبر suprascapular notch تحت رباطها.",
+			"supplies": "‏supraspinatus وinfraspinatus: بداية رفع الذراع إلى الجانب، وتدويرها إلى الخارج.",
+			"injury": "ينحبس عند الثلمة بسبب الرباط أو كيس، لدى لاعبي الكرة الطائرة والرماة: ضمور العضلات على لوح الكتف وضعف الدوران إلى الخارج."
+		},
+		"subclavian_n": {
+			"from": "‏superior trunk.",
+			"supplies": "عضلة subclavius تحت عظم الترقوة، وأحيانًا فرع إلى phrenic nerve."
+		},
+		"pectoral_nn": {
+			"from": "‏lateral pectoral nerve من lateral cord، وmedial pectoral nerve من medial cord؛ ويلتفّان على هيئة عروة حول axillary artery.",
+			"supplies": "‏pectoralis major (كلاهما) وpectoralis minor (العصب الإنسي).",
+			"injury": "نادرًا ما يُصابان؛ ويُحدَّدان ويُحافَظ عليهما في جراحات الثدي."
+		},
+		"lateral_pectoral": {
+			"from": "‏lateral cord (C5–C7).",
+			"supplies": "الجزء الترقوي والجزء القصّي العلوي من pectoralis major."
+		},
+		"medial_pectoral": {
+			"from": "‏medial cord (C8–T1).",
+			"supplies": "‏pectoralis minor والجزء السفلي من pectoralis major."
+		},
+		"subscapular_nn": {
+			"from": "‏posterior cord، على subscapularis.",
+			"supplies": "‏subscapularis وteres major (عصبا subscapular) وlatissimus dorsi (thoracodorsal nerve): العضلات التي تسحب الذراع إلى الداخل وتديرها إلى الداخل.",
+			"injury": "يتعرض thoracodorsal nerve للخطر في جراحات الإبط: ضعف latissimus dorsi."
+		},
+		"sup_subscapular": {
+			"from": "‏posterior cord.",
+			"supplies": "الجزء العلوي من subscapularis."
+		},
+		"inf_subscapular": {
+			"from": "‏posterior cord.",
+			"supplies": "الجزء السفلي من subscapularis، وteres major."
+		},
+		"thoracodorsal": {
+			"from": "‏posterior cord، بين عصبَي subscapular.",
+			"supplies": "‏latissimus dorsi، عضلة السحب الكبيرة في الظهر."
+		},
+		"axillary": {
+			"from": "‏posterior cord (C5–C6)، متجهًا إلى الخلف عبر quadrangular space حول surgical neck في humerus.",
+			"supplies": "‏deltoid وteres minor؛ والجلد فوق deltoid.",
+			"injury": "يتمطّط في خلع الكتف وكسور surgical neck في humerus: ضعف deltoid وخدر الجلد فوق الجزء السفلي من deltoid (رقعة “شارة الفوج”)."
+		},
+		"axillary_n": {
+			"from": "‏posterior cord، حول surgical neck في humerus.",
+			"supplies": "الجذع، قبل أن ينقسم ليغذّي deltoid والجلد."
+		},
+		"axillary_muscular": {
+			"from": "‏axillary nerve خلف humerus.",
+			"supplies": "‏deltoid وteres minor."
+		},
+		"sup_lat_brachial_cut": {
+			"from": "‏axillary nerve، ملتفًّا حول مؤخرة deltoid.",
+			"supplies": "الجلد فوق الجزء السفلي من deltoid: رقعة “شارة الفوج”."
+		},
+		"musculocutaneous": {
+			"from": "‏lateral cord (C5–C7)، مخترقًا coracobrachialis.",
+			"supplies": "مقدمة العضد: biceps وbrachialis وcoracobrachialis؛ ثم جلد الجهة الخارجية من الساعد.",
+			"injury": "نادرًا ما يُصاب وحده؛ وإن أُصيب: ضعف biceps مع خدر الجهة الخارجية من الساعد."
+		},
+		"musculocutaneous_n": {
+			"from": "‏lateral cord، عبر coracobrachialis ثم نزولًا بين biceps وbrachialis.",
+			"supplies": "عضلات مقدمة العضد."
+		},
+		"lat_antebrachial_cut": {
+			"from": "‏musculocutaneous nerve، بارزًا بجانب وتر biceps.",
+			"supplies": "جلد الجهة الخارجية (جهة الإبهام) من الساعد."
+		},
+		"median": {
+			"from": "‏lateral cord وmedial cord (C6–T1)، نازلًا في الجهة الداخلية من الذراع مع brachial artery، ثم عبر النفق الرسغي.",
+			"supplies": "معظم قابضات الساعد وكابّاته، وكتلة عضلات الإبهام، والإحساس في جهة الراحة من الإبهام والسبابة والوسطى ونصف البنصر.",
+			"injury": "متلازمة النفق الرسغي: وخز في الأصابع ليلًا وضمور في كتلة عضلات الإبهام. ويتضرر أيضًا بالجروح في مقدمة الرسغ."
+		},
+		"median_n": {
+			"from": "الحبلان، متحدَين أمام axillary artery.",
+			"supplies": "الجذع: بلا فروع في العضد، ثم يواصل إلى الساعد."
+		},
+		"ant_interosseous": {
+			"from": "‏median nerve أسفل المرفق، على interosseous membrane.",
+			"supplies": "‏flexor pollicis longus، ونصف flexor digitorum profundus الخاص بالسبابة والوسطى، وpronator quadratus: العضلات التي تصنع علامة OK.",
+			"injury": "يمنع شلله انثناء طرفَي الإبهام والسبابة: فلا يستطيعان تكوين حرف O مستدير، ويبقى الإحساس طبيعيًّا."
+		},
+		"median_muscular": {
+			"from": "‏median nerve عند المرفق وفي اليد.",
+			"supplies": "‏pronator teres، ومعظم قابضات الرسغ والأصابع، والفرع الراجع إلى عضلات الإبهام."
+		},
+		"palmar_br_median": {
+			"from": "‏median nerve فوق الرسغ مباشرة.",
+			"supplies": "جلد الراحة عند قاعدة الإبهام؛ ويسلم في متلازمة النفق الرسغي لأنه يمر فوق النفق لا عبره."
+		},
+		"common_palmar_median": {
+			"from": "‏median nerve في الراحة.",
+			"supplies": "الأعصاب الثلاثة التي تنقسم إلى أعصاب الأصابع في جهة الإبهام."
+		},
+		"proper_palmar_median": {
+			"from": "‏common palmar digital nerves.",
+			"supplies": "الإحساس في جهة الراحة من الإبهام والسبابة والوسطى ونصف البنصر، وlumbricals الخاصة بالسبابة والوسطى."
+		},
+		"median_ulnar_comm": {
+			"from": "الراحة، بين median nerve وulnar nerve.",
+			"supplies": "وصلة تتقاسم الإمداد العصبي للبنصر؛ وتختلف من شخص إلى آخر."
+		},
+		"ulnar": {
+			"from": "‏medial cord (C8–T1)، خلف medial epicondyle عند المرفق، ثم نازلًا في جهة الخنصر من الساعد.",
+			"supplies": "‏flexor carpi ulnaris ونصف flexor digitorum profundus، وكل عضلات اليد الصغيرة تقريبًا، والإحساس في الخنصر ونصف البنصر.",
+			"injury": "يُصدم عند المرفق (موضع “صعقة المرفق”) وينحبس هناك في متلازمة النفق المرفقي. ويُضعف شلله عضلات اليد الصغيرة ويثني البنصر والخنصر (اليد المخلبية)."
+		},
+		"ulnar_n": {
+			"from": "‏medial cord، نازلًا في الجهة الداخلية من الذراع وخلف المرفق.",
+			"supplies": "الجذع، بلا فروع فوق المرفق."
+		},
+		"ulnar_muscular": {
+			"from": "‏ulnar nerve أسفل المرفق مباشرة.",
+			"supplies": "‏flexor carpi ulnaris والنصف الزندي من flexor digitorum profundus."
+		},
+		"palmar_br_ulnar": {
+			"from": "‏ulnar nerve في الجزء السفلي من الساعد.",
+			"supplies": "جلد الراحة في جهة الخنصر."
+		},
+		"dorsal_br_ulnar": {
+			"from": "‏ulnar nerve فوق الرسغ، ملتفًّا إلى ظهر اليد.",
+			"supplies": "جلد ظهر اليد في جهة الخنصر."
+		},
+		"dorsal_digital_ulnar": {
+			"from": "الفرع الظهري من ulnar nerve.",
+			"supplies": "ظهر الخنصر ونصف البنصر."
+		},
+		"superficial_br_ulnar": {
+			"from": "‏ulnar nerve في Guyon’s canal عند الرسغ.",
+			"supplies": "‏palmaris brevis، وجلد جهة الراحة من الخنصر ونصف البنصر."
+		},
+		"deep_br_ulnar": {
+			"from": "‏ulnar nerve في Guyon’s canal، متعمّقًا في الراحة.",
+			"supplies": "عضلات اليد الصغيرة: hypothenar muscles، وكل interossei، واثنتان من lumbricals، وadductor pollicis.",
+			"injury": "ينضغط بمقود الدراجة لدى راكبي الدراجات: أصابع ضعيفة خرقاء مع إحساس طبيعي."
+		},
+		"common_palmar_ulnar": {
+			"from": "الفرع السطحي من ulnar nerve.",
+			"supplies": "ينقسم إلى أعصاب الأصابع الخاصة بالبنصر والخنصر."
+		},
+		"proper_palmar_ulnar": {
+			"from": "‏common palmar digital branch.",
+			"supplies": "الإحساس في الخنصر والنصف الزندي من البنصر."
+		},
+		"radial": {
+			"from": "‏posterior cord (C5–T1)، ملتفًّا حول مؤخرة humerus في أخدوده، ثم أمام الجهة الخارجية من المرفق.",
+			"supplies": "كل العضلات في مؤخرة الذراع والساعد (triceps وباسطات الرسغ والأصابع)؛ والجلد في مؤخرة الذراع والساعد، وفي جهة الإبهام من ظهر اليد.",
+			"injury": "يُصاب في كسور جسم humerus، حيث يستلقي العصب على العظم، أو ينضغط بالنوم والذراع متدلّية فوق ظهر كرسي (شلل ليلة السبت): تدلّي الرسغ."
+		},
+		"radial_n": {
+			"from": "‏posterior cord، حول مؤخرة humerus.",
+			"supplies": "الجذع، نزولًا إلى المرفق حيث ينقسم."
+		},
+		"radial_muscular": {
+			"from": "‏radial nerve في الذراع.",
+			"supplies": "رؤوس triceps الثلاثة، وanconeus، وbrachioradialis، وextensor carpi radialis longus."
+		},
+		"inf_lat_brachial_cut": {
+			"from": "‏radial nerve في spiral groove.",
+			"supplies": "جلد الجهة الخارجية من الذراع، أسفل deltoid."
+		},
+		"post_antebrachial_cut": {
+			"from": "‏radial nerve في spiral groove.",
+			"supplies": "الجلد على امتداد مؤخرة الساعد."
+		},
+		"deep_br_radial": {
+			"from": "‏radial nerve عند المرفق، داخلًا في عضلة supinator.",
+			"supplies": "‏supinator وextensor carpi radialis brevis؛ ويستمر بوصفه posterior interosseous nerve."
+		},
+		"post_interosseous": {
+			"from": "الفرع العميق من radial nerve، خارجًا من supinator.",
+			"supplies": "باسطات الأصابع والإبهام، وabductor pollicis longus، وextensor carpi ulnaris.",
+			"injury": "ينحبس في supinator: تدلّي الأصابع، لكن الرسغ يظل قادرًا على البسط والإحساس طبيعي."
+		},
+		"superficial_br_radial": {
+			"from": "‏radial nerve عند المرفق، نازلًا تحت brachioradialis.",
+			"supplies": "الإحساس فقط: ظهر اليد في جهة الإبهام.",
+			"injury": "ينضغط بأحزمة الساعات الضيقة والأصفاد: خدر على ظهر الوترة بين الإبهام والسبابة."
+		},
+		"dorsal_digital_radial": {
+			"from": "الفرع السطحي من radial nerve.",
+			"supplies": "ظهر الإبهام والسبابة والوسطى ونصف البنصر، دون أطراف الأصابع."
+		},
+		"med_antebrachial_cut": {
+			"from": "‏medial cord (C8–T1)، نازلًا في الجهة الداخلية من الذراع بجانب basilic vein.",
+			"supplies": "جلد الجهة الداخلية من الساعد، من الأمام والخلف."
+		},
+		"medial_brachial_cut": {
+			"from": "‏medial cord (C8–T1)، وهو أصغر فروع الضفيرة.",
+			"supplies": "جلد الجهة الداخلية من العضد، نزولًا إلى المرفق."
+		},
+		"med_antebrachial_cut_n": {
+			"from": "‏medial cord.",
+			"supplies": "الجذع، نازلًا في الجهة الداخلية من الذراع حتى المرفق."
+		},
+		"med_antebrachial_ant": {
+			"from": "‏medial antebrachial cutaneous nerve عند المرفق.",
+			"supplies": "جلد مقدمة الجهة الداخلية من الساعد."
+		},
+		"med_antebrachial_post": {
+			"from": "‏medial antebrachial cutaneous nerve عند المرفق.",
+			"supplies": "جلد مؤخرة الجهة الداخلية من الساعد."
+		},
+		"femoral": {
+			"from": "‏L2–L4 من lumbar plexus، نازلًا بين psoas وiliacus ثم تحت inguinal ligament.",
+			"supplies": "‏quadriceps وsartorius وpectineus وiliacus؛ والإحساس في مقدمة الفخذ، وعبر saphenous nerve في الجهة الداخلية من الساق حتى القدم.",
+			"injury": "يتضرر في جراحات الورك ونزيف الحوض: تنهار الركبة ويختفي منعكس الركبة."
+		},
+		"femoral_n": {
+			"from": "‏L2–L4، تحت inguinal ligament بجانب femoral artery.",
+			"supplies": "الجذع، يتفرّع أسفل المغبن مباشرة."
+		},
+		"ant_cut_femoral": {
+			"from": "‏femoral nerve أسفل inguinal ligament.",
+			"supplies": "جلد مقدمة الفخذ وجهته الداخلية."
+		},
+		"lat_fem_cut": {
+			"from": "‏L2–L3، فوق iliacus وتحت inguinal ligament قرب طرفه الخارجي.",
+			"supplies": "الإحساس فقط: جلد الجهة الخارجية من الفخذ.",
+			"injury": "ألم الفخذ المذلي (meralgia paresthetica): ينحبس بسبب الأحزمة الضيقة أو الحمل أو زيادة الوزن، فتظهر رقعة حارقة خدرة على الجهة الخارجية من الفخذ."
+		},
+		"obturator": {
+			"from": "‏L2–L4 من lumbar plexus، عبر obturator canal إلى الجهة الداخلية من الفخذ.",
+			"supplies": "‏adductor muscles وgracilis؛ ورقعة من الجلد على الجهة الداخلية من الفخذ.",
+			"injury": "ينضغط بأورام الحوض وأثناء الولادة: ألم في الجهة الداخلية من الفخذ وضعف في ضمّ الركبتين."
+		},
+		"obturator_n": {
+			"from": "‏L2–L4، عبر obturator canal.",
+			"supplies": "الجذع، ينقسم إلى فروع أمام adductor brevis وخلفه."
+		},
+		"obturator_ant": {
+			"from": "‏obturator nerve، أمام adductor brevis.",
+			"supplies": "‏adductor longus وadductor brevis وgracilis، وجلد الجهة الداخلية من الفخذ."
+		},
+		"obturator_post": {
+			"from": "‏obturator nerve، خلف adductor brevis.",
+			"supplies": "‏obturator externus وadductor magnus (جزؤها المقرِّب)."
+		},
+		"sciatic": {
+			"from": "‏L4–S3 من sacral plexus، خارجًا من greater sciatic foramen تحت piriformis، ثم نازلًا في مؤخرة الفخذ. وهو أغلظ عصب في الجسم.",
+			"supplies": "‏hamstrings، ومن خلال tibial nerve وcommon fibular nerve اللذين ينقسم إليهما: كل العضلات أسفل الركبة ومعظم الجلد هناك.",
+			"injury": "عِرق النسا هو في الغالب قرص يضغط على جذوره، لا على العصب نفسه؛ أما العصب فيُصاب بخلع الورك وبالحقن في الألية في غير موضعها."
+		},
+		"post_fem_cut": {
+			"from": "‏S1–S3 من sacral plexus، نازلًا في مؤخرة الفخذ تحت اللفافة.",
+			"supplies": "الإحساس فقط: جلد الجزء السفلي من الألية، وجزء من العجان، ومؤخرة الفخذ، ومؤخرة الركبة.",
+			"injury": "نادرًا ما يُصاب؛ ويتهيّج من الجلوس الطويل."
+		},
+		"post_fem_cut_n": {
+			"from": "‏S1–S3، عبر greater sciatic foramen.",
+			"supplies": "الجذع، نازلًا في مؤخرة الفخذ."
+		},
+		"post_fem_cut_ant_root": {
+			"from": "‏S2–S3.",
+			"supplies": "أحد الجذرين اللذين يتحدان ليكوّنا العصب."
+		},
+		"post_fem_cut_post_root": {
+			"from": "‏S1–S2.",
+			"supplies": "أحد الجذرين اللذين يتحدان ليكوّنا العصب."
+		},
+		"superior_gluteal": {
+			"from": "‏L4–S1، خارجًا من greater sciatic foramen فوق piriformis.",
+			"supplies": "‏gluteus medius وgluteus minimus وtensor fasciae latae: العضلات التي تُبقي الحوض مستويًا عندما تقف على رجل واحدة.",
+			"injury": "يتضرر في عمليات استبدال مفصل الورك والحقن في الألية: يهبط الحوض في الجهة الأخرى مع كل خطوة على الرجل المصابة (مشية ترندلنبرغ)."
+		},
+		"n_piriformis": {
+			"from": "‏S1–S2، داخل الحوض.",
+			"supplies": "عضلة piriformis."
+		},
+		"n_quadratus_femoris": {
+			"from": "‏L4–S1، أعمق من sciatic nerve.",
+			"supplies": "‏quadratus femoris وgemellus inferior، وفُرَيع إلى مفصل الورك."
+		},
+		"saphenous": {
+			"from": "‏femoral nerve، نازلًا في adductor canal، ثم يبرز على الجهة الداخلية من الركبة وينزل على الجهة الداخلية من قصبة الساق مع great saphenous vein.",
+			"supplies": "الإحساس فقط: جلد الجهة الداخلية من الركبة وقصبة الساق والكاحل، والحافة الداخلية للقدم. وهو أطول فروع femoral nerve.",
+			"injury": "يُقطع في جراحات الركبة وجراحة نزع الأوردة: خدر في الجهة الداخلية من قصبة الساق."
+		},
+		"saphenous_n": {
+			"from": "‏femoral nerve، عبر adductor canal.",
+			"supplies": "الجذع، نازلًا في الجهة الداخلية من الساق."
+		},
+		"infrapatellar_saph": {
+			"from": "‏saphenous nerve عند الركبة.",
+			"supplies": "الجلد أسفل الرضفة.",
+			"injury": "كثيرًا ما يُقطع في جراحات الركبة (تنظير المفصل، استبدال الركبة): رقعة خدرة أسفل الرضفة."
+		},
+		"medial_crural_cut": {
+			"from": "‏saphenous nerve في أسفل الساق.",
+			"supplies": "جلد الجهة الداخلية من قصبة الساق نزولًا إلى الكاحل."
+		},
+		"tibial": {
+			"from": "‏sciatic nerve، ينفصل عنه فوق الركبة، ثم ينزل مستقيمًا عبر popliteal fossa وخلف الجهة الداخلية من الكاحل.",
+			"supplies": "ربلة الساق (gastrocnemius وsoleus والقابضات العميقة)، وعبر plantar nerves باطن القدم.",
+			"injury": "ينحبس خلف الجهة الداخلية من الكاحل في متلازمة النفق الرصغي: حرقة في باطن القدم."
+		},
+		"tibial_n": {
+			"from": "‏sciatic nerve فوق الركبة.",
+			"supplies": "الجذع، عبر مؤخرة الركبة وربلة الساق."
+		},
+		"medial_sural_cut": {
+			"from": "‏tibial nerve في popliteal fossa.",
+			"supplies": "ينضم إلى فرع common fibular nerve ليكوّنا sural nerve."
+		},
+		"common_fibular": {
+			"from": "‏sciatic nerve فوق الركبة، على امتداد الحافة الداخلية لوتر biceps femoris، ثم حول عنق fibula، حيث يستلقي على العظم تحت الجلد مباشرة.",
+			"supplies": "عبر فرعيه: العضلات التي ترفع القدم وتديرها إلى الخارج، وجلد الجهة الخارجية من الساق وظهر القدم.",
+			"injury": "أكثر أعصاب الساق تعرّضًا للإصابة: يُصاب عند عنق fibula بضربة أو بجبيرة ضيقة أو بوضع ساق فوق ساق. تدلّي القدم، مع مشية الخطو العالي."
+		},
+		"common_fibular_n": {
+			"from": "‏sciatic nerve، حول عنق fibula.",
+			"supplies": "الجذع، ينقسم إلى superficial fibular nerve وdeep fibular nerve."
+		},
+		"sural_comm": {
+			"from": "‏common fibular nerve في popliteal fossa.",
+			"supplies": "ينضم إلى medial sural cutaneous nerve ليكوّنا sural nerve."
+		},
+		"sural": {
+			"from": "فروع من tibial nerve وcommon fibular nerve، تتحد في ربلة الساق وتنزل خلف الجهة الخارجية من الكاحل.",
+			"supplies": "الإحساس فقط: الجهة الخارجية من الكعب والكاحل، والحافة الخارجية للقدم.",
+			"injury": "العصب الذي يأخذه الجراحون طُعمًا أكثر من غيره؛ ويُقطع في جراحات وتر أخيل والكاحل (خدر في الجهة الخارجية من القدم)."
+		},
+		"sural_n": {
+			"from": "ربلة الساق، خلف الجهة الخارجية من الكاحل.",
+			"supplies": "جلد الجهة الخارجية من القدم والكاحل."
+		},
+		"superficial_fibular": {
+			"from": "‏common fibular nerve عند عنق fibula، نازلًا في الجهة الخارجية من الساق بين عضلات fibularis.",
+			"supplies": "‏fibularis longus وbrevis (تديران القدم إلى الخارج)، وجلد الجزء السفلي من الجهة الخارجية للساق ومعظم ظهر القدم.",
+			"injury": "يتمطّط في التواءات الكاحل: خدر في ظهر القدم."
+		},
+		"superficial_fibular_n": {
+			"from": "‏common fibular nerve، نازلًا في lateral compartment.",
+			"supplies": "الجذع، يخترق اللفافة في أسفل الساق."
+		},
+		"deep_fibular": {
+			"from": "‏common fibular nerve عند عنق fibula، ملتفًّا إلى مقدمة الساق مع anterior tibial artery.",
+			"supplies": "‏tibialis anterior وباسطات أصابع القدم وfibularis tertius (ترفع القدم والأصابع)، وجلد الوترة بين أول إصبعين.",
+			"injury": "يُصاب في متلازمة الحيّز الأمامي، وينضغط بالأحذية العالية الضيقة: ضعف في رفع القدم وخدر في الوترة بين أول إصبعين."
+		},
+		"deep_fibular_n": {
+			"from": "‏common fibular nerve، داخلًا إلى anterior compartment.",
+			"supplies": "الجذع، نازلًا في مقدمة الساق حتى الكاحل."
+		},
+		"deep_fibular_muscular": {
+			"from": "‏deep fibular nerve في مقدمة الساق.",
+			"supplies": "‏tibialis anterior وextensor hallucis longus وextensor digitorum longus وfibularis tertius وباسطات أصابع القدم القصيرة."
+		},
+		"medial_dorsal_cut_foot": {
+			"from": "‏superficial fibular nerve فوق الكاحل.",
+			"supplies": "جلد الجزء الداخلي من ظهر القدم، والجهة الداخلية من إبهام القدم، والجانبين المتقابلين من الإصبعين الثانية والثالثة."
+		},
+		"intermediate_dorsal_cut_foot": {
+			"from": "‏superficial fibular nerve فوق الكاحل.",
+			"supplies": "جلد الجزء الخارجي من ظهر القدم، والجوانب المتقابلة من الإصبع الثالثة والرابعة وخنصر القدم."
+		},
+		"dorsal_digital_sup_fib": {
+			"from": "العصبان dorsal cutaneous في القدم.",
+			"supplies": "ظهور أصابع القدم، عدا الوترة الأولى والجهة الخارجية من خنصر القدم."
+		},
+		"dorsal_digital_deep_fib": {
+			"from": "‏deep fibular nerve على ظهر القدم.",
+			"supplies": "جلد الوترة بين إبهام القدم والإصبع الثانية: رقعة اختبار deep fibular nerve."
+		},
+		"medial_plantar": {
+			"from": "‏tibial nerve خلف الجهة الداخلية من الكاحل، تحت abductor hallucis. وهو نظير median nerve في القدم.",
+			"supplies": "‏abductor hallucis وflexor digitorum brevis وflexor hallucis brevis وأول lumbrical؛ والإحساس في الجهة الداخلية من باطن القدم وفي الأصابع الثلاث الأولى ونصف الرابعة.",
+			"injury": "قدم العدّاء: ينحبس تحت القوس، فتظهر حرقة في الجهة الداخلية من باطن القدم."
+		},
+		"medial_plantar_n": {
+			"from": "‏tibial nerve في النفق الرصغي.",
+			"supplies": "الجذع، متجهًا إلى الأمام على امتداد الجهة الداخلية من باطن القدم."
+		},
+		"common_plantar_medial": {
+			"from": "‏medial plantar nerve في باطن القدم.",
+			"supplies": "ثلاثة أعصاب تنقسم إلى أعصاب الأصابع في جهة إبهام القدم."
+		},
+		"proper_plantar_medial": {
+			"from": "‏common plantar digital nerves.",
+			"supplies": "الوجوه السفلية لإبهام القدم والإصبع الثانية والثالثة ونصف الرابعة."
+		},
+		"lateral_plantar": {
+			"from": "‏tibial nerve خلف الجهة الداخلية من الكاحل، يعبر باطن القدم إلى الجهة الخارجية. وهو نظير ulnar nerve في القدم.",
+			"supplies": "معظم عضلات القدم الصغيرة (interossei، وlumbricals الثلاث الخارجية، وadductor hallucis، وquadratus plantae، وعضلات خنصر القدم)؛ والإحساس في الجهة الخارجية من باطن القدم وفي الإصبع الأخيرة ونصف الإصبع التي قبلها.",
+			"injury": "ينحبس فرعه الأول تحت الكعب في بعض حالات ألم الكعب (عصب باكستر)."
+		},
+		"lateral_plantar_n": {
+			"from": "‏tibial nerve في النفق الرصغي، عابرًا باطن القدم.",
+			"supplies": "الجذع، مع فرعه العميق إلى العضلات الصغيرة."
+		},
+		"common_plantar_lateral": {
+			"from": "الفرع السطحي من lateral plantar nerve.",
+			"supplies": "ينقسم إلى أعصاب الأصابع في جهة خنصر القدم."
+		},
+		"proper_plantar_lateral": {
+			"from": "‏common plantar digital nerve.",
+			"supplies": "الوجه السفلي لخنصر القدم والنصف الخارجي من الإصبع الرابعة."
+		}
+	}
+}

@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "3D の心臓と血管。ドラッグで回転、スクロールかピンチでズーム、血管をクリックで選択します。",
+		"loading_name": "心臓と血管",
+		"sub": "心臓と血管を覚えよう",
+		"review_hint": "血管をクリックすると名前が出ます。",
+		"voice_title": "音声コマンド（V）、英語のみ。部位を言います。たとえば「heart」「left arm」「head」「whole body」。",
+		"layer_2": "動脈",
+		"layer_3": "弁",
+		"layer_1_title": "動脈、静脈、心臓",
+		"layer_2_title": "静脈を隠す：動脈と心臓の壁",
+		"layer_3_title": "血管と心臓の壁を隠す：中の弁と乳頭筋",
+		"xray_title": "すべてを透かして、その下の血管をクリックします（X）",
+		"peel_title": "血管をクリックすると隠れて、その下を通るものが見えます。Shift クリックでも同じです。",
+		"bones_title": "血管が通る骨格と脳の表示を切り替えます（B）",
+		"view_hint_narrow": "ズームはカメラを動かすだけで、クイズはそのまま続きます。X線で手前に何があっても血管をタップできます。非表示モードではタップした血管が隠れます。",
+		"bones": "血管",
+		"set_names": "主要 81",
+		"set_all": "全 250",
+		"set_hint_names": "解剖学の授業で名前を覚える 81 の部分：心房・心室と弁、大血管、頭・体幹・手足の主な動脈と静脈。血管の枝はどれもその血管として数えます。",
+		"set_hint_all": "モデルのすべての血管、枝、弁尖、全部で 250 を 1 つずつ出題します。",
+		"find_bone": "血管を探す",
+		"search_ph": "例：大動脈、頸静脈、大腿",
+		"what_all": "全 250 に切り替える",
+		"what_names": "主要 81 に切り替える",
+		"ctx_cns": "これは{name}です。その各部は Brain Atlas にあります。",
+		"ctx_organ": "これは{name}です。血管ではありません。",
+		"ctx_other": "これは血管ではありません。",
+		"thats_the_reveal": "これが{name}です。光っている部分をクリックしてください。",
+		"zoom_heart": "心臓",
+		"zoom_brain": "脳",
+		"zoom_thigh": "大腿",
+		"zoom_face": "顔",
+		"one_hand": [
+			"左の前腕と手",
+			"右の前腕と手"
+		],
+		"voice_listening": "聞いています…「heart」「left arm」「head」「whole body」と言ってください",
+		"study_meta": "{i} / {n} · ← → で移動、血管をクリック、Esc で解除",
+		"peek_meta": "主要セットにはありません：出題されるには「血管」を全 250 にしてください · ← → でリストに戻る",
+		"no_bones": "この選択には血管がありません",
+		"reveal_eyebrow": "ここです。光っている部分をクリック",
+		"hint_study": "矢印で血管を順に見るか、血管をクリックして名前、出どころ、栄養または排出する場所を見ます。Esc で選択を解除します。採点はありません。",
+		"hint_practice": "血管をひとつずつ見つけます。間違えた血管は、正解するまで数問後にまた出ます。細い血管は少し横をクリックしても当たります。弁は心臓の中にあります：X線か「弁」レイヤーを使ってください。",
+		"hint_test": "すべての血管を 1 回ずつ、時間を計って、助けなしで。ベストスコアはこのブラウザに保存されます。",
+		"hints_hint_on": "名前に血管の役割が付きます。たとえば「橈骨動脈（手首の脈）」「肘正中皮静脈（肘の採血の静脈）」。",
+		"hints_hint_off": "解剖学の名前だけ。たとえば「橈骨動脈」「肘正中皮静脈」。",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> ズーム（もう一度で左、さらに右）· <kbd>Esc</kbd> 選択解除、次にズームアウト · <kbd>V</kbd> 音声コマンド · <kbd>L</kbd> レイヤー · <kbd>H</kbd> ヒント · <kbd>X</kbd> X線 · <kbd>B</kbd> 骨 · <kbd>C</kbd> すっきり表示 · <kbd>R</kbd> 表示をリセット",
+		"peel_on": "非表示モードオン：血管をクリックすると隠れます。",
+		"layer_toast": [
+			"すべて：動脈、静脈、心臓",
+			"動脈と心臓：静脈を非表示",
+			"弁：心臓の中だけ"
+		],
+		"drains": "排出先：",
+		"receives": "受けるもの：",
+		"sends": "送り出す先：",
+		"between": "つなぐもの："
+	},
+	"units": {
+		"ra": [
+			"右心房（全身から青い血を受ける）",
+			"右心房"
+		],
+		"rv": [
+			"右心室（肺へ送り出す）",
+			"右心室"
+		],
+		"la": [
+			"左心房（肺から赤い血を受ける）",
+			"左心房"
+		],
+		"lv": [
+			"左心室（全身へ送り出す、壁が最も厚い）",
+			"左心室"
+		],
+		"pap_ant_rv": [
+			"右心室の前乳頭筋",
+			"右心室の前乳頭筋"
+		],
+		"pap_inf_rv": [
+			"右心室の下乳頭筋",
+			"右心室の下乳頭筋"
+		],
+		"pap_sept_rv": [
+			"右心室の中隔乳頭筋",
+			"右心室の中隔乳頭筋"
+		],
+		"pap_inf_lv": [
+			"左心室の下乳頭筋",
+			"左心室の下乳頭筋"
+		],
+		"leaflet_lc": [
+			"大動脈弁の左冠尖",
+			"左冠尖"
+		],
+		"leaflet_rc": [
+			"大動脈弁の右冠尖",
+			"右冠尖"
+		],
+		"leaflet_nc": [
+			"大動脈弁の無冠尖（後ろの尖）",
+			"無冠尖"
+		],
+		"pv_ant": [
+			"肺動脈弁の前尖",
+			"肺動脈弁の前半月弁"
+		],
+		"pv_left": [
+			"肺動脈弁の左尖",
+			"肺動脈弁の左半月弁"
+		],
+		"pv_right": [
+			"肺動脈弁の右尖",
+			"肺動脈弁の右半月弁"
+		],
+		"tri_septal": [
+			"三尖弁の中隔尖",
+			"三尖弁の中隔尖"
+		],
+		"tri_inf": [
+			"三尖弁の下尖（後尖）",
+			"三尖弁の下尖"
+		],
+		"mitral_post": [
+			"僧帽弁の後尖",
+			"僧帽弁の後尖"
+		],
+		"lca_main": [
+			"左冠状動脈（左主幹部）",
+			"左冠状動脈"
+		],
+		"lad": [
+			"前室間枝（LAD、「ウィドウメーカー」）",
+			"前室間枝（LAD）"
+		],
+		"cx": [
+			"回旋枝（心臓の左側を回る）",
+			"回旋枝"
+		],
+		"rca": [
+			"右冠状動脈（右側と下面、心臓のペースメーカー）",
+			"右冠状動脈"
+		],
+		"coronary_sinus": [
+			"冠状静脈洞（心臓自身の静脈血を右心房へ集める）",
+			"冠状静脈洞"
+		],
+		"great_cardiac_v": [
+			"大心静脈（LADとともに走り、後ろへ回る）",
+			"大心静脈"
+		],
+		"middle_cardiac_v": [
+			"中心静脈（心室の間の後ろの溝）",
+			"中心静脈"
+		],
+		"inf_lv_v": [
+			"左心室の下静脈（左室後静脈）",
+			"左心室の下静脈"
+		],
+		"asc_aorta": [
+			"上行大動脈（最初の部分、冠状動脈を出す）",
+			"上行大動脈"
+		],
+		"aortic_arch": [
+			"大動脈弓（頭と腕への3本の枝を出す）",
+			"大動脈弓"
+		],
+		"pulmonary_trunk": [
+			"肺動脈幹（右心室からの青い血、左右に分かれる）",
+			"肺動脈幹"
+		],
+		"pulm_artery": [
+			"肺動脈（各肺に1本）",
+			"肺動脈"
+		],
+		"lobar_pa": [
+			"右肺の葉動脈（上・中・下）",
+			"右肺の葉動脈"
+		],
+		"segmental_pa": [
+			"肺区域動脈（肺区域ごとに1本）",
+			"肺区域動脈"
+		],
+		"sup_pv": [
+			"上肺静脈"
+		],
+		"inf_pv": [
+			"下肺静脈"
+		],
+		"segmental_pv": [
+			"肺静脈の枝（肺区域ごとに1本）",
+			"肺区域静脈"
+		],
+		"svc": [
+			"上大静脈（頭と腕から血を戻す）",
+			"上大静脈"
+		],
+		"ivc": [
+			"下大静脈（横隔膜より下から血を戻す）",
+			"下大静脈"
+		],
+		"common_carotid": [
+			"総頸動脈（首の脈）",
+			"総頸動脈"
+		],
+		"ext_carotid": [
+			"外頸動脈（顔、頭皮、あご）",
+			"外頸動脈"
+		],
+		"int_carotid": [
+			"内頸動脈（脳と目へ、首では枝を出さない）",
+			"内頸動脈"
+		],
+		"vertebral_a": [
+			"椎骨動脈（頸椎の孔を通って脳へ上る）",
+			"椎骨動脈"
+		],
+		"asc_pharyngeal": [
+			"上行咽頭動脈（のど、頸動脈の最も細い枝）",
+			"上行咽頭動脈"
+		],
+		"thyrocervical_trunk": [
+			"甲状頸動脈（鎖骨下動脈から出る短い幹）",
+			"甲状頸動脈"
+		],
+		"inferior_thyroid": [
+			"下甲状腺動脈（甲状腺と副甲状腺）",
+			"下甲状腺動脈"
+		],
+		"transverse_cervical": [
+			"頸横動脈（首を横切って僧帽筋へ）",
+			"頸横動脈"
+		],
+		"costocervical": [
+			"肋頸動脈（首の深部の筋と上の2つの肋間）",
+			"肋頸動脈"
+		],
+		"int_jugular": [
+			"内頸静脈（脳の主な排出路、頸動脈の横）",
+			"内頸静脈"
+		],
+		"ext_jugular": [
+			"外頸静脈（首の横に見える静脈）",
+			"外頸静脈"
+		],
+		"ant_jugular": [
+			"前頸静脈（首の前）",
+			"前頸静脈"
+		],
+		"vertebral_v": [
+			"椎骨静脈（椎骨動脈とともに）",
+			"椎骨静脈"
+		],
+		"sup_thyroid_v": [
+			"上甲状腺静脈"
+		],
+		"lingual_v": [
+			"舌静脈（舌）",
+			"舌静脈"
+		],
+		"facial_a_trunk": [
+			"顔面動脈（咬筋の前の下顎で触れる）",
+			"顔面動脈"
+		],
+		"labial_a": [
+			"唇動脈（唇）",
+			"唇動脈"
+		],
+		"angular_a": [
+			"眼角動脈（顔面動脈の終わり、鼻と目のそば）",
+			"眼角動脈"
+		],
+		"submental_a": [
+			"オトガイ下動脈（あごの下）",
+			"オトガイ下動脈"
+		],
+		"stemporal_trunk": [
+			"浅側頭動脈（こめかみの上、耳の前で触れる）",
+			"浅側頭動脈"
+		],
+		"frontal_branch": [
+			"浅側頭動脈の前頭枝（額）",
+			"浅側頭動脈の前頭枝"
+		],
+		"transverse_facial": [
+			"顔面横動脈（頬骨の下で頬を横切る）",
+			"顔面横動脈"
+		],
+		"occipital_a": [
+			"後頭動脈（後頭部の頭皮）",
+			"後頭動脈"
+		],
+		"maxillary_trunk": [
+			"顎動脈（顎関節の後ろから顔の深部へ）",
+			"顎動脈"
+		],
+		"inferior_alveolar": [
+			"下歯槽動脈（あごを通って下の歯とあご先へ）",
+			"下歯槽動脈"
+		],
+		"deep_temporal": [
+			"深側頭動脈（側頭筋）",
+			"深側頭動脈"
+		],
+		"buccal_a": [
+			"頬動脈（頬）",
+			"頬動脈"
+		],
+		"post_sup_alveolar": [
+			"後上歯槽動脈（上の奥歯）",
+			"後上歯槽動脈"
+		],
+		"infraorbital": [
+			"眼窩下動脈（頬と上の前歯）",
+			"眼窩下動脈"
+		],
+		"palatine_a": [
+			"口蓋動脈（口の天井）",
+			"口蓋動脈"
+		],
+		"sphenopalatine": [
+			"蝶口蓋動脈（鼻、鼻血の動脈）",
+			"蝶口蓋動脈"
+		],
+		"pterygoid_canal_a": [
+			"翼突管動脈",
+			"翼突管動脈"
+		],
+		"middle_meningeal": [
+			"中硬膜動脈（硬膜、こめかみの頭蓋骨折で切れる）",
+			"中硬膜動脈"
+		],
+		"ophthalmic_trunk": [
+			"眼動脈（内頸動脈の最初の枝、眼窩へ）",
+			"眼動脈"
+		],
+		"central_retinal": [
+			"網膜中心動脈（網膜の唯一の血液供給）",
+			"網膜中心動脈"
+		],
+		"ciliary_a": [
+			"毛様体動脈（眼球の壁）",
+			"毛様体動脈"
+		],
+		"lacrimal_a": [
+			"涙腺動脈（涙腺）",
+			"涙腺動脈"
+		],
+		"ethmoidal_a": [
+			"篩骨動脈（鼻の天井）",
+			"篩骨動脈"
+		],
+		"supraorbital_a": [
+			"眼窩上動脈（額、眼窩の上へ出る）",
+			"眼窩上動脈"
+		],
+		"supratrochlear_a": [
+			"滑車上動脈（額、正中の近く）",
+			"滑車上動脈"
+		],
+		"facial_v_trunk": [
+			"顔面静脈（顔面動脈に沿う、弁がない）",
+			"顔面静脈"
+		],
+		"angular_v": [
+			"眼角静脈（目頭、海綿静脈洞とつながる）",
+			"眼角静脈"
+		],
+		"labial_v": [
+			"唇静脈（唇）",
+			"唇静脈"
+		],
+		"submental_v": [
+			"オトガイ下静脈（あごの下）",
+			"オトガイ下静脈"
+		],
+		"retromandibular_v": [
+			"下顎後静脈（あごの後ろ、耳下腺の中）",
+			"下顎後静脈"
+		],
+		"stemporal_v": [
+			"浅側頭静脈（こめかみ）",
+			"浅側頭静脈"
+		],
+		"maxillary_v": [
+			"顎静脈（顔の深部）",
+			"顎静脈"
+		],
+		"occipital_v": [
+			"後頭静脈（後頭部の頭皮）",
+			"後頭静脈"
+		],
+		"post_auricular_v": [
+			"後耳介静脈（耳の後ろ）",
+			"後耳介静脈"
+		],
+		"ophthalmic_v": [
+			"眼静脈（眼窩から海綿静脈洞へ）",
+			"眼静脈"
+		],
+		"basilar": [
+			"脳底動脈（2本の椎骨動脈が合わさり、橋の下を走る）",
+			"脳底動脈"
+		],
+		"pontine_branches": [
+			"脳底動脈の橋枝（橋に入る細い枝）",
+			"脳底動脈の橋枝"
+		],
+		"aca_trunk": [
+			"前大脳動脈（左右の大脳半球の間を前上方へ）",
+			"前大脳動脈"
+		],
+		"pericallosal": [
+			"脳梁周囲動脈（脳梁の上面に沿う）",
+			"脳梁周囲動脈"
+		],
+		"callosomarginal": [
+			"脳梁縁動脈（前頭葉の内側面）",
+			"脳梁縁動脈"
+		],
+		"orbitofrontal_a": [
+			"眼窩前頭枝（前頭葉の下面）",
+			"前大脳動脈の眼窩前頭枝"
+		],
+		"acom": [
+			"前交通動脈（左右の前大脳動脈を結ぶ短い動脈、最も多い動脈瘤の場所）",
+			"前交通動脈"
+		],
+		"mca_m1": [
+			"中大脳動脈、M1部（幹、外側溝へ向かう）",
+			"中大脳動脈（M1）"
+		],
+		"mca_m2": [
+			"中大脳動脈、M2部（島の枝、外側溝の奥）",
+			"中大脳動脈（M2）"
+		],
+		"mca_m3": [
+			"中大脳動脈、M3部（溝から出て表面へ）",
+			"中大脳動脈（M3）"
+		],
+		"mca_cortical": [
+			"中大脳動脈の皮質枝（前頭・頭頂・側頭）",
+			"中大脳動脈の皮質枝"
+		],
+		"striate": [
+			"レンズ核線条体動脈（細い深部の枝、高血圧で出血する）",
+			"外側線条体動脈"
+		],
+		"pca_trunk": [
+			"後大脳動脈（中脳を回って脳の後ろへ）",
+			"後大脳動脈"
+		],
+		"pca_branches": [
+			"後大脳動脈の後頭枝（視覚野）",
+			"後大脳動脈の後頭枝"
+		],
+		"pcom": [
+			"後交通動脈（頸動脈系と脳底動脈系を結ぶ）",
+			"後交通動脈"
+		],
+		"sca": [
+			"上小脳動脈（小脳の上面）",
+			"上小脳動脈"
+		],
+		"aica": [
+			"前下小脳動脈（AICA、小脳の前下面と内耳）",
+			"前下小脳動脈"
+		],
+		"pica": [
+			"後下小脳動脈（PICA、小脳の後ろと延髄の外側）",
+			"後下小脳動脈"
+		],
+		"ant_spinal": [
+			"前脊髄動脈（脊髄の前面を下る）",
+			"前脊髄動脈"
+		],
+		"sss": [
+			"上矢状静脈洞（頭蓋の上に沿って前から後ろへ）",
+			"上矢状静脈洞"
+		],
+		"iss": [
+			"下矢状静脈洞（大脳鎌の下縁）",
+			"下矢状静脈洞"
+		],
+		"straight_sinus": [
+			"直静脈洞（下矢状静脈洞を頭蓋の後ろへつなぐ）",
+			"直静脈洞"
+		],
+		"transverse_sinus": [
+			"横静脈洞（頭蓋の後ろを横へ）",
+			"横静脈洞"
+		],
+		"sigmoid_sinus": [
+			"S状静脈洞（S字に曲がって内頸静脈へ）",
+			"S状静脈洞"
+		],
+		"cavernous_sinus": [
+			"海綿静脈洞（下垂体の横、頸動脈と眼の神経が通る）",
+			"海綿静脈洞"
+		],
+		"intercavernous": [
+			"海綿間静脈洞（下垂体のまわりで左右の海綿静脈洞をつなぐ）",
+			"海綿間静脈洞"
+		],
+		"petrosal_sinuses": [
+			"錐体静脈洞（錐体に沿う）",
+			"錐体静脈洞"
+		],
+		"occipital_sinus": [
+			"後頭静脈洞（小さい、頭蓋底の後ろ）",
+			"後頭静脈洞"
+		],
+		"basilar_plexus": [
+			"脳底静脈叢（斜台の上の網）",
+			"脳底静脈叢"
+		],
+		"brachiocephalic_trunk": [
+			"腕頭動脈（大動脈弓の最初の枝、右腕と頭の右側へ）",
+			"腕頭動脈"
+		],
+		"subclavian_a": [
+			"鎖骨下動脈（鎖骨の下を通って腕へ）",
+			"鎖骨下動脈"
+		],
+		"thoracic_aorta": [
+			"胸大動脈（胸の下行大動脈、脊柱の左）",
+			"胸大動脈"
+		],
+		"post_intercostal_a": [
+			"肋間動脈（大動脈から、各肋骨の下に1本ずつ）",
+			"肋間動脈"
+		],
+		"sup_phrenic_a": [
+			"上横隔動脈（横隔膜の上面）",
+			"上横隔動脈"
+		],
+		"int_thoracic_trunk": [
+			"内胸動脈（胸骨の横で胸壁の内側を下る）",
+			"内胸動脈"
+		],
+		"sup_epigastric_a": [
+			"上腹壁動脈（腹直筋鞘の中へ）",
+			"上腹壁動脈"
+		],
+		"musculophrenic_a": [
+			"筋横隔動脈（肋骨弓に沿って横隔膜へ）",
+			"筋横隔動脈"
+		],
+		"brachiocephalic_v": [
+			"腕頭静脈（内頸静脈＋鎖骨下静脈、左右が合わさって上大静脈になる）",
+			"腕頭静脈"
+		],
+		"subclavian_v": [
+			"鎖骨下静脈（腕の血、鎖骨の下）",
+			"鎖骨下静脈"
+		],
+		"azygos_v": [
+			"奇静脈（脊柱の右側を上って上大静脈へ）",
+			"奇静脈"
+		],
+		"hemiazygos_v": [
+			"半奇静脈（左側、胸の下部）",
+			"半奇静脈"
+		],
+		"acc_hemiazygos_v": [
+			"副半奇静脈（左側、胸の上部）",
+			"副半奇静脈"
+		],
+		"sup_intercostal_v": [
+			"上肋間静脈（上の肋間）",
+			"上肋間静脈"
+		],
+		"subcostal_v": [
+			"肋下静脈（最後の肋骨の下）",
+			"肋下静脈"
+		],
+		"asc_lumbar_v": [
+			"上行腰静脈（腰静脈を奇静脈系へつなぐ）",
+			"上行腰静脈"
+		],
+		"int_thoracic_v": [
+			"内胸静脈（動脈とともに、腕頭静脈へ）",
+			"内胸静脈"
+		],
+		"sup_phrenic_v": [
+			"右上横隔静脈"
+		],
+		"abdominal_aorta": [
+			"腹大動脈（横隔膜からL4で分かれるまで）",
+			"腹大動脈"
+		],
+		"celiac_trunk": [
+			"腹腔動脈（短く太い、最初の不対の枝、T12）",
+			"腹腔動脈"
+		],
+		"left_gastric": [
+			"左胃動脈（胃の小弯）",
+			"左胃動脈"
+		],
+		"splenic_a": [
+			"脾動脈（膵臓に沿って脾臓へ曲がりくねる）",
+			"脾動脈"
+		],
+		"hepatic_a": [
+			"総肝動脈と固有肝動脈（肝臓）",
+			"肝動脈"
+		],
+		"gastroduodenal": [
+			"胃十二指腸動脈（十二指腸の後ろ、潰瘍でえぐられる）",
+			"胃十二指腸動脈"
+		],
+		"sma_trunk": [
+			"上腸間膜動脈（L1、腸間膜の中に扇状に広がる）",
+			"上腸間膜動脈"
+		],
+		"ileocolic": [
+			"回結腸動脈（盲腸、虫垂、回腸の終わり）",
+			"回結腸動脈"
+		],
+		"right_colic": [
+			"右結腸動脈（上行結腸）",
+			"右結腸動脈"
+		],
+		"middle_colic": [
+			"中結腸動脈（横行結腸）",
+			"中結腸動脈"
+		],
+		"inf_pancreaticoduodenal": [
+			"下膵十二指腸動脈（膵頭と十二指腸）",
+			"下膵十二指腸動脈"
+		],
+		"ima_trunk": [
+			"下腸間膜動脈（L3、左側の結腸へ）",
+			"下腸間膜動脈"
+		],
+		"left_colic": [
+			"左結腸動脈（下行結腸）",
+			"左結腸動脈"
+		],
+		"sigmoid_a": [
+			"S状結腸動脈（S状結腸）",
+			"S状結腸動脈"
+		],
+		"sup_rectal": [
+			"上直腸動脈（下腸間膜動脈の終わり、直腸）",
+			"上直腸動脈"
+		],
+		"marginal_a": [
+			"辺縁動脈（ドラモンドの、結腸に沿ってすべての結腸動脈をつなぐ）",
+			"辺縁動脈"
+		],
+		"renal_a_trunk": [
+			"腎動脈（右は下大静脈の後ろを通る）",
+			"腎動脈"
+		],
+		"renal_divisions": [
+			"腎動脈の前枝と後枝",
+			"腎動脈の枝"
+		],
+		"intrarenal_a": [
+			"腎内動脈（区域動脈と葉間動脈、腎臓の中）",
+			"腎内動脈"
+		],
+		"gonadal_a": [
+			"精巣動脈（性腺動脈、長く、大動脈から直接出る）",
+			"精巣動脈"
+		],
+		"inf_suprarenal": [
+			"下副腎動脈（副腎、腎動脈から）",
+			"下副腎動脈"
+		],
+		"inf_phrenic_a": [
+			"下横隔動脈（横隔膜の下面）",
+			"下横隔動脈"
+		],
+		"lumbar_a": [
+			"腰動脈（大動脈の後ろから4対）",
+			"腰動脈"
+		],
+		"renal_v": [
+			"腎静脈（左は長く、上腸間膜動脈の下をくぐる）",
+			"腎静脈"
+		],
+		"intrarenal_v": [
+			"腎内静脈（腎臓の中）",
+			"腎内静脈"
+		],
+		"hepatic_v": [
+			"肝静脈（肝臓から下大静脈へ、横隔膜のすぐ下）",
+			"肝静脈"
+		],
+		"gonadal_v": [
+			"精巣静脈（性腺静脈、左は腎静脈に注ぐ）",
+			"精巣静脈"
+		],
+		"lumbar_v": [
+			"腰静脈（下大静脈へ）",
+			"腰静脈"
+		],
+		"portal_v": [
+			"肝門脈（腸のすべての血を肝臓へ）",
+			"肝門脈"
+		],
+		"smv": [
+			"上腸間膜静脈（小腸と右側の結腸）",
+			"上腸間膜静脈"
+		],
+		"splenic_v": [
+			"脾静脈（膵臓の後ろ、上腸間膜静脈と合わさって門脈になる）",
+			"脾静脈"
+		],
+		"imv": [
+			"下腸間膜静脈（左側の結腸、脾静脈へ）",
+			"下腸間膜静脈"
+		],
+		"portal_tribs": [
+			"門脈系の支流（結腸・S状結腸・胃大網の静脈）",
+			"門脈の支流"
+		],
+		"common_iliac_a": [
+			"総腸骨動脈（大動脈の2本の終枝）",
+			"総腸骨動脈"
+		],
+		"external_iliac_a": [
+			"外腸骨動脈（骨盤の縁に沿う、大腿動脈になる）",
+			"外腸骨動脈"
+		],
+		"int_iliac_trunk": [
+			"内腸骨動脈（骨盤の中へ、前枝と後枝）",
+			"内腸骨動脈"
+		],
+		"sup_gluteal_a": [
+			"上殿動脈（大坐骨切痕を通って殿部へ）",
+			"上殿動脈"
+		],
+		"inf_gluteal_a": [
+			"下殿動脈（殿部の下部）",
+			"下殿動脈"
+		],
+		"obturator_a": [
+			"閉鎖動脈（閉鎖管を通って大腿の内側へ）",
+			"閉鎖動脈"
+		],
+		"int_pudendal_a": [
+			"内陰部動脈（会陰と生殖器）",
+			"内陰部動脈"
+		],
+		"iliolumbar_a": [
+			"腸腰動脈（腸骨窩と腰へ戻る）",
+			"腸腰動脈"
+		],
+		"penile_a": [
+			"陰茎の動脈（背動脈と深動脈）",
+			"陰茎の動脈"
+		],
+		"inf_epigastric_a": [
+			"下腹壁動脈（腹直筋の後ろを上る、ヘルニアの目印）",
+			"下腹壁動脈"
+		],
+		"median_sacral": [
+			"正中仙骨動脈（大動脈の尾、仙骨を下る）",
+			"正中仙骨動脈"
+		],
+		"common_iliac_v": [
+			"総腸骨静脈（L5で左右が合わさり下大静脈になる）",
+			"総腸骨静脈"
+		],
+		"external_iliac_v": [
+			"外腸骨静脈（大腿静脈が骨盤に続いたもの）",
+			"外腸骨静脈"
+		],
+		"int_iliac_v_trunk": [
+			"内腸骨静脈（骨盤の血を流す）",
+			"内腸骨静脈"
+		],
+		"gluteal_v": [
+			"殿静脈（殿部）",
+			"殿静脈"
+		],
+		"int_pudendal_v": [
+			"内陰部静脈（会陰）",
+			"内陰部静脈"
+		],
+		"lateral_sacral_v": [
+			"外側仙骨静脈（仙骨の前面）",
+			"外側仙骨静脈"
+		],
+		"iliolumbar_v": [
+			"腸腰静脈"
+		],
+		"penile_v": [
+			"陰茎背静脈（深と浅）",
+			"陰茎背静脈"
+		],
+		"inf_epigastric_v": [
+			"下腹壁静脈"
+		],
+		"axillary_trunk": [
+			"腋窩動脈（第1肋骨で名前を変えた鎖骨下動脈、わきの下を通る）",
+			"腋窩動脈"
+		],
+		"thoracoacromial": [
+			"胸肩峰動脈（胸と肩の筋への短い幹）",
+			"胸肩峰動脈"
+		],
+		"lateral_thoracic_a": [
+			"外側胸動脈（胸の横を下る、乳房）",
+			"外側胸動脈"
+		],
+		"subscapular_a": [
+			"肩甲下動脈（肩甲回旋動脈と胸背動脈の枝とともに）",
+			"肩甲下動脈"
+		],
+		"circumflex_humeral": [
+			"上腕回旋動脈（上腕骨頸を回る）",
+			"上腕回旋動脈"
+		],
+		"suprascapular_a": [
+			"肩甲上動脈（肩甲切痕を越えて肩甲骨の筋へ）",
+			"肩甲上動脈"
+		],
+		"brachial_trunk": [
+			"上腕動脈（上腕の内側、肘のしわで触れる）",
+			"上腕動脈"
+		],
+		"deep_brachial": [
+			"上腕深動脈（橈骨神経とともに後ろを螺旋状に回る）",
+			"上腕深動脈"
+		],
+		"collateral_a": [
+			"肘の側副動脈（関節のまわりの網）",
+			"上腕の側副動脈"
+		],
+		"cephalic_v": [
+			"橈側皮静脈（腕の外側、溝を上って肩へ）",
+			"橈側皮静脈"
+		],
+		"basilic_v": [
+			"尺側皮静脈（腕の内側、腋窩静脈になる）",
+			"尺側皮静脈"
+		],
+		"median_cubital": [
+			"肘正中皮静脈（肘の採血の静脈）",
+			"肘正中皮静脈"
+		],
+		"axillary_v": [
+			"腋窩静脈（わきの下、鎖骨下静脈になる）",
+			"腋窩静脈"
+		],
+		"brachial_v": [
+			"上腕静脈（2本で動脈の両側）",
+			"上腕静脈"
+		],
+		"circumflex_humeral_v": [
+			"上腕回旋静脈"
+		],
+		"subscapular_v": [
+			"肩甲下静脈（肩甲回旋静脈と胸背静脈とともに）",
+			"肩甲下静脈"
+		],
+		"lateral_thoracic_v": [
+			"外側胸静脈"
+		],
+		"suprascapular_v": [
+			"肩甲上静脈（肩甲骨の上）",
+			"肩甲上静脈"
+		],
+		"radial_trunk": [
+			"橈骨動脈（前腕の母指側、手首で触れる）",
+			"橈骨動脈"
+		],
+		"palmar_carpal_r": [
+			"橈骨動脈の掌側手根枝",
+			"橈骨動脈の掌側手根枝"
+		],
+		"dorsal_carpal_arch": [
+			"背側手根動脈網（手首の背面の網）",
+			"背側手根動脈網"
+		],
+		"deep_palmar_arch": [
+			"深掌動脈弓（主に橈骨動脈から、腱の下）",
+			"深掌動脈弓"
+		],
+		"ulnar_trunk": [
+			"尺骨動脈（前腕の小指側）",
+			"尺骨動脈"
+		],
+		"ulnar_recurrent": [
+			"尺側反回動脈（肘へ戻る）",
+			"尺側反回動脈"
+		],
+		"common_interosseous": [
+			"総骨間動脈（短い、尺骨動脈から）",
+			"総骨間動脈"
+		],
+		"post_interosseous": [
+			"後骨間動脈（前腕の背面）",
+			"後骨間動脈"
+		],
+		"dorsal_carpal_u": [
+			"尺骨動脈の背側手根枝",
+			"尺骨動脈の背側手根枝"
+		],
+		"superficial_palmar_arch": [
+			"浅掌動脈弓（主に尺骨動脈から、手のひらのすぐ下）",
+			"浅掌動脈弓"
+		],
+		"digital_a_hand": [
+			"手の指動脈（各指の両側に沿う）",
+			"手の指動脈"
+		],
+		"forearm_deep_v": [
+			"橈骨静脈と尺骨静脈（深部、2本ずつ、動脈とともに）",
+			"橈骨静脈と尺骨静脈"
+		],
+		"median_antebrachial_v": [
+			"前腕正中皮静脈（前腕の前面の中央）",
+			"前腕正中皮静脈"
+		],
+		"dorsal_venous_network": [
+			"手背静脈網（橈側皮静脈と尺側皮静脈が始まる所）",
+			"手背静脈網"
+		],
+		"palmar_venous": [
+			"掌側静脈弓（動脈弓とともに）",
+			"掌側静脈弓"
+		],
+		"femoral_trunk": [
+			"大腿動脈（鼡径靱帯の下で名前を変えた外腸骨動脈）",
+			"大腿動脈"
+		],
+		"deep_femoral": [
+			"大腿深動脈（大腿の筋の大部分）",
+			"大腿深動脈"
+		],
+		"circumflex_femoral": [
+			"大腿回旋動脈（大腿骨頸を回る、内側のものが大腿骨頭を養う）",
+			"大腿回旋動脈"
+		],
+		"perforating_a": [
+			"貫通動脈（大内転筋を貫いてハムストリングスへ）",
+			"貫通動脈"
+		],
+		"superficial_femoral_br": [
+			"大腿動脈の浅枝（浅腹壁動脈と外陰部動脈）",
+			"大腿動脈の浅枝"
+		],
+		"femoral_v": [
+			"大腿静脈（鼡径部で大腿動脈の内側）",
+			"大腿静脈"
+		],
+		"deep_femoral_v": [
+			"大腿深静脈（大腿深部の静脈）",
+			"大腿深静脈"
+		],
+		"great_saphenous": [
+			"大伏在静脈（脚の内側、足首から鼡径部へ、最も長い静脈、移植に使う）",
+			"大伏在静脈"
+		],
+		"circumflex_femoral_v": [
+			"大腿回旋静脈"
+		],
+		"external_pudendal_v": [
+			"外陰部静脈（大伏在静脈へ）",
+			"外陰部静脈"
+		],
+		"superficial_epigastric_v": [
+			"浅腹壁静脈（下腹部の皮膚、大伏在静脈へ）",
+			"浅腹壁静脈"
+		],
+		"perforating_v": [
+			"貫通静脈（浅静脈と深静脈をつなぐ）",
+			"貫通静脈"
+		],
+		"popliteal_a": [
+			"膝窩動脈（膝の後ろ、膝窩で最も深い所）",
+			"膝窩動脈"
+		],
+		"genicular_a": [
+			"膝動脈（膝のまわりの網）",
+			"膝動脈"
+		],
+		"anterior_tibial": [
+			"前脛骨動脈（骨間膜を通り、すねの前を下る）",
+			"前脛骨動脈"
+		],
+		"post_tibial_trunk": [
+			"後脛骨動脈（ふくらはぎの後ろを下り、内くるぶしの後ろへ）",
+			"後脛骨動脈"
+		],
+		"calcaneal_pt": [
+			"後脛骨動脈の踵骨枝（かかと）",
+			"後脛骨動脈の踵骨枝"
+		],
+		"fibular_a": [
+			"腓骨動脈（腓骨の横、ふくらはぎの外側を下る）",
+			"腓骨動脈"
+		],
+		"dp_trunk": [
+			"足背動脈（足の甲に続く前脛骨動脈）",
+			"足背動脈"
+		],
+		"lateral_tarsal": [
+			"外側足根動脈（足の甲を横切る）",
+			"外側足根動脈"
+		],
+		"arcuate_a": [
+			"弓状動脈と背側中足動脈（足の甲から指へ）",
+			"弓状動脈と背側中足動脈"
+		],
+		"deep_plantar_a": [
+			"深足底動脈（第1・第2中足骨の間に潜り、足底動脈弓を完成させる）",
+			"深足底動脈"
+		],
+		"medial_plantar_a": [
+			"内側足底動脈（足の裏の内側）",
+			"内側足底動脈"
+		],
+		"lateral_plantar_a": [
+			"外側足底動脈（足の裏の外側、曲がって足底動脈弓になる）",
+			"外側足底動脈"
+		],
+		"plantar_arch": [
+			"足底動脈弓と趾動脈（足の裏の深部から指へ）",
+			"足底動脈弓と足底趾動脈"
+		],
+		"popliteal_v": [
+			"膝窩静脈（膝の後ろ、動脈と神経の間）",
+			"膝窩静脈"
+		],
+		"small_saphenous": [
+			"小伏在静脈（ふくらはぎの後ろを上って膝窩静脈へ）",
+			"小伏在静脈"
+		],
+		"deep_leg_v": [
+			"下腿の深静脈（脛骨・腓骨静脈、動脈と対、深部静脈血栓が始まる所）",
+			"下腿の深静脈"
+		],
+		"genicular_v": [
+			"膝静脈（膝のまわり）",
+			"膝静脈"
+		],
+		"dorsal_venous_arch": [
+			"足背静脈弓（大伏在静脈と小伏在静脈が始まる所）",
+			"足背静脈弓"
+		],
+		"plantar_v": [
+			"足底静脈（足の裏のポンプ、一歩ごとに押される）",
+			"足底静脈"
+		]
+	},
+	"groups": {
+		"ra": [
+			"右心房（全身から青い血を受ける）",
+			"右心房"
+		],
+		"rv": [
+			"右心室（肺へ送り出す）",
+			"右心室"
+		],
+		"la": [
+			"左心房（肺から赤い血を受ける）",
+			"左心房"
+		],
+		"lv": [
+			"左心室（全身へ送り出す、壁が最も厚い）",
+			"左心室"
+		],
+		"papillary": [
+			"乳頭筋（腱索で弁尖を閉じたまま保つ）",
+			"乳頭筋"
+		],
+		"aortic_valve": [
+			"大動脈弁（3枚の弁尖、左心室から大動脈へ）",
+			"大動脈弁"
+		],
+		"pulmonary_valve": [
+			"肺動脈弁（3枚の弁尖、右心室から肺動脈幹へ）",
+			"肺動脈弁"
+		],
+		"tricuspid": [
+			"三尖弁（右房室弁）",
+			"三尖弁"
+		],
+		"mitral": [
+			"僧帽弁（左房室弁、二尖弁）",
+			"僧帽弁"
+		],
+		"lca": [
+			"左冠状動脈（左心室の大部分）",
+			"左冠状動脈"
+		],
+		"rca": [
+			"右冠状動脈（右側と下面、心臓のペースメーカー）",
+			"右冠状動脈"
+		],
+		"coronary_sinus": [
+			"冠状静脈洞（心臓自身の静脈血を右心房へ集める）",
+			"冠状静脈洞"
+		],
+		"cardiac_veins": [
+			"心臓の静脈（大・中・下）",
+			"心臓の静脈"
+		],
+		"asc_aorta": [
+			"上行大動脈（最初の部分、冠状動脈を出す）",
+			"上行大動脈"
+		],
+		"aortic_arch": [
+			"大動脈弓（頭と腕への3本の枝を出す）",
+			"大動脈弓"
+		],
+		"pulmonary_trunk": [
+			"肺動脈幹（右心室からの青い血、左右に分かれる）",
+			"肺動脈幹"
+		],
+		"pulmonary_arteries": [
+			"肺動脈（青い血を肺へ）",
+			"肺動脈"
+		],
+		"pulmonary_veins": [
+			"肺静脈（4本、赤い血を左心房へ戻す）",
+			"肺静脈"
+		],
+		"svc": [
+			"上大静脈（頭と腕から血を戻す）",
+			"上大静脈"
+		],
+		"ivc": [
+			"下大静脈（横隔膜より下から血を戻す）",
+			"下大静脈"
+		],
+		"common_carotid": [
+			"総頸動脈（首の脈）",
+			"総頸動脈"
+		],
+		"ext_carotid": [
+			"外頸動脈（顔、頭皮、あご）",
+			"外頸動脈"
+		],
+		"int_carotid": [
+			"内頸動脈（脳と目へ、首では枝を出さない）",
+			"内頸動脈"
+		],
+		"vertebral_a": [
+			"椎骨動脈（頸椎の孔を通って脳へ上る）",
+			"椎骨動脈"
+		],
+		"asc_pharyngeal": [
+			"上行咽頭動脈（のど、頸動脈の最も細い枝）",
+			"上行咽頭動脈"
+		],
+		"thyrocervical": [
+			"甲状頸動脈とその枝",
+			"甲状頸動脈"
+		],
+		"costocervical": [
+			"肋頸動脈（首の深部の筋と上の2つの肋間）",
+			"肋頸動脈"
+		],
+		"int_jugular": [
+			"内頸静脈（脳の主な排出路、頸動脈の横）",
+			"内頸静脈"
+		],
+		"ext_jugular": [
+			"外頸静脈（首の横に見える静脈）",
+			"外頸静脈"
+		],
+		"ant_jugular": [
+			"前頸静脈（首の前）",
+			"前頸静脈"
+		],
+		"vertebral_v": [
+			"椎骨静脈（椎骨動脈とともに）",
+			"椎骨静脈"
+		],
+		"sup_thyroid_v": [
+			"上甲状腺静脈"
+		],
+		"lingual_v": [
+			"舌静脈（舌）",
+			"舌静脈"
+		],
+		"facial_a": [
+			"顔面動脈（下顎を越えて目尻へ曲がりくねる）",
+			"顔面動脈"
+		],
+		"sup_temporal": [
+			"浅側頭動脈（耳の前の脈）",
+			"浅側頭動脈"
+		],
+		"occipital_a": [
+			"後頭動脈（後頭部の頭皮）",
+			"後頭動脈"
+		],
+		"maxillary": [
+			"顎動脈（顔の深部：あご、歯、鼻、口蓋）",
+			"顎動脈"
+		],
+		"middle_meningeal": [
+			"中硬膜動脈（硬膜、こめかみの頭蓋骨折で切れる）",
+			"中硬膜動脈"
+		],
+		"ophthalmic": [
+			"眼動脈（目と額）",
+			"眼動脈"
+		],
+		"facial_v": [
+			"顔面静脈（顔の血を内頸静脈へ流す）",
+			"顔面静脈"
+		],
+		"retromandibular_v": [
+			"下顎後静脈（あごの後ろ、耳下腺の中）",
+			"下顎後静脈"
+		],
+		"stemporal_v": [
+			"浅側頭静脈（こめかみ）",
+			"浅側頭静脈"
+		],
+		"maxillary_v": [
+			"顎静脈（顔の深部）",
+			"顎静脈"
+		],
+		"occipital_v": [
+			"後頭静脈（後頭部の頭皮）",
+			"後頭静脈"
+		],
+		"post_auricular_v": [
+			"後耳介静脈（耳の後ろ）",
+			"後耳介静脈"
+		],
+		"ophthalmic_v": [
+			"眼静脈（眼窩から海綿静脈洞へ）",
+			"眼静脈"
+		],
+		"basilar": [
+			"脳底動脈（2本の椎骨動脈が合わさり、橋の下を走る）",
+			"脳底動脈"
+		],
+		"pontine_branches": [
+			"脳底動脈の橋枝（橋に入る細い枝）",
+			"脳底動脈の橋枝"
+		],
+		"aca": [
+			"前大脳動脈（前頭葉の内側面、脚）",
+			"前大脳動脈"
+		],
+		"acom": [
+			"前交通動脈（左右の前大脳動脈を結ぶ短い動脈、最も多い動脈瘤の場所）",
+			"前交通動脈"
+		],
+		"mca": [
+			"中大脳動脈（脳の外側面、脳卒中の多い動脈）",
+			"中大脳動脈"
+		],
+		"pca": [
+			"後大脳動脈（後頭葉、視覚）",
+			"後大脳動脈"
+		],
+		"pcom": [
+			"後交通動脈（頸動脈系と脳底動脈系を結ぶ）",
+			"後交通動脈"
+		],
+		"cerebellar": [
+			"小脳動脈（上・前下・後下）",
+			"小脳動脈"
+		],
+		"ant_spinal": [
+			"前脊髄動脈（脊髄の前面を下る）",
+			"前脊髄動脈"
+		],
+		"dural_sinuses": [
+			"硬膜静脈洞（脳の排出路）",
+			"硬膜静脈洞"
+		],
+		"brachiocephalic_trunk": [
+			"腕頭動脈（大動脈弓の最初の枝、右腕と頭の右側へ）",
+			"腕頭動脈"
+		],
+		"subclavian_a": [
+			"鎖骨下動脈（鎖骨の下を通って腕へ）",
+			"鎖骨下動脈"
+		],
+		"thoracic_aorta": [
+			"胸大動脈（胸の下行大動脈、脊柱の左）",
+			"胸大動脈"
+		],
+		"post_intercostal_a": [
+			"肋間動脈（大動脈から、各肋骨の下に1本ずつ）",
+			"肋間動脈"
+		],
+		"sup_phrenic_a": [
+			"上横隔動脈（横隔膜の上面）",
+			"上横隔動脈"
+		],
+		"internal_thoracic": [
+			"内胸動脈（胸骨の後ろ、バイパス手術に使う動脈）",
+			"内胸動脈"
+		],
+		"brachiocephalic_v": [
+			"腕頭静脈（内頸静脈＋鎖骨下静脈、左右が合わさって上大静脈になる）",
+			"腕頭静脈"
+		],
+		"subclavian_v": [
+			"鎖骨下静脈（腕の血、鎖骨の下）",
+			"鎖骨下静脈"
+		],
+		"azygos": [
+			"奇静脈系（胸壁の血を上大静脈へ流す）",
+			"奇静脈系"
+		],
+		"int_thoracic_v": [
+			"内胸静脈（動脈とともに、腕頭静脈へ）",
+			"内胸静脈"
+		],
+		"sup_phrenic_v": [
+			"右上横隔静脈"
+		],
+		"abdominal_aorta": [
+			"腹大動脈（横隔膜からL4で分かれるまで）",
+			"腹大動脈"
+		],
+		"celiac": [
+			"腹腔動脈（胃、肝臓、脾臓、膵臓）",
+			"腹腔動脈"
+		],
+		"sma": [
+			"上腸間膜動脈（小腸と右側の結腸）",
+			"上腸間膜動脈"
+		],
+		"ima": [
+			"下腸間膜動脈（左側の結腸と直腸）",
+			"下腸間膜動脈"
+		],
+		"renal_a": [
+			"腎動脈（腎臓ごとに1本、それぞれ心拍出量の5分の1）",
+			"腎動脈"
+		],
+		"gonadal_a": [
+			"精巣動脈（性腺動脈、長く、大動脈から直接出る）",
+			"精巣動脈"
+		],
+		"inf_suprarenal": [
+			"下副腎動脈（副腎、腎動脈から）",
+			"下副腎動脈"
+		],
+		"inf_phrenic_a": [
+			"下横隔動脈（横隔膜の下面）",
+			"下横隔動脈"
+		],
+		"lumbar_a": [
+			"腰動脈（大動脈の後ろから4対）",
+			"腰動脈"
+		],
+		"renal_v": [
+			"腎静脈（左は長く、上腸間膜動脈の下をくぐる）",
+			"腎静脈"
+		],
+		"intrarenal_v": [
+			"腎内静脈（腎臓の中）",
+			"腎内静脈"
+		],
+		"hepatic_v": [
+			"肝静脈（肝臓から下大静脈へ、横隔膜のすぐ下）",
+			"肝静脈"
+		],
+		"gonadal_v": [
+			"精巣静脈（性腺静脈、左は腎静脈に注ぐ）",
+			"精巣静脈"
+		],
+		"lumbar_v": [
+			"腰静脈（下大静脈へ）",
+			"腰静脈"
+		],
+		"portal": [
+			"肝門脈系（腸の血を肝臓へ）",
+			"肝門脈系"
+		],
+		"common_iliac_a": [
+			"総腸骨動脈（大動脈の2本の終枝）",
+			"総腸骨動脈"
+		],
+		"external_iliac_a": [
+			"外腸骨動脈（骨盤の縁に沿う、大腿動脈になる）",
+			"外腸骨動脈"
+		],
+		"internal_iliac": [
+			"内腸骨動脈（骨盤内臓と殿部）",
+			"内腸骨動脈"
+		],
+		"inf_epigastric_a": [
+			"下腹壁動脈（腹直筋の後ろを上る、ヘルニアの目印）",
+			"下腹壁動脈"
+		],
+		"median_sacral": [
+			"正中仙骨動脈（大動脈の尾、仙骨を下る）",
+			"正中仙骨動脈"
+		],
+		"common_iliac_v": [
+			"総腸骨静脈（L5で左右が合わさり下大静脈になる）",
+			"総腸骨静脈"
+		],
+		"external_iliac_v": [
+			"外腸骨静脈（大腿静脈が骨盤に続いたもの）",
+			"外腸骨静脈"
+		],
+		"internal_iliac_v": [
+			"内腸骨静脈（とその支流）",
+			"内腸骨静脈"
+		],
+		"penile_v": [
+			"陰茎背静脈（深と浅）",
+			"陰茎背静脈"
+		],
+		"inf_epigastric_v": [
+			"下腹壁静脈"
+		],
+		"axillary": [
+			"腋窩動脈（わきの下を通る）",
+			"腋窩動脈"
+		],
+		"brachial": [
+			"上腕動脈（血圧計のカフを巻く動脈）",
+			"上腕動脈"
+		],
+		"cephalic_v": [
+			"橈側皮静脈（腕の外側、溝を上って肩へ）",
+			"橈側皮静脈"
+		],
+		"basilic_v": [
+			"尺側皮静脈（腕の内側、腋窩静脈になる）",
+			"尺側皮静脈"
+		],
+		"median_cubital": [
+			"肘正中皮静脈（肘の採血の静脈）",
+			"肘正中皮静脈"
+		],
+		"axillary_v": [
+			"腋窩静脈（わきの下、鎖骨下静脈になる）",
+			"腋窩静脈"
+		],
+		"brachial_v": [
+			"上腕静脈（2本で動脈の両側）",
+			"上腕静脈"
+		],
+		"circumflex_humeral_v": [
+			"上腕回旋静脈"
+		],
+		"subscapular_v": [
+			"肩甲下静脈（肩甲回旋静脈と胸背静脈とともに）",
+			"肩甲下静脈"
+		],
+		"lateral_thoracic_v": [
+			"外側胸静脈"
+		],
+		"suprascapular_v": [
+			"肩甲上静脈（肩甲骨の上）",
+			"肩甲上静脈"
+		],
+		"radial": [
+			"橈骨動脈（手首の脈）",
+			"橈骨動脈"
+		],
+		"ulnar": [
+			"尺骨動脈（前腕の内側、手のひらの大部分）",
+			"尺骨動脈"
+		],
+		"digital_a_hand": [
+			"手の指動脈（各指の両側に沿う）",
+			"手の指動脈"
+		],
+		"forearm_deep_v": [
+			"橈骨静脈と尺骨静脈（深部、2本ずつ、動脈とともに）",
+			"橈骨静脈と尺骨静脈"
+		],
+		"median_antebrachial_v": [
+			"前腕正中皮静脈（前腕の前面の中央）",
+			"前腕正中皮静脈"
+		],
+		"dorsal_venous_network": [
+			"手背静脈網（橈側皮静脈と尺側皮静脈が始まる所）",
+			"手背静脈網"
+		],
+		"palmar_venous": [
+			"掌側静脈弓（動脈弓とともに）",
+			"掌側静脈弓"
+		],
+		"femoral": [
+			"大腿動脈（鼡径部の脈）",
+			"大腿動脈"
+		],
+		"femoral_v": [
+			"大腿静脈（鼡径部で大腿動脈の内側）",
+			"大腿静脈"
+		],
+		"deep_femoral_v": [
+			"大腿深静脈（大腿深部の静脈）",
+			"大腿深静脈"
+		],
+		"great_saphenous": [
+			"大伏在静脈（脚の内側、足首から鼡径部へ、最も長い静脈、移植に使う）",
+			"大伏在静脈"
+		],
+		"circumflex_femoral_v": [
+			"大腿回旋静脈"
+		],
+		"external_pudendal_v": [
+			"外陰部静脈（大伏在静脈へ）",
+			"外陰部静脈"
+		],
+		"superficial_epigastric_v": [
+			"浅腹壁静脈（下腹部の皮膚、大伏在静脈へ）",
+			"浅腹壁静脈"
+		],
+		"perforating_v": [
+			"貫通静脈（浅静脈と深静脈をつなぐ）",
+			"貫通静脈"
+		],
+		"popliteal_a": [
+			"膝窩動脈（膝の後ろ、膝窩で最も深い所）",
+			"膝窩動脈"
+		],
+		"genicular_a": [
+			"膝動脈（膝のまわりの網）",
+			"膝動脈"
+		],
+		"anterior_tibial": [
+			"前脛骨動脈（骨間膜を通り、すねの前を下る）",
+			"前脛骨動脈"
+		],
+		"post_tibial": [
+			"後脛骨動脈（内くるぶしの後ろ）",
+			"後脛骨動脈"
+		],
+		"fibular_a": [
+			"腓骨動脈（腓骨の横、ふくらはぎの外側を下る）",
+			"腓骨動脈"
+		],
+		"dorsalis_pedis": [
+			"足背動脈（足の甲の脈）",
+			"足背動脈"
+		],
+		"plantar": [
+			"足底動脈（足の裏：内側・外側足底動脈、足底動脈弓）",
+			"足底動脈"
+		],
+		"popliteal_v": [
+			"膝窩静脈（膝の後ろ、動脈と神経の間）",
+			"膝窩静脈"
+		],
+		"small_saphenous": [
+			"小伏在静脈（ふくらはぎの後ろを上って膝窩静脈へ）",
+			"小伏在静脈"
+		],
+		"deep_leg_v": [
+			"下腿の深静脈（脛骨・腓骨静脈、動脈と対、深部静脈血栓が始まる所）",
+			"下腿の深静脈"
+		],
+		"genicular_v": [
+			"膝静脈（膝のまわり）",
+			"膝静脈"
+		],
+		"dorsal_venous_arch": [
+			"足背静脈弓（大伏在静脈と小伏在静脈が始まる所）",
+			"足背静脈弓"
+		],
+		"plantar_v": [
+			"足底静脈（足の裏のポンプ、一歩ごとに押される）",
+			"足底静脈"
+		]
+	},
+	"regions": {
+		"heart": "心臓",
+		"head": "頭頸部",
+		"torso": "体幹",
+		"arm": "腕",
+		"leg": "脚"
+	},
+	"subs": {
+		"chambers": "心房と心室",
+		"valves": "弁",
+		"coronary": "冠状血管",
+		"great": "大血管",
+		"neck": "首",
+		"face": "顔",
+		"brain": "脳",
+		"chest": "胸部",
+		"abdomen": "腹部",
+		"pelvis": "骨盤",
+		"shoulder": "肩と上腕",
+		"forearm": "前腕と手",
+		"thigh": "股関節と大腿",
+		"lowerleg": "下腿と足"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "右頭頂骨",
+		"b_parietal_bone_l": "左頭頂骨",
+		"b_frontal_bone": "前頭骨",
+		"b_occipital_bone": "後頭骨",
+		"b_sphenoid_bone": "蝶形骨",
+		"b_temporal_bone_r": "右側頭骨",
+		"b_ethmoid_bone": "篩骨",
+		"b_inferior_nasal_concha_bone_r": "右下鼻甲介",
+		"b_lacrimal_bone_r": "右涙骨",
+		"b_nasal_bone_r": "右鼻骨",
+		"b_maxilla_r": "右上顎骨",
+		"b_palatine_bone_r": "右口蓋骨",
+		"b_zygomatic_bone_r": "右頬骨",
+		"b_mandible": "下顎骨",
+		"b_hyoid_bone": "舌骨",
+		"b_malleus_r": "右ツチ骨",
+		"b_incus_r": "右キヌタ骨",
+		"b_stapes_r": "右アブミ骨",
+		"b_atlas_c1": "環椎（C1）",
+		"b_vertebra_c6": "第6頸椎",
+		"b_vertebra_c3": "第3頸椎",
+		"b_vertebra_c5": "第5頸椎",
+		"b_vertebra_c7": "第7頸椎",
+		"b_vertebra_c4": "第4頸椎",
+		"b_vertebra_t2": "第2胸椎",
+		"b_vertebra_t3": "第3胸椎",
+		"b_vertebra_t4": "第4胸椎",
+		"b_vertebra_t5": "第5胸椎",
+		"b_vertebra_t6": "第6胸椎",
+		"b_vertebra_t7": "第7胸椎",
+		"b_vertebra_t9": "第9胸椎",
+		"b_vertebra_t10": "第10胸椎",
+		"b_vertebra_t11": "第11胸椎",
+		"b_vertebra_t12": "第12胸椎",
+		"b_vertebra_t8": "第8胸椎",
+		"b_vertebra_t1": "第1胸椎",
+		"b_vertebra_l1": "第1腰椎",
+		"b_vertebra_l2": "第2腰椎",
+		"b_vertebra_l4": "第4腰椎",
+		"b_vertebra_l5": "第5腰椎",
+		"b_vertebra_l3": "第3腰椎",
+		"b_coccyx": "尾骨",
+		"b_fifth_rib_r": "右第5肋骨",
+		"b_first_rib_r": "右第1肋骨",
+		"b_fourth_rib_r": "右第4肋骨",
+		"b_second_rib_r": "右第2肋骨",
+		"b_seventh_rib_r": "右第7肋骨",
+		"b_sixth_rib_r": "右第6肋骨",
+		"b_third_rib_r": "右第3肋骨",
+		"b_eleventh_rib_r": "右第11肋骨",
+		"b_twelfth_rib_r": "右第12肋骨",
+		"b_eighth_rib_r": "右第8肋骨",
+		"b_ninth_rib_r": "右第9肋骨",
+		"b_tenth_rib_r": "右第10肋骨",
+		"b_manubrium_of_sternum": "胸骨柄",
+		"b_xiphoid_process": "剣状突起",
+		"b_body_of_sternum": "胸骨体",
+		"b_clavicle_r": "右鎖骨",
+		"b_humerus_r": "右上腕骨",
+		"b_patella_r": "右膝蓋骨",
+		"b_talus_r": "右距骨",
+		"b_calcaneus_r": "右踵骨",
+		"b_navicular_bone_r": "右舟状骨（足）",
+		"b_cuboid_bone_r": "右立方骨",
+		"b_intermediate_cuneiform_bone_r": "右中間楔状骨",
+		"b_lateral_cuneiform_bone_r": "右外側楔状骨",
+		"b_medial_cuneiform_bone_r": "右内側楔状骨",
+		"b_first_metatarsal_bone_r": "右第1中足骨",
+		"b_fifth_metatarsal_bone_r": "右第5中足骨",
+		"b_second_metatarsal_bone_r": "右第2中足骨",
+		"b_third_metatarsal_bone_r": "右第3中足骨",
+		"b_fourth_metatarsal_bone_r": "右第4中足骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "右第5趾末節骨",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "右第1趾末節骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "右第4趾末節骨",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "右第2趾末節骨",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "右第3趾末節骨",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "右第2趾中節骨",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "右第3趾中節骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "右第4趾中節骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "右第5趾中節骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "右第1趾基節骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "右第2趾基節骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "右第3趾基節骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "右第4趾基節骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "右第5趾基節骨",
+		"b_sesamoid_bones_of_foot_r": "右足の種子骨",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "右第1指末節骨",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "右第2指末節骨",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "右第3指末節骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "右第4指末節骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "右第5指末節骨",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "右第2指中節骨",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "右第3指中節骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "右第4指中節骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "右第5指中節骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "右第1指基節骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "右第2指基節骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "右第3指基節骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "右第4指基節骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "右第5指基節骨",
+		"b_first_metacarpal_bone_r": "右第1中手骨",
+		"b_second_metacarpal_bone_r": "右第2中手骨",
+		"b_third_metacarpal_bone_r": "右第3中手骨",
+		"b_fourth_metacarpal_bone_r": "右第4中手骨",
+		"b_fifth_metacarpal_bone_r": "右第5中手骨",
+		"b_capitate_bone_r": "右有頭骨",
+		"b_hamate_bone_r": "右有鉤骨",
+		"b_lunate_bone_r": "右月状骨",
+		"b_pisiform_bone_r": "右豆状骨",
+		"b_scaphoid_bone_r": "右舟状骨（手）",
+		"b_trapezium_bone_r": "右大菱形骨",
+		"b_trapezoid_bone_r": "右小菱形骨",
+		"b_triquetrum_bone_r": "右三角骨",
+		"b_axis_c2": "軸椎（C2）",
+		"b_scapula_r": "右肩甲骨",
+		"b_radius_r": "右橈骨",
+		"b_ulna_r": "右尺骨",
+		"b_femur_r": "右大腿骨",
+		"b_hip_bone_r": "右寛骨",
+		"b_tibia_r": "右脛骨",
+		"b_fibula_r": "右腓骨",
+		"b_sacrum": "仙骨",
+		"b_temporal_bone_l": "左側頭骨",
+		"b_inferior_nasal_concha_bone_l": "左下鼻甲介",
+		"b_lacrimal_bone_l": "左涙骨",
+		"b_nasal_bone_l": "左鼻骨",
+		"b_vomer": "鋤骨",
+		"b_maxilla_l": "左上顎骨",
+		"b_palatine_bone_l": "左口蓋骨",
+		"b_zygomatic_bone_l": "左頬骨",
+		"b_malleus_l": "左ツチ骨",
+		"b_incus_l": "左キヌタ骨",
+		"b_stapes_l": "左アブミ骨",
+		"b_fifth_rib_l": "左第5肋骨",
+		"b_first_rib_l": "左第1肋骨",
+		"b_fourth_rib_l": "左第4肋骨",
+		"b_second_rib_l": "左第2肋骨",
+		"b_seventh_rib_l": "左第7肋骨",
+		"b_sixth_rib_l": "左第6肋骨",
+		"b_third_rib_l": "左第3肋骨",
+		"b_eleventh_rib_l": "左第11肋骨",
+		"b_twelfth_rib_l": "左第12肋骨",
+		"b_ninth_rib_l": "左第9肋骨",
+		"b_tenth_rib_l": "左第10肋骨",
+		"b_clavicle_l": "左鎖骨",
+		"b_humerus_l": "左上腕骨",
+		"b_patella_l": "左膝蓋骨",
+		"b_talus_l": "左距骨",
+		"b_calcaneus_l": "左踵骨",
+		"b_navicular_bone_l": "左舟状骨（足）",
+		"b_cuboid_bone_l": "左立方骨",
+		"b_intermediate_cuneiform_bone_l": "左中間楔状骨",
+		"b_lateral_cuneiform_bone_l": "左外側楔状骨",
+		"b_medial_cuneiform_bone_l": "左内側楔状骨",
+		"b_first_metatarsal_bone_l": "左第1中足骨",
+		"b_fifth_metatarsal_bone_l": "左第5中足骨",
+		"b_second_metatarsal_bone_l": "左第2中足骨",
+		"b_third_metatarsal_bone_l": "左第3中足骨",
+		"b_fourth_metatarsal_bone_l": "左第4中足骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "左第5趾末節骨",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "左第1趾末節骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "左第4趾末節骨",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "左第2趾末節骨",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "左第3趾末節骨",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "左第2趾中節骨",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "左第3趾中節骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "左第4趾中節骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "左第5趾中節骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "左第1趾基節骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "左第2趾基節骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "左第3趾基節骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "左第4趾基節骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "左第5趾基節骨",
+		"b_sesamoid_bones_of_foot_l": "左足の種子骨",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "左第1指末節骨",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "左第2指末節骨",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "左第3指末節骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "左第4指末節骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "左第5指末節骨",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "左第2指中節骨",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "左第3指中節骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "左第4指中節骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "左第5指中節骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "左第1指基節骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "左第2指基節骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "左第3指基節骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "左第4指基節骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "左第5指基節骨",
+		"b_first_metacarpal_bone_l": "左第1中手骨",
+		"b_second_metacarpal_bone_l": "左第2中手骨",
+		"b_third_metacarpal_bone_l": "左第3中手骨",
+		"b_fourth_metacarpal_bone_l": "左第4中手骨",
+		"b_fifth_metacarpal_bone_l": "左第5中手骨",
+		"b_capitate_bone_l": "左有頭骨",
+		"b_hamate_bone_l": "左有鉤骨",
+		"b_lunate_bone_l": "左月状骨",
+		"b_pisiform_bone_l": "左豆状骨",
+		"b_scaphoid_bone_l": "左舟状骨（手）",
+		"b_trapezium_bone_l": "左大菱形骨",
+		"b_trapezoid_bone_l": "左小菱形骨",
+		"b_triquetrum_bone_l": "左三角骨",
+		"b_scapula_l": "左肩甲骨",
+		"b_radius_l": "左橈骨",
+		"b_ulna_l": "左尺骨",
+		"b_femur_l": "左大腿骨",
+		"b_hip_bone_l": "左寛骨",
+		"b_tibia_l": "左脛骨",
+		"b_fibula_l": "左腓骨",
+		"b_eighth_rib_l": "左第8肋骨",
+		"brain": "脳",
+		"t_lower_canine_l": "左下の犬歯",
+		"t_lower_canine_r": "右下の犬歯",
+		"t_lower_first_molar_tooth_l": "左下の第一大臼歯",
+		"t_lower_first_molar_tooth_r": "右下の第一大臼歯",
+		"t_lower_first_premolar_l": "左下の第一小臼歯",
+		"t_lower_first_premolar_r": "右下の第一小臼歯",
+		"t_lower_lateral_incisor_l": "左下の側切歯",
+		"t_lower_lateral_incisor_r": "右下の側切歯",
+		"t_lower_medial_incisor_l": "左下の中切歯",
+		"t_lower_medial_incisor_r": "右下の中切歯",
+		"t_lower_second_molar_tooth_l": "左下の第二大臼歯",
+		"t_lower_second_molar_tooth_r": "右下の第二大臼歯",
+		"t_lower_second_premolar_l": "左下の第二小臼歯",
+		"t_lower_second_premolar_r": "右下の第二小臼歯",
+		"t_upper_canine_l": "左上の犬歯",
+		"t_upper_canine_r": "右上の犬歯",
+		"t_upper_first_molar_tooth_l": "左上の第一大臼歯",
+		"t_upper_first_molar_tooth_r": "右上の第一大臼歯",
+		"t_upper_first_premolar_l": "左上の第一小臼歯",
+		"t_upper_first_premolar_r": "右上の第一小臼歯",
+		"t_upper_lateral_incisor_l": "左上の側切歯",
+		"t_upper_lateral_incisor_r": "右上の側切歯",
+		"t_upper_medial_incisor_l": "左上の中切歯",
+		"t_upper_medial_incisor_r": "右上の中切歯",
+		"t_upper_second_molar_tooth_l": "左上の第二大臼歯",
+		"t_upper_second_molar_tooth_r": "右上の第二大臼歯",
+		"t_upper_second_premolar_l": "左上の第二小臼歯",
+		"t_upper_second_premolar_r": "右上の第二小臼歯"
+	},
+	"notes": {
+		"ra": {
+			"receives": "上大静脈と下大静脈を通って全身から、冠状静脈洞を通って心筋そのものから戻る、酸素の少ない血液。",
+			"sends": "三尖弁を通って右心室へ。壁には心臓のペースメーカーである洞房結節があります。",
+			"injury": "心房細動：心房が収縮せずに細かく震えます。左心耳に血栓ができ、脳卒中の原因になることがあります。"
+		},
+		"rv": {
+			"receives": "三尖弁を通って右心房から来る、酸素の少ない血液。",
+			"sends": "肺動脈弁を通って肺動脈幹へ、さらに肺へ。壁は左心室の壁より薄くなっています。肺は圧の低い回路だからです。",
+			"injury": "肺の動脈の圧が高いとき（肺高血圧症。肺の病気が原因のものは肺性心）や、肺に大きな血栓が詰まった後に機能不全に陥ります。頸静脈が怒張し、脚がむくみます。"
+		},
+		"la": {
+			"receives": "4本の肺静脈を通って肺から来る、酸素の多い血液。心臓の後面の大部分を占めます。",
+			"sends": "僧帽弁を通って左心室へ。",
+			"injury": "僧帽弁が逆流したり狭くなったりすると拡大します。心房細動で血栓ができるのは、その心耳（左心耳）です。"
+		},
+		"lv": {
+			"receives": "僧帽弁を通って左心房から来る、酸素の多い血液。",
+			"sends": "大動脈弁を通って大動脈へ、そして全身へ。壁の厚さは右心室の約3倍で、拍動を触れる心尖をつくります。",
+			"injury": "心筋梗塞が傷つけるのは主にこの壁です。心不全の多くは左心室の不全で、収縮が弱い（駆出率の低下）か、血液がうまく満たされないかのどちらかです。"
+		},
+		"papillary": {
+			"receives": "心室の壁から立ち上がる指のような筋で、細い索（腱索）で弁尖とつながっています。",
+			"sends": "心室が収縮すると張りつめ、弁尖が心房側へ反り返らないようにします。",
+			"injury": "心筋梗塞の数日後に、そのひとつが断裂することがあります。弁が突然逆流し、数時間のうちに心不全になります。"
+		},
+		"pap_ant_rv": {
+			"receives": "右心室の前壁から出ます。3つのうちで最も大きいものです。",
+			"sends": "三尖弁の前尖と下尖へ腱索を送ります。"
+		},
+		"pap_inf_rv": {
+			"receives": "右心室の底から出ます。",
+			"sends": "三尖弁の下尖と中隔尖へ腱索を送ります。"
+		},
+		"pap_sept_rv": {
+			"receives": "中隔から出る小さな乳頭筋で、肺動脈幹への流出路の近くにあります。",
+			"sends": "三尖弁の中隔尖と前尖へ腱索を送ります。"
+		},
+		"pap_inf_lv": {
+			"receives": "左心室の2つの大きな乳頭筋のひとつです（前乳頭筋はこのモデルにはありません）。",
+			"sends": "僧帽弁の両方の弁尖へ腱索を送ります。",
+			"injury": "血液の供給源が1つだけで、多くの人では右冠状動脈から来ます。そのため下壁の心筋梗塞で断裂することがあります。"
+		},
+		"aortic_valve": {
+			"between": "左心室と上行大動脈。",
+			"supplies": "3枚の半月形の弁尖（左冠尖、右冠尖、無冠尖）で、心室が弛緩すると血液で満たされて勢いよく閉じます。これが第2心音です。冠状動脈はそのうち2枚のすぐ上に開口します。",
+			"injury": "年齢とともに狭くなります（大動脈弁狭窄症）。粗い雑音、胸痛、息切れ、失神が起こります。手術またはカテーテル（TAVI）で弁を置換します。"
+		},
+		"leaflet_lc": {
+			"between": "左心室と大動脈。左側の弁尖です。",
+			"supplies": "そのくぼみ（洞）から左冠状動脈が始まります。"
+		},
+		"leaflet_rc": {
+			"between": "左心室と大動脈。前側の弁尖です。",
+			"supplies": "そのくぼみから右冠状動脈が始まります。"
+		},
+		"leaflet_nc": {
+			"between": "左心室と大動脈。後ろ側の弁尖で、上に冠状動脈がありません。",
+			"supplies": "心房中隔に接していて、房室結節と房室束のすぐ近くにあります。"
+		},
+		"pulmonary_valve": {
+			"between": "右心室と肺動脈幹。",
+			"supplies": "3枚の半月形の弁尖（前、左、右）。大動脈弁より少し遅れて閉じ、息を吸うとさらに遅れるため、第2心音が2つに分かれます。",
+			"injury": "一部の子どもでは生まれつき狭くなっています（肺動脈弁狭窄症）。単独のこともあれば、ファロー四徴症の一部のこともあります。多くはバルーンで押し広げます。"
+		},
+		"tricuspid": {
+			"between": "右心房と右心室。",
+			"supplies": "3枚の弁尖（前尖、中隔尖、下尖。前尖はこのモデルにはありません）で、乳頭筋からの腱索に支えられています。心室が収縮すると閉じ、第1心音の一部になります。",
+			"injury": "右心室が引き伸ばされると（肺高血圧症のときなど）逆流します。また、薬物を注射する人で弁に感染が起こると（心内膜炎）逆流します。"
+		},
+		"tri_septal": {
+			"between": "右心房と右心室。中隔に接する弁尖です。",
+			"supplies": "付着部のすぐ近くを、心臓の刺激伝導系の束（ヒス束）が通ります。"
+		},
+		"tri_inf": {
+			"between": "右心房と右心室。下の後ろ側の弁尖です（下尖または後尖）。",
+			"supplies": "主に下乳頭筋からの腱索に支えられています。"
+		},
+		"mitral": {
+			"between": "左心房と左心室。",
+			"supplies": "大きな前尖と小さな後尖の2枚の弁尖からなります（このモデルにあるのは後尖だけです）。二尖弁で、司教の冠（ミトラ）の形をしています。第1心音とともに閉じます。",
+			"injury": "逸脱（弁尖がたるんだ状態）はよく見られ、たいてい無害です。リウマチ熱は弁に瘢痕を残して狭くします（僧帽弁狭窄症）。逆流は心筋梗塞の後に起こり、拡大した心臓でも起こります。"
+		},
+		"mitral_post": {
+			"between": "左心房と左心室。小さい後ろ側の弁尖で、3つの扇状の部分（スカロップ）からなります。",
+			"supplies": "最も逸脱しやすい弁尖です。"
+		},
+		"lca": {
+			"from": "大動脈の、大動脈弁のすぐ上にある左冠状動脈洞から。短い左主幹部で、前室間枝（左前下行枝、LAD）と回旋枝に分かれます。",
+			"supplies": "心臓の前面と左側：左心室の大部分、中隔の前3分の2、左心房、刺激伝導系の脚の大部分。",
+			"injury": "左主幹部の閉塞は最も危険な心筋梗塞です。ここの病変はバイパス手術で治療されることがよくあります。"
+		},
+		"lca_main": {
+			"from": "大動脈の左冠状動脈洞から。長さ1–2 cm で、肺動脈幹の後ろにあります。",
+			"supplies": "前室間枝（LAD）と回旋枝に分かれます。"
+		},
+		"lad": {
+			"from": "左主幹部から、心室の間の前面の溝を心尖まで下ります。",
+			"supplies": "左心室の前壁と中隔の前3分の2（中隔枝）。右脚もここに含まれます。",
+			"injury": "心筋梗塞で最も多く閉塞する動脈で、起始部近くの閉塞は「ウィドウメーカー」と呼ばれます。前壁が壊死し、その後に房室ブロックが起こることがあります。"
+		},
+		"cx": {
+			"from": "左主幹部から、心房と心室の間の溝を通って左側を回ります。",
+			"supplies": "左心室の側面と後面、そして左心房。約10人に1人では後室間枝も出し、中隔の後部と房室結節を養います（左冠動脈優位）。"
+		},
+		"rca": {
+			"from": "大動脈の右冠状動脈洞から。心房と心室の間の溝を通って右側を回り、多くの人ではそのまま後室間枝として後面の溝を下ります（右冠動脈優位）。",
+			"supplies": "右心房と右心室、そして多くの人では左心室の下面、中隔の後ろ3分の1、洞房結節と房室結節。",
+			"injury": "閉塞すると下壁の心筋梗塞が起こります。結節への血液供給が失われるため、徐脈や房室ブロックを伴うことがよくあります。"
+		},
+		"coronary_sinus": {
+			"from": "大心静脈が、心房と心室の間の後面の溝で太くなったもの。下大静脈の開口部の横で右心房に開きます。",
+			"drains": "心臓自身の静脈血の大部分：大心静脈、中心静脈、小心静脈と左心室の下静脈。",
+			"injury": "心不全の再同期療法では、ペーシングリードをここから心臓の静脈へ通し、左心室を外側からペーシングします。"
+		},
+		"cardiac_veins": {
+			"from": "心臓の表面を冠状動脈に沿って走り、冠状静脈洞に注ぐ静脈。",
+			"drains": "心筋そのもの。",
+			"injury": "心臓手術では、心筋保護液（心臓を止めて保護する溶液）を冠状静脈洞からこれらの静脈へ逆向きに流すことがあります。"
+		},
+		"great_cardiac_v": {
+			"from": "心尖から始まって前室間枝（LAD）の横を上り、房室溝で左側を回って冠状静脈洞になります。",
+			"drains": "両心室の前面と中隔。"
+		},
+		"middle_cardiac_v": {
+			"from": "心室の間の後面の溝を後室間枝の横に沿って上り、冠状静脈洞に注ぎます。",
+			"drains": "両心室の後面。"
+		},
+		"inf_lv_v": {
+			"from": "左心室の後面を上り、冠状静脈洞に注ぎます。",
+			"drains": "左心室の下面。"
+		},
+		"asc_aorta": {
+			"from": "大動脈弁を通って左心室から。長さ約5 cm で、心膜の中にあり、肺動脈幹の後ろを右上へ向かいます。",
+			"supplies": "2本の冠状動脈だけで、これらは根元にある3つのふくらみ（大動脈洞）のうち2つから出ます。",
+			"injury": "マルファン症候群や、弁尖が2枚の大動脈弁（二尖弁）では、広がって動脈瘤になります。壁が裂けること（解離）は外科的緊急事態で、突然の引き裂かれるような胸痛を伴います。"
+		},
+		"aortic_arch": {
+			"from": "上行大動脈から、左主気管支と左肺動脈の上を越え、気管の左側を後ろ左へ弓状に曲がります。T4で胸大動脈になります。",
+			"supplies": "上面から順に3本の枝を出します：腕頭動脈、左総頸動脈、左鎖骨下動脈。動脈管索（胎児の動脈管の名残）が下面を左肺動脈につなぎとめています。",
+			"injury": "縮窄症：左鎖骨下動脈のすぐ先が狭くなったもので、腕の血圧が高く、脚の脈が弱くなります。自動車事故のような急な減速では、弓が終わる所、動脈管索のそばで大動脈が裂けます。"
+		},
+		"pulmonary_trunk": {
+			"from": "肺動脈弁を通って右心室から。長さ約5 cm で、上行大動脈の前にあり、大動脈弓の下で左右の肺動脈に分かれます。",
+			"supplies": "両肺へ送る酸素の少ない血液。その枝とあわせて、成人で酸素の少ない血液を運ぶ唯一の動脈です。",
+			"injury": "分岐部に引っかかった大きな血栓（鞍状塞栓）は循環を止めることがあります。ここの圧が上がった状態が肺高血圧症です。"
+		},
+		"pulmonary_arteries": {
+			"from": "肺動脈幹から各肺に1本ずつ出て、主気管支の横で肺門から入り、肺葉ごと、さらに肺区域ごとに分かれます。",
+			"supplies": "肺胞を取り巻く毛細血管で、ここで血液が酸素を取り込みます。肺の組織そのものは気管支動脈が養います。酸素の少ない血液が流れる血管の通常の色である青で描かれています。",
+			"injury": "肺塞栓症：脚の静脈からの血栓が右心を通って上り、葉動脈や区域動脈に詰まって、突然の息切れ、胸痛、低酸素を起こします。"
+		},
+		"pulm_artery": {
+			"from": "肺動脈幹の分岐部から。右のほうが長く、上行大動脈と上大静脈の後ろを通ります。",
+			"supplies": "それぞれ一方の肺全体。"
+		},
+		"lobar_pa": {
+			"from": "右肺動脈から、右肺の3つの肺葉に1本ずつ。",
+			"supplies": "右肺の上葉、中葉、下葉（左肺の2本の葉動脈は区域動脈と一緒に描かれています）。"
+		},
+		"segmental_pa": {
+			"from": "葉動脈から肺区域ごとに1本ずつ出て、その区域の気管支に沿って走ります。",
+			"supplies": "肺区域：右肺に10、左肺に8–10。"
+		},
+		"pulmonary_veins": {
+			"from": "各肺から2本（上と下）、肺門からまっすぐ左心房の後面へ。",
+			"drains": "肺からの酸素の多い血液。成人で酸素の多い血液を運ぶ唯一の静脈なので、赤で描かれています。",
+			"injury": "心房細動はふつう、これらの静脈が左心房に入る所にある、異所性の電気的興奮の発生源から始まります。アブレーションで輪状の瘢痕をつくり、これらを隔離します。"
+		},
+		"sup_pv": {
+			"from": "上葉（右では中葉も）から左心房の上部へ。",
+			"drains": "各肺の上葉と、右肺の中葉。"
+		},
+		"inf_pv": {
+			"from": "下葉から左心房の後面の下部へ。",
+			"drains": "各肺の下葉。"
+		},
+		"segmental_pv": {
+			"from": "気管支に沿わずに区域と区域の間を走り、上肺静脈と下肺静脈に合流します。",
+			"drains": "各肺の区域。"
+		},
+		"svc": {
+			"from": "右第1肋軟骨の後ろで2本の腕頭静脈が合わさってでき、7 cm 下って右心房の上部に入ります。奇静脈が弓状に曲がってその後面に注ぎます。",
+			"drains": "心臓と肺を除く、横隔膜より上のすべて：頭、首、腕、胸壁。",
+			"injury": "肺がんに圧迫されると、顔と腕が赤紫色に腫れ、頸静脈が怒張します（上大静脈閉塞）。中心静脈カテーテルの先端はその下端に置かれます。"
+		},
+		"ivc": {
+			"from": "2本の総腸骨静脈がL5で合わさってでき、大動脈の右側を上り、肝臓の後面の溝を通って、T8で横隔膜を貫き、右心房の底に入ります。",
+			"drains": "横隔膜より下のすべて：脚、骨盤、腎臓、性腺、肝臓（肝静脈を通して腸の血液も運んでくる）。",
+			"injury": "妊娠後期に仰向けに寝ると、子宮がこれを圧迫し、気が遠くなります。脚の血栓を捕らえるために、中にフィルターを置くことがあります。"
+		},
+		"common_carotid": {
+			"from": "右は腕頭動脈から、左は大動脈弓から直接出ます。頸動脈鞘の中を内頸静脈、迷走神経とともに、気管の横に沿って首を上ります。",
+			"supplies": "甲状軟骨の上端の高さ（C4）で外頸動脈と内頸動脈に分かれ、自身の枝はありません。分岐部には頸動脈洞（血圧のセンサー）と頸動脈小体（酸素のセンサー）があります。",
+			"injury": "喉頭の横で触れる脈です。頸動脈洞を押すと心拍が遅くなることがあります。分岐部のプラークから血栓が脳へ飛ぶことがあります。"
+		},
+		"ext_carotid": {
+			"from": "C4で総頸動脈から出て、耳下腺を通り、下顎頸の後ろまで上ります。",
+			"supplies": "顔、頭皮、あご、舌、のど、甲状腺を8本の枝で養います：上甲状腺動脈、上行咽頭動脈、舌動脈、顔面動脈、後頭動脈、後耳介動脈、そして2本の終枝である顎動脈と浅側頭動脈（上甲状腺動脈、舌動脈、後耳介動脈はこのモデルにはありません）。",
+			"injury": "顔や頭皮の傷ではその枝から激しく出血しますが、この動脈は結紮できます。反対側が代わりを務めるからです。"
+		},
+		"int_carotid": {
+			"from": "C4で総頸動脈から出て、枝を出さずに首をまっすぐ上り、側頭骨の頸動脈管と海綿静脈洞を通って頭蓋内に入ります。",
+			"supplies": "脳の前3分の2（前大脳動脈と中大脳動脈として）と目（眼動脈）。",
+			"injury": "脳卒中のよくある原因です。起始部のプラークや壁の裂け目（解離）から、血栓が脳へ飛びます。頸動脈内膜剥離術でプラークを取り除きます。"
+		},
+		"vertebral_a": {
+			"from": "鎖骨下動脈の第1部から出て、C6からC1の横突起の孔を通って上り、環椎の後ろを回って大後頭孔を通ります。",
+			"supplies": "脊髄（前脊髄動脈）と小脳の下面（後下小脳動脈）。その後左右が合わさって脳底動脈になり、脳幹、小脳、脳の後部を養います。",
+			"injury": "首を急にひねると、ときには首の手技（マニピュレーション）でも、壁が裂けることがあります（解離）。若い人に起こる脳幹や小脳の脳卒中の原因です。"
+		},
+		"asc_pharyngeal": {
+			"from": "外頸動脈の内側、起始部の近くから出ます。最も細い枝です。",
+			"supplies": "咽頭、軟口蓋、中耳、硬膜の一部。"
+		},
+		"thyrocervical": {
+			"from": "鎖骨下動脈の第1部から出る短く太い幹で、前斜角筋の内側縁にあります。",
+			"supplies": "下甲状腺動脈、頸横動脈、肩甲上動脈を通して、甲状腺、首の筋、肩甲骨の筋を養います。"
+		},
+		"thyrocervical_trunk": {
+			"from": "鎖骨下動脈から、椎骨動脈の横で出ます。",
+			"supplies": "すぐに下甲状腺動脈、頸横動脈、肩甲上動脈に分かれます。"
+		},
+		"inferior_thyroid": {
+			"from": "甲状頸動脈から、頸動脈鞘の後ろを上内方へ曲がります。",
+			"supplies": "甲状腺の下部、副甲状腺、喉頭、食道。",
+			"injury": "反回神経がその枝の間を縫うように走るため、甲状腺手術では危険な場所です。"
+		},
+		"transverse_cervical": {
+			"from": "甲状頸動脈から、斜角筋と腕神経叢の前を通って首の付け根を横切ります。",
+			"supplies": "僧帽筋（浅枝）と、肩甲骨の内側縁に沿った筋（深枝）。"
+		},
+		"costocervical": {
+			"from": "鎖骨下動脈の後面から出て、肺尖の上を後ろへ弓状に越えます。",
+			"supplies": "首の深部の筋（深頸動脈）と、上の2つの肋間隙（最上肋間動脈）。"
+		},
+		"int_jugular": {
+			"from": "S状静脈洞から始まり、頸静脈孔を通って頭蓋の外へ出ます。頸動脈鞘の中を首に沿って下り、鎖骨の内側端の後ろで鎖骨下静脈と合わさって腕頭静脈になります。",
+			"drains": "脳、顔（顔面静脈と下顎後静脈を通して）、首。",
+			"injury": "その拍動（頸静脈拍動）は右心の圧を示します。中心静脈カテーテルや透析カテーテルの標準的な挿入部位です。"
+		},
+		"ext_jugular": {
+			"from": "下顎角の後ろで下顎後静脈と後耳介静脈が合わさってでき、胸鎖乳突筋の上を斜めに下って鎖骨下静脈に注ぎます。",
+			"drains": "頭皮と顔の側面。",
+			"injury": "いきんだり叫んだりしたときに首に浮き出る静脈です。右心不全で膨らみます。"
+		},
+		"ant_jugular": {
+			"from": "あごの下の細い静脈から始まり、首の正中線の両側を下って外頸静脈か鎖骨下静脈に注ぎます。",
+			"drains": "首の前面。"
+		},
+		"vertebral_v": {
+			"from": "首で椎骨動脈を取り巻く静脈叢から始まり、横突孔を通って下り、腕頭静脈に注ぎます。",
+			"drains": "首の深部の筋と脊柱の静脈叢。"
+		},
+		"sup_thyroid_v": {
+			"from": "甲状腺の上部から内頸静脈へ。",
+			"drains": "甲状腺の上部と喉頭。"
+		},
+		"lingual_v": {
+			"from": "舌から内頸静脈へ。",
+			"drains": "舌と口腔底。"
+		},
+		"facial_a": {
+			"from": "外頸動脈の、舌動脈のすぐ上から出ます。下顎の下でループをつくり、咬筋の前で下顎の下縁を越え、口の横を曲がりくねって目頭まで上ります。",
+			"supplies": "扁桃（扁桃枝）、顎下腺、唇（唇動脈）、鼻と目頭（眼角動脈）、あご先（オトガイ下動脈）。",
+			"injury": "咬筋の前、下顎の下縁でその脈を触れます。顔は血液の供給が豊富なので、顔の傷はよく出血し、よく治ります。"
+		},
+		"facial_a_trunk": {
+			"from": "外頸動脈から出て、咬筋の前で下顎を引っかけるように越えます。",
+			"supplies": "唇動脈、外側鼻枝、眼角動脈を通して顔を養います。"
+		},
+		"labial_a": {
+			"from": "口角で顔面動脈から出て、上下の唇に1本ずつ入ります。",
+			"supplies": "唇。左右の動脈は正中で合わさっているので、唇を切ると傷の両側から出血します。"
+		},
+		"angular_a": {
+			"from": "顔面動脈の終わりの部分で、鼻の横を上ります。",
+			"supplies": "鼻の側面と目頭。そこで眼動脈とつながります。"
+		},
+		"submental_a": {
+			"from": "あごの下で顔面動脈から出て、顎舌骨筋に沿って前へ進みます。",
+			"supplies": "口腔底とあご先。"
+		},
+		"sup_temporal": {
+			"from": "外頸動脈の小さいほうの終枝で、耳の前で耳下腺の上端から出て、こめかみの上へ上ります。",
+			"supplies": "こめかみと額の頭皮（前頭枝）、耳の上の頭皮（頭頂枝）、顔の側面（顔面横動脈）、耳。",
+			"injury": "耳のすぐ前でその脈を触れます。高齢者の巨細胞性動脈炎では炎症を起こし、押すと痛みます（頭痛、かむときのあごの痛み、失明の危険）。この動脈の生検で診断がつきます。"
+		},
+		"stemporal_trunk": {
+			"from": "耳下腺の中で外頸動脈から出て、耳の前を上ります。",
+			"supplies": "こめかみの頭皮。"
+		},
+		"frontal_branch": {
+			"from": "耳の上で浅側頭動脈から出て、額の上を前へ進みます。",
+			"supplies": "額と頭皮の前部。こめかみによく見える、曲がりくねった動脈です。"
+		},
+		"transverse_facial": {
+			"from": "耳下腺の中で浅側頭動脈から出て、頬骨と耳下腺管の間を前へ、頬を横切ります。",
+			"supplies": "耳下腺、咬筋、頬の皮膚。"
+		},
+		"occipital_a": {
+			"from": "外頸動脈の後面から出て、顎二腹筋の下縁に沿い、乳様突起の内側で頭蓋骨の溝を通って、後頭部の上へ上ります。",
+			"supplies": "頭皮の後部、胸鎖乳突筋、首の深部の筋。"
+		},
+		"maxillary": {
+			"from": "外頸動脈の大きいほうの終枝で、下顎頸の後ろから側頭下窩を前へ進み、上顎の後ろの翼口蓋窩へ向かいます。",
+			"supplies": "顔の深部：下の歯とあご先（下歯槽動脈）、硬膜（中硬膜動脈）、咀嚼筋（深側頭動脈、咬筋動脈、翼突筋枝）、頬（頬動脈）、上の歯（後上歯槽動脈、眼窩下動脈）、口蓋（口蓋動脈）、鼻（蝶口蓋動脈）。",
+			"injury": "枝の蝶口蓋動脈は、鼻の奥からの激しい鼻血のふつうの出所です。枝の中硬膜動脈は、こめかみの頭蓋骨折で切れます。"
+		},
+		"maxillary_trunk": {
+			"from": "下顎の後ろ、下顎頸と蝶下顎靱帯の間で外頸動脈から出ます。",
+			"supplies": "側頭下窩を通って翼口蓋窩に入り、途中で顔の深部へのすべての枝を出します。"
+		},
+		"inferior_alveolar": {
+			"from": "顎動脈から出て、下歯槽神経とともに下って下顎孔に入ります。",
+			"supplies": "下の歯と下顎を養い、オトガイ枝としてあご先に出ます。その顎舌骨筋枝は、口腔底の筋である顎舌骨筋を養います。"
+		},
+		"deep_temporal": {
+			"from": "顎動脈から出て、側頭筋の下で頭蓋骨の上を上ります。",
+			"supplies": "側頭筋。"
+		},
+		"buccal_a": {
+			"from": "顎動脈から出て、前へ進んで頬筋の上に出ます。",
+			"supplies": "頬筋と、頬の皮膚および粘膜。"
+		},
+		"post_sup_alveolar": {
+			"from": "顎動脈から出て、上顎の後面を下ります。",
+			"supplies": "上の大臼歯と小臼歯、その歯肉、上顎洞。"
+		},
+		"infraorbital": {
+			"from": "顎動脈から出て、眼窩の底を通り、目の下に出ます。",
+			"supplies": "上の前歯、下まぶた、鼻の側面、上唇。"
+		},
+		"palatine_a": {
+			"from": "翼口蓋窩で顎動脈から出て、口蓋管を下ります。",
+			"supplies": "硬口蓋（大口蓋動脈）と軟口蓋（小口蓋動脈）。",
+			"injury": "歯肉移植のために口蓋から組織を採るときは、大口蓋動脈を避けなければなりません。"
+		},
+		"sphenopalatine": {
+			"from": "顎動脈の終わりの部分で、蝶口蓋孔を通って鼻の奥に入ります。",
+			"supplies": "鼻の粘膜：外側壁（後外側鼻枝）と鼻中隔（後中隔枝）。",
+			"injury": "鼻の奥からの鼻血のほとんどはこの動脈から出ます。圧迫で止まらないときは、この動脈を結紮するか、カテーテルで塞ぎます（塞栓術）。"
+		},
+		"pterygoid_canal_a": {
+			"from": "翼口蓋窩で顎動脈から出て、翼突管を後ろへ通ります。",
+			"supplies": "咽頭の上部、耳管、鼓室。"
+		},
+		"middle_meningeal": {
+			"from": "下顎の後ろで顎動脈から出て、棘孔を通って頭蓋内に上り、側頭骨と頭頂骨の内面の溝に沿って扇状に広がります。",
+			"supplies": "硬膜と頭蓋骨。脳そのものは養いません。",
+			"injury": "こめかみ（プテリオン）を打つと切れることがあります。硬膜外血腫、つまり頭蓋骨と硬膜の間の血の塊ができ、意識清明期の後に死に至ることがあります。外科的緊急事態です。"
+		},
+		"ophthalmic": {
+			"from": "内頸動脈が海綿静脈洞を出たところで出て、視神経の下を前へ進み、視神経管を通って眼窩に入ります。",
+			"supplies": "目（網膜中心動脈と毛様体動脈）、涙腺、眼筋、まぶた、鼻の天井（篩骨動脈）、額（眼窩上動脈と滑車上動脈）。",
+			"injury": "この動脈やその枝の網膜中心動脈に血栓が詰まると、片目が突然見えなくなります（視力が戻るものは一過性黒内障、戻らないものは網膜動脈閉塞症）。"
+		},
+		"ophthalmic_trunk": {
+			"from": "内頸動脈から出て、視神経管を通ります。",
+			"supplies": "眼窩の中のすべてと額。"
+		},
+		"central_retinal": {
+			"from": "眼動脈から出て視神経に入り、その中心を通って眼球の後部へ向かいます。",
+			"supplies": "網膜の内層。内層にとって唯一の血液供給です。",
+			"injury": "血栓が詰まると、片目が突然、痛みなく見えなくなります。その枝は検眼鏡で見える動脈です。"
+		},
+		"ciliary_a": {
+			"from": "眼動脈から出て、視神経のまわりで眼球の後部を貫きます。",
+			"supplies": "脈絡膜、網膜の外層、毛様体、虹彩。"
+		},
+		"lacrimal_a": {
+			"from": "眼動脈から出て、眼窩の外側壁に沿って走ります。",
+			"supplies": "涙腺、まぶたの外側部、結膜。"
+		},
+		"ethmoidal_a": {
+			"from": "眼動脈から出て、眼窩の内側壁にある前篩骨管と後篩骨管を通ります。",
+			"supplies": "篩骨蜂巣、鼻の天井と鼻中隔、頭蓋前部の硬膜。",
+			"injury": "前篩骨動脈は鼻中隔の前部を養う動脈のひとつで、ふつうの鼻血の多くはここから始まります。"
+		},
+		"supraorbital_a": {
+			"from": "眼動脈から出て、眼窩の上縁の切痕を通って外へ出ます。",
+			"supplies": "額と頭皮の前部。"
+		},
+		"supratrochlear_a": {
+			"from": "眼動脈から出て、眼窩の内側上の角から外へ出ます。",
+			"supplies": "額の中央部。"
+		},
+		"facial_v": {
+			"from": "目頭で眼角静脈として始まり、顔面動脈の後ろを下顎まで下ります。そこで下顎後静脈の前枝と合わさり（総顔面静脈として）、内頸静脈に注ぎます。",
+			"drains": "顔：まぶた、鼻、唇、頬、あご先。",
+			"injury": "中の血液はどちらの向きにも流れることができ、眼角静脈と眼静脈を通して海綿静脈洞とつながっています。そのため、鼻の近くの感染（「危険三角」）が頭蓋内に広がることがあります。"
+		},
+		"facial_v_trunk": {
+			"from": "眼角静脈から始まり、顔面動脈の後ろを顔に沿って下り、内頸静脈に注ぎます。",
+			"drains": "顔。"
+		},
+		"angular_v": {
+			"from": "目頭で滑車上静脈と眼窩上静脈が合わさってでき、顔面静脈になります。",
+			"drains": "額とまぶた。上眼静脈とつながり、それを通して海綿静脈洞ともつながっています。"
+		},
+		"labial_v": {
+			"from": "唇から顔面静脈へ。",
+			"drains": "唇。"
+		},
+		"submental_v": {
+			"from": "あごの下から顔面静脈へ。",
+			"drains": "あご先と口腔底。"
+		},
+		"retromandibular_v": {
+			"from": "耳下腺の中で浅側頭静脈と顎静脈が合わさってでき、下顎の後ろを下ります。前枝（顔面静脈へ）と後枝（外頸静脈へ）に分かれます。",
+			"drains": "こめかみ、顔の深部、耳下腺。",
+			"injury": "耳下腺手術の目印です。顔面神経の枝がそのすぐ浅いところにあります。"
+		},
+		"stemporal_v": {
+			"from": "こめかみの頭皮から、耳の前を下って下顎後静脈に注ぎます。",
+			"drains": "頭皮の側面。"
+		},
+		"maxillary_v": {
+			"from": "側頭下窩の翼突筋静脈叢から始まり、後ろへ進んで耳下腺の中で浅側頭静脈と合わさります。",
+			"drains": "顔の深部、咀嚼筋、鼻。"
+		},
+		"occipital_v": {
+			"from": "頭皮の後部から、首の深部の静脈と椎骨静脈へ下ります。",
+			"drains": "頭皮の後部。"
+		},
+		"post_auricular_v": {
+			"from": "耳の後ろから下り、下顎後静脈と合わさって外頸静脈になります。",
+			"drains": "耳の後ろの頭皮。"
+		},
+		"ophthalmic_v": {
+			"from": "眼窩から上眼窩裂を通って後ろへ進み、海綿静脈洞に注ぎます。",
+			"drains": "眼球、眼筋、まぶた。上眼静脈は顔の眼角静脈とつながっています。",
+			"injury": "顔の感染が海綿静脈洞に達する経路です。"
+		},
+		"basilar": {
+			"from": "橋の下端で2本の椎骨動脈が合わさってでき、橋の前面の正中の溝を上って、2本の後大脳動脈に分かれます。",
+			"supplies": "橋（橋枝）、内耳と小脳の前部（前下小脳動脈）、小脳の上部（上小脳動脈）、そして後大脳動脈を通して脳の後部。",
+			"injury": "血栓で詰まると、閉じ込め症候群を起こすことがあります。意識はあるのに、目以外は何も動かせない状態です。"
+		},
+		"pontine_branches": {
+			"from": "脳底動脈の両側から出る、多数のごく細い枝。",
+			"supplies": "橋。",
+			"injury": "そのひとつが詰まると、小血管の脳卒中（ラクナ梗塞）が起こります。"
+		},
+		"aca": {
+			"from": "内頸動脈の小さいほうの終枝で、視神経の上を前内方へ進み、前交通動脈で反対側の同じ動脈とつながったあと、正中で脳梁の上を上後方へ向かいます。",
+			"supplies": "前頭葉と頭頂葉の内側面。運動野と感覚野の帯のうち、脚の領域も含みます。",
+			"injury": "ここの脳卒中では、反対側の腕よりも脚が強く麻痺し、無気力（アパシー）や失禁が起こることがあります。"
+		},
+		"aca_trunk": {
+			"from": "内頸動脈から、視神経の上を前へ正中まで進みます。",
+			"supplies": "脳の内側面の前部。"
+		},
+		"pericallosal": {
+			"from": "前大脳動脈から、脳梁の上面に沿って後ろへ走ります。",
+			"supplies": "脳梁と頭頂葉の内側面。"
+		},
+		"callosomarginal": {
+			"from": "前大脳動脈から、帯状溝の中を上後方へ走ります。",
+			"supplies": "前頭葉の内側部と中心傍小葉（脚の領域）。"
+		},
+		"orbitofrontal_a": {
+			"from": "前大脳動脈の起始部の近くから出て、前頭葉の下を前へ進みます。",
+			"supplies": "前頭葉の眼窩面。"
+		},
+		"acom": {
+			"from": "左右の前大脳動脈を結ぶ短い動脈で、視交叉の前にあります。ウィリス動脈輪の前部です。",
+			"supplies": "一方の頸動脈が詰まったとき、もう一方の頸動脈が脳の前部の左右両方を養えるようにします。",
+			"injury": "嚢状動脈瘤の最も多い場所です。その破裂が典型的なくも膜下出血で、突然の激しい「人生最悪の」頭痛が起こります。"
+		},
+		"mca": {
+			"from": "内頸動脈の大きいほうの終枝で、外側溝に沿って横へ進み、島の上を越えて大脳半球の外側面に出ます。",
+			"supplies": "前頭葉、頭頂葉、側頭葉の外側面の大部分（顔、腕、言語、聴覚の領域）。深部の線条体枝を通して、内包と大脳基底核も養います。",
+			"injury": "最も多い脳卒中です。反対側の顔と腕に脱力としびれが起こり、左側なら言語の障害（失語）、右側なら片側の無視を伴います。M1の幹の血栓はカテーテルで取り出せます（血栓回収療法）。"
+		},
+		"mca_m1": {
+			"from": "内頸動脈から外側溝まで横へ進みます。M1（蝶形骨部）です。",
+			"supplies": "レンズ核線条体動脈を出します。ここが詰まると、中大脳動脈の脳卒中のうち最も大きなものになります。"
+		},
+		"mca_m2": {
+			"from": "M1の幹が外側溝の中で分かれ、島の上を走るものです。M2（島部）です。",
+			"supplies": "島。"
+		},
+		"mca_m3": {
+			"from": "M2の枝が外側溝の縁を通って外へ向かうものです。M3（弁蓋部）です。",
+			"supplies": "弁蓋、つまり島を覆う各脳葉の部分。"
+		},
+		"mca_cortical": {
+			"from": "M3の続きで、大脳半球の外側面に広がります（M4）。",
+			"supplies": "前頭葉（前頭前、中心前、中心）、頭頂葉（中心後、後頭頂、角回）、側頭葉（前側頭、中側頭、後側頭、側頭後頭）の皮質。"
+		},
+		"striate": {
+			"from": "M1から出て、前有孔質を通ってまっすぐ上ります。",
+			"supplies": "内包、被殻、尾状核。",
+			"injury": "高血圧で破れたり（脳の深部の出血）、ラクナ梗塞で詰まったり（純粋な運動麻痺）します。"
+		},
+		"pca": {
+			"from": "脳底動脈の終わりの部分から出て、動眼神経のすぐ上で中脳を回り、側頭葉の下を後ろへ進んで後頭葉に至ります。",
+			"supplies": "後頭葉（視覚野）、側頭葉の下面、視床、中脳。",
+			"injury": "ここの脳卒中では、反対側の視野の半分が見えなくなります（同名半盲）。患者がそれに気づかないこともあります。"
+		},
+		"pca_trunk": {
+			"from": "脳底動脈の分岐部から、中脳を回ります。",
+			"supplies": "中脳、視床、側頭葉の下面。"
+		},
+		"pca_branches": {
+			"from": "後頭葉の下で後大脳動脈から出ます。",
+			"supplies": "視覚野（内側後頭動脈の鳥距枝）と頭頂葉の後部。"
+		},
+		"pcom": {
+			"from": "内頸動脈から後ろへ進み、後大脳動脈とつながります。ウィリス動脈輪の側部です。",
+			"supplies": "前方（頸動脈系）と後方（脳底動脈系）の循環を結びます。視床と視索へ細い枝を出します。",
+			"injury": "ここにできた動脈瘤が動眼神経を圧迫することがあります。まぶたが下がり、瞳孔が開き、目が外下方を向きます。"
+		},
+		"cerebellar": {
+			"from": "3対あります：後下小脳動脈は椎骨動脈から、前下小脳動脈と上小脳動脈は脳底動脈から出ます。",
+			"supplies": "小脳と、それぞれに隣接する脳幹。",
+			"injury": "詰まると、めまい、嘔吐、同じ側の動きのぎこちなさが起こります。後下小脳動脈が詰まると、延髄外側（ワレンベルク）症候群になります。"
+		},
+		"sca": {
+			"from": "脳底動脈の上端、後大脳動脈のすぐ下から出て、中脳を回って後ろへ進みます。",
+			"supplies": "小脳の上部と橋の上部。三叉神経痛で三叉神経を圧迫している血管であることがよくあります。"
+		},
+		"aica": {
+			"from": "脳底動脈の下部から出て、橋を回って内耳道の方へ横に進みます。",
+			"supplies": "小脳の下面の前部、橋の下部、そして迷路動脈を通して内耳。",
+			"injury": "ここの脳卒中では、めまいとともに突然の難聴が起こることがあります。"
+		},
+		"pica": {
+			"from": "椎骨動脈が脳底動脈に合流する直前に出て、延髄を回るように曲がりくねります。",
+			"supplies": "小脳の下面の後部と延髄の側面。",
+			"injury": "延髄外側（ワレンベルク）症候群：めまい、声のかすれ、飲み込みにくさ、ホルネル症候群、そして同じ側の顔と反対側の体の痛覚・温度覚の消失。"
+		},
+		"ant_spinal": {
+			"from": "左右の椎骨動脈からの細い枝が合わさって1本の血管になり、脊髄の前面を下ります。",
+			"supplies": "脊髄の全長にわたってその前3分の2を養い、途中で分節動脈によって補強されます。",
+			"injury": "前脊髄動脈症候群：障害された高さより下の麻痺と、痛覚・温度覚の消失。位置覚は保たれます。"
+		},
+		"dural_sinuses": {
+			"from": "硬膜の2枚の層の間にある、弁のない通路：上を走る上矢状静脈洞、正中の下矢状静脈洞と直静脈洞、後ろを回る横静脈洞とS状静脈洞、下垂体の横の海綿静脈洞。これらは内頸静脈に注ぎます。",
+			"drains": "脳（大脳静脈を通して）、髄膜、そして導出静脈を通して頭皮。上矢状静脈洞は脳脊髄液も吸収します。",
+			"injury": "血栓ができることがあり（静脈洞血栓症）、とくに妊娠・出産の前後や経口避妊薬の使用で起こります。頭痛、けいれん、頭蓋内圧の上昇が見られます。顔の感染は海綿静脈洞に広がります。"
+		},
+		"sss": {
+			"from": "頭蓋の前部から、大脳鎌の上縁に沿って頭蓋の後部（静脈洞交会）まで後ろへ走り、ふつうは右の横静脈洞に続きます。",
+			"drains": "脳の上部と脳脊髄液（くも膜顆粒を通して）。",
+			"injury": "ここの血栓症は、静脈洞にできる血栓のうちで最も多いものです。"
+		},
+		"iss": {
+			"from": "大脳鎌の下の自由縁に沿って後ろへ進み、大大脳静脈と合わさって直静脈洞になります。",
+			"drains": "大脳半球の内側面。"
+		},
+		"straight_sinus": {
+			"from": "下矢状静脈洞と大大脳静脈（ガレン静脈）から、大脳鎌と小脳テントの接合部に沿って後ろへ進み、静脈洞交会に至ります。",
+			"drains": "脳の深部：視床と大脳基底核。"
+		},
+		"transverse_sinus": {
+			"from": "頭蓋の後部の静脈洞交会から、小脳テントの縁に沿って後頭骨の溝を横へ進みます。",
+			"drains": "矢状静脈洞と直静脈洞、そして脳の後部。"
+		},
+		"sigmoid_sinus": {
+			"from": "横静脈洞から、側頭骨の乳突部の内面にあるS字形の溝を曲がりながら下り、頸静脈孔で内頸静脈になります。",
+			"drains": "同じ側の他のすべての静脈洞。",
+			"injury": "中耳の感染が乳突部を通ってここに広がることがあります（S状静脈洞血栓症）。"
+		},
+		"cavernous_sinus": {
+			"from": "下垂体と蝶形骨体の両側にあり、錐体静脈洞を通って後ろへ流れ出ます。内頸動脈と外転神経が中を通り、脳神経III、IV、V1、V2がその壁の中にあります。",
+			"drains": "眼窩（眼静脈）、顔（眼角静脈を通して）、脳の下面。",
+			"injury": "ここの感染や血栓：目が腫れて突き出し、眼筋が麻痺します。中で頸動脈が裂けると、拍動する赤い目になります（頸動脈海綿静脈洞瘻）。"
+		},
+		"intercavernous": {
+			"from": "下垂体茎の前と後ろで正中を横切り、左右の海綿静脈洞をつないで輪にします。",
+			"drains": "下垂体。",
+			"injury": "経蝶形骨洞の下垂体手術で邪魔になります。"
+		},
+		"petrosal_sinuses": {
+			"from": "海綿静脈洞の後部から、側頭骨錐体の上縁（上錐体静脈洞）と下縁（下錐体静脈洞）に沿って、横静脈洞とS状静脈洞、そして頸静脈球へ。",
+			"drains": "海綿静脈洞と内耳。",
+			"injury": "ACTHをつくってコルチゾールを過剰に出させる下垂体腫瘍（クッシング病）を見つけるために、下錐体静脈洞から採血します。"
+		},
+		"occipital_sinus": {
+			"from": "大後頭孔の後部から、小脳鎌に沿って静脈洞交会まで上ります。",
+			"drains": "小脳の後部と椎骨静脈叢。"
+		},
+		"basilar_plexus": {
+			"from": "斜台（下垂体の後ろの斜面）の上にある網で、左右の下錐体静脈洞をつなぎます。",
+			"drains": "海綿静脈洞から、下の椎骨静脈叢へ。"
+		},
+		"brachiocephalic_trunk": {
+			"from": "大動脈弓の最初で最大の枝で、胸骨柄の後ろを右上へ向かい、右胸鎖関節の後ろで分かれます。",
+			"supplies": "右鎖骨下動脈（右腕）と右総頸動脈（頭と首の右側）。左にはこの動脈はなく、左総頸動脈と左鎖骨下動脈は大動脈弓から直接出ます。",
+			"injury": "気管切開チューブに侵食されることがあり、気管への大出血を起こします。"
+		},
+		"subclavian_a": {
+			"from": "右は腕頭動脈から、左は大動脈弓から直接出ます。前斜角筋の後ろで肺尖と第1肋骨の上を弓状に越え、第1肋骨の外側縁で腋窩動脈になります。",
+			"supplies": "腕（腋窩動脈として）、脳（椎骨動脈）、胸壁（内胸動脈）、甲状腺と肩（甲状頸動脈）、首の深部（肋頸動脈）。",
+			"injury": "胸郭出口症候群では、第1肋骨と鎖骨の間で挟まれます。起始部近くが狭くなると、腕が椎骨動脈から血液を逆向きに引き込むことがあります（鎖骨下動脈盗血）。"
+		},
+		"thoracic_aorta": {
+			"from": "T4で大動脈弓から続き、心臓と食道の後ろで椎体の左側を下り、T12で横隔膜を通ります。",
+			"supplies": "胸壁（9対の肋間動脈と肋下動脈）、気管支、食道、心膜、横隔膜の上面（上横隔動脈）。",
+			"injury": "裂けたり（解離）、風船のように膨らんだり（動脈瘤）することがあります。解離で脊髄への枝が断たれると、脚が麻痺することがあります。"
+		},
+		"post_intercostal_a": {
+			"from": "胸大動脈の後面から、下の9つの肋間隙に1本ずつ出ます（上の2本は肋頸動脈から）。各肋骨の下の溝を、静脈を上に、神経を下にして走ります。",
+			"supplies": "胸壁の筋と皮膚、肋骨、脊髄（脊髄枝）、乳房。",
+			"injury": "胸腔ドレーンは、これを避けるために肋骨のすぐ上から入れます。縮窄症では太くなり、X線で肋骨に切痕をつくります。"
+		},
+		"sup_phrenic_a": {
+			"from": "胸大動脈の下部から出て、横隔膜へ下る細い枝。",
+			"supplies": "横隔膜の上面。"
+		},
+		"internal_thoracic": {
+			"from": "鎖骨下動脈から出て、胸骨の縁から指1本分外側で肋軟骨の後ろを下り、第6肋間隙で上腹壁動脈と筋横隔動脈に分かれます。",
+			"supplies": "前胸壁（前肋間枝）、乳房、心膜、上腹壁（上腹壁動脈）、横隔膜（筋横隔動脈）。",
+			"injury": "左の内胸動脈は、冠動脈バイパスで最もよく選ばれるグラフトです。上端をつけたまま下へ振り下ろして前室間枝（LAD）に縫いつけ、何十年も開存していることがよくあります。"
+		},
+		"int_thoracic_trunk": {
+			"from": "鎖骨下動脈から出て、胸壁の前部の内側を下ります。",
+			"supplies": "前肋間枝を前方の肋間隙と乳房へ送ります。"
+		},
+		"sup_epigastric_a": {
+			"from": "第6肋間隙で内胸動脈から出て、腹直筋鞘の中へ下ります。",
+			"supplies": "腹直筋の上部。へそのあたりで下腹壁動脈と合流します。"
+		},
+		"musculophrenic_a": {
+			"from": "内胸動脈から出て、肋骨弓の内側に沿って走ります。",
+			"supplies": "下の肋間隙と横隔膜。"
+		},
+		"brachiocephalic_v": {
+			"from": "胸鎖関節の後ろで内頸静脈と鎖骨下静脈が合わさってできます。左のほうが長く、胸骨柄の後ろを横切って右と合わさり、上大静脈になります。",
+			"drains": "それぞれ一方の側の頭、首、腕と、甲状腺（下甲状腺静脈）、胸壁（内胸静脈）、椎骨静脈。",
+			"injury": "左のものは胸骨と大動脈弓の間で圧迫されることがあります。中心静脈カテーテルは左右どちらの腕頭静脈も通ります。"
+		},
+		"subclavian_v": {
+			"from": "第1肋骨で腋窩静脈から名前が変わったもので、前斜角筋の前を通り（動脈はその後ろを走ります）、内頸静脈と合わさって腕頭静脈になります。",
+			"drains": "腕、肩、胸壁。外頸静脈と、左では胸管を受けます。",
+			"injury": "中心静脈カテーテルの典型的な挿入部位です（鎖骨の下）。腕を酷使した後（パジェット・シュレッター症候群）や、ペースメーカーのリードのまわりに血栓ができます。"
+		},
+		"azygos": {
+			"from": "右側：奇静脈は上行腰静脈と肋下静脈から始まり、脊柱の右側を上って、右肺根の上を弓状に越えて上大静脈に注ぎます。左側：半奇静脈（下部）と副半奇静脈（上部）が脊柱を横切って奇静脈に合流します。",
+			"drains": "左右の後肋間静脈、食道、気管支、心膜。下大静脈と上大静脈の間のバイパスです。",
+			"injury": "下大静脈が詰まると、奇静脈系が下半身の血液を心臓へ運びます。食道下部での胃の静脈とのつながりは、肝臓病で膨らんで静脈瘤になります。"
+		},
+		"azygos_v": {
+			"from": "右の上行腰静脈と肋下静脈から始まり、大動脈の横で横隔膜を通って上り、T4で弓状に曲がって上大静脈の後面に注ぎます。",
+			"drains": "右の後肋間静脈、半奇静脈、食道、気管支。",
+			"injury": "その弓は胸部X線の目印です。どちらかの大静脈が詰まると膨らみます。"
+		},
+		"hemiazygos_v": {
+			"from": "左の上行腰静脈と肋下静脈から始まり、脊柱の左側を上り、T9で大動脈の後ろを横切って奇静脈に合流します。",
+			"drains": "左の下部の後肋間静脈。"
+		},
+		"acc_hemiazygos_v": {
+			"from": "左の上部の肋間静脈から始まり、脊柱の左側を下って、T7–T8で横切って奇静脈に合流します。",
+			"drains": "左の第4から第8肋間隙。"
+		},
+		"sup_intercostal_v": {
+			"from": "第2から第4肋間隙から。右は奇静脈へ、左は大動脈弓の上を越えて左腕頭静脈へ注ぎます。",
+			"drains": "上の肋間隙。"
+		},
+		"subcostal_v": {
+			"from": "第12肋骨の下の隙間から、奇静脈（右）または半奇静脈（左）へ。",
+			"drains": "胸壁の最も下の部分。"
+		},
+		"asc_lumbar_v": {
+			"from": "総腸骨静脈から、腰椎の横突起の前を上り、奇静脈（右）と半奇静脈（左）になります。",
+			"drains": "腰静脈。下大静脈が詰まったときの長いバイパス路です。"
+		},
+		"int_thoracic_v": {
+			"from": "内胸動脈に伴って、筋横隔静脈と上腹壁静脈から始まり、上って腕頭静脈に注ぎます。",
+			"drains": "胸壁の前部、乳房、上腹壁。"
+		},
+		"sup_phrenic_v": {
+			"from": "横隔膜の上面から奇静脈へ。",
+			"drains": "横隔膜。"
+		},
+		"abdominal_aorta": {
+			"from": "胸大動脈がT12で横隔膜を通って続いたもので、脊柱の前で正中のやや左を下り、L4（へその高さ）で2本の総腸骨動脈に分かれます。",
+			"supplies": "腸への3本の不対の枝（T12の腹腔動脈、L1の上腸間膜動脈、L3の下腸間膜動脈）、副腎、腎臓（L1–2）、性腺への対になった枝、横隔膜（下横隔動脈）、後腹壁（腰動脈）、仙骨（正中仙骨動脈）。",
+			"injury": "年齢とともに風船のように膨らんで動脈瘤になり、へその上に拍動するしこりとして触れます。破裂するとたいてい死に至るため、多くの国で65歳からの男性にスクリーニングを行っています。"
+		},
+		"celiac": {
+			"from": "横隔膜のすぐ下（T12）で大動脈の前面から出る、長さ約1 cm の幹で、すぐに3本に分かれます。",
+			"supplies": "前腸（食道下部、胃、十二指腸の前半、肝臓、胆嚢、膵臓）と脾臓を、左胃動脈、脾動脈、総肝動脈を通して養います。",
+			"injury": "横隔膜の正中弓状靱帯に圧迫されることがあります。消化性潰瘍ではその枝から出血します。"
+		},
+		"celiac_trunk": {
+			"from": "T12で大動脈から。",
+			"supplies": "左胃動脈、脾動脈、総肝動脈に分かれます。"
+		},
+		"left_gastric": {
+			"from": "腹腔動脈から食道胃接合部へ上り、そこから胃の小弯に沿って走ります。",
+			"supplies": "食道下部と胃の小弯。右胃動脈と合流します。"
+		},
+		"splenic_a": {
+			"from": "腹腔動脈から、膵臓の上縁に沿って曲がりくねりながら左へ進み、脾臓に至ります。",
+			"supplies": "脾臓、膵臓の体部と尾部、胃の大弯（短胃動脈と左胃大網動脈）。",
+			"injury": "体の中で最も曲がりくねった動脈です。その動脈瘤は腸の動脈にできる動脈瘤のうちで最も多く、とくに妊娠中に破裂することがあります。"
+		},
+		"hepatic_a": {
+			"from": "腹腔動脈から、膵臓の上縁に沿って右へ進み（総肝動脈）、小網の自由縁の中を胆管、肝門脈とともに上って（固有肝動脈）肝臓に入ります。",
+			"supplies": "肝臓（血液の4分の1ですが、酸素の約半分。残りは肝門脈が運びます）、胆嚢（胆嚢動脈）、胃（右胃動脈）、十二指腸と膵臓（胃十二指腸動脈）。",
+			"injury": "肝臓の出血を抑えるため、肝門脈と一緒に鉗子で挟みます（プリングル法）。"
+		},
+		"gastroduodenal": {
+			"from": "総肝動脈から、十二指腸の第1部の後ろを下ります。",
+			"supplies": "十二指腸と膵頭（上膵十二指腸動脈）、胃の大弯（右胃大網動脈）。",
+			"injury": "後壁の十二指腸潰瘍がこれを侵食すると、激しい大出血を起こします。"
+		},
+		"sma": {
+			"from": "L1で腹腔動脈のすぐ下から大動脈の前面を出て、膵臓の後ろを下り、十二指腸の第3部の上を越えて腸間膜の根に入ります。",
+			"supplies": "中腸：十二指腸の残り、小腸の全体、虫垂、盲腸、上行結腸、横行結腸の3分の2。",
+			"injury": "ここに血栓が詰まると、数時間で小腸が壊死します（腸間膜虚血：痛みは激しいのに、診察での所見はわずかです）。十二指腸や左腎静脈を、大動脈との間に挟むこともあります。"
+		},
+		"sma_trunk": {
+			"from": "L1で大動脈から出て、腸間膜の中に扇状に広がります。",
+			"supplies": "約15本の空腸動脈と回腸動脈（このモデルにはありません）、そして回結腸動脈、右結腸動脈、中結腸動脈。"
+		},
+		"ileocolic": {
+			"from": "上腸間膜動脈の右側の最も下の枝で、右腸骨窩へ下ります。",
+			"supplies": "回腸の終わり、盲腸、虫垂（虫垂動脈）、上行結腸の始まり。",
+			"injury": "虫垂切除術では虫垂動脈を結紮します。虫垂動脈は終動脈なので、腫れた虫垂は血液供給を失い、壊死して破裂することがあります。"
+		},
+		"right_colic": {
+			"from": "上腸間膜動脈の右側から（回結腸動脈から出ることも多い）、横へ進んで上行結腸に至ります。",
+			"supplies": "上行結腸。"
+		},
+		"middle_colic": {
+			"from": "膵臓のすぐ下で上腸間膜動脈の前面から出て、横行結腸間膜に入ります。",
+			"supplies": "横行結腸。その左枝は辺縁動脈の中で左結腸動脈と合流します。"
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "上腸間膜動脈の最初の枝で、膵頭へ戻るように上ります。",
+			"supplies": "膵頭と十二指腸の下部。腹腔動脈から来る上膵十二指腸動脈と合流し、前腸と中腸の血液供給をつなぎます。"
+		},
+		"ima": {
+			"from": "L3で、大動脈が分かれる数センチ上の前面から出て、腹膜の後ろを左下へ進みます。",
+			"supplies": "後腸：横行結腸の最後の3分の1、下行結腸、S状結腸、直腸の上部を、左結腸動脈、S状結腸動脈、上直腸動脈を通して養います。",
+			"injury": "上腸間膜動脈と下腸間膜動脈の領域が出会う脾弯曲の結腸は、血圧が下がったときに最初に傷みます（虚血性大腸炎）。"
+		},
+		"ima_trunk": {
+			"from": "L3で大動脈から。",
+			"supplies": "左結腸動脈、S状結腸動脈、上直腸動脈を出します。"
+		},
+		"left_colic": {
+			"from": "下腸間膜動脈から左上へ進み、脾弯曲への上行枝と下行枝に分かれます。",
+			"supplies": "下行結腸と横行結腸の左端。"
+		},
+		"sigmoid_a": {
+			"from": "下腸間膜動脈から出る2–4本の枝で、S状結腸間膜に入ります。",
+			"supplies": "S状結腸。"
+		},
+		"sup_rectal": {
+			"from": "下腸間膜動脈の続きで、左の総腸骨動静脈の上を越えて骨盤に入ります。",
+			"supplies": "直腸の上部で、中直腸動脈・下直腸動脈と合流します。その枝が肛門クッション（痔核のもとになる部分）を養います。"
+		},
+		"marginal_a": {
+			"from": "結腸の内側縁に沿って途切れずに続くアーケード（動脈弓）で、結腸動脈がつくります。",
+			"supplies": "結腸全体。上腸間膜動脈と下腸間膜動脈をつなぎ、一方が他方の代わりを務められるようにします。",
+			"injury": "脾弯曲では細いか欠けていて、血圧が下がったときに結腸のうちで最も危険にさらされる部分になります。"
+		},
+		"renal_a": {
+			"from": "L1–2で、上腸間膜動脈のすぐ下の大動脈の側面から出ます。右のほうが長く、下大静脈の後ろを通ります。それぞれ腎門で前枝と後枝に分かれ、さらに区域動脈に分かれます。",
+			"supplies": "腎臓と副腎（下副腎動脈）と尿管。左右あわせて心拍出量の5分の1を受けます。",
+			"injury": "狭くなると（粥腫、または若い女性の線維筋性異形成）、高血圧が起こり、腎臓が小さくなります。"
+		},
+		"renal_a_trunk": {
+			"from": "L1–2で大動脈から出て、腎静脈の後ろを走ります。",
+			"supplies": "腎門で前枝と後枝に分かれます。"
+		},
+		"renal_divisions": {
+			"from": "腎門で腎動脈から。",
+			"supplies": "前枝は腎臓の5つの区域のうち4つを、後枝は後ろの1つを養います。その間には、ほとんど血管のない面があります。"
+		},
+		"intrarenal_a": {
+			"from": "前枝と後枝から、区域動脈として、さらに腎錐体の間を走る葉間動脈として続きます。",
+			"supplies": "各区域動脈は腎臓の1つの区域を養い、重なりはありません。1本が詰まると、その区域が壊死します。"
+		},
+		"gonadal_a": {
+			"from": "腎動脈のすぐ下で大動脈の前面から出ます。長く細く、尿管の上を越えて後腹壁を下り、深鼡径輪から精索を通って精巣に至ります（女性では卵巣動脈が骨盤内の卵巣へ向かいます）。",
+			"supplies": "精巣と精巣上体（女性では卵巣と卵管）。",
+			"injury": "精巣のリンパはこの動脈の経路に沿って大動脈の横のリンパ節へ流れるため、精巣腫瘍は鼡径部ではなくそこへ広がります。"
+		},
+		"inf_suprarenal": {
+			"from": "腎動脈から副腎へ上ります。",
+			"supplies": "副腎を、上副腎動脈・中副腎動脈とともに養います。"
+		},
+		"inf_phrenic_a": {
+			"from": "横隔膜のすぐ下で大動脈から（または腹腔動脈から）。",
+			"supplies": "横隔膜の下面と副腎（上副腎動脈）。"
+		},
+		"lumbar_a": {
+			"from": "大動脈の後面から4対出て、肋間動脈と同じように腰椎の側面を回ります。",
+			"supplies": "背中の筋、脊髄とその被膜、腹壁。",
+			"injury": "ステントグラフト留置後も、動脈瘤の嚢に血液を送り続けることがあります（II型エンドリーク）。"
+		},
+		"renal_v": {
+			"from": "各腎臓の腎門から、腎動脈の前を通り、L1–2で下大静脈に注ぎます。左は3倍長く、大動脈の前、大動脈と上腸間膜動脈の間を横切り、左性腺静脈と左副腎静脈を受けます。",
+			"drains": "腎臓。左ではさらに性腺と副腎。",
+			"injury": "左のものは大動脈と上腸間膜動脈の間で挟まれることがあります（ナットクラッカー症候群）。腎臓の腫瘍がこれに沿って下大静脈まで伸びることがあります。"
+		},
+		"intrarenal_v": {
+			"from": "腎錐体の間を走り、腎門で合わさって腎静脈になります。",
+			"drains": "腎臓。"
+		},
+		"hepatic_v": {
+			"from": "肝臓の上部から出る3本の太い静脈（右、中、左）で、横隔膜のすぐ下で下大静脈にまっすぐ注ぎます。肝臓の外に出る部分はありません。",
+			"drains": "肝臓：肝門脈と肝動脈が運び込んだすべての血液。",
+			"injury": "バッド・キアリ症候群で詰まります。肝臓が腫れて痛み、腹部に液体がたまります。"
+		},
+		"gonadal_v": {
+			"from": "精巣から、蔓状静脈叢として精索を上り、後腹壁に沿って進みます。右は下大静脈へ、左は左腎静脈へ注ぎます。",
+			"drains": "精巣（女性では卵巣静脈が卵巣の血液を流します）。",
+			"injury": "左のものは圧の高い静脈に直角に注ぐため、精索静脈瘤の多くは左側に起こります。"
+		},
+		"lumbar_v": {
+			"from": "後腹壁から4対出て、下大静脈の後面と上行腰静脈に注ぎます。",
+			"drains": "背中の筋と椎骨静脈叢。"
+		},
+		"portal": {
+			"from": "膵頸の後ろで上腸間膜静脈と脾静脈が合わさります。肝門脈は小網の自由縁の中を胆管と肝動脈の後ろで上り、その枝は肝臓の類洞で終わります。2つの毛細血管床（腸と肝臓）をつなぎ、弁はありません。",
+			"drains": "食道下部から直腸上部までの腸全体と、脾臓、膵臓、胆嚢。栄養に富んだ血液を、処理のために肝臓へ運びます。",
+			"injury": "肝硬変はここの圧を上げます（門脈圧亢進症）。血液は食道（致命的な出血を起こすことがあります）、へそのまわり、直腸の静脈瘤を通る回り道をし、腹部に液体がたまります（腹水）。"
+		},
+		"portal_v": {
+			"from": "膵頸の後ろから8 cm 上って肝門に至り、左右の枝に分かれます。",
+			"drains": "腸、脾臓、膵臓の血液を、処理のために肝臓へ届けます。肝門脈系の通常の色である紫で描かれています。",
+			"injury": "肝臓の中につくる短絡路（TIPS）で肝静脈とつなぎ、肝門脈の圧を下げます。肝硬変や膵炎で血栓ができることがあります。"
+		},
+		"smv": {
+			"from": "小腸と右側の結腸から、上腸間膜動脈の右側で腸間膜の根を上り、膵臓の後ろで脾静脈と合流します。",
+			"drains": "空腸、回腸、盲腸、虫垂、上行結腸と横行結腸、膵頭。"
+		},
+		"splenic_v": {
+			"from": "脾臓から、膵臓の後ろを（動脈よりまっすぐに）進み、上腸間膜静脈と合流します。ふつうは下腸間膜静脈を受けます。",
+			"drains": "脾臓、膵臓の体部と尾部、胃。",
+			"injury": "膵炎や膵臓がんで血栓ができることがあり、脾臓が腫大し、静脈瘤は胃にだけできます。"
+		},
+		"imv": {
+			"from": "直腸の上部と左側の結腸から、腹膜の後ろを左側で上り、脾静脈に注ぎます（ときに上腸間膜静脈）。",
+			"drains": "直腸の上部、S状結腸、下行結腸。"
+		},
+		"portal_tribs": {
+			"from": "対応する動脈とともに走ります：結腸静脈とS状結腸静脈は腸間膜静脈へ、胃大網静脈は胃の大弯に沿って脾静脈と上腸間膜静脈へ注ぎます。",
+			"drains": "結腸と胃。"
+		},
+		"common_iliac_a": {
+			"from": "L4で大動脈が分かれたもので、外下方へ約5 cm 進んで骨盤の縁に至り、仙腸関節の前で外腸骨動脈と内腸骨動脈に分かれます。尿管がこの分岐部を横切ります。",
+			"supplies": "2本の腸骨動脈のほかに自身の枝はありません：脚（外腸骨動脈）と骨盤（内腸骨動脈）。",
+			"injury": "ここのプラークは、歩くときの殿部と大腿の痛みを起こします。鼡径部からここにステントを入れることができます。"
+		},
+		"external_iliac_a": {
+			"from": "総腸骨動脈から、大腰筋の上で骨盤の縁に沿って進み、鼡径靱帯の下をくぐって大腿動脈になります。",
+			"supplies": "脚（大腿動脈として）、そして下腹壁動脈（腹壁）と深腸骨回旋動脈（寛骨）。",
+			"injury": "狭くなると、歩くときの大腿の痛み（跛行）と鼡径部の脈の弱さが起こります。"
+		},
+		"internal_iliac": {
+			"from": "総腸骨動脈から、仙腸関節の前で骨盤内へ下ります。前枝（臓器、殿部、会陰）と後枝（殿部と後壁）に分かれます。",
+			"supplies": "膀胱、直腸、生殖器（女性では子宮と膣）、殿部（殿動脈）、大腿の内側（閉鎖動脈）、会陰（内陰部動脈）。",
+			"injury": "骨盤骨折や出産後の骨盤内の激しい出血を止めるため、結紮したりコイルで塞いだりします。"
+		},
+		"int_iliac_trunk": {
+			"from": "骨盤の縁で総腸骨動脈から出て、骨盤内へ4 cm 進みます。",
+			"supplies": "前枝：骨盤内臓、閉鎖動脈、内陰部動脈、下殿動脈。後枝：腸腰動脈、外側仙骨動脈、上殿動脈。"
+		},
+		"sup_gluteal_a": {
+			"from": "内腸骨動脈の後枝から出て、梨状筋の上で大坐骨孔を通って骨盤の外へ出ます。",
+			"supplies": "中殿筋と小殿筋、大腿筋膜張筋、股関節。",
+			"injury": "骨盤骨折で切れます。注射は、この動脈と坐骨神経を避けるため、殿部の上外側部に打ちます。"
+		},
+		"inf_gluteal_a": {
+			"from": "内腸骨動脈の前枝から出て、坐骨神経とともに梨状筋の下で大坐骨孔を通って外へ出ます。",
+			"supplies": "大殿筋、股関節の後部、ハムストリングスの上部。"
+		},
+		"obturator_a": {
+			"from": "内腸骨動脈の前枝から出て、骨盤の側壁に沿って進み、閉鎖管を通って外へ出ます。",
+			"supplies": "大腿の内側の内転筋と、大腿骨頭（大腿骨頭靱帯を通して）。",
+			"injury": "最大で3人に1人では、代わりに下腹壁動脈から出て恥骨の上を横切ります（「死冠」、corona mortis）。ヘルニア手術や骨盤手術で危険な存在です。"
+		},
+		"int_pudendal_a": {
+			"from": "内腸骨動脈の前枝から出て、梨状筋の下で骨盤の外へ出て坐骨棘を回り、小坐骨孔を通って会陰に入ります。",
+			"supplies": "会陰：肛門管、会陰の筋と皮膚、陰茎または陰核の勃起組織。"
+		},
+		"iliolumbar_a": {
+			"from": "内腸骨動脈の後枝から出て、大腰筋の後ろを後上方へ進み、骨盤の外へ出ます。",
+			"supplies": "腸骨筋と腸骨窩（腸骨枝）、大腰筋と腰方形筋（腰枝）、脊柱管（脊髄枝）。"
+		},
+		"penile_a": {
+			"from": "会陰で内陰部動脈から出ます：陰茎深動脈は左右の陰茎海綿体の中央へ、陰茎背動脈は陰茎の上面に沿って走ります。",
+			"supplies": "勃起組織（深動脈。広がって勃起を起こします）と、皮膚および亀頭（背動脈）。",
+			"injury": "勃起不全の薬は、これらの動脈の平滑筋をゆるめます。動脈が狭くなることは、勃起不全のよくある原因です。"
+		},
+		"inf_epigastric_a": {
+			"from": "鼡径靱帯のすぐ上で外腸骨動脈から出て、腹直筋の後ろを内上方へ上り、上腹壁動脈と合流します。",
+			"supplies": "腹直筋の下部と腹壁。",
+			"injury": "鼡径ヘルニアを分ける目印です：直接ヘルニアはその内側に、間接ヘルニアはその外側に膨らみます。腹腔鏡のポートを不適切な位置に入れると傷つくことがあります。"
+		},
+		"median_sacral": {
+			"from": "大動脈が分かれるすぐ上でその後面から出て、仙骨の上を正中に沿って下ります。",
+			"supplies": "仙骨、尾骨、直腸の後部。"
+		},
+		"common_iliac_v": {
+			"from": "仙腸関節の前で外腸骨静脈と内腸骨静脈が合わさってできます。左右の総腸骨静脈はL5で、右総腸骨動脈の後ろで合わさって下大静脈になります。",
+			"drains": "一方の側の脚と骨盤。",
+			"injury": "左のものは右総腸骨動脈によって脊柱に押しつけられます（メイ・ターナー症候群）。深部静脈血栓症が左脚に多い理由のひとつです。"
+		},
+		"external_iliac_v": {
+			"from": "鼡径靱帯の下で大腿静脈から名前が変わったもので、動脈の内側で骨盤の縁に沿って進みます。",
+			"drains": "脚と下腹壁（下腹壁静脈）。"
+		},
+		"internal_iliac_v": {
+			"from": "骨盤内臓、殿部、会陰からの支流が内腸骨動脈の後ろで合わさって短い幹になり、外腸骨静脈と合流します。",
+			"drains": "膀胱、直腸、前立腺または子宮と膣、殿部（殿静脈）、会陰（内陰部静脈）。その静脈叢は椎骨静脈とつながっています。",
+			"injury": "前立腺がんは、椎骨静脈との弁のないつながりを通って脊椎に達することがあります。"
+		},
+		"int_iliac_v_trunk": {
+			"from": "骨盤の静脈叢から始まり、骨盤の縁で外腸骨静脈と合流します。",
+			"drains": "骨盤。"
+		},
+		"gluteal_v": {
+			"from": "殿部から、殿動脈とともに大坐骨孔を通って骨盤内に戻ります。",
+			"drains": "殿筋と大腿の後面。"
+		},
+		"int_pudendal_v": {
+			"from": "会陰から、内陰部動脈に沿って骨盤内に戻ります。",
+			"drains": "肛門管、会陰、陰茎または陰核の深部の静脈。"
+		},
+		"lateral_sacral_v": {
+			"from": "仙骨の前面から、外側仙骨動脈とともに。",
+			"drains": "仙骨管とその静脈叢。"
+		},
+		"iliolumbar_v": {
+			"from": "腸骨窩と腰から、総腸骨静脈へ。",
+			"drains": "腸骨筋、大腰筋、腰方形筋。"
+		},
+		"penile_v": {
+			"from": "陰茎の上面に沿って走ります：深陰茎背静脈は深筋膜の下を通って前立腺静脈叢へ、浅陰茎背静脈は皮膚の中を通って外陰部静脈へ注ぎます。",
+			"drains": "勃起組織（深）と皮膚（浅）。",
+			"injury": "勃起を保つために締めつけリングがせき止めるのは、深陰茎背静脈です。"
+		},
+		"inf_epigastric_v": {
+			"from": "下腹壁動脈とともに腹直筋の後ろを走り、外腸骨静脈に注ぎます。",
+			"drains": "下腹壁。"
+		},
+		"axillary": {
+			"from": "第1肋骨の外側縁で鎖骨下動脈から名前が変わったもので、小胸筋（これを3つの部分に分けます）の後ろでわきの下を通り、大円筋の下縁で上腕動脈になります。腕神経叢の神経束に包まれています。",
+			"supplies": "肩の領域：胸壁と乳房（胸肩峰動脈と外側胸動脈）、肩甲骨（肩甲下動脈）、肩関節と三角筋（上腕回旋動脈）。",
+			"injury": "肩の脱臼や上腕骨頸の骨折で、切れたり引き伸ばされたりします。肩甲骨周囲の動脈吻合によって、詰まった所を迂回して血液が流れます。"
+		},
+		"axillary_trunk": {
+			"from": "第1肋骨で鎖骨下動脈から続き、わきの下を大円筋まで下ります。",
+			"supplies": "6本の枝を出し、その後、上腕動脈になります。"
+		},
+		"thoracoacromial": {
+			"from": "腋窩動脈の第2部から出て、鎖骨胸筋筋膜を貫き、すぐに4本に分かれます。",
+			"supplies": "胸筋（胸筋枝）、三角筋、肩峰、鎖骨。"
+		},
+		"lateral_thoracic_a": {
+			"from": "腋窩動脈の第2部から出て、小胸筋に沿って胸の側面を下ります。",
+			"supplies": "前鋸筋、胸筋、乳房の外側部。"
+		},
+		"subscapular_a": {
+			"from": "腋窩動脈の第3部から出る最大の枝で、肩甲下筋に沿って下ります。",
+			"supplies": "肩甲下筋、肩甲骨の背面（肩甲回旋動脈。内側腋窩隙を通ります）、広背筋（胸背動脈）。",
+			"injury": "胸背動脈は、乳房再建に使われる広背筋皮弁を養います。"
+		},
+		"circumflex_humeral": {
+			"from": "腋窩動脈の第3部から出て、上腕骨の外科頸を回ります。後ろのもののほうが太く、腋窩神経とともに走ります。",
+			"supplies": "三角筋、肩関節、上腕骨頭。",
+			"injury": "外科頸の骨折で、腋窩神経とともに切れます。"
+		},
+		"suprascapular_a": {
+			"from": "甲状頸動脈から出て、首を後ろへ横切り、上肩甲横靱帯の上を越えて（神経はその下を通ります）肩甲骨の背面に出ます。",
+			"supplies": "棘上筋、棘下筋、肩関節。肩甲骨周囲の動脈吻合の一部です。"
+		},
+		"brachial": {
+			"from": "大円筋で腋窩動脈から名前が変わったもので、正中神経とともに上腕の内側を下り、肘の前で上腕二頭筋腱膜の下を通って、橈骨頸の高さで橈骨動脈と尺骨動脈に分かれます。",
+			"supplies": "上腕：上腕三頭筋と上腕の後面（上腕深動脈）、上腕二頭筋と上腕筋、上腕骨と肘（側副動脈）。",
+			"injury": "血圧計のカフはこれを締めつけます。その脈は肘の内側で触れます。子どもの上腕骨顆上骨折で傷つくことがあり、手が冷たくなり、見逃すとフォルクマン拘縮になります。"
+		},
+		"brachial_trunk": {
+			"from": "腋窩動脈から、上腕の内側を肘のしわまで下ります。",
+			"supplies": "上腕、その後、橈骨動脈と尺骨動脈。"
+		},
+		"deep_brachial": {
+			"from": "上腕動脈の起始部の近くから出て、橈骨神経とともに橈骨神経溝の中を、上腕骨の後ろへらせん状に回ります。",
+			"supplies": "上腕三頭筋と上腕の後面。肘で橈側側副動脈と中側副動脈として終わります。"
+		},
+		"collateral_a": {
+			"from": "肘の上で上腕動脈と上腕深動脈から出て、下から来る反回動脈と合流します。",
+			"supplies": "肘関節と、そのまわりを回るバイパス。これにより、肘を曲げても前腕に血液が届きます。"
+		},
+		"cephalic_v": {
+			"from": "手背静脈網の外側端から始まり、前腕の母指側、上腕の外側、三角筋と大胸筋の間の溝を上り、鎖骨の下で深部に入って腋窩静脈に注ぎます。",
+			"drains": "手、前腕、上腕の外側。",
+			"injury": "前腕の留置針や、手首の透析用シャントに使われます。三角筋胸筋溝は、ペースメーカーのリードを入れる場所です。"
+		},
+		"basilic_v": {
+			"from": "手背静脈網の内側端から始まり、前腕の小指側と上腕の内側を上り、上腕の中ほどで深筋膜を貫いて上腕静脈と合わさり、腋窩静脈になります。",
+			"drains": "手、前腕、上腕の内側。",
+			"injury": "2本のうち太くてまっすぐな静脈で、PICC（末梢挿入型中心静脈カテーテル）や上腕のシャントに使われます。"
+		},
+		"median_cubital": {
+			"from": "肘の前面を横切って橈側皮静脈と尺側皮静脈を結ぶ短い静脈で、上腕二頭筋腱膜の上にあります。",
+			"drains": "2つの浅静脈系をつなぎます。",
+			"injury": "採血や献血に使う静脈です。太く、動きにくく、腱膜によって上腕動脈から隔てられています。"
+		},
+		"axillary_v": {
+			"from": "大円筋で尺側皮静脈と上腕静脈が合わさってでき、動脈の内側でわきの下を上り、第1肋骨で鎖骨下静脈になります。",
+			"drains": "腕全体（終わり近くで橈側皮静脈を受けます）と胸の側面。",
+			"injury": "乳がん手術での、わきの下のリンパ節郭清の上限の目印です。カテーテルやペースメーカーのリードのまわりに血栓ができることがあります。"
+		},
+		"brachial_v": {
+			"from": "肘で橈骨静脈と尺骨静脈が合わさってでき、上腕動脈の両側を2本で走って、腋窩静脈に注ぎます。",
+			"drains": "腕の深部。"
+		},
+		"circumflex_humeral_v": {
+			"from": "動脈とともに上腕骨頸を回り、腋窩静脈に注ぎます。",
+			"drains": "肩。"
+		},
+		"subscapular_v": {
+			"from": "肩甲下動脈とその枝とともに走り、腋窩静脈に注ぎます。",
+			"drains": "肩甲骨の背面と広背筋。"
+		},
+		"lateral_thoracic_v": {
+			"from": "胸の側面に沿って縦に走り、腋窩静脈に注ぎます。",
+			"drains": "胸の側面と乳房。"
+		},
+		"suprascapular_v": {
+			"from": "肩甲上動脈とともに走り、外頸静脈または鎖骨下静脈に注ぎます。",
+			"drains": "肩甲骨の背面。"
+		},
+		"radial": {
+			"from": "上腕動脈の小さいほうの終枝で、腕橈骨筋の下で前腕の母指側を下り、手首を越え（ここで脈を触れます）、母指の腱の下で背側へ回って嗅ぎタバコ入れを通り、第1・第2中手骨の間から手のひらに入って深掌動脈弓をつくります。",
+			"supplies": "前腕の母指側、手首（手根枝）、手の甲（背側手根動脈網）、手のひらの深部（深掌動脈弓と掌側中手動脈）。",
+			"injury": "ふつう脈をとる動脈で、手首で触れます。血液ガス、心臓カテーテル検査、透析用シャントに使われる動脈です。アレンテストで、橈骨動脈を使う前に、尺骨動脈だけで手に血液を送れることを確かめます。"
+		},
+		"radial_trunk": {
+			"from": "肘で上腕動脈から出て、前腕の母指側を下ります。",
+			"supplies": "前腕の母指側、その後、深掌動脈弓として手のひら。"
+		},
+		"palmar_carpal_r": {
+			"from": "手首で橈骨動脈から出て、手根の前面を横切ります。",
+			"supplies": "手関節。尺骨動脈の掌側手根枝と合流します。"
+		},
+		"dorsal_carpal_arch": {
+			"from": "嗅ぎタバコ入れで橈骨動脈から出る枝が、尺骨動脈と骨間動脈からの枝とともに、手首の背面を横切ってつくります。",
+			"supplies": "手首の背面と、背側中手動脈を通して指の背面。"
+		},
+		"deep_palmar_arch": {
+			"from": "手のひらに入った橈骨動脈が、尺骨動脈の深枝とともにつくります。浅掌動脈弓より指1本分手首に近く、屈筋腱の下で中手骨の上にあります。",
+			"supplies": "総掌側指動脈に合流する掌側中手動脈と、母指と示指（母指主動脈と示指橈側動脈）。"
+		},
+		"ulnar": {
+			"from": "上腕動脈の大きいほうの終枝で、尺骨神経とともに前腕の小指側の深部を下り、豆状骨の横（ギヨン管）で手首を越え、浅掌動脈弓として手のひらに入ります。",
+			"supplies": "前腕の深部（総骨間動脈）、手首、そしてほとんどの指（浅掌動脈弓と、総掌側指動脈・固有掌側指動脈）。",
+			"injury": "手のひらの付け根をハンマー代わりに使うと傷つきます（小指球ハンマー症候群）。動脈に血栓ができ、薬指と小指が冷たく、青白く、痛くなります。"
+		},
+		"ulnar_trunk": {
+			"from": "肘で上腕動脈から出て、前腕の内側を下ります。",
+			"supplies": "前腕、その後、浅掌動脈弓。"
+		},
+		"ulnar_recurrent": {
+			"from": "肘のすぐ下で尺骨動脈から出て、関節の内側へ戻るように上ります。",
+			"supplies": "肘。尺側側副動脈と合流します。"
+		},
+		"common_interosseous": {
+			"from": "肘のすぐ下で尺骨動脈から出る短い幹で、前骨間動脈と後骨間動脈に分かれます。",
+			"supplies": "骨間膜の両側の、前腕の深部。"
+		},
+		"post_interosseous": {
+			"from": "総骨間動脈から出て、骨間膜の上縁を越えて後ろへ進みます。その反回枝は肘へ戻るように上ります。",
+			"supplies": "前腕の伸筋。"
+		},
+		"dorsal_carpal_u": {
+			"from": "手首で尺骨動脈から出て、背側へ回り、背側手根動脈網に至ります。",
+			"supplies": "手首の背面と小指。"
+		},
+		"superficial_palmar_arch": {
+			"from": "手のひらで尺骨動脈がつくり、橈骨動脈の枝が完成させます。手掌腱膜のすぐ下、母指を広げたときの水かきの高さにあります。",
+			"supplies": "3本の総掌側指動脈を指の股へ送り、それらが指に沿って固有指動脈に分かれます。",
+			"injury": "手のひらの傷で切れます。両側から血液が来ているので、切れた動脈弓は両方の断端から出血します。"
+		},
+		"digital_a_hand": {
+			"from": "掌側の動脈弓（掌側指動脈。各指の両側に1本ずつ）と、背側手根動脈網（背側中手動脈と背側指動脈）から。",
+			"supplies": "指。掌側のものが主な供給路で、指神経の横を走ります。",
+			"injury": "2本の掌側指動脈のうち1本あれば指は生き続けられるので、切断された指をつなぎ直す（再接着）外科医は、少なくとも1本をつなぎます。"
+		},
+		"forearm_deep_v": {
+			"from": "橈骨動脈と尺骨動脈に沿う対になった静脈（伴行静脈）で、掌側静脈弓から肘まで上り、そこで合わさって上腕静脈になります。",
+			"drains": "前腕の深部と手。"
+		},
+		"median_antebrachial_v": {
+			"from": "手掌静脈叢から前腕の前面の中央を上り、尺側皮静脈または肘正中皮静脈に注ぎます。",
+			"drains": "手のひらと前腕の前面。"
+		},
+		"dorsal_venous_network": {
+			"from": "背側指静脈が手の甲で合わさってできる網で、母指側で橈側皮静脈に、小指側で尺側皮静脈になります。",
+			"drains": "指と手の甲。",
+			"injury": "留置針を入れるよくある場所です。静脈は見やすいのですが、動きやすく、あざができやすいです。"
+		},
+		"palmar_venous": {
+			"from": "掌側の動脈弓とともに走り、掌側指静脈から始まって、橈骨静脈と尺骨静脈に注ぎます。",
+			"drains": "手のひらと指。"
+		},
+		"femoral": {
+			"from": "外腸骨動脈が鼡径靱帯の下を通るところで名前が変わったもので、鼡径中点（恥骨結合と寛骨の前の突端との中間）にあります。大腿三角（外から内へ、神経、動脈、静脈）と内転筋管を下り、内転筋腱裂孔を通って膝窩動脈になります。",
+			"supplies": "大腿：大腿深動脈（大腿の筋の大部分と大腿骨）、大腿回旋動脈（股関節）、そして鼡径部の皮膚と下腹部への細い枝。",
+			"injury": "鼡径部の脈です。血管造影や心臓カテーテル検査で穿刺する動脈です。とくに喫煙者では内転筋管でよく詰まり、歩くときにふくらはぎが痛みます（跛行）。"
+		},
+		"femoral_trunk": {
+			"from": "鼡径靱帯の下で外腸骨動脈から続き、大腿を内転筋腱裂孔まで下ります。",
+			"supplies": "大腿深動脈と大腿。その後、膝窩動脈。"
+		},
+		"deep_femoral": {
+			"from": "靱帯の4 cm 下で大腿動脈の後面から出て、恥骨筋と長内転筋の間で大腿動脈の後ろを下ります。",
+			"supplies": "大腿の大部分：内転筋、ハムストリングス（貫通動脈）、大腿骨、そして大腿回旋動脈。",
+			"injury": "大腿動脈がもっと下で詰まったときに脚を生かします。大腿骨骨幹部の骨折では激しく出血します。"
+		},
+		"circumflex_femoral": {
+			"from": "大腿深動脈から（ときに大腿動脈から）出て、大腿骨頸を回ります：内側のものは恥骨筋と腸腰筋の間を後ろへ、外側のものは縫工筋の下を外へ進みます。",
+			"supplies": "股関節と大腿骨頭・大腿骨頸（主に内側のものが、頸を上る支帯動脈を通して養います）。外側のものは大腿四頭筋と膝（下行枝）を養います。",
+			"injury": "大腿骨頸部の転位のある骨折では支帯動脈が切れ、骨頭が壊死することがあります（無腐性壊死）。そのため高齢者では、ねじで固定するより骨頭を置換することがよくあります。"
+		},
+		"perforating_a": {
+			"from": "大腿深動脈から出る3–4本の枝で、大腿骨の近くで大内転筋を貫きます。",
+			"supplies": "ハムストリングスと大腿の後面、大腿骨の骨幹。"
+		},
+		"superficial_femoral_br": {
+			"from": "鼡径靱帯のすぐ下で大腿動脈から出る細い枝で、靱帯を越えて上へ、また内側へ進みます。",
+			"supplies": "下腹部の皮膚（浅腹壁動脈）と、鼡径部および外陰部の皮膚（外陰部動脈）。"
+		},
+		"femoral_v": {
+			"from": "内転筋腱裂孔で膝窩静脈から名前が変わったもので、内転筋管を動脈の後ろで上り、大腿三角を動脈の内側で通って、鼡径靱帯の下で外腸骨静脈になります。大腿深静脈と大伏在静脈を受けます。",
+			"drains": "脚全体。",
+			"injury": "ここまで達した深部静脈血栓は、最も肺へ飛びやすいタイプです。緊急時には、大腿動脈の脈のすぐ内側で中心静脈カテーテルに使われます。"
+		},
+		"deep_femoral_v": {
+			"from": "大腿の貫通静脈と回旋静脈から始まり、鼡径部のすぐ下で大腿静脈に注ぎます。",
+			"drains": "大腿の深部。"
+		},
+		"great_saphenous": {
+			"from": "足背静脈弓の内側端から始まり、内くるぶしの前を通って下腿の内側を上り、膝では膝蓋骨から手のひら1つ分後ろを通り、大腿の内側を上って、筋膜の伏在裂孔を通り、鼡径靱帯の4 cm 下で大腿静脈に注ぎます。",
+			"drains": "下腿と大腿の内側の皮膚、下腹部、外陰部（鼡径部の支流を通して）。",
+			"injury": "体で最も長い静脈で、心臓のバイパス手術のグラフトとして採取されます。弁が機能しなくなると静脈瘤ができます。足首では緊急時の血管確保のために切開できます。伏在神経がその横を走ります。"
+		},
+		"circumflex_femoral_v": {
+			"from": "動脈とともに大腿骨頸を回り、大腿深静脈または大腿静脈に注ぎます。",
+			"drains": "股関節の領域。"
+		},
+		"external_pudendal_v": {
+			"from": "外陰部と鼡径部から、終わり近くの大伏在静脈に注ぎます。",
+			"drains": "外陰部の皮膚と下腹部。"
+		},
+		"superficial_epigastric_v": {
+			"from": "下腹壁から、伏在裂孔で大伏在静脈に注ぎます。",
+			"drains": "下腹部の皮膚。胸の静脈とつながり、へそを通して肝門脈系ともつながっています。"
+		},
+		"perforating_v": {
+			"from": "深筋膜を貫いて浅静脈（大伏在静脈系と小伏在静脈系）から深静脈へ通じる短い静脈で、内向きの流れだけを許す弁があります。",
+			"drains": "浅静脈から深静脈への血液。",
+			"injury": "弁が壊れた貫通静脈は血液を外向きに押し出し、静脈瘤や脚の潰瘍の原因になります。"
+		},
+		"popliteal_a": {
+			"from": "内転筋腱裂孔で大腿動脈から名前が変わったもので、膝窩で最も深い構造として膝の後ろをまっすぐ下り（深い方から動脈、静脈、神経）、膝窩筋の下縁で前脛骨動脈と後脛骨動脈に分かれます。",
+			"supplies": "膝関節（5本の膝動脈）とふくらはぎの筋（腓腹動脈）。",
+			"injury": "その脈は触れにくいです。ここの動脈瘤は手足の動脈瘤のうちで最も多く、血栓ができて下腿への血流を断つことがあります。膝の脱臼で切れます。"
+		},
+		"genicular_a": {
+			"from": "膝窩動脈から：上下2対（内側と外側）が膝を回り、中膝動脈が関節に入ります。これらは大腿動脈からの下行膝動脈とともに、膝蓋骨の上で網（膝蓋動脈網）をつくります。",
+			"supplies": "膝関節、十字靱帯（中膝動脈）、膝蓋骨。膝を曲げたときに膝窩動脈を迂回するバイパスになります。"
+		},
+		"anterior_tibial": {
+			"from": "膝窩動脈の小さいほうの終枝で、骨間膜の上端のすき間を通って前へ出て、その前面を前脛骨筋と長母趾伸筋の間で下り、足首を越えて足背動脈になります。",
+			"supplies": "すねの前面（伸筋区画）と足首。",
+			"injury": "その区画（すねの前面）は、すねの骨折の後にコンパートメント症候群が最も多く起こる区画です。初期の徴候は激しい痛みで、足指を引き伸ばすと悪化します。脈はたいていまだ触れます。"
+		},
+		"post_tibial": {
+			"from": "膝窩動脈の大きいほうの終枝で、脛骨神経とともにヒラメ筋の下でふくらはぎの後ろを下り、内くるぶしの後ろで屈筋腱の間を通り（神経はそのすぐ後ろ）、屈筋支帯の下で内側足底動脈と外側足底動脈に分かれます。",
+			"supplies": "ふくらはぎの後部（腓骨動脈を通してふくらはぎの外側部も）、かかと（踵骨枝）、足の裏。",
+			"injury": "内くるぶしとアキレス腱の中間で触れます。糖尿病の人や喫煙者で調べる、足の2つの脈のひとつです。"
+		},
+		"post_tibial_trunk": {
+			"from": "膝窩筋の下で膝窩動脈から出て、ふくらはぎを下り、内くるぶしの後ろに至ります。",
+			"supplies": "ふくらはぎ、その後、足底動脈。"
+		},
+		"calcaneal_pt": {
+			"from": "足首のすぐ上で後脛骨動脈から出て、後ろのかかとへ向かいます。",
+			"supplies": "かかとの脂肪体とかかとの皮膚。",
+			"injury": "後脛骨動脈が病気になっていると、かかとの潰瘍は治りにくくなります。"
+		},
+		"fibular_a": {
+			"from": "膝のすぐ下で後脛骨動脈から出て、長母趾屈筋の下で腓骨の近くをふくらはぎの後ろに沿って下り、かかとの外側への踵骨枝で終わります。",
+			"supplies": "ふくらはぎの外側部（中隔を通して腓骨筋）、腓骨、かかとの外側。貫通枝が足首の前面を養います。",
+			"injury": "糖尿病の人の脚で、最後まで開存している動脈であることがよくあります。あごの再建に使う腓骨皮弁は、この動脈をつけて挙上します。"
+		},
+		"dorsalis_pedis": {
+			"from": "足首で前脛骨動脈から名前が変わったもので、長母趾伸筋腱のすぐ外側で足の甲を越え、第1・第2中足骨の間（深足底動脈）を通って足底動脈弓を完成させます。",
+			"supplies": "足の甲（外側足根動脈と弓状動脈、背側中足動脈と背側趾動脈）と足底動脈弓。",
+			"injury": "もうひとつの足の脈で、足の甲の、母趾の腱の横で触れます。健康な人でも、まったく触れないことがあります。"
+		},
+		"dp_trunk": {
+			"from": "足首で前脛骨動脈から続き、足の甲を越えます。",
+			"supplies": "外側足根動脈と弓状動脈を出し、その後、足の裏へ潜り込みます。"
+		},
+		"lateral_tarsal": {
+			"from": "足首の近くで足背動脈から出て、短趾伸筋の下を外へ進みます。",
+			"supplies": "外側の足根骨と短趾伸筋。"
+		},
+		"arcuate_a": {
+			"from": "中足骨の基部で足背動脈から出て、その上を外へ弓状に曲がります。その背側中足動脈は足指の股へ走り、背側趾動脈に分かれます。",
+			"supplies": "足の甲と足指の背面。"
+		},
+		"deep_plantar_a": {
+			"from": "足背動脈の終わりの部分で、第1・第2中足骨の間をまっすぐ下って足の裏に入ります。",
+			"supplies": "外側足底動脈と合わさって足底動脈弓を完成させ、母趾を養います。"
+		},
+		"plantar": {
+			"from": "内くるぶしの後ろの屈筋支帯の下で後脛骨動脈が分かれたもの：内側足底動脈は足の裏の内側に沿って走り、外側足底動脈は外側へ横切ってから足底動脈弓として内側へ曲がって戻り、足の甲から来る深足底動脈と合わさります。",
+			"supplies": "足の裏と足指。足底動脈弓は底側中足動脈を出し、それが足指の趾動脈に分かれます。",
+			"injury": "足の裏は後脛骨動脈から血液を受けるので、この動脈が詰まると（糖尿病でよくあるように）、足の裏の潰瘍は治りにくくなります。"
+		},
+		"medial_plantar_a": {
+			"from": "屈筋支帯の下で後脛骨動脈から出る小さいほうの枝で、母趾外転筋の下で足の裏の内側に沿って走ります。",
+			"supplies": "足の裏の内側と母趾。"
+		},
+		"lateral_plantar_a": {
+			"from": "後脛骨動脈の大きいほうの枝で、足の裏を斜めに横切って第5中足骨の基部に至り、そこから足底動脈弓として内側へ曲がります。",
+			"supplies": "足の裏の外側と小さい足指。足底動脈弓。"
+		},
+		"plantar_arch": {
+			"from": "外側足底動脈が中足骨の基部を横切って曲がったもので、深足底動脈が完成させます。4本の底側中足動脈が前へ走り、背側の動脈とつながり（貫通枝）、総底側趾動脈と固有底側趾動脈に分かれます。",
+			"supplies": "足指と足の裏の前部。"
+		},
+		"popliteal_v": {
+			"from": "膝窩筋の下縁で前脛骨静脈と後脛骨静脈が合わさってでき、膝窩の中を動脈（深い側）と脛骨神経（浅い側）の間で上り、内転筋腱裂孔で大腿静脈になります。小伏在静脈を受けます。",
+			"drains": "膝より下の脚全体。",
+			"injury": "血栓（深部静脈血栓症）を調べるために超音波で確認する深部静脈のひとつです。ベーカー嚢腫に圧迫されることがあります。"
+		},
+		"small_saphenous": {
+			"from": "足背静脈弓の外側端から始まり、外くるぶしの後ろを通り、腓腹神経とともにふくらはぎの正中を上り、筋膜を貫いて膝の後ろで膝窩静脈に注ぎます。",
+			"drains": "足の外側とふくらはぎの後面の皮膚。",
+			"injury": "弁が機能しなくなると、ふくらはぎの後面に静脈瘤ができます。静脈を抜去する（ストリッピング）ときは、横にある腓腹神経が傷つく危険があります。"
+		},
+		"deep_leg_v": {
+			"from": "前脛骨動脈、後脛骨動脈、腓骨動脈に沿う対になった静脈で、足から上って合わさり、膝窩静脈になります。弁があり、一歩ごとにふくらはぎの筋ポンプで絞られて空になります。",
+			"drains": "ふくらはぎの深部と足。",
+			"injury": "深部静脈血栓症がふつう始まる場所です（ふくらはぎで、動けない状態、手術、長時間のフライトの後や、経口避妊薬の使用で）。膝より上まで伸びた血栓は肺へ飛ぶことがあります。"
+		},
+		"genicular_v": {
+			"from": "膝動脈とともに膝を回り、膝窩静脈に注ぎます。",
+			"drains": "膝関節。"
+		},
+		"dorsal_venous_arch": {
+			"from": "足指の背側趾静脈と背側中足静脈が、足の甲で中足骨の上に弓をつくって合わさったもの。内側端は大伏在静脈に、外側端は小伏在静脈になります。",
+			"drains": "足指と足の甲。",
+			"injury": "足の甲に見え、腕の静脈が使えないときに留置針を入れるのに使われます。"
+		},
+		"plantar_v": {
+			"from": "底側趾静脈と底側中足静脈が深足底静脈弓に合わさり、内側・外側足底静脈となって内くるぶしの後ろを通り、後脛骨静脈に注ぎます。",
+			"drains": "足の裏。",
+			"injury": "足底静脈叢はポンプです。一歩ごとに絞られて、血液を脚の上へ押し上げます。歩くことが深部静脈血栓症の予防に役立つ理由のひとつです。"
+		}
+	}
+}

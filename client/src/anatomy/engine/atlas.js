@@ -1,0 +1,3633 @@
+// @ts-check
+// The 3D atlas engine: the code that runs the atlases on samplesize1.com/tools, in one place.
+// (All ten run on it.)
+//
+// An atlas is a page with the markup this code fills in (found by id), its data (data.js), its model (.glb)
+// and a call to startAtlas({ ... }) with the settings that make it that atlas: its zoom areas, colours,
+// voice words and so on. Each setting is explained where it is read, below; any atlas's index.html shows a full set.
+//
+// A change here changes every atlas that runs on it. tests/atlas/ uses each atlas step by step and compares what
+// it did with a saved record, so a change in behaviour shows up there.
+
+// For the zoom areas in an atlas's settings: an area that is only some parts of a region (match: subIn('chest', 'pelvis'))
+// or only some of its units (match: unitIn(['arcuate_a', ...], 'lowerleg')), or all of a region but some parts
+// (match: notIn('hand')). A piece of the frame (a bone) lists every part it belongs to, and matches if any of them does.
+export const subIn = (...subs) => (d) => d.subs ? d.subs.some(s => subs.includes(s)) : subs.includes(d.sub);
+export const notIn = (...subs) => (d) => !(d.subs || [d.sub]).some(s => subs.includes(s));
+// ...or by the part of the body a piece is in, where the data gives each piece an `area` (match: areaIs('head', 'neck'))
+export const areaIs = (...areas) => (d) => areas.includes(d.area);
+export const unitIn = (units, ...subs) => { const set = new Set(units); return (d) => d.subs ? d.subs.some(s => subs.includes(s)) : set.has(d.unit); };
+
+import { UI as ENGINE_UI, LANGS as ENGINE_LANGS } from './text.js';
+import { answersFor, alsoNames, placeNames, nameQualifiers, match, spellings, spellingMarks, squash, hintSlots, isWide, flows, rightToLeft, titleCase, HINTS, nameWords, placeLabels } from './answers.js';
+import { rate, recall, learnOrder, cardId, RETAIN, AGAIN, HARD, GOOD } from './memory.js';
+import { BACK_SOON, BACK_LATER } from './shell/spacing.js';
+import { holdToAdd } from './shell/hold.js';
+
+let activeAtlasDestroy = null;
+
+export async function startAtlas(settings) {
+  if (activeAtlasDestroy) {
+    try { activeAtlasDestroy(); } catch {}
+    activeAtlasDestroy = null;
+  }
+  const ac = new AbortController();
+  const sig = ac.signal;
+  let destroyed = !!settings.signal?.aborted;
+  let rafId = 0;
+  if (settings.signal && !destroyed) {
+    settings.signal.addEventListener('abort', () => {
+      destroyed = true;
+      ac.abort();
+    }, { once: true, signal: sig });
+  }
+
+  async function loadLib() {
+    const THREE = await import('three');
+    const [{ GLTFLoader }, { OrbitControls }, { RoomEnvironment }, { MeshoptDecoder }] = await Promise.all([
+      import('three/examples/jsm/loaders/GLTFLoader.js'),
+      import('three/examples/jsm/controls/OrbitControls.js'),
+      import('three/examples/jsm/environments/RoomEnvironment.js'),
+      import('three/examples/jsm/libs/meshopt_decoder.module.js'),
+    ]);
+    return { THREE, GLTFLoader, OrbitControls, RoomEnvironment, MeshoptDecoder };
+  }
+  const moduleBase = settings.moduleBase || '/';
+  const engineLangBase = settings.engineLangBase || '/anatomy/engine-lang/';
+  const uiData = settings.uiOverrides ? { ...(settings.data.ui || {}), ...settings.uiOverrides } : settings.data.ui;
+  const langReady = SiteLanguage.open({ layers: [
+    { text: uiData, files: new URL('lang/', new URL(moduleBase, window.location.origin)) },
+    { text: ENGINE_UI, files: new URL(engineLangBase, window.location.origin), has: ENGINE_LANGS },
+  ] });
+  const [{ THREE, GLTFLoader, OrbitControls, RoomEnvironment, MeshoptDecoder }, lang] = await Promise.all([loadLib().catch((err) => {
+    const lm = document.getElementById('loadMsg');
+    if (lm) lm.textContent = SiteLanguage.bootText('engine_fail');
+    window.__atlasFatal = true;
+    throw err;
+  }), langReady]);
+  if (destroyed) return { destroy() {} };
+  window.__atlasStarted = true;
+
+  const DATA = settings.data;
+  let own = {};
+  const MODEL_URL = moduleBase + settings.model;
+  const MODEL_BYTES = settings.modelBytes;
+  const $ = (id) => document.getElementById(id);
+
+  /* ---------------- storage (KORA SQLite adapter + fallback) ---------------- */
+  const store = settings.store || (window.SiteProgress ? SiteProgress.tool(settings.id, { legacyPrefix: settings.savedAs }) : {
+    get(k, d) { try { const v = localStorage.getItem(settings.savedAs + k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem(settings.savedAs + k, JSON.stringify(v)); } catch (e) { /* storage unavailable */ } },
+  });
+
+  /* ---------------- sound ---------------- */
+  // The site's sounds (/js/sound.js): the Glass kit, or the one settings.sound names (false: none). Sound on or off is
+  // the visitor's, for every tool: the Sound switch in the settings, or M. Moments that get one: an answer (right ones
+  // climb with the streak), a miss, finding it after a miss, skipping, the end of a round and a new best, Name it's
+  // typing and hints, and picking, stepping, mode, X-ray, layers and zoom. Nothing for turning the model.
+  const sound = window.SiteSound && settings.sound !== false ? SiteSound.kit(settings.sound || 'glass') : { play() {} };
+
+  /* ---------------- data lookups ---------------- */
+  const REGION = Object.fromEntries(DATA.regions.map(r => [r.key, r]));
+  const SUB = {};
+  for (const r of DATA.regions) for (const s of r.subs) SUB[s.key] = { ...s, region: r.key };
+  // The names come from Bone Atlas: a "bone" here is one clickable piece of the model (a tooth, a vessel or branch on one
+  // side, a node). DATA.groups are the things as taught, with their branches (the Main set quizzes those marked main: any
+  // branch of the femoral artery counts as "Femoral artery"); DATA.units are what the All set quizzes: each one on its own.
+  const BONE = Object.fromEntries(DATA.bones.map(b => [b.id, b]));
+  for (const [k, g] of Object.entries(DATA.groups)) g.key = k;
+  for (const [k, u] of Object.entries(DATA.units)) u.key = k;
+  const UNIT = DATA.units;
+
+  /* ---------------- language ---------------- */
+  // t('key', { name: … }) -> text in the language in use, with {name} filled in ({ one, other } picked by n);
+  // pair('one_foot') -> ['Pied gauche', 'Pied droit']. Voice commands stay English-only.
+  const t = lang.t, pair = lang.list;
+  // the atlas's names in the language in use (lang/<code>.json: units, groups, regions, subs, tips, context), else the English
+  const named = () => lang.file(0);
+  // [name with hints, anatomical name] for a group, a unit, or a piece (a piece is named after its unit)
+  function names(o) {
+    if (!o.members) o = UNIT[o.unit];
+    const tr = (UNIT[o.key] === o ? named().units : named().groups)?.[o.key];
+    return tr ? [tr[0], tr[1] || tr[0]] : [o.name, o.tech || o.name];
+  }
+  function regionLabel(key) { return named().regions?.[key] || REGION[key].label; }
+  // a frame piece's name (a skull bone around the teeth…) in the language in use (lang/<code>.json: context), else the English
+  function contextName(c) { return (c.id && named().context?.[c.id]) || c.extra; }
+  function subLabel(key) { return named().subs?.[key] || SUB[key].label; }
+  // accent- and case-insensitive text for search ("femur" finds "Fémur", "fuss" finds "Fuß")
+  const fold = lang.fold;
+  // "Left femur" -> "left femur" for use mid-sentence (accented capitals too: "Fémur" -> "fémur"); "C3 vertebra" stays.
+  // German keeps its capitals: nouns and the Latin names are always capitalised.
+  const lowerFirst = lang.midSentence;
+  // What a click on something that isn't one of the atlas's pieces says: the bone, the brain, an eyeball... is named.
+  // (an atlas whose frame has other kinds of pieces says what a click on one shows: settings.contextNote)
+  function contextNote(c) {
+    if (settings.contextNote) return settings.contextNote(c, { t, lowerFirst, DATA, contextName, named });
+    if (c.kind === 'bone') return t('ctx_bone', { name: lowerFirst(contextName(c)) });
+    if (c.kind === 'cns' && c.extra === 'brain') return t('ctx_cns', { name: contextName(c) });
+    if (c.extra) return t('ctx_organ', { name: lowerFirst(contextName(c)) });
+    return t('ctx_other');
+  }
+  // The frame (bones, organs...) is drawn as a ghost and blocks no click: a click lands on the nearest piece. Only when
+  // no piece is anywhere near does the frame piece under the cursor get named (pickAt). An atlas whose frame is solid
+  // lists the kinds that do block a click: settings.clickableContext = { bone: true }.
+  const CONTEXT_CLICKABLE = settings.clickableContext || {};
+
+  /* ---------------- state ---------------- */
+  // settings.nameIt: Practice and Test can also ask the other way round. "Find it" is the usual question (a name, and a
+  // click on the model); "Name it" shows one piece on its own and its name is typed (see "Name it" below).
+  // { rest: how faintly everything else is drawn meanwhile (0 = not at all), faint: the same for kinds of the frame
+  // that would otherwise stay solid ({ tendon: 0.2 }), room: how much is seen around the piece (1.8 = nearly twice its
+  // own size), near: the least of its area that is kept in view (0.6), color: the piece drawn in this colour instead
+  // of its own (where its own is too like the frame's),
+  // through: how strongly it shows through the frame in front of it (0.4; 0 = not at all), filler: words that may be
+  // left on a typed name ("deltoid muscle"), far: a small piece is never less than 1/far of the picture,
+  // infront: how faintly the pieces of the frame standing between the camera and the piece are drawn (0 = not at all),
+  // once they hide more than `hidden` of it (0.25): the jaw in front of a tongue muscle, the kneecap in front of a
+  // cruciate ligament (keep: a function saying which of them stay solid all the same, for a piece learned by where it sits
+  // among them: the ribs round the intercostals); around: the same for the frame outside the piece's own part of the map (Joint: only the bones
+  // of the ligament's joint stay solid), beside: a function saying how strongly another piece is drawn beside the
+  // asked one, where that is more than `rest` (Heart: the rest of the heart round a chamber or a valve),
+  // whole: the piece is shown on the one thing it is part of, and nothing else (Bone Landmarks: 'bone', the data's
+  // name for it; a landmark on its own bone, one side, with `rest` for every other bone) }.
+  // The page has the control (#quizBox) and the answer box (#answer).
+  const NAME = settings.nameIt || null;
+  const MODE_ALIASES = { learn: 'practice', explore: 'study' };
+  const state = {
+    mode: MODE_ALIASES[store.get('mode', 'study')] || store.get('mode', 'study'),
+    set: store.get('set', 'names'),
+    section: store.get('section', 'all'),   // 'all' | region | 'region/sub', or several of those joined by '+' (below)
+    hints: store.get('hints', false) === true,   // off unless turned on, like the other atlases
+    notes: store.get('notes', false) === true,   // the lines about a piece (what it does, an injury...), in Explore and in Learn once its answer is shown: off unless turned on
+    ...(settings.words ? { words: store.get('words', true) !== false } : {}),   // what the words of a piece's name mean (settings.words): on unless turned off
+    ...(settings.bodies ? { sex: store.get('sex', 'M') === 'F' ? 'F' : 'M' } : {}),   // Body (settings.bodies): male or female
+    // Find it or Name it (settings.nameIt). Until one is picked: Name it on a wide screen, Find it on a phone, where typing is slower
+    ...(NAME ? { quiz: ['find', 'name'].includes(store.get('quiz')) ? store.get('quiz') : (window.innerWidth > 900 ? 'name' : 'find') } : {}),
+    view: 'all', viewSide: 'both',          // camera zoom: an area and side to look at, separate from what is being quizzed
+    layer: 1,                               // Layers: unused here (every piece is layer 1)
+    bones: store.get('bones', true) !== false,
+    xray: false, peel: false, clean: false,
+    hidden: new Set(),
+  };
+  if (!['study', 'practice', 'test'].includes(state.mode)) state.mode = 'study';
+  if (!['names', 'all'].includes(state.set)) state.set = 'names';
+  state.section = normSection(partsOf(state.section));
+  const naming = () => !!NAME && state.quiz === 'name' && state.mode !== 'study';
+
+  // What is being studied, a section: the whole map ('all'), a region ('arm'), a part of one ('arm/forearm'), or several
+  // regions and parts, picked with Ctrl / ⌘-click or a held press on a phone, joined by '+' ('arm/forearm+arm/hand+leg').
+  // Several are kept in one form (normSection): in the regions list's order, a region instead of all its parts, the whole
+  // map instead of every region, so that one mix has one name and one best.
+  function parseSection(sec) {
+    if (!sec || sec === 'all' || sec.includes('+')) return {};
+    const [region, sub] = sec.split('/');
+    return { region, sub };
+  }
+  function partsOf(sec) { return !sec || sec === 'all' ? ['all'] : String(sec).split('+'); }
+  function validSection(sec) {
+    if (sec === 'all') return true;
+    const p = parseSection(sec);
+    return !!REGION[p.region] && (!p.sub || (SUB[p.sub] && SUB[p.sub].region === p.region));
+  }
+  // a region's parts as the list shows them (a region with no parts has one, unlisted: it has none here)
+  function listedSubs(r) { return REGION[r].subs[0]?.only ? [] : REGION[r].subs.filter(inBody).map(s => s.key); }
+  function normSection(parts) {
+    parts = [...new Set(parts)].filter(validSection);
+    if (!parts.length || parts.includes('all')) return 'all';
+    if (parts.length === 1) return parts[0];   // (one, as it was picked)
+    const out = [];
+    for (const r of DATA.regions) {
+      const subs = listedSubs(r.key), mine = subs.filter(k => parts.includes(`${r.key}/${k}`));
+      if (parts.includes(r.key) || (subs.length > 0 && mine.length === subs.length)) out.push(r.key);
+      else out.push(...mine.map(k => `${r.key}/${k}`));
+    }
+    return out.length === DATA.regions.length && out.every(k => REGION[k]) ? 'all' : out.join('+') || 'all';
+  }
+  // the region a section is in ('' for the whole map, the regions joined by '+' for several)
+  function sectionRegion(sec = state.section) {
+    const rs = [...new Set(partsOf(sec).map(k => parseSection(k).region).filter(Boolean))];
+    return rs.length ? rs.join('+') : undefined;
+  }
+  // A piece has one region and sub. A context piece (a bone) lists every joint it takes part in (subs), so the femur
+  // is live for the hip and the knee.
+  function inSection(d, sec = state.section) {
+    if (sec === 'all') return true;
+    if (sec.includes('+')) return sec.split('+').some(k => inSection(d, k));
+    const p = parseSection(sec);
+    if (d.subs) return p.sub ? d.subs.includes(p.sub) : d.regions.includes(p.region);
+    const hit = (r, s) => r === p.region && (!p.sub || s === p.sub);
+    return hit(d.region, d.sub) || (!!d.also && hit(d.also.region, d.also.sub));   // also: a piece that belongs to two parts (Organ)
+  }
+  function inSide(d, side) { return side === 'both' || !d.side || d.side === (side === 'left' ? 'L' : 'R'); }
+  // Quizzes always cover both sides. Left / right is a view setting (the Side control in the View card).
+  // settings.bodies (Organ): the atlas has a Body control (male / female); a piece or part marked with a sex belongs to that body only
+  function inBody(d) { return !settings.bodies || !d.sex || d.sex === state.sex; }
+  function inScope(d, sec = state.section) { return inSection(d, sec) && inBody(d); }
+  // The zoom areas (settings.zooms: the chips in the View card and the number keys; the first is the whole model).
+  // label: the English name, for reading the settings. On screen the name comes from the text table (zoom_<key>).
+  // match narrows an area to some of its parts (subIn, unitIn at the top of this file); dir is where the camera looks
+  // from (default: the front; a pair [a, b] = a, or b when only the right side is shown); one: the area is framed one
+  // side at a time. rightFirst: its chip and key open the right side first (coming from another area with Both
+  // chosen; the key then steps on to both sides, then the left), where the two sides are too far apart to be seen
+  // well together: the hands and elbows, at either side of the body, are small side by side, above all on a phone.
+  const ZOOMS = settings.zooms;
+  // Voice-only zooms (settings.voiceZooms): no chip or number key; while one is on, its parent chip shows as pressed.
+  const ZOOMS_VOICE = settings.voiceZooms || [];
+  const ZOOM = Object.fromEntries([...ZOOMS, ...ZOOMS_VOICE].map(z => [z.key, z]));
+  function inView(d, key = state.view, side = state.viewSide) {
+    const z = ZOOM[key];
+    return inSection(d, z.sec) && (!z.match || z.match(d)) && inSide(d, side);
+  }
+  function zoomed() { return state.view !== 'all' || state.viewSide !== 'both' || !!(own.zoomed && own.zoomed()); }
+  // (settings.zoomNames = 'regions': the areas are the map's regions and take their names)
+  function zoomLabel(key) { return settings.zoomNames === 'regions' ? (key === 'all' ? t('whole_body') : (lang.has('zoom_' + key) ? t('zoom_' + key) : regionLabel(key))) : t('zoom_' + key); }
+  function viewLabel(key = state.view, side = state.viewSide) {
+    const z = ZOOM[key];
+    if (side === 'both') return zoomLabel(key);
+    const i = side === 'left' ? 0 : 1;
+    return z.one ? pair('one_' + z.one)[i] : pair('side_view')[i].replace('{area}', zoomLabel(key));
+  }
+  function sectionLabel(sec = state.section) {
+    if (sec === 'all') return t('whole_body');
+    // (several: each by its own name, a part with its region's where another region has a part of that name: Tooth's
+    // incisors, upper and lower)
+    if (sec.includes('+')) return partsOf(sec).map(k => { const p = parseSection(k); return !p.sub || SUB[p.sub].only ? regionLabel(p.region) : DATA.regions.some(r => r.key !== p.region && r.subs.some(x => subLabel(x.key) === subLabel(p.sub))) ? `${regionLabel(p.region)} · ${subLabel(p.sub)}` : subLabel(p.sub); }).join(' + ');
+    const p = parseSection(sec);
+    return p.sub && !SUB[p.sub].only ? `${regionLabel(p.region)} · ${subLabel(p.sub)}` : regionLabel(p.region);   // (only: a region's single, unlisted part)
+  }
+  function sectionTip(sec = state.section) {
+    if (sec.includes('+')) return '';
+    const p = parseSection(sec), k = (p.sub && !SUB[p.sub].only ? p.sub : p.region) || 'all';
+    return named().tips?.[k] || DATA.tips[k] || '';
+  }
+
+  /* ---------------- three.js setup ---------------- */
+  const canvas = $('c');
+  let renderer;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  } catch (e) {
+    $('loadMsg').textContent = SiteLanguage.bootText('webgl_fail');
+    window.__atlasFatal = true;
+    throw e;
+  }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  renderer.toneMapping = THREE.NeutralToneMapping;
+  renderer.toneMappingExposure = 1.0;
+  renderer.setClearColor(0x000000, 0);
+
+  const scene = new THREE.Scene();
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+  // settings.stage: where an atlas differs in how the scene is set (light: how bright the surroundings are, metal needs
+  // something to reflect; near, far and maxDistance: for a bigger model; maxZoomOut: how far zooming out goes, as a
+  // multiple of the distance that fits the whole model, instead of maxDistance; where the camera starts; startView: the
+  // side it starts on when that isn't the usual view, so it swings round as the page opens; startInPlace: it starts at
+  // the first view instead of flying to it)
+  const STAGE = { light: 0.5, near: 0.005, far: 40, maxDistance: 6, camera: [0, 1.0, 4.2], target: [0, 0.85, 0], ...settings.stage };
+  scene.environmentIntensity = STAGE.light;
+
+  const camera = new THREE.PerspectiveCamera(32, 1, STAGE.near, STAGE.far);
+  scene.add(camera);
+  // Studio lights ride with the camera so every angle is lit the same way.
+  const key = new THREE.DirectionalLight(0xfffaf0, 1.75); key.position.set(0.9, 1.3, 1.0);
+  const rim = new THREE.DirectionalLight(0x7cc4d4, 1.15); rim.position.set(-1.2, 0.6, -1.4);
+  const lightTarget = new THREE.Object3D(); lightTarget.position.set(0, 0, -1);
+  key.target = lightTarget; rim.target = lightTarget;
+  camera.add(key, rim, lightTarget);
+  scene.add(new THREE.HemisphereLight(0xf8fafc, 0x7c8d9e, 0.58));
+
+  const controls = new OrbitControls(camera, canvas);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.09;
+  controls.zoomToCursor = true;
+  controls.minDistance = 0.05;
+  controls.maxDistance = STAGE.maxDistance;
+  controls.rotateSpeed = 0.75;
+  controls.screenSpacePanning = true;
+  camera.position.set(...STAGE.camera);
+  controls.target.set(...STAGE.target);
+
+  /* platform: radiograph-style floor with L / R markers (anatomical left/right), lettered in the current language */
+  const floor = { cv: document.createElement('canvas'), tex: null };
+  function makePlatform() {
+    floor.cv.width = floor.cv.height = 1024;
+    floor.tex = new THREE.CanvasTexture(floor.cv); floor.tex.colorSpace = THREE.SRGBColorSpace; floor.tex.anisotropy = 4;
+    drawPlatform();
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 1.5), new THREE.MeshBasicMaterial({ map: floor.tex, transparent: true, depthWrite: false }));
+    m.rotation.x = -Math.PI / 2; m.position.y = 0.002; m.renderOrder = -1;
+    return m;
+  }
+  function placePlatform(box) {   // settings.floor = 'fitted': sized to the model and set just under it
+    const size = box.getSize(new THREE.Vector3()), c = box.getCenter(new THREE.Vector3());
+    platform.scale.setScalar(2.3 * Math.max(size.x, size.z) / 1.5);
+    platform.position.set(c.x, box.min.y - 0.012, c.z);
+  }
+  function drawPlatform() {
+    const S = 1024, cv = floor.cv;
+    const g = cv.getContext('2d'), c = S / 2;
+    g.clearRect(0, 0, S, S);
+    const grad = g.createRadialGradient(c, c, 0, c, c, c);
+    grad.addColorStop(0, 'rgba(15,118,110,0.09)'); grad.addColorStop(0.55, 'rgba(15,118,110,0.03)'); grad.addColorStop(1, 'rgba(15,118,110,0)');
+    g.fillStyle = grad; g.fillRect(0, 0, S, S);
+    g.strokeStyle = 'rgba(15,23,42,0.14)'; g.lineWidth = 2;
+    for (const r of [0.62, 0.86]) { g.beginPath(); g.arc(c, c, c * r, 0, Math.PI * 2); g.stroke(); }
+    g.strokeStyle = 'rgba(15,23,42,0.22)';
+    for (let a = 0; a < 360; a += 10) {
+      const rad = a * Math.PI / 180, r1 = c * 0.86, r2 = c * (a % 30 === 0 ? 0.81 : 0.835);
+      g.beginPath(); g.moveTo(c + Math.cos(rad) * r1, c + Math.sin(rad) * r1); g.lineTo(c + Math.cos(rad) * r2, c + Math.sin(rad) * r2); g.stroke();
+    }
+    const marker = (txt, x, y) => {
+      g.save(); g.translate(x, y);
+      g.fillStyle = 'rgba(15,118,110,0.92)'; g.beginPath(); g.roundRect(-34, -34, 68, 68, 14); g.fill();
+      g.fillStyle = '#ffffff'; g.font = '700 46px "Plus Jakarta Sans", Inter, Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+      g.fillText(txt, 0, 2); g.restore();
+    };
+    marker(t('floor_l'), c + c * 0.74, c);
+    marker(t('floor_r'), c - c * 0.74, c);
+    g.fillStyle = 'rgba(51,65,85,0.72)'; g.font = '600 24px "IBM Plex Mono", monospace'; g.textAlign = 'center';
+    if (settings.floor === 'fitted') g.textBaseline = 'middle';
+    g.fillText(t('floor_ant'), c, c + c * 0.75);
+    if (floor.tex) floor.tex.needsUpdate = true;
+  }
+  // (settings.floor: false = no floor, where its L / R markers would float beside the model or mean nothing;
+  // 'fitted' = a floor the size of the model, just under it, for a model that isn't standing on the ground: the brain)
+  const platform = settings.floor === false ? null : makePlatform(); if (platform) scene.add(platform);
+
+  /* ---------------- materials ---------------- */
+  // settings.colors: a colour for each kind of piece (a unit's tint in the data picks one; settings.tint is the usual one).
+  const MISS = { flash: 0xff6b5b, review: 0xff7a6b, ...settings.missColors };
+  const ACCENT_HEX = settings.accentColor ?? 0x14b8a6;
+  const COL = {
+    ...settings.colors,
+    scan: new THREE.Color(ACCENT_HEX), ok: new THREE.Color(0x22c55e), bad: new THREE.Color(MISS.flash),
+  };
+  const PALETTE = DATA.palette;
+  const pieceColor = (d) => d.color || UNIT[d.unit].color || (PALETTE ? PALETTE[d.mat].c : COL[UNIT[d.unit].tint || settings.tint]);
+  const SOLID = settings.solid === true;
+  const overlayMat = new THREE.MeshBasicMaterial({ color: ACCENT_HEX, transparent: true, opacity: settings.highlightOpacity || 0.55, depthTest: false, depthWrite: false });
+  // settings.context: the frame the pieces sit in, by kind (bone, cns, organ...): its material. With an opacity it is a
+  // ghost, see-through enough that a piece behind it still reads; without one it is solid (the skeleton in Joint Atlas).
+  // Two things a kind can say that are not about its material: order (when it is drawn: -2 = before everything) and
+  // rays: false (it is left out of everything that looks along a line of sight: clicks, what is in front of what).
+  // And outlined: true, for a ghost with many folds (the brain in the Nerve and Heart atlases). Drawn like the others,
+  // every fold behind the first adds another see-through layer, and the brain becomes a pink fog. Outlined, only its
+  // nearest surface is drawn (its depth is laid down first, by a copy that draws nothing else), after the pieces so
+  // that what is inside it still shows. outlined: 'edges' also draws that surface faint where it faces the viewer and
+  // stronger toward the edge of each fold, which picks the folds out (tried on the brain: it showed up every facet of
+  // the model, and looked jagged).
+  // One layer shows what the fog hid: a part of the mesh that is inside out. Z-Anatomy's brain has one hemisphere (and
+  // half of the cerebellum) that is the mirror of the other with its faces left pointing inward, so the nearest
+  // surface drawn there was the far wall, seen from inside: jagged and hollow. Each connected part of the mesh whose
+  // faces enclose a negative volume is turned the right way out (its triangles' order and its normals).
+  function faceOutward(geometry) {
+    const pos = geometry.attributes.position, nor = geometry.attributes.normal, index = geometry.index;
+    if (!index || !nor) return;
+    const part = Array.from({ length: pos.count }, (_, i) => i);
+    const find = (i) => { while (part[i] !== i) i = part[i] = part[part[i]]; return i; };
+    const ix = index.array;
+    for (let i = 0; i < ix.length; i += 3) { const a = find(ix[i]); part[find(ix[i + 1])] = a; part[find(ix[i + 2])] = a; }
+    const sums = new Map();   // per part: the sum of its triangles' corners (for a middle), then its volume
+    const a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3();
+    for (let i = 0; i < pos.count; i++) {
+      const k = find(i), s = sums.get(k) || { mid: new THREE.Vector3(), n: 0, volume: 0 };
+      s.mid.add(a.fromBufferAttribute(pos, i)); s.n++; sums.set(k, s);
+    }
+    for (const s of sums.values()) s.mid.divideScalar(s.n);
+    for (let i = 0; i < ix.length; i += 3) {
+      const s = sums.get(find(ix[i]));
+      a.fromBufferAttribute(pos, ix[i]).sub(s.mid); b.fromBufferAttribute(pos, ix[i + 1]).sub(s.mid); c.fromBufferAttribute(pos, ix[i + 2]).sub(s.mid);
+      s.volume += a.dot(b.cross(c));
+    }
+    let turned = false;
+    for (let i = 0; i < ix.length; i += 3) if (sums.get(find(ix[i])).volume < 0) { const t = ix[i + 1]; ix[i + 1] = ix[i + 2]; ix[i + 2] = t; turned = true; }
+    if (!turned) return;
+    const top = nor.array instanceof Int8Array ? 127 : nor.array instanceof Int16Array ? 32767 : Infinity, n = nor.array;
+    for (let i = 0; i < pos.count; i++) if (sums.get(find(i)).volume < 0) for (let k = 0; k < nor.itemSize; k++) n[i * nor.itemSize + k] = Math.min(top, -n[i * nor.itemSize + k]);
+    index.needsUpdate = true; nor.needsUpdate = true;
+  }
+  const depthOnly = new THREE.MeshBasicMaterial({ colorWrite: false });
+  function outline(mesh, edges) {
+    faceOutward(mesh.geometry);
+    const depth = new THREE.Mesh(mesh.geometry, depthOnly);
+    depth.renderOrder = 4; depth.raycast = () => {}; mesh.add(depth);
+    mesh.renderOrder = 5;
+    if (edges) mesh.material.onBeforeCompile = (shader) => {
+      shader.fragmentShader = shader.fragmentShader.replace('#include <opaque_fragment>',
+        `diffuseColor.a *= mix(0.35, 2.6, pow(1.0 - abs(dot(normalize(normal), normalize(vViewPosition))), 2.0));
+         #include <opaque_fragment>`);
+    };
+    if (edges) mesh.material.customProgramCacheKey = () => 'outlined';
+  }
+  const ctxMats = Object.fromEntries(Object.entries(settings.context || {}).map(([kind, { order, rays, outlined, ...m }]) =>
+    [kind, new THREE.MeshStandardMaterial(m.opacity == null ? m : { ...m, transparent: true, depthWrite: false })]));
+
+  /* ---------------- model ---------------- */
+  const bones = new Map();        // id -> record
+  const ctxPieces = [];           // context meshes
+  let pickables = [], blockers = [], liveMeshes = [], ctxLive = [], drawnLive = [];
+  // what hides the piece being shown is faded so it is never buried (Study and Practice reveal): see updateOccluders
+  const occ = { recs: new Set(), ctx: new Set(), key: '' };
+  let modelBox = new THREE.Box3();
+
+  function boneRecord(mesh, data) {
+    own.wrap?.(mesh);
+    mesh.geometry.computeBoundingSphere();
+    const sphere = mesh.geometry.boundingSphere.clone().applyMatrix4(mesh.matrixWorld);
+    // settings.pieceMaterial: where an atlas's pieces differ from the usual finish (doubleSided: thin sheets seen from both sides)
+    const { doubleSided, ...finish } = settings.pieceMaterial || {};
+    const p = PALETTE && PALETTE[data.mat];
+    const mat = new THREE.MeshStandardMaterial({ color: pieceColor(data), roughness: p ? p.r : 0.45, metalness: p ? p.m : 0, envMapIntensity: p ? 1.0 : 0.9, ...finish, side: doubleSided ? THREE.DoubleSide : THREE.FrontSide });
+    mesh.material = mat;
+    let overlay = null;   // the highlight: a copy of the piece drawn over everything (not in a solid atlas, see SOLID)
+    if (!SOLID) {
+      overlay = new THREE.Mesh(mesh.geometry, overlayMat);
+      overlay.visible = false; overlay.renderOrder = 10; overlay.raycast = () => {};
+      mesh.add(overlay);
+    }
+    // anchor = the surface point nearest the piece's centre, so callout lines land on the piece (not in the middle of a curved sheet)
+    const pos = mesh.geometry.attributes.position, v = new THREE.Vector3(), anchor = new THREE.Vector3();
+    let best = Infinity; const step = Math.max(1, Math.floor(pos.count / 600));
+    for (let i = 0; i < pos.count; i += step) {
+      v.fromBufferAttribute(pos, i).applyMatrix4(mesh.matrixWorld);
+      const d = v.distanceToSquared(sphere.center); if (d < best) { best = d; anchor.copy(v); }
+    }
+    const rec = { id: data.id, data, mesh, mat, overlay, center: sphere.center, radius: sphere.radius, anchor, flash: null };
+    mesh.userData.rec = rec;
+    own.record?.(rec);
+    return rec;
+  }
+
+  /* ---------------- items (what gets studied or quizzed) ---------------- */
+  // Main: the groups marked main, either side counts. All: every unit (a piece, or one named branch), either side counts.
+  function itemSource() {
+    return state.set === 'all' ? Object.values(DATA.units) : Object.values(DATA.groups).filter(g => g.main);
+  }
+  function buildItems(sec = state.section) {
+    const out = [];
+    for (const g of itemSource()) {
+      const acc = g.members.filter(id => inScope(BONE[id], sec));
+      if (acc.length) out.push({ key: g.key, name: label(g), accept: new Set(acc) });
+    }
+    return out;
+  }
+  function countFor(sec) { return buildItems(sec).length; }
+  function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  // Hints on: what the piece does ("Radial artery (the wrist pulse)"). Hints off: the anatomical name.
+  function label(o) { const [n, tech] = names(o); return state.hints ? n : tech; }
+  function itemLabel(key) { return label(state.set === 'all' ? UNIT[key] : DATA.groups[key]); }
+  function nameFor(rec) { return lowerFirst(state.set === 'names' ? label(DATA.groups[rec.data.group]) : label(rec.data)); }
+  function itemFor(rec, items) { return items.find(it => it.accept.has(rec.id)); }
+
+  /* ---------------- highlight (glow through other pieces) ---------------- */
+  let glowing = [];   // the pieces being shown (each also carries r.glow = true)
+  function setGlow(ids) {
+    for (const r of glowing) { r.glow = false; if (r.overlay) r.overlay.visible = false; }
+    glowing = [...ids].map(id => bones.get(id)).filter(Boolean);
+    let unhid = false;
+    for (const r of glowing) { r.glow = true; if (state.hidden.delete(r.id)) unhid = true; if (r.overlay) r.overlay.visible = true; }
+    if (own.glow && own.glow(glowing)) unhid = true;   // (an atlas's own say: true = what is drawn has to be worked out again)
+    if (unhid) applyVisibility();
+    if (SOLID) paintAll();
+  }
+  // A solid atlas (settings.solid) shows things by colour alone: a piece's own colour, grey when it is outside the
+  // chosen part (like the unlabelled parts of a textbook figure), its result after a round, and dark while another
+  // piece is being shown (scaled to 0.2 in linear light: about half as bright on screen). The glow is added in tick.
+  const WHITE = new THREE.Color(0xffffff);
+  const lum = (c) => 0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b;
+  // (a Name it question, settings.nameIt: the piece asked in its own colour, everything else dark grey, and no glow)
+  function paint(r) {
+    const c = r.mat.color.set(pieceColor(r.data));
+    const asked = NAME && isolated();
+    if (asked) { if (!asked.has(r.id)) c.setScalar((0.3 + 0.5 * lum(c)) * 0.28); return; }
+    if (!inScope(r.data)) c.setScalar(0.3 + 0.5 * lum(c));
+    if (r.tint) c.lerp(r.tint, 0.78);
+    if (glowing.length && !r.glow) c.multiplyScalar(0.2);
+  }
+  function paintAll() { for (const r of bones.values()) paint(r); }
+  function flash(rec, kind) { rec.flash = { color: kind === 'ok' ? COL.ok : COL.bad, t0: performance.now(), dur: kind === 'ok' ? 650 : 900 }; }
+
+  /* callout: which item is labelled on the model right now, and which member it points at */
+  // The name card's size and its place, over the model or under it (Preferences; see "the card's size" below), saved
+  // once for every atlas.
+  const shared = settings.sharedStore || (window.SiteProgress ? SiteProgress.tool('kora-display') : store);
+  const card = { scale: +shared.get('cardScale', 1) || 1, place: shared.get('cardPlace', 'top'), style: shared.get('cardStyle', 'card') };   // (style: 'flat' is Gradient, the name with no card: what the 3D atlases start with)
+  card.scale = Math.min(2, Math.max(0.6, card.scale));
+  if (card.place !== 'bottom') card.place = 'top';
+  if (card.style !== 'card') card.style = 'flat';
+  const callout = { item: null, anchorId: null };
+  function setCallout(item, anchorId) {
+    callout.item = item; callout.anchorId = anchorId || null;
+    $('callout').textContent = item ? item.name : '';
+    if (typeof syncDetailsBtn === 'function') syncDetailsBtn();
+  }
+
+  /* ---------------- study mode ---------------- */
+  let study = null;
+  function startStudy(onlyKeys) {
+    study = { items: buildItems().filter(it => !onlyKeys || onlyKeys.includes(it.key)), index: 0 };
+    // (settings.studyOpensHome: with a part of the map chosen, the camera goes to the first piece's own view, not the part's)
+    showStudyItem(settings.studyOpensHome === true && state.section !== 'all');
+  }
+  function showStudyItem(moveCamera = true, anchorId = null) {
+    if (study) { study.peek = null; study.cleared = false; }
+    if (!study || !study.items.length) { setGlow([]); setCallout(null); renderPrompt(); return; }
+    const it = study.items[study.index];
+    own.stop?.();
+    ensureInView(it.accept);
+    if (moveCamera) own.expose?.(it.accept);
+    setGlow(it.accept);
+    setCallout(it, anchorId);
+    if (moveCamera) showBones([...it.accept].map(id => bones.get(id)).filter(Boolean));
+    renderPrompt();
+  }
+  function studyStep(d) {
+    if (state.mode !== 'study' || !study || !study.items.length) return;
+    // after Esc, the first arrow brings the current piece back (settings.deselectKeepsPlace: the arrows move on from it)
+    if (study.cleared) { study.cleared = false; if (d > 0 && !settings.deselectKeepsPlace) d = 0; }
+    study.index = (study.index + d + study.items.length) % study.items.length;
+    showStudyItem(true);
+  }
+  // Esc in Study: no piece is highlighted and the prompt shows the area only; the arrows pick up where you were.
+  // (settings.deselectKeepsPlace: the prompt keeps its place in the list instead, and says to click a part)
+  function clearStudySelection() {
+    if (!study) return;
+    study.peek = null; study.cleared = true;
+    setGlow([]); setCallout(null); renderPrompt();
+  }
+  function focusStructureByKey(targetKey) {
+    if (!targetKey) return;
+    if (state.mode !== 'study') {
+      state.mode = 'study'; store.set('mode', 'study');
+      own.modeChanged?.('study');
+      renderSegs(); renderBest(); resize();
+    }
+    const obj = DATA.groups?.[targetKey] || UNIT?.[targetKey];
+    const members = obj?.members || [];
+    if (members.length) {
+      const first = BONE[members[0]];
+      if (first && !inScope(first)) {
+        const nextSec = SUB[first.sub] ? `${first.region}/${first.sub}` : (first.region || 'all');
+        setSection(nextSec, false);
+      }
+    }
+    if (!study) startStudy();
+    if (!study) return;
+    const idx = study.items.findIndex((it) => it.key === targetKey || (members.length && it.accept && members.some((id) => it.accept.has(id))));
+    if (idx >= 0) {
+      study.peek = null;
+      study.cleared = false;
+      study.index = idx;
+      showStudyItem(true);
+      return;
+    }
+    if (obj && members.length) {
+      study.peek = { key: targetKey, name: label(obj), accept: new Set(members) };
+      study.cleared = false;
+      const recs = members.map((id) => bones.get(id)).filter(Boolean);
+      ensureInView(study.peek.accept);
+      setGlow(study.peek.accept);
+      setCallout(study.peek, recs[0]?.id || null);
+      if (recs.length) showBones(recs, recs[0]);
+      renderPrompt();
+    }
+  }
+
+  /* ---------------- quiz session (practice / test) ---------------- */
+  let session = null, sessionSeq = 0, review = null;
+  // A round of chosen pieces, not of a part of the atlas: 'due' (Due for review) or 'misses' (Practise the misses).
+  // Such a round keeps no best score: it isn't the part's whole round.
+  let picked = null;
+  let pendingReady = null;
+  function renderReadyDetails() {
+    if (!$('ready')) return;
+    const isNaming = naming();
+    const secLabel = picked === 'due' ? t('rail_due') : sectionLabel();
+    const count = pendingReady ? pendingReady.count : buildItems().length;
+    const bestRec = !picked ? store.get('best', {})[bestKey()] : null;
+    if ($('readySub')) $('readySub').textContent = `${secLabel} · ${count} structures`;
+    if ($('readyQuizWrap')) $('readyQuizWrap').hidden = !NAME;
+    $('readyQuizSeg')?.querySelectorAll('button').forEach((b) => {
+      b.setAttribute('aria-pressed', String(b.dataset.v === state.quiz));
+    });
+    if ($('readyRuleText')) {
+      $('readyRuleText').textContent = isNaming
+        ? 'Type each anatomical name cleanly without clues. Full 3D color review appears when done.'
+        : 'First click is graded without hints or notes. Full 3D color review appears when done.';
+    }
+    if ($('readyMeta')) {
+      $('readyMeta').textContent = bestRec
+        ? `Best (${isNaming ? 'Name it' : 'Find it'}): ${bestRec.score}/${bestRec.total} in ${fmtTime(bestRec.ms)}`
+        : `No saved ${isNaming ? 'Name it' : 'Find it'} test score here yet`;
+    }
+  }
+  function openReadyBriefing(onlyKeys, kind = 'misses') {
+    if (!$('ready')) { startSession(onlyKeys, kind, true); return; }
+    if (NAME && session) { session = null; occ.key = ''; applyVisibility(); if (SOLID) { paintAll(); showThrough(null); } }
+    clearQuizVisuals();
+    clearReview();
+    picked = onlyKeys ? kind : null;
+    markRail();
+    study = null;
+    session = null;
+    own.stop?.();
+    renderStats();
+    const items = buildItems();
+    const filtered = onlyKeys ? items.filter(it => onlyKeys.includes(it.key)) : items;
+    const secLabel = picked === 'due' ? t('rail_due') : sectionLabel();
+
+    if ($('pEyebrow')) $('pEyebrow').textContent = t('mode_test');
+    if ($('pName')) { $('pName').textContent = secLabel; $('pName').hidden = false; }
+    if ($('pHint')) $('pHint').hidden = true;
+    if ($('pMeta')) $('pMeta').textContent = `${filtered.length} structures`;
+    if ($('pBar')) $('pBar').style.width = '0%';
+    if ($('answer')) $('answer').hidden = true;
+
+    if ($('readyBadge')) {
+      $('readyBadge').textContent = 'Test Mode';
+      $('readyBadge').dataset.mode = 'test';
+    }
+    if ($('readyTitle')) $('readyTitle').textContent = 'Ready for your test?';
+    if ($('readyStart')) $('readyStart').textContent = 'Start Test';
+
+    pendingReady = { onlyKeys, kind, count: filtered.length };
+    renderReadyDetails();
+    setDialog('ready');
+  }
+  function closeReady(startNow) {
+    const req = pendingReady;
+    pendingReady = null;
+    if (dialog === 'ready') setDialog(null);
+    if (startNow && req) {
+      startSession(req.onlyKeys, req.kind, true);
+    } else if (!startNow && state.mode !== 'study') {
+      setMode('study', true, false);
+    }
+  }
+  $('readyQuizSeg')?.addEventListener('click', (e) => {
+    const v = e.target.closest('button')?.dataset.v;
+    if (!v || v === state.quiz) return;
+    state.quiz = v;
+    store.set('quiz', v);
+    sound.play('mode');
+    renderSegs();
+    renderBest();
+    renderKnow();
+    renderReadyDetails();
+  }, { signal: sig });
+  $('readyStart')?.addEventListener('click', () => closeReady(true), { signal: sig });
+  $('readyCancel')?.addEventListener('click', () => closeReady(false), { signal: sig });
+  $('readyClose')?.addEventListener('click', () => closeReady(false), { signal: sig });
+  $('ready')?.addEventListener('click', (e) => { if (e.target === $('ready')) closeReady(false); }, { signal: sig });
+
+  function startSession(onlyKeys, kind = 'misses', skipReady = false) {
+    const inSelftest = location.hash === '#selftest';
+    if (state.mode === 'test' && !skipReady && !inSelftest && $('start').hidden) {
+      openReadyBriefing(onlyKeys, kind);
+      return;
+    }
+    if (NAME && session) { session = null; occ.key = ''; applyVisibility(); if (SOLID) { paintAll(); showThrough(null); } }   // (a piece shown on its own: everything is drawn again)
+    clearQuizVisuals();
+    clearReview();
+    picked = onlyKeys ? kind : null;
+    markRail();
+    if (state.mode === 'study') { session = null; startStudy(onlyKeys); renderStats(); return; }
+    study = null;
+    own.stop?.();
+    let items = buildItems();
+    if (onlyKeys) items = items.filter(it => onlyKeys.includes(it.key));
+    shuffle(items);
+    if (state.mode === 'practice') {
+      // Learn's order (memory.js): what is most likely being forgotten first, then what has never been answered, then
+      // the rest. Among the pieces never answered, the ones missed most before answers had dates come first.
+      const hist = /** @type {Record<string, number[]>} */ (store.get('stats', {}));
+      const weak = (it) => { const h = hist[it.key]; return h ? h[1] - h[0] * 0.5 : 0; };
+      items = items.map((it, i) => /** @type {[any, number, number]} */ ([it, weak(it), i])).sort((a, b) => (b[1] - a[1]) || (a[2] - b[2])).map(x => x[0]);
+      const mem = store.get('memory', {}), now = Date.now();
+      items = learnOrder(items, (it) => recall(mem[cardOf(it.key)], now));
+    }
+    session = {
+      id: ++sessionSeq, busy: false, items, queue: items.slice(), total: items.length, done: 0, attempts: 0, correct: 0,
+      streak: 0, top: 0, start: performance.now(), end: null, current: null, phase: 'ask', everMissed: new Set(),
+      help: new Map(), need: new Map(), itemLog: new Map(),
+    };
+    renderStats();
+    nextItem();
+  }
+  function clearQuizVisuals() { setGlow([]); setCallout(null); }
+  function later(ms) {
+    const id = session && session.id;
+    setTimeout(() => { if (session && session.id === id) nextItem(); }, ms);
+  }
+  function nextItem() {
+    if (!session) return;
+    resumeClock();
+    clearQuizVisuals();
+    own.between?.();   // (between questions: an atlas undoes what it opened to show the last answer)
+    session.busy = false;
+    if (!session.queue.length) return finishSession();
+    session.current = session.queue.shift();
+    session.phase = 'ask';
+    own.ask?.(session.current.accept);   // (...and makes sure the next one can be seen and clicked)
+    own.expose?.(session.current.accept, true);
+    if (naming()) askName();
+    renderPrompt();
+    // the cursor goes to the answer box (not on a phone: its keyboard comes up when the box is tapped, and then stays up
+    // from one question to the next)
+    if (isolated() && !narrow()) $('answerBox').focus({ preventScroll: true });
+  }
+  // Learn: when a piece comes back (BACK_SOON, BACK_LATER: the gaps every tool keeps, shell/spacing.js). A name copied
+  // returns BACK_SOON questions on with its first letter, then BACK_LATER on with nothing; one that was missed is owed
+  // two right answers, the second BACK_LATER after the first, so it is recalled and not just repeated. (Counted in
+  // questions; near the end of a round there may be fewer left than that.)
+  const comeBack = (cur, after) => session.queue.splice(Math.min(after, session.queue.length), 0, cur);
+  // A right answer with no help, in Learn: true once the piece is learned (a miss owes two; anything else, one)
+  function settle(cur) {
+    const owed = (session.need.get(cur.key) || 1) - 1;
+    if (owed > 0) { session.need.set(cur.key, owed); comeBack(cur, BACK_LATER); return false; }
+    session.need.delete(cur.key); session.help.delete(cur.key); session.done++;
+    return true;
+  }
+  // The names typed right with no help, kept per language: Learn shows a name to copy until it is one of them
+  const namedBefore = (key) => !!(store.get('named', {})[lang.code] || {})[key];
+  function recordNamed(key) {
+    const all = store.get('named', {}), mine = all[lang.code] || (all[lang.code] = {});
+    if (!mine[key]) { mine[key] = 1; store.set('named', all); }
+  }
+  // A piece's history: [times right, times wrong, how the last one went (1 right, 0 wrong)]
+  function recordStat(key, ok) {
+    const hist = store.get('stats', {});
+    const h = hist[key] || [0, 0]; h[ok ? 0 : 1]++; h[2] = ok ? 1 : 0; hist[key] = h; store.set('stats', hist);
+    renderKnow();
+  }
+  // Every answer in Learn or a test, rated as Anki rates a card and kept with its date (memory.js), for the kind of
+  // question being asked: AGAIN for a miss, a skip or more help than the name came with; HARD for a name typed with a
+  // slip in its spelling; GOOD for a right click or a name typed right with no help. A name typed with the help it came
+  // with on show (its letters or its length) isn't rated: that isn't recalling it. A name shown to copy for the first
+  // time is rated AGAIN as it is shown, the first look at it, as Anki's first sight of a new card usually is.
+  const cardOf = (key) => cardId(key, !!NAME && state.quiz === 'name', lang.code);
+  function remember(key, rating) {
+    const mem = store.get('memory', {}), log = store.get('log', {});
+    rate(mem, log, cardOf(key), rating, Date.now());
+    store.set('memory', mem); store.set('log', log);
+    markRail();
+  }
+  // Due for review: the pieces of the set in use, anywhere in the atlas, whose chance of being recalled has fallen below
+  // RETAIN, for the kind of question picked; the least likely first
+  function dueKeys() {
+    const mem = store.get('memory', {}), now = Date.now();
+    return buildItems('all').map(it => /** @type {[string, number]} */ ([it.key, recall(mem[cardOf(it.key)], now)]))
+      .filter(([, p]) => p !== null && p < RETAIN).sort((a, b) => a[1] - b[1]).map(([k]) => k);
+  }
+  function startDue() {
+    const keys = dueKeys();
+    if (!keys.length) { toast(t('due_none')); return; }
+    guardTest(t('what_section', { sec: t('rail_due') }), () => {
+      if (state.section !== 'all') setSection('all');
+      startSession(keys, 'due');
+    });
+  }
+  const bump = () => { session.streak++; if (session.streak > session.top) session.top = session.streak; };
+  // "You know 41 of 206", under the tool's name: the pieces of the set in use (everywhere, not only the part picked)
+  // whose last answer was right, in either kind of question. (History from before the last answer was kept: right
+  // more often than wrong.) Nothing to say until there is one.
+  function renderKnow() {
+    const hist = store.get('stats', {}), all = buildItems('all');
+    const n = all.filter(it => { const h = hist[it.key]; return !!h && (h.length > 2 ? h[2] === 1 : h[0] > h[1]); }).length;
+    $('know').textContent = t('progress', { n, m: all.length });   // (always there, from nought up: nothing appears as answers come in)
+    knowNow = { n, m: all.length };
+  }
+  let knowNow = { n: 0, m: 0 };
+  function answer(rec) {
+    if (!session || !session.current || session.busy || naming()) return;
+    const cur = session.current, hit = cur.accept.has(rec.id);
+    if (session.phase === 'reveal') {
+      if (hit) { flash(rec, 'ok'); sound.play('found'); clearQuizVisuals(); session.busy = true; later(350); }
+      else { flash(rec, 'bad'); sound.play('wrong'); toast(t('thats_the_reveal', { name: nameFor(rec) }), 'bad'); }
+      return;
+    }
+    session.attempts++;
+    if (hit) {
+      session.correct++; bump();
+      if (state.mode === 'test') {
+        session.done++;
+        session.itemLog?.set(cur.key, {
+          key: cur.key,
+          expected: cur.name,
+          userAnswer: cur.name,
+          status: 'correct',
+        });
+      } else {
+        settle(cur);
+      }
+      recordStat(cur.key, true); remember(cur.key, GOOD);
+      flash(rec, 'ok'); pulsePrompt('ok'); sound.play('correct', session.streak);
+      renderStats(); renderPrompt();
+      session.busy = true;
+      later(state.mode === 'test' ? 260 : 420);
+    } else {
+      session.streak = 0;
+      if (state.mode === 'test') {
+        session.itemLog?.set(cur.key, {
+          key: cur.key,
+          expected: cur.name,
+          userAnswer: nameFor(rec) || 'Wrong structure',
+          status: 'incorrect',
+        });
+      }
+      recordStat(cur.key, false); remember(cur.key, AGAIN);
+      flash(rec, 'bad'); pulsePrompt('bad'); sound.play('wrong');
+      toast(t('thats_the', { name: nameFor(rec) }), 'bad');
+      miss(cur, rec);
+    }
+    renderStats();
+  }
+  function miss(cur, clickedRec) {
+    session.everMissed.add(cur.key);
+    if (state.mode === 'test') { session.busy = true; later(clickedRec ? 650 : 200); return; }
+    // Practice: show where it is, make them click it, and bring it back a few questions later; it is then owed two
+    // right answers
+    session.need.set(cur.key, 2);
+    comeBack(cur, BACK_SOON);
+    session.phase = 'reveal';
+    const members = [...cur.accept].map(id => bones.get(id)).filter(Boolean);
+    let near = members[0];
+    if (clickedRec && members.length > 1) near = members.reduce((b, r) => r.center.distanceTo(clickedRec.center) < b.center.distanceTo(clickedRec.center) ? r : b, members[0]);
+    ensureInView(cur.accept);
+    own.expose?.(cur.accept, true);
+    setGlow(cur.accept);
+    setCallout(cur, near && near.id);
+    showBones(members, near);
+    renderPrompt();
+  }
+  function skip() {
+    if (state.mode === 'study' || !session || !session.current || session.busy) return;
+    if (naming()) { helpName(); return; }
+    if (session.phase === 'reveal') { clearQuizVisuals(); nextItem(); return; }
+    session.attempts++; session.streak = 0;
+    if (state.mode === 'test') {
+      session.itemLog?.set(session.current.key, {
+        key: session.current.key,
+        expected: session.current.name,
+        userAnswer: 'Skipped',
+        status: 'incorrect',
+      });
+    }
+    recordStat(session.current.key, false); remember(session.current.key, AGAIN);
+    sound.play('skip');
+    miss(session.current, null);
+    renderStats();
+  }
+  function endSessionEarly() {
+    if (!session || session.end || state.mode === 'study') return;
+    const unreached = new Set();
+    if (session.current) unreached.add(session.current.key);
+    for (const it of session.queue) unreached.add(it.key);
+    session.queue.length = 0;
+    finishSession(unreached);
+  }
+  function finishSession(unreached = null) {
+    resumeClock();
+    session.end = performance.now();
+    session.current = null;
+    if (NAME) { occ.key = ''; applyVisibility(); if (SOLID) { paintAll(); showThrough(null); } }
+    const ms = session.end - session.start;
+    const early = !!(unreached && unreached.size);
+    const firstTry = session.items.filter(it => !session.everMissed.has(it.key) && (!unreached || !unreached.has(it.key))).length;
+    const acc = session.attempts ? Math.round(100 * session.correct / session.attempts) : 0;
+    const k = bestKey();
+    const bestAll = store.get('best', {});
+    const prev = bestAll[k];
+    const scoreNow = state.mode === 'test' ? session.correct : firstTry;
+    if (!picked && !early && (!prev || scoreNow > prev.score || (scoreNow === prev.score && ms < prev.ms))) {
+      bestAll[k] = { score: scoreNow, total: session.total, ms }; store.set('best', bestAll);
+      if (prev) setTimeout(() => sound.play('best'), 420);   // (a best beaten, not the first result here)
+    }
+    // the end of a round sounds better the better it went: nothing missed, two thirds or more, or less
+    if (session.total && !early) sound.play('finish', scoreNow === session.total ? 'perfect' : scoreNow >= session.total * 2 / 3 ? 'good' : 'rough');
+    const best = bestAll[k];
+    // Colour every completed piece in the selection by how it went (unreached stays natural anatomy when ended early).
+    const status = new Map();
+    for (const it of session.items) {
+      if (unreached && unreached.has(it.key)) continue;
+      const ok = !session.everMissed.has(it.key);
+      for (const id of it.accept) status.set(id, ok ? 'ok' : 'bad');
+    }
+    const missedItems = session.items.filter(it => session.everMissed.has(it.key));
+    const answeredCount = session.items.length - (unreached ? unreached.size : 0);
+    const badCount = early ? missedItems.length : session.total - scoreNow;
+    review = { status, ok: scoreNow, bad: badCount, acc, ms, best, missedKeys: missedItems.map(it => it.key) };
+    applyReviewColors();
+    // The result stands in the name's place (no card over the model, which is now coloured by how it went): the
+    // score, the time, the accuracy and the longest streak, and whether a best was beaten (not the first result here).
+    $('rScore').textContent = review.ok; $('rTotal').textContent = `/ ${session.total}`;
+    $('rAccHero').textContent = t('pct', { n: acc });
+    const ratio = session.total ? review.ok / session.total : 0;
+    const isTest = state.mode === 'test';
+    $('rVerdict').textContent = early
+      ? `${isTest ? 'Test ended early' : 'Session ended early'} · ${answeredCount} of ${session.total} answered`
+      : ratio === 1
+        ? (isTest ? 'Test complete · Perfect score!' : 'Session complete · Mastered first try!')
+        : ratio >= 0.8
+          ? (isTest ? 'Test complete · Strong accuracy' : 'Session complete · Great recall')
+          : ratio >= 0.5
+            ? (isTest ? 'Test complete · Solid progress' : 'Session complete · Good review')
+            : (isTest ? 'Test complete · Keep practicing' : 'Session complete · Review missed items');
+    $('rBarOk').style.width = `${(100 * ratio).toFixed(1)}%`;
+    $('rTime').textContent = fmtTime(ms); $('rAcc').textContent = t('pct', { n: acc }); $('rStreak').textContent = session.top || 0;
+    $('rBest').hidden = !(!picked && !early && prev && best && best.ms === ms && best.score === scoreNow);
+    $('rOk').textContent = String(review.ok); $('rBad').textContent = String(review.bad);
+    renderReviewLabels();
+    $('rPractice').hidden = !missedItems.length;
+    if (missedItems.length && lang.code === 'en') {
+      $('rPractice').textContent = `Practise ${missedItems.length} ${missedItems.length === 1 ? 'miss' : 'misses'}`;
+    }
+    const saveCurrentTestResult = (unreachedSet, computedReview) => {
+      if (state.mode !== 'test' || !settings.onTestComplete || !session || !session.total) return;
+      const answeredCnt = session.items.length - (unreachedSet ? unreachedSet.size : 0);
+      if (answeredCnt <= 0) return;
+
+      const earlyExit = !!(unreachedSet && unreachedSet.size > 0);
+      const effectiveTotal = earlyExit ? answeredCnt : session.total;
+      const okScore = computedReview ? computedReview.ok : session.correct;
+      const elapsedMs = Math.max(0, Math.round((session.end || performance.now()) - session.start));
+      const modId = settings.moduleId || settings.slug || settings.id || 'anatomy';
+      const modTitle = $('toolName')?.textContent?.replace(/\s+/g, ' ').trim() || settings.title || modId;
+      const quizKind = NAME && state.quiz === 'name' ? 'name' : 'find';
+      const setModeLabel = state.set === 'all' ? 'All' : 'Core';
+      const secLabel = sectionLabel();
+
+      const details = session.items.map((it, idx) => {
+        const logged = session.itemLog?.get(it.key);
+        const isUnreached = unreachedSet && unreachedSet.has(it.key);
+        const wasMissed = session.everMissed.has(it.key);
+        return {
+          id: `${it.key}-${idx}`,
+          question: it.name,
+          userAnswer: logged
+            ? logged.userAnswer
+            : isUnreached
+              ? 'Exited before reaching'
+              : wasMissed
+                ? 'Missed'
+                : it.name,
+          correctAnswer: logged ? logged.expected : it.name,
+          status: logged ? logged.status : isUnreached ? 'unreached' : wasMissed ? 'incorrect' : 'correct',
+          moduleSlug: settings.moduleSlug || settings.slug || modId,
+          structureKey: it.key,
+        };
+      });
+
+      settings.onTestComplete({
+        testKey: `3d:${modId}:${quizKind}:${state.set}:${state.section || 'all'}`,
+        source: '3d_test',
+        moduleId: modId,
+        moduleTitle: modTitle,
+        title: `${modTitle} · ${secLabel}`,
+        mode: earlyExit
+          ? `${quizKind === 'name' ? 'Name it' : 'Find it'} · ${setModeLabel} · Exited (${answeredCnt}/${session.total})`
+          : `${quizKind === 'name' ? 'Name it' : 'Find it'} · ${setModeLabel}`,
+        score: okScore,
+        total: effectiveTotal,
+        percentage: effectiveTotal > 0 ? Math.round((100 * okScore) / effectiveTotal) : 0,
+        durationMs: elapsedMs,
+        bestStreak: session.top || 0,
+        summary: earlyExit
+          ? `Exited early · ${answeredCnt} of ${session.total} answered (${okScore}/${answeredCnt} right)`
+          : ($('rVerdict').textContent || ''),
+        details,
+      });
+    };
+
+    renderPrompt(); renderStats(); renderBest();
+    frameSection(settings.reviewKeepsAngle ? camera.position.clone().sub(controls.target) : undefined);   // pull back; reviewKeepsAngle: without turning
+
+    saveCurrentTestResult(unreached, review);
+  }
+  function clearReview() {
+    if (!review) return;
+    review = null;
+    for (const r of bones.values()) { r.mat.color.set(pieceColor(r.data)); r.tint = null; }
+    if (SOLID) paintAll();
+    $('review').hidden = true; showReviewing(); $('pBarWrap').hidden = false; $('skipBtn').hidden = state.mode === 'study' || naming();
+    setCallout(null);
+  }
+  const TINT = { ok: new THREE.Color(0x46c98a), bad: new THREE.Color(MISS.review) };   // matches --ok / --miss in the stylesheet
+  function applyReviewColors() {
+    for (const r of bones.values()) {
+      const st = review && review.status.get(r.id);
+      r.tint = st ? TINT[st] : null;
+      if (st) r.mat.color.set(pieceColor(r.data)).lerp(TINT[st], 0.78); else r.mat.color.set(pieceColor(r.data));
+    }
+    if (SOLID) paintAll();
+  }
+  // Test counts correct / missed; Practice counts right first time / needed help.
+  function renderReviewLabels() {
+    const test = state.mode === 'test';
+    $('rOkLabel').textContent = t(test ? 'r_correct' : 'r_first', { n: review.ok });   // "1 raté" / "2 ratés"
+    $('rBadLabel').textContent = t(test ? 'r_missed' : 'r_help', { n: review.bad });
+  }
+  function reviewPick(rec) {
+    const st = review.status.get(rec.id);
+    if (!st) return;
+    const test = state.mode === 'test';
+    const verdict = t(st === 'ok' ? (test ? 'rp_correct' : 'rp_first') : (test ? 'rp_missed' : 'rp_help'));
+    // the name of what was asked: the piece, or in the Main set its group (settings.reviewNamesPiece: always the piece)
+    const name = label(state.set === 'all' || settings.reviewNamesPiece ? rec.data : DATA.groups[rec.data.group]);
+    setCallout({ name: t('name_verdict', { name, verdict }), accept: new Set([rec.id]) }, rec.id);
+  }
+  /* ---------------- after a round: the result block's buttons (the block is filled in by finishSession) ---------------- */
+  // (after Due for review: what is due now, if anything still is)
+  $('rAgain').addEventListener('click', () => { const due = picked === 'due' ? dueKeys() : []; if (due.length) startSession(due, 'due', true); else startSession(undefined, 'misses', true); }, { signal: sig });
+  $('rPractice').addEventListener('click', () => {
+    const keys = review ? review.missedKeys.slice() : [];
+    setMode('practice', false); startSession(keys, 'misses', true);
+  }, { signal: sig });
+  $('rExplore').addEventListener('click', () => setMode('study'), { signal: sig });
+  // '|both' is left over from when a quiz could cover one side only; keeping it keeps earlier best scores.
+  // (Name it keeps its own best scores: '|name')
+  // (mode: the mode whose best is wanted; Explore has none of its own and shows the test's, for the kind of question picked)
+  function bestKey(mode = state.mode) { return `${mode}|${state.set}|${state.section}|${settings.bodies ? state.sex : 'both'}` + (state.hints ? '' : '|nohints') + (NAME && state.quiz === 'name' ? '|name' : ''); }
+
+  /* ---------------- Name it (settings.nameIt): one piece shown on its own, and its name typed ---------------- */
+  // The piece being asked is drawn whole and still, with the frame (the skeleton) around it and everything else faint
+  // (applyVisibility), from its standard view; nothing glows, nothing fades for being in front, and nothing is clicked:
+  // where the frame hides the piece it shows through, fainter. What counts as its name, and the
+  // hints, are answers.js. Practice: the help fades. A name never typed right before (in this language) starts with
+  // the name itself on show, to be copied; typed with help on show, it comes back a few questions later with one step
+  // less (the name, then its first letter and length, then its length, then nothing), and it is learned once it is
+  // typed with none. A clue gives one step more, a wrong answer empties the box and gives the next clue, and either
+  // is a miss, which owes two right answers with no help. Test: one answer each, no hints.
+  // In English the answer line shows a name with a capital on every word ("Temporal Bone"); what is typed needs none.
+  const shownName = (name) => lang.code === 'en' ? titleCase(name) : name;
+  function isolated() { return naming() && session && session.current ? session.current.accept : null; }
+  // everything in the atlas that has a name, in the language in use and in English (both count): an answer is weighed
+  // against all of them. settings.nameIt.sides: the words for a side, in every language, where a name without its side
+  // counts (Bone Atlas: "femur" for the right femur). settings.nameIt.also (the atlas's also.js): the other names a piece
+  // answers to, by its English anatomical name; the rest of its hint is no answer. settings.nameIt.short: short forms of
+  // the words of its names, each for one word (Muscle Atlas: { traps: 'trapezius' }).
+  let everyName = null;
+  function askName() {
+    const cur = session.current;
+    const o = state.set === 'all' ? UNIT[cur.key] : DATA.groups[cur.key];
+    if (!everyName) {
+      // (a piece in the hand or foot answers to its name with "hand" or "foot" too, where the atlas tells pieces apart so:
+      // placeNames in answers.js)
+      const all = [...Object.values(DATA.groups), ...Object.values(UNIT)];
+      const quals = nameQualifiers(all.map(x => x.tech || x.name), DATA.regions.flatMap(r => [r.label, ...r.subs.map(s => s.label)]));
+      const where = (x) => { const d = BONE[x.members[0]]; return d ? [SUB[d.sub]?.label, REGION[d.region]?.label] : []; };
+      everyName = all.map(x => {
+        const pairs = [names(x), [x.name, x.tech || x.name]];
+        return { o: x, names: pairs, members: x.members, also: [...alsoNames(pairs, (NAME.also || {})[x.tech || x.name], fold), ...placeNames(x.tech || x.name, where(x), quals)] };
+      });
+    }
+    // (the help it starts with: what it came back with, or the whole name for one that is new, or none)
+    const start = state.mode !== 'practice' ? 0 : session.help.has(cur.key) ? session.help.get(cur.key) : namedBefore(cur.key) ? 0 : HINTS;
+    if (start >= HINTS && !store.get('memory', {})[cardOf(cur.key)]) remember(cur.key, AGAIN);   // (the first look at a new name)
+    const mine = everyName.find(x => x.o === o);
+    session.name = { level: start, start, helped: false, verdict: null, answer: shownName(names(o)[1]), pairs: mine.names, also: mine.also, counts: answersFor(mine, everyName, { fold, sides: NAME.sides || [], filler: NAME.filler || [] }) };
+    for (const id of cur.accept) state.hidden.delete(id);
+    if (zoomed() && [...cur.accept].some(id => BONE[id] && !inView(BONE[id]))) setView('all', 'both', false);
+    let shown = [...cur.accept].map(id => bones.get(id)).filter(Boolean);
+    // settings.nameIt.whole (Bone Landmarks: 'bone' = what the data calls the thing a piece is part of): the piece is
+    // asked on that one thing, drawn solid, pieces and frame alike, with everything else as faint as `rest`: a landmark on
+    // its own bone, as a lab practical hands it over. With the whole skeleton solid the skull stood between the camera
+    // and the atlas, and the three typical vertebrae stood in a row. Where the name is on several (a left and a right
+    // bone, a pedicle on each kind of vertebra), it is the one nearest to where the camera is looking.
+    if (NAME.whole && !SOLID && shown.length) {
+      const f = shown.reduce((b, r) => r.center.distanceTo(controls.target) < b.center.distanceTo(controls.target) ? r : b);
+      shown = shown.filter(r => r.data[NAME.whole] === f.data[NAME.whole] && r.data.side === f.data.side);
+      session.name.on = { whole: f.data[NAME.whole], side: f.data.side || '', pieces: new Set(shown.map(r => r.id)) };
+      session.name.on.radius = shownOn().radius;
+    }
+    // (a solid atlas shows it with its usual steady highlight, the part's own colour lifted, with no pulse: a groove of the
+    // Brain Atlas is drawn toward the viewer only while it is highlighted)
+    if (SOLID) { setGlow(cur.accept); paintAll(); showThrough(cur.accept); }
+    frameNamed(shown);   // (which also says which side of the body the view is for, and whether only that side is drawn)
+    if (!SOLID) {
+      applyVisibility();
+      if (NAME.infront != null) { session.name.front = standingInFront(shown); if (session.name.front.size) applyVisibility(); }
+    }
+    $('answerBox').value = '';
+  }
+  // A solid atlas has no highlight copies (r.overlay), so the asked piece gets its own copy drawn over everything,
+  // fainter, for where other parts cover it (the Brain Atlas's pyramids lie in the surface of the medulla). Only a small
+  // piece: a big one (a lobe) is seen anyway, and its copy would show its own folds through it.
+  let throughShown = [];
+  function showThrough(ids) {
+    for (const m of throughShown) m.visible = false;
+    throughShown = [];
+    if (!ids || NAME.through === 0) return;
+    const whole = modelBox.getBoundingSphere(new THREE.Sphere()).radius;
+    for (const id of ids) {
+      const r = bones.get(id); if (!r || r.radius > whole * 0.2) continue;
+      if (!r.through) { r.through = new THREE.Mesh(r.mesh.geometry, throughMat(r)); r.through.renderOrder = 10; r.through.raycast = () => {}; r.mesh.add(r.through); }
+      r.through.visible = true; throughShown.push(r.through);
+    }
+  }
+  // The camera goes to the piece's standard view (its area, from the side it is best seen from), but closer: the piece
+  // with room around it (settings.nameIt.room), and never less than 0.6 of its area (settings.nameIt.near), enough to
+  // tell where on the body it is.
+  // A zoom area picked by hand is kept, as everywhere.
+  // settings.nameIt.infront: the pieces of the frame that stand between the camera and the asked piece, seen from where
+  // the camera is going (the end of the flight frameNamed just started). Lines of sight go to points spread through the
+  // piece; a point on its far side, hidden by the piece itself, says nothing. Only if more than a quarter of the rest
+  // are blocked (settings.nameIt.hidden) does anything count as in front, and then everything that blocks one. It is
+  // worked out once a question and left alone while the model is turned, like the fading in Study.
+  // Of a left and right pair only the one the view is for: seen from the side, the other is behind the whole body, and
+  // nothing should fade for that (where both sides are drawn: the head and the trunk).
+  const eyeSph = new THREE.Spherical();
+  function standingInFront(members) {
+    const front = new Set();
+    if (!members.length) return front;
+    const eye = fly ? new THREE.Vector3().setFromSpherical(eyeSph.set(fly.r1, fly.ph1, fly.th0 + fly.dth).makeSafe()).add(fly.t1) : camera.position.clone();
+    const look = (fly ? fly.t1 : controls.target).clone().sub(eye).normalize();
+    const side = session.name.side || 'both';
+    members = members.filter(r => inSide(r.data, side));
+    if (!members.length) return front;
+    const near = members.reduce((b, r) => r.center.distanceTo(eye) < b.center.distanceTo(eye) ? r : b);
+    const off = new THREE.Vector3();
+    const facing = members.filter(r => {   // (not the ones more behind the nearest than beside it)
+      const depth = off.copy(r.center).sub(near.center).dot(look);
+      return r === near || depth <= Math.sqrt(Math.max(0, off.lengthSq() - depth * depth));
+    }).slice(0, 24);
+    const asked = new Set(facing.map(r => r.mesh));
+    const targets = ctxPieces.filter(c => c.mesh.visible && c.mesh.material.opacity > NAME.infront).map(c => c.mesh).concat([...asked]);
+    // (about 120 lines of sight, each tried against every bone: with half as many, a bone in front was often missed)
+    const per = Math.max(5, Math.min(48, Math.floor(120 / facing.length)));
+    const blocks = new Map(), point = new THREE.Vector3(), dir = new THREE.Vector3();
+    let open = 0, blocked = 0;
+    for (const r of facing) {
+      const pos = r.mesh.geometry.attributes.position, n = Math.min(per, pos.count);
+      for (let i = 0; i < n; i++) {
+        point.fromBufferAttribute(pos, Math.floor((i + 0.5) * pos.count / n)).applyMatrix4(r.mesh.matrixWorld);
+        dir.copy(point).sub(eye); const dist = dir.length();
+        raycaster.set(eye, dir.normalize()); raycaster.near = 0; raycaster.far = Math.max(0, dist - 0.002);
+        const hits = raycaster.intersectObjects(targets, false);
+        if (hits.some(h => asked.has(h.object))) continue;
+        open++;
+        if (hits.length) blocked++;
+        for (const m of new Set(hits.map(h => h.object))) blocks.set(m, (blocks.get(m) || 0) + 1);
+      }
+    }
+    raycaster.far = Infinity;
+    if (open && blocked / open > (NAME.hidden ?? 0.25)) for (const m of blocks.keys()) front.add(m);
+    return front;
+  }
+  // (settings.nameIt.whole: the area is the thing the piece is shown on, its bone, whatever the zoom areas are)
+  function shownOn() {
+    const on = session.name && session.name.on; if (!on) return null;
+    const box = new THREE.Box3(), is = (d) => !!d && d[NAME.whole] === on.whole && (d.side || '') === on.side;
+    const add = (mesh) => { if (!mesh.geometry.boundingBox) mesh.geometry.computeBoundingBox(); box.union(mesh.geometry.boundingBox.clone().applyMatrix4(mesh.matrixWorld)); };
+    for (const r of bones.values()) if (is(r.data)) add(r.mesh);
+    for (const c of ctxPieces) if (is(DATA.context[c.id])) add(c.mesh);
+    return box.getBoundingSphere(new THREE.Sphere());
+  }
+  function frameNamed(members) {
+    if (!members.length) return;
+    if (own.showBones) return own.showBones(members);
+    if (zoomed()) { if (!onScreen(members)) frameSection(); return; }
+    const v = standardView(members);
+    // The side of the body the view is for (an area framed one side at a time: a limb). Looked at from the midline side,
+    // only that side is drawn: the inner side of a foot is seen from beyond the other foot, which would stand in the way.
+    session.name.side = v.side;
+    session.name.only = v.side !== 'both' && /^medial/.test(v.turn || '') ? v.side : 'both';
+    const box = new THREE.Box3();
+    for (const r of members) {
+      if (v.side !== 'both' && sideOf(r) && sideOf(r) !== v.side) continue;   // (an area framed one side at a time)
+      if (!r.mesh.geometry.boundingBox) r.mesh.geometry.computeBoundingBox();
+      box.union(r.mesh.geometry.boundingBox.clone().applyMatrix4(r.mesh.matrixWorld));
+    }
+    const on = shownOn(), piece = box.getBoundingSphere(new THREE.Sphere()), area = on || scopeSphere(v.key, v.side);
+    // (the room shrinks for a long piece, such as a ligament the length of the spine: 1.1 times its size from a third
+    // of the whole model up, or the camera would be back at the whole body)
+    const whole = modelBox.getBoundingSphere(new THREE.Sphere()).radius, big = Math.min(1, Math.max(0, (piece.radius / whole - 0.06) / 0.27));
+    const room = (NAME.room || 1.8) * (1 - big) + 1.1 * big;
+    // (settings.nameIt.far: ...and a small piece is never less than 1/far of the picture, however big its area)
+    // (near can be a function of the asked piece's data: the Heart Atlas shows the whole heart round a valve)
+    const near = typeof NAME.near === 'function' ? NAME.near(members[0].data) : NAME.near ?? 0.6;
+    // (a piece that reaches out of its area, the forearm's membrane from the elbow down, is framed for itself)
+    const inside = piece.center.distanceTo(area.center) + piece.radius <= area.radius * 1.15;
+    const radius = Math.max(piece.radius * room, Math.min(area.radius * near, piece.radius * (NAME.far || Infinity)));
+    const center = (radius < area.radius || !inside ? piece : area).center.clone();
+    // (shown on its bone: the camera leans toward the middle of the bone, to show more of it, as far as the piece stays
+    // well inside the picture)
+    if (on && radius < area.radius) {
+      const to = area.center.clone().sub(center), d = to.length();
+      if (d > 0) center.add(to.multiplyScalar(Math.min(d, Math.max(0, Math.min(radius - piece.radius * 1.5, radius * 0.55))) / d));
+    }
+    flyTo(center, fitDistance(Math.max(inside ? Math.min(radius, area.radius) : piece.radius * room, 0.02)), v.turn ? VIEW_DIRS[v.turn] : zoomDir(v.key, v.side));
+    autoView = '';
+  }
+  function submitName() {
+    const q = session && session.name;
+    if (!isolated() || !q) return;
+    if (q.hold) { goOn(); return; }   // (a miss in a test: the name stays on show until Enter)
+    if (session.busy) return;
+    if (q.fix) { retype(); return; }
+    const cur = session.current, test = state.mode === 'test', box = $('answerBox');
+    const res = match(box.value, q.counts, { fold, filler: NAME.filler, short: NAME.short });
+    if (res.empty) { if (!test) helpName(); return; }   // Enter with nothing typed: a hint
+    // "quads": which of the four? "upper chest": that's its hint, not its name. Neither is held against them
+    if (res.vague || res.hint) { toast(t(res.hint ? 'name_hint' : 'name_vague', { text: box.value.trim() })); box.select(); return; }
+    const members = [...cur.accept].map(id => bones.get(id)).filter(Boolean);
+    if (res.ok) {
+      if (test) {
+        session.itemLog?.set(cur.key, {
+          key: cur.key,
+          expected: shownName(cur.name),
+          userAnswer: box.value.trim() || shownName(cur.name),
+          status: 'correct',
+        });
+        session.attempts++; session.correct++; bump(); session.done++; recordStat(cur.key, true); recordNamed(cur.key); remember(cur.key, res.exact ? GOOD : HARD);
+      }
+      else if (!q.level) {   // typed with no help: it counts
+        session.attempts++; session.correct++; bump(); recordStat(cur.key, true); recordNamed(cur.key); remember(cur.key, res.exact ? GOOD : HARD);
+        settle(cur);
+      } else {   // typed with help on show: copied, back BACK_SOON on with its first letter; else BACK_LATER on with nothing
+        const copied = q.level >= HINTS;
+        session.help.set(cur.key, copied ? 2 : 0);
+        comeBack(cur, copied ? BACK_SOON : BACK_LATER);
+      }
+      members.forEach(r => flash(r, 'ok')); pulsePrompt('ok');
+      // (a name typed without a clue climbs the streak's ladder, as a right click does; after a clue, the softer bell)
+      if (q.helped) sound.play('found'); else sound.play('correct', session.streak);
+      // a near miss in the spelling counts as it is (it doesn't come back as a miss), and is then typed again, spelled right
+      if (!res.exact) { startFix(res); renderStats(); return; }
+      q.verdict = 'right';
+      session.busy = true;
+      later(test ? 300 : 500);
+    } else if (test) {
+      session.itemLog?.set(cur.key, {
+        key: cur.key,
+        expected: shownName(cur.name),
+        userAnswer: box.value.trim() || 'Blank',
+        status: 'incorrect',
+      });
+      session.attempts++; session.streak = 0; recordStat(cur.key, false); remember(cur.key, AGAIN); session.everMissed.add(cur.key);
+      q.verdict = 'wrong';
+      members.forEach(r => flash(r, 'bad')); pulsePrompt('bad'); sound.play('wrong');
+      session.busy = true;
+      holdAnswer();
+    } else {
+      // a wrong answer: the box is emptied (left in, it sat on top of the hint), what was typed is said underneath
+      // until the next key, and the next hint is given
+      pulsePrompt('bad'); sound.play('wrong');
+      q.wrong = box.value.trim(); box.value = '';
+      if (q.level < HINTS) helpName(false); else renderPrompt();
+      return;
+    }
+    box.value = shownName(cur.name);
+    renderStats(); renderPrompt();
+  }
+  // A near miss (Name it): the name is shown spelled right, the way that was meant ("lats", if that was it), with the
+  // letters that were wrong marked in it and what was typed under it with its slips marked, and it is typed again. Only
+  // the name spelled right goes on; the clock (Learn's and a test's) stops meanwhile. It already counted: nothing more
+  // is held against it.
+  function startFix(res) {
+    const q = session.name, typed = String(res.said || $('answerBox').value).trim();
+    const way = q.pairs.flatMap(p => spellings(p, fold, NAME.sides || [], NAME.filler || [], q.also)).find(s => squash(s, fold) === res.form);
+    const target = way ? (squash(way, fold) === squash(q.answer, fold) ? q.answer : shownName(way)) : q.answer;
+    q.fix = { typed, target, marks: way ? spellingMarks(typed, target, fold) : null };
+    $('answerBox').value = '';
+    pauseClock();
+    renderPrompt();
+  }
+  function retype() {
+    const q = session.name, box = $('answerBox');
+    const res = match(box.value, q.counts, { fold, filler: NAME.filler, short: NAME.short });
+    if (res.empty) return;
+    if (res.ok && res.exact) {
+      q.fix = null; q.verdict = 'right';
+      pulsePrompt('ok'); sound.play('found');
+      box.value = shownName(session.current.name);
+      session.busy = true; later(500);
+    } else {   // still not as it is spelled: what was typed this time is shown with its slips, and it is typed again
+      q.fix.typed = box.value.trim();
+      q.fix.marks = spellingMarks(q.fix.typed, q.fix.target, fold);
+      box.value = '';
+      pulsePrompt('bad'); sound.play('wrong');
+    }
+    renderPrompt();
+  }
+  // A miss in a test (a wrong name, or a skip): the name stays on show, in red, until Enter (or Next) goes on, so it can be
+  // read for as long as it takes. The clock stops meanwhile.
+  function holdAnswer() { session.name.hold = true; pauseClock(); }
+  function goOn() {
+    const q = session && session.name;
+    if (!q || !q.hold) return;
+    q.hold = false; nextItem();
+  }
+  // The round's clock, stopped while a name is on show after a miss or typed again after a near miss
+  function pauseClock() { if (session && !session.end && !session.pausedAt) session.pausedAt = performance.now(); }
+  function resumeClock() {
+    if (!session || !session.pausedAt) return;
+    session.start += performance.now() - session.pausedAt; session.pausedAt = 0;
+  }
+  // Practice: the next hint; once the name itself is showing, on to the next piece. Test: skip this one.
+  // (sfx false: after a wrong answer, which has its own sound)
+  function helpName(sfx = true) {
+    const q = session.name, cur = session.current;
+    if (q.hold) { goOn(); return; }
+    if (q.verdict || q.fix) return;
+    if (state.mode === 'test') {
+      sound.play('skip');
+      session.attempts++; session.streak = 0; recordStat(cur.key, false); remember(cur.key, AGAIN); session.everMissed.add(cur.key);
+      q.verdict = 'wrong'; $('answerBox').value = shownName(cur.name);
+      session.busy = true; holdAnswer();
+      renderStats(); renderPrompt();
+      return;
+    }
+    // (the name is on show and they move on without typing it: it goes to the end of the round, to be shown again)
+    if (q.level >= HINTS) { session.help.set(cur.key, HINTS); session.queue.push(cur); nextItem(); return; }
+    if (sfx) sound.play('hint');
+    if (!q.helped) {   // needing more help than it came with counts once, as a miss
+      q.helped = true;
+      session.attempts++; session.streak = 0; recordStat(cur.key, false); remember(cur.key, AGAIN); session.everMissed.add(cur.key);
+      session.need.set(cur.key, 2);
+      renderStats();
+    }
+    q.level++;
+    renderPrompt();
+  }
+  // The answer line: the box, and behind it one place per letter once a hint has said how long the name is, with the
+  // letters the hint gives away shown until they are typed over.
+  function renderAnswer() {
+    const q = session.name, chars = [...$('answerBox').value], typed = chars.length;
+    const name = q.fix ? q.fix.target : q.answer;
+    const slots = q.fix ? hintSlots(name, HINTS) : q.level && !q.verdict ? hintSlots(name, q.level) : [];
+    const flow = flows(name), line = $('answerLine');
+    if (flow) {
+      // (a name that flows, in Arabic, Persian, Hebrew or Hindi: the whole name as one run of text, so its letters keep
+      // joining, with what the hint hides, and what is typed, see-through: the box's own letters fall over them. A line
+      // under each run of letters says how long each word is.)
+      const runs = [];
+      slots.forEach((s, i) => {
+        const kind = (s.blank ? 'blank' : '') + (s.shown && i >= typed ? '' : ' hid'), last = runs[runs.length - 1];
+        if (last && last.kind === kind) last.text += s.ch; else runs.push({ kind, text: s.ch });
+      });
+      $('answerSlots').replaceChildren(...runs.map((r) => {
+        const el = document.createElement('i');
+        el.className = r.kind.trim();
+        el.textContent = r.text;
+        return el;
+      }));
+    } else $('answerSlots').replaceChildren(...slots.map((s, i) => {
+      const el = document.createElement('i');
+      if (s.blank) el.className = 'blank';
+      if (s.wide) el.classList.add('wide');
+      if (q.fix && q.fix.marks && q.fix.marks.name[i]) el.classList.add('fix');   // (a letter that was wrong or missing)
+      if (s.shown && i >= typed) el.textContent = s.ch;
+      return el;
+    }));
+    line.classList.toggle('flow', flow);
+    line.dir = rightToLeft(name) ? 'rtl' : 'ltr';
+    line.classList.toggle('has-slots', slots.length > 0);
+    line.classList.toggle('is-empty', !slots.length && !typed && !q.verdict);
+    // (as wide as what is typed, or as the name once a clue has given its length: no place is kept for a next letter,
+    // so the line doesn't shift when the last letter of the name goes in, only when one more than that is typed. The
+    // box itself reaches a letter further, for the cursor.)
+    // (--n letters of 1ch and --w full-width characters of 1em: a Chinese, Japanese or Korean character is a square)
+    const wide = (typed > slots.length ? chars.filter(isWide) : slots.filter((s) => s.wide)).length;
+    line.style.setProperty('--n', Math.max(slots.length, typed) - wide);
+    line.style.setProperty('--w', wide);
+    // (one that flows is as wide as its letters are, measured)
+    if (flow) {
+      const px = Math.ceil(Math.max(textWidth(line, slots.length ? name : ''), textWidth(line, chars.join(''))));
+      line.style.width = slots.length ? px + 'px' : `max(20ch, ${px}px)`;
+    } else line.style.width = '';
+    $('answerHelp').textContent = t(q.hold ? 'next' : state.mode === 'test' || q.level >= HINTS ? 'skip' : 'clue');
+    $('answerHelp').hidden = !!q.fix || (!!q.verdict && !q.hold);
+    fitAnswer();
+  }
+  // How wide a text is in an element's type (in the page's pixels, before any scaling)
+  let ruler = null;
+  function textWidth(el, text) {
+    if (!text) return 0;
+    const cs = getComputedStyle(el);
+    ruler = ruler || document.createElement('canvas').getContext('2d');
+    ruler.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+    return ruler.measureText(text).width;
+  }
+  // A name too long for the tag is scaled down to fit (scaled, not set smaller: a phone zooms the page in on a box
+  // whose text is under 16px)
+  function fitAnswer() {
+    const form = $('answer');
+    if (!form || form.hidden) return;
+    const line = $('answerLine');
+    line.style.transform = '';
+    const avail = form.clientWidth, w = line.offsetWidth;
+    if (avail && w > avail) line.style.transform = `scale(${(avail / w).toFixed(3)})`;
+    placeGloss();
+  }
+  if (NAME) {
+    $('answer').addEventListener('submit', (e) => { e.preventDefault(); submitName(); }, { signal: sig });
+    $('answerBox').addEventListener('beforeinput', (e) => { if (session && session.busy) e.preventDefault(); }, { signal: sig });   // (the answer is on show)
+    // (...which also stops Enter submitting the box: a name held on show after a miss goes on with Enter here)
+    $('answerBox').addEventListener('keydown', (e) => { if (e.key === 'Enter' && session?.name?.hold) { e.preventDefault(); goOn(); } }, { signal: sig });
+    $('answerBox').addEventListener('input', () => {
+      if (!isolated() || !session.name) return;
+      sound.play('key');
+      if (session.name.wrong) { session.name.wrong = ''; renderPrompt(); } else renderAnswer();
+    }, { signal: sig });
+    $('answerHelp').addEventListener('pointerdown', (e) => e.preventDefault(), { signal: sig });   // the box keeps the cursor (and a phone its keyboard)
+    $('answerHelp').addEventListener('click', () => { if (session?.name?.hold) goOn(); else skip(); if (isolated()) $('answerBox').focus({ preventScroll: true }); }, { signal: sig });
+    $('quizSeg').addEventListener('click', (e) => {
+      const v = e.target.closest('button')?.dataset.v; if (!v || v === state.quiz) return;
+      guardTest(t('what_mode', { mode: t('quiz_' + v) }), () => { state.quiz = v; store.set('quiz', v); sound.play('mode'); renderSegs(); renderBest(); startSession(); });
+    }, { signal: sig });
+  }
+
+  /* ---------------- visibility (region, side, x-ray, peel) ---------------- */
+  // (a Name it piece seen through the frame: its highlight copy, in its own colour and lit like it, drawn over everything)
+  let seenThrough = [];
+  const throughMats = new Map();
+  const namedColor = (r) => NAME.color ?? pieceColor(r.data);
+  let recoloured = [];
+  function throughMat(r) {
+    const c = namedColor(r);
+    if (!throughMats.has(c)) throughMats.set(c, new THREE.MeshStandardMaterial({ color: c, roughness: r.mat.roughness, metalness: r.mat.metalness, envMapIntensity: r.mat.envMapIntensity, transparent: true, opacity: NAME.through ?? 0.4, depthTest: false, depthWrite: false }));
+    return throughMats.get(c);
+  }
+  let drawnVersion = 0;   // counts the passes below (the callout's dot is placed again after one: placeDot)
+  function applyVisibility() {
+    drawnVersion++;
+    pickables = []; blockers = []; liveMeshes = []; ctxLive = []; drawnLive = [];
+    // Name it: the piece being asked is drawn whole, the rest faintly or not at all, whatever the view, layer or X-ray
+    // (settings.nameIt.whole: only the one of them that is shown, on what it is part of; see askName)
+    const on = !SOLID && isolated() && session.name ? session.name.on : null;
+    const alone = SOLID ? null : on ? on.pieces : isolated();
+    const ofWhole = (d) => !!on && !!d && d[NAME.whole] === on.whole && (d.side || '') === on.side;
+    // (settings.nameIt.infront, around: the frame in front of the piece, and outside its own part of the map)
+    // (settings.nameIt.without(id, its data, the asked piece's data): a piece of the frame left out for that piece;
+    // settings.nameIt.keep(the same): one left solid though it stands in front, where it says where the piece is)
+    const front = alone && session.name && session.name.front, first = alone ? BONE[[...alone][0]] : null;
+    const itsPart = first && NAME.around != null ? first.region + (first.sub ? '/' + first.sub : '') : null;
+    // (the one side of the body that is drawn, where the view is from the midline side: frameNamed)
+    const side = alone && !on && session.name && session.name.only || 'both';
+    for (const r of seenThrough) { r.overlay.material = overlayMat; r.overlay.visible = !!r.glow; }
+    seenThrough = [];
+    for (const r of recoloured) r.mat.color.set(pieceColor(r.data));   // (settings.nameIt.color: each piece back in its own)
+    recoloured = [];
+    for (const r of bones.values()) {
+      if (alone) {
+        // (settings.nameIt.beside(a piece's data, the asked piece's data): how strongly that piece is drawn beside this
+        // one, where it is more than `rest`: the rest of the heart round a chamber or a valve)
+        const it = alone.has(r.id) && inSide(r.data, side);
+        const opacity = it || ofWhole(r.data) ? 1 : Math.max(NAME.rest || 0, NAME.beside && first ? NAME.beside(r.data, first) || 0 : 0), solid = opacity >= 1;
+        r.mesh.visible = it || (opacity > 0 && inBody(r.data));
+        if (r.mat.transparent !== !solid) { r.mat.transparent = !solid; r.mat.needsUpdate = true; }
+        r.mat.opacity = opacity; r.mat.depthWrite = solid;
+        if (r.pick) r.pick.visible = false;
+        if (it) {
+          liveMeshes.push(r.mesh);
+          if (NAME.color != null) { r.mat.color.set(NAME.color); recoloured.push(r); }
+          // ...and where the frame stands in front of it, it shows through, fainter (settings.nameIt.through: how
+          // strongly; 0 = not at all): a muscle under the ribs is still there to be named, and no bone has to go
+          // (shown on its bone, only a small piece, a canal or a facet: a big one is seen anyway, and through its own bone it is a muddle)
+          if (r.overlay && NAME.through !== 0 && !(on && r.radius > on.radius * 0.3)) { r.overlay.material = throughMat(r); r.overlay.visible = true; seenThrough.push(r); }
+        }
+        continue;
+      }
+      const inQuiz = inScope(r.data), live = inQuiz && inView(r.data);
+      // hidden by peel mode or peeled away by the Layers control
+      // hidden: by hand, by the Layers control, by belonging to the other body, or (settings.hideOutsideSection, Organ: its
+      // systems overlap too much to leave faint copies around) by being outside the chosen part
+      // (settings.layersHide: false = the data's `layer` means something else there: how far the Engine must be open)
+      // an atlas's own say: { hidden, ghost: an opacity it is capped at, stillLive, shown: drawn even outside the zoom area (solid) }
+      const how = own.piece ? own.piece(r) : null;
+      const hidden = state.hidden.has(r.id) || (settings.layersHide !== false && r.data.layer < state.layer) || !inBody(r.data) || (settings.hideOutsideSection === true && !inQuiz) || !!(how && how.hidden);
+      if (SOLID) {   // drawn whole or not at all; a piece outside the chosen part stays, and can be clicked
+        const there = !hidden && (inView(r.data) || !!(how && how.shown));
+        r.mesh.visible = there;
+        const transparent = state.xray;
+        if (r.mat.transparent !== transparent) { r.mat.transparent = transparent; r.mat.needsUpdate = true; }
+        r.mat.opacity = state.xray ? DIM.xray : 1; r.mat.depthWrite = !transparent;
+        if (there) { liveMeshes.push(r.mesh); pickables.push(r.mesh); drawnLive.push(r.mesh); }
+        continue;
+      }
+      const occluding = occ.recs.has(r);
+      r.mesh.visible = !hidden;
+      let opacity = !live ? (inQuiz ? DIM.outOfView : DIM.away) : occluding ? DIM.inFront : (state.xray ? DIM.xray : 1);
+      const ghost = !!how && how.ghost != null;
+      if (ghost) opacity = Math.min(opacity, how.ghost);
+      if (how) r.mesh.renderOrder = ghost ? -1 : 0;
+      const transparent = opacity < 1;
+      if (r.mat.transparent !== transparent) { r.mat.transparent = transparent; r.mat.needsUpdate = true; }
+      r.mat.opacity = opacity; r.mat.depthWrite = !transparent;
+      if (r.pick) r.pick.visible = false;
+      if (live && !ghost && (!hidden || (how && how.stillLive))) { liveMeshes.push(r.mesh); if (!occluding) { pickables.push(r.pick || r.mesh); drawnLive.push(r.mesh); } }   // clicks land on the fatter pick tube
+    }
+    for (const c of ctxPieces) {
+      // the Bones button hides the frame (the skeleton, brain, organs), except the kinds in settings.frameAlwaysShown (tendons).
+      // An atlas with its own rule gives it as settings.frameShown (Organ: which landmarks show with which system).
+      c.mesh.visible = settings.frameShown
+        ? settings.frameShown(c, { bones: state.bones, region: sectionRegion() })
+        : state.bones || (settings.frameAlwaysShown || []).includes(c.kind);
+      if (!c.mesh.visible) continue;
+      const live = !!alone || settings.frameAlwaysLive || (inSection(c) && inView(c));   // frameAlwaysLive: the frame never fades with the view
+      const op = !live ? Math.min(FADE.away, c.baseOpacity) : occ.ctx.has(c.mesh) ? Math.min(FADE.inFront, c.baseOpacity)
+        : alone ? Math.min(c.baseOpacity, on ? (ofWhole(DATA.context[c.id]) ? 1 : NAME.rest || 0) : (NAME.faint || {})[c.kind] ?? 1,
+          itsPart && !inSection(c, itsPart) ? NAME.around : 1, front && front.has(c.mesh) && !(NAME.keep && first && NAME.keep(c.id, DATA.context[c.id], first)) ? NAME.infront : 1, inSide(c, side) ? 1 : FADE.away,
+          first && NAME.without && NAME.without(c.id, DATA.context[c.id], first) ? 0 : 1)
+        : (state.xray ? Math.min(c.baseOpacity, FADE.xray) : c.baseOpacity);
+      if (alone && !op) { c.mesh.visible = false; continue; }
+      const transparent = op < 1;
+      if (c.mesh.material.transparent !== transparent) { c.mesh.material.transparent = transparent; c.mesh.material.needsUpdate = true; }
+      c.mesh.material.opacity = op; c.mesh.material.depthWrite = !transparent;
+      if (live) { liveMeshes.push(c.mesh); if (!occ.ctx.has(c.mesh) && CONTEXT_CLICKABLE[c.kind]) blockers.push(c.mesh); ctxLive.push(c.mesh); }
+    }
+    own.visibility?.();
+    $('unhideBtn').hidden = state.hidden.size === 0;   // only there when something is hidden
+    $('unhideBtn').textContent = t('show_hidden', { n: state.hidden.size });
+  }
+
+  /* ---------------- picking ---------------- */
+  const raycaster = new THREE.Raycaster();
+  const ndc = new THREE.Vector2();
+  // Thin pieces are hard to hit, so a click is forgiving: the ray under the cursor is tried first (against the fatter pick tubes),
+  // then rays on rings 6 px and 12 px out, and the nearest piece hit wins. Only when no piece is near does the context
+  // piece under the cursor (a bone, the brain) get named.
+  // How far a piece of the frame fades (settings.frameFade changes any of these): away = it isn't part of what is being
+  // looked at, inFront = it is between the camera and the piece being shown, xray = X-ray is on.
+  const FADE = { away: 0.04, inFront: 0.1, xray: 0.12, ...settings.frameFade };
+  // The same for the atlas's own pieces (settings.pieceFade): away = outside the chosen part, outOfView = in it but not in
+  // the area being looked at, inFront = between the camera and the piece being shown (dark pieces need more), xray.
+  const DIM = { away: 0.07, outOfView: 0.03, inFront: 0.1, xray: 0.32, ...settings.pieceFade };
+  const PICK_RING = [[6, 0], [-6, 0], [0, 6], [0, -6], [4.2, 4.2], [-4.2, 4.2], [4.2, -4.2], [-4.2, -4.2],
+                     [12, 0], [-12, 0], [0, 12], [0, -12], [8.5, 8.5], [-8.5, 8.5], [8.5, -8.5], [-8.5, -8.5]];
+  function castAt(clientX, clientY, targets) {
+    const r = canvas.getBoundingClientRect();
+    ndc.set(((clientX - r.left) / r.width) * 2 - 1, -((clientY - r.top) / r.height) * 2 + 1);
+    raycaster.setFromCamera(ndc, camera);
+    return raycaster.intersectObjects(targets, false);
+  }
+  // settings.clicks = 'exact' (the atlases with a solid skeleton): a click counts only where it lands, and the solid
+  // parts of the frame block it. In X-ray the smallest piece under the cursor wins, so inner ones can be reached.
+  function pickExactly(clientX, clientY) {
+    if (state.xray) {
+      const hits = castAt(clientX, clientY, pickables);
+      if (!hits.length) return null;
+      let best = null;
+      for (const h of hits) { const rec = h.object.userData.rec; if (!best || rec.radius < best.radius) best = rec; }
+      return { rec: best };
+    }
+    const hits = castAt(clientX, clientY, pickables.concat(blockers));
+    if (!hits.length) return null;
+    const o = (own.pickFrom && own.pickFrom(hits)) || hits[0].object;   // (an atlas's own choice among what is under the cursor)
+    return o.userData.rec ? { rec: o.userData.rec } : { ctx: o.userData.ctx };
+  }
+  function pickAt(clientX, clientY) {
+    if (settings.clicks === 'exact') return pickExactly(clientX, clientY);
+    const targets = pickables.concat(blockers);
+    let hits = castAt(clientX, clientY, targets);
+    if (state.xray) {
+      if (!hits.length) for (const [dx, dy] of PICK_RING) { hits = castAt(clientX + dx, clientY + dy, pickables); if (hits.length) break; }
+      if (!hits.length) return null;
+      // in x-ray the smallest piece under the cursor wins, so inner ones can be reached
+      let best = null;
+      for (const h of hits) { const rec = h.object.userData.rec; if (rec && (!best || rec.radius < best.radius)) best = rec; }
+      return best ? { rec: best } : null;
+    }
+    let o = hits.length ? hits[0].object : null;
+    if (o && o.userData.rec) {
+      // the fat tube of a big piece can wrap a thin one that is visibly under the cursor: a piece whose drawn surface
+      // is hit within 6 mm of the first hit wins over a pick tube
+      const dh = castAt(clientX, clientY, drawnLive);
+      if (dh.length && dh[0].distance <= hits[0].distance + (settings.clickDepth || 0.006)) o = dh[0].object;   // (settings.clickDepth: that margin)
+      // a lump on a tube (a ganglion on the sympathetic trunk, a root at the brainstem) wins over the tube it sits on
+      const lump = settings.clickLumps === false ? null : dh.find(h => !h.object.userData.rec.pick && h.distance <= dh[0].distance + 0.008);
+      if (lump) o = lump.object;
+    }
+    if (!o || !o.userData.rec) {
+      for (const [dx, dy] of PICK_RING) { const h = castAt(clientX + dx, clientY + dy, pickables); if (h.length) { o = h[0].object; break; } }
+    }
+    if (o && o.userData.rec) return { rec: o.userData.rec };
+    if (o && o.userData.ctx) return { ctx: o.userData.ctx };
+    const ch = castAt(clientX, clientY, ctxLive);
+    return ch.length ? { ctx: ch[0].object.userData.ctx } : null;
+  }
+
+  // Finding what is under the pointer is the dearest thing a frame can do: a line of sight is tried against every
+  // triangle of every piece it passes through, several times over, and through a skull that is dozens of dense bones
+  // (14 ms a time in the Joint Atlas's head, against 0.2 ms at the knee). So it is not done while the model is being
+  // dragged (nothing is pointed at then; it made dragging stutter wherever the pieces are dense), nor in a Name it
+  // question (nothing lights up there), and otherwise no more often than leaves four fifths of the time for drawing.
+  let hoverRec = null, hoverPending = null, hoverSet = new Set(), hoverNext = 0;
+  canvas.addEventListener('pointermove', (e) => { if (e.pointerType !== 'touch') hoverPending = e.buttons ? null : { x: e.clientX, y: e.clientY }; }, { signal: sig });
+  canvas.addEventListener('pointerleave', () => { hoverPending = null; setHover(null); }, { signal: sig });
+  // What a click on a piece picks: its unit in the All set; in the Main set the smallest group that holds it (a gyrus
+  // is in its lobe, and may be a group of its own)
+  function pickTarget(rec) {
+    if (state.set === 'all') return UNIT[rec.data.unit].members;
+    let best = null;
+    for (const g of Object.values(DATA.groups)) if (g.main && g.members.includes(rec.id) && (!best || g.members.length < best.members.length)) best = g;
+    return best ? best.members : UNIT[rec.data.unit].members;
+  }
+  function setHover(rec) {
+    if (rec === hoverRec) return;
+    hoverRec = rec; $('stage').classList.toggle('hovering', !!rec);
+    if (SOLID) hoverSet = new Set(rec ? pickTarget(rec).map(id => bones.get(id)).filter(Boolean) : []);
+  }
+
+  let down = null;
+  canvas.addEventListener('pointerdown', (e) => { down = { x: e.clientX, y: e.clientY, t: performance.now() }; cancelFly(); }, { signal: sig });
+  canvas.addEventListener('pointerup', (e) => {
+    if (!down) return;
+    const moved = Math.hypot(e.clientX - down.x, e.clientY - down.y);
+    const quick = performance.now() - down.t < 650;
+    down = null;
+    if (moved > 7 || !quick) return;
+    const p = pickAt(e.clientX, e.clientY);
+    if (!p) return;
+    if (p.ctx) { toast(contextNote(p.ctx)); return; }
+    const rec = p.rec;
+    if (e.shiftKey || state.peel) { hideBone(rec); return; }
+    if (state.mode === 'study') { studyPick(rec); return; }
+    if (review) { reviewPick(rec); return; }
+    answer(rec);
+  }, { signal: sig });
+  function studyPick(rec) {
+    if (!study) return;
+    let idx = -1;   // the item that holds the piece: the smallest, where they nest (a gyrus in its lobe)
+    study.items.forEach((it, i) => { if (it.accept.has(rec.id) && (idx < 0 || it.accept.size < study.items[idx].accept.size)) idx = i; });
+    if (idx < 0 && settings.peekOutsideList === false) return;
+    if (idx < 0) {
+      // Not one of this set's items (a piece only the All set asks): show it anyway, as a look-up that doesn't move the list
+      const u = UNIT[rec.data.unit];
+      study.peek = { key: u.key, name: label(u), accept: new Set(u.members) };
+      setGlow(study.peek.accept); setCallout(study.peek, rec.id); renderPrompt();
+      return;
+    }
+    study.peek = null;
+    study.index = idx;
+    showStudyItem(false, rec.id);
+  }
+  function hideBone(rec) {
+    state.hidden.add(rec.id);
+    if (rec.overlay) rec.overlay.visible = false;
+    applyVisibility();
+    toast(t('hid', { name: lowerFirst(label(rec.data)) }));
+  }
+
+  /* ---------------- search (study) ---------------- */
+  $('search').addEventListener('input', renderSearch, { signal: sig });
+  // Search matches names in the current language and in English, ignoring accents and case.
+  const searchCache = new Map();
+  function searchText(u) {   // a unit: its names, its group's names, and their keys (so "acl", "mcl", "spring" work)
+    const k = lang.code + '|' + u.key;
+    if (!searchCache.has(k)) {
+      const g = DATA.groups[u.group];
+      // (settings.searchText: an atlas's own choice of what a search looks through)
+      searchCache.set(k, fold(settings.searchText ? settings.searchText(u, g, names)
+        : [u.name, u.key, g.name, g.key, ...names(u), ...names(g)].join(' ').replace(/_/g, ' ')));
+    }
+    return searchCache.get(k);
+  }
+  function renderSearch() {
+    const q = $('search').value.trim().toLowerCase();
+    const list = $('searchList');
+    if (!q) { list.replaceChildren(); return; }
+    const terms = fold(q).split(/\s+/);
+    const found = Object.values(UNIT).filter(u => inBody(BONE[u.members[0]]) && terms.every(w => searchText(u).includes(w))).slice(0, 12);
+    list.replaceChildren(...found.map(u => {
+      const li = document.createElement('li'); const btn = document.createElement('button'); btn.type = 'button'; btn.textContent = label(u);
+      btn.addEventListener('click', () => {
+        const first = BONE[u.members[0]];
+        if (!inScope(first)) { setSection(SUB[first.sub] ? `${first.region}/${first.sub}` : first.region, false); startSession(); }
+        // the side nearer to where the camera is looking
+        const recs = u.members.map(id => bones.get(id)).filter(Boolean); if (!recs.length) return;
+        const rec = recs.reduce((b, r) => r.center.distanceTo(controls.target) < b.center.distanceTo(controls.target) ? r : b);
+        if (own.searchPick) own.searchPick(u, recs); else { studyPick(rec); showBones(recs, rec); }
+        setSheet(null);
+      });
+      li.append(btn); return li;
+    }));
+  }
+
+  /* ---------------- camera ---------------- */
+  let fly = null;
+  const layout = { left: 0, right: 0, top: 0, bottom: 0, w: 1, h: 1, freeW: 1, freeH: 1, fullH: 1 };
+  function fitDistance(radius) {
+    const t = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+    const half = Math.atan(t * Math.min(layout.freeW, layout.freeH) / layout.fullH);
+    return radius / Math.sin(half) * 1.06;
+  }
+  // Camera moves orbit around the point being looked at: the direction swings round on a sphere while the
+  // distance and the look-at point ease to their new values, so the camera never cuts through the skeleton.
+  const sph0 = new THREE.Spherical(), sph1 = new THREE.Spherical(), sphNow = new THREE.Spherical();
+  function flyTo(center, dist, dir) {
+    const off = camera.position.clone().sub(controls.target);
+    sph0.setFromVector3(off);
+    sph1.setFromVector3(dir ? dir.clone().normalize() : off.clone().normalize());
+    let dTheta = sph1.theta - sph0.theta;
+    while (dTheta > Math.PI + 1e-6) dTheta -= 2 * Math.PI;
+    while (dTheta < -Math.PI - 1e-6) dTheta += 2 * Math.PI;
+    const turn = Math.max(Math.abs(dTheta), Math.abs(sph1.phi - sph0.phi));
+    fly = {
+      t0: controls.target.clone(), t1: center.clone(), r0: off.length(), r1: dist,
+      th0: sph0.theta, dth: dTheta, ph0: sph0.phi, ph1: sph1.phi,
+      s: performance.now(), dur: 650 + 350 * Math.min(1, turn / Math.PI),
+    };
+  }
+  function cancelFly() { fly = null; }
+  controls.addEventListener('start', cancelFly);
+  // Where the camera looks from, by name. An atlas of something other than a body brings its own (settings.viewDirs:
+  // name -> [x, y, z]) and says which is the usual one (settings.defaultView).
+  const VIEW_DIRS = settings.viewDirs ? Object.fromEntries(Object.entries(settings.viewDirs).map(([k, v]) => [k, new THREE.Vector3(...v)])) : {
+    front: new THREE.Vector3(0, 0.1, 1), back: new THREE.Vector3(0, 0.1, -1),
+    left: new THREE.Vector3(1, 0.1, 0), right: new THREE.Vector3(-1, 0.1, 0),
+    top: new THREE.Vector3(0, 1, 0.55),
+    // the inner side of a limb joint, seen from in front and from the midline, so the camera never sits inside the trunk
+    medial_l: new THREE.Vector3(-0.8, 0.15, 0.6), medial_r: new THREE.Vector3(0.8, 0.15, 0.6),
+    sole: new THREE.Vector3(0, -0.55, -1),   // from behind and below: the sole of the foot, without the whole body overhead
+    chin: new THREE.Vector3(0, -0.6, 1),     // from in front and below: the underside of the skull and jaw
+  };
+  // Views an atlas adds to the usual ones (settings.moreViewDirs: name -> [x, y, z]). One that differs between the two
+  // sides of the body comes as a pair, <name>_l and <name>_r, and a unit names it without the ending.
+  for (const [k, v] of Object.entries(settings.moreViewDirs || {})) VIEW_DIRS[k] = new THREE.Vector3(...v);
+  // Where the camera looks at a part of the map from: the front, unless the atlas's settings say otherwise for that part
+  // or its region (settings.viewFrom = { sub: { foot: 'top' }, region: { head: 'left' } }).
+  function sectionDir(sec = state.section) {
+    const from = settings.viewFrom || {}, dflt = settings.defaultView || 'front';
+    const dirs = partsOf(sec).map(k => { const p = parseSection(k); return (from.sub || {})[p.sub] || (from.region || {})[p.region] || dflt; });
+    return VIEW_DIRS[dirs.every(d => d === dirs[0]) ? dirs[0] : dflt];   // (several, seen from different sides: the atlas's own)
+  }
+  function scopeSphere(key = state.view, side = state.viewSide) {
+    if (own.scopeSphere) return own.scopeSphere(key);
+    const box = new THREE.Box3();
+    // Pieces can be long and thin, so the frame is built from their bounding boxes, not bounding spheres (a sphere round a
+    // diagonal vessel is far bigger than the vessel). Pieces marked noframe (the IVC, the great saphenous vein...,
+    // which run down the chest wall) are left out so the plexus zoom stays on the plexus.
+    // (settings.fitAreasBy = 'spheres': the older atlases, whose pieces are compact, frame by bounding spheres)
+    const add = settings.fitAreasBy === 'spheres'
+      ? (r) => { box.expandByPoint(r.center.clone().addScalar(r.radius)); box.expandByPoint(r.center.clone().addScalar(-r.radius)); }
+      : (r) => { if (!r.mesh.geometry.boundingBox) r.mesh.geometry.computeBoundingBox(); box.union(r.mesh.geometry.boundingBox.clone().applyMatrix4(r.mesh.matrixWorld)); };
+    for (const r of bones.values()) if (inScope(r.data) && inView(r.data, key, side) && !UNIT[r.data.unit].noframe) add(r);
+    if (box.isEmpty()) for (const r of bones.values()) if (inScope(r.data) && inView(r.data, key, side)) add(r);
+    if (box.isEmpty()) box.copy(modelBox);
+    return box.getBoundingSphere(new THREE.Sphere());
+  }
+  function zoomDir(key = state.view, side = state.viewSide) {
+    const z = ZOOM[key];
+    if (z.key === 'all') return sectionDir();
+    if (z.lateral && side !== 'both') return new THREE.Vector3(side === 'left' ? 1 : -1, 0.12, 0.3);  // look at that side (head)
+    if (z.lateral && z.lateral !== 'sided') return VIEW_DIRS.left;                                    // the head from the side (lateral: 'sided' = only when one side is shown)
+    if (z.dir) return VIEW_DIRS[Array.isArray(z.dir) ? z.dir[side === 'right' ? 1 : 0] : z.dir];
+    return z.top ? VIEW_DIRS.top : VIEW_DIRS.front;
+  }
+  function frameSection(dir) {
+    if (own.frameSection) return own.frameSection(dir);
+    autoView = '';
+    const s = scopeSphere();
+    flyTo(s.center, fitDistance(Math.max(s.radius, zoomed() ? 0.02 : 0)), dir || zoomDir());
+  }
+  function setView(key, side, frame = true) {
+    own.setView?.();
+    state.view = key; state.viewSide = side;
+    occ.key = '';
+    applyVisibility(); renderZoom();
+    if (frame) frameSection();
+  }
+  // If the piece being shown (study step or practice reveal) is outside the zoomed area, zoom back out first; if it has
+  // been peeled away by the Layers control, bring its layer back.
+  function ensureInView(ids) {
+    if (own.ensureInView) return own.ensureInView(ids);
+    if (zoomed() && [...ids].some(id => BONE[id] && !inView(BONE[id]))) setView('all', 'both', false);
+    if (settings.layersHide === false) return;
+    const top = Math.min(...[...ids].map(id => BONE[id] ? BONE[id].layer : 9));
+    if (top < state.layer) setLayer(top);
+  }
+  function zoomCount(key, side) { return DATA.bones.filter(b => inScope(b) && inView(b, key, side)).length; }
+  const narrow = () => window.innerWidth <= 900;
+  let helpFor = null, dialog = null;   // the "?" whose box is open; the dialog that is up ('prefs', 'keys' or 'start'): see below
+  // Phones: the view card and the settings are sheets from the bottom, one at a time ('view', 'settings' or null),
+  // opened from their buttons under the model. On a desktop both are always there, down the sides.
+  const SHEETS = { view: ['view-open', 'viewBtn'], settings: ['sheet-open', 'settingsBtn'] };
+  function setSheet(which) {
+    closeHelp();
+    for (const [name, [cls, btn]] of Object.entries(SHEETS)) {
+      document.body.classList.toggle(cls, which === name);
+      $(btn).setAttribute('aria-expanded', String(which === name));
+    }
+  }
+  const sheetOpen = (which) => which ? document.body.classList.contains(SHEETS[which][0]) : Object.keys(SHEETS).find(k => document.body.classList.contains(SHEETS[k][0]));
+  const toggleSheet = (which) => setSheet(sheetOpen(which) ? null : which);
+  function closeViewSheetOnPhone() { if (narrow()) setSheet(null); }
+  function renderZoom() {
+    const btn = $('viewBtn');   // phones only: says where you're zoomed, and is lit while you are
+    btn.textContent = (own.viewName && own.viewName()) || (zoomed() ? viewLabel() : t('view'));
+    btn.classList.toggle('zoomed', zoomed());
+    $('viewSideSeg')?.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === state.viewSide)));
+    $('zoomGrid').replaceChildren(...ZOOMS.map((z, i) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'zchip'; b.dataset.zoom = z.key;
+      b.setAttribute('aria-pressed', String(state.view === z.key || ZOOM[state.view].parent === z.key));
+      b.disabled = zoomCount(z.key, state.viewSide) === 0;
+      b.title = z.key === 'all' ? t('zoom_key1_title') : t(z.rightFirst && settings.sides !== false ? 'zoom_key_side_title' : 'zoom_key_title', { k: (i + 1) % 10 });
+      const l = document.createElement('span'); l.textContent = zoomLabel(z.key);
+      const k = document.createElement('kbd'); k.textContent = String((i + 1) % 10);
+      b.append(l, k); return b;
+    }));
+    own.renderZoom?.();
+  }
+  $('viewBtn').addEventListener('click', () => toggleSheet('view'), { signal: sig });
+  $('closeView').addEventListener('click', () => setSheet(null), { signal: sig });
+  $('zoomGrid').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-zoom]'); if (!b || b.disabled) return;
+    const z = ZOOM[b.dataset.zoom];
+    let side = zoomCount(z.key, state.viewSide) ? state.viewSide : 'both';
+    if (z.rightFirst && settings.sides !== false && side === 'both' && state.view !== z.key && zoomCount(z.key, 'right')) side = 'right';
+    setView(z.key, side);
+    sound.play('zoom');
+    closeViewSheetOnPhone();
+  }, { signal: sig });
+  $('viewSideSeg')?.addEventListener('click', (e) => {   // (settings.sides: false = nothing here has a left and right; no such buttons)
+    const v = e.target.closest('button')?.dataset.v; if (!v || !zoomCount(state.view, v)) return;
+    setView(state.view, v); sound.play('zoom');
+  }, { signal: sig });
+  // number keys: 1 whole body … 0 feet; pressing the same key again steps through both → left → right (right first
+  // where an area is marked rightFirst: right → both → left)
+  function zoomKey(i) {
+    const z = ZOOMS[i]; if (!z) return;
+    let side = z.rightFirst && settings.sides !== false ? 'right' : 'both';   // (settings.zooms rightFirst: see ZOOMS)
+    if (settings.sides !== false && state.view === z.key) side = { both: 'left', left: 'right', right: 'both' }[state.viewSide];
+    if (z.key === 'all' && state.view === 'all') side = 'both';
+    for (let tries = 0; tries < 3 && !zoomCount(z.key, side); tries++) side = { both: 'left', left: 'right', right: 'both' }[side];
+    if (!zoomCount(z.key, side)) { toast(t('not_in_quiz', { area: zoomLabel(z.key) })); return; }
+    setView(z.key, side); sound.play('zoom');
+    if (state.clean || narrow()) toast(t('zoom_toast', { view: viewLabel() }));   // otherwise the View card already shows it
+  }
+
+  /* ---------------- voice commands ---------------- */
+  // Say an area, optionally with a side: "knee", "left shoulder", "spine", "whole body", "zoom out"
+  // (settings.voiceAreas: the words for each zoom area). Voice also reaches the areas that have no chip.
+  // A command only fires when the whole phrase is a command, so narration like "the knee has four ligaments"
+  // never moves the camera. Uses the browser's own speech recognition (Chrome, Edge, Safari; not Firefox).
+  const VOICE_AREAS = settings.voiceAreas;
+  // Sound-alikes trusted only next to "left" / "right": on their own they're ordinary words.
+  const VOICE_SIDED_ONLY = settings.voiceSidedOnly || {};
+  const VOICE_SIDES = { left: 'left', lift: 'left', right: 'right', write: 'right', rite: 'right', wright: 'right', both: 'both' };
+  const voiceForm = (s) => s.replace(/[^a-z]/g, '').replace(/s$/, '');   // "Rib cage" = "ribcages" = "ribcage"
+  const VOICE_LOOKUP = new Map(), VOICE_LOOKUP_SIDED = new Map();
+  for (const [k, list] of Object.entries(VOICE_AREAS)) for (const a of list) VOICE_LOOKUP.set(voiceForm(a), k);
+  for (const [k, list] of Object.entries(VOICE_SIDED_ONLY)) for (const a of list) VOICE_LOOKUP_SIDED.set(voiceForm(a), k);
+  const VOICE_FILLER = new Set(['ok', 'okay', 'um', 'uh', 'so', 'now', 'and', 'hey', 'alright']);
+  const VOICE_PREFIX = new Set(['zoom', 'in', 'on', 'to', 'into', 'onto', 'show', 'me', 'go', 'view', 'look', 'at', 'focus', 'the']);
+
+  // -> { key, side } or null. side is 'both' unless left / right was said.
+  function parseVoice(raw) {
+    let w = String(raw).toLowerCase().replace(/[^a-z\s]/g, ' ').split(/\s+/).filter(Boolean);
+    while (w.length && VOICE_FILLER.has(w[0])) w.shift();
+    while (w.length && (w[w.length - 1] === 'please' || w[w.length - 1] === 'thanks')) w.pop();
+    const said = own.voiceParse && own.voiceParse(w);   // an atlas's own commands ("take it apart")
+    if (said) return said;
+    const direct = VOICE_LOOKUP.get(voiceForm(w.join('')));
+    if (direct) return { key: direct, side: 'both' };   // e.g. "zoom out", said before "zoom" is treated as a prefix
+    while (w.length > 1 && VOICE_PREFIX.has(w[0])) w.shift();
+    let side = null, saidSide = false;
+    if (w.length && VOICE_SIDES[w[0]]) {                 // "left foot", "left side of the spine", "both feet"
+      side = VOICE_SIDES[w.shift()];
+      while (w.length && ['side', 'sides', 'of', 'the'].includes(w[0])) { saidSide = saidSide || w[0].startsWith('side'); w.shift(); }
+    } else {                                             // "foot left", "rib cage on the right side"
+      if (w.length > 1 && /^sides?$/.test(w[w.length - 1])) { w.pop(); saidSide = true; }
+      if (w.length > 1 && VOICE_SIDES[w[w.length - 1]]) {
+        side = VOICE_SIDES[w.pop()];
+        while (w.length > 1 && ['on', 'the'].includes(w[w.length - 1])) w.pop();
+      } else if (saidSide) return null;
+    }
+    if (!w.length) return side && saidSide && settings.sides !== false ? { key: state.view, side } : null;   // "left side": same area, that side
+    const f = voiceForm(w.join(''));
+    const key = VOICE_LOOKUP.get(f) || (side && side !== 'both' ? VOICE_LOOKUP_SIDED.get(f) : null);
+    return key ? { key, side: side || 'both' } : null;
+  }
+
+  const SpeechRec = window.SpeechRecognition || window.webkitSpeechRecognition;
+  // Safari runs one phrase per session (its continuous mode keeps adding to a single transcript), so it restarts after each.
+  const VOICE_ONE_SHOT = /^((?!chrome|chromium|crios|android|edg|fxios).)*safari/i.test(navigator.userAgent);
+  const voice = { on: false, rec: null, startedAt: 0, gotResult: false, quickEnds: 0, fired: new Map(), steady: 0, restart: 0 };
+  function voiceStatus(text, kind) {
+    const el = $('voiceHeard');
+    el.textContent = text; el.className = 'voice-heard' + (kind ? ' ' + kind : ''); el.hidden = !text;
+  }
+  function setVoice(on, reason) {
+    if (on && !SpeechRec) {
+      toast(t('voice_need'), 'bad');
+      return;
+    }
+    voice.on = on;
+    $('voiceBtn').setAttribute('aria-pressed', String(on));
+    clearTimeout(voice.restart); clearTimeout(voice.steady);
+    if (on) {
+      voice.quickEnds = 0;
+      voiceStatus(t('voice_listening'));
+      voiceStart();
+    } else {
+      const rec = voice.rec; voice.rec = null;
+      if (rec) { try { rec.abort(); } catch (e) { /* already stopped */ } }
+      voiceStatus(reason || '', reason ? 'bad' : '');
+      if (reason) toast(reason, 'bad');
+    }
+  }
+  function voiceStart() {
+    if (!voice.on || voice.rec || document.hidden) return;
+    const rec = new SpeechRec();
+    rec.lang = /^en\b/i.test(navigator.language || '') ? navigator.language : 'en-US';
+    rec.continuous = !VOICE_ONE_SHOT;
+    rec.interimResults = true;
+    rec.maxAlternatives = 3;
+    voice.rec = rec; voice.fired = new Map(); voice.startedAt = performance.now(); voice.gotResult = false;
+    rec.onresult = (e) => { if (voice.rec === rec) onVoiceResult(e, rec); };
+    rec.onerror = (e) => {
+      if (voice.rec !== rec) return;
+      const stop = {
+        'not-allowed': 'voice_not_allowed', 'service-not-allowed': 'voice_service',
+        'audio-capture': 'voice_no_mic', 'language-not-supported': 'voice_lang',
+      }[e.error];
+      if (stop) { setVoice(false, t(stop)); return; }
+      if (e.error === 'network') voiceStatus(t('voice_network'), 'bad');
+      // 'no-speech' and 'aborted' are routine: the end handler restarts listening
+    };
+    rec.onend = () => {
+      if (voice.rec !== rec) return;
+      voice.rec = null;
+      if (!voice.on) return;
+      // keep listening; back off if the recognizer keeps stopping straight away (offline, service trouble)
+      const quick = !voice.gotResult && performance.now() - voice.startedAt < 1500;
+      voice.quickEnds = quick ? voice.quickEnds + 1 : 0;
+      voice.restart = setTimeout(voiceStart, quick ? Math.min(8000, 250 * 2 ** voice.quickEnds) : 60);
+    };
+    try { rec.start(); } catch (err) { voice.rec = null; voice.restart = setTimeout(voiceStart, 500); }
+  }
+  function onVoiceResult(e, rec) {
+    voice.gotResult = true;
+    for (let i = e.resultIndex; i < e.results.length; i++) {
+      const r = e.results[i];
+      const alts = []; for (let j = 0; j < r.length; j++) alts.push(String(r[j].transcript || '').trim());
+      const text = alts[0] || '';
+      if (!text) continue;
+      let cmd = null; for (const a of alts) if ((cmd = parseVoice(a))) break;
+      const prev = voice.fired.get(i);
+      clearTimeout(voice.steady);
+      if (r.isFinal) {
+        if (cmd && !(prev && prev.key === cmd.key && (settings.sides === false || prev.side === cmd.side) && prev.act === cmd.act)) voiceDo(cmd, text);
+        else if (!cmd && !prev) voiceStatus(t('voice_not_cmd', { text }));
+        voice.fired.set(i, cmd || prev || { key: null });
+      } else if (!prev) {
+        voiceStatus(t('voice_partial', { text }));
+        // act before the browser finalises the phrase if the words so far are a command and stay that way briefly
+        if (cmd) voice.steady = setTimeout(() => { if (voice.rec === rec && !voice.fired.has(i)) { voice.fired.set(i, cmd); voiceDo(cmd, text); } }, 350);
+      }
+    }
+  }
+  function voiceDo(cmd, text) {
+    if (pendingConfirm) return;   // the end-test question is up: ignore speech
+    if (own.voiceDo && own.voiceDo(cmd, text)) return;   // one of the atlas's own (it says so by returning true)
+    let side = settings.sides === false ? 'both' : cmd.side;
+    if (!zoomCount(cmd.key, side)) side = 'both';
+    if (!zoomCount(cmd.key, side)) { voiceStatus(t('voice_not_in_quiz', { text, area: zoomLabel(cmd.key) }), 'bad'); return; }
+    if (state.view === cmd.key && state.viewSide === side) frameSection(); else { setView(cmd.key, side); sound.play('zoom'); }
+    voiceStatus(t('voice_did', { text, view: viewLabel() }), 'ok');
+    if (state.clean || narrow()) toast(t('zoom_toast', { view: viewLabel() }));
+  }
+  $('voiceBtn').addEventListener('click', () => setVoice(!voice.on), { signal: sig });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden && voice.on && !voice.rec) voiceStart(); }, { signal: sig });
+  /* Move the camera only when the item would be hard to see: too small, off-screen, or too big. */
+  const tmpV = new THREE.Vector3();
+  function projectPx(p) {
+    tmpV.copy(p).project(camera);
+    return { x: (tmpV.x + 1) / 2 * layout.w, y: (1 - tmpV.y) / 2 * layout.h, behind: tmpV.z > 1 };
+  }
+  function pxPerMeterAt(p) {
+    const d = camera.position.distanceTo(p);
+    return layout.fullH / (2 * d * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
+  }
+  function inFree(pt, margin = 30) {
+    return !pt.behind && pt.x > layout.left + margin && pt.x < layout.w - layout.right - margin && pt.y > layout.top + margin && pt.y < layout.h - layout.bottom - margin;
+  }
+  /* Standard views. Every piece has one: the zoom area it belongs to, at the same distance as that area's 1–0 key,
+     looked at from the side it is best seen from (set in the atlas's data: front, back, its own side, the other side, the top
+     of the foot, the sole, or from under the chin). Limbs are framed one side at a time; the head and torso whole.
+     Stepping to a piece moves the camera only when the area or angle changes or the piece is off screen, so a view you
+     rotated by hand is kept while you stay in that area. */
+  // (the areas framed one side at a time: those marked `one`, unless settings.oneSideViews lists them)
+  const ONE_SIDE_AREAS = new Set(settings.oneSideViews || ZOOMS.concat(ZOOMS_VOICE).filter(z => z.one).map(z => z.key));
+  let autoView = '';   // the standard view the camera last moved to; cleared by any other framing
+  function areaFor(d) {
+    // the smallest area the piece is in: a voice-only area that is part of another (the foot), then a part of a region
+    // (with a chip, or voice-only), then a whole region. settings.voiceAreasInViews = false: only areas with a chip.
+    // settings.areaBySection (Bone): by the part of the map alone, whatever an area's `match` says
+    if (settings.areaBySection) return ZOOMS.find(z => z.sec.includes('/') && inSection(d, z.sec)) || ZOOMS.find(z => z.key !== 'all' && inSection(d, z.sec)) || ZOOM.all;
+    const spoken = settings.voiceAreasInViews === false ? [] : ZOOMS_VOICE;
+    return spoken.find(z => z.match && inView(d, z.key, 'both'))
+      || ZOOMS.find(z => z.key !== 'all' && z.sec.includes('/') && inView(d, z.key, 'both'))
+      || spoken.find(z => z.sec.includes('/') && inView(d, z.key, 'both'))
+      || ZOOMS.find(z => z.key !== 'all' && inView(d, z.key, 'both'))
+      || spoken.find(z => inView(d, z.key, 'both'))
+      || ZOOM.all;
+  }
+  const sideOf = (r) => r.data.side === 'L' ? 'left' : r.data.side === 'R' ? 'right' : null;
+  function standardView(members, focus) {
+    const f = focus || members[0];
+    const z = areaFor(f.data);
+    // the piece's own side; for a left + right pair, whichever is nearer to where the camera is looking
+    const sided = members.filter(sideOf);
+    const pick = focus && sideOf(focus) ? focus
+      : sided.length ? sided.reduce((b, r) => r.center.distanceTo(controls.target) < b.center.distanceTo(controls.target) ? r : b) : null;
+    let side = ONE_SIDE_AREAS.has(z.key) && pick ? sideOf(pick) : 'both';
+    if (!zoomCount(z.key, side)) side = 'both';
+    const v = UNIT[f.data.unit].view, own = pick ? sideOf(pick) : 'left';
+    // 'side' looks at the piece's own side, 'medial' from the body's midline side (the other side of the body)
+    const turn = v === 'side' ? own : v === 'medial' ? 'medial_' + own[0] : v === 'front' ? null : v === 'below' ? 'chin'
+      : VIEW_DIRS[v + '_' + own[0]] ? v + '_' + own[0] : v;
+    return { key: z.key, side, turn };
+  }
+  function onScreen(members, focus) {
+    const t = focus || members.reduce((b, r) => r.radius > b.radius ? r : b, members[0]);
+    const p = projectPx(t.center);
+    return !p.behind && inFree(p, 20) && t.radius * pxPerMeterAt(t.center) >= 8;
+  }
+  // Bring the piece(s) being shown into view: a study step, a practice reveal, a search result.
+  function showBones(members, focus) {
+    if (!members.length) return;
+    if (own.showBones) return own.showBones(members, focus);
+    if (zoomed()) { if (!onScreen(members, focus)) frameSection(); return; }   // keep the zoom area the person picked
+    const v = standardView(members, focus), id = [v.key, v.side, v.turn].join('|');
+    if (id === autoView && onScreen(members, focus)) return;
+    const sph = scopeSphere(v.key, v.side);
+    flyTo(sph.center, fitDistance(Math.max(sph.radius, 0.02)), v.turn ? VIEW_DIRS[v.turn] : zoomDir(v.key, v.side));
+    autoView = id;
+  }
+  document.querySelectorAll('[data-view]').forEach(b => b.addEventListener('click', () => {
+    const t = controls.target.clone();
+    flyTo(t, camera.position.distanceTo(t), VIEW_DIRS[b.dataset.view]);
+    closeViewSheetOnPhone();
+  }, { signal: sig }));
+
+  /* ---------------- UI rendering ---------------- */
+  function fmtTime(ms) { const s = Math.floor(ms / 1000); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; }
+  // Long names shrink to fit on one line (down to 45%, never below 14px) so the prompt is the same height for every
+  // question. 45% leaves room for the longest German names, e.g. "Concha nasalis inferior links (untere Nasenmuschel)".
+  function fitName() {
+    const el = $('pName');
+    el.style.fontSize = ''; el.style.whiteSpace = 'nowrap';
+    const base = parseFloat(getComputedStyle(el).fontSize) || 28;
+    el.style.lineHeight = (base * 1.1).toFixed(1) + 'px';
+    const avail = el.clientWidth;
+    if (!avail) return;
+    const min = Math.min(base, Math.max(14, base * 0.45));
+    let size = base;
+    for (let i = 0; i < 6 && el.scrollWidth > avail + 1 && size > min; i++) {
+      size = Math.max(min, size * (avail / el.scrollWidth) * 0.98);
+      el.style.fontSize = size.toFixed(1) + 'px';
+    }
+    // still too long (a Latin name with its English beside it): two lines of the small size, set close, which take
+    // about the height of one line at the full size
+    if (el.scrollWidth > avail + 1) { el.style.whiteSpace = 'normal'; el.style.lineHeight = (size * 1.2).toFixed(1) + 'px'; }
+  }
+  function setTip(text) { const t = $('pTip'); t.hidden = !text; t.textContent = text || ''; }
+  // Study: a few labelled lines about the piece (settings.noteRows: which, in what order), from the notes in the data.
+  // A branch without its own note uses its group's. In another language each line comes from the language's file
+  // (lang/<code>.json: notes, key -> the same lines), else it stays English.
+  function noteFor(key) {
+    const k = DATA.notes[key] ? key : UNIT[key] && DATA.notes[UNIT[key].group] ? UNIT[key].group : null;
+    if (!k) return null;
+    const own = named().notes?.[k] || {};
+    return Object.fromEntries(Object.entries(DATA.notes[k]).map(([row, text]) => [row, own[row] || text]));
+  }
+  function setNote(note) {
+    const el = $('pTip'); el.hidden = false;
+    const parts = [];
+    const rows = settings.noteRows.filter(k => note[k]);
+    rows.forEach((k, i) => {
+      const b = document.createElement('b'); b.textContent = t((settings.noteLabelPrefix || '') + k) + ' ';
+      parts.push(b, document.createTextNode(note[k] + ' '));
+      if (i < rows.length - 1 && settings.noteBreaks !== false) parts.push(document.createElement('br'));   // a row to a line (noteBreaks: false runs them on)
+    });
+    el.replaceChildren(...parts);
+  }
+  /** @type {{ NAMES: [string, string][][], OF: Record<string, number> } | null} */
+  let meanings = null;   // (settings.words: this atlas's words.js, once loaded)
+  // A piece's name word by word, each with what it means (where the words have a meaning: plain English shows as it is)
+  // The words of a piece's name with their meanings (nameWords), where the Meanings chip is on and the language is
+  // English: null where there are none to show
+  function wordsOf(key, text) {
+    if (!meanings || !state.words || lang.code !== 'en') return null;
+    const i = meanings.OF[key], ws = i === undefined ? null : meanings.NAMES[i];
+    return ws && ws.some(w => w[1]) ? nameWords(text, ws) : null;
+  }
+  // Name it's copy step, in Learn: what the words of the name on show mean, under the words of the answer line, each
+  // centred under its word's letters where there's room. Where there isn't (a long name on a phone), placeLabels pushes
+  // them apart in order or puts every other one on a second row; a dot between two that end up close.
+  let answerWords = null;   // the words with a meaning, of the name on show; null: none shown
+  function placeGloss() {
+    const el = $('answerGloss');
+    if (!el) return;
+    const slots = $('answerSlots').children;
+    el.hidden = !answerWords || !slots.length;
+    if (el.hidden) { el.replaceChildren(); delete el.dataset.fit; return; }
+    const words = /** @type {{ start: number, end: number, means: string }[]} */ (answerWords);
+    const spans = words.map((w) => { const g = document.createElement('span'); g.className = 'g'; g.textContent = w.means; return g; });
+    el.replaceChildren(...spans);
+    const box = el.getBoundingClientRect(), gap = 12;
+    const labels = words.map((w, i) => {
+      const lo = slots[w.start].getBoundingClientRect().left - box.left, hi = slots[w.end - 1].getBoundingClientRect().right - box.left;
+      return { lo, hi, c: (lo + hi) / 2, w: spans[i].offsetWidth };
+    });
+    const r = placeLabels(labels, el.clientWidth, gap);
+    el.dataset.fit = r.how;
+    el.style.setProperty('--rows', String(r.rows));
+    r.at.forEach((p, i) => { spans[i].style.left = p.x.toFixed(1) + 'px'; spans[i].style.top = `calc(${p.row} * var(--row-h))`; });
+    for (let i = 0; i < labels.length; i++) {
+      const k = i + r.rows;   // the next label on the same row
+      if (k >= labels.length) break;
+      const end = r.at[i].x + labels[i].w, space = r.at[k].x - end;
+      if (space > gap + 4) continue;
+      const dot = document.createElement('i'); dot.textContent = '·';
+      dot.style.left = (end + space / 2).toFixed(1) + 'px'; dot.style.top = `calc(${r.at[i].row} * var(--row-h))`;
+      el.append(dot);
+    }
+  }
+  // The name on the card. A hint (the Hints chip: an everyday name, what it does) is split off the name into a tag
+  // under it, so the name itself stays short; with the Meanings chip, each word of the name has its meaning under it.
+  // key: the piece named (its group or unit); text: its name as the items have it (label()); withWords: meanings
+  // wanted here (Explore, and Learn while the piece is being learnt). Anything else (a message) is set as text.
+  function setName(key, text, withWords) {
+    const el = $('pName');
+    let title = text, hint = '';
+    for (const o of [DATA.groups[key], UNIT[key]]) {
+      if (!o) continue;
+      const [n, tech] = names(o);
+      if (text !== (state.hints ? n : tech)) continue;
+      if (state.hints && n !== tech && n.startsWith(tech)) { title = tech; hint = n.slice(tech.length).trim().replace(/^\((.*)\)$/, '$1'); }
+      break;
+    }
+    $('pHint').textContent = hint; $('pHint').hidden = !hint;
+    const words = withWords ? wordsOf(key, title) : null;
+    if (!words) { el.textContent = title; return; }
+    const cols = [];
+    for (const { word, means, first } of words) {
+      const c = document.createElement('span'); c.className = 'nw';
+      const w = document.createElement('span'); w.className = 'w'; w.textContent = word; c.append(w);
+      if (means) { const g = document.createElement('span'); g.className = 'g'; g.textContent = means; c.append(g); }
+      if (first && cols.length) cols.push(' ');
+      cols.push(c);
+    }
+    el.replaceChildren(...cols);
+  }
+  function activeDetailKey() {
+    if (state.mode === 'study' && study && !study.cleared) {
+      const it = study.peek || study.items?.[study.index];
+      return it?.key || null;
+    }
+    if (review && callout.item && callout.anchorId) {
+      const rec = bones.get(callout.anchorId);
+      if (rec) return state.set === 'all' || settings.reviewNamesPiece ? rec.data.unit : rec.data.group;
+    }
+    return null;
+  }
+  function syncDetailsBtn() {
+    const btn = $('aiBtn');
+    if (!btn) return;
+    const lockedInTest = state.mode === 'test' && !!session && !session.end && !review;
+    btn.hidden = lockedInTest || !settings.onOpenAi;
+  }
+  $('aiBtn')?.addEventListener('click', () => {
+    if (settings.onOpenAi) settings.onOpenAi();
+  }, { signal: sig });
+
+  function getAiContext() {
+    const k = activeDetailKey();
+    const obj = k ? (DATA.groups?.[k] || UNIT?.[k]) : null;
+    const statsMap = store.get('stats', {}) || {};
+    const weakStructures = Object.entries(statsMap)
+      .filter(([, h]) => Array.isArray(h) && h[1] > 0)
+      .sort((a, b) => (b[1][1] || 0) - (a[1][1] || 0))
+      .slice(0, 5)
+      .map(([sk, h]) => {
+        const so = DATA.groups?.[sk] || UNIT?.[sk];
+        return {
+          key: sk,
+          name: so ? String(so.tech || so.name || sk) : sk,
+          right: Number(h[0] || 0),
+          wrong: Number(h[1] || 0),
+        };
+      });
+
+    return {
+      route: 'study',
+      moduleId: settings.id,
+      moduleTitle: $('toolName')?.textContent?.trim() || settings.id,
+      mode: state.mode,
+      quizActive: state.mode === 'test' && !!session && !session.end && !review,
+      sectionLabel: sectionLabel(),
+      selectedKey: k || undefined,
+      selectedName: obj ? String(obj.tech || obj.name) : undefined,
+      xray: !!state.xray,
+      peel: !!state.peel,
+      layer: state.layer,
+      weakStructures,
+    };
+  }
+
+  function captureSnapshot() {
+    try {
+      renderer.render(scene, camera);
+      return canvas.toDataURL('image/png');
+    } catch {
+      return undefined;
+    }
+  }
+
+  // A piece not yet answered right (in Learn or a test, either kind of question): still being learnt
+  const isNew = (key) => !(store.get('stats', {})[key]?.[0] > 0);
+  function renderPrompt() { renderPromptText(); syncDetailsBtn(); fitName(); fitAnswer(); }
+  function renderPromptText() {
+    const pr = $('prompt');
+    $('pHint').hidden = true;
+    answerWords = null;
+    pr.classList.toggle('is-reveal', !!session && session.phase === 'reveal');
+    const q = isolated() ? session.name : null;   // a Name it question: the answer box takes the name's place
+    if (NAME) {
+      $('answer').hidden = !q; $('pName').hidden = !!q;
+      pr.classList.toggle('is-right', !!q && (q.verdict === 'right' || q.verdict === 'close'));
+      pr.classList.toggle('is-wrong', !!q && q.verdict === 'wrong');
+      pr.classList.toggle('has-note', !!q && !!q.wrong && !q.verdict);
+      pr.classList.toggle('is-fix', !!q && !!q.fix);
+    }
+    const secLabel = picked === 'due' ? t('rail_due') : sectionLabel();
+    if (state.mode === 'study') {
+      if (own.prompt && own.prompt()) return;
+      if (!study || !study.items.length) {
+        $('pEyebrow').textContent = t('mode_study'); $('pName').textContent = t('nothing_to_study'); $('pMeta').textContent = secLabel; setTip(''); return;
+      }
+      // (after Esc nothing is selected, unless a piece outside the set has been clicked since: that piece shows)
+      if (study.cleared && !study.peek && settings.deselectKeepsPlace) {
+        $('pEyebrow').textContent = t('study_eyebrow', { sec: secLabel }); $('pName').textContent = t('study_none');
+        $('pMeta').textContent = t('x_of_y', { a: study.index + 1, b: study.items.length });
+        setTip(''); $('pBar').style.width = (100 * (study.index + 1) / study.items.length).toFixed(1) + '%'; return;
+      }
+      if (study.cleared && !study.peek) {
+        $('pEyebrow').textContent = t('mode_study'); $('pName').textContent = secLabel; $('pMeta').textContent = t('cleared_meta'); setTip(sectionTip()); $('pBar').style.width = '0%'; return;
+      }
+      const it = study.peek || study.items[study.index];
+      $('pEyebrow').textContent = t('study_eyebrow', { sec: secLabel });
+      setName(it.key, it.name, true);
+      $('pMeta').textContent = study.peek ? t('peek_meta', { all: DATA.counts.all }) : t('x_of_y', { a: study.index + 1, b: study.items.length });
+      const note = noteFor(it.key);
+      // (the Notes switch: off, the card is the name alone; on, the piece's notes, or the part's tip where it has none)
+      if (!state.notes) $('pTip').hidden = true; else if (note) setNote(note); else setTip(sectionTip());
+      $('pBar').style.width = (100 * (study.index + 1) / study.items.length).toFixed(1) + '%';
+      return;
+    }
+    setTip('');
+    if (!session) return;
+    const test = state.mode === 'test';
+    if (!session.total) {
+      $('pEyebrow').textContent = t(test ? 'mode_test' : 'mode_practice'); $('pName').textContent = t('no_bones'); $('pMeta').textContent = secLabel; return;
+    }
+    $('review').hidden = !review; $('pBarWrap').hidden = !!review; $('skipBtn').hidden = !!review || naming();
+    showReviewing();
+    if (review) {
+      $('pEyebrow').textContent = `${t(test ? 'test_complete' : 'set_learned')} · ${secLabel}`;   // (the rest is the result block: #review)
+      return;
+    } else if (!session.current) {
+      $('pEyebrow').textContent = t(test ? 'test_finished' : 'set_learned');
+      $('pName').textContent = t('x_of_y', { a: session.total - session.everMissed.size, b: session.total });
+    } else if (q) {
+      // (a new name, shown to be copied, says so)
+      $('pEyebrow').textContent = t(q.fix ? 'name_fix' : q.verdict ? 'name_' + q.verdict : q.start >= HINTS && q.level >= HINTS ? 'name_copy' : 'name_eyebrow');
+      renderAnswer();
+    } else if (session.phase === 'reveal') {
+      $('pEyebrow').textContent = t('reveal_eyebrow');
+      setName(session.current.key, session.current.name, !test);
+    } else {
+      // (meanings with the question only while the piece is new: once it has been found, the name alone)
+      $('pEyebrow').textContent = t('find_the');
+      setName(session.current.key, session.current.name, !test && isNew(session.current.key));
+    }
+    // (Name it, in Learn: while the name is on show to copy, what its words mean, under them; never while it is being
+    // recalled, where they would give it away, nor once it is answered)
+    if (!test && q && session.current && q.level >= HINTS && !q.verdict && (!q.fix || q.fix.target === q.answer)) answerWords = wordsOf(session.current.key, q.answer)?.filter(w => w.means) || null;
+    const answered = session.total - session.queue.length - (session.current ? 1 : 0);
+    $('pMeta').textContent = `${secLabel} · ${test ? t('answered', { a: answered, t: session.total }) : t('learned', { a: session.done, t: session.total })}`;
+    // (after a wrong answer in Practice: what was typed, until the next key)
+    if (q && q.wrong && !q.verdict) $('pMeta').textContent = t('name_not', { text: q.wrong.length > 34 ? q.wrong.slice(0, 33) + '…' : q.wrong });
+    // (a near miss being typed again: what was typed, with its slips marked; a miss in a test: how to go on)
+    if (q && q.fix) showTyped(q.fix);
+    else if (q && q.hold) $('pMeta').textContent = t('name_enter');
+    const frac = state.mode === 'test' ? answered / session.total : session.done / session.total;
+    $('pBar').style.width = (100 * frac).toFixed(1) + '%';
+    // (the Notes switch in Learn: the piece's notes once its answer is shown, in Find it after a miss or a skip, in
+    // Name it while the name is on show. Never with the question, where they would give it away, and never in a test)
+    if (state.notes && state.mode === 'practice' && session.current && (q ? q.level >= HINTS : session.phase === 'reveal')) {
+      const note = noteFor(session.current.key);
+      if (note && settings.noteRows.some(k => note[k])) setNote(note);
+    }
+  }
+  // "You typed: gastrocnem(e)us": the letters that were wrong or too many in red, a red mark where one is missing
+  function showTyped(fix) {
+    const [before, after = ''] = t('name_typed', { text: '\u0001' }).split('\u0001');
+    const typed = document.createElement('span'); typed.className = 'typed';
+    const chars = [...fix.typed], m = fix.marks;
+    const gap = () => { const g = document.createElement('i'); g.className = 'gap'; return g; };
+    chars.forEach((ch, k) => {
+      if (m && m.gaps[k]) typed.append(gap());
+      if (m && m.typed[k]) { const b = document.createElement('b'); b.textContent = ch; typed.append(b); } else typed.append(ch);
+    });
+    if (m && m.gaps[chars.length]) typed.append(gap());
+    $('pMeta').replaceChildren(before, typed, after);
+  }
+  let promptTimer = 0;
+  function pulsePrompt(kind) {
+    const pr = $('prompt'); pr.classList.remove('is-ok', 'is-bad'); pr.classList.add(kind === 'ok' ? 'is-ok' : 'is-bad');
+    clearTimeout(promptTimer); promptTimer = setTimeout(() => pr.classList.remove('is-ok', 'is-bad'), 600);
+  }
+  // While a result shows, its numbers are in the result block: the score boxes go back to nothing, greyed out as in
+  // Explore (on a phone, where they sit right under the result, they go: body.reviewing), and the name's own lines
+  // make way for the block (.prompt.is-review).
+  function showReviewing() {
+    const on = !!review && !$('review').hidden;
+    $('prompt').classList.toggle('is-review', on); document.body.classList.toggle('reviewing', on);
+    if (!on) $('rBest').hidden = true;
+    $('stats').classList.toggle('is-off', state.mode === 'study' || on);
+  }
+  function syncEndButtons() {
+    const active = state.mode !== 'study' && !!session && !session.end && !review;
+    const el = $('endPanelBtn');
+    if (!el) return;
+    el.hidden = !active;
+    const span = el.querySelector('span');
+    if (span) span.textContent = state.mode === 'test' ? 'End test' : 'Finish';
+  }
+  function renderStats() {
+    const s = review ? null : session;
+    const streak = s ? s.streak : 0;
+    $('sAcc').textContent = s && s.attempts ? t('pct', { n: Math.round(100 * s.correct / s.attempts) }) : '–';
+    $('sStreak').textContent = String(streak);
+    $('stats').dataset.lit = streak > 0 ? 'true' : 'false';
+    if (!s) $('sTime').textContent = '0:00';
+    syncEndButtons();
+    streamOut();
+  }
+  // Stream mode (/js/stream.js, on a page that loads it, turned on at /stream/ in one browser): what the score boxes,
+  // the progress bar and "You know N of M" say, sent to OBS for the stream's overlay (/stream/overlay.html). Off, as
+  // for every visitor, nothing is sent and nothing on the page changes.
+  function streamOut() {
+    if (!window.SiteStream || !SiteStream.on()) return;
+    const s = session, test = state.mode === 'test', quiz = !!s && state.mode !== 'study';
+    const answered = s ? s.total - s.queue.length - (s.current ? 1 : 0) : 0;
+    SiteStream.send({
+      tool: settings.id,
+      mode: state.mode, set: sectionLabel(),
+      done: quiz ? (test ? answered : s.done) : 0, total: quiz ? s.total : 0,
+      accuracy: quiz && s.attempts ? s.correct / s.attempts : null,
+      streak: quiz ? s.streak : 0, top: quiz ? s.top : 0,
+      ms: quiz ? Math.max(0, Math.round((s.end || s.pausedAt || performance.now()) - s.start)) : 0,
+      running: quiz && !s.end && !s.pausedAt,
+      finished: !!review, score: review ? review.ok : null,
+      know: knowNow,
+    });
+  }
+  // The regions list. A click picks one region or part; Ctrl / ⌘-click, or a press held on a phone (there is no Ctrl
+  // there), adds one to what is picked or takes it off. Each region's parts are listed under it while it is open: the
+  // arrow beside a region opens or closes it without picking it, so parts of several regions can be picked together.
+  // A region is open while anything in it is picked, or once its arrow has opened it (railOpen, not saved).
+  const railOpen = new Set(partsOf(state.section).map(k => parseSection(k).region).filter(Boolean));
+  let railKeep = false;   // (the next drawing keeps the row where it is: a region added, or an arrow pressed)
+  function renderRail() {
+    const rail = $('rail'), scroll = rail.scrollLeft, top = rail.scrollTop, keep = railKeep; railKeep = false;
+    const mk = (sec, label, cls) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.dataset.sec = sec;
+      const l = document.createElement('span'); l.textContent = label;
+      const n = document.createElement('em'); n.textContent = String(countFor(sec));
+      b.append(l, n); return b;
+    };
+    // the title, and its "i": how to pick one, or several
+    const head = document.createElement('div'); head.className = 'sec-h rail-head';
+    const title = document.createElement('div'); title.className = 'rail-title'; title.textContent = t('rail_pick');
+    const help = document.createElement('button'); help.type = 'button'; help.className = 'help'; help.dataset.help = 'rail'; help.textContent = 'i';
+    help.setAttribute('aria-label', t('help_aria'));
+    head.append(title, help);
+    // (last, apart from the regions under a line, Due for review: a round of what is due across the whole atlas; its count
+    // is kept by markRail. On a phone it is the row's first chip: shell.css, .rail-review)
+    const due = document.createElement('button'); due.type = 'button'; due.className = 'rg rg-due'; due.dataset.due = '';
+    const dl = document.createElement('span'); dl.textContent = t('rail_due');
+    due.append(dl, document.createElement('em'));
+    const foot = document.createElement('div'); foot.className = 'rail-review'; foot.append(due);
+    const kids = [head, mk('all', t('whole_body'), 'rg')];
+    for (const r of DATA.regions) {
+      const subKeys = listedSubs(r.key), open = subKeys.length > 0 && railOpen.has(r.key);
+      const g = document.createElement('div'); g.className = 'rgroup' + (open ? ' open' : '');
+      const row = document.createElement('div'); row.className = 'rhead';
+      row.append(mk(r.key, regionLabel(r.key), 'rg'));
+      if (subKeys.length) {
+        const tog = document.createElement('button'); tog.type = 'button'; tog.className = 'rtog'; tog.dataset.tog = r.key;
+        tog.setAttribute('aria-expanded', String(open));
+        tog.setAttribute('aria-label', t(open ? 'rail_close' : 'rail_open', { region: regionLabel(r.key) }));
+        row.append(tog);
+      }
+      const subs = document.createElement('div'); subs.className = 'subs';
+      subs.append(...subKeys.map(k => mk(`${r.key}/${k}`, subLabel(k), 'sb')));
+      g.append(row, subs);
+      kids.push(g);
+    }
+    rail.replaceChildren(...kids, foot);
+    markRail();
+    rail.scrollTop = top;   // (a long list stays where it was scrolled to)
+    if (keep) rail.scrollLeft = scroll; else scrollRailToSelection();
+  }
+  // Which lines of the regions are pressed (Due for review, while a round of it is on, instead of the parts), which
+  // regions have some of their parts picked, and how many pieces are due now
+  function markRail() {
+    const rail = $('rail'), due = rail.querySelector('button[data-due]');
+    if (!due) return;
+    const parts = picked === 'due' ? [] : partsOf(state.section);
+    rail.querySelectorAll('button[data-sec]').forEach(b => {
+      const sec = /** @type {HTMLElement} */ (b).dataset.sec || '';
+      b.setAttribute('aria-pressed', String(parts.includes(sec)));
+      // (a region some of whose parts are picked: marked, so that a closed one still shows it)
+      if (b.classList.contains('rg') && REGION[sec]) b.classList.toggle('part', parts.some(k => k.startsWith(sec + '/')));
+    });
+    const n = dueKeys().length;
+    due.setAttribute('aria-pressed', String(picked === 'due'));
+    due.classList.toggle('has-due', n > 0);   // (its count a pill while anything is due)
+    due.querySelector('em').textContent = String(n);
+  }
+  // on phones the map is a scrolling row: keep the selected chip in view (from the start of the row where it fits there,
+  // so that Due for review, the first chip, stays in sight with Whole body)
+  function scrollRailToSelection() {
+    const rail = $('rail'), sel = rail.querySelector('[aria-pressed="true"]');
+    if (sel && rail.scrollWidth > rail.clientWidth) {
+      const rtl = document.documentElement.dir === 'rtl', r = rail.getBoundingClientRect(), s = sel.getBoundingClientRect();
+      const reach = rtl ? r.right - s.left - rail.scrollLeft : s.right - r.left + rail.scrollLeft;   // (how far into the row its far edge is; scrollLeft counts from the start, negative right to left)
+      if (reach <= rail.clientWidth - 24) rail.scrollLeft = 0;
+      else if (rtl) sel.scrollIntoView({ block: 'nearest', inline: 'center' });
+      else rail.scrollLeft = Math.max(0, s.left - r.left + rail.scrollLeft - 24);
+    }
+  }
+  // What picking a line does: alone, it is all that is picked; added (Ctrl / ⌘-click, a held press), it joins what is
+  // picked, or leaves it if it was there. Adding a part of a picked region takes that part out of the region; adding a
+  // region takes in its parts. Taking the last one off goes back to the whole map.
+  function pickedWith(sec, add) {
+    if (!add || sec === 'all') return sec;
+    const parts = picked === 'due' ? [] : partsOf(state.section).filter(k => k !== 'all');
+    const p = parseSection(sec);
+    let next;
+    if (parts.includes(sec)) next = parts.filter(k => k !== sec);
+    else if (p.sub && parts.includes(p.region)) next = parts.filter(k => k !== p.region).concat(listedSubs(p.region).filter(k => k !== p.sub).map(k => `${p.region}/${k}`));
+    else next = parts.filter(k => !(!p.sub && k.startsWith(sec + '/'))).concat(sec);
+    return normSection(next);
+  }
+  function pickSection(sec, add) {
+    const next = pickedWith(sec, add);
+    const p = parseSection(sec);
+    if (!add && !p.sub) railOpen.clear();   // (a region picked alone is the only one open, as a list of folders; a part picked alone leaves the open ones open)
+    if (p.region) railOpen.add(p.region);
+    for (const k of partsOf(next)) { const r = parseSection(k).region; if (r) railOpen.add(r); }
+    guardTest(next === state.section && picked !== 'due' ? t('what_restart') : t('what_section', { sec: sectionLabel(next) }), () => {
+      railKeep = add; setSection(next); startSession();
+    });
+  }
+  // (Ctrl / ⌘-click adds; so does a press held on a phone, and a Mac's Ctrl-click: shell/hold.js)
+  const railHold = holdToAdd($('rail'), 'button[data-sec]', (el) => pickSection(el.dataset.sec || 'all', true), sig);
+  $('rail').addEventListener('click', (e) => {
+    if (railHold.swallowClick()) return;   // (the click at the end of a held press, wherever it lands: it has added already)
+    if (e.target.closest('button[data-due]')) { startDue(); return; }
+    const tog = e.target.closest('button[data-tog]');
+    if (tog) {
+      const r = tog.dataset.tog;
+      if (railOpen.has(r)) railOpen.delete(r); else railOpen.add(r);
+      railKeep = true; renderRail(); return;
+    }
+    const b = e.target.closest('button[data-sec]'); if (!b) return;
+    pickSection(b.dataset.sec, e.ctrlKey || e.metaKey);
+  }, { signal: sig });
+
+  /* ---------------- confirm before throwing away a test in progress ---------------- */
+  // Practice isn't guarded: every practice answer is already saved to the per-piece history as you go.
+  function testInProgress() { return state.mode === 'test' && !!session && !session.end && !!session.current && session.attempts > 0; }
+  let pendingConfirm = null;
+  // Runs `action` right away, unless a test is under way: then it asks first. The clock stops while the question is up.
+  function guardTest(what, action) {
+    if (!testInProgress()) { action(); return; }
+    const answered = session.total - session.queue.length - 1;
+    $('confirmMsg').textContent = t('confirm_msg', { a: answered, n: session.total, sec: sectionLabel(), what });
+    pendingConfirm = { action, t0: performance.now() };
+    $('confirm').hidden = false;
+    $('confirmNo').focus();
+  }
+  function savePartialTestBeforeExit() {
+    if (!testInProgress() || !settings.onTestComplete) return;
+    const unreached = new Set();
+    if (session.current) unreached.add(session.current.key);
+    for (const it of session.queue) unreached.add(it.key);
+    const answeredCnt = session.items.length - unreached.size;
+    if (answeredCnt <= 0) return;
+
+    const modId = settings.moduleId || settings.slug || settings.id || 'anatomy';
+    const modTitle = $('toolName')?.textContent?.replace(/\s+/g, ' ').trim() || settings.title || modId;
+    const quizKind = NAME && state.quiz === 'name' ? 'name' : 'find';
+    const setModeLabel = state.set === 'all' ? 'All' : 'Core';
+    const secLabel = sectionLabel();
+    const okScore = session.correct;
+    const elapsedMs = Math.max(0, Math.round(performance.now() - session.start));
+
+    const details = session.items.map((it, idx) => {
+      const logged = session.itemLog?.get(it.key);
+      const isUnreached = unreached.has(it.key);
+      const wasMissed = session.everMissed.has(it.key);
+      return {
+        id: `${it.key}-${idx}`,
+        question: it.name,
+        userAnswer: logged
+          ? logged.userAnswer
+          : isUnreached
+            ? 'Exited before reaching'
+            : wasMissed
+              ? 'Missed'
+              : it.name,
+        correctAnswer: logged ? logged.expected : it.name,
+        status: logged ? logged.status : isUnreached ? 'unreached' : wasMissed ? 'incorrect' : 'correct',
+        moduleSlug: settings.moduleSlug || settings.slug || modId,
+        structureKey: it.key,
+      };
+    });
+
+    settings.onTestComplete({
+      testKey: `3d:${modId}:${quizKind}:${state.set}:${state.section || 'all'}`,
+      source: '3d_test',
+      moduleId: modId,
+      moduleTitle: modTitle,
+      title: `${modTitle} · ${secLabel}`,
+      mode: `${quizKind === 'name' ? 'Name it' : 'Find it'} · ${setModeLabel} · Exited (${answeredCnt}/${session.total})`,
+      score: okScore,
+      total: answeredCnt,
+      percentage: Math.round((100 * okScore) / answeredCnt),
+      durationMs: elapsedMs,
+      bestStreak: session.top || 0,
+      summary: `Exited early · ${answeredCnt} of ${session.total} answered (${okScore}/${answeredCnt} right)`,
+      details,
+    });
+  }
+  function closeConfirm(go) {
+    const p = pendingConfirm; if (!p) return;
+    pendingConfirm = null;
+    $('confirm').hidden = true;
+    if (go) {
+      savePartialTestBeforeExit();
+      setSheet(null);
+      p.action();
+    }
+    else if (session && !session.end && !session.pausedAt) session.start += performance.now() - p.t0;   // time spent deciding doesn't count
+  }
+  $('confirmYes').addEventListener('click', () => closeConfirm(true), { signal: sig });
+  $('confirmNo').addEventListener('click', () => closeConfirm(false), { signal: sig });
+  $('confirm').addEventListener('click', (e) => { if (e.target === $('confirm')) closeConfirm(false); }, { signal: sig });
+  $('homeLink').addEventListener('click', (e) => {
+    const leave = () => {
+      if (settings.onExit) settings.onExit();
+      else location.href = e.currentTarget.href;
+    };
+    if (!testInProgress()) {
+      if (settings.onExit) { e.preventDefault(); leave(); }
+      return;
+    }
+    e.preventDefault();
+    guardTest(t('what_leave'), leave);
+  }, { signal: sig });
+  function renderSegs() {
+    for (const [id, val] of [['modeSeg', state.mode], ['setSeg', state.set], ['soundSeg', soundOn() ? 'on' : 'off']]) {
+      $(id)?.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === val)));
+    }
+    const studying = state.mode === 'study';
+    // (the rows are the same in every mode, so the panel never changes shape: in Explore the kind of question is
+    // greyed out, not taken away)
+    if (NAME) {
+      $('quizBox').classList.toggle('is-off', studying);
+      $('quizSeg').querySelectorAll('button').forEach(b => { b.setAttribute('aria-pressed', String(!studying && b.dataset.v === state.quiz)); b.disabled = studying; });
+    } else $('quizBox').hidden = true;
+    if (settings.bodies) {   // how many there are depends on the body
+      const nMain = DATA.counts['main_' + state.sex.toLowerCase()], nAll = DATA.counts['all_' + state.sex.toLowerCase()];
+      $('setSeg').querySelector('[data-v="names"]').textContent = t('set_names', { n: nMain });
+      $('setSeg').querySelector('[data-v="all"]').textContent = t('set_all', { n: nAll });
+    }
+    // (Under the name: each chip on or off. Notes and meanings are Explore's, and Learn's while a piece is being learnt,
+    // never a test's; meanings are English only for now. Finding a piece by name is Explore's alone: in a question it
+    // would give the answer away)
+    const testing = state.mode === 'test';
+    $('showChips').querySelectorAll('button').forEach(b => {
+      const v = /** @type {HTMLElement} */ (b).dataset.v;
+      b.setAttribute('aria-pressed', String(!!state[v]));
+      /** @type {HTMLButtonElement} */ (b).disabled = testing && v !== 'hints';
+      if (v === 'words') /** @type {HTMLElement} */ (b).hidden = lang.code !== 'en';
+    });
+    const searchEl = $('search');
+    $('searchBox').classList.toggle('is-off', !studying);
+    searchEl.disabled = !studying;
+    if (!searchEl.dataset.origPh) searchEl.dataset.origPh = searchEl.placeholder || '';
+    searchEl.placeholder = studying ? (t('search_ph') === 'search_ph' ? searchEl.dataset.origPh : t('search_ph')) : 'Switch to Explore to search…';
+    if (!studying && searchEl.value) { searchEl.value = ''; $('searchList').replaceChildren(); }
+    $('placeSeg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === card.place)));
+    $('styleSeg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === card.style)));
+    document.querySelectorAll('.help').forEach(b => { b.hidden = !helpParts(b.dataset.help).length; });   // (a "?" with nothing to say)
+    if (!$('keys').hidden) renderKeys();
+    $('prevBtn').hidden = !studying; $('nextBtn').hidden = !studying; $('prompt').classList.toggle('stepping', studying);
+    $('skipBtn').hidden = studying || naming();   // (Name it has its own, beside the answer box)
+    $('skipBtn').textContent = t(state.mode === 'test' ? 'skip' : 'show_me');
+    $('stats').classList.toggle('is-off', studying || document.body.classList.contains('reviewing'));   // (the score stays where it is in Explore, greyed out: nothing appears or goes as the mode changes; and while a result shows, see showReviewing)
+  }
+  function renderBest() {
+    // Learn and Test: the best here in that mode. Explore: the best test here, so going through the regions shows
+    // where there is one to beat and where none has been taken.
+    const study = state.mode === 'study', b = store.get('best', {})[bestKey(study ? 'test' : state.mode)];
+    const el = $('best');
+    if (!b) { el.textContent = t(study ? 'best_test_none' : 'best_none'); return; }
+    el.innerHTML = t(study ? 'best_test' : 'best_here', { s: b.score, t: b.total, time: fmtTime(b.ms) });
+  }
+  function setMode(m, restart = true, playSound = true) {
+    if (playSound) sound.play('mode');
+    own.modeChanging?.(m);
+    state.mode = m; store.set('mode', m);
+    own.modeChanged?.(m);
+    renderSegs(); renderBest(); resize();
+    if (restart) startSession();
+  }
+  function setSection(sec, frame = true) {
+    state.section = sec; store.set('section', sec);
+    state.view = 'all'; state.viewSide = 'both'; renderZoom();
+    applyVisibility(); renderRail(); renderBest();
+    if (frame) frameSection();
+  }
+  // Rename the items being studied or quizzed in place (hints or language changed); the session carries on.
+  function relabelItems() {
+    for (const it of [...(study ? study.items : []), ...(session ? session.items : [])]) it.name = itemLabel(it.key);
+    if (review) setCallout(null);
+    else if (callout.item) $('callout').textContent = callout.item.name;
+  }
+  function setHints(on) {
+    if (state.hints === on) return;
+    state.hints = on; store.set('hints', on);
+    relabelItems();
+    renderSegs(); renderPrompt(); renderBest(); renderSearch();
+    toast(t(on ? 'toast_hints_on' : 'toast_hints_off'));
+  }
+
+  /* ---------------- "?": what a row does ---------------- */
+  // The words that used to stand under each control are behind its "?" now: a small box that floats by the button,
+  // so no panel changes height. (data-help on the button says which: mode, quiz, set, hints.) Each part is a name
+  // and what it does; the one in use is marked.
+  const say = (key, vars) => { const text = t(key, vars); return text === key ? '' : text; };   // ('' for a text an atlas doesn't have)
+  function helpParts(what) {
+    const quizMode = state.mode === 'study' ? 'practice' : state.mode;
+    // (Learn's own line is followed by what it asks first, and Due for review: hint_order)
+    const parts = what === 'mode' ? ['study', 'practice', 'test'].flatMap(m => [[t('mode_' + m), say((NAME && state.quiz === 'name' && m !== 'study' ? 'hint_name_' : 'hint_') + m), state.mode === m], ...(m === 'practice' ? [['', t('hint_order'), state.mode === m]] : [])])
+      : what === 'quiz' ? [[t('quiz_find'), say('hint_' + quizMode), state.quiz === 'find'], [t('quiz_name'), say('hint_name_' + quizMode), state.quiz === 'name']]
+      : what === 'set' ? ['names', 'all'].map(v => [$('setSeg').querySelector(`[data-v="${v}"]`).textContent, say('set_hint_' + v, settings.bodies ? { n: DATA.counts[(v === 'all' ? 'all_' : 'main_') + state.sex.toLowerCase()] } : undefined), state.set === v])
+      : what === 'hints' ? [[t('on'), say('hints_hint_on'), state.hints], [t('off'), say('hints_hint_off'), !state.hints]]
+      : what === 'rail' ? [[t('rail_one'), t('rail_one_how'), !state.section.includes('+')], [t('rail_more'), t('rail_more_how'), state.section.includes('+')]]
+      : what === 'show' ? [...(settings.words && lang.code === 'en' ? [[t('words_title'), t('help_words'), state.words]] : []), [t('hints'), say('hints_hint_on'), state.hints], [t('notes_title'), t('help_notes'), state.notes]]
+      : [];
+    return parts.filter(p => p[1]);
+  }
+  const helpBox = document.createElement('div'); helpBox.className = 'helpbox'; helpBox.hidden = true; helpBox.setAttribute('role', 'tooltip');
+  document.body.append(helpBox);
+  function closeHelp() { if (!helpFor) return; helpFor.setAttribute('aria-expanded', 'false'); helpFor = null; helpBox.hidden = true; }
+  function openHelp(btn) {
+    const parts = helpParts(btn.dataset.help);
+    closeHelp(); if (!parts.length) return;
+    helpBox.replaceChildren(...parts.map(([name, text, now]) => {
+      const p = document.createElement('p'), b = document.createElement('b');
+      b.textContent = name; p.append(b, text); p.classList.toggle('now', !!now); return p;
+    }));
+    helpBox.hidden = false; helpFor = btn; btn.setAttribute('aria-expanded', 'true');
+    // Where: beside the panel the button is in, level with the button, so it covers nothing it explains; where there
+    // is no room beside it (a phone, the modes at the bottom), above the button, or under it. Kept on the screen.
+    const r = btn.getBoundingClientRect(), w = helpBox.offsetWidth, h = helpBox.offsetHeight, W = window.innerWidth, H = window.innerHeight;
+    const pop = !narrow() && btn.closest('.panel'), pr = pop && pop.getBoundingClientRect();
+    let left, top;
+    if (pr && pr.left - w - 8 >= 12) { left = pr.left - w - 8; top = Math.min(H - h - 12, Math.max(12, r.top - 10)); }
+    else if (pr && pr.right + 8 + w <= W - 12) { left = pr.right + 8; top = Math.min(H - h - 12, Math.max(12, r.top - 10)); }   // (the panel on the left: right to left)
+    else { left = Math.max(12, Math.min(W - w - 12, r.right - w)); top = r.top - 8 - h >= 12 ? r.top - 8 - h : Math.min(H - h - 12, r.bottom + 8); }
+    helpBox.style.left = left + 'px'; helpBox.style.top = top + 'px';
+  }
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest && e.target.closest('.help');
+    if (btn) { if (helpFor === btn) closeHelp(); else openHelp(btn); }
+    else if (helpFor && !helpBox.contains(/** @type {Node} */ (e.target))) closeHelp();
+  }, { signal: sig });
+  window.addEventListener('resize', closeHelp, { signal: sig });
+
+  /* ---------------- Preferences and Keys ---------------- */
+  // Two dialogs opened from the foot of the settings: what is set once (the language, the name card's size, the sound,
+  // the notes), and the keys for the mode in use. Closed by their X, a click beside them, or Esc.
+  function setDialog(id) {
+    if (dialog) $(dialog).hidden = true;
+    dialog = id || null;
+    if (!dialog) return;
+    closeHelp();
+    if (dialog === 'keys') renderKeys();
+    $(dialog).hidden = false;
+    ($(dialog).querySelector('.primary:not([hidden])') || $(dialog).querySelector('.card-x')).focus({ preventScroll: true });
+  }
+  // The keys for what is on the screen: a Name it question has only its own (the others type the answer). Each text
+  // is a row of "<kbd>key</kbd> what it does" parts joined by " · ": our own markup, from the text table.
+  function renderKeys() {
+    const texts = naming()
+      ? [t('keys_name_' + state.mode)].concat(state.mode === 'test' ? [t('keys_name_next')] : [], [t('keys_typing', { alt: ALT })])
+      : [t(state.mode === 'study' ? 'keys_study' : 'keys_quiz'), t('keys_common')].concat(window.SiteSound ? [t('keys_sound')] : []);
+    const rows = texts.concat([t('keys_turn'), t('keys_turn_back'), t('keys_regions', { ctrl: ctrlName() })]).join(' · ').split(' · ');
+    $('keysList').replaceChildren(...rows.map(html => { const li = document.createElement('li'); li.innerHTML = html; return li; }));
+  }
+  $('prefsBtn').addEventListener('click', () => setDialog('prefs'), { signal: sig });
+  $('keysBtn').addEventListener('click', () => setDialog('keys'), { signal: sig });
+  for (const id of ['prefs', 'keys', 'start']) {
+    $(id).addEventListener('click', (e) => { if (e.target === $(id) || e.target.closest('.card-x')) setDialog(null); }, { signal: sig });
+  }
+  // The Sound switch (#soundSeg, and M): on or off for every tool on the site (/js/sound.js). Turned on, it says so.
+  function soundOn() { return !!window.SiteSound && SiteSound.on; }
+  function setSound(on, say = false) {
+    if (!window.SiteSound || on === SiteSound.on) return;
+    SiteSound.setOn(on);
+    if (on) sound.play('mode');
+    renderSegs();
+    if (say) toast(`${t('sound_title')}: ${t(on ? 'on' : 'off')}`);
+  }
+  $('soundSeg').closest('section').hidden = !window.SiteSound;   // (a copy of the page without /js/sound.js)
+  $('soundSeg').addEventListener('click', (e) => { const v = e.target.closest('button')?.dataset.v; if (v) setSound(v === 'on'); }, { signal: sig });
+  // Under the name (#showBox in the settings): what the name card shows besides the name, each a chip on or off.
+  // Meanings (the words under the name, and under the answer line's in Name it: #answerGloss; settings.words, the anatomy atlases, whose words.js beside data.js
+  // is written by Anatomy Words' build): what each word of the name means ("Levator labii…": lifter, of the lip…),
+  // English only for now. Hints: the everyday name or what a piece does, as a tag under the name (#pHint; on in a test
+  // too: a test with hints keeps its own best). Notes: a few lines about the piece (#pTip). Meanings and notes show in
+  // Explore, and in Learn while a piece is being learnt (renderPromptText); never in a test.
+  $('showChips').addEventListener('click', (e) => {
+    const b = /** @type {HTMLButtonElement | null} */ (e.target.closest('button')); if (!b || b.disabled) return;
+    const v = b.dataset.v;
+    if (v === 'hints') { setHints(!state.hints); return; }
+    state[v] = !state[v]; store.set(v, state[v]);
+    renderSegs(); renderPrompt(); resize();
+  }, { signal: sig });
+  if (settings.words) import(/* @vite-ignore */ new URL('words.js', new URL(moduleBase, window.location.origin)).href).then((m) => { if (destroyed) return; meanings = m; renderPrompt(); resize(); }).catch(() => {});
+  renderSegs();
+  $('modeSeg').addEventListener('click', (e) => {
+    const v = e.target.closest('button')?.dataset.v; if (!v || v === state.mode) return;
+    guardTest(t('what_mode', { mode: t('mode_' + v) }), () => setMode(v));
+  }, { signal: sig });
+  $('setSeg').addEventListener('click', (e) => {
+    const v = e.target.closest('button')?.dataset.v; if (!v || v === state.set) return;
+    guardTest(t(v === 'all' ? 'what_all' : 'what_names'), () => {
+      state.set = v; store.set('set', v); renderSegs(); renderRail(); renderBest(); renderKnow(); startSession();
+    });
+  }, { signal: sig });
+  function setXray(on) {
+    sound.play(on ? 'xrayOn' : 'xrayOff');
+    state.xray = on;
+    $('xrayBtn').setAttribute('aria-pressed', String(on));
+    applyVisibility();
+  }
+  $('xrayBtn').addEventListener('click', () => setXray(!state.xray), { signal: sig });
+  // Layers, for an atlas that has them (settings.layers; each piece's layer is in its data): 1 = everything, 2 and 3 hide
+  // what covers the deeper pieces, so they can be found in Practice without X-ray. In the Heart Atlas: 2 = veins hidden,
+  // 3 = only the inside of the heart.
+  function setLayer(n, say = false) {
+    state.layer = n;
+    $('layerSeg')?.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(Number(b.dataset.v) === n)));
+    occ.key = '';
+    applyVisibility();
+    if (say) toast(pair('layer_toast')[n - 1]);
+  }
+  // The Body control (settings.bodies): switches between the male and female pieces, and starts the round again
+  function setSex(v, say = false) {
+    if (v === state.sex) return;
+    const go = () => {
+      state.sex = v; store.set('sex', v);
+      $('sexSeg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === v)));
+      // the other body's part: step up to its system
+      const next = normSection(partsOf(state.section).map(k => { const p = parseSection(k); return p.sub && SUB[p.sub].sex && SUB[p.sub].sex !== v ? p.region : k; }));
+      if (next !== state.section) setSection(next, false);
+      occ.key = '';
+      applyVisibility(); renderSegs(); renderRail(); renderZoom(); renderBest(); renderKnow(); renderSearch();
+      startSession();
+      if (say) toast(pair('body_toast')[v === 'M' ? 0 : 1]);
+    };
+    guardTest(t('what_body', { body: t(v === 'M' ? 'body_m' : 'body_f') }), go);
+  }
+  if (settings.bodies) {
+    $('sexSeg').addEventListener('click', (e) => { const v = e.target.closest('button')?.dataset.v; if (v) setSex(v); }, { signal: sig });
+    $('sexSeg').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.v === state.sex)));
+  }
+  // (a page without a Layers control or a Bones button simply doesn't have that feature: Bone Atlas)
+  $('layerSeg')?.addEventListener('click', (e) => { const v = Number(e.target.closest('button')?.dataset.v); if (v && v !== state.layer) { setLayer(v); sound.play('layer'); } }, { signal: sig });
+  function setBonesShown(on) {
+    state.bones = on; store.set('bones', on);
+    $('bonesBtn')?.setAttribute('aria-pressed', String(on));
+    applyVisibility();
+  }
+  $('bonesBtn')?.addEventListener('click', () => setBonesShown(!state.bones), { signal: sig });
+  $('peelBtn').addEventListener('click', () => { state.peel = !state.peel; $('peelBtn').setAttribute('aria-pressed', String(state.peel)); toast(t(state.peel ? 'peel_on' : 'peel_off')); }, { signal: sig });
+  $('unhideBtn').addEventListener('click', () => { state.hidden.clear(); applyVisibility(); closeViewSheetOnPhone(); }, { signal: sig });
+  $('resetBtn').addEventListener('click', () => { if (own.resetView) own.resetView(); else frameSection(); closeViewSheetOnPhone(); }, { signal: sig });
+  $('restartBtn').addEventListener('click', () => guardTest('Restarting', () => startSession()), { signal: sig });
+  $('endPanelBtn').addEventListener('click', () => endSessionEarly(), { signal: sig });
+  $('skipBtn').addEventListener('click', skip, { signal: sig });
+  $('prevBtn').addEventListener('click', () => studyStep(-1), { signal: sig });
+  $('nextBtn').addEventListener('click', () => studyStep(1), { signal: sig });
+  $('settingsBtn').addEventListener('click', () => toggleSheet('settings'), { signal: sig });
+  $('closeSheet').addEventListener('click', () => setSheet(null), { signal: sig });
+  function setClean(on) { state.clean = on; document.body.classList.toggle('clean', on); if (on) { setSheet(null); setDialog(null); } resize(); }
+
+  /* ---------------- language switch ---------------- */
+  // /js/language.js runs the menu and puts the page's fixed text (data-i18n) in the new language; everything this
+  // code draws is drawn again.
+  lang.onChange(() => {
+    everyName = null;
+    relabelItems();
+    if (review) renderReviewLabels();
+    renderSegs(); renderRail(); renderZoom(); renderPrompt(); renderStats(); renderBest(); renderKnow(); renderSearch();
+    if (dialog === 'start') for (const b of $('startModes').querySelectorAll('button')) b.lastElementChild.textContent = t('hint_' + b.dataset.mode);
+    applyVisibility();   // "Show N hidden pieces"
+    if (voice.on) voiceStatus(t('voice_listening'));
+    drawPlatform();
+    own.language?.();
+    resize();
+  });
+  $('cleanBtn').addEventListener('click', () => { setClean(true); setSheet(null); }, { signal: sig });
+  $('cleanExit').addEventListener('click', () => setClean(false), { signal: sig });
+
+  // Control, pressed and let go on its own, turns the view a quarter of the way round: the camera goes 90° round what
+  // it is looking at (front, the body's right side, back, left side); Control and Shift together, let go, turn it the
+  // other way (front, the body's left side…). They are the keys that work while a name is being typed, where every
+  // letter types. A Control held for something else (Ctrl+C, Ctrl with the wheel or a drag) turns nothing. Pressed
+  // again before the turn is over, it goes on from where that turn ends.
+  // Each press adds a quarter turn to where the camera is going and the camera carries on from where it is (it used to
+  // jump to the end of the turn under way, which blinked): two quick presses are one smooth half turn. A quarter takes
+  // 0.4 s, half what a flight to a view takes. (dir: -1 for Control, which turned the other way until Dec 2026; 1 with Shift)
+  function turnView(dir = -1) {
+    const off = camera.position.clone().sub(controls.target);
+    sph0.setFromVector3(off);
+    const going = fly && fly.turn;
+    // (the angle still to go, in the turn's direction: the long way round when turns have piled up, up to a whole turn)
+    let dth = dir * ((fly ? fly.th0 + fly.dth : sph0.theta) + dir * Math.PI / 2 - sph0.theta);
+    dth = dir * (((dth % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI) || 2 * Math.PI);
+    fly = {
+      t0: controls.target.clone(), t1: fly ? fly.t1.clone() : controls.target.clone(), r0: off.length(), r1: fly ? fly.r1 : off.length(),
+      th0: sph0.theta, dth, ph0: sph0.phi, ph1: fly ? fly.ph1 : sph0.phi,
+      s: performance.now(), dur: 410 * Math.abs(dth) / (Math.PI / 2), turn: true, out: going,   // (out: already moving, so no easing in again)
+    };
+  }
+  // (what has been held since every key was last up: Control, Shift, anything else. A turn when the last of them is let go.)
+  let chord = { ctrl: false, shift: false, other: false };
+  window.addEventListener('keydown', (e) => {
+    if (e.repeat) return;
+    if (e.key === 'Control') chord.ctrl = !pendingConfirm;
+    else if (e.key === 'Shift') chord.shift = true;
+    else chord.other = true;
+  }, { signal: sig });
+  window.addEventListener('keyup', (e) => {
+    if (e.ctrlKey || e.shiftKey || e.altKey || e.metaKey) return;   // (not all let go yet)
+    if ((e.key === 'Control' || e.key === 'Shift') && chord.ctrl && !chord.other) turnView(chord.shift ? 1 : -1);
+    chord = { ctrl: false, shift: false, other: false };
+  }, { signal: sig });
+  for (const type of ['pointerdown', 'wheel', 'blur']) window.addEventListener(type, () => { chord.other = true; }, { passive: true, signal: sig });
+  // Clean view, while a name is typed too: Alt (Option on a Mac) and C. (Taken by the key, not the letter: Option+C
+  // types "ç" on a Mac.)
+  const ALT = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent) ? '⌥ Option' : 'Alt';
+  const ctrlName = () => /Mac/.test(navigator.platform || navigator.userAgent) ? '⌘' : t('key_ctrl');   // (the key that adds a region with a click)
+  window.addEventListener('keydown', (e) => {
+    if (!e.altKey || e.ctrlKey || e.metaKey || dialog || pendingConfirm || present.on) return;
+    if (e.code === 'KeyC') { e.preventDefault(); setClean(!state.clean); }
+  }, { signal: sig });
+  window.addEventListener('keydown', (e) => {
+    if (dialog) { if (e.key === 'Escape') { e.preventDefault(); if (dialog === 'ready') closeReady(false); else setDialog(null); } return; }   // (Preferences, Ready, or Keys is up: Esc closes it)
+    if (pendingConfirm) {   // while the end-test question is up, only Esc / Tab / Enter on its buttons do anything
+      if (e.key === 'Escape') { e.preventDefault(); closeConfirm(false); }
+      else if (e.key === 'Tab') { e.preventDefault(); (document.activeElement === $('confirmNo') ? $('confirmYes') : $('confirmNo')).focus(); }
+      return;
+    }
+    // (in a box, its keys type; but Esc in the answer box goes on to the steps below)
+    if (e.target.closest && e.target.closest('input, textarea') && !(e.key === 'Escape' && e.target === $('answerBox'))) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key.toLowerCase();
+    if (present.on) {   // (the presentation, below: only its own keys act)
+      if (k === ' ') { e.preventDefault(); present.paused = !present.paused; controls.autoRotate = !present.paused; }
+      else if (k === 'l' && LABELS) setLabels(!present.labels);
+      else if (k === 's' || k === 'escape') setPresent(false);
+      return;
+    }
+    if (k === 's' && state.mode === 'study' && !review) { setPresent(true); return; }
+    // A Name it question: the keys type the answer, wherever the cursor was left (after turning the model, say)
+    if (isolated() && k !== 'escape') {
+      const onButton = !!(e.target.closest && e.target.closest('button, select, a'));   // (Enter and Space press a button that has the focus)
+      if (k === 'enter') { if (!onButton) { e.preventDefault(); submitName(); } }
+      else if ((e.key.length === 1 && !(k === ' ' && onButton)) || k === 'backspace') $('answerBox').focus({ preventScroll: true });
+      return;
+    }
+    // (the arrow towards Next: right, or left in a language written right to left, where Next stands on the left)
+    const fwd = document.documentElement.dir === 'rtl' ? 'arrowleft' : 'arrowright', back = fwd === 'arrowleft' ? 'arrowright' : 'arrowleft';
+    if (k === fwd || (k === ' ' && state.mode === 'study')) { if (state.mode === 'study') { e.preventDefault(); studyStep(1); } }
+    else if (k === back) { if (state.mode === 'study') { e.preventDefault(); studyStep(-1); } }
+    else if (k === 's') skip();
+    else if (k === 'x') setXray(!state.xray);
+    else if (k === 'l' && settings.layers) { setLayer(state.layer % (settings.layers === true ? 3 : settings.layers) + 1, true); sound.play('layer'); }   // layers: true = three, or how many
+    else if (k === 'g' && settings.bodies) setSex(state.sex === 'M' ? 'F' : 'M', true);
+    else if (own.key && own.key(k)) { /* one of the atlas's own keys */ }
+    else if (k === 'b' && $('bonesBtn')) setBonesShown(!state.bones);
+    else if (k === 'h') setHints(!state.hints);
+    else if (k === 'm') setSound(!soundOn(), true);
+    else if (k === 'v') setVoice(!voice.on);
+    else if (/^[0-9]$/.test(k)) zoomKey((Number(k) + 9) % 10);
+    else if (k === 'c') setClean(!state.clean);
+    else if (e.key === '?') setDialog('keys');
+    else if (k === 'r') { if (own.resetView) own.resetView(); else frameSection(); }
+    // Esc, one step at a time, in the same order in every atlas and map tool: close what is open (an explanation, a
+    // phone's sheet; in the Engine, stop it running), then clear what is selected (the piece in Explore, the name
+    // shown on a piece clicked after a round), then leave clean view, then zoom back out.
+    else if (k === 'escape') {
+      if (helpFor) closeHelp();
+      else if (sheetOpen()) setSheet(null);
+      else if (own.stop && own.stop()) { /* Esc first stops what was running */ }
+      else if (state.mode === 'study' && study && (study.peek || glowing.length)) clearStudySelection();
+      else if (review && callout.item) setCallout(null);
+      else if (state.clean) setClean(false);
+      else if (zoomed()) { if (own.zoomOut) own.zoomOut(); else setView('all', 'both'); sound.play('zoom'); }
+    }
+    else if (k === 'enter' && session && session.phase === 'reveal') { clearQuizVisuals(); nextItem(); }
+  }, { signal: sig });
+
+  let toastTimer = 0;
+  function toast(msg, kind) {
+    const t = $('toast'); t.textContent = msg; t.className = 'toast show' + (kind ? ' ' + kind : '');
+    clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.className = 'toast'; }, 2600);
+  }
+
+  /* ---------------- layout ---------------- */
+  // The 3D view is full-bleed, but the name card, the score, the region list, the view card, the buttons under the
+  // model and (desktop) the settings cover parts of it. The projection is shifted so the skeleton is centred in the
+  // uncovered area and fitted to it.
+  const FADE_TOP = 0.5;   // (how long the dark bar's fade is at the top, as a share of its length under the model)
+  function measureInsets() {
+    const w = window.innerWidth, h = window.innerHeight, wide = w > 900;
+    const vis = (el) => el && !el.hidden && el.offsetParent !== null;
+    let top = 0, bottom = 0, left = 0, right = 0;
+    const promptEl = $('prompt');
+    if (!promptEl) return { w, h, top, bottom, left, right };
+    const under = wide && card.place === 'bottom' && vis(promptEl);   // (Preferences: the name under the model, no card)
+    const tops = (under ? [] : ['prompt', 'stats']).concat(wide ? [] : ['rail']);
+    for (const id of tops) { const el = $(id); if (vis(el)) top = Math.max(top, el.getBoundingClientRect().bottom + 6); }
+    // Explore shows a few lines about the piece in the name card; Learn and Test don't. Reserve them either way, so the
+    // body stays put when switching modes.
+    if (wide && !under && $('pTip')?.hidden && $('review')?.hidden && vis(promptEl)) {
+      const tip = getComputedStyle($('pTip')), gap = parseFloat(getComputedStyle(promptEl).rowGap) || 4;
+      let room = Math.max(parseFloat(tip.minHeight) || 0, parseFloat(tip.lineHeight) || 18) + (parseFloat(tip.marginTop) || 0) + gap;
+      // (a Name it answer line is taller than a name: it takes its extra height out of that reserve, so the body is
+      // where it is in the other questions)
+      if (NAME && vis($('answer'))) room = Math.max(0, room - Math.max(0, $('answer').offsetHeight - (parseFloat($('pName').style.lineHeight) || 0)));
+      top += room;
+    }
+    // (the row of buttons under the model: its room is kept in Explore too, where it has none, so the model doesn't
+    // move as the mode changes)
+    const dockEl = document.querySelector('.dock');
+    if (!state.clean && dockEl) bottom = h - dockEl.getBoundingClientRect().top + 6;
+    else { const b = [...document.querySelectorAll('.dock .btn')].filter(vis); if (b.length) bottom = h - Math.min(...b.map(x => x.getBoundingClientRect().top)) + 6; }
+    if (under) bottom = Math.max(bottom, h - promptEl.getBoundingClientRect().top + 6);
+    // (Gradient: the name stands on a dark bar that fades into the model. Under the model it fades in over a third of the
+    // window's height, down to the top of the name; at the top it is dark down to the foot of the name and fades out
+    // over a shorter run, so the top of the model stays clear)
+    if (card.fade) {
+      const run = Math.round(Math.min(520, Math.max(240, h * 0.36))), p = promptEl.getBoundingClientRect(), short = Math.round(run * FADE_TOP);
+      card.fade.hidden = !vis(promptEl);
+      card.fade.style.setProperty('--run', (under ? run : short) + 'px');
+      card.fade.style.top = under ? Math.round(p.top - run) + 'px' : '';
+      card.fade.style.height = under ? '' : Math.round(p.bottom + short) + 'px';
+    }
+    // the settings panel and the regions column, on whichever side they are (they swap in a right-to-left language)
+    if (wide && !state.clean) {
+      const room = (r) => (r.left + r.right < w ? r.right + 8 : w - r.left + 8);
+      let panel = 0, side = 0, panelLeft = false;
+      if (vis($('panel'))) { const r = $('panel').getBoundingClientRect(); panelLeft = r.left + r.right < w; panel = room(r); }
+      for (const id of ['rail', 'viewCard']) if (vis($(id))) side = Math.max(side, room($(id).getBoundingClientRect()));
+      right = Math.max(right, panelLeft ? side : panel);
+      left = Math.max(left, panelLeft ? panel : side);
+    }
+    // a phone's keyboard, up for a Name it answer, covers the bottom of the page: the model is fitted above it
+    const vv = NAME && window.visualViewport, keyboard = vv ? h - vv.height - vv.offsetTop : 0;
+    if (keyboard > 120) return { w, h, top: Math.min(top, h * 0.45), bottom: Math.min(keyboard, h * 0.6), left: 0, right: 0 };
+    return { w, h, top: Math.min(top, h * 0.45), bottom: Math.min(bottom, h * 0.3), left: Math.min(left, w * 0.3), right: Math.min(right, w * 0.35) };
+  }
+  // Previous and Next stand outside the name card, beside it, where there is room between it and the columns either
+  // side; where there isn't (a narrower window, a bigger card), inside its edges.
+  function fitFlanks() {
+    const body = document.body; body.classList.remove('flank-in');
+    const promptEl = $('prompt');
+    if (destroyed || !promptEl || narrow() || state.clean) return;
+    // (the columns are on whichever side they are: they swap in a right-to-left language)
+    const c = promptEl.getBoundingClientRect(), vis = (el) => el && !el.hidden && el.offsetParent !== null;
+    const near = ['rail', 'viewCard', 'panel'].some((id) => {
+      if (!vis($(id))) return false;
+      const r = $(id).getBoundingClientRect();
+      return (r.right <= c.left ? c.left - r.right : r.left >= c.right ? r.left - c.right : 0) < 60;
+    });
+    body.classList.toggle('flank-in', near);
+  }
+  function resize() {
+    if (destroyed || !$('prompt')) return;
+    fitFlanks();
+    const ins = measureInsets();
+    const { w, h } = ins;
+    renderer.setSize(w, h, false);
+    const offX = ins.right - ins.left, offY = ins.top - ins.bottom;
+    const fullW = w + Math.abs(offX), fullH = h + Math.abs(offY);
+    camera.aspect = fullW / fullH;
+    camera.setViewOffset(fullW, fullH, offX > 0 ? offX : 0, offY > 0 ? 0 : -offY, w, h);
+    camera.updateProjectionMatrix();
+    fitName(); fitAnswer();
+    Object.assign(layout, ins, { freeW: Math.max(1, w - ins.left - ins.right), freeH: Math.max(1, h - ins.top - ins.bottom), fullH });
+  }
+  window.addEventListener('resize', resize, { signal: sig });
+  window.addEventListener('resize', () => renderZoom(), { signal: sig });
+  if (NAME && window.visualViewport) window.visualViewport.addEventListener('resize', resize, { signal: sig });
+  let ro = null, roRaf = 0;
+  if (window.ResizeObserver) {
+    ro = new ResizeObserver(() => {
+      if (destroyed) return;
+      cancelAnimationFrame(roRaf);
+      roRaf = requestAnimationFrame(() => {
+        if (destroyed || !$('prompt')) return;
+        resize();
+        scrollRailToSelection();
+      });
+    });
+    ['prompt', 'rail', 'viewCard', 'panel'].forEach(id => { const el = $(id); if (el) ro.observe(el); });
+    const dockEl = document.querySelector('.dock');
+    if (dockEl) ro.observe(dockEl);
+  }
+
+  /* ---------------- the card's size ---------------- */
+  // How big the name is, in every mode and every atlas (saved once for all of them): the Size slider in Preferences (with its place, Top or Bottom,
+  // and its style, Card or Gradient: in a card, or straight on the model on a dark bar that fades into it),
+  // 60% to 200%, of a size that already grows with the window. The card was drawn for a 1440 x 900 window and, held
+  // to the same pixels, looked small on a big monitor (a 40 px name is 4% of a laptop's height and under 3% of a
+  // 1440p screen's): 100% is the same share of the window everywhere, and no smaller than it was. The card's width
+  // and its small print grow with it, the small print half as fast. On a phone the slider does half as much.
+  {
+    const fade = document.createElement('div'); fade.className = 'card-fade';   // (Gradient: the dark bar the name stands on)
+    const apply = () => {
+      const wide = window.innerWidth > 900;
+      const fits = wide ? Math.min(2, Math.max(1, Math.min(window.innerHeight / 900, window.innerWidth / 1440))) : 1;
+      const scale = wide ? fits * card.scale : 1 + (card.scale - 1) * 0.5;
+      document.body.style.setProperty('--card-scale', scale.toFixed(3));
+      // (the card grows with the name, as far as the columns beside it leave room: the region list, the settings, and
+      // Previous and Next between them and the card)
+      document.body.style.setProperty('--card-w', Math.max(1, Math.min(scale, (window.innerWidth - 760) / 560)).toFixed(3));
+      document.body.classList.toggle('card-bottom', card.place === 'bottom');
+      document.body.classList.toggle('name-flat', card.style === 'flat');
+    };
+    const range = $('cardSize'), pct = $('cardSizeOut');
+    range.value = Math.round(card.scale * 100); pct.textContent = range.value + '%';
+    range.addEventListener('input', () => {
+      card.scale = range.value / 100; shared.set('cardScale', card.scale); pct.textContent = range.value + '%';
+      apply(); renderPrompt(); resize();
+    }, { signal: sig });
+    $('placeSeg').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-v]'); if (!b) return;
+      card.place = b.dataset.v; shared.set('cardPlace', card.place);
+      apply(); renderSegs(); renderPrompt(); resize();
+    }, { signal: sig });
+    $('styleSeg').addEventListener('click', (e) => {
+      const b = e.target.closest('button[data-v]'); if (!b) return;
+      card.style = b.dataset.v; shared.set('cardStyle', card.style);
+      apply(); renderSegs(); renderPrompt(); resize();
+    }, { signal: sig });
+    window.addEventListener('resize', () => { apply(); renderPrompt(); resize(); }, { signal: sig });
+    canvas.parentElement.after(fade); card.fade = fade;
+    apply();
+  }
+
+  /* ---------------- presentation ---------------- */
+  // Hidden, like the spinning globe of the geography tools (S in Study; not in the key hints): the page is cleared and
+  // the model turns slowly on its own, for showing it or filming it. Space stops and starts the turning, S or Esc
+  // leaves (and L would put a name on every piece of the part being studied: off for now, see LABELS). It can still be dragged, zoomed and turned with Control.
+  const present = { on: false, paused: false, labels: false, was: null, layer: null, rows: [] };
+  const LABELS = false;   // the names (L) are switched off for now: Pranay doesn't like how they look yet (Nov 17, 2026). The code below is kept.
+  function setPresent(on) {
+    if (present.on === on) return;
+    present.on = on; document.body.classList.toggle('present', on);
+    if (on) {
+      present.was = { clean: state.clean };
+      if (document.activeElement && document.activeElement.blur) document.activeElement.blur();   // (Space must not press a button)
+      setCallout(null); setGlow(new Set()); setHover(null);
+      if (!state.clean) setClean(true);
+      present.paused = false; controls.autoRotate = true; controls.autoRotateSpeed = 1.6;   // (a turn in about 40 s)
+      // (the wheel zooms toward the middle of the view here, not toward the pointer: zooming toward the pointer moves
+      // the point the camera turns about, and the model then swung round a spot beside it)
+      controls.zoomToCursor = false;
+    } else {
+      controls.autoRotate = false; controls.zoomToCursor = true; setLabels(false);
+      if (!present.was.clean) setClean(false);
+      if (state.mode === 'study' && study) showStudyItem(false);
+    }
+  }
+  // The names, drawn as a head-up display (for the look of it, like Project Knight's body scan, more than for reading):
+  // two columns well clear of the model, each name with a bar at its inner end, and from it a trace of straight
+  // pieces only: out level, up or down, then level to a ring on its piece. The traces of a column nest like brackets:
+  // the rows furthest from its middle turn nearest the model, so they do not cross. A name's place never changes (the
+  // names are in the order of their pieces from top to bottom, which a turn about the upright axis leaves alone, and
+  // go to the two columns by turns); only the traces move as the model turns. A piece with a left and a right member
+  // is pointed at on its column's side. One name after another lights up, down the list. Where there are more names
+  // than rows (15 px a row), they are thinned evenly.
+  const SVG = 'http://www.w3.org/2000/svg';
+  function setLabels(on) {
+    present.labels = on;
+    if (!present.layer) {
+      present.layer = document.createElement('div'); present.layer.className = 'labels'; present.layer.setAttribute('aria-hidden', 'true');
+      document.body.appendChild(present.layer);
+    }
+    present.layer.hidden = !on;
+    present.layer.replaceChildren(); present.rows = []; present.lit = null;
+    if (!on || !study) return;
+    const W = window.innerWidth, H = window.innerHeight, top = 64, room = H - top - 48;
+    const height = (it) => { let y = 0, n = 0; for (const id of it.accept) { const r = bones.get(id); if (r) { y += r.anchor.y; n++; } } return n ? y / n : 0; };
+    let items = study.items.map(it => ({ it, y: height(it) })).sort((a, b) => b.y - a.y);
+    const fit = 2 * Math.max(2, Math.floor(room / 15));
+    if (items.length > fit) items = items.filter((_, i) => Math.floor(i * fit / items.length) !== Math.floor((i - 1) * fit / items.length));
+    const perCol = Math.ceil(items.length / 2), step = Math.min(26, room / Math.max(1, perCol)), mid = (perCol - 1) / 2;
+    const gap = Math.min(7, 96 / Math.max(1, mid));   // (between one trace's upright and the next)
+    const svg = document.createElementNS(SVG, 'svg'); present.layer.appendChild(svg);
+    items.forEach(({ it }, i) => {
+      const right = i % 2 === 1, row = Math.floor(i / 2);
+      const x = Math.round(W * (right ? 0.72 : 0.28)), y = Math.round(top + (row + 0.5) * step) + 0.5;
+      const el = document.createElement('span'); el.textContent = it.name; if (!right) el.className = 'left';
+      el.style.left = x + 'px'; el.style.top = y + 'px'; el.style.transitionDelay = (row * 14) + 'ms'; present.layer.appendChild(el);
+      const line = document.createElementNS(SVG, 'polyline'), ring = document.createElementNS(SVG, 'circle');
+      ring.setAttribute('r', 3.5); line.style.transitionDelay = ring.style.transitionDelay = (row * 14 + 120) + 'ms'; svg.append(line, ring);
+      const turn = Math.round(x + (right ? -1 : 1) * (18 + Math.abs(row - mid) * gap)) + 0.5;
+      present.rows.push({ it, right, el, line, ring, parts: [el, line, ring], start: `${x},${y} ${turn},${y} ${turn},`, turn, shown: false });
+    });
+    setTimeout(() => { for (const r of present.rows) for (const e of r.parts) e.style.transitionDelay = ''; }, perCol * 14 + 600);   // (the delays were for coming in, a row at a time)
+  }
+  window.addEventListener('resize', () => { if (present.labels) setLabels(true); }, { signal: sig });
+  function updateLabels(now) {
+    for (const row of present.rows) {
+      let best = null;
+      for (const id of row.it.accept) {
+        const r = bones.get(id); if (!r || !r.mesh.visible) continue;
+        const p = projectPx(r.anchor); if (p.behind) continue;
+        if (!best || (row.right ? p.x > best.x : p.x < best.x)) best = p;
+      }
+      const show = !!best && best.x > 0 && best.y > 0 && best.x < window.innerWidth && best.y < window.innerHeight;
+      if (show) {
+        const y = best.y.toFixed(1);
+        row.line.setAttribute('points', `${row.start}${y} ${best.x.toFixed(1)},${y}`);
+        row.ring.setAttribute('cx', best.x.toFixed(1)); row.ring.setAttribute('cy', y);
+      }
+      if (show !== row.shown) { row.shown = show; for (const e of row.parts) e.classList.toggle('in', show); }
+    }
+    const lit = present.rows[Math.floor(now / 240) % Math.max(1, present.rows.length)];
+    if (lit !== present.lit) {
+      if (present.lit) for (const e of present.lit.parts) e.classList.remove('lit');
+      present.lit = lit; if (lit) for (const e of lit.parts) e.classList.add('lit');
+    }
+  }
+
+  /* ---------------- render loop ---------------- */
+  const tmpC = new THREE.Color();
+  function updateCallout() {
+    const box = $('callout'), line = $('leaderLine'), dot = $('leaderDot');
+    const it = callout.item;
+    const show = it && (state.mode === 'study' || !!review || (session && session.phase === 'reveal'));
+    let rec = null;
+    if (show) {
+      const ready = dotPlace.done && dotPlace.itemKey === dotItemKey(it);
+      if (callout.anchorId && it.accept.has(callout.anchorId)) rec = ready || performance.now() - dotPlace.since > DOT_WAIT ? bones.get(callout.anchorId) || null : null;
+      else if (ready && dotPlace.pair && dotPlace.pair.every(isLive)) {
+        // of a left and right pair, the one it is on, until the other is clearly nearer
+        const [a, b] = dotPlace.pair, on = dotPlace.on && dotPlace.pair.includes(dotPlace.on) ? dotPlace.on : nearerOf(a, b), other = on === a ? b : a, e = dotEye();
+        rec = other.center.distanceTo(e) < DOT_SWITCH * on.center.distanceTo(e) ? other : on;
+        dotPlace.on = rec;
+      }
+      else if (ready && dotPlace.pick && it.accept.has(dotPlace.pick.id) && isLive(dotPlace.pick)) rec = dotPlace.pick;
+      else if (!ready && performance.now() - dotPlace.since < DOT_WAIT) rec = null;   // (its waypoints are being worked out: a moment)
+      else {   // the old guess: whichever member is nearest the middle of the free area, preferring the side nearer the camera
+        // (seen from the side, a left and right pair project onto the same spot: the far one would be behind the near one)
+        const cx = layout.left + layout.freeW / 2, cy = layout.top + layout.freeH / 2;
+        let bestD = Infinity, nearest = Infinity;
+        for (const id of it.accept) { const r = bones.get(id); if (r) nearest = Math.min(nearest, r.center.distanceTo(camera.position)); }
+        for (const id of it.accept) {
+          const r = bones.get(id); if (!r) continue; const p = projectPx(r.anchor); if (p.behind) continue;
+          const d = Math.hypot(p.x - cx, p.y - cy) + (settings.calloutNearSide === false ? 0 : 600 * (r.center.distanceTo(camera.position) / nearest - 1));
+          if (d < bestD) { bestD = d; rec = r; }
+        }
+      }
+    }
+    callout.rec = rec;
+    const p = rec ? projectPx(dotAt(rec)) : null;
+    if (!p || p.behind) { box.hidden = true; line.setAttribute('x1', 0); line.setAttribute('x2', 0); line.setAttribute('y1', 0); line.setAttribute('y2', 0); dot.setAttribute('r', 0); return; }
+    box.hidden = false;
+    if (settings.calloutWraps) box.style.maxWidth = Math.max(140, Math.min(560, layout.freeW - 12)) + 'px';   // long names wrap within the free area
+    const bw = box.offsetWidth, bh = box.offsetHeight;
+    const cx = layout.left + layout.freeW / 2;
+    const dir = p.x < cx ? -1 : 1;
+    let lx = dir < 0 ? p.x - 56 - bw : p.x + 56;
+    let ly = p.y - 46 - bh / 2;
+    lx = Math.max(layout.left + 6, Math.min(lx, layout.w - layout.right - bw - 6));
+    ly = Math.max(layout.top + 6, Math.min(ly, layout.h - layout.bottom - bh - 6));
+    box.style.transform = `translate(${lx.toFixed(1)}px, ${ly.toFixed(1)}px)`;
+    // the line meets the box's side; where a long label that wraps (settings.calloutWraps) had to sit right over the piece, its top or bottom edge
+    let ex = dir < 0 ? lx + bw : lx, ey = ly + bh / 2;
+    if (settings.calloutWraps && p.x > lx && p.x < lx + bw) { ex = p.x; ey = p.y > ly + bh / 2 ? ly + bh : ly; }
+    line.setAttribute('x1', p.x.toFixed(1)); line.setAttribute('y1', p.y.toFixed(1));
+    line.setAttribute('x2', ex.toFixed(1)); line.setAttribute('y2', ey.toFixed(1));
+    dot.setAttribute('cx', p.x.toFixed(1)); dot.setAttribute('cy', p.y.toFixed(1)); dot.setAttribute('r', 3.5);
+  }
+  /* Which piece the callout points at, and where its dot lands. Pranay (Nov 22): the dot shouldn't move about once it
+     is there; of a left and right pair, point at the nearer one. So when an item is shown, the engine works out, once,
+     a waypoint on each of its pieces in view (up to six, nearest first), for the view the camera is going to (where it
+     is flying, or where it is): of points spread over the piece, those with nothing in front of them from there
+     (things faded out of the way don't count; where too little is in plain sight and the piece glows through what
+     lies over it, the part under that counts too) inside the free area of the screen, and of those the one nearest all
+     the others on the screen, so it is in the middle of the part in sight, and on the piece even where that part is
+     curved. Of a left and right pair, the far one's waypoint is worked out from the mirror image of that view: it is
+     where the dot goes when the model is turned round. Each waypoint is then fixed on its piece: it rides with the
+     model as the camera flies and as the model is turned, and nothing slides or is worked out again until another
+     item is shown. The label points at: of a left and right pair, the one more in sight when it was shown (seen from
+     the front both are about as near), then whichever is clearly nearer the camera as the model is turned (the other
+     must be 12% nearer, checked every frame, so it doesn't flicker); of any other item, the piece most in sight when
+     it was shown. While the waypoints are worked out (a few milliseconds of lines of
+     sight a frame, usually within the first tenth of a second of the camera's flight) the label waits; only if they
+     took longer than 2 s would it point at the old guess. A piece with nothing in sight from that view
+     has its fixed anchor (rec.anchor, the point of its surface nearest its middle). (Before Nov 22 the dot pointed at
+     the fixed anchor of whichever piece was nearest the middle of the screen: the far one of a pair, seen from the
+     side, or the near one's anchor under a neighbour, so the label seemed to name another piece. For a few hours that
+     day it then slid to the middle of the part in sight once the camera stopped; Pranay didn't like the slide.) */
+  const dotPlace = { itemKey: '', job: null, ways: new Map(), pick: null, pair: null, on: null, since: 0, done: false, budget: 0 };   // ways: piece -> waypoint in its own space (a piece may move)
+  const DOT_POINTS = 120, DOT_POINTS_EACH = 48, DOT_MS_PER_FRAME = 10, DOT_WAIT = 2000, DOT_SWITCH = 0.88;   // points tried (one piece, several); time a frame, ms (budget: the tests' own); ms the label waits at most; how much nearer the other of a pair must be
+  function dotSamples(rec) {   // points spread evenly through the piece's mesh, in its own space, with their normals
+    if (!rec.dotPts) {
+      const pos = rec.mesh.geometry.attributes.position, nor = rec.mesh.geometry.attributes.normal, n = Math.min(DOT_POINTS, pos.count);
+      rec.dotPts = Array.from({ length: n }, (_, i) => { const k = Math.floor((i + 0.5) * pos.count / n);
+        return { p: new THREE.Vector3().fromBufferAttribute(pos, k), n: nor ? new THREE.Vector3().fromBufferAttribute(nor, k) : null }; });
+    }
+    return rec.dotPts;
+  }
+  const dotPoint = new THREE.Vector3(), dotW = new THREE.Vector3(), dotN = new THREE.Vector3(), dotQ = new THREE.Vector3(), dotNM = new THREE.Matrix3(), dotSph = new THREE.Spherical();
+  function dotAt(rec) {
+    const way = dotPlace.ways.get(rec);
+    return way ? dotPoint.copy(way).applyMatrix4(rec.mesh.matrixWorld) : rec.anchor;
+  }
+  // the camera as it will be when it gets where it is going (mirrored across x = mirrorX, for the far one of a pair)
+  function dotView(mirrorX) {
+    const cam = camera.clone(), target = fly ? fly.t1.clone() : controls.target.clone();
+    if (fly) cam.position.setFromSpherical(dotSph.set(fly.r1, fly.ph1, fly.th0 + fly.dth)).add(fly.t1);
+    if (mirrorX != null) { cam.position.x = 2 * mirrorX - cam.position.x; target.x = 2 * mirrorX - target.x; }
+    cam.lookAt(target); cam.updateMatrixWorld(); cam.updateProjectionMatrix();
+    return cam;
+  }
+  // where the camera is, or where it is flying to (the label goes to the nearer one of a pair as it will be when the
+  // camera gets there, so it doesn't hop from one to the other on the way)
+  const dotEyeV = new THREE.Vector3();
+  const dotEye = () => fly ? dotEyeV.setFromSpherical(dotSph.set(fly.r1, fly.ph1, fly.th0 + fly.dth)).add(fly.t1) : camera.position;
+  const nearerOf = (a, b) => { const e = dotEye(); return a.center.distanceTo(e) <= b.center.distanceTo(e) ? a : b; };
+  const isLive = (r) => liveMeshes.includes(r.mesh);   // (drawn as far as the engine is concerned: not a piece an atlas is still sliding away)
+  function dotItemKey(it) { return (it.key || it.name) + '|' + (callout.anchorId && it.accept.has(callout.anchorId) ? callout.anchorId : ''); }
+  function placeDot(now, show) {
+    const it = callout.item;
+    if (!it || !show) { dotPlace.itemKey = ''; dotPlace.job = null; dotPlace.ways.clear(); dotPlace.done = false; return; }
+    const itemKey = dotItemKey(it);
+    if (itemKey !== dotPlace.itemKey) {
+      Object.assign(dotPlace, { itemKey, job: null, pick: null, pair: null, on: null, since: performance.now(), done: false }); dotPlace.ways.clear();
+    }
+    if (dotPlace.done) return;
+    if (own.occKey && own.occKey() === null) return;   // (pieces the atlas moves itself are moving: wait till they stop)
+    if (!dotPlace.job) {
+      const want = callout.anchorId && it.accept.has(callout.anchorId) ? bones.get(callout.anchorId) : null;
+      const members = [...it.accept].map(id => bones.get(id)).filter(r => r && isLive(r));
+      const sides = members.map(r => r.data.side).sort().join('');
+      const view = dotView();
+      let cands = want ? [want] : members.sort((a, b) => a.center.distanceTo(view.position) - b.center.distanceTo(view.position)).slice(0, 6);
+      if (!want && members.length === 2 && sides === 'LR') dotPlace.pair = members;   // (sorted: the near one first)
+      // the far one of a pair is seen from the mirror image of the view
+      const mirrorX = dotPlace.pair ? (members[0].center.x + members[1].center.x) / 2 : null;
+      const fade = new Set([...occ.recs].map(r => r.mesh).concat([...occ.ctx]));
+      // (both of a pair from the view itself, to see which is more in sight from there; the far one from the mirror image
+      // too, for its waypoint when the model is turned round)
+      const looks = cands.map(rec => ({ rec, cam: view, seen: [], through: [], mirror: false }));
+      if (dotPlace.pair) looks.push({ rec: cands[1], cam: dotView(mirrorX), seen: [], through: [], mirror: true });
+      dotPlace.job = { c: 0, i: 0, cands: looks,
+        each: cands.length > 1 ? DOT_POINTS_EACH : DOT_POINTS, blockers: liveMeshes.filter(m => !fade.has(m)) };
+    }
+    const job = dotPlace.job, until = performance.now() + (dotPlace.budget || DOT_MS_PER_FRAME);
+    for (let rays = 0; job.c < job.cands.length && (rays < 4 || performance.now() < until);) {
+      const cand = job.cands[job.c], rec = cand.rec, eye = cand.cam.position, pts = dotSamples(rec), n = Math.min(job.each, pts.length);
+      if (job.i >= n) { job.c++; job.i = 0; continue; }
+      if (job.i === 0) { rec.mesh.updateMatrixWorld(); dotNM.getNormalMatrix(rec.mesh.matrixWorld); }
+      const s = pts[Math.floor((job.i + 0.5) * pts.length / n)]; job.i++;
+      dotW.copy(s.p).applyMatrix4(rec.mesh.matrixWorld);
+      sightDir.copy(dotW).sub(eye); const dist = sightDir.length(); sightDir.normalize();
+      if (s.n && dotN.copy(s.n).applyMatrix3(dotNM).dot(sightDir) > 0.05) continue;   // (facing away: hidden by the piece itself)
+      rays++;
+      raycaster.set(eye, sightDir); raycaster.near = 0; raycaster.far = dist + 0.002;
+      // in sight: nothing in front of it (or the piece's own front). In an atlas that isn't solid the piece shown also
+      // glows through an outer layer or something much bigger round it (which would be faded when it hides most of the
+      // piece): a point under one of those is kept apart, used only when too little is in plain sight
+      const hits = raycaster.intersectObjects(job.blockers, false);
+      raycaster.far = Infinity;
+      const own = (h) => !!h && h.object === rec.mesh && h.distance > dist - 0.0015;
+      const plain = !hits[0] || own(hits[0]);
+      if (!plain && (SOLID || !own(hits.find(h => h.object === rec.mesh || !inFrontOf(rec, h))))) continue;
+      dotQ.copy(dotW).project(cand.cam);
+      const x = (dotQ.x + 1) / 2 * layout.w, y = (1 - dotQ.y) / 2 * layout.h;
+      if (dotQ.z <= 1 && x >= layout.left && x <= layout.w - layout.right && y >= layout.top && y <= layout.h - layout.bottom) (plain ? cand.seen : cand.through).push({ local: s.p, x, y });
+    }
+    if (job.c < job.cands.length) return;   // (more next frame)
+    // where too little of a piece is in plain sight (under a quarter of what shows, glowing through included), the
+    // part that glows through counts too
+    for (const cand of job.cands) if (cand.seen.length < Math.max(6, 0.25 * (cand.seen.length + cand.through.length))) cand.seen = cand.seen.concat(cand.through);
+    // each piece's waypoint: of its points in sight, the one nearest all the others on the screen
+    const middle = (seen) => { let best = null, bestD = Infinity; for (const v of seen) { let d = 0; for (const w of seen) d += Math.hypot(w.x - v.x, w.y - v.y); if (d < bestD) { best = v; bestD = d; } } return best.local.clone(); };
+    let most = null;
+    for (const cand of job.cands) {
+      if (cand.mirror || !cand.seen.length) continue;
+      dotPlace.ways.set(cand.rec, middle(cand.seen));
+      if (!most || cand.seen.length > most.seen.length) most = cand;
+    }
+    dotPlace.pick = most ? most.rec : job.cands[0] ? job.cands[0].rec : null;
+    if (dotPlace.pair) {
+      dotPlace.on = dotPlace.pick;   // (a pair starts on the one more in sight)
+      // the other one's waypoint is where it will be seen when the model is turned round: from the mirror image
+      const other = dotPlace.pair.find(r => r !== dotPlace.pick), mirrored = job.cands.find(c => c.mirror && c.rec === other);
+      if (mirrored && mirrored.seen.length) dotPlace.ways.set(other, middle(mirrored.seen));
+    }
+    dotPlace.job = null; dotPlace.done = true;
+  }
+  function sameSet(a, b) { if (a.size !== b.size) return false; for (const x of a) if (!b.has(x)) return false; return true; }
+  // What is in front of the piece being shown is faded, so it is never buried (Study, a practice reveal, search): the
+  // things on the lines of sight from the camera to its middle and to the point the callout lands on. That is worked
+  // out once, when the piece is shown and the camera has reached its view, and then left alone: nothing fades in or out
+  // while the model is turned, and no frame pays for the check. It is worked out again only when what is shown changes
+  // (another piece, a zoom area, a layer, X-ray off: whatever clears occ.key).
+  // And only when the piece needs it: lines of sight also go to points spread over the side of the piece that faces the
+  // camera, and nothing is faded unless more than half of them are blocked (a ligament crossed by a rib or two is easy
+  // enough to see as it is, and its glow shows through). settings.fadeWhenHidden: that share (1 = never fade).
+  const FADE_WHEN_HIDDEN = settings.fadeWhenHidden ?? 0.5;
+  const sightPoint = new THREE.Vector3(), sightDir = new THREE.Vector3();
+  // (up to 24 of the piece's own points, evenly through its mesh, kept in the mesh's own space: a piece may move)
+  function sightSamples(rec) {
+    if (!rec.sight) {
+      const pos = rec.mesh.geometry.attributes.position, n = Math.min(24, pos.count);
+      rec.sight = Array.from({ length: n }, (_, i) => new THREE.Vector3().fromBufferAttribute(pos, Math.floor((i + 0.5) * pos.count / n)));
+    }
+    return rec.sight;
+  }
+  // what is on the line of sight to a point of the piece being shown, short of the point itself
+  function inSightOf(point) {
+    sightDir.copy(point).sub(camera.position); const dist = sightDir.length(); sightDir.normalize();
+    raycaster.set(camera.position, sightDir); raycaster.near = 0; raycaster.far = Math.max(0, dist - 0.002);
+    const hits = raycaster.intersectObjects(liveMeshes, false);
+    raycaster.far = Infinity;
+    return hits;
+  }
+  // Of the atlas's own pieces, only those lying over the one being shown (an outer layer) and much bigger ones around it
+  // (the skull around the ear bones) count as in front; a similar neighbour at the same depth stays solid and the glow
+  // shows through it. Anything of the frame counts.
+  function inFrontOf(rec, hit) {
+    const r = hit.object.userData.rec;
+    return !r || (!callout.item.accept.has(r.id) && (r.data.layer < rec.data.layer || r.radius > rec.radius * 1.6));
+  }
+  // ...and never while the model is being dragged. The label of a left and right pair points at whichever is nearer
+  // the camera, so it changes sides as the model is turned, and each change is another piece to work this out for: two
+  // dozen lines of sight through the whole model, then bones turning see-through or solid. Mid-drag that was a stutter
+  // at every change, with parts of the skull coming and going (the jaw joint's disc, the olfactory nerves: pairs near
+  // the midline, in the densest part of the model). It now waits until the drag is let go.
+  let turning = false;
+  controls.addEventListener('start', () => { turning = true; });
+  controls.addEventListener('end', () => { turning = false; });
+  function updateOccluders() {
+    if (turning) return;
+    const rec = callout.rec;
+    const moved = own.occKey ? own.occKey() : '';   // (pieces that move: where they are now, or null while they are moving)
+    const key = rec && !state.xray && moved !== null ? (callout.item.key || '') + '|' + (callout.anchorId || rec.id) + '|' + moved : '';
+    if (key === occ.key) return;
+    const onTheWay = !!key && !!fly;   // the camera is flying to the piece's view: nothing is faded until it is there
+    if (!onTheWay) occ.key = key;
+    const recs = new Set(), ctx = new Set();
+    if (key && !onTheWay) {
+      let facing = 0, blocked = 0;
+      for (const local of sightSamples(rec)) {
+        const hits = inSightOf(sightPoint.copy(local).applyMatrix4(rec.mesh.matrixWorld));
+        if (hits.some(h => h.object === rec.mesh)) continue;   // a point on the far side of the piece: hidden by the piece itself
+        facing++;
+        if (hits.some(h => inFrontOf(rec, h))) blocked++;
+      }
+      occ.hidden = facing ? blocked / facing : 0;   // (how much of the piece was hidden when it was shown)
+      if (occ.hidden > FADE_WHEN_HIDDEN) {
+        for (const pt of [rec.anchor, rec.center]) for (const h of inSightOf(pt)) {
+          if (!inFrontOf(rec, h)) continue;
+          if (h.object.userData.rec) recs.add(h.object.userData.rec); else ctx.add(h.object);
+        }
+      }
+    }
+    if (!sameSet(recs, occ.recs) || !sameSet(ctx, occ.ctx)) { occ.recs = recs; occ.ctx = ctx; applyVisibility(); }
+  }
+  function tick(now) {
+    if (destroyed) return;
+    if (fly) {
+      const k = Math.min(1, (now - fly.s) / fly.dur), e = fly.out ? 1 - (1 - k) * (1 - k) : k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+      controls.target.lerpVectors(fly.t0, fly.t1, e);
+      sphNow.set(fly.r0 + (fly.r1 - fly.r0) * e, fly.ph0 + (fly.ph1 - fly.ph0) * e, fly.th0 + fly.dth * e).makeSafe();
+      camera.position.setFromSpherical(sphNow).add(controls.target);
+      if (k >= 1) fly = null;
+    }
+    controls.update();
+    own.tick?.(now);
+    if (hoverPending && (present.on || (NAME && isolated()))) { hoverPending = null; setHover(null); }
+    if (hoverPending && now >= hoverNext) {
+      const t0 = performance.now(), p = pickAt(hoverPending.x, hoverPending.y);
+      hoverPending = null; setHover(p && p.rec ? p.rec : null);
+      hoverNext = now + 4 * (performance.now() - t0);
+    }
+    overlayMat.opacity = 0.28 + 0.3 * (0.5 + 0.5 * Math.sin(now / 220));
+    for (const r of bones.values()) {
+      // solid: the piece being shown glows in its own colour (lifted towards white if it is dark), the one pointed at more faintly
+      if (SOLID && r.glow) { tmpC.set(pieceColor(r.data)); tmpC.lerp(WHITE, Math.max(0, 0.45 - lum(tmpC))).multiplyScalar(0.42); }
+      else if (SOLID && hoverSet.has(r)) tmpC.set(pieceColor(r.data)).multiplyScalar(0.22);
+      else if (r.tint) tmpC.copy(r.tint).multiplyScalar(0.1); else tmpC.setRGB(0, 0, 0);
+      if (!SOLID && r === hoverRec) tmpC.copy(COL.scan).multiplyScalar(0.16);
+      if (r.flash) {
+        const k = (now - r.flash.t0) / r.flash.dur;
+        if (k >= 1) r.flash = null; else tmpC.lerp(r.flash.color, 0.85 * (1 - k));
+      }
+      r.mat.emissive.copy(tmpC);
+    }
+    if (session && !session.end && state.mode !== 'study' && !pendingConfirm && !session.pausedAt) $('sTime').textContent = fmtTime(now - session.start);
+    camera.updateMatrixWorld();
+    own.frame?.();
+    placeDot(now, !!callout.item && (state.mode === 'study' || !!review || (!!session && session.phase === 'reveal')));
+    updateCallout();
+    if (present.on && present.labels) updateLabels(now);
+    if (!SOLID) updateOccluders();
+    renderer.render(scene, camera);
+    rafId = requestAnimationFrame(tick);
+  }
+
+  /* ---------------- boot ---------------- */
+  lang.apply();
+  // An atlas's own code starts here (settings.extend). It is handed what it may use of the engine and gives back the
+  // functions the engine calls at the points marked `own.` above: see engine-atlas/machine.js.
+  if (settings.extend) own = settings.extend({
+    $, BONE, DATA, THREE, UNIT, VIEW_DIRS, ZOOMS, applyVisibility, bones, callout, camera, closeViewSheetOnPhone, controls, fitDistance, flyTo, frameSection, inScope, inSide, inView, layout, narrow, occ, onScreen, projectPx, renderPrompt, renderZoom, renderer, resize, scene, scopeSphere, setCallout, setGlow, setView, state, store, studyPick, t, toast, voiceStatus, zoomDir, zoomed,
+    get pendingConfirm() { return pendingConfirm; }, get study() { return study; },
+    get autoView() { return autoView; }, set autoView(v) { autoView = v; },
+  });
+  setLayer(1); if ($('bonesBtn')) setBonesShown(state.bones);
+  renderSegs(); renderRail(); renderBest(); renderZoom(); own.ready?.(); resize();
+  const loader = new GLTFLoader();
+  loader.setMeshoptDecoder(MeshoptDecoder);
+  async function fetchModel(url, onProgress) {
+    const res = await fetch(url);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const total = MODEL_BYTES || +res.headers.get('content-length') || 0;
+    const chunks = []; let got = 0;
+    if (res.body && res.body.getReader) {
+      const reader = res.body.getReader();
+      for (;;) { const { done, value } = await reader.read(); if (done) break; chunks.push(value); got += value.length; if (total) onProgress(Math.min(1, got / total)); }
+    } else { chunks.push(new Uint8Array(await res.arrayBuffer())); }
+    const bytes = new Uint8Array(chunks.reduce((n, c) => n + c.length, 0));
+    let o = 0; for (const c of chunks) { bytes.set(c, o); o += c.length; }
+    if (!/\.txt$/.test(url)) return bytes.buffer;
+    const bin = atob(new TextDecoder().decode(bytes).trim());
+    const out = new Uint8Array(bin.length);
+    for (let i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out.buffer;
+  }
+  async function onModel(gltf) {
+    if (destroyed) return;
+    const root = gltf.scene;
+    scene.add(root);
+    root.updateMatrixWorld(true);
+    const pickMeshes = new Map();   // pk_<id>: the fatter, invisible tube a click lands on
+    const meshes = [];   // listed first: making a piece's record may move it in the tree
+    root.traverse((o) => { if (o.isMesh) meshes.push(o); });
+    for (const o of meshes) {
+      const id = o.name;
+      if (id.startsWith('pk_')) { pickMeshes.set(id, o); o.visible = false; }
+      else if (BONE[id]) bones.set(id, boneRecord(o, BONE[id]));
+      else if (DATA.context && DATA.context[id]) {
+        const c = DATA.context[id];   // kind, side, extra (the piece's name), subs and regions (the areas it is part of the frame for)
+        o.material = ctxMats[c.kind].clone(); o.userData.ctx = { id, kind: c.kind, extra: c.extra };
+        // ghosts draw first, so pieces behind them still show through (settings.frameDrawnFirst: false = not; a kind can set its own order)
+        const how = settings.context[c.kind];
+        if (how.order != null) o.renderOrder = how.order; else if (settings.frameDrawnFirst !== false) o.renderOrder = -1;
+        if (how.outlined) outline(o, how.outlined === 'edges');
+        if (how.rays === false) o.raycast = () => {};
+        ctxPieces.push({ id, mesh: o, kind: c.kind, subs: c.subs, regions: c.regions, side: c.side, baseOpacity: ctxMats[c.kind].opacity });
+      } else o.visible = false;
+    }
+    for (const r of bones.values()) {
+      const pk = r.data.pick && pickMeshes.get(r.data.pick);
+      if (!pk) continue;
+      r.pick = pk; pk.userData.rec = r; pk.visible = false;
+      // the glow uses the fat tube too, so a thin piece lights up as a band you can see
+      r.mesh.remove(r.overlay);
+      r.overlay = new THREE.Mesh(pk.geometry, overlayMat); r.overlay.visible = false; r.overlay.renderOrder = 10; r.overlay.raycast = () => {};
+      if (!(own.pick && own.pick(r, pk))) { pk.updateMatrixWorld(true); r.overlay.applyMatrix4(pk.matrixWorld); scene.add(r.overlay); }
+    }
+    const missing = DATA.bones.filter(b => !bones.has(b.id)).map(b => b.id);
+    if (missing.length) console.warn('Pieces missing from model:', missing);
+    modelBox = new THREE.Box3().setFromObject(root);
+    own.model?.(root);
+    if (settings.floor === 'fitted') placePlatform(modelBox);
+    window.__atlas = { bones: bones.size, missing, context: ctxPieces.length };
+    if (location.hash === '#selftest') {
+      window.__atlas.t = { THREE, bones, state, camera, controls, pickAt, applyVisibility, setSection, setXray, setMode, startSession,
+        frameSection, getSession: () => session, getStudy: () => study, getReview: () => review, setHints, setView, zoomKey, studyStep, renderPrompt, cancelFly, buildItems, countFor, layout,
+        ctxPieces, CONTEXT_CLICKABLE, projectPx, parseVoice, setVoice, voice, standardView, areaFor, setLayer, setBonesShown, UNIT, DATA, contextNote, showBones, clearAutoView: () => { autoView = ''; }, callout, dotPlace, occ, studyPick, reviewPick, scopeSphere,
+        setLang: lang.set, ...(settings.bodies ? { setSex } : {}), i18n: () => ({ LANG: lang.code, t, label, viewLabel, sectionLabel }), renderSearch, hideBone: (id) => hideBone(bones.get(id)), answer, finishSession: () => finishSession(), dueKeys, startDue, getPicked: () => picked, submitName, helpName,
+        ...own.handles,
+        flyNow: () => { own.flyNow?.(); if (!fly) { if (own.flyNow) { controls.update(); camera.updateMatrixWorld(); } return; } controls.target.copy(fly.t1); sphNow.set(fly.r1, fly.ph1, fly.th0 + fly.dth).makeSafe(); camera.position.setFromSpherical(sphNow).add(controls.target); fly = null; controls.update(); camera.updateMatrixWorld(); } };
+    }
+    applyVisibility();
+    resize();
+    const s = own.scopeSphere ? scopeSphere('all') : modelBox.getBoundingSphere(new THREE.Sphere());
+    if (STAGE.maxZoomOut) controls.maxDistance = fitDistance(s.radius) * STAGE.maxZoomOut;
+    controls.target.copy(s.center);
+    camera.position.copy(s.center).add(VIEW_DIRS[STAGE.startView || settings.defaultView || 'front'].clone().normalize().multiplyScalar(fitDistance(s.radius)));
+    frameSection();
+    if (STAGE.startInPlace && fly) { controls.target.copy(fly.t1); sphNow.set(fly.r1, fly.ph1, fly.th0 + fly.dth).makeSafe(); camera.position.setFromSpherical(sphNow).add(controls.target); fly = null; }
+    if (settings.onBeforeReveal) {
+      await settings.onBeforeReveal();
+      if (destroyed) return;
+    }
+    const loadingEl = $('loading');
+    if (loadingEl) loadingEl.hidden = true;
+    if (settings.initialFocus) {
+      focusStructureByKey(settings.initialFocus);
+    } else {
+      startSession();
+    }
+    renderKnow();
+    if (!settings.initialFocus) welcome();
+  }
+  // A first visit (nothing saved for this atlas yet) opens on a card with the three modes, each with its one line (the
+  // atlas's own, the same the "?" beside the modes gives). Picking one starts it; closing the card leaves Explore.
+  // (Not under the tests' #selftest, which start from an empty browser every time, unless the address asks: ?welcome.)
+  function welcome() {
+    if (store.get('seen', false)) return;
+    const fresh = store.get('mode', null) === null && !Object.keys(store.get('stats', {})).length;
+    store.set('seen', true);
+    if (!fresh || state.clean || (location.hash === '#selftest' && !new URLSearchParams(location.search).has('welcome'))) return;
+    $('startName').textContent = $('toolName').textContent.replace(/\s+/g, ' ').trim();
+    for (const b of $('startModes').querySelectorAll('button')) b.lastElementChild.textContent = t('hint_' + b.dataset.mode);
+    setDialog('start');
+    $('startModes').querySelector('button').focus({ preventScroll: true });
+  }
+  $('startModes').addEventListener('click', (e) => {
+    const b = e.target.closest('button[data-mode]'); if (!b) return;
+    setDialog(null);
+    if (b.dataset.mode !== state.mode) setMode(b.dataset.mode);
+    else if (b.dataset.mode === 'test') openReadyBriefing();
+  }, { signal: sig });
+  function onModelError(err) {
+    if (destroyed) return;
+    console.error(err);
+    const lm = $('loadMsg');
+    if (lm) lm.textContent = SiteLanguage.bootText('model_fail');
+  }
+  fetchModel(MODEL_URL, (f) => { const lb = $('loadBar'); if (lb && !destroyed) lb.value = f; })
+    .then((buf) => { if (!destroyed) loader.parse(buf, '', onModel, onModelError); })
+    .catch(onModelError);
+  rafId = requestAnimationFrame(tick);
+
+  function destroy() {
+    if (destroyed) return;
+    destroyed = true;
+    if (activeAtlasDestroy === destroy) activeAtlasDestroy = null;
+    ac.abort();
+    cancelAnimationFrame(rafId);
+    cancelAnimationFrame(roRaf);
+    clearTimeout(toastTimer);
+    if (ro) ro.disconnect();
+    try { if (voice.on) setVoice(false); } catch {}
+    document.body.classList.remove('present', 'clean', 'card-bottom', 'name-flat', 'view-open', 'sheet-open', 'reviewing', 'flank-in');
+    if (helpBox && helpBox.parentNode) helpBox.remove();
+    if (card.fade && card.fade.parentNode) card.fade.remove();
+    if (present.layer && present.layer.parentNode) present.layer.remove();
+    controls.dispose();
+    scene.traverse((obj) => {
+      if (obj.geometry) obj.geometry.dispose();
+      if (obj.material) {
+        if (Array.isArray(obj.material)) obj.material.forEach((m) => m.dispose());
+        else obj.material.dispose();
+      }
+    });
+    pmrem.dispose();
+    renderer.dispose();
+    SiteLanguage.resetPage?.();
+    window.__atlas = undefined;
+    window.__atlasStarted = false;
+    window.__atlasFatal = false;
+  }
+  activeAtlasDestroy = destroy;
+  return { destroy, focusStructure: focusStructureByKey, getAiContext, captureSnapshot };
+}

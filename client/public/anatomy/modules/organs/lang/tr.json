@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "3D organlar. Döndürmek için sürükleyin, yakınlaştırmak için kaydırın veya iki parmakla sıkıştırın, seçmek için bir organa tıklayın.",
+		"rail_aria": "Organ sistemleri",
+		"loading_name": "Organlar",
+		"sub": "Vücuttaki her organı öğrenin",
+		"review_hint": "Adını görmek için herhangi bir organa tıklayın.",
+		"voice_title": "Sesli komutlar (V), yalnızca İngilizce. Bir bölge söyleyin, örneğin “head”, “chest”, “abdomen”, “pelvis” veya “whole body”.",
+		"body": "Vücut",
+		"body_m": "Erkek",
+		"body_f": "Kadın",
+		"body_m_title": "Erkek üreme organları ve üretra (G)",
+		"body_f_title": "Kadın üreme organları (G)",
+		"layer_2": "Derin",
+		"layer_1_title": "Tüm organlar (L)",
+		"layer_2_title": "Arkalarında ne olduğunu görmek için dıştaki organları (akciğerler, karaciğer, mide, ince bağırsak, kolon) gizleyin (L)",
+		"xray_title": "Organların içini görün ve arkalarındakilere tıklayın (X)",
+		"peel_title": "Bir organı gizlemek ve arkasını görmek için ona tıklayın. Shift ile tıklamak da aynısını yapar.",
+		"bones_title": "Organların çevresindeki iskeleti göster veya gizle (B)",
+		"view_hint_narrow": "Yakınlaştırma yalnızca kamerayı hareket ettirir; test sürer. Derin, dıştaki organları gizler. Röntgen, başka organların arkasındakilere dokunmanızı sağlar. Gizleme modu dokunduğunuz organı gizler.",
+		"bones": "Organlar",
+		"set_names": "Ana {n}",
+		"set_all": "Tüm {n}",
+		"set_hint_names": "Giriş anatomi dersinin bilmenizi istediği {n} organ, beş sistemde.",
+		"set_hint_all": "Modeldeki her parça, toplam {n}: akciğerlerin ve karaciğerin lobları, farinksin, hipofizin ve penisin bölümleri, serviks ve daha fazlası.",
+		"find_bone": "Organ bul",
+		"search_ph": "örn. karaciğer, soluk borusu, sürrenal",
+		"credit": "3D modeller: {za}, {bp} © The Database Center for Life Science temel alınarak, {cc}; kadın pelvis organları {hra} kaynağından, {ccby}. Yapan: @samplesize_1.",
+		"what_all": "Tüm takımına geçmek",
+		"what_names": "Ana takıma geçmek",
+		"what_body": "{body} vücuduna geçmek",
+		"ctx_bone": "Bu iskeletin bir parçası, organ değil. Bone Atlas’ta 206 kemiğin hepsi var.",
+		"ctx_heart": "Bu kalp. Bu atlasta yok; bir Heart Atlas planlanıyor.",
+		"ctx_muscle": "Bu diyafram, göğüs ile karın arasındaki solunum kası. Muscle Atlas’ta var.",
+		"ctx_other": "Bu organlardan biri değil.",
+		"thats_the_reveal": "Bu: {name}. Parlayan organa tıklayın.",
+		"show_hidden": {
+			"one": "{n} gizli organı göster",
+			"other": "{n} gizli organı göster"
+		},
+		"voice_listening": "Dinliyorum… “head”, “chest”, “abdomen”, “pelvis”, “whole body” deyin",
+		"study_meta": "{i} / {n} · gezinmek için ← → ya da herhangi bir organa tıklayın",
+		"no_bones": "Bu seçimde organ yok",
+		"reveal_eyebrow": "İşte burada. Parlayan organa tıklayın",
+		"whole_body": "Tüm sistemler",
+		"hint_study": "Oklarla organları gezin ya da adını ve görevini görmek için herhangi bir organa tıklayın. Puan yok.",
+		"hint_practice": "Her organı bulun. Yanlışlar, doğru bilene kadar birkaç soru sonra geri gelir.",
+		"hint_test": "Her organ bir kez, süreli, yardımsız. En iyi skorunuz bu tarayıcıda saklanır.",
+		"hints_hint_on": "Adların yanında gündelik adları olur, örneğin “Trakea (soluk borusu)” ve “Uterus (rahim)”.",
+		"hints_hint_off": "Yalnızca anatomik adlar, örneğin “Trakea” ve “Uterus”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> yakınlaş (tekrar basınca sol, sonra sağ) · <kbd>Esc</kbd> seçimi temizle, sonra uzaklaş · <kbd>L</kbd> derin organlar · <kbd>G</kbd> erkek / kadın · <kbd>V</kbd> ses · <kbd>H</kbd> ipuçları · <kbd>X</kbd> röntgen · <kbd>B</kbd> kemikler · <kbd>C</kbd> sade görünüm · <kbd>R</kbd> görünümü sıfırla",
+		"peel_on": "Gizleme modu açık: bir organa tıklamak onu gizler.",
+		"layer_toast": [
+			"Katmanlar: tüm organlar",
+			"Katmanlar: yalnızca derin organlar"
+		],
+		"body_toast": [
+			"Erkek vücudu",
+			"Kadın vücudu"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Burun boşluğu"
+		],
+		"nasal_septum": [
+			"Burun septumu (burun delikleri arasındaki duvar)",
+			"Burun septumu"
+		],
+		"conchae": [
+			"Alt burun konkaları (türbinatlar)",
+			"Alt burun konkaları"
+		],
+		"frontal_sinus": [
+			"Frontal sinüs"
+		],
+		"sphenoid_sinus": [
+			"Sfenoid sinüs"
+		],
+		"ethmoid_cells": [
+			"Etmoid hücreler (etmoid sinüsler)",
+			"Etmoid hücreler"
+		],
+		"nasopharynx": [
+			"Nazofarinks"
+		],
+		"oropharynx": [
+			"Orofarinks"
+		],
+		"laryngopharynx": [
+			"Laringofarinks (hipofarinks)",
+			"Laringofarinks"
+		],
+		"epiglottis": [
+			"Epiglot"
+		],
+		"thyroid_cartilage": [
+			"Tiroid kıkırdağı (Âdem elması)",
+			"Tiroid kıkırdağı"
+		],
+		"cricoid_cartilage": [
+			"Krikoid kıkırdak"
+		],
+		"arytenoid_cartilages": [
+			"Aritenoid kıkırdaklar"
+		],
+		"trachea": [
+			"Trakea (soluk borusu)",
+			"Trakea"
+		],
+		"main_bronchus_r": [
+			"Sağ ana bronş"
+		],
+		"main_bronchus_l": [
+			"Sol ana bronş"
+		],
+		"lobar_bronchi": [
+			"Lober bronşlar (ikincil bronşlar)",
+			"Lober bronşlar"
+		],
+		"segmental_bronchi": [
+			"Segmental bronşlar (üçüncül bronşlar)",
+			"Segmental bronşlar"
+		],
+		"lung_r_sup": [
+			"Sağ akciğerin üst lobu"
+		],
+		"lung_r_mid": [
+			"Sağ akciğerin orta lobu"
+		],
+		"lung_r_inf": [
+			"Sağ akciğerin alt lobu"
+		],
+		"lung_l_sup": [
+			"Sol akciğerin üst lobu"
+		],
+		"lung_l_inf": [
+			"Sol akciğerin alt lobu"
+		],
+		"tongue": [
+			"Dil"
+		],
+		"soft_palate": [
+			"Yumuşak damak"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Özofagus (yemek borusu)",
+			"Özofagus"
+		],
+		"stomach": [
+			"Mide"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"İleum"
+		],
+		"appendix": [
+			"Apendiks (apandis)",
+			"Apendiks"
+		],
+		"ascending_colon": [
+			"Çıkan kolon (çekumla birlikte)",
+			"Çıkan kolon"
+		],
+		"transverse_colon": [
+			"Transvers kolon"
+		],
+		"descending_colon": [
+			"İnen kolon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid kolon"
+		],
+		"rectum": [
+			"Rektum"
+		],
+		"parotid": [
+			"Parotis bezleri"
+		],
+		"submandibular": [
+			"Submandibular bezler"
+		],
+		"sublingual": [
+			"Sublingual bezler"
+		],
+		"liver_right": [
+			"Karaciğerin sağ lobu"
+		],
+		"liver_left": [
+			"Karaciğerin sol lobu"
+		],
+		"liver_quadrate": [
+			"Kuadrat lob"
+		],
+		"liver_caudate": [
+			"Kaudat lob"
+		],
+		"gallbladder": [
+			"Safra kesesi"
+		],
+		"bile_duct": [
+			"Safra kanalı (koledok)",
+			"Safra kanalı"
+		],
+		"pancreas": [
+			"Pankreas"
+		],
+		"kidney_r": [
+			"Sağ böbrek"
+		],
+		"renal_pelvis_r": [
+			"Sağ böbrek pelvisi"
+		],
+		"kidney_l": [
+			"Sol böbrek"
+		],
+		"renal_pelvis_l": [
+			"Sol böbrek pelvisi"
+		],
+		"ureters": [
+			"Üreterler"
+		],
+		"bladder": [
+			"Mesane"
+		],
+		"urethra": [
+			"Üretra"
+		],
+		"testes": [
+			"Testisler (er bezleri)",
+			"Testisler"
+		],
+		"epididymis": [
+			"Epididim"
+		],
+		"ductus_deferens": [
+			"Duktus deferens (vas deferens)",
+			"Duktus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal bezler (veziküla seminalis)",
+			"Seminal bezler"
+		],
+		"prostate": [
+			"Prostat"
+		],
+		"corpus_cavernosum": [
+			"Korpus kavernozum"
+		],
+		"corpus_spongiosum": [
+			"Korpus spongiozum"
+		],
+		"glans": [
+			"Glans penis"
+		],
+		"ovaries": [
+			"Overler"
+		],
+		"uterine_tubes": [
+			"Uterus tüpleri (fallop tüpleri)",
+			"Uterus tüpleri"
+		],
+		"uterus_body": [
+			"Uterus gövdesi"
+		],
+		"cervix": [
+			"Serviks (rahim ağzı)",
+			"Serviks"
+		],
+		"vagina": [
+			"Vajina"
+		],
+		"hypothalamus": [
+			"Hipotalamus"
+		],
+		"adenohypophysis": [
+			"Adenohipofiz (ön hipofiz)",
+			"Adenohipofiz"
+		],
+		"neurohypophysis": [
+			"Nörohipofiz (arka hipofiz)",
+			"Nörohipofiz"
+		],
+		"pineal": [
+			"Epifiz bezi"
+		],
+		"thyroid": [
+			"Tiroid bezi"
+		],
+		"parathyroid_sup": [
+			"Üst paratiroid bezleri"
+		],
+		"parathyroid_inf": [
+			"Alt paratiroid bezleri"
+		],
+		"thymus": [
+			"Timus"
+		],
+		"adrenals": [
+			"Sürrenal bezler (böbrek üstü bezleri)",
+			"Sürrenal bezler"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Burun boşluğu"
+		],
+		"nasal_septum": [
+			"Burun septumu (burun delikleri arasındaki duvar)",
+			"Burun septumu"
+		],
+		"conchae": [
+			"Alt burun konkaları (türbinatlar)",
+			"Alt burun konkaları"
+		],
+		"frontal_sinus": [
+			"Frontal sinüs"
+		],
+		"sphenoid_sinus": [
+			"Sfenoid sinüs"
+		],
+		"ethmoid_cells": [
+			"Etmoid hücreler (etmoid sinüsler)",
+			"Etmoid hücreler"
+		],
+		"pharynx": [
+			"Farinks (yutak)",
+			"Farinks"
+		],
+		"epiglottis": [
+			"Epiglot"
+		],
+		"thyroid_cartilage": [
+			"Tiroid kıkırdağı (Âdem elması)",
+			"Tiroid kıkırdağı"
+		],
+		"cricoid_cartilage": [
+			"Krikoid kıkırdak"
+		],
+		"arytenoid_cartilages": [
+			"Aritenoid kıkırdaklar"
+		],
+		"trachea": [
+			"Trakea (soluk borusu)",
+			"Trakea"
+		],
+		"bronchi": [
+			"Bronşlar (bronş ağacı)",
+			"Bronşlar"
+		],
+		"lung_r": [
+			"Sağ akciğer"
+		],
+		"lung_l": [
+			"Sol akciğer"
+		],
+		"tongue": [
+			"Dil"
+		],
+		"soft_palate": [
+			"Yumuşak damak"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Özofagus (yemek borusu)",
+			"Özofagus"
+		],
+		"stomach": [
+			"Mide"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"İleum"
+		],
+		"appendix": [
+			"Apendiks (apandis)",
+			"Apendiks"
+		],
+		"ascending_colon": [
+			"Çıkan kolon (çekumla birlikte)",
+			"Çıkan kolon"
+		],
+		"transverse_colon": [
+			"Transvers kolon"
+		],
+		"descending_colon": [
+			"İnen kolon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid kolon"
+		],
+		"rectum": [
+			"Rektum"
+		],
+		"parotid": [
+			"Parotis bezleri"
+		],
+		"submandibular": [
+			"Submandibular bezler"
+		],
+		"sublingual": [
+			"Sublingual bezler"
+		],
+		"liver": [
+			"Karaciğer"
+		],
+		"gallbladder": [
+			"Safra kesesi"
+		],
+		"bile_duct": [
+			"Safra kanalı (koledok)",
+			"Safra kanalı"
+		],
+		"pancreas": [
+			"Pankreas"
+		],
+		"kidney_r": [
+			"Sağ böbrek"
+		],
+		"kidney_l": [
+			"Sol böbrek"
+		],
+		"ureters": [
+			"Üreterler"
+		],
+		"bladder": [
+			"Mesane"
+		],
+		"urethra": [
+			"Üretra"
+		],
+		"testes": [
+			"Testisler (er bezleri)",
+			"Testisler"
+		],
+		"epididymis": [
+			"Epididim"
+		],
+		"ductus_deferens": [
+			"Duktus deferens (vas deferens)",
+			"Duktus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal bezler (veziküla seminalis)",
+			"Seminal bezler"
+		],
+		"prostate": [
+			"Prostat"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Overler"
+		],
+		"uterine_tubes": [
+			"Uterus tüpleri (fallop tüpleri)",
+			"Uterus tüpleri"
+		],
+		"uterus": [
+			"Uterus (rahim)",
+			"Uterus"
+		],
+		"vagina": [
+			"Vajina"
+		],
+		"hypothalamus": [
+			"Hipotalamus"
+		],
+		"pituitary": [
+			"Hipofiz bezi (hipofiz)",
+			"Hipofiz bezi"
+		],
+		"pineal": [
+			"Epifiz bezi"
+		],
+		"thyroid": [
+			"Tiroid bezi"
+		],
+		"parathyroids": [
+			"Paratiroid bezleri"
+		],
+		"thymus": [
+			"Timus"
+		],
+		"adrenals": [
+			"Sürrenal bezler (böbrek üstü bezleri)",
+			"Sürrenal bezler"
+		]
+	},
+	"regions": {
+		"respiratory": "Solunum",
+		"digestive": "Sindirim",
+		"urinary": "Boşaltım",
+		"reproductive": "Üreme",
+		"endocrine": "Endokrin"
+	},
+	"subs": {
+		"nose": "Burun ve sinüsler",
+		"pharynx": "Farinks",
+		"larynx": "Larinks",
+		"airways": "Trakea ve bronşlar",
+		"lungs": "Akciğerler",
+		"mouth": "Ağız",
+		"oesophagus": "Farinks ve özofagus",
+		"stomach": "Mide",
+		"small": "İnce bağırsak",
+		"large": "Kalın bağırsak",
+		"accessory": "Yardımcı organlar",
+		"kidneys": "Böbrekler",
+		"ureters": "Üreterler",
+		"bladder": "Mesane ve üretra",
+		"testes": "Testisler ve kanallar",
+		"male_glands": "Prostat ve seminal bezler",
+		"penis": "Penis",
+		"ovaries": "Overler ve tüpler",
+		"uterus": "Uterus ve vajina",
+		"brain_glands": "Beyin",
+		"neck_glands": "Boyun ve göğüs",
+		"abdominal_glands": "Karın ve pelvis"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "Soluduğunuz havayı ısıtır, nemlendirir ve süzer; tavanında koku reseptörleri bulunur."
+		},
+		"nasal_septum": {
+			"does": "Burun boşluğunu sol ve sağ yarıya ayırır; önde kıkırdaktan, daha geride kemikten oluşur."
+		},
+		"conchae": {
+			"does": "İçeri giren havayı girdap gibi döndüren kıvrık kemik raflar; böylece hava sıcak, nemli mukozaya daha geniş bir alanda değer."
+		},
+		"frontal_sinus": {
+			"does": "Alın kemiğinde, kafatasını hafifletmeye yardım eden bir hava boşluğu; burun boşluğuna boşalır."
+		},
+		"sphenoid_sinus": {
+			"does": "Burnun çok gerisinde, hipofiz bezinin hemen altında bir hava boşluğu; burun boşluğuna boşalır."
+		},
+		"ethmoid_cells": {
+			"does": "Gözlerin arasında petek gibi dizilmiş küçük hava boşlukları; burun boşluğuna boşalırlar."
+		},
+		"pharynx": {
+			"does": "Havayı larinkse, yiyeceği özofagusa ileten kaslı bir boru."
+		},
+		"nasopharynx": {
+			"does": "Boğazın burnun arkasındaki üst kısmı; buradan yalnızca hava geçer. Orta kulaklara giden borular (östaki boruları) buraya açılır."
+		},
+		"oropharynx": {
+			"does": "Boğazın ağzın arkasındaki orta kısmı; buradan hem hava hem yiyecek geçer."
+		},
+		"laryngopharynx": {
+			"does": "Boğazın alt kısmı; burada hava larinkse, yiyecek de özofagusa girer."
+		},
+		"epiglottis": {
+			"does": "Yutkunduğunuzda hava yolunun üstüne kapanan yaprak biçimli bir kapak; böylece yiyecek özofagustan aşağı iner."
+		},
+		"thyroid_cartilage": {
+			"does": "Larinksin (gırtlağın) en büyük kıkırdağı; ses tellerini korur ve öndeki çıkıntısı Âdem elmasıdır."
+		},
+		"cricoid_cartilage": {
+			"does": "Larinksin tabanında bir kıkırdak halka; hava yolundaki tek tam kıkırdak halka."
+		},
+		"arytenoid_cartilages": {
+			"does": "Krikoid kıkırdağın üzerinde iki küçük piramit biçimli kıkırdak; ses telleri bunlara tutunur ve bunlar dönerek teller arasındaki aralığı açıp kapatır."
+		},
+		"trachea": {
+			"does": "Havayı larinksten bronşlara taşır; C biçimli kıkırdak halkalar onu açık tutar."
+		},
+		"bronchi": {
+			"does": "Havayı akciğerlere taşıyan dallanan hava yolları: iki ana bronş, ardından lober ve segmental bronşlar, en küçük bronşiollere kadar."
+		},
+		"main_bronchus_r": {
+			"does": "Havayı sağ akciğere taşır. Soldakinden daha geniş, daha kısa ve daha dikeydir; bu yüzden solunan yabancı cisimler daha sık buraya takılır."
+		},
+		"main_bronchus_l": {
+			"does": "Havayı sol akciğere taşır. Sağdakinden daha uzun, daha dar ve daha yataydır; aort kemerinin altından geçer."
+		},
+		"lobar_bronchi": {
+			"does": "Akciğerin her lobu için bir bronş: sağda üç, solda iki."
+		},
+		"segmental_bronchi": {
+			"does": "Her bronkopulmoner segment için bir bronş: sağ akciğerde on, solda sekiz ila on."
+		},
+		"bile_duct": {
+			"does": "Safrayı karaciğerden ve safra kesesinden duodenuma taşır; sonuna yakın genellikle pankreas kanalıyla birleşir."
+		},
+		"ductus_deferens": {
+			"does": "Spermi epididimden kasık boyunca yukarı, sonra mesanenin arkasından aşağı, ejakülatuvar kanala taşıyan kaslı bir boru."
+		},
+		"lung_r": {
+			"does": "Kana oksijen alır ve karbondioksiti uzaklaştırır (gaz alışverişi). Sağ akciğerin üç lobu vardır ve soldakinden büyüktür."
+		},
+		"lung_l": {
+			"does": "Kana oksijen alır ve karbondioksiti uzaklaştırır (gaz alışverişi). Sol akciğerin iki lobu ve kalbe yer açan bir çentiği vardır."
+		},
+		"lung_r_sup": {
+			"does": "Sağ akciğerin en üstteki lobu."
+		},
+		"lung_r_mid": {
+			"does": "Yalnızca sağda bulunan küçük orta lob; sol akciğerde yoktur."
+		},
+		"lung_r_inf": {
+			"does": "Sağ akciğerin en alttaki ve en büyük lobu; diyaframın üzerinde durur."
+		},
+		"lung_l_sup": {
+			"does": "Sol akciğerin üst lobu; dil biçimli alt ucu (lingula) kalp çentiğinin altında kıvrılır."
+		},
+		"lung_l_inf": {
+			"does": "Sol akciğerin en alttaki lobu; diyaframın üzerinde durur."
+		},
+		"tongue": {
+			"does": "Lokmayı çiğneme ve yutma için hareket ettirir, konuşmaya biçim vermeye yardım eder ve tat tomurcuklarının çoğunu taşır."
+		},
+		"soft_palate": {
+			"does": "Damağın yumuşak arka kısmı; yutkunduğunuzda burnun yolunu kapatmak için yükselir."
+		},
+		"uvula": {
+			"does": "Yumuşak damaktan sarkan küçük çıkıntı; yutkunduğunuzda burnun yolunu kapatmaya yardım eder."
+		},
+		"oesophagus": {
+			"does": "Yutulan lokmayı yaklaşık on saniyede boğazdan mideye sıkarak indiren kaslı bir boru."
+		},
+		"stomach": {
+			"does": "Yiyeceği asit ve enzimlerle çalkalayarak öğünü sıvı bir kimusa dönüştüren esnek bir kese."
+		},
+		"duodenum": {
+			"does": "İnce bağırsağın C biçimli ilk kısmı; safra ve pankreas özsuyu buraya akar."
+		},
+		"jejunum": {
+			"does": "İnce bağırsağın, besinlerin çoğunun emildiği orta kısmı."
+		},
+		"ileum": {
+			"does": "İnce bağırsağın son ve en uzun kısmı; B12 vitaminini ve safra tuzlarını emer, ardından çekuma boşalır."
+		},
+		"appendix": {
+			"does": "Çekumdan çıkan, parmak büyüklüğünde, bağışıklık dokusundan zengin bir kese; iltihaplanmasına apandisit denir."
+		},
+		"ascending_colon": {
+			"does": "Atıkları, ince bağırsağın boşaldığı kalın bağırsak başlangıcı olan çekumdan karnın sağ yanı boyunca yukarı taşır."
+		},
+		"transverse_colon": {
+			"does": "Midenin altında, karnı sağdan sola geçer; atıklardan su ve tuz emer."
+		},
+		"descending_colon": {
+			"does": "Karnın sol yanından aşağı iner; dışkı katılaştıkça onu depolar."
+		},
+		"sigmoid_colon": {
+			"does": "Kolonun S biçimli son kıvrımı; rektuma açılır."
+		},
+		"rectum": {
+			"does": "Dışkıyı dışkılamaya kadar tutar; gerildiğinde boşaltma isteği duyarsınız."
+		},
+		"parotid": {
+			"does": "Kulakların önündeki en büyük tükürük bezleri; amilazdan zengin, sulu bir tükürük üretirler."
+		},
+		"submandibular": {
+			"does": "Çenenin altındaki tükürük bezleri; dinlenme sırasında tükürüğün çoğunu üretirler."
+		},
+		"sublingual": {
+			"does": "Dilin altındaki, büyük tükürük bezlerinin en küçükleri; tükürükleri çoğunlukla mukustan oluşur."
+		},
+		"liver": {
+			"does": "Emilen besinleri işler, kandaki toksinleri temizler, glikojen depolar ve safra üretir."
+		},
+		"liver_right": {
+			"does": "Büyük sağ lob; karaciğer kütlesinin büyük kısmı."
+		},
+		"liver_left": {
+			"does": "Daha küçük sol lob; midenin üzerine uzanır."
+		},
+		"liver_quadrate": {
+			"does": "Alt yüzde, safra kesesinin yanında küçük, kare biçimli bir lob."
+		},
+		"liver_caudate": {
+			"does": "Karaciğerin arka yüzünde, vena cava inferiorun yanında küçük bir lob."
+		},
+		"gallbladder": {
+			"does": "Karaciğerden gelen safrayı depolar ve yoğunlaştırır; yağlı bir yemekten sonra onu duodenuma bırakır."
+		},
+		"pancreas": {
+			"does": "İnce bağırsak için sindirim enzimleri, kan şekerinin denetimi için de insülin ve glukagon üretir."
+		},
+		"kidney_r": {
+			"does": "Kanı süzerek idrar oluşturur ve su, tuz ve asit dengesini sağlar; ayrıca kan basıncı ve alyuvarlar için hormonlar üretir. Soldakinden biraz daha aşağıda, karaciğerin altında durur."
+		},
+		"kidney_l": {
+			"does": "Kanı süzerek idrar oluşturur ve su, tuz ve asit dengesini sağlar; ayrıca kan basıncı ve alyuvarlar için hormonlar üretir. Sağdakinden biraz daha yukarıda, dalağın yakınında durur."
+		},
+		"renal_pelvis_r": {
+			"does": "Böbreğin içinde idrarı toplayan ve üretere açılan huni."
+		},
+		"renal_pelvis_l": {
+			"does": "Böbreğin içinde idrarı toplayan ve üretere açılan huni."
+		},
+		"ureters": {
+			"does": "İdrarı her böbrekten mesaneye sıkarak indiren kaslı borular."
+		},
+		"bladder": {
+			"does": "İdrarı siz boşaltana kadar depolayan esnek, kaslı bir kese; yaklaşık yarım litre alır."
+		},
+		"urethra": {
+			"does": "İdrarı mesaneden dışarı taşır; erkeklerde meniyi de taşır."
+		},
+		"testes": {
+			"does": "Sperm ve testosteron hormonu üretir. Vücuttan biraz daha serin kalmak için skrotumun içinde sarkarlar."
+		},
+		"epididymis": {
+			"does": "Her testisin arkasında, spermlerin olgunlaştığı ve depolandığı kıvrımlı bir kanal."
+		},
+		"seminal_vesicles": {
+			"does": "Menideki sıvının çoğunu üretir; bu sıvı spermleri beslemek için fruktozdan zengindir."
+		},
+		"prostate": {
+			"does": "Mesanenin altında, meniye süt görünümlü bir sıvı katan ceviz büyüklüğünde bir bez; üretra içinden geçer."
+		},
+		"penis": {
+			"does": "Meniyi ve idrarı iletir; ereksiyon için üç süngerimsi doku silindiri kanla dolar."
+		},
+		"corpus_cavernosum": {
+			"does": "Penisin üst kısmı boyunca uzanan, ereksiyon sırasında kanla dolan iki süngerimsi silindir."
+		},
+		"corpus_spongiosum": {
+			"does": "Penisin alt yüzü boyunca, üretrayı saran süngerimsi silindir; ereksiyon sırasında üretrayı açık tutar."
+		},
+		"glans": {
+			"does": "Penisin duyarlı başı; korpus spongiozumun genişlemiş ucu."
+		},
+		"ovaries": {
+			"does": "Yumurtaları depolar, yaklaşık ayda bir kez birini bırakır ve östrojen ile progesteron üretir."
+		},
+		"uterine_tubes": {
+			"does": "Overin bıraktığı yumurtayı yakalar ve uterusa taşır; döllenme genellikle tüpte gerçekleşir."
+		},
+		"uterus": {
+			"does": "Döllenmiş yumurtanın yerleştiği ve bebeğin büyüdüğü yer; kaslı duvarı doğum sırasında kasılır."
+		},
+		"uterus_body": {
+			"does": "Uterusun ana kısmı; tepesinde kubbe biçimli fundus bulunur. İç zarı her adet döneminde dökülür."
+		},
+		"cervix": {
+			"does": "Uterusun vajinaya açılan dar boynu; doğumda genişler."
+		},
+		"vagina": {
+			"does": "Serviksten dışarıya uzanan kaslı kanal: doğum kanalı ve adet kanının geçtiği yol."
+		},
+		"hypothalamus": {
+			"does": "Beynin hormonlar, açlık, susuzluk ve sıcaklık için kontrol merkezi; hipofiz bezini yönetir."
+		},
+		"pituitary": {
+			"does": "Beynin altındaki “ana bez”; hormonları tiroidi, sürrenal bezleri, testisleri ya da overleri, büyümeyi ve su dengesini denetler."
+		},
+		"adenohypophysis": {
+			"does": "Ön lob: büyüme hormonunu, prolaktini ve tiroidi, sürrenal bezleri ve testisleri ya da overleri denetleyen hormonları üretir."
+		},
+		"neurohypophysis": {
+			"does": "Arka lob: ikisi de hipotalamusta yapılan oksitosini ve antidiüretik hormonu (vazopressin) salgılar."
+		},
+		"pineal": {
+			"does": "Uyku-uyanıklık döngüsünü ayarlamaya yardım eden melatonini üretir; beynin derinliklerinde yer alır."
+		},
+		"thyroid": {
+			"does": "Trakeanın ön yüzünde kelebek biçimli bir bez; hormonları vücudun metabolizma hızını belirler."
+		},
+		"parathyroids": {
+			"does": "Tiroidin arka yüzünde, genellikle dört tane olan bezelye büyüklüğünde bezler; hormonları kandaki kalsiyumu yükseltir."
+		},
+		"parathyroid_sup": {
+			"does": "Üst çift; tiroid loblarının arka yüzünde."
+		},
+		"parathyroid_inf": {
+			"does": "Alt çift; tiroid loblarının alt ucuna yakın."
+		},
+		"thymus": {
+			"does": "Göğüs kemiğinin arkasında, bağışıklık sisteminin T hücrelerinin olgunlaştığı yer. Çocuklarda büyüktür, ergenlikten sonra küçülür."
+		},
+		"adrenals": {
+			"does": "Kortizol, aldosteron ve adrenalin üretir; her böbreğin üstünde bir tane bulunur."
+		}
+	}
+}

@@ -1,0 +1,798 @@
+{
+	"ui": {
+		"canvas_aria": "Narządy w 3D. Przeciągnij, aby obrócić, przewiń lub uszczypnij, aby przybliżyć, kliknij narząd, aby go wybrać.",
+		"rail_aria": "Układy narządów",
+		"loading_name": "Narządy",
+		"sub": "Poznaj wszystkie narządy ciała",
+		"review_hint": "Kliknij dowolny narząd, aby zobaczyć jego nazwę.",
+		"voice_title": "Polecenia głosowe (V), tylko po angielsku. Powiedz obszar, np. „head”, „chest”, „abdomen”, „pelvis” lub „whole body”.",
+		"body": "Ciało",
+		"body_m": "Mężczyzna",
+		"body_f": "Kobieta",
+		"body_m_title": "Męskie narządy płciowe i cewka moczowa (G)",
+		"body_f_title": "Żeńskie narządy płciowe (G)",
+		"layer_2": "Głębokie",
+		"layer_1_title": "Wszystkie narządy (L)",
+		"layer_2_title": "Ukryj narządy zewnętrzne (płuca, wątrobę, żołądek, jelito cienkie, okrężnicę), aby zobaczyć, co leży za nimi (L)",
+		"xray_title": "Patrz przez narządy i klikaj te, które są za nimi (X)",
+		"peel_title": "Kliknij narząd, aby go ukryć i zobaczyć, co jest za nim. Shift+klik działa tak samo.",
+		"bones_title": "Pokaż lub ukryj szkielet wokół narządów (B)",
+		"view_hint_narrow": "Przybliżenie przesuwa tylko kamerę; quiz trwa dalej. Głębokie ukrywa narządy zewnętrzne. Rentgen pozwala dotknąć narządów za innymi. Tryb ukrywania ukrywa dotknięty narząd.",
+		"bones": "Narządy",
+		"set_names": "Główne {n}",
+		"set_all": "Wszystkie {n}",
+		"set_hint_names": "{n} narządów, których wymaga wstępny kurs anatomii, z pięciu układów.",
+		"set_hint_all": "Każda część modelu, razem {n}: płaty płuc i wątroby, części gardła, przysadki i prącia, szyjka macicy i więcej.",
+		"find_bone": "Znajdź narząd",
+		"search_ph": "np. wątroba, tchawica, nadnercze",
+		"credit": "Modele 3D: {za}, na podstawie {bp} © The Database Center for Life Science, {cc}; żeńskie narządy miednicy z {hra}, {ccby}. Autor: @samplesize_1.",
+		"what_all": "Przejście do pełnego zestawu",
+		"what_names": "Przejście do głównego zestawu",
+		"what_body": "Zmiana ciała ({body})",
+		"ctx_bone": "To część szkieletu, nie narząd. Bone Atlas ma wszystkie 206 kości.",
+		"ctx_heart": "To serce. Nie ma go w tym atlasie; planowany jest Heart Atlas.",
+		"ctx_muscle": "To przepona, mięsień oddechowy między klatką piersiową a brzuchem. Ma ją Muscle Atlas.",
+		"ctx_other": "To nie jest żaden z narządów.",
+		"thats_the_reveal": "Kliknięto: {name}. Kliknij świecący narząd.",
+		"show_hidden": {
+			"one": "Pokaż {n} ukryty narząd",
+			"few": "Pokaż {n} ukryte narządy",
+			"many": "Pokaż {n} ukrytych narządów",
+			"other": "Pokaż {n} ukrytego narządu"
+		},
+		"voice_listening": "Słucham… powiedz „head”, „chest”, „abdomen”, „pelvis”, „whole body”",
+		"study_meta": "{i} z {n} · ← → aby przejść dalej, lub kliknij dowolny narząd",
+		"no_bones": "Brak narządów w tym wyborze",
+		"reveal_eyebrow": "Oto on. Kliknij świecący narząd",
+		"whole_body": "Wszystkie układy",
+		"hint_study": "Przechodź przez narządy strzałkami lub kliknij dowolny, aby zobaczyć jego nazwę i funkcję. Bez punktów.",
+		"hint_practice": "Znajdź każdy narząd. Błędy wracają kilka pytań później, aż odpowiesz dobrze.",
+		"hint_test": "Każdy narząd raz, na czas, bez pomocy. Najlepszy wynik zapisuje się w tej przeglądarce.",
+		"hints_hint_on": "Nazwy z nazwami potocznymi, np. „Tchawica (rura powietrzna)” i „Macica (łono)”.",
+		"hints_hint_off": "Tylko nazwy anatomiczne, np. „Tchawica” i „Macica”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> przybliżenie (ponownie: lewa, potem prawa strona) · <kbd>Esc</kbd> wyczyść wybór, potem oddal · <kbd>L</kbd> narządy głębokie · <kbd>G</kbd> mężczyzna / kobieta · <kbd>V</kbd> głos · <kbd>H</kbd> podpowiedzi · <kbd>X</kbd> rentgen · <kbd>B</kbd> kości · <kbd>C</kbd> czysty widok · <kbd>R</kbd> resetuj widok",
+		"peel_on": "Tryb ukrywania włączony: kliknięcie narządu go ukrywa.",
+		"layer_toast": [
+			"Warstwy: wszystkie narządy",
+			"Warstwy: tylko narządy głębokie"
+		],
+		"body_toast": [
+			"Ciało mężczyzny",
+			"Ciało kobiety"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Jama nosowa"
+		],
+		"nasal_septum": [
+			"Przegroda nosa (ściana między nozdrzami)",
+			"Przegroda nosa"
+		],
+		"conchae": [
+			"Małżowiny nosowe dolne (konchy)",
+			"Małżowiny nosowe dolne"
+		],
+		"frontal_sinus": [
+			"Zatoka czołowa"
+		],
+		"sphenoid_sinus": [
+			"Zatoka klinowa"
+		],
+		"ethmoid_cells": [
+			"Zatoki sitowe (komórki sitowe)",
+			"Komórki sitowe"
+		],
+		"nasopharynx": [
+			"Część nosowa gardła"
+		],
+		"oropharynx": [
+			"Część ustna gardła"
+		],
+		"laryngopharynx": [
+			"Część krtaniowa gardła (gardło dolne)",
+			"Część krtaniowa gardła"
+		],
+		"epiglottis": [
+			"Nagłośnia"
+		],
+		"thyroid_cartilage": [
+			"Chrząstka tarczowata (jabłko Adama)",
+			"Chrząstka tarczowata"
+		],
+		"cricoid_cartilage": [
+			"Chrząstka pierścieniowata"
+		],
+		"arytenoid_cartilages": [
+			"Chrząstki nalewkowate"
+		],
+		"trachea": [
+			"Tchawica (rura powietrzna)",
+			"Tchawica"
+		],
+		"main_bronchus_r": [
+			"Oskrzele główne prawe"
+		],
+		"main_bronchus_l": [
+			"Oskrzele główne lewe"
+		],
+		"lobar_bronchi": [
+			"Oskrzela płatowe (oskrzela drugiego rzędu)",
+			"Oskrzela płatowe"
+		],
+		"segmental_bronchi": [
+			"Oskrzela segmentowe (oskrzela trzeciego rzędu)",
+			"Oskrzela segmentowe"
+		],
+		"lung_r_sup": [
+			"Płat górny płuca prawego"
+		],
+		"lung_r_mid": [
+			"Płat środkowy płuca prawego"
+		],
+		"lung_r_inf": [
+			"Płat dolny płuca prawego"
+		],
+		"lung_l_sup": [
+			"Płat górny płuca lewego"
+		],
+		"lung_l_inf": [
+			"Płat dolny płuca lewego"
+		],
+		"tongue": [
+			"Język"
+		],
+		"soft_palate": [
+			"Podniebienie miękkie"
+		],
+		"uvula": [
+			"Języczek"
+		],
+		"oesophagus": [
+			"Przełyk (rura pokarmowa)",
+			"Przełyk"
+		],
+		"stomach": [
+			"Żołądek"
+		],
+		"duodenum": [
+			"Dwunastnica"
+		],
+		"jejunum": [
+			"Jelito czcze"
+		],
+		"ileum": [
+			"Jelito kręte"
+		],
+		"appendix": [
+			"Wyrostek (wyrostek robaczkowy)",
+			"Wyrostek robaczkowy"
+		],
+		"ascending_colon": [
+			"Okrężnica wstępująca (z jelitem ślepym)",
+			"Okrężnica wstępująca"
+		],
+		"transverse_colon": [
+			"Okrężnica poprzeczna"
+		],
+		"descending_colon": [
+			"Okrężnica zstępująca"
+		],
+		"sigmoid_colon": [
+			"Okrężnica esowata"
+		],
+		"rectum": [
+			"Odbytnica"
+		],
+		"parotid": [
+			"Ślinianki przyuszne"
+		],
+		"submandibular": [
+			"Ślinianki podżuchwowe"
+		],
+		"sublingual": [
+			"Ślinianki podjęzykowe"
+		],
+		"liver_right": [
+			"Płat prawy wątroby"
+		],
+		"liver_left": [
+			"Płat lewy wątroby"
+		],
+		"liver_quadrate": [
+			"Płat czworoboczny wątroby"
+		],
+		"liver_caudate": [
+			"Płat ogoniasty wątroby"
+		],
+		"gallbladder": [
+			"Pęcherzyk żółciowy"
+		],
+		"bile_duct": [
+			"Przewód żółciowy wspólny (przewód żółciowy)",
+			"Przewód żółciowy wspólny"
+		],
+		"pancreas": [
+			"Trzustka"
+		],
+		"kidney_r": [
+			"Nerka prawa"
+		],
+		"renal_pelvis_r": [
+			"Miedniczka nerkowa prawa"
+		],
+		"kidney_l": [
+			"Nerka lewa"
+		],
+		"renal_pelvis_l": [
+			"Miedniczka nerkowa lewa"
+		],
+		"ureters": [
+			"Moczowody"
+		],
+		"bladder": [
+			"Pęcherz moczowy"
+		],
+		"urethra": [
+			"Cewka moczowa"
+		],
+		"testes": [
+			"Jądra (gonady męskie)",
+			"Jądra"
+		],
+		"epididymis": [
+			"Najądrze"
+		],
+		"ductus_deferens": [
+			"Nasieniowód (przewód nasienny)",
+			"Nasieniowód"
+		],
+		"seminal_vesicles": [
+			"Pęcherzyki nasienne (gruczoły pęcherzykowe)",
+			"Pęcherzyki nasienne"
+		],
+		"prostate": [
+			"Gruczoł krokowy"
+		],
+		"corpus_cavernosum": [
+			"Ciało jamiste prącia"
+		],
+		"corpus_spongiosum": [
+			"Ciało gąbczaste prącia"
+		],
+		"glans": [
+			"Żołądź prącia"
+		],
+		"ovaries": [
+			"Jajniki"
+		],
+		"uterine_tubes": [
+			"Jajowody (trąbki macicy)",
+			"Jajowody"
+		],
+		"uterus_body": [
+			"Trzon macicy"
+		],
+		"cervix": [
+			"Szyjka macicy (szyjka)",
+			"Szyjka macicy"
+		],
+		"vagina": [
+			"Pochwa"
+		],
+		"hypothalamus": [
+			"Podwzgórze"
+		],
+		"adenohypophysis": [
+			"Przysadka gruczołowa (płat przedni przysadki)",
+			"Przysadka gruczołowa"
+		],
+		"neurohypophysis": [
+			"Przysadka nerwowa (płat tylny przysadki)",
+			"Przysadka nerwowa"
+		],
+		"pineal": [
+			"Szyszynka"
+		],
+		"thyroid": [
+			"Tarczyca"
+		],
+		"parathyroid_sup": [
+			"Przytarczyce górne"
+		],
+		"parathyroid_inf": [
+			"Przytarczyce dolne"
+		],
+		"thymus": [
+			"Grasica"
+		],
+		"adrenals": [
+			"Nadnercza (gruczoły nadnerczowe)",
+			"Nadnercza"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Jama nosowa"
+		],
+		"nasal_septum": [
+			"Przegroda nosa (ściana między nozdrzami)",
+			"Przegroda nosa"
+		],
+		"conchae": [
+			"Małżowiny nosowe dolne (konchy)",
+			"Małżowiny nosowe dolne"
+		],
+		"frontal_sinus": [
+			"Zatoka czołowa"
+		],
+		"sphenoid_sinus": [
+			"Zatoka klinowa"
+		],
+		"ethmoid_cells": [
+			"Zatoki sitowe (komórki sitowe)",
+			"Komórki sitowe"
+		],
+		"pharynx": [
+			"Gardło",
+			"Gardło"
+		],
+		"epiglottis": [
+			"Nagłośnia"
+		],
+		"thyroid_cartilage": [
+			"Chrząstka tarczowata (jabłko Adama)",
+			"Chrząstka tarczowata"
+		],
+		"cricoid_cartilage": [
+			"Chrząstka pierścieniowata"
+		],
+		"arytenoid_cartilages": [
+			"Chrząstki nalewkowate"
+		],
+		"trachea": [
+			"Tchawica (rura powietrzna)",
+			"Tchawica"
+		],
+		"bronchi": [
+			"Oskrzela (drzewo oskrzelowe)",
+			"Oskrzela"
+		],
+		"lung_r": [
+			"Płuco prawe"
+		],
+		"lung_l": [
+			"Płuco lewe"
+		],
+		"tongue": [
+			"Język"
+		],
+		"soft_palate": [
+			"Podniebienie miękkie"
+		],
+		"uvula": [
+			"Języczek"
+		],
+		"oesophagus": [
+			"Przełyk (rura pokarmowa)",
+			"Przełyk"
+		],
+		"stomach": [
+			"Żołądek"
+		],
+		"duodenum": [
+			"Dwunastnica"
+		],
+		"jejunum": [
+			"Jelito czcze"
+		],
+		"ileum": [
+			"Jelito kręte"
+		],
+		"appendix": [
+			"Wyrostek (wyrostek robaczkowy)",
+			"Wyrostek robaczkowy"
+		],
+		"ascending_colon": [
+			"Okrężnica wstępująca (z jelitem ślepym)",
+			"Okrężnica wstępująca"
+		],
+		"transverse_colon": [
+			"Okrężnica poprzeczna"
+		],
+		"descending_colon": [
+			"Okrężnica zstępująca"
+		],
+		"sigmoid_colon": [
+			"Okrężnica esowata"
+		],
+		"rectum": [
+			"Odbytnica"
+		],
+		"parotid": [
+			"Ślinianki przyuszne"
+		],
+		"submandibular": [
+			"Ślinianki podżuchwowe"
+		],
+		"sublingual": [
+			"Ślinianki podjęzykowe"
+		],
+		"liver": [
+			"Wątroba"
+		],
+		"gallbladder": [
+			"Pęcherzyk żółciowy"
+		],
+		"bile_duct": [
+			"Przewód żółciowy wspólny (przewód żółciowy)",
+			"Przewód żółciowy wspólny"
+		],
+		"pancreas": [
+			"Trzustka"
+		],
+		"kidney_r": [
+			"Nerka prawa"
+		],
+		"kidney_l": [
+			"Nerka lewa"
+		],
+		"ureters": [
+			"Moczowody"
+		],
+		"bladder": [
+			"Pęcherz moczowy"
+		],
+		"urethra": [
+			"Cewka moczowa"
+		],
+		"testes": [
+			"Jądra (gonady męskie)",
+			"Jądra"
+		],
+		"epididymis": [
+			"Najądrze"
+		],
+		"ductus_deferens": [
+			"Nasieniowód (przewód nasienny)",
+			"Nasieniowód"
+		],
+		"seminal_vesicles": [
+			"Pęcherzyki nasienne (gruczoły pęcherzykowe)",
+			"Pęcherzyki nasienne"
+		],
+		"prostate": [
+			"Gruczoł krokowy"
+		],
+		"penis": [
+			"Prącie"
+		],
+		"ovaries": [
+			"Jajniki"
+		],
+		"uterine_tubes": [
+			"Jajowody (trąbki macicy)",
+			"Jajowody"
+		],
+		"uterus": [
+			"Macica (łono)",
+			"Macica"
+		],
+		"vagina": [
+			"Pochwa"
+		],
+		"hypothalamus": [
+			"Podwzgórze"
+		],
+		"pituitary": [
+			"Przysadka mózgowa (przysadka)",
+			"Przysadka mózgowa"
+		],
+		"pineal": [
+			"Szyszynka"
+		],
+		"thyroid": [
+			"Tarczyca"
+		],
+		"parathyroids": [
+			"Przytarczyce"
+		],
+		"thymus": [
+			"Grasica"
+		],
+		"adrenals": [
+			"Nadnercza (gruczoły nadnerczowe)",
+			"Nadnercza"
+		]
+	},
+	"regions": {
+		"respiratory": "Oddechowy",
+		"digestive": "Pokarmowy",
+		"urinary": "Moczowy",
+		"reproductive": "Rozrodczy",
+		"endocrine": "Dokrewny"
+	},
+	"subs": {
+		"nose": "Nos i zatoki",
+		"pharynx": "Gardło",
+		"larynx": "Krtań",
+		"airways": "Tchawica i oskrzela",
+		"lungs": "Płuca",
+		"mouth": "Jama ustna",
+		"oesophagus": "Gardło i przełyk",
+		"stomach": "Żołądek",
+		"small": "Jelito cienkie",
+		"large": "Jelito grube",
+		"accessory": "Narządy dodatkowe",
+		"kidneys": "Nerki",
+		"ureters": "Moczowody",
+		"bladder": "Pęcherz i cewka",
+		"testes": "Jądra i drogi nasienne",
+		"male_glands": "Prostata i pęcherzyki",
+		"penis": "Prącie",
+		"ovaries": "Jajniki i jajowody",
+		"uterus": "Macica i pochwa",
+		"brain_glands": "Mózgowie",
+		"neck_glands": "Szyja i klatka",
+		"abdominal_glands": "Brzuch i miednica"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "Ogrzewa, nawilża i filtruje wdychane powietrze, a w jej stropie znajdują się receptory węchowe."
+		},
+		"nasal_septum": {
+			"does": "Dzieli jamę nosową na lewą i prawą połowę; z przodu jest chrzęstna, dalej ku tyłowi kostna."
+		},
+		"conchae": {
+			"does": "Zawinięte kostne półki, przy których napływające powietrze wiruje, dzięki czemu styka się z większą powierzchnią ciepłej, wilgotnej błony śluzowej."
+		},
+		"frontal_sinus": {
+			"does": "Wypełniona powietrzem jama w kości czołowej, która pomaga odciążyć czaszkę; uchodzi do jamy nosowej."
+		},
+		"sphenoid_sinus": {
+			"does": "Wypełniona powietrzem jama głęboko za nosem, tuż pod przysadką mózgową; uchodzi do jamy nosowej."
+		},
+		"ethmoid_cells": {
+			"does": "Drobne jamki powietrzne ułożone jak plaster miodu między oczami; uchodzą do jamy nosowej."
+		},
+		"pharynx": {
+			"does": "Mięśniowy przewód, który prowadzi powietrze do krtani, a pokarm do przełyku."
+		},
+		"nasopharynx": {
+			"does": "Górna część gardła, za nosem; przechodzi przez nią tylko powietrze. Uchodzą tu przewody prowadzące do uszu środkowych (trąbki Eustachiusza)."
+		},
+		"oropharynx": {
+			"does": "Środkowa część gardła, za jamą ustną; przechodzi przez nią zarówno powietrze, jak i pokarm."
+		},
+		"laryngopharynx": {
+			"does": "Dolna część gardła, w której powietrze przechodzi do krtani, a pokarm do przełyku."
+		},
+		"epiglottis": {
+			"does": "Płatek w kształcie liścia, który przy połykaniu nakrywa drogi oddechowe, dzięki czemu pokarm trafia do przełyku."
+		},
+		"thyroid_cartilage": {
+			"does": "Największa chrząstka krtani (narządu głosu); osłania fałdy głosowe, a wyniosłość na jej przedniej powierzchni to jabłko Adama."
+		},
+		"cricoid_cartilage": {
+			"does": "Chrzęstny pierścień u podstawy krtani; jedyny pełny pierścień chrzęstny w drogach oddechowych."
+		},
+		"arytenoid_cartilages": {
+			"does": "Dwie małe chrzęstne piramidki osadzone na chrząstce pierścieniowatej; przyczepiają się do nich fałdy głosowe, a one same obracają się, otwierając i zamykając szparę między fałdami."
+		},
+		"trachea": {
+			"does": "Prowadzi powietrze z krtani do oskrzeli; utrzymują ją otwartą chrzęstne pierścienie w kształcie litery C."
+		},
+		"bronchi": {
+			"does": "Rozgałęziające się drogi oddechowe, które doprowadzają powietrze do płuc: dwa oskrzela główne, potem oskrzela płatowe i segmentowe, aż po drobne oskrzeliki."
+		},
+		"main_bronchus_r": {
+			"does": "Doprowadza powietrze do prawego płuca. Jest szersze, krótsze i bardziej pionowe niż lewe, dlatego wdychane ciała obce częściej w nim utykają."
+		},
+		"main_bronchus_l": {
+			"does": "Doprowadza powietrze do lewego płuca. Jest dłuższe, węższe i bardziej poziome niż prawe; przechodzi pod łukiem aorty."
+		},
+		"lobar_bronchi": {
+			"does": "Po jednym oskrzelu dla każdego płata płuca: trzy po prawej stronie, dwa po lewej."
+		},
+		"segmental_bronchi": {
+			"does": "Po jednym oskrzelu dla każdego segmentu oskrzelowo-płucnego: dziesięć w prawym płucu, od ośmiu do dziesięciu w lewym."
+		},
+		"bile_duct": {
+			"does": "Odprowadza żółć z wątroby i pęcherzyka żółciowego do dwunastnicy; w pobliżu ujścia zwykle łączy się z przewodem trzustkowym."
+		},
+		"ductus_deferens": {
+			"does": "Mięśniowy przewód, który prowadzi plemniki z najądrza w górę przez pachwinę, a potem w dół za pęcherzem moczowym do przewodu wytryskowego."
+		},
+		"lung_r": {
+			"does": "Przekazuje tlen do krwi i usuwa z niej dwutlenek węgla (wymiana gazowa). Prawe płuco ma trzy płaty i jest większe niż lewe."
+		},
+		"lung_l": {
+			"does": "Przekazuje tlen do krwi i usuwa z niej dwutlenek węgla (wymiana gazowa). Lewe płuco ma dwa płaty i wcięcie, które robi miejsce dla serca."
+		},
+		"lung_r_sup": {
+			"does": "Górny płat prawego płuca."
+		},
+		"lung_r_mid": {
+			"does": "Mały płat środkowy, występujący tylko po prawej stronie; lewe płuco go nie ma."
+		},
+		"lung_r_inf": {
+			"does": "Najniżej położony i największy płat prawego płuca, spoczywający na przeponie."
+		},
+		"lung_l_sup": {
+			"does": "Górny płat lewego płuca; jego dolny koniec w kształcie języka (języczek płuca) wygina się poniżej wcięcia na serce."
+		},
+		"lung_l_inf": {
+			"does": "Najniżej położony płat lewego płuca, spoczywający na przeponie."
+		},
+		"tongue": {
+			"does": "Przesuwa pokarm podczas żucia i połykania, pomaga kształtować mowę i skupia większość kubków smakowych."
+		},
+		"soft_palate": {
+			"does": "Miękka, tylna część sklepienia jamy ustnej; podczas połykania unosi się i zamyka drogę do nosa."
+		},
+		"uvula": {
+			"does": "Mały płatek zwisający z podniebienia miękkiego; pomaga zamknąć drogę do nosa podczas połykania."
+		},
+		"oesophagus": {
+			"does": "Mięśniowy przewód, który skurczami przesuwa połknięty pokarm z gardła do żołądka w ciągu około dziesięciu sekund."
+		},
+		"stomach": {
+			"does": "Rozciągliwy worek, który miesza pokarm z kwasem i enzymami, zamieniając posiłek w płynną miazgę pokarmową."
+		},
+		"duodenum": {
+			"does": "Pierwsza, wygięta w kształcie litery C część jelita cienkiego; uchodzą do niej żółć i sok trzustkowy."
+		},
+		"jejunum": {
+			"does": "Środkowa część jelita cienkiego, w której wchłania się większość składników odżywczych."
+		},
+		"ileum": {
+			"does": "Ostatnia i najdłuższa część jelita cienkiego; wchłania witaminę B12 i sole żółciowe, a następnie uchodzi do jelita ślepego."
+		},
+		"appendix": {
+			"does": "Uchyłek wielkości palca, odchodzący od jelita ślepego i bogaty w tkankę układu odpornościowego; jego stan zapalny to zapalenie wyrostka robaczkowego."
+		},
+		"ascending_colon": {
+			"does": "Przesuwa resztki pokarmowe w górę prawą stroną jamy brzusznej od jelita ślepego, czyli pierwszej części jelita grubego, do której uchodzi jelito cienkie."
+		},
+		"transverse_colon": {
+			"does": "Przebiega przez jamę brzuszną od prawej do lewej poniżej żołądka; wchłania wodę i sól z resztek pokarmowych."
+		},
+		"descending_colon": {
+			"does": "Biegnie w dół lewą stroną jamy brzusznej i gromadzi kał, który stopniowo twardnieje."
+		},
+		"sigmoid_colon": {
+			"does": "Ostatnie wygięcie okrężnicy, w kształcie litery S, przechodzące w odbytnicę."
+		},
+		"rectum": {
+			"does": "Przechowuje kał do czasu wypróżnienia; gdy się rozciąga, czujesz potrzebę jej opróżnienia."
+		},
+		"parotid": {
+			"does": "Największe ślinianki, położone przed uszami; wytwarzają wodnistą ślinę bogatą w amylazę."
+		},
+		"submandibular": {
+			"does": "Ślinianki pod żuchwą; w spoczynku wytwarzają większość śliny."
+		},
+		"sublingual": {
+			"does": "Najmniejsze z dużych ślinianek, położone pod językiem; ich ślina to głównie śluz."
+		},
+		"liver": {
+			"does": "Przetwarza wchłonięte składniki odżywcze, usuwa toksyny z krwi, magazynuje glikogen i wytwarza żółć."
+		},
+		"liver_right": {
+			"does": "Duży płat prawy; stanowi większość masy wątroby."
+		},
+		"liver_left": {
+			"does": "Mniejszy płat lewy, który sięga w poprzek ciała i leży nad żołądkiem."
+		},
+		"liver_quadrate": {
+			"does": "Mały, czworokątny płat na dolnej powierzchni wątroby, obok pęcherzyka żółciowego."
+		},
+		"liver_caudate": {
+			"does": "Mały płat na tylnej powierzchni wątroby, obok żyły głównej dolnej."
+		},
+		"gallbladder": {
+			"does": "Magazynuje i zagęszcza żółć z wątroby, a po tłustym posiłku uwalnia ją do dwunastnicy."
+		},
+		"pancreas": {
+			"does": "Wytwarza enzymy trawienne dla jelita cienkiego oraz insulinę i glukagon, które regulują poziom cukru we krwi."
+		},
+		"kidney_r": {
+			"does": "Filtruje krew, wytwarzając mocz, i utrzymuje bilans wody i soli oraz równowagę kwasowo-zasadową; wytwarza też hormony regulujące ciśnienie krwi i powstawanie czerwonych krwinek. Leży nieco niżej niż lewa, pod wątrobą."
+		},
+		"kidney_l": {
+			"does": "Filtruje krew, wytwarzając mocz, i utrzymuje bilans wody i soli oraz równowagę kwasowo-zasadową; wytwarza też hormony regulujące ciśnienie krwi i powstawanie czerwonych krwinek. Leży nieco wyżej niż prawa, w pobliżu śledziony."
+		},
+		"renal_pelvis_r": {
+			"does": "Lejkowata przestrzeń wewnątrz nerki, która zbiera mocz i przechodzi w moczowód."
+		},
+		"renal_pelvis_l": {
+			"does": "Lejkowata przestrzeń wewnątrz nerki, która zbiera mocz i przechodzi w moczowód."
+		},
+		"ureters": {
+			"does": "Mięśniowe przewody, które skurczami przesuwają mocz z każdej nerki w dół do pęcherza moczowego."
+		},
+		"bladder": {
+			"does": "Rozciągliwy, mięśniowy worek, który gromadzi mocz, około pół litra, dopóki go nie opróżnisz."
+		},
+		"urethra": {
+			"does": "Wyprowadza mocz z pęcherza; u mężczyzn przewodzi także nasienie."
+		},
+		"testes": {
+			"does": "Wytwarzają plemniki i hormon testosteron. Zwisają w mosznie, dzięki czemu mają nieco niższą temperaturę niż reszta ciała."
+		},
+		"epididymis": {
+			"does": "Zwinięty przewód na tylnej stronie każdego jądra, w którym plemniki dojrzewają i są przechowywane."
+		},
+		"seminal_vesicles": {
+			"does": "Wytwarzają większość płynu tworzącego nasienie, bogatego we fruktozę, która odżywia plemniki."
+		},
+		"prostate": {
+			"does": "Gruczoł wielkości orzecha włoskiego poniżej pęcherza moczowego, który dodaje do nasienia mleczną wydzielinę; przechodzi przez niego cewka moczowa."
+		},
+		"penis": {
+			"does": "Wyprowadza nasienie i mocz; podczas wzwodu trzy walce z gąbczastej tkanki wypełniają się krwią."
+		},
+		"corpus_cavernosum": {
+			"does": "Dwa gąbczaste walce biegnące wzdłuż górnej strony prącia, które podczas wzwodu wypełniają się krwią."
+		},
+		"corpus_spongiosum": {
+			"does": "Gąbczasty walec biegnący wzdłuż dolnej strony prącia, wokół cewki moczowej; podczas wzwodu utrzymuje ją drożną."
+		},
+		"glans": {
+			"does": "Wrażliwa końcowa część prącia, czyli poszerzone zakończenie ciała gąbczastego."
+		},
+		"ovaries": {
+			"does": "Przechowują komórki jajowe, uwalniają jedną mniej więcej raz w miesiącu i wytwarzają estrogen oraz progesteron."
+		},
+		"uterine_tubes": {
+			"does": "Wychwytują komórkę jajową uwolnioną przez jajnik i przenoszą ją do macicy; do zapłodnienia zwykle dochodzi w jajowodzie."
+		},
+		"uterus": {
+			"does": "Tu zagnieżdża się zapłodniona komórka jajowa i rozwija się dziecko; jej mięśniowa ściana kurczy się podczas porodu."
+		},
+		"uterus_body": {
+			"does": "Główna część macicy, z kopulastym dnem u góry; jej błona śluzowa złuszcza się podczas każdej miesiączki."
+		},
+		"cervix": {
+			"does": "Wąska szyjka macicy, która uchodzi do pochwy; podczas porodu się rozwiera."
+		},
+		"vagina": {
+			"does": "Mięśniowy kanał od szyjki macicy na zewnątrz: kanał rodny i droga odpływu krwi miesiączkowej."
+		},
+		"hypothalamus": {
+			"does": "Ośrodek mózgu sterujący hormonami, głodem, pragnieniem i temperaturą; kieruje pracą przysadki mózgowej."
+		},
+		"pituitary": {
+			"does": "Tak zwany „gruczoł nadrzędny” pod mózgiem; jego hormony kontrolują tarczycę, nadnercza, jądra lub jajniki, wzrost i gospodarkę wodną."
+		},
+		"adenohypophysis": {
+			"does": "Płat przedni: wytwarza hormon wzrostu, prolaktynę oraz hormony kontrolujące tarczycę, nadnercza oraz jądra lub jajniki."
+		},
+		"neurohypophysis": {
+			"does": "Płat tylny: uwalnia oksytocynę i hormon antydiuretyczny (wazopresynę); oba powstają w podwzgórzu."
+		},
+		"pineal": {
+			"does": "Wytwarza melatoninę, która pomaga ustalać cykl snu i czuwania; leży głęboko w mózgu."
+		},
+		"thyroid": {
+			"does": "Gruczoł w kształcie motyla na przedniej powierzchni tchawicy; jego hormony ustalają tempo przemiany materii w organizmie."
+		},
+		"parathyroids": {
+			"does": "Zwykle cztery gruczoły wielkości ziarnka grochu na tylnej powierzchni tarczycy; ich hormon podnosi stężenie wapnia we krwi."
+		},
+		"parathyroid_sup": {
+			"does": "Górna para, na tylnej powierzchni płatów tarczycy."
+		},
+		"parathyroid_inf": {
+			"does": "Dolna para, w pobliżu dolnych końców płatów tarczycy."
+		},
+		"thymus": {
+			"does": "Tu, za mostkiem, dojrzewają limfocyty T układu odpornościowego. U dzieci jest duża, po okresie dojrzewania się zmniejsza."
+		},
+		"adrenals": {
+			"does": "Wytwarzają kortyzol, aldosteron i adrenalinę; po jednym leży na szczycie każdej nerki."
+		}
+	}
+}

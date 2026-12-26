@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "Organe in 3D. Ziehen zum Drehen, scrollen oder zusammenziehen zum Zoomen, auf ein Organ klicken, um es auszuwählen.",
+		"rail_aria": "Organsysteme",
+		"loading_name": "Organe",
+		"sub": "Lerne alle Organe des Körpers",
+		"review_hint": "Klicke auf ein Organ, um seinen Namen zu sehen.",
+		"voice_title": "Sprachbefehle (V), nur auf Englisch. Sag einen Bereich, z. B. „head“, „chest“, „abdomen“, „pelvis“ oder „whole body“.",
+		"body": "Körper",
+		"body_m": "Mann",
+		"body_f": "Frau",
+		"body_m_title": "Männliche Geschlechtsorgane und Harnröhre (G)",
+		"body_f_title": "Weibliche Geschlechtsorgane (G)",
+		"layer_2": "Tief",
+		"layer_1_title": "Alle Organe (L)",
+		"layer_2_title": "Die äußeren Organe (Lunge, Leber, Magen, Dünndarm, Dickdarm) ausblenden, um zu sehen, was dahinter liegt (L)",
+		"xray_title": "Durch die Organe sehen und auf die dahinter klicken (X)",
+		"peel_title": "Klicke auf ein Organ, um es auszublenden und zu sehen, was dahinter liegt. Umschalt+Klick geht auch.",
+		"bones_title": "Das Skelett um die Organe ein- oder ausblenden (B)",
+		"view_hint_narrow": "Zoomen bewegt nur die Kamera; das Quiz läuft weiter. Tief blendet die äußeren Organe aus. Röntgen lässt dich Organe hinter anderen antippen. Ausblenden versteckt das angetippte Organ.",
+		"bones": "Organe",
+		"set_names": "Wichtigste {n}",
+		"set_all": "Alle {n}",
+		"set_hint_names": "Die {n} Organe, die ein Einführungskurs in Anatomie verlangt, aus fünf Systemen.",
+		"set_hint_all": "Jeder Teil des Modells, {n} insgesamt: die Lungen- und Leberlappen, die Teile von Rachen, Hypophyse und Penis, der Gebärmutterhals und mehr.",
+		"find_bone": "Finde ein Organ",
+		"search_ph": "z. B. Leber, Luftröhre, Nebenniere",
+		"credit": "3D-Modelle: {za}, nach {bp} © The Database Center for Life Science, {cc}; weibliche Beckenorgane aus dem {hra}, {ccby}. Gemacht von @samplesize_1.",
+		"what_all": "Der Wechsel zu allen",
+		"what_names": "Der Wechsel zu den wichtigsten",
+		"what_body": "Der Körperwechsel ({body})",
+		"ctx_bone": "Das gehört zum Skelett, nicht zu den Organen. Der Bone Atlas hat alle 206 Knochen.",
+		"ctx_heart": "Das ist das Herz. Es ist nicht in diesem Atlas; ein Heart Atlas ist geplant.",
+		"ctx_muscle": "Das ist das Zwerchfell, der Atemmuskel zwischen Brust und Bauch. Der Muscle Atlas hat es.",
+		"ctx_other": "Das ist keins der Organe.",
+		"thats_the_reveal": "Angeklickt: {name}. Klicke auf das leuchtende Organ.",
+		"show_hidden": {
+			"one": "{n} ausgeblendetes Organ zeigen",
+			"other": "{n} ausgeblendete Organe zeigen"
+		},
+		"voice_listening": "Ich höre zu … sag „head“, „chest“, „abdomen“, „pelvis“, „whole body“",
+		"study_meta": "{i} von {n} · ← → zum Weitergehen, oder auf ein Organ klicken",
+		"no_bones": "Keine Organe in dieser Auswahl",
+		"reveal_eyebrow": "Hier ist es. Klicke auf das leuchtende Organ",
+		"whole_body": "Alle Systeme",
+		"hint_study": "Geh mit den Pfeiltasten durch die Organe oder klicke auf eines, um seinen Namen und seine Aufgabe zu sehen. Ohne Wertung.",
+		"hint_practice": "Finde jedes Organ. Fehler kommen ein paar Fragen später wieder, bis du sie richtig hast.",
+		"hint_test": "Jedes Organ einmal, auf Zeit, ohne Hilfe. Deine Bestleistung wird in diesem Browser gespeichert.",
+		"hints_hint_on": "Namen mit Alltagsnamen, z. B. „Luftröhre (Trachea)“ und „Gebärmutter (Uterus)“.",
+		"hints_hint_off": "Nur anatomische Namen, z. B. „Luftröhre“ und „Gebärmutter“.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> Zoom (nochmal für links, dann rechts) · <kbd>Esc</kbd> Auswahl aufheben, dann herauszoomen · <kbd>L</kbd> tiefe Organe · <kbd>G</kbd> Mann / Frau · <kbd>V</kbd> Stimme · <kbd>H</kbd> Hinweise · <kbd>X</kbd> Röntgen · <kbd>B</kbd> Knochen · <kbd>C</kbd> klare Ansicht · <kbd>R</kbd> Ansicht zurücksetzen",
+		"peel_on": "Ausblenden an: Ein Klick auf ein Organ blendet es aus.",
+		"layer_toast": [
+			"Schichten: alle Organe",
+			"Schichten: nur tiefe Organe"
+		],
+		"body_toast": [
+			"Männlicher Körper",
+			"Weiblicher Körper"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Nasenhöhle"
+		],
+		"nasal_septum": [
+			"Nasenscheidewand (Wand zwischen den Nasenlöchern)",
+			"Nasenscheidewand"
+		],
+		"conchae": [
+			"Untere Nasenmuscheln (Muscheln)",
+			"Untere Nasenmuscheln"
+		],
+		"frontal_sinus": [
+			"Stirnhöhle"
+		],
+		"sphenoid_sinus": [
+			"Keilbeinhöhle"
+		],
+		"ethmoid_cells": [
+			"Siebbeinhöhlen (Siebbeinzellen)",
+			"Siebbeinzellen"
+		],
+		"nasopharynx": [
+			"Nasenrachen"
+		],
+		"oropharynx": [
+			"Mundrachen"
+		],
+		"laryngopharynx": [
+			"Kehlkopfrachen (Hypopharynx)",
+			"Kehlkopfrachen"
+		],
+		"epiglottis": [
+			"Kehldeckel"
+		],
+		"thyroid_cartilage": [
+			"Schildknorpel (Adamsapfel)",
+			"Schildknorpel"
+		],
+		"cricoid_cartilage": [
+			"Ringknorpel"
+		],
+		"arytenoid_cartilages": [
+			"Stellknorpel"
+		],
+		"trachea": [
+			"Luftröhre (Trachea)",
+			"Luftröhre"
+		],
+		"main_bronchus_r": [
+			"Rechter Hauptbronchus"
+		],
+		"main_bronchus_l": [
+			"Linker Hauptbronchus"
+		],
+		"lobar_bronchi": [
+			"Lappenbronchien (Bronchien zweiter Ordnung)",
+			"Lappenbronchien"
+		],
+		"segmental_bronchi": [
+			"Segmentbronchien (Bronchien dritter Ordnung)",
+			"Segmentbronchien"
+		],
+		"lung_r_sup": [
+			"Oberlappen der rechten Lunge"
+		],
+		"lung_r_mid": [
+			"Mittellappen der rechten Lunge"
+		],
+		"lung_r_inf": [
+			"Unterlappen der rechten Lunge"
+		],
+		"lung_l_sup": [
+			"Oberlappen der linken Lunge"
+		],
+		"lung_l_inf": [
+			"Unterlappen der linken Lunge"
+		],
+		"tongue": [
+			"Zunge"
+		],
+		"soft_palate": [
+			"Gaumensegel"
+		],
+		"uvula": [
+			"Zäpfchen"
+		],
+		"oesophagus": [
+			"Speiseröhre (Ösophagus)",
+			"Speiseröhre"
+		],
+		"stomach": [
+			"Magen"
+		],
+		"duodenum": [
+			"Zwölffingerdarm"
+		],
+		"jejunum": [
+			"Leerdarm"
+		],
+		"ileum": [
+			"Krummdarm"
+		],
+		"appendix": [
+			"Blinddarm (Wurmfortsatz)",
+			"Wurmfortsatz"
+		],
+		"ascending_colon": [
+			"Aufsteigender Dickdarm (mit dem Blinddarm)",
+			"Aufsteigender Dickdarm"
+		],
+		"transverse_colon": [
+			"Querverlaufender Dickdarm"
+		],
+		"descending_colon": [
+			"Absteigender Dickdarm"
+		],
+		"sigmoid_colon": [
+			"Sigma"
+		],
+		"rectum": [
+			"Mastdarm"
+		],
+		"parotid": [
+			"Ohrspeicheldrüsen"
+		],
+		"submandibular": [
+			"Unterkieferspeicheldrüsen"
+		],
+		"sublingual": [
+			"Unterzungenspeicheldrüsen"
+		],
+		"liver_right": [
+			"Rechter Leberlappen"
+		],
+		"liver_left": [
+			"Linker Leberlappen"
+		],
+		"liver_quadrate": [
+			"Quadratischer Leberlappen"
+		],
+		"liver_caudate": [
+			"Geschwänzter Leberlappen"
+		],
+		"gallbladder": [
+			"Gallenblase"
+		],
+		"bile_duct": [
+			"Hauptgallengang (Ductus choledochus)",
+			"Hauptgallengang"
+		],
+		"pancreas": [
+			"Bauchspeicheldrüse"
+		],
+		"kidney_r": [
+			"Rechte Niere"
+		],
+		"renal_pelvis_r": [
+			"Rechtes Nierenbecken"
+		],
+		"kidney_l": [
+			"Linke Niere"
+		],
+		"renal_pelvis_l": [
+			"Linkes Nierenbecken"
+		],
+		"ureters": [
+			"Harnleiter"
+		],
+		"bladder": [
+			"Harnblase"
+		],
+		"urethra": [
+			"Harnröhre"
+		],
+		"testes": [
+			"Hoden (Testes)",
+			"Hoden"
+		],
+		"epididymis": [
+			"Nebenhoden"
+		],
+		"ductus_deferens": [
+			"Samenleiter (Ductus deferens)",
+			"Samenleiter"
+		],
+		"seminal_vesicles": [
+			"Samenbläschen (Bläschendrüsen)",
+			"Bläschendrüsen"
+		],
+		"prostate": [
+			"Prostata"
+		],
+		"corpus_cavernosum": [
+			"Penisschwellkörper"
+		],
+		"corpus_spongiosum": [
+			"Harnröhrenschwellkörper"
+		],
+		"glans": [
+			"Eichel"
+		],
+		"ovaries": [
+			"Eierstöcke"
+		],
+		"uterine_tubes": [
+			"Eileiter (Tuben)",
+			"Eileiter"
+		],
+		"uterus_body": [
+			"Gebärmutterkörper"
+		],
+		"cervix": [
+			"Gebärmutterhals (Zervix)",
+			"Gebärmutterhals"
+		],
+		"vagina": [
+			"Scheide"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"adenohypophysis": [
+			"Hypophysenvorderlappen (Adenohypophyse)",
+			"Hypophysenvorderlappen"
+		],
+		"neurohypophysis": [
+			"Hypophysenhinterlappen (Neurohypophyse)",
+			"Hypophysenhinterlappen"
+		],
+		"pineal": [
+			"Zirbeldrüse"
+		],
+		"thyroid": [
+			"Schilddrüse"
+		],
+		"parathyroid_sup": [
+			"Obere Nebenschilddrüsen"
+		],
+		"parathyroid_inf": [
+			"Untere Nebenschilddrüsen"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Nebennieren (Glandulae suprarenales)",
+			"Nebennieren"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Nasenhöhle"
+		],
+		"nasal_septum": [
+			"Nasenscheidewand (Wand zwischen den Nasenlöchern)",
+			"Nasenscheidewand"
+		],
+		"conchae": [
+			"Untere Nasenmuscheln (Muscheln)",
+			"Untere Nasenmuscheln"
+		],
+		"frontal_sinus": [
+			"Stirnhöhle"
+		],
+		"sphenoid_sinus": [
+			"Keilbeinhöhle"
+		],
+		"ethmoid_cells": [
+			"Siebbeinhöhlen (Siebbeinzellen)",
+			"Siebbeinzellen"
+		],
+		"pharynx": [
+			"Rachen (Schlund)",
+			"Rachen"
+		],
+		"epiglottis": [
+			"Kehldeckel"
+		],
+		"thyroid_cartilage": [
+			"Schildknorpel (Adamsapfel)",
+			"Schildknorpel"
+		],
+		"cricoid_cartilage": [
+			"Ringknorpel"
+		],
+		"arytenoid_cartilages": [
+			"Stellknorpel"
+		],
+		"trachea": [
+			"Luftröhre (Trachea)",
+			"Luftröhre"
+		],
+		"bronchi": [
+			"Bronchien (Bronchialbaum)",
+			"Bronchien"
+		],
+		"lung_r": [
+			"Rechte Lunge"
+		],
+		"lung_l": [
+			"Linke Lunge"
+		],
+		"tongue": [
+			"Zunge"
+		],
+		"soft_palate": [
+			"Gaumensegel"
+		],
+		"uvula": [
+			"Zäpfchen"
+		],
+		"oesophagus": [
+			"Speiseröhre (Ösophagus)",
+			"Speiseröhre"
+		],
+		"stomach": [
+			"Magen"
+		],
+		"duodenum": [
+			"Zwölffingerdarm"
+		],
+		"jejunum": [
+			"Leerdarm"
+		],
+		"ileum": [
+			"Krummdarm"
+		],
+		"appendix": [
+			"Blinddarm (Wurmfortsatz)",
+			"Wurmfortsatz"
+		],
+		"ascending_colon": [
+			"Aufsteigender Dickdarm (mit dem Blinddarm)",
+			"Aufsteigender Dickdarm"
+		],
+		"transverse_colon": [
+			"Querverlaufender Dickdarm"
+		],
+		"descending_colon": [
+			"Absteigender Dickdarm"
+		],
+		"sigmoid_colon": [
+			"Sigma"
+		],
+		"rectum": [
+			"Mastdarm"
+		],
+		"parotid": [
+			"Ohrspeicheldrüsen"
+		],
+		"submandibular": [
+			"Unterkieferspeicheldrüsen"
+		],
+		"sublingual": [
+			"Unterzungenspeicheldrüsen"
+		],
+		"liver": [
+			"Leber"
+		],
+		"gallbladder": [
+			"Gallenblase"
+		],
+		"bile_duct": [
+			"Hauptgallengang (Ductus choledochus)",
+			"Hauptgallengang"
+		],
+		"pancreas": [
+			"Bauchspeicheldrüse"
+		],
+		"kidney_r": [
+			"Rechte Niere"
+		],
+		"kidney_l": [
+			"Linke Niere"
+		],
+		"ureters": [
+			"Harnleiter"
+		],
+		"bladder": [
+			"Harnblase"
+		],
+		"urethra": [
+			"Harnröhre"
+		],
+		"testes": [
+			"Hoden (Testes)",
+			"Hoden"
+		],
+		"epididymis": [
+			"Nebenhoden"
+		],
+		"ductus_deferens": [
+			"Samenleiter (Ductus deferens)",
+			"Samenleiter"
+		],
+		"seminal_vesicles": [
+			"Samenbläschen (Bläschendrüsen)",
+			"Bläschendrüsen"
+		],
+		"prostate": [
+			"Prostata"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Eierstöcke"
+		],
+		"uterine_tubes": [
+			"Eileiter (Tuben)",
+			"Eileiter"
+		],
+		"uterus": [
+			"Gebärmutter (Uterus)",
+			"Gebärmutter"
+		],
+		"vagina": [
+			"Scheide"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"pituitary": [
+			"Hirnanhangdrüse (Hypophyse)",
+			"Hirnanhangdrüse"
+		],
+		"pineal": [
+			"Zirbeldrüse"
+		],
+		"thyroid": [
+			"Schilddrüse"
+		],
+		"parathyroids": [
+			"Nebenschilddrüsen"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Nebennieren (Glandulae suprarenales)",
+			"Nebennieren"
+		]
+	},
+	"regions": {
+		"respiratory": "Atmung",
+		"digestive": "Verdauung",
+		"urinary": "Harnwege",
+		"reproductive": "Fortpflanzung",
+		"endocrine": "Hormondrüsen"
+	},
+	"subs": {
+		"nose": "Nase & Nebenhöhlen",
+		"pharynx": "Rachen",
+		"larynx": "Kehlkopf",
+		"airways": "Luftröhre & Bronchien",
+		"lungs": "Lungen",
+		"mouth": "Mund",
+		"oesophagus": "Rachen & Speiseröhre",
+		"stomach": "Magen",
+		"small": "Dünndarm",
+		"large": "Dickdarm",
+		"accessory": "Anhangsorgane",
+		"kidneys": "Nieren",
+		"ureters": "Harnleiter",
+		"bladder": "Blase & Harnröhre",
+		"testes": "Hoden & Samenwege",
+		"male_glands": "Prostata & Bläschendrüsen",
+		"penis": "Penis",
+		"ovaries": "Eierstöcke & Eileiter",
+		"uterus": "Gebärmutter & Scheide",
+		"brain_glands": "Gehirn",
+		"neck_glands": "Hals & Brust",
+		"abdominal_glands": "Bauch & Becken"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "Erwärmt, befeuchtet und filtert die Luft, die du einatmest; in ihrem Dach sitzen die Riechrezeptoren."
+		},
+		"nasal_septum": {
+			"does": "Teilt die Nasenhöhle in eine linke und eine rechte Hälfte; vorn besteht sie aus Knorpel, weiter hinten aus Knochen."
+		},
+		"conchae": {
+			"does": "Eingerollte Knochenleisten, die die einströmende Luft verwirbeln, sodass sie mehr von der warmen, feuchten Schleimhaut berührt."
+		},
+		"frontal_sinus": {
+			"does": "Ein Lufthohlraum im Stirnbein, der dazu beiträgt, den Schädel leichter zu machen; er mündet in die Nasenhöhle."
+		},
+		"sphenoid_sinus": {
+			"does": "Ein Lufthohlraum tief hinter der Nase, direkt unterhalb der Hirnanhangdrüse; er mündet in die Nasenhöhle."
+		},
+		"ethmoid_cells": {
+			"does": "Ein Wabenwerk kleiner Lufthohlräume zwischen den Augen, die in die Nasenhöhle münden."
+		},
+		"pharynx": {
+			"does": "Ein Muskelschlauch, der die Luft zum Kehlkopf und die Nahrung zur Speiseröhre leitet."
+		},
+		"nasopharynx": {
+			"does": "Der oberste Abschnitt des Rachens, hinter der Nase; hier strömt nur Luft hindurch. Hier münden die Verbindungsgänge zu den Mittelohren (Eustachische Röhren)."
+		},
+		"oropharynx": {
+			"does": "Der mittlere Abschnitt des Rachens, hinter dem Mund; hier passieren sowohl Luft als auch Nahrung."
+		},
+		"laryngopharynx": {
+			"does": "Der unterste Abschnitt des Rachens, wo die Luft in den Kehlkopf und die Nahrung in die Speiseröhre gelangt."
+		},
+		"epiglottis": {
+			"does": "Eine blattförmige Klappe, die sich beim Schlucken über den Atemweg legt, damit die Nahrung in die Speiseröhre gelangt."
+		},
+		"thyroid_cartilage": {
+			"does": "Der größte Knorpel des Kehlkopfs; er schützt die Stimmlippen, und sein vorderer Vorsprung ist der Adamsapfel."
+		},
+		"cricoid_cartilage": {
+			"does": "Ein Knorpelring an der Basis des Kehlkopfs; der einzige vollständige Knorpelring der Atemwege."
+		},
+		"arytenoid_cartilages": {
+			"does": "Zwei kleine Knorpelpyramiden auf dem Ringknorpel; an ihnen setzen die Stimmlippen an, und sie drehen sich, um den Spalt zwischen den Stimmlippen zu öffnen und zu schließen."
+		},
+		"trachea": {
+			"does": "Leitet die Luft vom Kehlkopf zu den Bronchien; C-förmige Knorpelspangen halten sie offen."
+		},
+		"bronchi": {
+			"does": "Die sich verzweigenden Atemwege, die die Luft in die Lungen leiten: zwei Hauptbronchien, dann Lappen- und Segmentbronchien bis hinab zu den winzigen Bronchiolen."
+		},
+		"main_bronchus_r": {
+			"does": "Leitet die Luft zur rechten Lunge. Weiter, kürzer und steiler als der linke, daher bleiben eingeatmete Fremdkörper häufiger hier stecken."
+		},
+		"main_bronchus_l": {
+			"does": "Leitet die Luft zur linken Lunge. Er ist länger, enger und waagerechter als der rechte und verläuft unter dem Aortenbogen hindurch."
+		},
+		"lobar_bronchi": {
+			"does": "Ein Bronchus für jeden Lungenlappen: drei rechts, zwei links."
+		},
+		"segmental_bronchi": {
+			"does": "Ein Bronchus für jedes bronchopulmonale Segment: zehn in der rechten Lunge, acht bis zehn in der linken."
+		},
+		"bile_duct": {
+			"does": "Leitet die Galle von Leber und Gallenblase zum Zwölffingerdarm; nahe seinem Ende vereinigt er sich meist mit dem Bauchspeicheldrüsengang."
+		},
+		"ductus_deferens": {
+			"does": "Ein Muskelschlauch, der die Spermien vom Nebenhoden durch die Leiste hinauf und hinter der Harnblase hinab zum Spritzkanälchen leitet."
+		},
+		"lung_r": {
+			"does": "Nimmt Sauerstoff ins Blut auf und entfernt Kohlendioxid daraus (Gasaustausch). Die rechte Lunge hat drei Lappen und ist größer als die linke."
+		},
+		"lung_l": {
+			"does": "Nimmt Sauerstoff ins Blut auf und entfernt Kohlendioxid daraus (Gasaustausch). Die linke Lunge hat zwei Lappen und einen Einschnitt, der Platz für das Herz schafft."
+		},
+		"lung_r_sup": {
+			"does": "Der oberste Lappen der rechten Lunge."
+		},
+		"lung_r_mid": {
+			"does": "Der kleine Mittellappen, nur rechts vorhanden; die linke Lunge hat keinen."
+		},
+		"lung_r_inf": {
+			"does": "Der unterste und größte Lappen der rechten Lunge; er liegt dem Zwerchfell auf."
+		},
+		"lung_l_sup": {
+			"does": "Der obere Lappen der linken Lunge; seine zungenförmige untere Spitze (die Lingula) biegt sich unterhalb des Einschnitts für das Herz."
+		},
+		"lung_l_inf": {
+			"does": "Der untere Lappen der linken Lunge; er liegt dem Zwerchfell auf."
+		},
+		"tongue": {
+			"does": "Bewegt die Nahrung beim Kauen und Schlucken, hilft bei der Lautbildung und trägt die meisten Geschmacksknospen."
+		},
+		"soft_palate": {
+			"does": "Der weiche hintere Teil des Gaumens; beim Schlucken hebt er sich und dichtet die Nase ab."
+		},
+		"uvula": {
+			"does": "Der kleine Zipfel, der vom Gaumensegel herabhängt; er hilft, beim Schlucken die Nase abzudichten."
+		},
+		"oesophagus": {
+			"does": "Ein Muskelschlauch, der geschluckte Nahrung in etwa zehn Sekunden vom Rachen hinunter in den Magen presst."
+		},
+		"stomach": {
+			"does": "Ein dehnbarer Sack, der die Nahrung mit Säure und Enzymen durchmischt und so eine Mahlzeit in flüssigen Speisebrei verwandelt."
+		},
+		"duodenum": {
+			"does": "Der erste, C-förmige Abschnitt des Dünndarms; hier fließen Galle und Bauchspeichel ein."
+		},
+		"jejunum": {
+			"does": "Der mittlere Abschnitt des Dünndarms, in dem die meisten Nährstoffe aufgenommen werden."
+		},
+		"ileum": {
+			"does": "Der letzte und längste Abschnitt des Dünndarms; nimmt Vitamin B12 und Gallensalze auf und mündet dann in den Blinddarm."
+		},
+		"appendix": {
+			"does": "Eine fingergroße Ausstülpung des Blinddarms, reich an Immungewebe; ihre Entzündung heißt Appendizitis."
+		},
+		"ascending_colon": {
+			"does": "Befördert die Nahrungsreste an der rechten Bauchseite nach oben, ausgehend vom Blinddarm, dem ersten Abschnitt des Dickdarms, in den der Dünndarm mündet."
+		},
+		"transverse_colon": {
+			"does": "Zieht unterhalb des Magens von rechts nach links quer durch den Bauch; entzieht den Nahrungsresten Wasser und Salz."
+		},
+		"descending_colon": {
+			"does": "Verläuft an der linken Bauchseite nach unten und speichert den Stuhl, während er fester wird."
+		},
+		"sigmoid_colon": {
+			"does": "Die S-förmige letzte Schleife des Dickdarms, die in den Mastdarm übergeht."
+		},
+		"rectum": {
+			"does": "Speichert den Stuhl bis zur Darmentleerung; wenn er sich dehnt, spürst du den Drang, ihn zu entleeren."
+		},
+		"parotid": {
+			"does": "Die größten Speicheldrüsen, vor den Ohren; sie bilden wässrigen, amylasereichen Speichel."
+		},
+		"submandibular": {
+			"does": "Speicheldrüsen unter dem Unterkiefer; in Ruhe bilden sie den größten Teil des Speichels."
+		},
+		"sublingual": {
+			"does": "Die kleinsten der großen Speicheldrüsen, unter der Zunge; ihr Speichel besteht überwiegend aus Schleim."
+		},
+		"liver": {
+			"does": "Verarbeitet die aufgenommenen Nährstoffe, entfernt Giftstoffe aus dem Blut, speichert Glykogen und bildet Galle."
+		},
+		"liver_right": {
+			"does": "Der große rechte Lappen; er macht den größten Teil der Lebermasse aus."
+		},
+		"liver_left": {
+			"does": "Der kleinere linke Lappen, der hinüberreicht und über dem Magen liegt."
+		},
+		"liver_quadrate": {
+			"does": "Ein kleiner quadratischer Lappen an der Unterseite, neben der Gallenblase."
+		},
+		"liver_caudate": {
+			"does": "Ein kleiner Lappen an der Rückseite der Leber, neben der unteren Hohlvene."
+		},
+		"gallbladder": {
+			"does": "Speichert und konzentriert die Galle aus der Leber und gibt sie nach einer fettreichen Mahlzeit in den Zwölffingerdarm ab."
+		},
+		"pancreas": {
+			"does": "Bildet Verdauungsenzyme für den Dünndarm sowie Insulin und Glukagon zur Regulierung des Blutzuckers."
+		},
+		"kidney_r": {
+			"does": "Filtert das Blut und bildet daraus Harn; hält dabei Wasser, Salze und Säure im Gleichgewicht. Bildet außerdem Hormone für den Blutdruck und die roten Blutkörperchen. Liegt etwas tiefer als die linke, unter der Leber."
+		},
+		"kidney_l": {
+			"does": "Filtert das Blut und bildet daraus Harn; hält dabei Wasser, Salze und Säure im Gleichgewicht. Bildet außerdem Hormone für den Blutdruck und die roten Blutkörperchen. Liegt etwas höher als die rechte, nahe der Milz."
+		},
+		"renal_pelvis_r": {
+			"does": "Der Trichter im Inneren der Niere, der den Harn sammelt und in den Harnleiter übergeht."
+		},
+		"renal_pelvis_l": {
+			"does": "Der Trichter im Inneren der Niere, der den Harn sammelt und in den Harnleiter übergeht."
+		},
+		"ureters": {
+			"does": "Muskelschläuche, die den Harn von jeder Niere hinunter zur Harnblase pressen."
+		},
+		"bladder": {
+			"does": "Ein dehnbarer Muskelsack, der den Harn speichert, rund einen halben Liter, bis du ihn entleerst."
+		},
+		"urethra": {
+			"does": "Leitet den Harn aus der Harnblase nach außen; beim Mann leitet sie auch die Samenflüssigkeit."
+		},
+		"testes": {
+			"does": "Bilden Spermien und das Hormon Testosteron. Sie hängen im Hodensack, damit sie etwas kühler bleiben als der Körper."
+		},
+		"epididymis": {
+			"does": "Ein aufgeknäuelter Gang an der Rückseite jedes Hodens, in dem die Spermien reifen und gespeichert werden."
+		},
+		"seminal_vesicles": {
+			"does": "Bilden den größten Teil der Samenflüssigkeit; sie ist reich an Fruktose, die die Spermien ernährt."
+		},
+		"prostate": {
+			"does": "Eine walnussgroße Drüse unterhalb der Harnblase, die der Samenflüssigkeit ein milchiges Sekret beimischt; die Harnröhre verläuft durch sie hindurch."
+		},
+		"penis": {
+			"does": "Gibt Samenflüssigkeit und Harn ab; bei einer Erektion füllen sich drei Zylinder aus schwammartigem Gewebe mit Blut."
+		},
+		"corpus_cavernosum": {
+			"does": "Zwei schwammartige Zylinder entlang der Oberseite des Penis, die sich bei der Erektion mit Blut füllen."
+		},
+		"corpus_spongiosum": {
+			"does": "Der schwammartige Zylinder an der Unterseite des Penis, der die Harnröhre umgibt; er hält die Harnröhre während der Erektion offen."
+		},
+		"glans": {
+			"does": "Die empfindliche Spitze des Penis, das verbreiterte Ende des Harnröhrenschwellkörpers."
+		},
+		"ovaries": {
+			"does": "Speichern Eizellen, geben etwa einmal im Monat eine davon frei und bilden Östrogen und Progesteron."
+		},
+		"uterine_tubes": {
+			"does": "Fangen die vom Eierstock freigesetzte Eizelle auf und leiten sie zur Gebärmutter; die Befruchtung findet meist im Eileiter statt."
+		},
+		"uterus": {
+			"does": "Hier nistet sich eine befruchtete Eizelle ein und wächst ein Kind heran; die Muskelwand der Gebärmutter zieht sich bei der Geburt zusammen."
+		},
+		"uterus_body": {
+			"does": "Der Hauptteil der Gebärmutter, oben mit dem kuppelförmigen Fundus; die Schleimhaut wird bei jeder Periode abgestoßen."
+		},
+		"cervix": {
+			"does": "Der schmale Hals der Gebärmutter, der sich in die Scheide öffnet; bei der Geburt weitet er sich."
+		},
+		"vagina": {
+			"does": "Der muskuläre Kanal vom Gebärmutterhals nach außen: der Geburtskanal und der Weg für das Menstruationsblut."
+		},
+		"hypothalamus": {
+			"does": "Die Steuerzentrale des Gehirns für Hormone, Hunger, Durst und Temperatur; von hier aus wird die Hirnanhangdrüse gelenkt."
+		},
+		"pituitary": {
+			"does": "Die übergeordnete Hormondrüse unter dem Gehirn; ihre Hormone steuern die Schilddrüse, die Nebennieren, die Hoden oder Eierstöcke, das Wachstum und den Wasserhaushalt."
+		},
+		"adenohypophysis": {
+			"does": "Der Vorderlappen: Er bildet Wachstumshormon, Prolaktin und die Hormone, die die Schilddrüse, die Nebennieren und die Hoden oder Eierstöcke steuern."
+		},
+		"neurohypophysis": {
+			"does": "Der Hinterlappen: Er gibt Oxytocin und antidiuretisches Hormon (Vasopressin) ab, die beide im Hypothalamus gebildet werden."
+		},
+		"pineal": {
+			"does": "Bildet Melatonin, das den Schlaf-Wach-Rhythmus mitsteuert; sie liegt tief im Gehirn."
+		},
+		"thyroid": {
+			"does": "Eine schmetterlingsförmige Drüse vorn auf der Luftröhre; ihre Hormone bestimmen die Stoffwechselrate des Körpers."
+		},
+		"parathyroids": {
+			"does": "Meist vier erbsengroße Drüsen an der Rückseite der Schilddrüse; ihr Hormon erhöht den Calciumspiegel im Blut."
+		},
+		"parathyroid_sup": {
+			"does": "Das obere Paar, an der Rückseite der Schilddrüsenlappen."
+		},
+		"parathyroid_inf": {
+			"does": "Das untere Paar, nahe dem unteren Ende der Schilddrüsenlappen."
+		},
+		"thymus": {
+			"does": "Liegt hinter dem Brustbein; hier reifen die T-Zellen des Immunsystems. Bei Kindern ist er groß, nach der Pubertät bildet er sich zurück."
+		},
+		"adrenals": {
+			"does": "Bilden Cortisol, Aldosteron und Adrenalin; je eine sitzt oben auf jeder Niere."
+		}
+	}
+}

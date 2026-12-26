@@ -1,0 +1,795 @@
+{
+	"ui": {
+		"canvas_aria": "Organ 3D. Seret untuk memutar, gulir atau cubit untuk zoom, klik satu organ untuk memilihnya.",
+		"rail_aria": "Sistem organ",
+		"loading_name": "Organ",
+		"sub": "Pelajari setiap organ di tubuh",
+		"review_hint": "Klik organ mana saja untuk melihat namanya.",
+		"voice_title": "Perintah suara (V), hanya bahasa Inggris. Sebut satu area, misalnya “head”, “chest”, “abdomen”, “pelvis”, atau “whole body”.",
+		"body": "Tubuh",
+		"body_m": "Pria",
+		"body_f": "Wanita",
+		"body_m_title": "Organ reproduksi pria dan uretra (G)",
+		"body_f_title": "Organ reproduksi wanita (G)",
+		"layer_2": "Dalam",
+		"layer_1_title": "Semua organ (L)",
+		"layer_2_title": "Sembunyikan organ luar (paru-paru, hati, lambung, usus halus, kolon) untuk melihat apa yang ada di belakangnya (L)",
+		"xray_title": "Tembus pandang organ dan klik organ di belakangnya (X)",
+		"peel_title": "Klik satu organ untuk menyembunyikannya dan melihat apa yang ada di belakangnya. Shift-klik juga sama.",
+		"bones_title": "Tampilkan atau sembunyikan kerangka di sekitar organ (B)",
+		"view_hint_narrow": "Zoom hanya menggerakkan kamera; kuis tetap berjalan. Dalam menyembunyikan organ luar. Sinar-X memungkinkanmu mengetuk organ di belakang organ lain. Mode sembunyi menyembunyikan organ yang kamu ketuk.",
+		"bones": "Organ",
+		"set_names": "{n} utama",
+		"set_all": "Semua {n}",
+		"set_hint_names": "{n} organ yang wajib diketahui di kuliah anatomi dasar, dari lima sistem.",
+		"set_hint_all": "Setiap bagian di model, {n} semuanya: lobus paru-paru dan hati, bagian faring, hipofisis dan penis, serviks, dan lainnya.",
+		"find_bone": "Cari organ",
+		"search_ph": "mis. hati, trakea, adrenal",
+		"credit": "Model 3D: {za}, berdasarkan {bp} © The Database Center for Life Science, {cc}; organ panggul wanita dari {hra}, {ccby}. Dibuat oleh @samplesize_1.",
+		"what_all": "Pindah ke set Semua",
+		"what_names": "Pindah ke set Utama",
+		"what_body": "Pindah ke tubuh {body}",
+		"ctx_bone": "Itu bagian dari kerangka, bukan organ. Bone Atlas punya semua 206 tulang.",
+		"ctx_heart": "Itu jantung. Tidak ada di atlas ini; Heart Atlas sedang direncanakan.",
+		"ctx_muscle": "Itu diafragma, otot pernapasan di antara dada dan perut. Ada di Muscle Atlas.",
+		"ctx_other": "Itu bukan salah satu organ.",
+		"thats_the_reveal": "Itu {name}. Klik organ yang menyala.",
+		"show_hidden": {
+			"other": "Tampilkan {n} organ tersembunyi"
+		},
+		"voice_listening": "Mendengarkan… sebut “head”, “chest”, “abdomen”, “pelvis”, “whole body”",
+		"study_meta": "{i} dari {n} · ← → untuk berpindah, atau klik organ mana saja",
+		"no_bones": "Tidak ada organ di pilihan ini",
+		"reveal_eyebrow": "Ini dia. Klik organ yang menyala",
+		"whole_body": "Semua sistem",
+		"hint_study": "Telusuri organ dengan tombol panah atau klik organ mana saja untuk melihat nama dan fungsinya. Tanpa skor.",
+		"hint_practice": "Temukan setiap organ. Yang salah muncul lagi beberapa soal kemudian sampai kamu benar.",
+		"hint_test": "Setiap organ sekali, dengan waktu, tanpa bantuan. Skor terbaikmu disimpan di browser ini.",
+		"hints_hint_on": "Nama disertai nama sehari-hari, seperti “Trakea (batang tenggorok)” dan “Uterus (rahim)”.",
+		"hints_hint_off": "Hanya nama anatomi, seperti “Trakea” dan “Uterus”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> zoom (sekali lagi untuk kiri, lalu kanan) · <kbd>Esc</kbd> hapus pilihan, lalu zoom keluar · <kbd>L</kbd> organ dalam · <kbd>G</kbd> pria / wanita · <kbd>V</kbd> suara · <kbd>H</kbd> petunjuk · <kbd>X</kbd> sinar-X · <kbd>B</kbd> tulang · <kbd>C</kbd> tampilan bersih · <kbd>R</kbd> atur ulang tampilan",
+		"peel_on": "Mode sembunyi aktif: mengeklik organ akan menyembunyikannya.",
+		"layer_toast": [
+			"Lapisan: semua organ",
+			"Lapisan: hanya organ dalam"
+		],
+		"body_toast": [
+			"Tubuh pria",
+			"Tubuh wanita"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Rongga hidung"
+		],
+		"nasal_septum": [
+			"Sekat hidung (dinding di antara lubang hidung)",
+			"Sekat hidung"
+		],
+		"conchae": [
+			"Konka nasalis inferior (turbinat)",
+			"Konka nasalis inferior"
+		],
+		"frontal_sinus": [
+			"Sinus frontalis"
+		],
+		"sphenoid_sinus": [
+			"Sinus sfenoidalis"
+		],
+		"ethmoid_cells": [
+			"Sel etmoidalis (sinus etmoidalis)",
+			"Sel etmoidalis"
+		],
+		"nasopharynx": [
+			"Nasofaring"
+		],
+		"oropharynx": [
+			"Orofaring"
+		],
+		"laryngopharynx": [
+			"Laringofaring (hipofaring)",
+			"Laringofaring"
+		],
+		"epiglottis": [
+			"Epiglotis"
+		],
+		"thyroid_cartilage": [
+			"Kartilago tiroid (jakun)",
+			"Kartilago tiroid"
+		],
+		"cricoid_cartilage": [
+			"Kartilago krikoid"
+		],
+		"arytenoid_cartilages": [
+			"Kartilago aritenoid"
+		],
+		"trachea": [
+			"Trakea (batang tenggorok)",
+			"Trakea"
+		],
+		"main_bronchus_r": [
+			"Bronkus utama kanan"
+		],
+		"main_bronchus_l": [
+			"Bronkus utama kiri"
+		],
+		"lobar_bronchi": [
+			"Bronkus lobaris (bronkus sekunder)",
+			"Bronkus lobaris"
+		],
+		"segmental_bronchi": [
+			"Bronkus segmental (bronkus tersier)",
+			"Bronkus segmental"
+		],
+		"lung_r_sup": [
+			"Lobus atas paru-paru kanan"
+		],
+		"lung_r_mid": [
+			"Lobus tengah paru-paru kanan"
+		],
+		"lung_r_inf": [
+			"Lobus bawah paru-paru kanan"
+		],
+		"lung_l_sup": [
+			"Lobus atas paru-paru kiri"
+		],
+		"lung_l_inf": [
+			"Lobus bawah paru-paru kiri"
+		],
+		"tongue": [
+			"Lidah"
+		],
+		"soft_palate": [
+			"Langit-langit lunak"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esofagus (kerongkongan)",
+			"Esofagus"
+		],
+		"stomach": [
+			"Lambung"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Apendiks (usus buntu)",
+			"Apendiks"
+		],
+		"ascending_colon": [
+			"Kolon asendens (bersama sekum)",
+			"Kolon asendens"
+		],
+		"transverse_colon": [
+			"Kolon transversum"
+		],
+		"descending_colon": [
+			"Kolon desendens"
+		],
+		"sigmoid_colon": [
+			"Kolon sigmoid"
+		],
+		"rectum": [
+			"Rektum"
+		],
+		"parotid": [
+			"Kelenjar parotis"
+		],
+		"submandibular": [
+			"Kelenjar submandibula"
+		],
+		"sublingual": [
+			"Kelenjar sublingual"
+		],
+		"liver_right": [
+			"Lobus kanan hati"
+		],
+		"liver_left": [
+			"Lobus kiri hati"
+		],
+		"liver_quadrate": [
+			"Lobus kuadratus"
+		],
+		"liver_caudate": [
+			"Lobus kaudatus"
+		],
+		"gallbladder": [
+			"Kantong empedu"
+		],
+		"bile_duct": [
+			"Saluran empedu (duktus koledokus)",
+			"Saluran empedu"
+		],
+		"pancreas": [
+			"Pankreas"
+		],
+		"kidney_r": [
+			"Ginjal kanan"
+		],
+		"renal_pelvis_r": [
+			"Pelvis ginjal kanan"
+		],
+		"kidney_l": [
+			"Ginjal kiri"
+		],
+		"renal_pelvis_l": [
+			"Pelvis ginjal kiri"
+		],
+		"ureters": [
+			"Ureter"
+		],
+		"bladder": [
+			"Kandung kemih"
+		],
+		"urethra": [
+			"Uretra"
+		],
+		"testes": [
+			"Testis (buah zakar)",
+			"Testis"
+		],
+		"epididymis": [
+			"Epididimis"
+		],
+		"ductus_deferens": [
+			"Duktus deferens (vas deferens)",
+			"Duktus deferens"
+		],
+		"seminal_vesicles": [
+			"Kelenjar vesikula seminalis (vesikula seminalis)",
+			"Kelenjar vesikula seminalis"
+		],
+		"prostate": [
+			"Prostat"
+		],
+		"corpus_cavernosum": [
+			"Korpus kavernosum"
+		],
+		"corpus_spongiosum": [
+			"Korpus spongiosum"
+		],
+		"glans": [
+			"Glans penis"
+		],
+		"ovaries": [
+			"Ovarium"
+		],
+		"uterine_tubes": [
+			"Tuba uterina (tuba falopi)",
+			"Tuba uterina"
+		],
+		"uterus_body": [
+			"Badan rahim"
+		],
+		"cervix": [
+			"Serviks (leher rahim)",
+			"Serviks"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hipotalamus"
+		],
+		"adenohypophysis": [
+			"Adenohipofisis (hipofisis anterior)",
+			"Adenohipofisis"
+		],
+		"neurohypophysis": [
+			"Neurohipofisis (hipofisis posterior)",
+			"Neurohipofisis"
+		],
+		"pineal": [
+			"Kelenjar pineal"
+		],
+		"thyroid": [
+			"Kelenjar tiroid"
+		],
+		"parathyroid_sup": [
+			"Kelenjar paratiroid atas"
+		],
+		"parathyroid_inf": [
+			"Kelenjar paratiroid bawah"
+		],
+		"thymus": [
+			"Timus"
+		],
+		"adrenals": [
+			"Kelenjar adrenal (kelenjar suprarenal)",
+			"Kelenjar adrenal"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Rongga hidung"
+		],
+		"nasal_septum": [
+			"Sekat hidung (dinding di antara lubang hidung)",
+			"Sekat hidung"
+		],
+		"conchae": [
+			"Konka nasalis inferior (turbinat)",
+			"Konka nasalis inferior"
+		],
+		"frontal_sinus": [
+			"Sinus frontalis"
+		],
+		"sphenoid_sinus": [
+			"Sinus sfenoidalis"
+		],
+		"ethmoid_cells": [
+			"Sel etmoidalis (sinus etmoidalis)",
+			"Sel etmoidalis"
+		],
+		"pharynx": [
+			"Faring (tenggorokan)",
+			"Faring"
+		],
+		"epiglottis": [
+			"Epiglotis"
+		],
+		"thyroid_cartilage": [
+			"Kartilago tiroid (jakun)",
+			"Kartilago tiroid"
+		],
+		"cricoid_cartilage": [
+			"Kartilago krikoid"
+		],
+		"arytenoid_cartilages": [
+			"Kartilago aritenoid"
+		],
+		"trachea": [
+			"Trakea (batang tenggorok)",
+			"Trakea"
+		],
+		"bronchi": [
+			"Bronkus (pohon bronkus)",
+			"Bronkus"
+		],
+		"lung_r": [
+			"Paru-paru kanan"
+		],
+		"lung_l": [
+			"Paru-paru kiri"
+		],
+		"tongue": [
+			"Lidah"
+		],
+		"soft_palate": [
+			"Langit-langit lunak"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esofagus (kerongkongan)",
+			"Esofagus"
+		],
+		"stomach": [
+			"Lambung"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Apendiks (usus buntu)",
+			"Apendiks"
+		],
+		"ascending_colon": [
+			"Kolon asendens (bersama sekum)",
+			"Kolon asendens"
+		],
+		"transverse_colon": [
+			"Kolon transversum"
+		],
+		"descending_colon": [
+			"Kolon desendens"
+		],
+		"sigmoid_colon": [
+			"Kolon sigmoid"
+		],
+		"rectum": [
+			"Rektum"
+		],
+		"parotid": [
+			"Kelenjar parotis"
+		],
+		"submandibular": [
+			"Kelenjar submandibula"
+		],
+		"sublingual": [
+			"Kelenjar sublingual"
+		],
+		"liver": [
+			"Hati"
+		],
+		"gallbladder": [
+			"Kantong empedu"
+		],
+		"bile_duct": [
+			"Saluran empedu (duktus koledokus)",
+			"Saluran empedu"
+		],
+		"pancreas": [
+			"Pankreas"
+		],
+		"kidney_r": [
+			"Ginjal kanan"
+		],
+		"kidney_l": [
+			"Ginjal kiri"
+		],
+		"ureters": [
+			"Ureter"
+		],
+		"bladder": [
+			"Kandung kemih"
+		],
+		"urethra": [
+			"Uretra"
+		],
+		"testes": [
+			"Testis (buah zakar)",
+			"Testis"
+		],
+		"epididymis": [
+			"Epididimis"
+		],
+		"ductus_deferens": [
+			"Duktus deferens (vas deferens)",
+			"Duktus deferens"
+		],
+		"seminal_vesicles": [
+			"Kelenjar vesikula seminalis (vesikula seminalis)",
+			"Kelenjar vesikula seminalis"
+		],
+		"prostate": [
+			"Prostat"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Ovarium"
+		],
+		"uterine_tubes": [
+			"Tuba uterina (tuba falopi)",
+			"Tuba uterina"
+		],
+		"uterus": [
+			"Uterus (rahim)",
+			"Uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hipotalamus"
+		],
+		"pituitary": [
+			"Kelenjar hipofisis (kelenjar pituitari)",
+			"Kelenjar hipofisis"
+		],
+		"pineal": [
+			"Kelenjar pineal"
+		],
+		"thyroid": [
+			"Kelenjar tiroid"
+		],
+		"parathyroids": [
+			"Kelenjar paratiroid"
+		],
+		"thymus": [
+			"Timus"
+		],
+		"adrenals": [
+			"Kelenjar adrenal (kelenjar suprarenal)",
+			"Kelenjar adrenal"
+		]
+	},
+	"regions": {
+		"respiratory": "Pernapasan",
+		"digestive": "Pencernaan",
+		"urinary": "Kemih",
+		"reproductive": "Reproduksi",
+		"endocrine": "Endokrin"
+	},
+	"subs": {
+		"nose": "Hidung dan sinus",
+		"pharynx": "Faring",
+		"larynx": "Laring",
+		"airways": "Trakea dan bronkus",
+		"lungs": "Paru-paru",
+		"mouth": "Mulut",
+		"oesophagus": "Faring dan esofagus",
+		"stomach": "Lambung",
+		"small": "Usus halus",
+		"large": "Usus besar",
+		"accessory": "Organ pelengkap",
+		"kidneys": "Ginjal",
+		"ureters": "Ureter",
+		"bladder": "Kandung kemih dan uretra",
+		"testes": "Testis dan salurannya",
+		"male_glands": "Prostat dan vesikula seminalis",
+		"penis": "Penis",
+		"ovaries": "Ovarium dan tuba",
+		"uterus": "Uterus dan vagina",
+		"brain_glands": "Otak",
+		"neck_glands": "Leher dan dada",
+		"abdominal_glands": "Perut dan panggul"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "Menghangatkan, melembapkan, dan menyaring udara yang kamu hirup, serta memuat reseptor penciuman di atapnya."
+		},
+		"nasal_septum": {
+			"does": "Membagi rongga hidung menjadi separuh kiri dan kanan; tulang rawan di bagian depan, tulang di bagian yang lebih belakang."
+		},
+		"conchae": {
+			"does": "Lempeng tulang melengkung yang membuat udara yang masuk berpusar, sehingga udara menyentuh lebih banyak permukaan lapisan yang hangat dan lembap."
+		},
+		"frontal_sinus": {
+			"does": "Rongga udara di tulang dahi yang membantu meringankan tengkorak; bermuara ke rongga hidung."
+		},
+		"sphenoid_sinus": {
+			"does": "Rongga udara jauh di belakang hidung, tepat di bawah kelenjar hipofisis; bermuara ke rongga hidung."
+		},
+		"ethmoid_cells": {
+			"does": "Sarang lebah dari rongga-rongga udara kecil di antara kedua mata, yang bermuara ke rongga hidung."
+		},
+		"pharynx": {
+			"does": "Saluran berotot yang membawa udara ke laring dan makanan ke esofagus."
+		},
+		"nasopharynx": {
+			"does": "Bagian atas tenggorokan, di belakang hidung; hanya udara yang melewatinya. Saluran ke telinga tengah (tuba Eustachius) bermuara di sini."
+		},
+		"oropharynx": {
+			"does": "Bagian tengah tenggorokan, di belakang mulut; udara dan makanan sama-sama melewatinya."
+		},
+		"laryngopharynx": {
+			"does": "Bagian bawah tenggorokan, tempat udara masuk ke laring dan makanan masuk ke esofagus."
+		},
+		"epiglottis": {
+			"does": "Katup berbentuk daun yang menutup jalan napas saat kamu menelan, sehingga makanan turun ke esofagus."
+		},
+		"thyroid_cartilage": {
+			"does": "Tulang rawan terbesar di laring (kotak suara); melindungi pita suara, dan tonjolan depannya adalah jakun."
+		},
+		"cricoid_cartilage": {
+			"does": "Cincin tulang rawan di dasar laring; satu-satunya cincin tulang rawan yang utuh di saluran napas."
+		},
+		"arytenoid_cartilages": {
+			"does": "Dua piramida kecil dari tulang rawan di atas kartilago krikoid; pita suara melekat padanya, dan keduanya berputar untuk membuka dan menutup celah di antara pita suara."
+		},
+		"trachea": {
+			"does": "Membawa udara dari laring ke bronkus; cincin-cincin tulang rawan berbentuk huruf C menjaganya tetap terbuka."
+		},
+		"bronchi": {
+			"does": "Saluran napas bercabang yang membawa udara ke dalam paru-paru: dua bronkus utama, lalu bronkus lobaris dan segmental, sampai ke bronkiolus yang sangat kecil."
+		},
+		"main_bronchus_r": {
+			"does": "Membawa udara ke paru-paru kanan. Lebih lebar, lebih pendek, dan lebih tegak daripada yang kiri, sehingga benda yang terhirup lebih sering tersangkut di sini."
+		},
+		"main_bronchus_l": {
+			"does": "Membawa udara ke paru-paru kiri. Lebih panjang, lebih sempit, dan lebih mendatar daripada yang kanan, dan melintas di bawah lengkung aorta."
+		},
+		"lobar_bronchi": {
+			"does": "Satu bronkus untuk setiap lobus paru-paru: tiga di kanan, dua di kiri."
+		},
+		"segmental_bronchi": {
+			"does": "Satu bronkus untuk setiap segmen bronkopulmonal: sepuluh di paru-paru kanan, delapan sampai sepuluh di paru-paru kiri."
+		},
+		"bile_duct": {
+			"does": "Membawa empedu dari hati dan kantong empedu ke duodenum; di dekat ujungnya biasanya bergabung dengan saluran pankreas."
+		},
+		"ductus_deferens": {
+			"does": "Saluran berotot yang membawa sperma dari epididimis naik melalui lipat paha, lalu turun di belakang kandung kemih ke duktus ejakulatorius."
+		},
+		"lung_r": {
+			"does": "Memasukkan oksigen ke dalam darah dan membuang karbon dioksida (pertukaran gas). Paru-paru kanan punya tiga lobus dan lebih besar daripada yang kiri."
+		},
+		"lung_l": {
+			"does": "Memasukkan oksigen ke dalam darah dan membuang karbon dioksida (pertukaran gas). Paru-paru kiri punya dua lobus dan sebuah lekukan yang memberi ruang bagi jantung."
+		},
+		"lung_r_sup": {
+			"does": "Lobus teratas paru-paru kanan."
+		},
+		"lung_r_mid": {
+			"does": "Lobus tengah yang kecil, hanya ada di kanan; paru-paru kiri tidak memilikinya."
+		},
+		"lung_r_inf": {
+			"does": "Lobus terbawah dan terbesar paru-paru kanan, bertumpu di atas diafragma."
+		},
+		"lung_l_sup": {
+			"does": "Lobus teratas paru-paru kiri; ujung bawahnya yang berbentuk lidah (lingula) melengkung di bawah lekukan untuk jantung."
+		},
+		"lung_l_inf": {
+			"does": "Lobus terbawah paru-paru kiri, bertumpu di atas diafragma."
+		},
+		"tongue": {
+			"does": "Menggerakkan makanan untuk dikunyah dan ditelan, membantu membentuk ucapan, dan memuat sebagian besar kuncup pengecap."
+		},
+		"soft_palate": {
+			"does": "Bagian belakang langit-langit mulut yang lunak; terangkat saat kamu menelan untuk menutup rongga hidung."
+		},
+		"uvula": {
+			"does": "Tonjolan kecil yang menggantung dari langit-langit lunak; membantu menutup rongga hidung saat kamu menelan."
+		},
+		"oesophagus": {
+			"does": "Saluran berotot yang meremas makanan yang ditelan turun dari tenggorokan ke lambung dalam sekitar sepuluh detik."
+		},
+		"stomach": {
+			"does": "Kantong elastis yang mengaduk makanan dengan asam dan enzim, mengubah makanan menjadi kimus yang cair."
+		},
+		"duodenum": {
+			"does": "Bagian pertama usus halus yang berbentuk huruf C; empedu dan cairan pankreas mengalir masuk di sini."
+		},
+		"jejunum": {
+			"does": "Bagian tengah usus halus, tempat sebagian besar zat gizi diserap."
+		},
+		"ileum": {
+			"does": "Bagian terakhir dan terpanjang usus halus; menyerap vitamin B12 dan garam empedu, lalu bermuara ke sekum."
+		},
+		"appendix": {
+			"does": "Kantong sebesar jari yang menjulur dari sekum, kaya jaringan imun; peradangannya disebut apendisitis."
+		},
+		"ascending_colon": {
+			"does": "Membawa sisa makanan naik di sisi kanan perut dari sekum, bagian pertama usus besar, tempat usus halus bermuara."
+		},
+		"transverse_colon": {
+			"does": "Melintasi perut dari kanan ke kiri di bawah lambung; menyerap air dan garam dari sisa makanan."
+		},
+		"descending_colon": {
+			"does": "Turun di sisi kiri perut, menyimpan tinja sementara tinja memadat."
+		},
+		"sigmoid_colon": {
+			"does": "Lekukan terakhir kolon yang berbentuk huruf S, menuju ke rektum."
+		},
+		"rectum": {
+			"does": "Menampung tinja sampai buang air besar; saat rektum meregang, kamu merasakan dorongan untuk mengosongkannya."
+		},
+		"parotid": {
+			"does": "Kelenjar ludah terbesar, di depan telinga; menghasilkan air liur encer yang kaya amilase."
+		},
+		"submandibular": {
+			"does": "Kelenjar ludah di bawah rahang; menghasilkan sebagian besar air liur saat istirahat."
+		},
+		"sublingual": {
+			"does": "Kelenjar ludah utama yang terkecil, di bawah lidah; air liurnya sebagian besar berupa lendir."
+		},
+		"liver": {
+			"does": "Mengolah zat gizi yang diserap, membersihkan racun dari darah, menyimpan glikogen, dan membuat empedu."
+		},
+		"liver_right": {
+			"does": "Lobus kanan yang besar; sebagian besar massa hati."
+		},
+		"liver_left": {
+			"does": "Lobus kiri yang lebih kecil, membentang ke seberang hingga terletak di atas lambung."
+		},
+		"liver_quadrate": {
+			"does": "Lobus kecil berbentuk persegi di permukaan bawah, di samping kantong empedu."
+		},
+		"liver_caudate": {
+			"does": "Lobus kecil di bagian belakang hati, di samping vena kava inferior."
+		},
+		"gallbladder": {
+			"does": "Menyimpan dan memekatkan empedu dari hati, lalu melepaskannya ke duodenum setelah makan makanan berlemak."
+		},
+		"pancreas": {
+			"does": "Membuat enzim pencernaan untuk usus halus, serta insulin dan glukagon untuk mengendalikan gula darah."
+		},
+		"kidney_r": {
+			"does": "Menyaring darah untuk membuat urine, menyeimbangkan air, garam, dan asam; juga membuat hormon untuk tekanan darah dan sel darah merah. Letaknya sedikit lebih rendah daripada yang kiri, di bawah hati."
+		},
+		"kidney_l": {
+			"does": "Menyaring darah untuk membuat urine, menyeimbangkan air, garam, dan asam; juga membuat hormon untuk tekanan darah dan sel darah merah. Letaknya sedikit lebih tinggi daripada yang kanan, dekat limpa."
+		},
+		"renal_pelvis_r": {
+			"does": "Corong di dalam ginjal yang mengumpulkan urine dan bermuara ke ureter."
+		},
+		"renal_pelvis_l": {
+			"does": "Corong di dalam ginjal yang mengumpulkan urine dan bermuara ke ureter."
+		},
+		"ureters": {
+			"does": "Saluran berotot yang meremas urine dari setiap ginjal turun ke kandung kemih."
+		},
+		"bladder": {
+			"does": "Kantong berotot yang elastis untuk menyimpan urine, sekitar setengah liter, sampai kamu mengosongkannya."
+		},
+		"urethra": {
+			"does": "Membawa urine keluar dari kandung kemih; pada laki-laki juga membawa air mani."
+		},
+		"testes": {
+			"does": "Membuat sperma dan hormon testosteron. Testis menggantung di dalam skrotum agar tetap sedikit lebih dingin daripada tubuh."
+		},
+		"epididymis": {
+			"does": "Saluran bergulung di bagian belakang setiap testis, tempat sperma matang dan disimpan."
+		},
+		"seminal_vesicles": {
+			"does": "Membuat sebagian besar cairan air mani, yang kaya fruktosa untuk memberi makan sperma."
+		},
+		"prostate": {
+			"does": "Kelenjar sebesar kenari di bawah kandung kemih yang menambahkan cairan seperti susu ke air mani; uretra melintas di dalamnya."
+		},
+		"penis": {
+			"does": "Menyalurkan air mani dan urine; tiga silinder jaringan seperti spons terisi darah saat ereksi."
+		},
+		"corpus_cavernosum": {
+			"does": "Dua silinder seperti spons di sepanjang bagian atas penis yang terisi darah saat ereksi."
+		},
+		"corpus_spongiosum": {
+			"does": "Silinder seperti spons di sepanjang bagian bawah penis, mengelilingi uretra; menjaga uretra tetap terbuka saat ereksi."
+		},
+		"glans": {
+			"does": "Kepala penis yang peka, ujung korpus spongiosum yang melebar."
+		},
+		"ovaries": {
+			"does": "Menyimpan sel telur, melepaskan satu sel telur kira-kira sebulan sekali, dan membuat estrogen dan progesteron."
+		},
+		"uterine_tubes": {
+			"does": "Menangkap sel telur yang dilepaskan ovarium dan membawanya ke uterus; pembuahan biasanya terjadi di tuba."
+		},
+		"uterus": {
+			"does": "Tempat sel telur yang telah dibuahi menempel dan bayi tumbuh; dindingnya yang berotot berkontraksi saat persalinan."
+		},
+		"uterus_body": {
+			"does": "Bagian utama uterus, dengan fundus berbentuk kubah di atasnya; lapisannya luruh setiap menstruasi."
+		},
+		"cervix": {
+			"does": "Leher uterus yang sempit yang membuka ke vagina; melebar saat melahirkan."
+		},
+		"vagina": {
+			"does": "Saluran berotot dari serviks ke luar tubuh: jalan lahir, sekaligus jalur keluarnya darah menstruasi."
+		},
+		"hypothalamus": {
+			"does": "Pusat kendali otak untuk hormon, rasa lapar, haus, dan suhu; mengarahkan kelenjar hipofisis."
+		},
+		"pituitary": {
+			"does": "“Kelenjar induk” di bawah otak; hormon-hormonnya mengendalikan tiroid, kelenjar adrenal, testis atau ovarium, pertumbuhan, dan keseimbangan air."
+		},
+		"adenohypophysis": {
+			"does": "Lobus depan: membuat hormon pertumbuhan, prolaktin, dan hormon-hormon yang mengendalikan tiroid, kelenjar adrenal, serta testis atau ovarium."
+		},
+		"neurohypophysis": {
+			"does": "Lobus belakang: melepaskan oksitosin dan hormon antidiuretik (vasopresin), yang keduanya dibuat di hipotalamus."
+		},
+		"pineal": {
+			"does": "Membuat melatonin, yang membantu mengatur siklus tidur–bangun; letaknya jauh di dalam otak."
+		},
+		"thyroid": {
+			"does": "Kelenjar berbentuk kupu-kupu di depan trakea; hormonnya menentukan laju metabolisme tubuh."
+		},
+		"parathyroids": {
+			"does": "Biasanya empat kelenjar sebesar kacang polong di bagian belakang tiroid; hormonnya menaikkan kadar kalsium darah."
+		},
+		"parathyroid_sup": {
+			"does": "Pasangan atas, di bagian belakang lobus tiroid."
+		},
+		"parathyroid_inf": {
+			"does": "Pasangan bawah, dekat ujung bawah lobus tiroid."
+		},
+		"thymus": {
+			"does": "Tempat sel T sistem imun menjadi matang, di belakang tulang dada. Besar pada anak-anak, lalu mengecil setelah pubertas."
+		},
+		"adrenals": {
+			"does": "Membuat kortisol, aldosteron, dan adrenalin; satu terletak di atas setiap ginjal."
+		}
+	}
+}

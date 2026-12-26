@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "Jantung dan pembuluh darah 3D. Seret untuk memutar, gulir atau cubit untuk zoom, klik satu pembuluh untuk memilihnya.",
+		"loading_name": "Jantung dan pembuluh",
+		"sub": "Pelajari jantung dan pembuluh darahnya",
+		"review_hint": "Klik pembuluh mana saja untuk melihat namanya.",
+		"voice_title": "Perintah suara (V), hanya bahasa Inggris. Sebut satu area, misalnya “heart”, “left arm”, “head”, atau “whole body”.",
+		"layer_2": "Arteri",
+		"layer_3": "Katup",
+		"layer_1_title": "Arteri, vena, dan jantung",
+		"layer_2_title": "Sembunyikan vena: arteri dan dinding jantung",
+		"layer_3_title": "Sembunyikan pembuluh dan dinding jantung: katup dan otot papilaris di dalam",
+		"xray_title": "Tembus pandang semuanya dan klik pembuluh di bawahnya (X)",
+		"peel_title": "Klik satu pembuluh untuk menyembunyikannya dan melihat apa yang lewat di bawahnya. Shift-klik juga sama.",
+		"bones_title": "Tampilkan atau sembunyikan kerangka dan otak yang dilewati pembuluh (B)",
+		"view_hint_narrow": "Zoom hanya menggerakkan kamera; kuis tetap berjalan. Sinar-X memungkinkanmu mengetuk pembuluh menembus apa pun di depannya. Mode sembunyi menyembunyikan pembuluh yang kamu ketuk.",
+		"bones": "Pembuluh",
+		"set_names": "81 utama",
+		"set_all": "Semua 250",
+		"set_hint_names": "81 bagian yang diajarkan namanya di kuliah anatomi: ruang dan katup jantung, pembuluh besar, serta arteri dan vena utama kepala, badan, lengan, dan tungkai. Setiap cabang pembuluh dihitung sebagai pembuluh itu.",
+		"set_hint_all": "Setiap pembuluh, cabang, dan daun katup di model, 250 semuanya, ditanyakan satu per satu.",
+		"find_bone": "Cari pembuluh",
+		"search_ph": "mis. aorta, jugularis, femoralis",
+		"what_all": "Pindah ke semua 250",
+		"what_names": "Pindah ke 81 utama",
+		"ctx_cns": "Itu {name}. Bagian-bagiannya ada di Brain Atlas.",
+		"ctx_organ": "Itu {name}. Itu bukan salah satu pembuluh.",
+		"ctx_other": "Itu bukan salah satu pembuluh.",
+		"thats_the_reveal": "Itu {name}. Klik bagian yang menyala.",
+		"zoom_heart": "Jantung",
+		"zoom_brain": "Otak",
+		"zoom_thigh": "Paha",
+		"zoom_face": "Wajah",
+		"one_hand": [
+			"Lengan bawah dan tangan kiri",
+			"Lengan bawah dan tangan kanan"
+		],
+		"voice_listening": "Mendengarkan… sebut “heart”, “left arm”, “head”, “whole body”",
+		"study_meta": "{i} dari {n} · ← → untuk berpindah, klik pembuluh mana saja, Esc untuk membatalkan pilihan",
+		"peek_meta": "Tidak ada di set utama: ubah Pembuluh ke Semua 250 agar ditanyakan · ← → kembali ke daftar",
+		"no_bones": "Tidak ada pembuluh di pilihan ini",
+		"reveal_eyebrow": "Ini dia. Klik bagian yang menyala",
+		"hint_study": "Telusuri pembuluh dengan tombol panah atau klik salah satunya untuk melihat nama, asal, dan wilayah yang dipasok atau dialirkannya. Esc membatalkan pilihan. Tanpa skor.",
+		"hint_practice": "Temukan setiap pembuluh. Yang salah muncul lagi beberapa soal kemudian sampai kamu benar. Pembuluh kecil itu tipis: klik sedikit di sebelahnya tetap kena. Katup ada di dalam jantung: pakai sinar-X atau lapisan Katup.",
+		"hint_test": "Setiap pembuluh sekali, dengan waktu, tanpa bantuan. Skor terbaikmu disimpan di browser ini.",
+		"hints_hint_on": "Nama disertai fungsi pembuluhnya, seperti “Arteri radialis (denyut pergelangan tangan)” dan “Vena mediana kubiti (vena untuk ambil darah di siku)”.",
+		"hints_hint_off": "Hanya nama anatomi, seperti “Arteri radialis” dan “Vena mediana kubiti”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (sekali lagi untuk kiri, lalu kanan) · <kbd>Esc</kbd> batalkan pilihan, lalu perkecil · <kbd>V</kbd> perintah suara · <kbd>L</kbd> lapisan · <kbd>H</kbd> petunjuk · <kbd>X</kbd> sinar-X · <kbd>B</kbd> tulang · <kbd>C</kbd> tampilan bersih · <kbd>R</kbd> atur ulang tampilan",
+		"peel_on": "Mode sembunyi aktif: mengeklik pembuluh akan menyembunyikannya.",
+		"layer_toast": [
+			"Semua: arteri, vena, dan jantung",
+			"Arteri dan jantung: vena disembunyikan",
+			"Katup: hanya bagian dalam jantung"
+		],
+		"drains": "Mengalirkan:",
+		"receives": "Menerima:",
+		"sends": "Memompa ke:",
+		"between": "Di antara:"
+	},
+	"units": {
+		"ra": [
+			"Atrium kanan (menerima darah biru dari tubuh)",
+			"Atrium kanan"
+		],
+		"rv": [
+			"Ventrikel kanan (memompa ke paru-paru)",
+			"Ventrikel kanan"
+		],
+		"la": [
+			"Atrium kiri (menerima darah merah dari paru-paru)",
+			"Atrium kiri"
+		],
+		"lv": [
+			"Ventrikel kiri (memompa ke seluruh tubuh; dindingnya paling tebal)",
+			"Ventrikel kiri"
+		],
+		"pap_ant_rv": [
+			"Otot papilaris anterior ventrikel kanan",
+			"Otot papilaris anterior ventrikel kanan"
+		],
+		"pap_inf_rv": [
+			"Otot papilaris inferior ventrikel kanan",
+			"Otot papilaris inferior ventrikel kanan"
+		],
+		"pap_sept_rv": [
+			"Otot papilaris septal ventrikel kanan",
+			"Otot papilaris septal ventrikel kanan"
+		],
+		"pap_inf_lv": [
+			"Otot papilaris inferior ventrikel kiri",
+			"Otot papilaris inferior ventrikel kiri"
+		],
+		"leaflet_lc": [
+			"Daun koroner kiri katup aorta",
+			"Daun katup koroner kiri"
+		],
+		"leaflet_rc": [
+			"Daun koroner kanan katup aorta",
+			"Daun katup koroner kanan"
+		],
+		"leaflet_nc": [
+			"Daun nonkoroner katup aorta (yang di belakang)",
+			"Daun katup nonkoroner"
+		],
+		"pv_ant": [
+			"Daun anterior katup pulmonal",
+			"Daun semilunar anterior katup pulmonal"
+		],
+		"pv_left": [
+			"Daun kiri katup pulmonal",
+			"Daun semilunar kiri katup pulmonal"
+		],
+		"pv_right": [
+			"Daun kanan katup pulmonal",
+			"Daun semilunar kanan katup pulmonal"
+		],
+		"tri_septal": [
+			"Daun septal katup trikuspid",
+			"Daun septal katup trikuspid"
+		],
+		"tri_inf": [
+			"Daun inferior (posterior) katup trikuspid",
+			"Daun inferior katup trikuspid"
+		],
+		"mitral_post": [
+			"Daun posterior katup mitral",
+			"Daun posterior katup mitral"
+		],
+		"lca_main": [
+			"Arteri koroner kiri (batang utama kiri)",
+			"Arteri koroner kiri"
+		],
+		"lad": [
+			"Arteri interventrikularis anterior (LAD, “pembuat janda”)",
+			"Arteri interventrikularis anterior (LAD)"
+		],
+		"cx": [
+			"Arteri sirkumfleksa (melingkari sisi kiri jantung)",
+			"Arteri sirkumfleksa"
+		],
+		"rca": [
+			"Arteri koroner kanan (sisi kanan dan bawah; pacu jantung alami)",
+			"Arteri koroner kanan"
+		],
+		"coronary_sinus": [
+			"Sinus koronarius (mengumpulkan darah vena jantung sendiri ke atrium kanan)",
+			"Sinus koronarius"
+		],
+		"great_cardiac_v": [
+			"Vena kardiaka magna (berjalan bersama LAD, lalu memutar ke belakang)",
+			"Vena kardiaka magna"
+		],
+		"middle_cardiac_v": [
+			"Vena kardiaka media (alur belakang di antara ventrikel)",
+			"Vena kardiaka media"
+		],
+		"inf_lv_v": [
+			"Vena inferior ventrikel kiri (vena posterior)",
+			"Vena inferior ventrikel kiri"
+		],
+		"asc_aorta": [
+			"Aorta asendens (bagian pertama; memberi arteri koroner)",
+			"Aorta asendens"
+		],
+		"aortic_arch": [
+			"Arkus aorta (memberi tiga cabang ke kepala dan lengan)",
+			"Arkus aorta"
+		],
+		"pulmonary_trunk": [
+			"Trunkus pulmonalis (darah biru dari ventrikel kanan; bercabang kiri dan kanan)",
+			"Trunkus pulmonalis"
+		],
+		"pulm_artery": [
+			"Arteri pulmonalis (satu ke tiap paru)",
+			"Arteri pulmonalis"
+		],
+		"lobar_pa": [
+			"Arteri lobaris paru kanan (superior, media, inferior)",
+			"Arteri lobaris paru kanan"
+		],
+		"segmental_pa": [
+			"Arteri pulmonalis segmental (satu per segmen paru)",
+			"Arteri pulmonalis segmental"
+		],
+		"sup_pv": [
+			"Vena pulmonalis superior"
+		],
+		"inf_pv": [
+			"Vena pulmonalis inferior"
+		],
+		"segmental_pv": [
+			"Cabang vena pulmonalis (satu per segmen paru)",
+			"Vena pulmonalis segmental"
+		],
+		"svc": [
+			"Vena kava superior (mengembalikan darah dari kepala dan lengan)",
+			"Vena kava superior"
+		],
+		"ivc": [
+			"Vena kava inferior (mengembalikan darah dari bawah diafragma)",
+			"Vena kava inferior"
+		],
+		"common_carotid": [
+			"Arteri karotis komunis (denyut di leher)",
+			"Arteri karotis komunis"
+		],
+		"ext_carotid": [
+			"Arteri karotis eksterna (wajah, kulit kepala, rahang)",
+			"Arteri karotis eksterna"
+		],
+		"int_carotid": [
+			"Arteri karotis interna (ke otak dan mata; tanpa cabang di leher)",
+			"Arteri karotis interna"
+		],
+		"vertebral_a": [
+			"Arteri vertebralis (naik lewat lubang tulang leher ke otak)",
+			"Arteri vertebralis"
+		],
+		"asc_pharyngeal": [
+			"Arteri faringea asendens (tenggorokan; cabang karotis yang paling tipis)",
+			"Arteri faringea asendens"
+		],
+		"thyrocervical_trunk": [
+			"Trunkus tiroservikalis (batang pendek dari subklavia)",
+			"Trunkus tiroservikalis"
+		],
+		"inferior_thyroid": [
+			"Arteri tiroidea inferior (tiroid dan paratiroid)",
+			"Arteri tiroidea inferior"
+		],
+		"transverse_cervical": [
+			"Arteri servikalis transversa (melintasi leher ke trapezius)",
+			"Arteri servikalis transversa"
+		],
+		"costocervical": [
+			"Trunkus kostoservikalis (otot leher dalam dan dua sela iga teratas)",
+			"Trunkus kostoservikalis"
+		],
+		"int_jugular": [
+			"Vena jugularis interna (saluran utama darah otak, di samping karotis)",
+			"Vena jugularis interna"
+		],
+		"ext_jugular": [
+			"Vena jugularis eksterna (yang terlihat di sisi leher)",
+			"Vena jugularis eksterna"
+		],
+		"ant_jugular": [
+			"Vena jugularis anterior (depan leher)",
+			"Vena jugularis anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebralis (bersama arteri vertebralis)",
+			"Vena vertebralis"
+		],
+		"sup_thyroid_v": [
+			"Vena tiroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingualis (lidah)",
+			"Vena lingualis"
+		],
+		"facial_a_trunk": [
+			"Arteri fasialis (teraba di rahang di depan masseter)",
+			"Arteri fasialis"
+		],
+		"labial_a": [
+			"Arteri labialis (bibir)",
+			"Arteri labialis"
+		],
+		"angular_a": [
+			"Arteri angularis (ujung arteri fasialis, di samping hidung dan mata)",
+			"Arteri angularis"
+		],
+		"submental_a": [
+			"Arteri submentalis (di bawah dagu)",
+			"Arteri submentalis"
+		],
+		"stemporal_trunk": [
+			"Arteri temporalis superfisialis (di atas pelipis; teraba di depan telinga)",
+			"Arteri temporalis superfisialis"
+		],
+		"frontal_branch": [
+			"Cabang frontal arteri temporalis superfisialis (dahi)",
+			"Cabang frontal arteri temporalis superfisialis"
+		],
+		"transverse_facial": [
+			"Arteri fasialis transversa (melintasi pipi, di bawah tulang pipi)",
+			"Arteri fasialis transversa"
+		],
+		"occipital_a": [
+			"Arteri oksipitalis (kulit kepala belakang)",
+			"Arteri oksipitalis"
+		],
+		"maxillary_trunk": [
+			"Arteri maksilaris (di belakang sendi rahang, masuk ke wajah bagian dalam)",
+			"Arteri maksilaris"
+		],
+		"inferior_alveolar": [
+			"Arteri alveolaris inferior (melewati rahang ke gigi bawah dan dagu)",
+			"Arteri alveolaris inferior"
+		],
+		"deep_temporal": [
+			"Arteri temporalis profunda (otot temporalis)",
+			"Arteri temporalis profunda"
+		],
+		"buccal_a": [
+			"Arteri bukalis (pipi)",
+			"Arteri bukalis"
+		],
+		"post_sup_alveolar": [
+			"Arteri alveolaris superior posterior (gigi belakang atas)",
+			"Arteri alveolaris superior posterior"
+		],
+		"infraorbital": [
+			"Arteri infraorbitalis (pipi dan gigi depan atas)",
+			"Arteri infraorbitalis"
+		],
+		"palatine_a": [
+			"Arteri palatina (langit-langit mulut)",
+			"Arteri palatina"
+		],
+		"sphenopalatine": [
+			"Arteri sfenopalatina (hidung; arteri mimisan)",
+			"Arteri sfenopalatina"
+		],
+		"pterygoid_canal_a": [
+			"Arteri kanalis pterigoideus",
+			"Arteri kanalis pterigoideus"
+		],
+		"middle_meningeal": [
+			"Arteri meningea media (dura; robek pada patah tulang di pelipis)",
+			"Arteri meningea media"
+		],
+		"ophthalmic_trunk": [
+			"Arteri oftalmika (cabang pertama karotis interna, ke rongga mata)",
+			"Arteri oftalmika"
+		],
+		"central_retinal": [
+			"Arteri sentralis retina (satu-satunya pasokan darah retina)",
+			"Arteri sentralis retina"
+		],
+		"ciliary_a": [
+			"Arteri siliaris (dinding bola mata)",
+			"Arteri siliaris"
+		],
+		"lacrimal_a": [
+			"Arteri lakrimalis (kelenjar air mata)",
+			"Arteri lakrimalis"
+		],
+		"ethmoidal_a": [
+			"Arteri etmoidalis (atap hidung)",
+			"Arteri etmoidalis"
+		],
+		"supraorbital_a": [
+			"Arteri supraorbitalis (dahi, keluar di atas rongga mata)",
+			"Arteri supraorbitalis"
+		],
+		"supratrochlear_a": [
+			"Arteri supratroklearis (dahi, dekat garis tengah)",
+			"Arteri supratroklearis"
+		],
+		"facial_v_trunk": [
+			"Vena fasialis (mengikuti arteri fasialis, tanpa katup)",
+			"Vena fasialis"
+		],
+		"angular_v": [
+			"Vena angularis (sudut dalam mata; terhubung ke sinus kavernosus)",
+			"Vena angularis"
+		],
+		"labial_v": [
+			"Vena labialis (bibir)",
+			"Vena labialis"
+		],
+		"submental_v": [
+			"Vena submentalis (di bawah dagu)",
+			"Vena submentalis"
+		],
+		"retromandibular_v": [
+			"Vena retromandibularis (di belakang rahang, di dalam kelenjar parotis)",
+			"Vena retromandibularis"
+		],
+		"stemporal_v": [
+			"Vena temporalis superfisialis (pelipis)",
+			"Vena temporalis superfisialis"
+		],
+		"maxillary_v": [
+			"Vena maksilaris (wajah bagian dalam)",
+			"Vena maksilaris"
+		],
+		"occipital_v": [
+			"Vena oksipitalis (kulit kepala belakang)",
+			"Vena oksipitalis"
+		],
+		"post_auricular_v": [
+			"Vena aurikularis posterior (di belakang telinga)",
+			"Vena aurikularis posterior"
+		],
+		"ophthalmic_v": [
+			"Vena oftalmika (dari rongga mata ke sinus kavernosus)",
+			"Vena oftalmika"
+		],
+		"basilar": [
+			"Arteri basilaris (dua vertebralis bergabung, berjalan di bawah pons)",
+			"Arteri basilaris"
+		],
+		"pontine_branches": [
+			"Cabang pontin arteri basilaris (ranting kecil ke pons)",
+			"Cabang pontin arteri basilaris"
+		],
+		"aca_trunk": [
+			"Arteri serebri anterior (ke depan dan atas di antara hemisfer)",
+			"Arteri serebri anterior"
+		],
+		"pericallosal": [
+			"Arteri perikalosa (sepanjang atas korpus kalosum)",
+			"Arteri perikalosa"
+		],
+		"callosomarginal": [
+			"Arteri kalosomarginalis (permukaan dalam lobus frontal)",
+			"Arteri kalosomarginalis"
+		],
+		"orbitofrontal_a": [
+			"Cabang orbitofrontal (bawah lobus frontal)",
+			"Cabang orbitofrontal arteri serebri anterior"
+		],
+		"acom": [
+			"Arteri komunikans anterior (penghubung pendek dua serebri anterior; tempat aneurisma tersering)",
+			"Arteri komunikans anterior"
+		],
+		"mca_m1": [
+			"Arteri serebri media, segmen M1 (batang, keluar ke fisura Sylvii)",
+			"Arteri serebri media (M1)"
+		],
+		"mca_m2": [
+			"Arteri serebri media, segmen M2 (cabang insula, di dalam fisura Sylvii)",
+			"Arteri serebri media (M2)"
+		],
+		"mca_m3": [
+			"Arteri serebri media, segmen M3 (keluar dari fisura ke permukaan)",
+			"Arteri serebri media (M3)"
+		],
+		"mca_cortical": [
+			"Cabang kortikal arteri serebri media (frontal, parietal, dan temporal)",
+			"Cabang kortikal arteri serebri media"
+		],
+		"striate": [
+			"Arteri lentikulostriata (cabang dalam yang kecil; yang berdarah pada hipertensi)",
+			"Cabang striata lateral"
+		],
+		"pca_trunk": [
+			"Arteri serebri posterior (memutari otak tengah ke belakang otak)",
+			"Arteri serebri posterior"
+		],
+		"pca_branches": [
+			"Cabang oksipital arteri serebri posterior (korteks penglihatan)",
+			"Cabang oksipital arteri serebri posterior"
+		],
+		"pcom": [
+			"Arteri komunikans posterior (menghubungkan sistem karotis dan basilaris)",
+			"Arteri komunikans posterior"
+		],
+		"sca": [
+			"Arteri serebelar superior (atas serebelum)",
+			"Arteri serebelar superior"
+		],
+		"aica": [
+			"Arteri serebelar inferior anterior (AICA; bawah depan serebelum, telinga dalam)",
+			"Arteri serebelar inferior anterior"
+		],
+		"pica": [
+			"Arteri serebelar inferior posterior (PICA; belakang serebelum dan sisi medula)",
+			"Arteri serebelar inferior posterior"
+		],
+		"ant_spinal": [
+			"Arteri spinalis anterior (turun di depan sumsum tulang belakang)",
+			"Arteri spinalis anterior"
+		],
+		"sss": [
+			"Sinus sagitalis superior (sepanjang puncak tengkorak, depan ke belakang)",
+			"Sinus sagitalis superior"
+		],
+		"iss": [
+			"Sinus sagitalis inferior (tepi bawah falks)",
+			"Sinus sagitalis inferior"
+		],
+		"straight_sinus": [
+			"Sinus rektus (menghubungkan sagitalis inferior ke belakang tengkorak)",
+			"Sinus rektus"
+		],
+		"transverse_sinus": [
+			"Sinus transversus (ke samping di belakang tengkorak)",
+			"Sinus transversus"
+		],
+		"sigmoid_sinus": [
+			"Sinus sigmoid (lengkung S turun ke vena jugularis interna)",
+			"Sinus sigmoid"
+		],
+		"cavernous_sinus": [
+			"Sinus kavernosus (di samping hipofisis; karotis dan saraf mata melewatinya)",
+			"Sinus kavernosus"
+		],
+		"intercavernous": [
+			"Sinus interkavernosus (menghubungkan dua sinus kavernosus di sekitar hipofisis)",
+			"Sinus interkavernosus"
+		],
+		"petrosal_sinuses": [
+			"Sinus petrosus (sepanjang tulang petrosa)",
+			"Sinus petrosus"
+		],
+		"occipital_sinus": [
+			"Sinus oksipitalis (kecil, di belakang dasar tengkorak)",
+			"Sinus oksipitalis"
+		],
+		"basilar_plexus": [
+			"Pleksus vena basilaris (jaringan di atas klivus)",
+			"Pleksus vena basilaris"
+		],
+		"brachiocephalic_trunk": [
+			"Trunkus brakiosefalikus (cabang pertama arkus; ke lengan kanan dan sisi kanan kepala)",
+			"Trunkus brakiosefalikus"
+		],
+		"subclavian_a": [
+			"Arteri subklavia (di bawah tulang selangka, menuju lengan)",
+			"Arteri subklavia"
+		],
+		"thoracic_aorta": [
+			"Aorta torakalis (aorta desendens di dada, di kiri tulang belakang)",
+			"Aorta torakalis"
+		],
+		"post_intercostal_a": [
+			"Arteri interkostalis posterior (dari aorta, satu di bawah tiap rusuk)",
+			"Arteri interkostalis posterior"
+		],
+		"sup_phrenic_a": [
+			"Arteri frenika superior (atas diafragma)",
+			"Arteri frenika superior"
+		],
+		"int_thoracic_trunk": [
+			"Arteri torakalis interna (turun di sisi dalam dinding dada di samping sternum)",
+			"Arteri torakalis interna"
+		],
+		"sup_epigastric_a": [
+			"Arteri epigastrika superior (masuk ke sarung rektus)",
+			"Arteri epigastrika superior"
+		],
+		"musculophrenic_a": [
+			"Arteri muskulofrenika (sepanjang tepi rusuk ke diafragma)",
+			"Arteri muskulofrenika"
+		],
+		"brachiocephalic_v": [
+			"Vena brakiosefalika (jugularis + subklavia; keduanya bergabung membentuk VKS)",
+			"Vena brakiosefalika"
+		],
+		"subclavian_v": [
+			"Vena subklavia (darah lengan, di bawah tulang selangka)",
+			"Vena subklavia"
+		],
+		"azygos_v": [
+			"Vena azigos (naik di sisi kanan tulang belakang ke VKS)",
+			"Vena azigos"
+		],
+		"hemiazygos_v": [
+			"Vena hemiazigos (sisi kiri, dada bawah)",
+			"Vena hemiazigos"
+		],
+		"acc_hemiazygos_v": [
+			"Vena hemiazigos aksesori (sisi kiri, dada atas)",
+			"Vena hemiazigos aksesori"
+		],
+		"sup_intercostal_v": [
+			"Vena interkostalis superior (sela iga teratas)",
+			"Vena interkostalis superior"
+		],
+		"subcostal_v": [
+			"Vena subkostalis (di bawah rusuk terakhir)",
+			"Vena subkostalis"
+		],
+		"asc_lumbar_v": [
+			"Vena lumbalis asendens (menghubungkan vena lumbalis ke sistem azigos)",
+			"Vena lumbalis asendens"
+		],
+		"int_thoracic_v": [
+			"Vena torakalis interna (bersama arterinya, ke brakiosefalika)",
+			"Vena torakalis interna"
+		],
+		"sup_phrenic_v": [
+			"Vena frenika superior kanan"
+		],
+		"abdominal_aorta": [
+			"Aorta abdominalis (dari diafragma sampai percabangannya di L4)",
+			"Aorta abdominalis"
+		],
+		"celiac_trunk": [
+			"Trunkus seliakus (pendek, lebar; cabang tunggal pertama, di T12)",
+			"Trunkus seliakus"
+		],
+		"left_gastric": [
+			"Arteri gastrika sinistra (kurvatura minor lambung)",
+			"Arteri gastrika sinistra"
+		],
+		"splenic_a": [
+			"Arteri lienalis (berkelok sepanjang pankreas ke limpa)",
+			"Arteri lienalis"
+		],
+		"hepatic_a": [
+			"Arteri hepatika komunis dan propria (hati)",
+			"Arteri hepatika"
+		],
+		"gastroduodenal": [
+			"Arteri gastroduodenalis (di belakang duodenum; terkikis oleh tukak)",
+			"Arteri gastroduodenalis"
+		],
+		"sma_trunk": [
+			"Arteri mesenterika superior (di L1, menyebar seperti kipas ke mesenterium)",
+			"Arteri mesenterika superior"
+		],
+		"ileocolic": [
+			"Arteri ileokolika (sekum, apendiks, ujung ileum)",
+			"Arteri ileokolika"
+		],
+		"right_colic": [
+			"Arteri kolika dekstra (kolon asendens)",
+			"Arteri kolika dekstra"
+		],
+		"middle_colic": [
+			"Arteri kolika media (kolon transversum)",
+			"Arteri kolika media"
+		],
+		"inf_pancreaticoduodenal": [
+			"Arteri pankreatikoduodenalis inferior (kepala pankreas dan duodenum)",
+			"Arteri pankreatikoduodenalis inferior"
+		],
+		"ima_trunk": [
+			"Arteri mesenterika inferior (di L3, ke kolon kiri)",
+			"Arteri mesenterika inferior"
+		],
+		"left_colic": [
+			"Arteri kolika sinistra (kolon desendens)",
+			"Arteri kolika sinistra"
+		],
+		"sigmoid_a": [
+			"Arteri sigmoid (kolon sigmoid)",
+			"Arteri sigmoid"
+		],
+		"sup_rectal": [
+			"Arteri rektalis superior (ujung AMI; rektum)",
+			"Arteri rektalis superior"
+		],
+		"marginal_a": [
+			"Arteri marginalis (Drummond; menghubungkan semua arteri kolika sepanjang kolon)",
+			"Arteri marginalis"
+		],
+		"renal_a_trunk": [
+			"Arteri renalis (yang kanan lewat di belakang VKI)",
+			"Arteri renalis"
+		],
+		"renal_divisions": [
+			"Cabang anterior dan posterior arteri renalis",
+			"Cabang arteri renalis"
+		],
+		"intrarenal_a": [
+			"Arteri intrarenal (segmental dan interlobar, di dalam ginjal)",
+			"Arteri intrarenal"
+		],
+		"gonadal_a": [
+			"Arteri testikularis (arteri gonad; panjang, langsung dari aorta)",
+			"Arteri testikularis"
+		],
+		"inf_suprarenal": [
+			"Arteri suprarenalis inferior (kelenjar adrenal, dari arteri renalis)",
+			"Arteri suprarenalis inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteri frenika inferior (bawah diafragma)",
+			"Arteri frenika inferior"
+		],
+		"lumbar_a": [
+			"Arteri lumbalis (empat pasang dari belakang aorta)",
+			"Arteri lumbalis"
+		],
+		"renal_v": [
+			"Vena renalis (yang kiri panjang dan lewat di bawah AMS)",
+			"Vena renalis"
+		],
+		"intrarenal_v": [
+			"Vena intrarenal (di dalam ginjal)",
+			"Vena intrarenal"
+		],
+		"hepatic_v": [
+			"Vena hepatika (dari hati ke VKI, tepat di bawah diafragma)",
+			"Vena hepatika"
+		],
+		"gonadal_v": [
+			"Vena testikularis (vena gonad; yang kiri bermuara ke vena renalis)",
+			"Vena testikularis"
+		],
+		"lumbar_v": [
+			"Vena lumbalis (ke VKI)",
+			"Vena lumbalis"
+		],
+		"portal_v": [
+			"Vena porta hepatika (seluruh darah usus, masuk ke hati)",
+			"Vena porta hepatika"
+		],
+		"smv": [
+			"Vena mesenterika superior (usus halus dan kolon kanan)",
+			"Vena mesenterika superior"
+		],
+		"splenic_v": [
+			"Vena lienalis (di belakang pankreas, bergabung dengan VMS membentuk vena porta)",
+			"Vena lienalis"
+		],
+		"imv": [
+			"Vena mesenterika inferior (kolon kiri, ke vena lienalis)",
+			"Vena mesenterika inferior"
+		],
+		"portal_tribs": [
+			"Cabang sistem porta (vena kolika, sigmoid, dan gastroomental)",
+			"Cabang sistem porta"
+		],
+		"common_iliac_a": [
+			"Arteri iliaka komunis (dua cabang akhir aorta)",
+			"Arteri iliaka komunis"
+		],
+		"external_iliac_a": [
+			"Arteri iliaka eksterna (sepanjang tepi panggul; menjadi femoralis)",
+			"Arteri iliaka eksterna"
+		],
+		"int_iliac_trunk": [
+			"Arteri iliaka interna (masuk ke panggul; divisi anterior dan posterior)",
+			"Arteri iliaka interna"
+		],
+		"sup_gluteal_a": [
+			"Arteri glutea superior (keluar lewat insisura iskiadika mayor ke bokong)",
+			"Arteri glutea superior"
+		],
+		"inf_gluteal_a": [
+			"Arteri glutea inferior (bokong bagian bawah)",
+			"Arteri glutea inferior"
+		],
+		"obturator_a": [
+			"Arteri obturatoria (lewat kanalis obturatorius ke paha dalam)",
+			"Arteri obturatoria"
+		],
+		"int_pudendal_a": [
+			"Arteri pudenda interna (perineum dan alat kelamin)",
+			"Arteri pudenda interna"
+		],
+		"iliolumbar_a": [
+			"Arteri iliolumbalis (kembali naik ke fossa iliaka dan punggung bawah)",
+			"Arteri iliolumbalis"
+		],
+		"penile_a": [
+			"Arteri penis (dorsal dan dalam)",
+			"Arteri penis"
+		],
+		"inf_epigastric_a": [
+			"Arteri epigastrika inferior (naik di belakang rektus; penanda hernia)",
+			"Arteri epigastrika inferior"
+		],
+		"median_sacral": [
+			"Arteri sakralis mediana (ekor aorta, turun di sakrum)",
+			"Arteri sakralis mediana"
+		],
+		"common_iliac_v": [
+			"Vena iliaka komunis (keduanya bergabung di L5 membentuk VKI)",
+			"Vena iliaka komunis"
+		],
+		"external_iliac_v": [
+			"Vena iliaka eksterna (vena femoralis yang berlanjut ke panggul)",
+			"Vena iliaka eksterna"
+		],
+		"int_iliac_v_trunk": [
+			"Vena iliaka interna (mengalirkan darah panggul)",
+			"Vena iliaka interna"
+		],
+		"gluteal_v": [
+			"Vena glutea (bokong)",
+			"Vena glutea"
+		],
+		"int_pudendal_v": [
+			"Vena pudenda interna (perineum)",
+			"Vena pudenda interna"
+		],
+		"lateral_sacral_v": [
+			"Vena sakralis lateralis (depan sakrum)",
+			"Vena sakralis lateralis"
+		],
+		"iliolumbar_v": [
+			"Vena iliolumbalis"
+		],
+		"penile_v": [
+			"Vena dorsalis penis (dalam dan superfisial)",
+			"Vena dorsalis penis"
+		],
+		"inf_epigastric_v": [
+			"Vena epigastrika inferior"
+		],
+		"axillary_trunk": [
+			"Arteri aksilaris (subklavia yang berganti nama di rusuk pertama, melewati ketiak)",
+			"Arteri aksilaris"
+		],
+		"thoracoacromial": [
+			"Arteri torakoakromialis (batang pendek ke otot dada dan bahu)",
+			"Arteri torakoakromialis"
+		],
+		"lateral_thoracic_a": [
+			"Arteri torakalis lateralis (turun di sisi dada; payudara)",
+			"Arteri torakalis lateralis"
+		],
+		"subscapular_a": [
+			"Arteri subskapularis (dengan cabang sirkumfleksa skapula dan torakodorsalis)",
+			"Arteri subskapularis"
+		],
+		"circumflex_humeral": [
+			"Arteri sirkumfleksa humeri (melingkari leher humerus)",
+			"Arteri sirkumfleksa humeri"
+		],
+		"suprascapular_a": [
+			"Arteri supraskapularis (melewati insisura skapula ke otot tulang belikat)",
+			"Arteri supraskapularis"
+		],
+		"brachial_trunk": [
+			"Arteri brakialis (lengan atas sisi dalam, teraba di lipatan siku)",
+			"Arteri brakialis"
+		],
+		"deep_brachial": [
+			"Arteri brakialis profunda (profunda brakii; memutar ke belakang bersama saraf radialis)",
+			"Arteri brakialis profunda"
+		],
+		"collateral_a": [
+			"Arteri kolateral siku (jaringan di sekitar sendi)",
+			"Arteri kolateral lengan atas"
+		],
+		"cephalic_v": [
+			"Vena sefalika (lengan sisi luar, naik di alur ke bahu)",
+			"Vena sefalika"
+		],
+		"basilic_v": [
+			"Vena basilika (lengan sisi dalam; menjadi vena aksilaris)",
+			"Vena basilika"
+		],
+		"median_cubital": [
+			"Vena mediana kubiti (vena untuk ambil darah di siku)",
+			"Vena mediana kubiti"
+		],
+		"axillary_v": [
+			"Vena aksilaris (ketiak; menjadi subklavia)",
+			"Vena aksilaris"
+		],
+		"brachial_v": [
+			"Vena brakialis (berpasangan, di kedua sisi arteri)",
+			"Vena brakialis"
+		],
+		"circumflex_humeral_v": [
+			"Vena sirkumfleksa humeri"
+		],
+		"subscapular_v": [
+			"Vena subskapularis (bersama sirkumfleksa skapula dan torakodorsalis)",
+			"Vena subskapularis"
+		],
+		"lateral_thoracic_v": [
+			"Vena torakalis lateralis"
+		],
+		"suprascapular_v": [
+			"Vena supraskapularis (di atas tulang belikat)",
+			"Vena supraskapularis"
+		],
+		"radial_trunk": [
+			"Arteri radialis (sisi ibu jari lengan bawah; teraba di pergelangan)",
+			"Arteri radialis"
+		],
+		"palmar_carpal_r": [
+			"Cabang karpal palmar arteri radialis",
+			"Cabang karpal palmar arteri radialis"
+		],
+		"dorsal_carpal_arch": [
+			"Arkus karpal dorsal (jaringan di punggung pergelangan)",
+			"Anastomosis karpal dorsal"
+		],
+		"deep_palmar_arch": [
+			"Arkus palmaris profundus (terutama dari arteri radialis, di bawah tendon)",
+			"Arkus palmaris profundus"
+		],
+		"ulnar_trunk": [
+			"Arteri ulnaris (sisi kelingking lengan bawah)",
+			"Arteri ulnaris"
+		],
+		"ulnar_recurrent": [
+			"Arteri rekurens ulnaris (kembali naik ke siku)",
+			"Arteri rekurens ulnaris"
+		],
+		"common_interosseous": [
+			"Arteri interosea komunis (pendek, dari ulnaris)",
+			"Arteri interosea komunis"
+		],
+		"post_interosseous": [
+			"Arteri interosea posterior (belakang lengan bawah)",
+			"Arteri interosea posterior"
+		],
+		"dorsal_carpal_u": [
+			"Cabang karpal dorsal arteri ulnaris",
+			"Cabang karpal dorsal arteri ulnaris"
+		],
+		"superficial_palmar_arch": [
+			"Arkus palmaris superfisialis (terutama dari arteri ulnaris, tepat di bawah telapak)",
+			"Arkus palmaris superfisialis"
+		],
+		"digital_a_hand": [
+			"Arteri digitalis tangan (sepanjang tiap sisi tiap jari)",
+			"Arteri digitalis tangan"
+		],
+		"forearm_deep_v": [
+			"Vena radialis dan ulnaris (dalam, berpasangan, bersama arterinya)",
+			"Vena radialis dan ulnaris"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana antebrakii (tengah depan lengan bawah)",
+			"Vena mediana antebrakii"
+		],
+		"dorsal_venous_network": [
+			"Jaringan vena dorsal tangan (tempat vena sefalika dan basilika bermula)",
+			"Jaringan vena dorsal tangan"
+		],
+		"palmar_venous": [
+			"Arkus vena palmaris (bersama arkus arterinya)",
+			"Arkus vena palmaris"
+		],
+		"femoral_trunk": [
+			"Arteri femoralis (iliaka eksterna yang berganti nama di bawah ligamen inguinal)",
+			"Arteri femoralis"
+		],
+		"deep_femoral": [
+			"Arteri femoralis profunda (profunda femoris; sebagian besar otot paha)",
+			"Arteri femoralis profunda"
+		],
+		"circumflex_femoral": [
+			"Arteri sirkumfleksa femoris (melingkari leher femur; yang medial memberi makan kepala femur)",
+			"Arteri sirkumfleksa femoris"
+		],
+		"perforating_a": [
+			"Arteri perforator (menembus adduktor magnus ke hamstring)",
+			"Arteri perforator"
+		],
+		"superficial_femoral_br": [
+			"Cabang superfisial arteri femoralis (epigastrika dan pudenda eksterna)",
+			"Cabang superfisial arteri femoralis"
+		],
+		"femoral_v": [
+			"Vena femoralis (di sisi dalam arteri femoralis di selangkangan)",
+			"Vena femoralis"
+		],
+		"deep_femoral_v": [
+			"Vena femoralis profunda (vena paha bagian dalam)",
+			"Vena femoralis profunda"
+		],
+		"great_saphenous": [
+			"Vena safena magna (sisi dalam tungkai, dari pergelangan kaki ke selangkangan; vena terpanjang, dipakai untuk cangkok)",
+			"Vena safena magna"
+		],
+		"circumflex_femoral_v": [
+			"Vena sirkumfleksa femoris"
+		],
+		"external_pudendal_v": [
+			"Vena pudenda eksterna (ke safena magna)",
+			"Vena pudenda eksterna"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigastrika superfisialis (kulit perut bawah, ke safena magna)",
+			"Vena epigastrika superfisialis"
+		],
+		"perforating_v": [
+			"Vena perforator (menghubungkan vena superfisial dengan vena dalam)",
+			"Vena perforator"
+		],
+		"popliteal_a": [
+			"Arteri poplitea (belakang lutut; yang paling dalam di fossa)",
+			"Arteri poplitea"
+		],
+		"genicular_a": [
+			"Arteri genikularis (jaringan di sekitar lutut)",
+			"Arteri genikularis"
+		],
+		"anterior_tibial": [
+			"Arteri tibialis anterior (lewat membran interoseus, turun di depan tulang kering)",
+			"Arteri tibialis anterior"
+		],
+		"post_tibial_trunk": [
+			"Arteri tibialis posterior (turun di belakang betis, di belakang mata kaki dalam)",
+			"Arteri tibialis posterior"
+		],
+		"calcaneal_pt": [
+			"Cabang kalkaneus arteri tibialis posterior (tumit)",
+			"Cabang kalkaneus arteri tibialis posterior"
+		],
+		"fibular_a": [
+			"Arteri fibularis (peroneal; turun di betis luar di samping fibula)",
+			"Arteri fibularis"
+		],
+		"dp_trunk": [
+			"Arteri dorsalis pedis (tibialis anterior yang berlanjut di punggung kaki)",
+			"Arteri dorsalis pedis"
+		],
+		"lateral_tarsal": [
+			"Arteri tarsalis lateralis (melintasi punggung kaki)",
+			"Arteri tarsalis lateralis"
+		],
+		"arcuate_a": [
+			"Arteri arkuata dan arteri metatarsal dorsal (punggung kaki ke jari-jari)",
+			"Arteri arkuata dan metatarsal dorsal"
+		],
+		"deep_plantar_a": [
+			"Arteri plantaris profunda (menyelam di antara dua metatarsal pertama untuk melengkapi arkus plantaris)",
+			"Arteri plantaris profunda"
+		],
+		"medial_plantar_a": [
+			"Arteri plantaris medialis (telapak sisi dalam)",
+			"Arteri plantaris medialis"
+		],
+		"lateral_plantar_a": [
+			"Arteri plantaris lateralis (telapak sisi luar, lalu melengkung menjadi arkus plantaris)",
+			"Arteri plantaris lateralis"
+		],
+		"plantar_arch": [
+			"Arkus plantaris dan arteri digitalis (jauh di dalam telapak, ke jari-jari kaki)",
+			"Arkus plantaris dan arteri digitalis plantaris"
+		],
+		"popliteal_v": [
+			"Vena poplitea (belakang lutut, di antara arteri dan saraf)",
+			"Vena poplitea"
+		],
+		"small_saphenous": [
+			"Vena safena parva (naik di belakang betis ke vena poplitea)",
+			"Vena safena parva"
+		],
+		"deep_leg_v": [
+			"Vena dalam tungkai bawah (tibialis dan fibularis, berpasangan dengan arteri; tempat DVT bermula)",
+			"Vena dalam tungkai bawah"
+		],
+		"genicular_v": [
+			"Vena genikularis (di sekitar lutut)",
+			"Vena genikularis"
+		],
+		"dorsal_venous_arch": [
+			"Arkus vena dorsalis pedis (tempat safena magna dan parva bermula)",
+			"Arkus vena dorsalis pedis"
+		],
+		"plantar_v": [
+			"Vena plantaris (pompa telapak kaki, terperas di tiap langkah)",
+			"Vena plantaris"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Atrium kanan (menerima darah biru dari tubuh)",
+			"Atrium kanan"
+		],
+		"rv": [
+			"Ventrikel kanan (memompa ke paru-paru)",
+			"Ventrikel kanan"
+		],
+		"la": [
+			"Atrium kiri (menerima darah merah dari paru-paru)",
+			"Atrium kiri"
+		],
+		"lv": [
+			"Ventrikel kiri (memompa ke seluruh tubuh; dindingnya paling tebal)",
+			"Ventrikel kiri"
+		],
+		"papillary": [
+			"Otot papilaris (menahan daun katup tetap tertutup lewat korda)",
+			"Otot papilaris"
+		],
+		"aortic_valve": [
+			"Katup aorta (tiga daun, dari ventrikel kiri ke aorta)",
+			"Katup aorta"
+		],
+		"pulmonary_valve": [
+			"Katup pulmonal (tiga daun, dari ventrikel kanan ke trunkus pulmonalis)",
+			"Katup pulmonal"
+		],
+		"tricuspid": [
+			"Katup trikuspid (katup atrioventrikular kanan)",
+			"Katup trikuspid"
+		],
+		"mitral": [
+			"Katup mitral (katup atrioventrikular kiri, bikuspid)",
+			"Katup mitral"
+		],
+		"lca": [
+			"Arteri koroner kiri (sebagian besar ventrikel kiri)",
+			"Arteri koroner kiri"
+		],
+		"rca": [
+			"Arteri koroner kanan (sisi kanan dan bawah; pacu jantung alami)",
+			"Arteri koroner kanan"
+		],
+		"coronary_sinus": [
+			"Sinus koronarius (mengumpulkan darah vena jantung sendiri ke atrium kanan)",
+			"Sinus koronarius"
+		],
+		"cardiac_veins": [
+			"Vena jantung (magna, media, dan inferior)",
+			"Vena jantung"
+		],
+		"asc_aorta": [
+			"Aorta asendens (bagian pertama; memberi arteri koroner)",
+			"Aorta asendens"
+		],
+		"aortic_arch": [
+			"Arkus aorta (memberi tiga cabang ke kepala dan lengan)",
+			"Arkus aorta"
+		],
+		"pulmonary_trunk": [
+			"Trunkus pulmonalis (darah biru dari ventrikel kanan; bercabang kiri dan kanan)",
+			"Trunkus pulmonalis"
+		],
+		"pulmonary_arteries": [
+			"Arteri pulmonalis (darah biru ke paru-paru)",
+			"Arteri pulmonalis"
+		],
+		"pulmonary_veins": [
+			"Vena pulmonalis (empat, darah merah kembali ke atrium kiri)",
+			"Vena pulmonalis"
+		],
+		"svc": [
+			"Vena kava superior (mengembalikan darah dari kepala dan lengan)",
+			"Vena kava superior"
+		],
+		"ivc": [
+			"Vena kava inferior (mengembalikan darah dari bawah diafragma)",
+			"Vena kava inferior"
+		],
+		"common_carotid": [
+			"Arteri karotis komunis (denyut di leher)",
+			"Arteri karotis komunis"
+		],
+		"ext_carotid": [
+			"Arteri karotis eksterna (wajah, kulit kepala, rahang)",
+			"Arteri karotis eksterna"
+		],
+		"int_carotid": [
+			"Arteri karotis interna (ke otak dan mata; tanpa cabang di leher)",
+			"Arteri karotis interna"
+		],
+		"vertebral_a": [
+			"Arteri vertebralis (naik lewat lubang tulang leher ke otak)",
+			"Arteri vertebralis"
+		],
+		"asc_pharyngeal": [
+			"Arteri faringea asendens (tenggorokan; cabang karotis yang paling tipis)",
+			"Arteri faringea asendens"
+		],
+		"thyrocervical": [
+			"Trunkus tiroservikalis dan cabangnya",
+			"Trunkus tiroservikalis"
+		],
+		"costocervical": [
+			"Trunkus kostoservikalis (otot leher dalam dan dua sela iga teratas)",
+			"Trunkus kostoservikalis"
+		],
+		"int_jugular": [
+			"Vena jugularis interna (saluran utama darah otak, di samping karotis)",
+			"Vena jugularis interna"
+		],
+		"ext_jugular": [
+			"Vena jugularis eksterna (yang terlihat di sisi leher)",
+			"Vena jugularis eksterna"
+		],
+		"ant_jugular": [
+			"Vena jugularis anterior (depan leher)",
+			"Vena jugularis anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebralis (bersama arteri vertebralis)",
+			"Vena vertebralis"
+		],
+		"sup_thyroid_v": [
+			"Vena tiroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingualis (lidah)",
+			"Vena lingualis"
+		],
+		"facial_a": [
+			"Arteri fasialis (berkelok melewati rahang ke sudut mata)",
+			"Arteri fasialis"
+		],
+		"sup_temporal": [
+			"Arteri temporalis superfisialis (denyut di depan telinga)",
+			"Arteri temporalis superfisialis"
+		],
+		"occipital_a": [
+			"Arteri oksipitalis (kulit kepala belakang)",
+			"Arteri oksipitalis"
+		],
+		"maxillary": [
+			"Arteri maksilaris (wajah bagian dalam: rahang, gigi, hidung, langit-langit)",
+			"Arteri maksilaris"
+		],
+		"middle_meningeal": [
+			"Arteri meningea media (dura; robek pada patah tulang di pelipis)",
+			"Arteri meningea media"
+		],
+		"ophthalmic": [
+			"Arteri oftalmika (mata dan dahi)",
+			"Arteri oftalmika"
+		],
+		"facial_v": [
+			"Vena fasialis (mengalirkan darah wajah ke jugularis interna)",
+			"Vena fasialis"
+		],
+		"retromandibular_v": [
+			"Vena retromandibularis (di belakang rahang, di dalam kelenjar parotis)",
+			"Vena retromandibularis"
+		],
+		"stemporal_v": [
+			"Vena temporalis superfisialis (pelipis)",
+			"Vena temporalis superfisialis"
+		],
+		"maxillary_v": [
+			"Vena maksilaris (wajah bagian dalam)",
+			"Vena maksilaris"
+		],
+		"occipital_v": [
+			"Vena oksipitalis (kulit kepala belakang)",
+			"Vena oksipitalis"
+		],
+		"post_auricular_v": [
+			"Vena aurikularis posterior (di belakang telinga)",
+			"Vena aurikularis posterior"
+		],
+		"ophthalmic_v": [
+			"Vena oftalmika (dari rongga mata ke sinus kavernosus)",
+			"Vena oftalmika"
+		],
+		"basilar": [
+			"Arteri basilaris (dua vertebralis bergabung, berjalan di bawah pons)",
+			"Arteri basilaris"
+		],
+		"pontine_branches": [
+			"Cabang pontin arteri basilaris (ranting kecil ke pons)",
+			"Cabang pontin arteri basilaris"
+		],
+		"aca": [
+			"Arteri serebri anterior (sisi dalam lobus frontal; tungkai)",
+			"Arteri serebri anterior"
+		],
+		"acom": [
+			"Arteri komunikans anterior (penghubung pendek dua serebri anterior; tempat aneurisma tersering)",
+			"Arteri komunikans anterior"
+		],
+		"mca": [
+			"Arteri serebri media (permukaan luar otak; arteri stroke yang umum)",
+			"Arteri serebri media"
+		],
+		"pca": [
+			"Arteri serebri posterior (lobus oksipital; penglihatan)",
+			"Arteri serebri posterior"
+		],
+		"pcom": [
+			"Arteri komunikans posterior (menghubungkan sistem karotis dan basilaris)",
+			"Arteri komunikans posterior"
+		],
+		"cerebellar": [
+			"Arteri serebelar (superior, inferior anterior, inferior posterior)",
+			"Arteri serebelar"
+		],
+		"ant_spinal": [
+			"Arteri spinalis anterior (turun di depan sumsum tulang belakang)",
+			"Arteri spinalis anterior"
+		],
+		"dural_sinuses": [
+			"Sinus vena dura (saluran pembuangan darah otak)",
+			"Sinus vena dura"
+		],
+		"brachiocephalic_trunk": [
+			"Trunkus brakiosefalikus (cabang pertama arkus; ke lengan kanan dan sisi kanan kepala)",
+			"Trunkus brakiosefalikus"
+		],
+		"subclavian_a": [
+			"Arteri subklavia (di bawah tulang selangka, menuju lengan)",
+			"Arteri subklavia"
+		],
+		"thoracic_aorta": [
+			"Aorta torakalis (aorta desendens di dada, di kiri tulang belakang)",
+			"Aorta torakalis"
+		],
+		"post_intercostal_a": [
+			"Arteri interkostalis posterior (dari aorta, satu di bawah tiap rusuk)",
+			"Arteri interkostalis posterior"
+		],
+		"sup_phrenic_a": [
+			"Arteri frenika superior (atas diafragma)",
+			"Arteri frenika superior"
+		],
+		"internal_thoracic": [
+			"Arteri torakalis interna (di belakang tulang dada; arteri untuk bypass)",
+			"Arteri torakalis interna"
+		],
+		"brachiocephalic_v": [
+			"Vena brakiosefalika (jugularis + subklavia; keduanya bergabung membentuk VKS)",
+			"Vena brakiosefalika"
+		],
+		"subclavian_v": [
+			"Vena subklavia (darah lengan, di bawah tulang selangka)",
+			"Vena subklavia"
+		],
+		"azygos": [
+			"Sistem azigos (mengalirkan dinding dada ke vena kava superior)",
+			"Sistem azigos"
+		],
+		"int_thoracic_v": [
+			"Vena torakalis interna (bersama arterinya, ke brakiosefalika)",
+			"Vena torakalis interna"
+		],
+		"sup_phrenic_v": [
+			"Vena frenika superior kanan"
+		],
+		"abdominal_aorta": [
+			"Aorta abdominalis (dari diafragma sampai percabangannya di L4)",
+			"Aorta abdominalis"
+		],
+		"celiac": [
+			"Trunkus seliakus (lambung, hati, limpa, pankreas)",
+			"Trunkus seliakus"
+		],
+		"sma": [
+			"Arteri mesenterika superior (usus halus dan kolon kanan)",
+			"Arteri mesenterika superior"
+		],
+		"ima": [
+			"Arteri mesenterika inferior (kolon kiri dan rektum)",
+			"Arteri mesenterika inferior"
+		],
+		"renal_a": [
+			"Arteri renalis (satu per ginjal; masing-masing seperlima curah jantung)",
+			"Arteri renalis"
+		],
+		"gonadal_a": [
+			"Arteri testikularis (arteri gonad; panjang, langsung dari aorta)",
+			"Arteri testikularis"
+		],
+		"inf_suprarenal": [
+			"Arteri suprarenalis inferior (kelenjar adrenal, dari arteri renalis)",
+			"Arteri suprarenalis inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteri frenika inferior (bawah diafragma)",
+			"Arteri frenika inferior"
+		],
+		"lumbar_a": [
+			"Arteri lumbalis (empat pasang dari belakang aorta)",
+			"Arteri lumbalis"
+		],
+		"renal_v": [
+			"Vena renalis (yang kiri panjang dan lewat di bawah AMS)",
+			"Vena renalis"
+		],
+		"intrarenal_v": [
+			"Vena intrarenal (di dalam ginjal)",
+			"Vena intrarenal"
+		],
+		"hepatic_v": [
+			"Vena hepatika (dari hati ke VKI, tepat di bawah diafragma)",
+			"Vena hepatika"
+		],
+		"gonadal_v": [
+			"Vena testikularis (vena gonad; yang kiri bermuara ke vena renalis)",
+			"Vena testikularis"
+		],
+		"lumbar_v": [
+			"Vena lumbalis (ke VKI)",
+			"Vena lumbalis"
+		],
+		"portal": [
+			"Sistem porta hepatika (darah usus ke hati)",
+			"Sistem porta hepatika"
+		],
+		"common_iliac_a": [
+			"Arteri iliaka komunis (dua cabang akhir aorta)",
+			"Arteri iliaka komunis"
+		],
+		"external_iliac_a": [
+			"Arteri iliaka eksterna (sepanjang tepi panggul; menjadi femoralis)",
+			"Arteri iliaka eksterna"
+		],
+		"internal_iliac": [
+			"Arteri iliaka interna (organ panggul dan bokong)",
+			"Arteri iliaka interna"
+		],
+		"inf_epigastric_a": [
+			"Arteri epigastrika inferior (naik di belakang rektus; penanda hernia)",
+			"Arteri epigastrika inferior"
+		],
+		"median_sacral": [
+			"Arteri sakralis mediana (ekor aorta, turun di sakrum)",
+			"Arteri sakralis mediana"
+		],
+		"common_iliac_v": [
+			"Vena iliaka komunis (keduanya bergabung di L5 membentuk VKI)",
+			"Vena iliaka komunis"
+		],
+		"external_iliac_v": [
+			"Vena iliaka eksterna (vena femoralis yang berlanjut ke panggul)",
+			"Vena iliaka eksterna"
+		],
+		"internal_iliac_v": [
+			"Vena iliaka interna (dan cabang-cabangnya)",
+			"Vena iliaka interna"
+		],
+		"penile_v": [
+			"Vena dorsalis penis (dalam dan superfisial)",
+			"Vena dorsalis penis"
+		],
+		"inf_epigastric_v": [
+			"Vena epigastrika inferior"
+		],
+		"axillary": [
+			"Arteri aksilaris (melewati ketiak)",
+			"Arteri aksilaris"
+		],
+		"brachial": [
+			"Arteri brakialis (arteri tempat manset tensimeter)",
+			"Arteri brakialis"
+		],
+		"cephalic_v": [
+			"Vena sefalika (lengan sisi luar, naik di alur ke bahu)",
+			"Vena sefalika"
+		],
+		"basilic_v": [
+			"Vena basilika (lengan sisi dalam; menjadi vena aksilaris)",
+			"Vena basilika"
+		],
+		"median_cubital": [
+			"Vena mediana kubiti (vena untuk ambil darah di siku)",
+			"Vena mediana kubiti"
+		],
+		"axillary_v": [
+			"Vena aksilaris (ketiak; menjadi subklavia)",
+			"Vena aksilaris"
+		],
+		"brachial_v": [
+			"Vena brakialis (berpasangan, di kedua sisi arteri)",
+			"Vena brakialis"
+		],
+		"circumflex_humeral_v": [
+			"Vena sirkumfleksa humeri"
+		],
+		"subscapular_v": [
+			"Vena subskapularis (bersama sirkumfleksa skapula dan torakodorsalis)",
+			"Vena subskapularis"
+		],
+		"lateral_thoracic_v": [
+			"Vena torakalis lateralis"
+		],
+		"suprascapular_v": [
+			"Vena supraskapularis (di atas tulang belikat)",
+			"Vena supraskapularis"
+		],
+		"radial": [
+			"Arteri radialis (denyut pergelangan tangan)",
+			"Arteri radialis"
+		],
+		"ulnar": [
+			"Arteri ulnaris (lengan bawah sisi dalam; sebagian besar telapak)",
+			"Arteri ulnaris"
+		],
+		"digital_a_hand": [
+			"Arteri digitalis tangan (sepanjang tiap sisi tiap jari)",
+			"Arteri digitalis tangan"
+		],
+		"forearm_deep_v": [
+			"Vena radialis dan ulnaris (dalam, berpasangan, bersama arterinya)",
+			"Vena radialis dan ulnaris"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana antebrakii (tengah depan lengan bawah)",
+			"Vena mediana antebrakii"
+		],
+		"dorsal_venous_network": [
+			"Jaringan vena dorsal tangan (tempat vena sefalika dan basilika bermula)",
+			"Jaringan vena dorsal tangan"
+		],
+		"palmar_venous": [
+			"Arkus vena palmaris (bersama arkus arterinya)",
+			"Arkus vena palmaris"
+		],
+		"femoral": [
+			"Arteri femoralis (denyut di selangkangan)",
+			"Arteri femoralis"
+		],
+		"femoral_v": [
+			"Vena femoralis (di sisi dalam arteri femoralis di selangkangan)",
+			"Vena femoralis"
+		],
+		"deep_femoral_v": [
+			"Vena femoralis profunda (vena paha bagian dalam)",
+			"Vena femoralis profunda"
+		],
+		"great_saphenous": [
+			"Vena safena magna (sisi dalam tungkai, dari pergelangan kaki ke selangkangan; vena terpanjang, dipakai untuk cangkok)",
+			"Vena safena magna"
+		],
+		"circumflex_femoral_v": [
+			"Vena sirkumfleksa femoris"
+		],
+		"external_pudendal_v": [
+			"Vena pudenda eksterna (ke safena magna)",
+			"Vena pudenda eksterna"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigastrika superfisialis (kulit perut bawah, ke safena magna)",
+			"Vena epigastrika superfisialis"
+		],
+		"perforating_v": [
+			"Vena perforator (menghubungkan vena superfisial dengan vena dalam)",
+			"Vena perforator"
+		],
+		"popliteal_a": [
+			"Arteri poplitea (belakang lutut; yang paling dalam di fossa)",
+			"Arteri poplitea"
+		],
+		"genicular_a": [
+			"Arteri genikularis (jaringan di sekitar lutut)",
+			"Arteri genikularis"
+		],
+		"anterior_tibial": [
+			"Arteri tibialis anterior (lewat membran interoseus, turun di depan tulang kering)",
+			"Arteri tibialis anterior"
+		],
+		"post_tibial": [
+			"Arteri tibialis posterior (di belakang mata kaki dalam)",
+			"Arteri tibialis posterior"
+		],
+		"fibular_a": [
+			"Arteri fibularis (peroneal; turun di betis luar di samping fibula)",
+			"Arteri fibularis"
+		],
+		"dorsalis_pedis": [
+			"Arteri dorsalis pedis (denyut di punggung kaki)",
+			"Arteri dorsalis pedis"
+		],
+		"plantar": [
+			"Arteri plantaris (telapak: plantaris medialis dan lateralis, arkus plantaris)",
+			"Arteri plantaris"
+		],
+		"popliteal_v": [
+			"Vena poplitea (belakang lutut, di antara arteri dan saraf)",
+			"Vena poplitea"
+		],
+		"small_saphenous": [
+			"Vena safena parva (naik di belakang betis ke vena poplitea)",
+			"Vena safena parva"
+		],
+		"deep_leg_v": [
+			"Vena dalam tungkai bawah (tibialis dan fibularis, berpasangan dengan arteri; tempat DVT bermula)",
+			"Vena dalam tungkai bawah"
+		],
+		"genicular_v": [
+			"Vena genikularis (di sekitar lutut)",
+			"Vena genikularis"
+		],
+		"dorsal_venous_arch": [
+			"Arkus vena dorsalis pedis (tempat safena magna dan parva bermula)",
+			"Arkus vena dorsalis pedis"
+		],
+		"plantar_v": [
+			"Vena plantaris (pompa telapak kaki, terperas di tiap langkah)",
+			"Vena plantaris"
+		]
+	},
+	"regions": {
+		"heart": "Jantung",
+		"head": "Kepala dan leher",
+		"torso": "Badan",
+		"arm": "Lengan",
+		"leg": "Tungkai"
+	},
+	"subs": {
+		"chambers": "Ruang jantung",
+		"valves": "Katup",
+		"coronary": "Pembuluh koroner",
+		"great": "Pembuluh besar",
+		"neck": "Leher",
+		"face": "Wajah",
+		"brain": "Otak",
+		"chest": "Dada",
+		"abdomen": "Perut",
+		"pelvis": "Panggul",
+		"shoulder": "Bahu dan lengan atas",
+		"forearm": "Lengan bawah dan tangan",
+		"thigh": "Pinggul dan paha",
+		"lowerleg": "Tungkai bawah dan kaki"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Tulang ubun-ubun kanan",
+		"b_parietal_bone_l": "Tulang ubun-ubun kiri",
+		"b_frontal_bone": "Tulang dahi",
+		"b_occipital_bone": "Tulang oksipital",
+		"b_sphenoid_bone": "Tulang baji",
+		"b_temporal_bone_r": "Tulang pelipis kanan",
+		"b_ethmoid_bone": "Tulang tapis",
+		"b_inferior_nasal_concha_bone_r": "Konka nasalis inferior kanan",
+		"b_lacrimal_bone_r": "Tulang air mata kanan",
+		"b_nasal_bone_r": "Tulang hidung kanan",
+		"b_maxilla_r": "Tulang rahang atas kanan",
+		"b_palatine_bone_r": "Tulang langit-langit kanan",
+		"b_zygomatic_bone_r": "Tulang pipi kanan",
+		"b_mandible": "Tulang rahang bawah",
+		"b_hyoid_bone": "Tulang lidah",
+		"b_malleus_r": "Tulang martil kanan",
+		"b_incus_r": "Tulang landasan kanan",
+		"b_stapes_r": "Tulang sanggurdi kanan",
+		"b_atlas_c1": "Atlas (C1)",
+		"b_vertebra_c6": "Vertebra C6",
+		"b_vertebra_c3": "Vertebra C3",
+		"b_vertebra_c5": "Vertebra C5",
+		"b_vertebra_c7": "Vertebra C7",
+		"b_vertebra_c4": "Vertebra C4",
+		"b_vertebra_t2": "Vertebra T2",
+		"b_vertebra_t3": "Vertebra T3",
+		"b_vertebra_t4": "Vertebra T4",
+		"b_vertebra_t5": "Vertebra T5",
+		"b_vertebra_t6": "Vertebra T6",
+		"b_vertebra_t7": "Vertebra T7",
+		"b_vertebra_t9": "Vertebra T9",
+		"b_vertebra_t10": "Vertebra T10",
+		"b_vertebra_t11": "Vertebra T11",
+		"b_vertebra_t12": "Vertebra T12",
+		"b_vertebra_t8": "Vertebra T8",
+		"b_vertebra_t1": "Vertebra T1",
+		"b_vertebra_l1": "Vertebra L1",
+		"b_vertebra_l2": "Vertebra L2",
+		"b_vertebra_l4": "Vertebra L4",
+		"b_vertebra_l5": "Vertebra L5",
+		"b_vertebra_l3": "Vertebra L3",
+		"b_coccyx": "Tulang ekor",
+		"b_fifth_rib_r": "Tulang rusuk ke-5 kanan",
+		"b_first_rib_r": "Tulang rusuk ke-1 kanan",
+		"b_fourth_rib_r": "Tulang rusuk ke-4 kanan",
+		"b_second_rib_r": "Tulang rusuk ke-2 kanan",
+		"b_seventh_rib_r": "Tulang rusuk ke-7 kanan",
+		"b_sixth_rib_r": "Tulang rusuk ke-6 kanan",
+		"b_third_rib_r": "Tulang rusuk ke-3 kanan",
+		"b_eleventh_rib_r": "Tulang rusuk ke-11 kanan",
+		"b_twelfth_rib_r": "Tulang rusuk ke-12 kanan",
+		"b_eighth_rib_r": "Tulang rusuk ke-8 kanan",
+		"b_ninth_rib_r": "Tulang rusuk ke-9 kanan",
+		"b_tenth_rib_r": "Tulang rusuk ke-10 kanan",
+		"b_manubrium_of_sternum": "Manubrium sterni",
+		"b_xiphoid_process": "Prosesus sifoideus",
+		"b_body_of_sternum": "Badan tulang dada",
+		"b_clavicle_r": "Tulang selangka kanan",
+		"b_humerus_r": "Tulang lengan atas kanan",
+		"b_patella_r": "Tulang tempurung lutut kanan",
+		"b_talus_r": "Tulang talus kanan",
+		"b_calcaneus_r": "Tulang tumit kanan",
+		"b_navicular_bone_r": "Tulang navikular kanan",
+		"b_cuboid_bone_r": "Tulang kuboid kanan",
+		"b_intermediate_cuneiform_bone_r": "Tulang kuneiformis intermedia kanan",
+		"b_lateral_cuneiform_bone_r": "Tulang kuneiformis lateral kanan",
+		"b_medial_cuneiform_bone_r": "Tulang kuneiformis medial kanan",
+		"b_first_metatarsal_bone_r": "Tulang metatarsal ke-1 kanan",
+		"b_fifth_metatarsal_bone_r": "Tulang metatarsal ke-5 kanan",
+		"b_second_metatarsal_bone_r": "Tulang metatarsal ke-2 kanan",
+		"b_third_metatarsal_bone_r": "Tulang metatarsal ke-3 kanan",
+		"b_fourth_metatarsal_bone_r": "Tulang metatarsal ke-4 kanan",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Falang distal jari ke-5 kaki kanan",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Falang distal jari ke-1 kaki kanan",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Falang distal jari ke-4 kaki kanan",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Falang distal jari ke-2 kaki kanan",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Falang distal jari ke-3 kaki kanan",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Falang tengah jari ke-2 kaki kanan",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Falang tengah jari ke-3 kaki kanan",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Falang tengah jari ke-4 kaki kanan",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Falang tengah jari ke-5 kaki kanan",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Falang proksimal jari ke-1 kaki kanan",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Falang proksimal jari ke-2 kaki kanan",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Falang proksimal jari ke-3 kaki kanan",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Falang proksimal jari ke-4 kaki kanan",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Falang proksimal jari ke-5 kaki kanan",
+		"b_sesamoid_bones_of_foot_r": "Tulang sesamoid kaki kanan",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Falang distal jari ke-1 tangan kanan",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Falang distal jari ke-2 tangan kanan",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Falang distal jari ke-3 tangan kanan",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Falang distal jari ke-4 tangan kanan",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Falang distal jari ke-5 tangan kanan",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Falang tengah jari ke-2 tangan kanan",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Falang tengah jari ke-3 tangan kanan",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Falang tengah jari ke-4 tangan kanan",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Falang tengah jari ke-5 tangan kanan",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Falang proksimal jari ke-1 tangan kanan",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Falang proksimal jari ke-2 tangan kanan",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Falang proksimal jari ke-3 tangan kanan",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Falang proksimal jari ke-4 tangan kanan",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Falang proksimal jari ke-5 tangan kanan",
+		"b_first_metacarpal_bone_r": "Tulang metakarpal ke-1 kanan",
+		"b_second_metacarpal_bone_r": "Tulang metakarpal ke-2 kanan",
+		"b_third_metacarpal_bone_r": "Tulang metakarpal ke-3 kanan",
+		"b_fourth_metacarpal_bone_r": "Tulang metakarpal ke-4 kanan",
+		"b_fifth_metacarpal_bone_r": "Tulang metakarpal ke-5 kanan",
+		"b_capitate_bone_r": "Tulang kapitatum kanan",
+		"b_hamate_bone_r": "Tulang hamatum kanan",
+		"b_lunate_bone_r": "Tulang lunatum kanan",
+		"b_pisiform_bone_r": "Tulang pisiformis kanan",
+		"b_scaphoid_bone_r": "Tulang skafoid kanan",
+		"b_trapezium_bone_r": "Tulang trapezium kanan",
+		"b_trapezoid_bone_r": "Tulang trapezoid kanan",
+		"b_triquetrum_bone_r": "Tulang trikuetrum kanan",
+		"b_axis_c2": "Aksis (C2)",
+		"b_scapula_r": "Tulang belikat kanan",
+		"b_radius_r": "Tulang pengumpil kanan",
+		"b_ulna_r": "Tulang hasta kanan",
+		"b_femur_r": "Tulang paha kanan",
+		"b_hip_bone_r": "Tulang pinggul kanan",
+		"b_tibia_r": "Tulang kering kanan",
+		"b_fibula_r": "Tulang betis kanan",
+		"b_sacrum": "Tulang kelangkang",
+		"b_temporal_bone_l": "Tulang pelipis kiri",
+		"b_inferior_nasal_concha_bone_l": "Konka nasalis inferior kiri",
+		"b_lacrimal_bone_l": "Tulang air mata kiri",
+		"b_nasal_bone_l": "Tulang hidung kiri",
+		"b_vomer": "Vomer",
+		"b_maxilla_l": "Tulang rahang atas kiri",
+		"b_palatine_bone_l": "Tulang langit-langit kiri",
+		"b_zygomatic_bone_l": "Tulang pipi kiri",
+		"b_malleus_l": "Tulang martil kiri",
+		"b_incus_l": "Tulang landasan kiri",
+		"b_stapes_l": "Tulang sanggurdi kiri",
+		"b_fifth_rib_l": "Tulang rusuk ke-5 kiri",
+		"b_first_rib_l": "Tulang rusuk ke-1 kiri",
+		"b_fourth_rib_l": "Tulang rusuk ke-4 kiri",
+		"b_second_rib_l": "Tulang rusuk ke-2 kiri",
+		"b_seventh_rib_l": "Tulang rusuk ke-7 kiri",
+		"b_sixth_rib_l": "Tulang rusuk ke-6 kiri",
+		"b_third_rib_l": "Tulang rusuk ke-3 kiri",
+		"b_eleventh_rib_l": "Tulang rusuk ke-11 kiri",
+		"b_twelfth_rib_l": "Tulang rusuk ke-12 kiri",
+		"b_ninth_rib_l": "Tulang rusuk ke-9 kiri",
+		"b_tenth_rib_l": "Tulang rusuk ke-10 kiri",
+		"b_clavicle_l": "Tulang selangka kiri",
+		"b_humerus_l": "Tulang lengan atas kiri",
+		"b_patella_l": "Tulang tempurung lutut kiri",
+		"b_talus_l": "Tulang talus kiri",
+		"b_calcaneus_l": "Tulang tumit kiri",
+		"b_navicular_bone_l": "Tulang navikular kiri",
+		"b_cuboid_bone_l": "Tulang kuboid kiri",
+		"b_intermediate_cuneiform_bone_l": "Tulang kuneiformis intermedia kiri",
+		"b_lateral_cuneiform_bone_l": "Tulang kuneiformis lateral kiri",
+		"b_medial_cuneiform_bone_l": "Tulang kuneiformis medial kiri",
+		"b_first_metatarsal_bone_l": "Tulang metatarsal ke-1 kiri",
+		"b_fifth_metatarsal_bone_l": "Tulang metatarsal ke-5 kiri",
+		"b_second_metatarsal_bone_l": "Tulang metatarsal ke-2 kiri",
+		"b_third_metatarsal_bone_l": "Tulang metatarsal ke-3 kiri",
+		"b_fourth_metatarsal_bone_l": "Tulang metatarsal ke-4 kiri",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Falang distal jari ke-5 kaki kiri",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Falang distal jari ke-1 kaki kiri",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Falang distal jari ke-4 kaki kiri",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Falang distal jari ke-2 kaki kiri",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Falang distal jari ke-3 kaki kiri",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Falang tengah jari ke-2 kaki kiri",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Falang tengah jari ke-3 kaki kiri",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Falang tengah jari ke-4 kaki kiri",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Falang tengah jari ke-5 kaki kiri",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Falang proksimal jari ke-1 kaki kiri",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Falang proksimal jari ke-2 kaki kiri",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Falang proksimal jari ke-3 kaki kiri",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Falang proksimal jari ke-4 kaki kiri",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Falang proksimal jari ke-5 kaki kiri",
+		"b_sesamoid_bones_of_foot_l": "Tulang sesamoid kaki kiri",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Falang distal jari ke-1 tangan kiri",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Falang distal jari ke-2 tangan kiri",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Falang distal jari ke-3 tangan kiri",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Falang distal jari ke-4 tangan kiri",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Falang distal jari ke-5 tangan kiri",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Falang tengah jari ke-2 tangan kiri",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Falang tengah jari ke-3 tangan kiri",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Falang tengah jari ke-4 tangan kiri",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Falang tengah jari ke-5 tangan kiri",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Falang proksimal jari ke-1 tangan kiri",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Falang proksimal jari ke-2 tangan kiri",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Falang proksimal jari ke-3 tangan kiri",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Falang proksimal jari ke-4 tangan kiri",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Falang proksimal jari ke-5 tangan kiri",
+		"b_first_metacarpal_bone_l": "Tulang metakarpal ke-1 kiri",
+		"b_second_metacarpal_bone_l": "Tulang metakarpal ke-2 kiri",
+		"b_third_metacarpal_bone_l": "Tulang metakarpal ke-3 kiri",
+		"b_fourth_metacarpal_bone_l": "Tulang metakarpal ke-4 kiri",
+		"b_fifth_metacarpal_bone_l": "Tulang metakarpal ke-5 kiri",
+		"b_capitate_bone_l": "Tulang kapitatum kiri",
+		"b_hamate_bone_l": "Tulang hamatum kiri",
+		"b_lunate_bone_l": "Tulang lunatum kiri",
+		"b_pisiform_bone_l": "Tulang pisiformis kiri",
+		"b_scaphoid_bone_l": "Tulang skafoid kiri",
+		"b_trapezium_bone_l": "Tulang trapezium kiri",
+		"b_trapezoid_bone_l": "Tulang trapezoid kiri",
+		"b_triquetrum_bone_l": "Tulang trikuetrum kiri",
+		"b_scapula_l": "Tulang belikat kiri",
+		"b_radius_l": "Tulang pengumpil kiri",
+		"b_ulna_l": "Tulang hasta kiri",
+		"b_femur_l": "Tulang paha kiri",
+		"b_hip_bone_l": "Tulang pinggul kiri",
+		"b_tibia_l": "Tulang kering kiri",
+		"b_fibula_l": "Tulang betis kiri",
+		"b_eighth_rib_l": "Tulang rusuk ke-8 kiri",
+		"brain": "Otak",
+		"t_lower_canine_l": "Gigi taring kiri bawah",
+		"t_lower_canine_r": "Gigi taring kanan bawah",
+		"t_lower_first_molar_tooth_l": "Molar pertama kiri bawah",
+		"t_lower_first_molar_tooth_r": "Molar pertama kanan bawah",
+		"t_lower_first_premolar_l": "Premolar pertama kiri bawah",
+		"t_lower_first_premolar_r": "Premolar pertama kanan bawah",
+		"t_lower_lateral_incisor_l": "Gigi seri samping kiri bawah",
+		"t_lower_lateral_incisor_r": "Gigi seri samping kanan bawah",
+		"t_lower_medial_incisor_l": "Gigi seri tengah kiri bawah",
+		"t_lower_medial_incisor_r": "Gigi seri tengah kanan bawah",
+		"t_lower_second_molar_tooth_l": "Molar kedua kiri bawah",
+		"t_lower_second_molar_tooth_r": "Molar kedua kanan bawah",
+		"t_lower_second_premolar_l": "Premolar kedua kiri bawah",
+		"t_lower_second_premolar_r": "Premolar kedua kanan bawah",
+		"t_upper_canine_l": "Gigi taring kiri atas",
+		"t_upper_canine_r": "Gigi taring kanan atas",
+		"t_upper_first_molar_tooth_l": "Molar pertama kiri atas",
+		"t_upper_first_molar_tooth_r": "Molar pertama kanan atas",
+		"t_upper_first_premolar_l": "Premolar pertama kiri atas",
+		"t_upper_first_premolar_r": "Premolar pertama kanan atas",
+		"t_upper_lateral_incisor_l": "Gigi seri samping kiri atas",
+		"t_upper_lateral_incisor_r": "Gigi seri samping kanan atas",
+		"t_upper_medial_incisor_l": "Gigi seri tengah kiri atas",
+		"t_upper_medial_incisor_r": "Gigi seri tengah kanan atas",
+		"t_upper_second_molar_tooth_l": "Molar kedua kiri atas",
+		"t_upper_second_molar_tooth_r": "Molar kedua kanan atas",
+		"t_upper_second_premolar_l": "Premolar kedua kiri atas",
+		"t_upper_second_premolar_r": "Premolar kedua kanan atas"
+	},
+	"notes": {
+		"ra": {
+			"receives": "Darah miskin oksigen dari seluruh tubuh, lewat vena kava superior dan inferior, dan dari otot jantung sendiri, lewat sinus koronarius.",
+			"sends": "Lewat katup trikuspid ke ventrikel kanan. Dindingnya memuat nodus sinoatrial, pacu jantung alami.",
+			"injury": "Fibrilasi atrium: atrium bergetar alih-alih berkontraksi; bekuan darah dapat terbentuk di apendiks atrium kiri dan menyebabkan stroke."
+		},
+		"rv": {
+			"receives": "Darah miskin oksigen dari atrium kanan, lewat katup trikuspid.",
+			"sends": "Lewat katup pulmonal ke trunkus pulmonalis lalu terus ke paru-paru. Dindingnya lebih tipis daripada dinding ventrikel kiri: paru-paru adalah sirkuit bertekanan rendah.",
+			"injury": "Gagal karena tekanan tinggi di arteri paru (hipertensi pulmonal; disebut kor pulmonale bila penyebabnya penyakit paru) atau setelah bekuan besar di paru-paru: vena leher menonjol dan tungkai membengkak."
+		},
+		"la": {
+			"receives": "Darah kaya oksigen dari paru-paru, lewat empat vena pulmonalis. Atrium ini membentuk sebagian besar sisi belakang jantung.",
+			"sends": "Lewat katup mitral ke ventrikel kiri.",
+			"injury": "Membesar bila katup mitral bocor atau menyempit; apendiksnya adalah tempat bekuan darah terbentuk pada fibrilasi atrium."
+		},
+		"lv": {
+			"receives": "Darah kaya oksigen dari atrium kiri, lewat katup mitral.",
+			"sends": "Lewat katup aorta ke aorta lalu mengelilingi seluruh tubuh. Dindingnya kira-kira tiga kali setebal dinding ventrikel kanan, dan ventrikel ini membentuk apeks jantung, tempat denyutnya teraba.",
+			"injury": "Serangan jantung terutama merusak dindingnya. Sebagian besar gagal jantung adalah kegagalan ventrikel kiri: memompa dengan lemah (fraksi ejeksi rendah) atau terisi dengan buruk."
+		},
+		"papillary": {
+			"receives": "Otot-otot berbentuk seperti jari yang menjulur dari dinding ventrikel, terhubung ke daun katup oleh tali-tali tipis, korda tendinea.",
+			"sends": "Otot ini menegang saat ventrikel berkontraksi, sehingga daun katup tidak terayun balik ke atrium.",
+			"injury": "Salah satunya dapat robek dalam beberapa hari setelah serangan jantung: katup tiba-tiba bocor dan jantung gagal dalam hitungan jam."
+		},
+		"pap_ant_rv": {
+			"receives": "Dari dinding depan ventrikel kanan; yang terbesar dari ketiganya.",
+			"sends": "Korda ke daun anterior dan inferior katup trikuspid."
+		},
+		"pap_inf_rv": {
+			"receives": "Dari dasar ventrikel kanan.",
+			"sends": "Korda ke daun inferior dan septal katup trikuspid."
+		},
+		"pap_sept_rv": {
+			"receives": "Otot kecil dari septum, dekat saluran keluar ke trunkus pulmonalis.",
+			"sends": "Korda ke daun septal dan anterior katup trikuspid."
+		},
+		"pap_inf_lv": {
+			"receives": "Salah satu dari dua otot papilaris besar ventrikel kiri (yang anterior tidak ada di model ini).",
+			"sends": "Korda ke kedua daun katup mitral.",
+			"injury": "Otot ini hanya punya satu sumber darah, pada kebanyakan orang dari arteri koroner kanan, sehingga serangan jantung inferior dapat merobeknya."
+		},
+		"aortic_valve": {
+			"between": "Ventrikel kiri dan aorta asendens.",
+			"supplies": "Tiga daun berbentuk setengah bulan (koroner kiri, koroner kanan, dan nonkoroner) yang terisi dan menutup rapat saat ventrikel berelaksasi: bunyi jantung kedua. Arteri koroner bermula tepat di atas dua di antaranya.",
+			"injury": "Menyempit seiring usia (stenosis aorta): murmur kasar, nyeri dada, sesak napas, pingsan; diganti lewat operasi atau melalui kateter (TAVI)."
+		},
+		"leaflet_lc": {
+			"between": "Ventrikel kiri dan aorta; daun yang kiri.",
+			"supplies": "Kantongnya (sinus) adalah tempat arteri koroner kiri bermula."
+		},
+		"leaflet_rc": {
+			"between": "Ventrikel kiri dan aorta; daun yang depan.",
+			"supplies": "Kantongnya adalah tempat arteri koroner kanan bermula."
+		},
+		"leaflet_nc": {
+			"between": "Ventrikel kiri dan aorta; daun yang belakang, tanpa arteri koroner di atasnya.",
+			"supplies": "Terletak menempel pada septum atrium, dekat nodus dan berkas atrioventrikular."
+		},
+		"pulmonary_valve": {
+			"between": "Ventrikel kanan dan trunkus pulmonalis.",
+			"supplies": "Tiga daun berbentuk setengah bulan (anterior, kiri, dan kanan). Katup ini menutup sedikit setelah katup aorta, dan lebih lambat lagi saat menarik napas, sehingga bunyi jantung kedua terbelah menjadi dua.",
+			"injury": "Sempit sejak lahir pada sebagian anak (stenosis pulmonal), tersendiri atau sebagai bagian dari tetralogi Fallot; sering dilebarkan dengan balon."
+		},
+		"tricuspid": {
+			"between": "Atrium kanan dan ventrikel kanan.",
+			"supplies": "Tiga daun (anterior, septal, dan inferior; yang anterior tidak ada di model ini), ditahan oleh korda dari otot papilaris. Menutup saat ventrikel berkontraksi: bagian dari bunyi jantung pertama.",
+			"injury": "Bocor bila ventrikel kanan meregang (seperti pada hipertensi pulmonal), dan bila infeksi menetap di katup (endokarditis) pada pengguna narkoba suntik."
+		},
+		"tri_septal": {
+			"between": "Atrium dan ventrikel kanan; daun yang menempel pada septum.",
+			"supplies": "Berkas konduksi jantung (berkas His) lewat dekat tempat perlekatannya."
+		},
+		"tri_inf": {
+			"between": "Atrium dan ventrikel kanan; daun bawah yang di belakang (daun inferior atau posterior).",
+			"supplies": "Terutama ditahan oleh korda dari otot papilaris inferior."
+		},
+		"mitral": {
+			"between": "Atrium kiri dan ventrikel kiri.",
+			"supplies": "Dua daun, anterior yang besar dan posterior yang lebih kecil (hanya yang posterior ada di model ini): katup bikuspid, berbentuk seperti mitra uskup. Menutup bersamaan dengan bunyi jantung pertama.",
+			"injury": "Prolaps (daun katup yang lembek) sering terjadi dan biasanya tidak berbahaya; demam rematik meninggalkan jaringan parut yang membuatnya sempit (stenosis mitral); kebocoran menyusul serangan jantung dan terjadi pada jantung yang membesar."
+		},
+		"mitral_post": {
+			"between": "Atrium dan ventrikel kiri; daun belakang yang lebih kecil, terbagi menjadi tiga segmen (scallop).",
+			"supplies": "Daun yang paling sering mengalami prolaps."
+		},
+		"lca": {
+			"from": "Aorta, dari sinus koroner kiri tepat di atas katup aorta. Batang utama kiri yang pendek, yang bercabang menjadi arteri interventrikularis anterior (left anterior descending, LAD) dan arteri sirkumfleksa.",
+			"supplies": "Sisi depan dan kiri jantung: sebagian besar ventrikel kiri, dua pertiga depan septum, atrium kiri, dan sebagian besar cabang berkas sistem konduksi.",
+			"injury": "Sumbatan di batang utama kiri adalah serangan jantung yang paling berbahaya; penyakit di sini sering ditangani dengan operasi bypass."
+		},
+		"lca_main": {
+			"from": "Sinus koroner kiri aorta; panjangnya 1–2 cm, di belakang trunkus pulmonalis.",
+			"supplies": "Bercabang menjadi arteri interventrikularis anterior (LAD) dan arteri sirkumfleksa."
+		},
+		"lad": {
+			"from": "Batang utama kiri, turun di alur depan di antara kedua ventrikel sampai ke apeks.",
+			"supplies": "Dinding depan ventrikel kiri dan dua pertiga depan septum (cabang septal), termasuk cabang berkas kanan.",
+			"injury": "Arteri yang paling sering tersumbat pada serangan jantung; sumbatan di dekat pangkalnya adalah “pembuat janda”. Dinding depan mati, dan blok jantung dapat menyusul."
+		},
+		"cx": {
+			"from": "Batang utama kiri, memutari sisi kiri di alur di antara atrium dan ventrikel.",
+			"supplies": "Sisi samping dan belakang ventrikel kiri, serta atrium kiri. Pada sekitar satu dari sepuluh orang, arteri ini juga memberi arteri interventrikularis posterior, yang memasok bagian belakang septum dan nodus atrioventrikular (dominan kiri)."
+		},
+		"rca": {
+			"from": "Aorta, dari sinus koroner kanan; memutari sisi kanan di alur di antara atrium dan ventrikel, lalu pada kebanyakan orang turun di alur belakang sebagai arteri interventrikularis posterior (dominan kanan).",
+			"supplies": "Atrium dan ventrikel kanan dan, pada kebanyakan orang, sisi bawah ventrikel kiri, sepertiga belakang septum, serta nodus sinoatrial dan atrioventrikular.",
+			"injury": "Sumbatan menyebabkan serangan jantung inferior, sering disertai denyut jantung lambat dan blok jantung, karena nodus-nodusnya kehilangan pasokan darah."
+		},
+		"coronary_sinus": {
+			"from": "Vena kardiaka magna, yang melebar di alur belakang di antara atrium dan ventrikel; bermuara ke atrium kanan di samping muara vena kava inferior.",
+			"drains": "Sebagian besar darah vena jantung sendiri: vena kardiaka magna, media, dan parva serta vena inferior ventrikel kiri.",
+			"injury": "Pada terapi resinkronisasi untuk gagal jantung, kabel pacu dimasukkan melaluinya ke sebuah vena jantung untuk memacu ventrikel kiri dari luar."
+		},
+		"cardiac_veins": {
+			"from": "Vena di permukaan jantung, berjalan bersama arteri koroner, ke sinus koronarius.",
+			"drains": "Otot jantung itu sendiri.",
+			"injury": "Pada operasi jantung, kardioplegia (larutan yang menghentikan dan melindungi jantung) dapat dialirkan terbalik melalui sinus koronarius ke vena-vena ini."
+		},
+		"great_cardiac_v": {
+			"from": "Bermula di apeks dan naik di samping arteri interventrikularis anterior (LAD), lalu berbelok memutari sisi kiri di alur atrioventrikular dan menjadi sinus koronarius.",
+			"drains": "Bagian depan kedua ventrikel dan septum."
+		},
+		"middle_cardiac_v": {
+			"from": "Naik di alur belakang di antara kedua ventrikel di samping arteri interventrikularis posterior, ke sinus koronarius.",
+			"drains": "Bagian belakang kedua ventrikel."
+		},
+		"inf_lv_v": {
+			"from": "Naik di belakang ventrikel kiri ke sinus koronarius.",
+			"drains": "Sisi bawah ventrikel kiri."
+		},
+		"asc_aorta": {
+			"from": "Ventrikel kiri, lewat katup aorta; sekitar 5 cm, di dalam perikardium, naik dan ke kanan di belakang trunkus pulmonalis.",
+			"supplies": "Hanya kedua arteri koroner, yang keluar dari dua di antara tiga tonjolan (sinus aorta) di pangkalnya.",
+			"injury": "Melebar menjadi aneurisma pada sindrom Marfan dan pada katup aorta berdaun dua (bikuspid); robekan di dindingnya (diseksi) adalah kegawatdaruratan bedah, dengan nyeri dada mendadak yang terasa seperti dirobek."
+		},
+		"aortic_arch": {
+			"from": "Aorta asendens, melengkung ke belakang dan ke kiri di atas bronkus utama kiri dan arteri pulmonalis kiri, di sebelah kiri trakea; menjadi aorta torakalis di T4.",
+			"supplies": "Tiga cabang dari puncaknya, berurutan: trunkus brakiosefalikus, arteri karotis komunis kiri, dan arteri subklavia kiri. Ligamentum arteriosum (sisa duktus arteriosus janin) menambatkan sisi bawahnya ke arteri pulmonalis kiri.",
+			"injury": "Koarktasio: penyempitan tepat setelah arteri subklavia kiri; tekanan darah tinggi di lengan, denyut lemah di tungkai. Perlambatan mendadak, seperti pada kecelakaan mobil, merobek aorta di tempat arkus berakhir, di samping ligamentum arteriosum."
+		},
+		"pulmonary_trunk": {
+			"from": "Ventrikel kanan, lewat katup pulmonal; sekitar 5 cm, di depan aorta asendens, lalu bercabang di bawah arkus menjadi arteri pulmonalis kanan dan kiri.",
+			"supplies": "Darah miskin oksigen ke kedua paru. Bersama cabang-cabangnya, satu-satunya arteri pada orang dewasa yang membawa darah miskin oksigen.",
+			"injury": "Bekuan besar yang tersangkut di percabangannya (emboli pelana) dapat menghentikan sirkulasi; tekanan yang meningkat di dalamnya disebut hipertensi pulmonal."
+		},
+		"pulmonary_arteries": {
+			"from": "Trunkus pulmonalis, satu ke tiap paru, masuk di hilus di samping bronkus utama lalu bercabang per lobus, kemudian per segmen.",
+			"supplies": "Kapiler di sekitar alveolus, tempat darah mengambil oksigen; jaringan paru sendiri diberi makan oleh arteri bronkialis. Digambar biru, warna yang lazim untuk pembuluh berisi darah miskin oksigen.",
+			"injury": "Emboli paru: bekuan dari vena tungkai bergerak naik melalui jantung kanan dan tersangkut di arteri lobaris atau segmental, menyebabkan sesak napas mendadak, nyeri dada, dan kadar oksigen rendah."
+		},
+		"pulm_artery": {
+			"from": "Percabangan trunkus pulmonalis; yang kanan lebih panjang, lewat di belakang aorta asendens dan vena kava superior.",
+			"supplies": "Masing-masing satu paru utuh."
+		},
+		"lobar_pa": {
+			"from": "Arteri pulmonalis kanan, satu ke masing-masing dari tiga lobus paru kanan.",
+			"supplies": "Lobus superior, media, dan inferior paru kanan (dua arteri lobaris paru kiri digambar bersama arteri segmentalnya)."
+		},
+		"segmental_pa": {
+			"from": "Arteri lobaris, satu untuk tiap segmen bronkopulmonal, berjalan bersama bronkusnya.",
+			"supplies": "Segmen bronkopulmonal: sepuluh di paru kanan, delapan sampai sepuluh di paru kiri."
+		},
+		"pulmonary_veins": {
+			"from": "Dua dari tiap paru (superior dan inferior), dari hilus paru langsung ke bagian belakang atrium kiri.",
+			"drains": "Darah kaya oksigen dari paru-paru. Satu-satunya vena pada orang dewasa yang membawa darah kaya oksigen, sehingga digambar merah.",
+			"injury": "Fibrilasi atrium biasanya berawal dari fokus listrik liar di tempat vena-vena ini masuk ke atrium kiri; ablasi mengisolasinya dengan cincin jaringan parut."
+		},
+		"sup_pv": {
+			"from": "Dari lobus atas (dan di sisi kanan, juga lobus tengah) ke bagian atas atrium kiri.",
+			"drains": "Lobus atas tiap paru, dan lobus tengah paru kanan."
+		},
+		"inf_pv": {
+			"from": "Dari lobus bawah ke bagian bawah belakang atrium kiri.",
+			"drains": "Lobus bawah tiap paru."
+		},
+		"segmental_pv": {
+			"from": "Di antara segmen-segmen, tidak bersama bronkus, bergabung menjadi vena pulmonalis superior dan inferior.",
+			"drains": "Segmen-segmen tiap paru."
+		},
+		"svc": {
+			"from": "Kedua vena brakiosefalika yang bergabung di belakang tulang rawan rusuk pertama kanan; sepanjang 7 cm turun ke bagian atas atrium kanan. Vena azigos melengkung masuk ke sisi belakangnya.",
+			"drains": "Semua bagian di atas diafragma kecuali jantung dan paru-paru: kepala, leher, lengan, dan dinding dada.",
+			"injury": "Kanker paru yang menekannya menyebabkan wajah dan lengan bengkak berwarna merah keunguan dengan vena leher yang menonjol (obstruksi vena kava superior). Ujung kateter vena sentral terletak di ujung bawahnya."
+		},
+		"ivc": {
+			"from": "Kedua vena iliaka komunis yang bergabung di L5; naik di sisi kanan aorta, di sebuah alur di belakang hati, dan menembus diafragma di T8 ke dasar atrium kanan.",
+			"drains": "Semua bagian di bawah diafragma: tungkai, panggul, ginjal, gonad, dan hati (yang membawa darah usus lewat vena hepatika).",
+			"injury": "Pada akhir kehamilan, rahim menekannya saat perempuan berbaring telentang, dan ia merasa hendak pingsan. Sebuah filter dapat dipasang di dalamnya untuk menangkap bekuan dari tungkai."
+		},
+		"common_carotid": {
+			"from": "Yang kanan dari trunkus brakiosefalikus, yang kiri langsung dari arkus aorta; naik di leher di samping trakea di dalam selubung karotis bersama vena jugularis interna dan saraf vagus.",
+			"supplies": "Bercabang setinggi tepi atas kartilago tiroid (C4) menjadi arteri karotis eksterna dan interna; tidak punya cabang sendiri. Percabangannya memuat sinus karotis (sensor tekanan darah) dan badan karotis (sensor oksigen).",
+			"injury": "Denyut yang teraba di samping laring; menekan sinusnya dapat memperlambat jantung. Plak di percabangannya dapat mengirim bekuan ke otak."
+		},
+		"ext_carotid": {
+			"from": "Arteri karotis komunis di C4, naik menembus kelenjar parotis sampai ke belakang leher tulang rahang bawah.",
+			"supplies": "Wajah, kulit kepala, rahang, lidah, tenggorokan, dan tiroid, lewat delapan cabang: tiroidea superior, faringea asendens, lingualis, fasialis, oksipitalis, aurikularis posterior, dan dua cabang akhirnya, maksilaris dan temporalis superfisialis (arteri tiroidea superior, lingualis, dan aurikularis posterior tidak ada di model ini).",
+			"injury": "Cabang-cabangnya berdarah banyak pada luka di wajah dan kulit kepala, tetapi arteri ini dapat diikat: sisi yang lain mengambil alih."
+		},
+		"int_carotid": {
+			"from": "Arteri karotis komunis di C4, lurus naik di leher tanpa bercabang, melalui kanalis karotikus di tulang pelipis dan sinus kavernosus ke dalam tengkorak.",
+			"supplies": "Dua pertiga depan otak (sebagai arteri serebri anterior dan media) dan mata (arteri oftalmika).",
+			"injury": "Sumber stroke yang umum: plak di pangkalnya, atau robekan di dindingnya (diseksi), mengirim bekuan naik ke otak. Endarterektomi karotis mengangkat plak tersebut."
+		},
+		"vertebral_a": {
+			"from": "Bagian pertama arteri subklavia, naik melalui lubang di prosesus transversus C6 sampai C1, memutari belakang atlas, lalu melalui foramen magnum.",
+			"supplies": "Sumsum tulang belakang (arteri spinalis anterior) dan sisi bawah serebelum (arteri serebelar inferior posterior). Kedua arteri ini lalu bergabung membentuk arteri basilaris, yang memasok batang otak, serebelum, dan bagian belakang otak.",
+			"injury": "Leher yang terpuntir mendadak, kadang manipulasi leher, dapat merobek dindingnya (diseksi): stroke batang otak atau serebelum pada orang muda."
+		},
+		"asc_pharyngeal": {
+			"from": "Sisi dalam arteri karotis eksterna, dekat pangkalnya; cabang yang paling kecil.",
+			"supplies": "Faring, langit-langit lunak, telinga tengah, dan sebagian dura."
+		},
+		"thyrocervical": {
+			"from": "Bagian pertama arteri subklavia, batang pendek yang tebal di tepi dalam muskulus skalenus anterior.",
+			"supplies": "Tiroid, otot-otot leher, dan otot-otot tulang belikat, lewat arteri tiroidea inferior, servikalis transversa, dan supraskapularis."
+		},
+		"thyrocervical_trunk": {
+			"from": "Arteri subklavia, di samping arteri vertebralis.",
+			"supplies": "Langsung bercabang menjadi arteri tiroidea inferior, servikalis transversa, dan supraskapularis."
+		},
+		"inferior_thyroid": {
+			"from": "Trunkus tiroservikalis, melengkung naik dan ke dalam di belakang selubung karotis.",
+			"supplies": "Bagian bawah tiroid, paratiroid, laring, dan esofagus.",
+			"injury": "Saraf laringeus rekurens melilit di antara cabang-cabangnya: bahaya pada operasi tiroid."
+		},
+		"transverse_cervical": {
+			"from": "Trunkus tiroservikalis, melintasi pangkal leher di depan otot-otot skalenus dan pleksus brakialis.",
+			"supplies": "Trapezius (cabang superfisial) dan otot-otot di sepanjang tepi dalam tulang belikat (cabang profunda)."
+		},
+		"costocervical": {
+			"from": "Sisi belakang arteri subklavia, melengkung ke belakang di atas puncak paru.",
+			"supplies": "Otot-otot leher dalam (arteri servikalis profunda) dan dua sela iga pertama (arteri interkostalis suprema)."
+		},
+		"int_jugular": {
+			"from": "Sinus sigmoid, keluar dari tengkorak melalui foramen jugulare; turun di leher di dalam selubung karotis, bergabung dengan vena subklavia di belakang ujung dalam tulang selangka membentuk vena brakiosefalika.",
+			"drains": "Otak, wajah (lewat vena fasialis dan retromandibularis), dan leher.",
+			"injury": "Denyutnya (denyut vena jugularis) menunjukkan tekanan di jantung kanan. Vena ini adalah tempat baku untuk kateter vena sentral dan kateter dialisis."
+		},
+		"ext_jugular": {
+			"from": "Vena retromandibularis dan aurikularis posterior yang bergabung di belakang sudut rahang; turun miring di atas sternokleidomastoideus ke vena subklavia.",
+			"drains": "Kulit kepala dan sisi wajah.",
+			"injury": "Vena yang menonjol di leher saat seseorang mengejan atau berteriak; membengkak pada gagal jantung kanan."
+		},
+		"ant_jugular": {
+			"from": "Vena-vena kecil di bawah dagu, turun di kedua sisi garis tengah leher ke vena jugularis eksterna atau vena subklavia.",
+			"drains": "Bagian depan leher."
+		},
+		"vertebral_v": {
+			"from": "Pleksus di sekitar arteri vertebralis di leher, turun melalui foramen transversarium ke vena brakiosefalika.",
+			"drains": "Otot-otot leher dalam dan pleksus vena spinal."
+		},
+		"sup_thyroid_v": {
+			"from": "Bagian atas tiroid, ke vena jugularis interna.",
+			"drains": "Bagian atas tiroid dan laring."
+		},
+		"lingual_v": {
+			"from": "Lidah, ke vena jugularis interna.",
+			"drains": "Lidah dan dasar mulut."
+		},
+		"facial_a": {
+			"from": "Arteri karotis eksterna, tepat di atas arteri lingualis; berkelok di bawah rahang, melewati tepi bawahnya di depan masseter, lalu berliku naik melewati mulut ke sudut dalam mata.",
+			"supplies": "Tonsil (cabang tonsilaris), kelenjar submandibula, bibir (arteri labialis), hidung dan sudut dalam mata (arteri angularis), serta dagu (arteri submentalis).",
+			"injury": "Denyutnya teraba di tepi bawah rahang, di depan masseter. Pasokan darah wajah yang melimpah membuat lukanya berdarah deras dan sembuh dengan baik."
+		},
+		"facial_a_trunk": {
+			"from": "Arteri karotis eksterna, mengait melewati rahang bawah di depan masseter.",
+			"supplies": "Wajah, lewat cabang labialis, nasalis lateralis, dan angularis."
+		},
+		"labial_a": {
+			"from": "Arteri fasialis di sudut mulut, satu arteri ke tiap bibir.",
+			"supplies": "Bibir; arteri dari kedua sisi bersambung di garis tengah, sehingga bibir yang teriris berdarah dari kedua sisi irisan."
+		},
+		"angular_a": {
+			"from": "Ujung arteri fasialis, naik di samping hidung.",
+			"supplies": "Sisi hidung dan sudut dalam mata, tempat arteri ini bersambung dengan arteri oftalmika."
+		},
+		"submental_a": {
+			"from": "Arteri fasialis di bawah rahang, ke depan di sepanjang milohioideus.",
+			"supplies": "Dasar mulut dan dagu."
+		},
+		"sup_temporal": {
+			"from": "Cabang akhir arteri karotis eksterna yang lebih kecil, keluar dari bagian atas kelenjar parotis di depan telinga lalu naik melewati pelipis.",
+			"supplies": "Kulit kepala di pelipis dan dahi (cabang frontal) dan di atas telinga (cabang parietal), sisi wajah (arteri fasialis transversa), dan telinga.",
+			"injury": "Denyutnya teraba tepat di depan telinga. Meradang dan nyeri tekan pada arteritis sel raksasa pada orang lanjut usia (sakit kepala, nyeri rahang saat mengunyah, risiko kebutaan): biopsi arteri ini menegakkan diagnosisnya."
+		},
+		"stemporal_trunk": {
+			"from": "Arteri karotis eksterna di dalam parotis, naik di depan telinga.",
+			"supplies": "Kulit kepala di pelipis."
+		},
+		"frontal_branch": {
+			"from": "Arteri temporalis superfisialis di atas telinga, ke depan melewati dahi.",
+			"supplies": "Dahi dan kulit kepala bagian depan; arteri berkelok yang sering terlihat di pelipis."
+		},
+		"transverse_facial": {
+			"from": "Arteri temporalis superfisialis di dalam parotis, ke depan melintasi pipi di antara tulang pipi dan duktus parotis.",
+			"supplies": "Kelenjar parotis, masseter, dan kulit pipi."
+		},
+		"occipital_a": {
+			"from": "Sisi belakang arteri karotis eksterna, di sepanjang tepi bawah digastrikus, di sebuah alur di tengkorak pada sisi dalam prosesus mastoideus, lalu naik melewati belakang kepala.",
+			"supplies": "Kulit kepala belakang, sternokleidomastoideus, dan otot-otot leher dalam."
+		},
+		"maxillary": {
+			"from": "Cabang akhir arteri karotis eksterna yang lebih besar, di belakang leher tulang rahang bawah, ke depan melalui fossa infratemporal sampai fossa pterigopalatina di belakang rahang atas.",
+			"supplies": "Wajah bagian dalam: gigi bawah dan dagu (alveolaris inferior), dura (meningea media), otot-otot pengunyah (cabang temporalis profunda, masseterika, dan pterigoideus), pipi (bukalis), gigi atas (alveolaris superior posterior, infraorbitalis), langit-langit (palatina), dan hidung (sfenopalatina).",
+			"injury": "Cabang sfenopalatinanya adalah sumber yang lazim dari mimisan berat dari bagian belakang hidung; cabang meningea medianya robek pada patah tulang tengkorak di pelipis."
+		},
+		"maxillary_trunk": {
+			"from": "Arteri karotis eksterna di belakang rahang, di antara leher tulang rahang bawah dan ligamen sfenomandibular.",
+			"supplies": "Berjalan melalui fossa infratemporal ke fossa pterigopalatina, sambil memberi semua cabang wajah bagian dalam di sepanjang jalannya."
+		},
+		"inferior_alveolar": {
+			"from": "Arteri maksilaris, turun ke foramen mandibula bersama saraf alveolaris inferior.",
+			"supplies": "Gigi dan rahang bawah, keluar di dagu sebagai cabang mentalis; cabang milohioideusnya memasok milohioideus, otot dasar mulut."
+		},
+		"deep_temporal": {
+			"from": "Arteri maksilaris, naik di tengkorak di bawah temporalis.",
+			"supplies": "Otot temporalis."
+		},
+		"buccal_a": {
+			"from": "Arteri maksilaris, ke depan ke buksinator.",
+			"supplies": "Buksinator serta kulit dan lapisan dalam pipi."
+		},
+		"post_sup_alveolar": {
+			"from": "Arteri maksilaris, turun di belakang rahang atas.",
+			"supplies": "Molar dan premolar atas, gusinya, dan sinus maksilaris."
+		},
+		"infraorbital": {
+			"from": "Arteri maksilaris, melalui dasar rongga mata dan keluar di bawah mata.",
+			"supplies": "Gigi depan atas, kelopak mata bawah, sisi hidung, dan bibir atas."
+		},
+		"palatine_a": {
+			"from": "Arteri maksilaris di fossa pterigopalatina, turun melalui kanalis palatina.",
+			"supplies": "Langit-langit keras (arteri palatina mayor) dan langit-langit lunak (arteri palatina minor).",
+			"injury": "Arteri palatina mayor harus dihindari saat jaringan diambil dari langit-langit untuk cangkok gusi."
+		},
+		"sphenopalatine": {
+			"from": "Ujung arteri maksilaris, melalui foramen sfenopalatina ke bagian belakang hidung.",
+			"supplies": "Lapisan dalam hidung: dinding samping (cabang nasalis lateralis posterior) dan septum (cabang septal posterior).",
+			"injury": "Sebagian besar mimisan dari bagian belakang hidung berasal darinya; bila penekanan gagal menghentikannya, arteri ini diikat atau disumbat melalui kateter (embolisasi)."
+		},
+		"pterygoid_canal_a": {
+			"from": "Arteri maksilaris di fossa pterigopalatina, ke belakang melalui kanalis pterigoideus.",
+			"supplies": "Bagian atas faring, tuba auditiva, dan rongga timpani."
+		},
+		"middle_meningeal": {
+			"from": "Arteri maksilaris di belakang rahang, naik melalui foramen spinosum ke dalam tengkorak; menyebar seperti kipas di alur-alur pada sisi dalam tulang pelipis dan tulang ubun-ubun.",
+			"supplies": "Dura dan tulang-tulang tengkorak; bukan otak itu sendiri.",
+			"injury": "Pukulan ke pelipis (pterion) dapat merobeknya: hematoma ekstradural, bekuan di antara tengkorak dan dura yang dapat mematikan setelah interval lusid. Kegawatdaruratan bedah."
+		},
+		"ophthalmic": {
+			"from": "Arteri karotis interna tepat saat keluar dari sinus kavernosus, ke depan melalui kanalis optikus di bawah saraf optik ke dalam rongga mata.",
+			"supplies": "Mata (arteri sentralis retina dan arteri siliaris), kelenjar air mata, otot-otot mata, kelopak mata, atap hidung (arteri etmoidalis), dan dahi (arteri supraorbitalis dan supratroklearis).",
+			"injury": "Bekuan di dalamnya, atau di cabang sentralis retinanya, menyebabkan hilangnya penglihatan mendadak pada satu mata (amaurosis fugax bila kehilangan itu berlalu, oklusi arteri retina bila tidak)."
+		},
+		"ophthalmic_trunk": {
+			"from": "Arteri karotis interna, melalui kanalis optikus.",
+			"supplies": "Semua yang ada di rongga mata, dan dahi."
+		},
+		"central_retinal": {
+			"from": "Arteri oftalmika, masuk ke saraf optik dan berjalan di tengahnya sampai ke belakang bola mata.",
+			"supplies": "Lapisan dalam retina; satu-satunya pasokan darah yang dimilikinya.",
+			"injury": "Bekuan di dalamnya menyebabkan kebutaan mendadak tanpa nyeri pada satu mata. Cabang-cabangnya adalah arteri yang terlihat dengan oftalmoskop."
+		},
+		"ciliary_a": {
+			"from": "Arteri oftalmika, menembus bagian belakang bola mata di sekitar saraf optik.",
+			"supplies": "Koroid, lapisan luar retina, badan siliaris, dan iris."
+		},
+		"lacrimal_a": {
+			"from": "Arteri oftalmika, di sepanjang dinding luar rongga mata.",
+			"supplies": "Kelenjar air mata, bagian luar kelopak mata, dan konjungtiva."
+		},
+		"ethmoidal_a": {
+			"from": "Arteri oftalmika, melalui kanalis etmoidalis anterior dan posterior di dinding dalam rongga mata.",
+			"supplies": "Sel-sel udara etmoid, atap dan septum hidung, serta dura bagian depan tengkorak.",
+			"injury": "Arteri etmoidalis anterior ikut memasok bagian depan septum, tempat sebagian besar mimisan biasa bermula."
+		},
+		"supraorbital_a": {
+			"from": "Arteri oftalmika, keluar melalui takik di tepi atas rongga mata.",
+			"supplies": "Dahi dan kulit kepala bagian depan."
+		},
+		"supratrochlear_a": {
+			"from": "Arteri oftalmika, keluar di sudut atas sisi dalam rongga mata.",
+			"supplies": "Bagian tengah dahi."
+		},
+		"facial_v": {
+			"from": "Bermula sebagai vena angularis di sudut dalam mata dan turun di belakang arteri fasialis sampai ke rahang. Di sana vena ini bergabung dengan divisi anterior vena retromandibularis (sebagai vena fasialis komunis) dan berakhir di vena jugularis interna.",
+			"drains": "Wajah: kelopak mata, hidung, bibir, pipi, dan dagu.",
+			"injury": "Darah di dalamnya dapat mengalir ke dua arah, dan vena ini terhubung ke sinus kavernosus lewat vena angularis dan oftalmika, sehingga infeksi di dekat hidung (“segitiga bahaya”) dapat menyebar ke dalam tengkorak."
+		},
+		"facial_v_trunk": {
+			"from": "Vena angularis, turun di wajah di belakang arteri fasialis, ke vena jugularis interna.",
+			"drains": "Wajah."
+		},
+		"angular_v": {
+			"from": "Vena supratroklearis dan supraorbitalis yang bergabung di sudut dalam mata; menjadi vena fasialis.",
+			"drains": "Dahi dan kelopak mata; vena ini terhubung ke vena oftalmika superior dan dengan demikian ke sinus kavernosus."
+		},
+		"labial_v": {
+			"from": "Bibir, ke vena fasialis.",
+			"drains": "Bibir."
+		},
+		"submental_v": {
+			"from": "Di bawah dagu, ke vena fasialis.",
+			"drains": "Dagu dan dasar mulut."
+		},
+		"retromandibular_v": {
+			"from": "Vena temporalis superfisialis dan vena maksilaris yang bergabung di dalam kelenjar parotis, turun di belakang rahang; bercabang menjadi divisi anterior (ke vena fasialis) dan divisi posterior (ke vena jugularis eksterna).",
+			"drains": "Pelipis, wajah bagian dalam, dan parotis.",
+			"injury": "Penanda pada operasi parotis: cabang-cabang saraf fasialis terletak tepat di sebelah superfisialnya."
+		},
+		"stemporal_v": {
+			"from": "Kulit kepala di pelipis, turun di depan telinga ke vena retromandibularis.",
+			"drains": "Sisi kulit kepala."
+		},
+		"maxillary_v": {
+			"from": "Pleksus vena pterigoideus di fossa infratemporal, ke belakang untuk bergabung dengan vena temporalis superfisialis di dalam parotis.",
+			"drains": "Wajah bagian dalam, otot-otot pengunyah, dan hidung."
+		},
+		"occipital_v": {
+			"from": "Kulit kepala belakang, turun ke vena-vena leher dalam dan vena vertebralis.",
+			"drains": "Kulit kepala belakang."
+		},
+		"post_auricular_v": {
+			"from": "Di belakang telinga, turun untuk bergabung dengan vena retromandibularis dan membentuk vena jugularis eksterna.",
+			"drains": "Kulit kepala di belakang telinga."
+		},
+		"ophthalmic_v": {
+			"from": "Rongga mata, ke belakang melalui fisura orbitalis superior ke sinus kavernosus.",
+			"drains": "Bola mata, otot-otot mata, dan kelopak mata; vena oftalmika superior terhubung ke vena angularis di wajah.",
+			"injury": "Jalur yang ditempuh infeksi wajah untuk mencapai sinus kavernosus."
+		},
+		"basilar": {
+			"from": "Kedua arteri vertebralis yang bergabung di tepi bawah pons; naik di alur garis tengah di depan pons lalu bercabang menjadi dua arteri serebri posterior.",
+			"supplies": "Pons (cabang pontin), telinga dalam dan bagian depan serebelum (arteri serebelar inferior anterior), bagian atas serebelum (arteri serebelar superior) dan, melalui arteri serebri posterior, bagian belakang otak.",
+			"injury": "Bekuan yang menyumbatnya dapat menyebabkan sindrom locked-in: sadar tetapi tidak mampu menggerakkan apa pun kecuali mata."
+		},
+		"pontine_branches": {
+			"from": "Sisi-sisi arteri basilaris, banyak ranting kecil.",
+			"supplies": "Pons.",
+			"injury": "Sumbatan pada salah satunya menyebabkan stroke pembuluh kecil (lakunar)."
+		},
+		"aca": {
+			"from": "Cabang akhir arteri karotis interna yang lebih kecil, ke depan dan ke dalam di atas saraf optik, dihubungkan dengan pasangannya oleh arteri komunikans anterior, lalu naik dan ke belakang di garis tengah di atas korpus kalosum.",
+			"supplies": "Permukaan dalam lobus frontal dan parietal, termasuk area tungkai pada korteks motorik dan sensorik.",
+			"injury": "Stroke di sini melemahkan tungkai sisi berlawanan lebih daripada lengannya, dan dapat menyebabkan apati dan inkontinensia."
+		},
+		"aca_trunk": {
+			"from": "Arteri karotis interna, ke depan di atas saraf optik sampai garis tengah.",
+			"supplies": "Bagian depan permukaan dalam otak."
+		},
+		"pericallosal": {
+			"from": "Arteri serebri anterior, berjalan ke belakang di sepanjang bagian atas korpus kalosum.",
+			"supplies": "Korpus kalosum dan permukaan dalam lobus parietal."
+		},
+		"callosomarginal": {
+			"from": "Arteri serebri anterior, naik dan ke belakang di sulkus singulata.",
+			"supplies": "Lobus frontal sisi dalam dan lobulus parasentral (area tungkai)."
+		},
+		"orbitofrontal_a": {
+			"from": "Arteri serebri anterior dekat pangkalnya, ke depan di bawah lobus frontal.",
+			"supplies": "Permukaan orbital lobus frontal."
+		},
+		"acom": {
+			"from": "Penghubung pendek di antara kedua arteri serebri anterior, di depan kiasma optikum; bagian depan sirkulus Willisi.",
+			"supplies": "Memungkinkan satu arteri karotis memasok kedua belahan otak bagian depan bila karotis yang lain tersumbat.",
+			"injury": "Tempat tersering aneurisma berry. Pecahnya adalah perdarahan subaraknoid yang klasik: sakit kepala mendadak dan hebat, “yang terburuk seumur hidup”."
+		},
+		"mca": {
+			"from": "Cabang akhir arteri karotis interna yang lebih besar, ke samping di sepanjang fisura Sylvii, lalu melewati insula dan keluar ke sisi samping hemisfer.",
+			"supplies": "Sebagian besar permukaan luar lobus frontal, parietal, dan temporal (area wajah, lengan, bicara, dan pendengaran) dan, lewat cabang striata dalamnya, kapsula interna dan ganglia basalis.",
+			"injury": "Stroke yang paling sering: wajah dan lengan sisi berlawanan lemah dan mati rasa, dengan hilangnya kemampuan berbahasa (afasia) bila di kiri, atau pengabaian satu sisi bila di kanan. Bekuan di batang M1-nya dapat ditarik keluar dengan kateter (trombektomi)."
+		},
+		"mca_m1": {
+			"from": "Arteri karotis interna, ke samping menuju fisura Sylvii; segmen M1 (sfenoidal).",
+			"supplies": "Memberi arteri lentikulostriata; sumbatan di sini menyebabkan stroke arteri serebri media yang paling luas."
+		},
+		"mca_m2": {
+			"from": "Batang M1 yang bercabang di fisura Sylvii dan berjalan di atas insula; segmen M2 (insular).",
+			"supplies": "Insula."
+		},
+		"mca_m3": {
+			"from": "Cabang-cabang M2 yang berbelok keluar melalui bibir fisura Sylvii; segmen M3 (operkular).",
+			"supplies": "Operkulum, bagian-bagian lobus yang menutupi insula."
+		},
+		"mca_cortical": {
+			"from": "Segmen M3, menyebar di sisi samping hemisfer (M4).",
+			"supplies": "Korteks frontal (prefrontal, presentral, sentral), parietal (postsentral, parietal posterior, angular), dan temporal (temporal anterior, media, posterior, temporo-oksipital)."
+		},
+		"striate": {
+			"from": "Segmen M1, lurus naik melalui substansia perforata anterior.",
+			"supplies": "Kapsula interna, putamen, dan nukleus kaudatus.",
+			"injury": "Arteri-arteri ini dapat pecah pada tekanan darah tinggi (perdarahan otak dalam) atau tersumbat pada stroke lakunar (kelemahan motorik murni)."
+		},
+		"pca": {
+			"from": "Ujung arteri basilaris, memutari otak tengah tepat di atas saraf okulomotor, ke belakang di bawah lobus temporal sampai lobus oksipital.",
+			"supplies": "Lobus oksipital (korteks penglihatan), sisi bawah lobus temporal, talamus, dan otak tengah.",
+			"injury": "Stroke di sini membutakan separuh lapang pandang di sisi berlawanan (hemianopia homonim), kadang tanpa disadari pasien."
+		},
+		"pca_trunk": {
+			"from": "Percabangan arteri basilaris, memutari otak tengah.",
+			"supplies": "Otak tengah, talamus, dan sisi bawah lobus temporal."
+		},
+		"pca_branches": {
+			"from": "Arteri serebri posterior di bawah lobus oksipital.",
+			"supplies": "Korteks penglihatan (cabang kalkarina arteri oksipitalis medial) dan bagian belakang lobus parietal."
+		},
+		"pcom": {
+			"from": "Arteri karotis interna, ke belakang untuk bergabung dengan arteri serebri posterior; sisi-sisi sirkulus Willisi.",
+			"supplies": "Menghubungkan sirkulasi depan (karotis) dan belakang (basilaris); cabang-cabang kecil ke talamus dan traktus optikus.",
+			"injury": "Aneurisma padanya dapat menekan saraf okulomotor: kelopak mata turun, pupil lebar, dan mata mengarah ke bawah dan ke luar."
+		},
+		"cerebellar": {
+			"from": "Tiga pasang: inferior posterior dari arteri vertebralis, inferior anterior dan superior dari arteri basilaris.",
+			"supplies": "Serebelum, masing-masing beserta batang otak di sebelahnya.",
+			"injury": "Sumbatan menyebabkan vertigo, muntah, dan gerakan canggung pada sisi yang sama; sumbatan arteri inferior posterior menimbulkan sindrom meduler lateral (Wallenberg)."
+		},
+		"sca": {
+			"from": "Bagian atas arteri basilaris, tepat di bawah arteri serebri posterior, ke belakang memutari otak tengah.",
+			"supplies": "Bagian atas serebelum dan pons atas; sering menjadi pembuluh yang menekan saraf trigeminus pada neuralgia trigeminal."
+		},
+		"aica": {
+			"from": "Bagian bawah arteri basilaris, ke samping memutari pons menuju meatus akustikus internus.",
+			"supplies": "Sisi bawah depan serebelum, pons bawah dan, lewat arteri labirintin, telinga dalam.",
+			"injury": "Stroke di arteri ini dapat menyebabkan tuli mendadak disertai vertigo."
+		},
+		"pica": {
+			"from": "Arteri vertebralis tepat sebelum bergabung dengan arteri basilaris, berkelok memutari medula.",
+			"supplies": "Sisi bawah belakang serebelum dan sisi samping medula.",
+			"injury": "Sindrom meduler lateral (Wallenberg): vertigo, suara serak, sulit menelan, sindrom Horner, dan hilangnya rasa nyeri dan suhu di wajah sisi yang sama dan di tubuh sisi berlawanan."
+		},
+		"ant_spinal": {
+			"from": "Dua ranting dari arteri vertebralis yang bergabung menjadi satu pembuluh, turun di depan sumsum tulang belakang.",
+			"supplies": "Dua pertiga depan sumsum tulang belakang di sepanjang seluruh panjangnya, diperkuat di sepanjang jalannya oleh arteri segmental.",
+			"injury": "Sindrom arteri spinalis anterior: kelumpuhan serta hilangnya rasa nyeri dan suhu di bawah tingkat lesi, dengan rasa posisi tetap utuh."
+		},
+		"dural_sinuses": {
+			"from": "Saluran di antara dua lapisan dura, tanpa katup: sinus sagitalis superior di sepanjang puncak, sinus sagitalis inferior dan sinus rektus di garis tengah, sinus transversus dan sigmoid memutari bagian belakang, dan sinus kavernosus di samping hipofisis. Semuanya bermuara ke vena jugularis interna.",
+			"drains": "Otak (lewat vena-vena serebri), meninges dan, melalui vena emisaria, kulit kepala; sinus sagitalis superior juga menyerap cairan serebrospinal.",
+			"injury": "Dapat membeku (trombosis sinus vena), terutama di sekitar masa kehamilan dan persalinan serta pada pemakaian pil KB: sakit kepala, kejang, peningkatan tekanan di dalam tengkorak. Infeksi menyebar ke sinus kavernosus dari wajah."
+		},
+		"sss": {
+			"from": "Bagian depan tengkorak, ke belakang di sepanjang tepi atas falks sampai ke belakang tengkorak (konfluens sinuum), biasanya berlanjut menjadi sinus transversus kanan.",
+			"drains": "Bagian atas otak dan cairan serebrospinal (melalui granulasi araknoid).",
+			"injury": "Trombosis di sini adalah bekuan sinus vena yang paling sering."
+		},
+		"iss": {
+			"from": "Tepi bawah falks yang bebas, ke belakang untuk bergabung dengan vena serebri magna dan membentuk sinus rektus.",
+			"drains": "Permukaan dalam hemisfer."
+		},
+		"straight_sinus": {
+			"from": "Sinus sagitalis inferior dan vena serebri magna Galen, ke belakang di sepanjang pertemuan falks dan tentorium sampai konfluens sinuum.",
+			"drains": "Bagian dalam otak: talamus dan ganglia basalis."
+		},
+		"transverse_sinus": {
+			"from": "Konfluens di belakang tengkorak, ke samping di sebuah alur pada tulang oksipital di sepanjang tepi tentorium.",
+			"drains": "Sinus sagitalis dan sinus rektus, serta bagian belakang otak."
+		},
+		"sigmoid_sinus": {
+			"from": "Sinus transversus, melengkung turun di alur berbentuk S pada sisi dalam bagian mastoid tulang pelipis sampai foramen jugulare, tempat sinus ini menjadi vena jugularis interna.",
+			"drains": "Semua sinus lain di sisinya.",
+			"injury": "Infeksi telinga tengah dapat menyebar melalui mastoid ke dalamnya (trombosis sinus sigmoid)."
+		},
+		"cavernous_sinus": {
+			"from": "Di kedua sisi hipofisis dan badan tulang baji, mengalir ke belakang lewat sinus petrosus. Arteri karotis interna dan saraf abdusens berjalan melaluinya; saraf III, IV, V1, dan V2 terletak di dindingnya.",
+			"drains": "Rongga mata (vena oftalmika), wajah (lewat vena angularis), dan sisi bawah otak.",
+			"injury": "Infeksi atau bekuan di sini: mata bengkak dan menonjol dengan otot-otot mata lumpuh. Robekan karotis di dalamnya menimbulkan mata merah yang berdenyut (fistula karotis-kavernosus)."
+		},
+		"intercavernous": {
+			"from": "Melintasi garis tengah di depan dan di belakang tangkai hipofisis, menghubungkan kedua sinus kavernosus menjadi sebuah cincin.",
+			"drains": "Hipofisis.",
+			"injury": "Menghalangi jalan pada operasi hipofisis transsfenoidal."
+		},
+		"petrosal_sinuses": {
+			"from": "Bagian belakang sinus kavernosus, di sepanjang tepi atas (superior) dan bawah (inferior) bagian petrosa tulang pelipis sampai sinus transversus dan sigmoid serta bulbus jugularis.",
+			"drains": "Sinus kavernosus dan telinga dalam.",
+			"injury": "Darah dari sinus petrosus inferior diambil sampelnya untuk menemukan tumor hipofisis yang memicu kortisol berlebih dengan membuat ACTH (penyakit Cushing)."
+		},
+		"occipital_sinus": {
+			"from": "Bagian belakang foramen magnum, naik di falks serebeli sampai konfluens sinuum.",
+			"drains": "Bagian belakang serebelum dan pleksus vena vertebralis."
+		},
+		"basilar_plexus": {
+			"from": "Jaringan di atas klivus (lereng di belakang hipofisis), yang menghubungkan kedua sinus petrosus inferior.",
+			"drains": "Sinus kavernosus, turun ke pleksus vena vertebralis."
+		},
+		"brachiocephalic_trunk": {
+			"from": "Cabang pertama dan terbesar arkus aorta, naik dan ke kanan di belakang manubrium, bercabang di belakang sendi sternoklavikular kanan.",
+			"supplies": "Arteri subklavia kanan (lengan kanan) dan arteri karotis komunis kanan (sisi kanan kepala dan leher). Tidak ada yang kiri: arteri karotis dan subklavia kiri keluar langsung dari arkus.",
+			"injury": "Dapat terkikis oleh kanul trakeostomi: perdarahan masif ke dalam trakea."
+		},
+		"subclavian_a": {
+			"from": "Yang kanan dari trunkus brakiosefalikus, yang kiri langsung dari arkus; melengkung di atas puncak paru dan rusuk pertama di belakang muskulus skalenus anterior, lalu menjadi arteri aksilaris di tepi luar rusuk pertama.",
+			"supplies": "Lengan (sebagai arteri aksilaris), otak (arteri vertebralis), dinding dada (arteri torakalis interna), tiroid dan bahu (trunkus tiroservikalis), serta leher bagian dalam (trunkus kostoservikalis).",
+			"injury": "Terjepit di antara rusuk pertama dan tulang selangka pada sindrom thoracic outlet. Penyempitan di dekat pangkalnya dapat membuat lengan menarik darah secara terbalik turun melalui arteri vertebralis (subclavian steal)."
+		},
+		"thoracic_aorta": {
+			"from": "Arkus di T4, turun di kiri badan vertebra di belakang jantung dan esofagus, menembus diafragma di T12.",
+			"supplies": "Dinding dada (sembilan pasang arteri interkostalis posterior dan arteri subkostalis), bronkus, esofagus, perikardium, dan bagian atas diafragma (arteri frenika superior).",
+			"injury": "Dapat robek (diseksi) atau menggelembung (aneurisma); diseksi dapat memutus cabang-cabang ke sumsum tulang belakang dan melumpuhkan tungkai."
+		},
+		"post_intercostal_a": {
+			"from": "Sisi belakang aorta torakalis, satu untuk masing-masing dari sembilan sela iga bawah (dua yang teratas berasal dari trunkus kostoservikalis); di sepanjang alur di bawah tiap rusuk dengan vena di atasnya dan saraf di bawahnya.",
+			"supplies": "Otot dan kulit dinding dada, rusuk, sumsum tulang belakang (cabang spinal), dan payudara.",
+			"injury": "Selang dada dimasukkan tepat di atas rusuk agar tidak mengenainya. Membesar pada koarktasio, membuat takik pada rusuk di foto rontgen."
+		},
+		"sup_phrenic_a": {
+			"from": "Bagian bawah aorta torakalis, ranting-ranting kecil turun ke diafragma.",
+			"supplies": "Bagian atas diafragma."
+		},
+		"internal_thoracic": {
+			"from": "Arteri subklavia, turun di belakang tulang rawan rusuk selebar satu jari dari tepi sternum, bercabang di sela iga keenam menjadi arteri epigastrika superior dan muskulofrenika.",
+			"supplies": "Dinding dada depan (cabang interkostal anterior), payudara, perikardium, dinding perut atas (epigastrika superior), dan diafragma (muskulofrenika).",
+			"injury": "Yang kiri adalah cangkok bypass koroner pilihan utama: masih melekat di pangkal atasnya, arteri ini diayunkan ke bawah dan dijahit ke arteri interventrikularis anterior (LAD), dan sering tetap terbuka selama puluhan tahun."
+		},
+		"int_thoracic_trunk": {
+			"from": "Arteri subklavia, turun di sisi dalam dinding dada depan.",
+			"supplies": "Cabang interkostal anterior ke sela-sela iga depan dan payudara."
+		},
+		"sup_epigastric_a": {
+			"from": "Arteri torakalis interna di sela iga keenam, turun ke dalam sarung rektus.",
+			"supplies": "Bagian atas rektus abdominis, bertemu dengan arteri epigastrika inferior di sekitar pusar."
+		},
+		"musculophrenic_a": {
+			"from": "Arteri torakalis interna, di sepanjang sisi dalam tepi lengkung iga.",
+			"supplies": "Sela-sela iga bawah dan diafragma."
+		},
+		"brachiocephalic_v": {
+			"from": "Vena jugularis interna dan subklavia yang bergabung di belakang sendi sternoklavikular; yang kiri lebih panjang, menyeberang di belakang manubrium untuk bergabung dengan yang kanan dan membentuk vena kava superior.",
+			"drains": "Masing-masing satu sisi kepala, leher, dan lengan, ditambah tiroid (vena tiroidea inferior), dinding dada (vena torakalis interna), dan vena vertebralis.",
+			"injury": "Yang kiri dapat terjepit di antara sternum dan arkus aorta; kateter vena sentral melewati keduanya."
+		},
+		"subclavian_v": {
+			"from": "Vena aksilaris yang berganti nama di rusuk pertama, di depan muskulus skalenus anterior (arterinya berjalan di belakangnya), bergabung dengan vena jugularis interna membentuk vena brakiosefalika.",
+			"drains": "Lengan, bahu, dan dinding dada; vena ini menerima vena jugularis eksterna dan, di sisi kiri, duktus torasikus.",
+			"injury": "Tempat klasik untuk kateter vena sentral (di bawah tulang selangka); terbentuk bekuan di dalamnya setelah lengan dipakai berat (Paget–Schroetter) atau di sekitar kabel alat pacu jantung."
+		},
+		"azygos": {
+			"from": "Sisi kanan: vena azigos, dari vena lumbalis asendens dan subkostalis naik di kanan tulang belakang, melengkung di atas pangkal paru kanan ke vena kava superior. Sisi kiri: vena hemiazigos (bawah) dan hemiazigos aksesori (atas), menyeberangi tulang belakang untuk bergabung dengan vena azigos.",
+			"drains": "Vena interkostalis posterior kedua sisi, esofagus, bronkus, dan perikardium; jalan pintas di antara vena kava inferior dan superior.",
+			"injury": "Bila vena kava inferior tersumbat, sistem azigos membawa darah tubuh bagian bawah ke jantung. Hubungannya dengan vena-vena lambung di esofagus bawah membengkak menjadi varises pada penyakit hati."
+		},
+		"azygos_v": {
+			"from": "Vena lumbalis asendens dan subkostalis kanan, naik menembus diafragma di samping aorta, melengkung masuk ke sisi belakang vena kava superior di T4.",
+			"drains": "Vena interkostalis posterior kanan, vena hemiazigos, esofagus, dan bronkus.",
+			"injury": "Lengkungnya adalah penanda pada foto rontgen dada; vena ini membengkak bila salah satu vena kava tersumbat."
+		},
+		"hemiazygos_v": {
+			"from": "Vena lumbalis asendens dan subkostalis kiri, naik di kiri tulang belakang, menyeberang di belakang aorta di T9 untuk bergabung dengan vena azigos.",
+			"drains": "Vena interkostalis posterior kiri bagian bawah."
+		},
+		"acc_hemiazygos_v": {
+			"from": "Vena interkostalis kiri bagian atas, turun di kiri tulang belakang, menyeberang ke vena azigos di T7–T8.",
+			"drains": "Sela iga keempat sampai kedelapan kiri."
+		},
+		"sup_intercostal_v": {
+			"from": "Sela iga kedua sampai keempat; yang kanan ke vena azigos, yang kiri melewati arkus ke vena brakiosefalika kiri.",
+			"drains": "Sela-sela iga atas."
+		},
+		"subcostal_v": {
+			"from": "Ruang di bawah rusuk kedua belas, ke vena azigos (kanan) atau hemiazigos (kiri).",
+			"drains": "Bagian terbawah dinding dada."
+		},
+		"asc_lumbar_v": {
+			"from": "Vena iliaka komunis, naik di depan prosesus transversus lumbal, menjadi vena azigos (kanan) dan hemiazigos (kiri).",
+			"drains": "Vena-vena lumbalis; jalan pintas panjang bila vena kava inferior tersumbat."
+		},
+		"int_thoracic_v": {
+			"from": "Bersama arteri torakalis interna, dari vena muskulofrenika dan epigastrika superior, naik ke vena brakiosefalika.",
+			"drains": "Dinding dada depan, payudara, dan dinding perut atas."
+		},
+		"sup_phrenic_v": {
+			"from": "Bagian atas diafragma, ke vena azigos.",
+			"drains": "Diafragma."
+		},
+		"abdominal_aorta": {
+			"from": "Aorta torakalis, menembus diafragma di T12, turun di kiri garis tengah di depan tulang belakang lalu bercabang di L4 (setinggi pusar) menjadi dua arteri iliaka komunis.",
+			"supplies": "Tiga cabang tunggal ke saluran cerna (seliakus di T12, mesenterika superior di L1, mesenterika inferior di L3), cabang berpasangan ke kelenjar adrenal, ginjal (L1–2), dan gonad, diafragma (frenika inferior), dinding belakang (arteri lumbalis), dan sakrum (sakralis mediana).",
+			"injury": "Seiring usia menggelembung menjadi aneurisma, teraba sebagai benjolan berdenyut di atas pusar; pecahnya biasanya fatal, sehingga banyak negara melakukan skrining pada pria mulai usia 65 tahun."
+		},
+		"celiac": {
+			"from": "Sisi depan aorta tepat di bawah diafragma (T12), batang sepanjang sekitar 1 cm yang langsung bercabang tiga.",
+			"supplies": "Usus depan (esofagus bawah, lambung, separuh pertama duodenum, hati, kandung empedu, dan pankreas) serta limpa, lewat arteri gastrika sinistra, lienalis, dan hepatika komunis.",
+			"injury": "Dapat terjepit oleh ligamen arkuata mediana diafragma; cabang-cabangnya berdarah pada tukak peptik."
+		},
+		"celiac_trunk": {
+			"from": "Aorta di T12.",
+			"supplies": "Bercabang menjadi arteri gastrika sinistra, lienalis, dan hepatika komunis."
+		},
+		"left_gastric": {
+			"from": "Trunkus seliakus, naik ke perbatasan gastroesofagus, lalu di sepanjang kurvatura minor lambung.",
+			"supplies": "Esofagus bawah dan kurvatura minor lambung, bertemu dengan arteri gastrika dekstra."
+		},
+		"splenic_a": {
+			"from": "Trunkus seliakus, berkelok ke kiri di sepanjang tepi atas pankreas sampai ke limpa.",
+			"supplies": "Limpa, badan dan ekor pankreas, serta kurvatura mayor lambung (arteri gastrika brevis dan gastroomentalis sinistra).",
+			"injury": "Arteri yang paling berkelok di tubuh. Aneurismanya adalah yang paling sering di antara arteri-arteri saluran cerna dan dapat pecah, terutama saat hamil."
+		},
+		"hepatic_a": {
+			"from": "Trunkus seliakus, ke kanan di sepanjang tepi atas pankreas (hepatika komunis), lalu naik di tepi bebas omentum minus (hepatika propria) bersama saluran empedu dan vena porta, masuk ke hati.",
+			"supplies": "Hati (seperempat darahnya tetapi sekitar separuh oksigennya; vena porta membawa sisanya), kandung empedu (arteri sistika), lambung (gastrika dekstra), serta duodenum dan pankreas (gastroduodenalis).",
+			"injury": "Dijepit bersama vena porta untuk mengendalikan perdarahan hati (manuver Pringle)."
+		},
+		"gastroduodenal": {
+			"from": "Arteri hepatika komunis, turun di belakang bagian pertama duodenum.",
+			"supplies": "Duodenum dan kepala pankreas (pankreatikoduodenalis superior) serta kurvatura mayor lambung (gastroomentalis dekstra).",
+			"injury": "Tukak duodenum di dinding belakang dapat mengikisnya: perdarahan yang sangat deras."
+		},
+		"sma": {
+			"from": "Sisi depan aorta di L1, tepat di bawah trunkus seliakus, turun di belakang pankreas dan melewati bagian ketiga duodenum ke pangkal mesenterium.",
+			"supplies": "Usus tengah: sisa duodenum, seluruh usus halus, apendiks, sekum, kolon asendens, dan dua pertiga kolon transversum.",
+			"injury": "Bekuan di dalamnya mematikan usus halus dalam hitungan jam (iskemia mesenterika: nyeri hebat, tetapi hanya sedikit temuan pada pemeriksaan). Arteri ini juga dapat menjepit duodenum atau vena renalis kiri ke aorta."
+		},
+		"sma_trunk": {
+			"from": "Aorta di L1, menyebar seperti kipas di dalam mesenterium.",
+			"supplies": "Sekitar 15 cabang jejunum dan ileum (tidak ada di model ini), ditambah arteri ileokolika, kolika dekstra, dan kolika media."
+		},
+		"ileocolic": {
+			"from": "Cabang kanan terbawah arteri mesenterika superior, turun ke fossa iliaka kanan.",
+			"supplies": "Ujung ileum, sekum, apendiks (arteri apendikularis), dan awal kolon asendens.",
+			"injury": "Arteri apendikularis diikat pada apendektomi. Arteri ini adalah arteri terminal, sehingga apendiks yang bengkak dapat kehilangan pasokan darahnya, mati, dan pecah."
+		},
+		"right_colic": {
+			"from": "Sisi kanan arteri mesenterika superior (sering dari arteri ileokolika), menyeberang ke kolon asendens.",
+			"supplies": "Kolon asendens."
+		},
+		"middle_colic": {
+			"from": "Sisi depan arteri mesenterika superior tepat di bawah pankreas, masuk ke mesokolon transversum.",
+			"supplies": "Kolon transversum; cabang kirinya bertemu dengan arteri kolika sinistra di arteri marginalis."
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "Cabang pertama arteri mesenterika superior, kembali naik ke kepala pankreas.",
+			"supplies": "Kepala pankreas dan duodenum bawah, bersambung dengan arteri pankreatikoduodenalis superior dari trunkus seliakus: penghubung antara pasokan usus depan dan usus tengah."
+		},
+		"ima": {
+			"from": "Sisi depan aorta di L3, beberapa sentimeter di atas percabangannya, turun dan ke kiri di belakang peritoneum.",
+			"supplies": "Usus belakang: sepertiga akhir kolon transversum, kolon desendens dan sigmoid, serta rektum atas, lewat arteri kolika sinistra, sigmoid, dan rektalis superior.",
+			"injury": "Kolon di fleksura lienalis, tempat wilayah arteri mesenterika superior dan inferior bertemu, menjadi yang pertama terkena bila tekanan darah turun (kolitis iskemik)."
+		},
+		"ima_trunk": {
+			"from": "Aorta di L3.",
+			"supplies": "Memberi arteri kolika sinistra, sigmoid, dan rektalis superior."
+		},
+		"left_colic": {
+			"from": "Arteri mesenterika inferior, naik dan ke kiri; bercabang menjadi cabang asendens ke fleksura lienalis dan cabang desendens.",
+			"supplies": "Kolon desendens dan ujung kiri kolon transversum."
+		},
+		"sigmoid_a": {
+			"from": "Arteri mesenterika inferior, dua sampai empat cabang ke dalam mesokolon sigmoid.",
+			"supplies": "Kolon sigmoid."
+		},
+		"sup_rectal": {
+			"from": "Lanjutan arteri mesenterika inferior, melewati pembuluh iliaka komunis kiri ke dalam panggul.",
+			"supplies": "Rektum atas, bertemu dengan arteri rektalis media dan inferior; cabang-cabangnya memasok bantalan hemoroid."
+		},
+		"marginal_a": {
+			"from": "Arkade bersambung di sepanjang tepi dalam kolon, dibentuk oleh arteri-arteri kolika.",
+			"supplies": "Seluruh kolon, menghubungkan arteri mesenterika superior dan inferior sehingga yang satu dapat mengambil alih tugas yang lain.",
+			"injury": "Tipis atau tidak ada di fleksura lienalis, bagian kolon yang paling berisiko bila tekanan darah turun."
+		},
+		"renal_a": {
+			"from": "Sisi-sisi aorta di L1–2, tepat di bawah arteri mesenterika superior; yang kanan lebih panjang dan lewat di belakang vena kava inferior. Masing-masing bercabang menjadi cabang anterior dan posterior di hilus, lalu menjadi arteri segmental.",
+			"supplies": "Ginjal, kelenjar adrenal (arteri suprarenalis inferior), dan ureter. Bersama-sama keduanya menerima seperlima curah jantung.",
+			"injury": "Penyempitan (ateroma, atau displasia fibromuskular pada perempuan muda) menyebabkan tekanan darah tinggi dan ginjal yang kecil."
+		},
+		"renal_a_trunk": {
+			"from": "Aorta di L1–2, di belakang vena renalis.",
+			"supplies": "Bercabang di hilus menjadi cabang anterior dan posterior."
+		},
+		"renal_divisions": {
+			"from": "Arteri renalis di hilus.",
+			"supplies": "Cabang anterior memasok empat dari lima segmen ginjal, cabang posterior memasok segmen belakang; di antara keduanya terdapat bidang yang hampir tanpa darah."
+		},
+		"intrarenal_a": {
+			"from": "Cabang anterior dan posterior, sebagai arteri segmental lalu arteri interlobaris di antara piramida-piramida ginjal.",
+			"supplies": "Tiap arteri segmental memasok satu segmen ginjal, tanpa tumpang tindih: arteri yang tersumbat mematikan segmennya."
+		},
+		"gonadal_a": {
+			"from": "Sisi depan aorta tepat di bawah arteri renalis; panjang dan tipis, turun di dinding belakang melewati ureter sampai cincin inguinal dalam lalu turun di dalam funikulus spermatikus ke testis (pada perempuan, arteri ovarika berjalan ke ovarium di dalam panggul).",
+			"supplies": "Testis dan epididimis (ovarium dan tuba falopi pada perempuan).",
+			"injury": "Testis mengalirkan getah beningnya ke kelenjar getah bening di samping aorta, mengikuti jalur arteri ini, sehingga tumor testis menyebar ke sana, bukan ke selangkangan."
+		},
+		"inf_suprarenal": {
+			"from": "Arteri renalis, naik ke kelenjar adrenal.",
+			"supplies": "Kelenjar adrenal (suprarenal), bersama arteri suprarenalis superior dan media."
+		},
+		"inf_phrenic_a": {
+			"from": "Aorta tepat di bawah diafragma (atau trunkus seliakus).",
+			"supplies": "Sisi bawah diafragma dan kelenjar adrenal (arteri suprarenalis superior)."
+		},
+		"lumbar_a": {
+			"from": "Sisi belakang aorta, empat pasang, memutari sisi-sisi vertebra lumbal seperti arteri interkostalis.",
+			"supplies": "Otot-otot punggung, sumsum tulang belakang beserta selubungnya, dan dinding perut.",
+			"injury": "Dapat terus mengisi kantong aneurisma setelah pemasangan stent graft (endoleak tipe II)."
+		},
+		"renal_v": {
+			"from": "Hilus tiap ginjal, di depan arteri renalis, ke vena kava inferior di L1–2. Yang kiri tiga kali lebih panjang, menyeberang di depan aorta, di antara aorta dan arteri mesenterika superior, dan menerima vena gonad kiri dan vena suprarenalis kiri.",
+			"drains": "Ginjal; di sisi kiri juga gonad dan kelenjar adrenal.",
+			"injury": "Yang kiri dapat terjepit di antara aorta dan arteri mesenterika superior (sindrom nutcracker); tumor ginjal dapat tumbuh di sepanjang vena ini sampai ke vena kava inferior."
+		},
+		"intrarenal_v": {
+			"from": "Di antara piramida-piramida ginjal, bergabung di hilus menjadi vena renalis.",
+			"drains": "Ginjal."
+		},
+		"hepatic_v": {
+			"from": "Tiga vena besar (kanan, tengah, kiri) dari bagian atas hati, langsung ke vena kava inferior tepat di bawah diafragma; tidak ada bagiannya yang terletak di luar hati.",
+			"drains": "Hati: semua darah yang dibawa masuk oleh vena porta dan arteri hepatika.",
+			"injury": "Tersumbat pada sindrom Budd–Chiari: hati bengkak dan nyeri serta cairan di rongga perut."
+		},
+		"gonadal_v": {
+			"from": "Testis, naik di funikulus spermatikus sebagai pleksus pampiniformis, lalu di sepanjang dinding belakang: yang kanan ke vena kava inferior, yang kiri ke vena renalis kiri.",
+			"drains": "Testis (pada perempuan, vena ovarika mengalirkan darah ovarium).",
+			"injury": "Yang kiri bermuara dengan sudut siku-siku ke vena yang bertekanan lebih tinggi, sehingga sebagian besar varikokel terjadi di sisi kiri."
+		},
+		"lumbar_v": {
+			"from": "Dinding belakang, empat pasang, ke sisi belakang vena kava inferior dan vena lumbalis asendens.",
+			"drains": "Otot-otot punggung dan pleksus vena vertebralis."
+		},
+		"portal": {
+			"from": "Vena mesenterika superior dan vena lienalis bergabung di belakang leher pankreas. Vena porta naik di tepi bebas omentum minus, di belakang saluran empedu dan arteri hepatika, dan cabang-cabangnya berakhir di sinusoid hati. Vena ini menghubungkan dua jaringan kapiler (usus dan hati) dan tidak berkatup.",
+			"drains": "Seluruh saluran cerna dari esofagus bawah sampai rektum atas, ditambah limpa, pankreas, dan kandung empedu: darah kaya zat gizi ke hati untuk diolah.",
+			"injury": "Sirosis meningkatkan tekanan di dalamnya (hipertensi porta): darah mengambil jalan memutar melalui varises di esofagus (yang dapat berdarah hingga fatal), di sekitar pusar, dan di rektum, dan cairan memenuhi rongga perut (asites)."
+		},
+		"portal_v": {
+			"from": "Di belakang leher pankreas, naik 8 cm sampai porta hepatis, lalu bercabang menjadi cabang kanan dan kiri.",
+			"drains": "Saluran cerna, limpa, dan pankreas, dihantarkan ke hati untuk diolah. Digambar ungu, warna yang lazim untuk sistem porta.",
+			"injury": "Pirau yang dibuat menembus hati (TIPS) menghubungkannya dengan sebuah vena hepatika untuk menurunkan tekanan porta. Vena ini dapat membeku pada sirosis dan pankreatitis."
+		},
+		"smv": {
+			"from": "Usus halus dan kolon kanan, naik di pangkal mesenterium di sebelah kanan arteri mesenterika superior, bergabung dengan vena lienalis di belakang pankreas.",
+			"drains": "Jejunum, ileum, sekum, apendiks, kolon asendens dan transversum, serta kepala pankreas."
+		},
+		"splenic_v": {
+			"from": "Limpa, di belakang pankreas (lebih lurus daripada arterinya), untuk bergabung dengan vena mesenterika superior; biasanya menerima vena mesenterika inferior.",
+			"drains": "Limpa, badan dan ekor pankreas, serta lambung.",
+			"injury": "Pankreatitis atau kanker pankreas dapat membuatnya membeku: limpa membesar dan varises hanya di lambung."
+		},
+		"imv": {
+			"from": "Rektum atas dan kolon kiri, naik di sisi kiri di belakang peritoneum ke vena lienalis (kadang ke vena mesenterika superior).",
+			"drains": "Rektum atas, kolon sigmoid, dan kolon desendens."
+		},
+		"portal_tribs": {
+			"from": "Bersama arteri yang sepadan: vena kolika dan sigmoid ke vena mesenterika, vena gastroomentalis di sepanjang kurvatura mayor lambung ke vena lienalis dan vena mesenterika superior.",
+			"drains": "Kolon dan lambung."
+		},
+		"common_iliac_a": {
+			"from": "Percabangan aorta di L4, turun dan ke luar sepanjang sekitar 5 cm sampai tepi panggul, bercabang di depan sendi sakroiliaka menjadi arteri iliaka eksterna dan interna. Ureter menyilang percabangannya.",
+			"supplies": "Tidak ada pasokan sendiri selain kedua arteri iliaka: tungkai (eksterna) dan panggul (interna).",
+			"injury": "Plak di sini menyebabkan nyeri bokong dan paha saat berjalan; stent dapat dipasang di dalamnya melalui selangkangan."
+		},
+		"external_iliac_a": {
+			"from": "Arteri iliaka komunis, di sepanjang tepi panggul di atas psoas lalu lewat di bawah ligamen inguinal, tempat arteri ini menjadi arteri femoralis.",
+			"supplies": "Tungkai (sebagai arteri femoralis), ditambah arteri epigastrika inferior (dinding perut) dan arteri sirkumfleksa iliaka profunda (tulang pinggul).",
+			"injury": "Penyempitan menimbulkan nyeri paha saat berjalan (klaudikasio) dan denyut selangkangan yang lemah."
+		},
+		"internal_iliac": {
+			"from": "Arteri iliaka komunis, turun ke dalam panggul di depan sendi sakroiliaka; bercabang menjadi divisi anterior (organ, bokong, dan perineum) dan divisi posterior (bokong dan dinding belakang).",
+			"supplies": "Kandung kemih, rektum, dan organ kelamin (rahim dan vagina pada perempuan), bokong (arteri glutea), paha dalam (obturatoria), dan perineum (pudenda interna).",
+			"injury": "Diikat atau disumbat dengan koil untuk menghentikan perdarahan panggul yang berat, akibat patah tulang panggul atau setelah persalinan."
+		},
+		"int_iliac_trunk": {
+			"from": "Arteri iliaka komunis di tepi panggul, 4 cm ke dalam panggul.",
+			"supplies": "Divisi anterior: organ panggul, obturatoria, pudenda interna, dan glutea inferior. Divisi posterior: iliolumbalis, sakralis lateralis, dan glutea superior."
+		},
+		"sup_gluteal_a": {
+			"from": "Divisi posterior arteri iliaka interna, keluar dari panggul melalui foramen iskiadikum mayor di atas piriformis.",
+			"supplies": "Gluteus medius dan minimus, tensor fasciae latae, dan sendi panggul.",
+			"injury": "Robek pada patah tulang panggul. Suntikan diberikan di bagian atas luar bokong agar menjauhi arteri ini dan saraf iskiadikus."
+		},
+		"inf_gluteal_a": {
+			"from": "Divisi anterior arteri iliaka interna, keluar melalui foramen iskiadikum mayor di bawah piriformis bersama saraf iskiadikus.",
+			"supplies": "Gluteus maximus, bagian belakang pinggul, dan bagian atas hamstring."
+		},
+		"obturator_a": {
+			"from": "Divisi anterior arteri iliaka interna, di sepanjang dinding samping panggul lalu keluar melalui kanalis obturatorius.",
+			"supplies": "Otot-otot adduktor paha dalam dan kepala femur (melalui ligamen kepala femur).",
+			"injury": "Pada hingga sepertiga orang, arteri ini justru berasal dari arteri epigastrika inferior dan menyilang tulang kemaluan (“corona mortis”), bahaya pada operasi hernia dan panggul."
+		},
+		"int_pudendal_a": {
+			"from": "Divisi anterior arteri iliaka interna, keluar dari panggul di bawah piriformis, memutari spina iskiadika, lalu masuk ke perineum melalui foramen iskiadikum minor.",
+			"supplies": "Perineum: kanalis analis, otot dan kulit perineum, serta jaringan erektil penis atau klitoris."
+		},
+		"iliolumbar_a": {
+			"from": "Divisi posterior arteri iliaka interna, kembali naik keluar dari panggul di belakang psoas.",
+			"supplies": "Iliakus dan fossa iliaka (cabang iliaka), psoas dan quadratus lumborum (cabang lumbal), serta kanalis spinalis (cabang spinal)."
+		},
+		"penile_a": {
+			"from": "Arteri pudenda interna di perineum: arteri profunda ke tengah tiap korpus kavernosum, arteri dorsalis di sepanjang sisi atas penis.",
+			"supplies": "Jaringan erektil (arteri profunda, yang melebar sehingga terjadi ereksi) serta kulit dan glans (arteri dorsalis).",
+			"injury": "Obat untuk disfungsi ereksi melemaskan otot polos arteri-arteri ini; arteri yang menyempit adalah penyebab umum disfungsi ereksi."
+		},
+		"inf_epigastric_a": {
+			"from": "Arteri iliaka eksterna tepat di atas ligamen inguinal, naik dan ke dalam di belakang rektus abdominis untuk bertemu dengan arteri epigastrika superior.",
+			"supplies": "Bagian bawah rektus abdominis dan dinding perut.",
+			"injury": "Penanda yang membedakan hernia inguinalis: hernia direk menonjol di sisi dalamnya (medial), hernia indirek di sisi luarnya (lateral). Dapat terkena trokar laparoskopi yang salah tempat."
+		},
+		"median_sacral": {
+			"from": "Sisi belakang aorta tepat di atas percabangannya, turun di garis tengah di atas sakrum.",
+			"supplies": "Sakrum, tulang ekor, dan bagian belakang rektum."
+		},
+		"common_iliac_v": {
+			"from": "Vena iliaka eksterna dan interna yang bergabung di depan sendi sakroiliaka; kedua vena iliaka komunis bergabung di L5, di belakang arteri iliaka komunis kanan, membentuk vena kava inferior.",
+			"drains": "Tungkai dan panggul satu sisi.",
+			"injury": "Yang kiri terjepit oleh arteri iliaka komunis kanan ke tulang belakang (sindrom May–Thurner), salah satu alasan trombosis vena dalam lebih sering terjadi di tungkai kiri."
+		},
+		"external_iliac_v": {
+			"from": "Vena femoralis yang berganti nama di bawah ligamen inguinal, di sepanjang tepi panggul di sisi dalam arterinya.",
+			"drains": "Tungkai dan dinding perut bawah (vena epigastrika inferior)."
+		},
+		"internal_iliac_v": {
+			"from": "Cabang-cabang dari organ panggul, bokong, dan perineum yang bergabung di belakang arteri iliaka interna menjadi batang pendek yang bergabung dengan vena iliaka eksterna.",
+			"drains": "Kandung kemih, rektum, prostat atau rahim dan vagina, bokong (vena glutea), dan perineum (vena pudenda interna). Pleksus-pleksusnya terhubung dengan vena vertebralis.",
+			"injury": "Kanker prostat dapat mencapai tulang belakang melalui hubungannya yang tanpa katup dengan vena vertebralis."
+		},
+		"int_iliac_v_trunk": {
+			"from": "Pleksus-pleksus panggul, bergabung dengan vena iliaka eksterna di tepi panggul.",
+			"drains": "Panggul."
+		},
+		"gluteal_v": {
+			"from": "Bokong, kembali masuk melalui foramen iskiadikum mayor bersama arteri glutea.",
+			"drains": "Otot-otot gluteus dan bagian belakang paha."
+		},
+		"int_pudendal_v": {
+			"from": "Perineum, kembali di sepanjang arteri pudenda interna ke dalam panggul.",
+			"drains": "Kanalis analis, perineum, dan vena-vena dalam penis atau klitoris."
+		},
+		"lateral_sacral_v": {
+			"from": "Sisi depan sakrum, bersama arteri sakralis lateralis.",
+			"drains": "Kanalis sakralis dan pleksus venanya."
+		},
+		"iliolumbar_v": {
+			"from": "Fossa iliaka dan punggung bawah, ke vena iliaka komunis.",
+			"drains": "Iliakus, psoas, dan quadratus lumborum."
+		},
+		"penile_v": {
+			"from": "Di sepanjang sisi atas penis: vena dorsalis profunda di bawah fasia profunda ke pleksus prostatikus, vena dorsalis superfisial di kulit ke vena pudenda eksterna.",
+			"drains": "Jaringan erektil (profunda) dan kulit (superfisial).",
+			"injury": "Vena dorsalis profunda adalah vena yang disumbat oleh cincin konstriksi untuk mempertahankan ereksi."
+		},
+		"inf_epigastric_v": {
+			"from": "Bersama arteri epigastrika inferior di belakang rektus, ke vena iliaka eksterna.",
+			"drains": "Dinding perut bawah."
+		},
+		"axillary": {
+			"from": "Arteri subklavia yang berganti nama di tepi luar rusuk pertama, melewati ketiak di belakang pektoralis minor (yang membaginya menjadi tiga bagian), sampai tepi bawah teres mayor, tempat arteri ini menjadi arteri brakialis. Dibungkus oleh fasikulus pleksus brakialis.",
+			"supplies": "Daerah bahu: dinding dada dan payudara (arteri torakoakromialis dan torakalis lateralis), tulang belikat (arteri subskapularis), serta sendi bahu dan deltoid (arteri sirkumfleksa humeri).",
+			"injury": "Robek atau teregang pada dislokasi bahu dan patah tulang leher humerus; anastomosis skapula memungkinkan darah mengalir memutari sumbatan."
+		},
+		"axillary_trunk": {
+			"from": "Arteri subklavia di rusuk pertama, turun melewati ketiak sampai teres mayor.",
+			"supplies": "Enam cabang, lalu arteri brakialis."
+		},
+		"thoracoacromial": {
+			"from": "Bagian kedua arteri aksilaris, menembus fasia klavipektoral dan langsung bercabang empat.",
+			"supplies": "Otot-otot pektoral (cabang pektoral), deltoid, akromion, dan tulang selangka."
+		},
+		"lateral_thoracic_a": {
+			"from": "Bagian kedua arteri aksilaris, turun di sisi dada di sepanjang pektoralis minor.",
+			"supplies": "Serratus anterior, otot-otot pektoral, dan sisi samping payudara."
+		},
+		"subscapular_a": {
+			"from": "Bagian ketiga arteri aksilaris, cabang terbesarnya, turun di sepanjang subskapularis.",
+			"supplies": "Subskapularis, bagian belakang tulang belikat (arteri sirkumfleksa skapula, melalui ruang segitiga), dan latissimus dorsi (arteri torakodorsalis).",
+			"injury": "Arteri torakodorsalis memasok flap latissimus dorsi yang dipakai pada rekonstruksi payudara."
+		},
+		"circumflex_humeral": {
+			"from": "Bagian ketiga arteri aksilaris, memutari kolum chirurgicum humerus; yang posterior lebih besar dan berjalan bersama saraf aksilaris.",
+			"supplies": "Deltoid, sendi bahu, dan kepala humerus.",
+			"injury": "Robek bersama saraf aksilaris pada patah tulang kolum chirurgicum."
+		},
+		"suprascapular_a": {
+			"from": "Trunkus tiroservikalis, ke belakang melintasi leher di atas ligamen supraskapular (sarafnya lewat di bawahnya) ke bagian belakang tulang belikat.",
+			"supplies": "Supraspinatus, infraspinatus, dan sendi bahu; bagian dari anastomosis skapula."
+		},
+		"brachial": {
+			"from": "Arteri aksilaris yang berganti nama di teres mayor, turun di sisi dalam lengan atas bersama saraf medianus, di depan siku di bawah aponeurosis bisipital, lalu bercabang setinggi leher radius menjadi arteri radialis dan ulnaris.",
+			"supplies": "Lengan atas: triseps dan bagian belakang lengan atas (arteri brakialis profunda), biseps dan brakialis, humerus, dan siku (arteri kolateral).",
+			"injury": "Manset tensimeter menekannya; denyutnya teraba di sisi dalam siku. Rusak pada patah tulang suprakondiler pada anak-anak: tangan dingin, dan kontraktur Volkmann bila tidak terdeteksi."
+		},
+		"brachial_trunk": {
+			"from": "Arteri aksilaris, turun di sisi dalam lengan atas sampai lipatan siku.",
+			"supplies": "Lengan atas, lalu arteri radialis dan ulnaris."
+		},
+		"deep_brachial": {
+			"from": "Arteri brakialis dekat pangkalnya, berpilin memutari bagian belakang humerus di sulkus radialis bersama saraf radialis.",
+			"supplies": "Triseps dan bagian belakang lengan atas; berakhir sebagai arteri kolateral radialis dan media di siku."
+		},
+		"collateral_a": {
+			"from": "Arteri brakialis dan brakialis profunda di atas siku, bertemu dengan cabang-cabang rekurens dari bawah.",
+			"supplies": "Sendi siku dan jalan pintas di sekitarnya, sehingga lengan bawah tetap mendapat darah saat siku ditekuk."
+		},
+		"cephalic_v": {
+			"from": "Ujung luar jaringan vena dorsal tangan, naik di sisi ibu jari lengan bawah, sisi luar lengan atas, dan alur di antara deltoid dan pektoralis mayor, lalu masuk ke dalam di bawah tulang selangka ke vena aksilaris.",
+			"drains": "Sisi luar tangan, lengan bawah, dan lengan atas.",
+			"injury": "Dipakai untuk kanula di lengan bawah dan untuk fistula dialisis di pergelangan tangan; alur deltopektoral adalah tempat kabel alat pacu jantung dimasukkan."
+		},
+		"basilic_v": {
+			"from": "Ujung dalam jaringan vena dorsal, naik di sisi kelingking lengan bawah dan sisi dalam lengan atas, menembus fasia profunda di tengah jalan untuk bergabung dengan vena brakialis dan membentuk vena aksilaris.",
+			"drains": "Sisi dalam tangan, lengan bawah, dan lengan atas.",
+			"injury": "Yang lebih besar dan lebih lurus di antara keduanya: dipakai untuk PICC (kateter vena sentral yang dimasukkan dari perifer) dan fistula di lengan atas."
+		},
+		"median_cubital": {
+			"from": "Penghubung pendek yang melintasi bagian depan siku dari vena sefalika ke vena basilika, terletak di atas aponeurosis bisipital.",
+			"drains": "Menghubungkan kedua sistem superfisial.",
+			"injury": "Vena untuk tes darah dan donor darah: besar, tidak mudah bergeser, dan dipisahkan dari arteri brakialis oleh aponeurosis."
+		},
+		"axillary_v": {
+			"from": "Vena basilika dan brakialis yang bergabung di teres mayor, naik melewati ketiak di sisi dalam arterinya, menjadi vena subklavia di rusuk pertama.",
+			"drains": "Seluruh lengan (vena ini menerima vena sefalika di dekat ujungnya) dan sisi dada.",
+			"injury": "Menandai batas atas pengangkatan kelenjar getah bening ketiak pada operasi kanker payudara. Dapat membeku di sekitar kateter dan kabel alat pacu jantung."
+		},
+		"brachial_v": {
+			"from": "Vena radialis dan ulnaris yang bergabung di siku, dua vena di kedua sisi arteri brakialis, ke vena aksilaris.",
+			"drains": "Bagian dalam lengan atas."
+		},
+		"circumflex_humeral_v": {
+			"from": "Memutari leher humerus bersama arterinya, ke vena aksilaris.",
+			"drains": "Bahu."
+		},
+		"subscapular_v": {
+			"from": "Bersama arteri subskapularis dan cabang-cabangnya, ke vena aksilaris.",
+			"drains": "Bagian belakang tulang belikat dan latissimus."
+		},
+		"lateral_thoracic_v": {
+			"from": "Turun di sisi dada, ke vena aksilaris.",
+			"drains": "Sisi dada dan payudara."
+		},
+		"suprascapular_v": {
+			"from": "Bersama arteri supraskapularis, ke vena jugularis eksterna atau vena subklavia.",
+			"drains": "Bagian belakang tulang belikat."
+		},
+		"radial": {
+			"from": "Cabang akhir arteri brakialis yang lebih kecil, turun di sisi ibu jari lengan bawah di bawah brakioradialis, melewati pergelangan tangan (tempat denyutnya teraba), memutar ke belakang di bawah tendon-tendon ibu jari melalui snuffbox anatomis, dan di antara dua metakarpal pertama masuk ke telapak membentuk arkus palmaris profundus.",
+			"supplies": "Sisi ibu jari lengan bawah, pergelangan tangan (cabang karpal), punggung tangan (arkus karpal dorsal), dan telapak bagian dalam (arkus palmaris profundus, beserta arteri metakarpal palmaris).",
+			"injury": "Denyut yang biasa diraba, di pergelangan tangan; arteri yang dipakai untuk analisis gas darah, kateterisasi jantung, dan fistula dialisis. Tes Allen memastikan bahwa arteri ulnaris saja dapat memasok tangan sebelum arteri radialis dipakai."
+		},
+		"radial_trunk": {
+			"from": "Arteri brakialis di siku, turun di sisi ibu jari lengan bawah.",
+			"supplies": "Sisi ibu jari lengan bawah, lalu telapak sebagai arkus palmaris profundus."
+		},
+		"palmar_carpal_r": {
+			"from": "Arteri radialis di pergelangan tangan, melintasi bagian depan karpus.",
+			"supplies": "Sendi pergelangan tangan, bertemu dengan cabang karpal palmar arteri ulnaris."
+		},
+		"dorsal_carpal_arch": {
+			"from": "Arteri radialis di snuffbox anatomis bersama cabang-cabang dari arteri ulnaris dan interosea, melintasi punggung pergelangan tangan.",
+			"supplies": "Punggung pergelangan tangan dan, lewat arteri metakarpal dorsal, punggung jari-jari."
+		},
+		"deep_palmar_arch": {
+			"from": "Arteri radialis yang masuk ke telapak, bersama cabang profunda arteri ulnaris; selebar satu jari lebih dekat ke pergelangan daripada arkus superfisialis, di atas metakarpal di bawah tendon-tendon fleksor.",
+			"supplies": "Arteri metakarpal palmaris, yang bergabung dengan arteri digitalis palmaris komunis, serta ibu jari dan jari telunjuk (princeps pollicis dan radialis indicis)."
+		},
+		"ulnar": {
+			"from": "Cabang akhir arteri brakialis yang lebih besar, jauh di dalam sisi kelingking lengan bawah bersama saraf ulnaris, melewati pergelangan di samping pisiformis (kanal Guyon) ke telapak sebagai arkus palmaris superfisialis.",
+			"supplies": "Lengan bawah bagian dalam (arteri interosea komunis), pergelangan tangan, dan sebagian besar jari (arkus palmaris superfisialis serta arteri digitalis palmaris komunis dan propria).",
+			"injury": "Rusak bila pangkal telapak tangan dipakai sebagai palu (sindrom hypothenar hammer): arteri membeku, dan jari manis serta kelingking menjadi dingin, pucat, dan nyeri."
+		},
+		"ulnar_trunk": {
+			"from": "Arteri brakialis di siku, turun di sisi dalam lengan bawah.",
+			"supplies": "Lengan bawah, lalu arkus palmaris superfisialis."
+		},
+		"ulnar_recurrent": {
+			"from": "Arteri ulnaris tepat di bawah siku, kembali naik ke sisi dalam sendi.",
+			"supplies": "Siku, bertemu dengan arteri kolateral ulnaris."
+		},
+		"common_interosseous": {
+			"from": "Arteri ulnaris tepat di bawah siku, batang pendek yang bercabang menjadi arteri interosea anterior dan posterior.",
+			"supplies": "Lengan bawah bagian dalam di kedua sisi membran interosea."
+		},
+		"post_interosseous": {
+			"from": "Arteri interosea komunis, ke belakang melewati tepi atas membran interosea; cabang rekurensnya kembali naik ke siku.",
+			"supplies": "Otot-otot ekstensor lengan bawah."
+		},
+		"dorsal_carpal_u": {
+			"from": "Arteri ulnaris di pergelangan tangan, memutar ke belakang menuju arkus karpal dorsal.",
+			"supplies": "Punggung pergelangan tangan dan kelingking."
+		},
+		"superficial_palmar_arch": {
+			"from": "Arteri ulnaris di telapak, dilengkapi oleh cabang arteri radialis; tepat di bawah fasia palmaris, setinggi selaput jari ibu jari yang terentang.",
+			"supplies": "Tiga arteri digitalis palmaris komunis ke selaput-selaput jari, yang bercabang menjadi arteri digitalis propria di sepanjang jari.",
+			"injury": "Terpotong pada luka telapak tangan: arkus yang terpotong berdarah dari kedua ujungnya, karena dipasok dari kedua sisi."
+		},
+		"digital_a_hand": {
+			"from": "Arkus palmaris (arteri digitalis palmaris, satu di sepanjang tiap sisi tiap jari) dan arkus karpal dorsal (arteri metakarpal dorsal dan digitalis dorsal).",
+			"supplies": "Jari-jari: yang palmar adalah pemasok utama, berjalan di samping saraf digitalis.",
+			"injury": "Satu dari dua arteri digitalis palmarisnya sudah cukup untuk menjaga jari tetap hidup, sehingga dokter bedah yang menyambung kembali jari yang terputus (replantasi) menyambung setidaknya satu."
+		},
+		"forearm_deep_v": {
+			"from": "Pasangan vena (venae comitantes) di samping arteri radialis dan ulnaris, dari arkus vena palmaris naik sampai siku, tempat keduanya bergabung menjadi vena brakialis.",
+			"drains": "Lengan bawah bagian dalam dan tangan."
+		},
+		"median_antebrachial_v": {
+			"from": "Pleksus vena palmaris, naik di tengah sisi depan lengan bawah ke vena basilika atau vena mediana kubiti.",
+			"drains": "Telapak tangan dan sisi depan lengan bawah."
+		},
+		"dorsal_venous_network": {
+			"from": "Vena-vena digitalis dorsal yang bergabung di punggung tangan menjadi jaringan yang berlanjut sebagai vena sefalika di sisi ibu jari dan vena basilika di sisi kelingking.",
+			"drains": "Jari-jari dan punggung tangan.",
+			"injury": "Tempat yang umum untuk kanula: vena-venanya mudah terlihat, tetapi mudah bergeser dan mudah memar."
+		},
+		"palmar_venous": {
+			"from": "Bersama arkus arteri palmaris, dari vena-vena digitalis palmaris, ke vena radialis dan ulnaris.",
+			"drains": "Telapak tangan dan jari-jari."
+		},
+		"femoral": {
+			"from": "Arteri iliaka eksterna yang berganti nama saat lewat di bawah ligamen inguinal, di titik midinguinal (di tengah antara simfisis pubis dan ujung depan tulang pinggul); turun melalui segitiga femoral (saraf, arteri, vena, dari luar ke dalam) dan kanalis adduktorius, melalui hiatus adduktorius lalu menjadi arteri poplitea.",
+			"supplies": "Paha: arteri femoralis profunda (sebagian besar otot paha dan femur), arteri sirkumfleksa femoris (pinggul), dan cabang-cabang kecil ke kulit selangkangan dan perut bawah.",
+			"injury": "Denyut selangkangan; arteri yang ditusuk untuk angiografi dan kateterisasi jantung. Sering tersumbat di kanalis adduktorius, terutama pada perokok: nyeri betis saat berjalan (klaudikasio)."
+		},
+		"femoral_trunk": {
+			"from": "Arteri iliaka eksterna di bawah ligamen inguinal, turun di paha sampai hiatus adduktorius.",
+			"supplies": "Arteri femoralis profunda dan paha; lalu arteri poplitea."
+		},
+		"deep_femoral": {
+			"from": "Sisi belakang arteri femoralis 4 cm di bawah ligamen, turun di belakangnya di antara pektineus dan adduktor longus.",
+			"supplies": "Sebagian besar paha: adduktor, hamstring (arteri perforator), dan femur, ditambah arteri sirkumfleksa femoris.",
+			"injury": "Menjaga tungkai tetap hidup bila arteri femoralis tersumbat lebih ke bawah; berdarah banyak pada patah batang femur."
+		},
+		"circumflex_femoral": {
+			"from": "Arteri femoralis profunda (kadang arteri femoralis), memutari leher femur: yang medial ke belakang di antara pektineus dan iliopsoas, yang lateral ke luar di bawah sartorius.",
+			"supplies": "Sendi panggul serta kepala dan leher femur (terutama yang medial, lewat arteri retinakular yang naik di leher femur); yang lateral memasok kuadriseps dan lutut (cabang desendens).",
+			"injury": "Patah leher femur yang bergeser merobek arteri retinakular, dan kepala femur dapat mati (nekrosis avaskular), sehingga pada orang lanjut usia kepala femur sering diganti alih-alih difiksasi dengan sekrup."
+		},
+		"perforating_a": {
+			"from": "Arteri femoralis profunda, tiga atau empat cabang yang menembus adduktor magnus di dekat femur.",
+			"supplies": "Hamstring dan bagian belakang paha, serta batang femur."
+		},
+		"superficial_femoral_br": {
+			"from": "Arteri femoralis tepat di bawah ligamen inguinal, cabang-cabang kecil naik melewati ligamen dan ke arah dalam.",
+			"supplies": "Kulit perut bawah (epigastrika superfisialis) serta kulit selangkangan dan alat kelamin (arteri pudenda eksterna)."
+		},
+		"femoral_v": {
+			"from": "Vena poplitea yang berganti nama di hiatus adduktorius, naik di kanalis adduktorius di belakang arteri dan melalui segitiga femoral di sisi dalamnya, menjadi vena iliaka eksterna di bawah ligamen inguinal. Vena ini menerima vena femoralis profunda dan vena safena magna.",
+			"drains": "Seluruh tungkai.",
+			"injury": "Trombosis vena dalam yang mencapainya adalah jenis yang paling mungkin terbawa ke paru-paru. Dipakai untuk kateter vena sentral dalam keadaan darurat, tepat di sisi dalam denyut femoral."
+		},
+		"deep_femoral_v": {
+			"from": "Vena perforator dan sirkumfleksa paha, ke vena femoralis tepat di bawah selangkangan.",
+			"drains": "Paha bagian dalam."
+		},
+		"great_saphenous": {
+			"from": "Ujung dalam arkus vena dorsalis pedis, di depan mata kaki dalam, naik di sisi dalam tungkai bawah, selebar telapak tangan di belakang tempurung lutut, lalu naik di sisi dalam paha, melalui hiatus safenus di fasia ke vena femoralis 4 cm di bawah ligamen inguinal.",
+			"drains": "Kulit sisi dalam tungkai bawah dan paha, perut bawah, dan alat kelamin (melalui cabang-cabangnya di selangkangan).",
+			"injury": "Vena terpanjang di tubuh, diambil untuk cangkok bypass jantung. Katup yang gagal di dalamnya menyebabkan varises. Di pergelangan kaki vena ini dapat dibuka untuk akses darurat; saraf safenus berjalan di sampingnya."
+		},
+		"circumflex_femoral_v": {
+			"from": "Memutari leher femur bersama arterinya, ke vena femoralis profunda atau vena femoralis.",
+			"drains": "Daerah pinggul."
+		},
+		"external_pudendal_v": {
+			"from": "Alat kelamin dan selangkangan, ke vena safena magna di dekat ujungnya.",
+			"drains": "Kulit alat kelamin dan perut bawah."
+		},
+		"superficial_epigastric_v": {
+			"from": "Dinding perut bawah, ke vena safena magna di hiatus safenus.",
+			"drains": "Kulit perut bawah; terhubung ke vena-vena dada dan, melalui pusar, ke sistem porta."
+		},
+		"perforating_v": {
+			"from": "Vena-vena pendek yang menembus fasia profunda dari vena superfisial (sistem safena magna dan parva) ke vena dalam, dengan katup yang hanya mengizinkan aliran ke arah dalam.",
+			"drains": "Darah dari vena superfisial ke vena dalam.",
+			"injury": "Vena perforator yang bocor mendorong darah ke arah luar dan menimbulkan varises serta ulkus tungkai."
+		},
+		"popliteal_a": {
+			"from": "Arteri femoralis yang berganti nama di hiatus adduktorius, lurus turun di belakang lutut sebagai struktur paling dalam di fossa poplitea (arteri, vena, saraf, dari dalam ke superfisial), bercabang di tepi bawah popliteus menjadi arteri tibialis anterior dan posterior.",
+			"supplies": "Sendi lutut (lima arteri genikularis) dan otot-otot betis (arteri suralis).",
+			"injury": "Denyutnya sulit diraba. Aneurisma di sini adalah yang paling sering di anggota gerak dan dapat membeku, sehingga memutus aliran darah ke tungkai bawah. Robek pada dislokasi lutut."
+		},
+		"genicular_a": {
+			"from": "Arteri poplitea: pasangan superior dan inferior (medial dan lateral) yang melingkari lutut, dan yang tengah masuk ke sendi; semuanya bertemu dalam jaringan di atas tempurung lutut (anastomosis patela), bersama arteri genikularis desendens dari arteri femoralis.",
+			"supplies": "Sendi lutut, ligamen krusiatum (genikularis media), dan tempurung lutut; jalan pintas di sekitar arteri poplitea saat lutut ditekuk."
+		},
+		"anterior_tibial": {
+			"from": "Cabang akhir arteri poplitea yang lebih kecil, ke depan melalui celah di tepi atas membran interosea, turun di depannya di antara tibialis anterior dan ekstensor halusis longus, melewati pergelangan kaki lalu menjadi arteri dorsalis pedis.",
+			"supplies": "Bagian depan tungkai bawah (kompartemen ekstensor) dan pergelangan kaki.",
+			"injury": "Kompartemennya (bagian depan tungkai bawah) adalah yang paling sering terkena sindrom kompartemen setelah patah tulang kering. Tanda awalnya adalah nyeri hebat, yang memburuk saat jari-jari kaki diregangkan; denyutnya biasanya masih teraba."
+		},
+		"post_tibial": {
+			"from": "Cabang akhir arteri poplitea yang lebih besar, turun di belakang betis di bawah soleus bersama saraf tibialis, di belakang mata kaki dalam di antara tendon-tendon fleksor (sarafnya tepat di belakangnya), bercabang di bawah retinakulum fleksor menjadi arteri plantaris medialis dan lateralis.",
+			"supplies": "Bagian belakang betis (dan, lewat arteri fibularis, betis sisi luar), tumit (cabang kalkaneus), dan telapak kaki.",
+			"injury": "Teraba di tengah antara mata kaki dalam dan tendon Achilles; salah satu dari dua denyut kaki yang diperiksa pada penyandang diabetes dan perokok."
+		},
+		"post_tibial_trunk": {
+			"from": "Arteri poplitea di bawah popliteus, turun di betis sampai ke belakang mata kaki dalam.",
+			"supplies": "Betis, lalu arteri plantaris."
+		},
+		"calcaneal_pt": {
+			"from": "Arteri tibialis posterior tepat di atas pergelangan kaki, ke belakang menuju tumit.",
+			"supplies": "Bantalan tumit dan kulit tumit.",
+			"injury": "Bila arteri tibialis posterior mengalami penyakit, ulkus tumit sulit sembuh."
+		},
+		"fibular_a": {
+			"from": "Arteri tibialis posterior tepat di bawah lutut, turun di belakang betis dekat fibula di bawah fleksor halusis longus, berakhir sebagai cabang-cabang kalkaneus ke tumit sisi luar.",
+			"supplies": "Betis sisi luar (otot-otot fibularis, menembus septum), fibula, dan tumit sisi luar; sebuah cabang perforans memasok bagian depan pergelangan kaki.",
+			"injury": "Sering menjadi arteri terakhir yang masih terbuka di tungkai penyandang diabetes; flap fibula untuk rekonstruksi rahang diangkat dengan bertumpu pada arteri ini."
+		},
+		"dorsalis_pedis": {
+			"from": "Arteri tibialis anterior yang berganti nama di pergelangan kaki, melewati punggung kaki tepat di sisi luar tendon ekstensor halusis longus, di antara dua metatarsal pertama (arteri plantaris profunda) untuk melengkapi arkus plantaris.",
+			"supplies": "Punggung kaki (arteri tarsalis lateralis dan arkuata, arteri metatarsal dorsal dan digitalis dorsal) serta arkus plantaris.",
+			"injury": "Denyut kaki yang lain, teraba di punggung kaki di samping tendon ibu jari kaki; pada sebagian orang sehat denyut ini sama sekali tidak teraba."
+		},
+		"dp_trunk": {
+			"from": "Arteri tibialis anterior di pergelangan kaki, melewati punggung kaki.",
+			"supplies": "Memberi arteri tarsalis lateralis dan arkuata, lalu menyelam ke telapak kaki."
+		},
+		"lateral_tarsal": {
+			"from": "Arteri dorsalis pedis dekat pergelangan kaki, ke luar di bawah ekstensor jari kaki yang pendek.",
+			"supplies": "Tulang-tulang tarsal sisi luar dan ekstensor digitorum brevis."
+		},
+		"arcuate_a": {
+			"from": "Arteri dorsalis pedis di pangkal metatarsal, melengkung ke luar di atasnya; arteri metatarsal dorsalnya berjalan ke selaput jari kaki dan bercabang menjadi arteri digitalis dorsal.",
+			"supplies": "Punggung kaki dan punggung jari-jari kaki."
+		},
+		"deep_plantar_a": {
+			"from": "Ujung arteri dorsalis pedis, lurus turun di antara metatarsal pertama dan kedua ke telapak kaki.",
+			"supplies": "Melengkapi arkus plantaris dengan bergabung dengan arteri plantaris lateralis, dan memasok ibu jari kaki."
+		},
+		"plantar": {
+			"from": "Arteri tibialis posterior yang bercabang di bawah retinakulum fleksor di belakang mata kaki dalam: arteri plantaris medialis di sepanjang telapak sisi dalam, arteri plantaris lateralis menyeberang ke sisi luar lalu melengkung kembali ke dalam sebagai arkus plantaris, yang disambung oleh arteri plantaris profunda dari punggung kaki.",
+			"supplies": "Telapak dan jari-jari kaki: arkus plantaris memberi arteri metatarsal plantaris yang bercabang menjadi arteri digitalis jari-jari kaki.",
+			"injury": "Telapak kaki dipasok dari arteri tibialis posterior, sehingga bila arteri itu tersumbat (seperti yang sering terjadi pada diabetes), ulkus di telapak kaki sulit sembuh."
+		},
+		"medial_plantar_a": {
+			"from": "Arteri tibialis posterior di bawah retinakulum fleksor, cabang yang lebih kecil, di sepanjang telapak sisi dalam di bawah abduktor halusis.",
+			"supplies": "Telapak sisi dalam dan ibu jari kaki."
+		},
+		"lateral_plantar_a": {
+			"from": "Arteri tibialis posterior, cabang yang lebih besar, menyilang miring di telapak sampai pangkal metatarsal kelima, lalu melengkung ke dalam sebagai arkus plantaris.",
+			"supplies": "Telapak sisi luar dan jari-jari kaki yang kecil; arkus plantaris."
+		},
+		"plantar_arch": {
+			"from": "Arteri plantaris lateralis yang melengkung melintasi pangkal metatarsal, dilengkapi oleh arteri plantaris profunda; empat arteri metatarsal plantaris berjalan ke depan, terhubung dengan yang dorsal (cabang perforans), dan bercabang menjadi arteri digitalis plantaris komunis dan propria.",
+			"supplies": "Jari-jari kaki dan bagian depan telapak kaki."
+		},
+		"popliteal_v": {
+			"from": "Vena tibialis anterior dan posterior yang bergabung di tepi bawah popliteus, naik melalui fossa di antara arteri (di dalam) dan saraf tibialis (di superfisial), menjadi vena femoralis di hiatus adduktorius. Vena ini menerima vena safena parva.",
+			"drains": "Seluruh tungkai di bawah lutut.",
+			"injury": "Salah satu vena dalam yang diperiksa dengan USG untuk mencari bekuan (trombosis vena dalam); kista Baker dapat menekannya."
+		},
+		"small_saphenous": {
+			"from": "Ujung luar arkus vena dorsalis pedis, di belakang mata kaki luar, naik di garis tengah betis bersama saraf suralis, menembus fasia dan berakhir di vena poplitea di belakang lutut.",
+			"drains": "Kulit sisi luar kaki dan bagian belakang betis.",
+			"injury": "Katupnya yang gagal menyebabkan varises di bagian belakang betis; saraf suralis di sampingnya berisiko cedera saat vena ini dicabut (stripping)."
+		},
+		"deep_leg_v": {
+			"from": "Pasangan vena di samping arteri tibialis anterior, tibialis posterior, dan fibularis, dari kaki naik untuk bergabung menjadi vena poplitea; berkatup, dan diperas kosong oleh pompa otot betis di setiap langkah.",
+			"drains": "Betis bagian dalam dan kaki.",
+			"injury": "Tempat trombosis vena dalam biasanya bermula (di betis, setelah imobilisasi, operasi, penerbangan panjang, atau pada pemakaian pil KB); bekuan yang tumbuh naik melewati lutut dapat terbawa ke paru-paru."
+		},
+		"genicular_v": {
+			"from": "Memutari lutut bersama arteri genikularis, ke vena poplitea.",
+			"drains": "Sendi lutut."
+		},
+		"dorsal_venous_arch": {
+			"from": "Vena digitalis dorsal dan vena metatarsal jari-jari kaki yang bergabung membentuk arkus di atas metatarsal di punggung kaki; ujung dalamnya menjadi vena safena magna, ujung luarnya vena safena parva.",
+			"drains": "Jari-jari kaki dan punggung kaki.",
+			"injury": "Terlihat di punggung kaki dan dipakai untuk kanula bila vena lengan tidak bisa dipakai."
+		},
+		"plantar_v": {
+			"from": "Vena digitalis plantaris dan vena metatarsal plantaris ke arkus vena plantaris profunda, lalu vena plantaris medialis dan lateralis di belakang mata kaki dalam ke vena tibialis posterior.",
+			"drains": "Telapak kaki.",
+			"injury": "Pleksus vena plantaris adalah sebuah pompa: diperas di setiap langkah, pleksus ini mendorong darah naik ke tungkai, salah satu alasan berjalan kaki membantu mencegah trombosis vena dalam."
+		}
+	}
+}

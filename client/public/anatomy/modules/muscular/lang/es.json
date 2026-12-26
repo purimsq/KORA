@@ -1,0 +1,2364 @@
+{
+	"ui": {
+		"canvas_aria": "Músculos en 3D. Arrastra para girar, desplázate o pellizca para hacer zoom, haz clic en un músculo para seleccionarlo.",
+		"loading_name": "Músculos",
+		"sub": "Aprende todos los músculos del cuerpo",
+		"review_hint": "Haz clic en cualquier músculo para ver su nombre.",
+		"voice_title": "Comandos de voz (V), solo en inglés. Di una zona, como «left leg», «back», «glutes» o «whole body».",
+		"layer_2": "Medio",
+		"layer_3": "Profundo",
+		"layer_4": "Fondo",
+		"layer_1_title": "Todos los músculos (L)",
+		"layer_2_title": "Quitar los músculos externos (L)",
+		"layer_3_title": "Solo los músculos profundos (L)",
+		"layer_4_title": "Solo los músculos más internos, bajo los profundos, como el psoas (L)",
+		"xray_title": "Ver a través de los músculos y hacer clic en los de debajo (X)",
+		"peel_title": "Haz clic en un músculo para ocultarlo y ver lo que hay debajo. Mayús+clic hace lo mismo.",
+		"bones_title": "Mostrar u ocultar el esqueleto bajo los músculos (B)",
+		"view_hint_narrow": "El zoom solo mueve la cámara; el cuestionario sigue. Las capas quitan los músculos externos. Rayos X te deja tocar los músculos de debajo. El modo ocultar oculta el músculo que tocas.",
+		"bones": "Músculos",
+		"set_names": "Principales 112",
+		"set_all": "Todos 208",
+		"set_hint_names": "Los 112 músculos que un curso básico de anatomía pide conocer.",
+		"set_hint_all": "Cada músculo del modelo, 208 en total, con las cabezas del deltoides, el tríceps, los isquiotibiales y otros preguntadas por separado.",
+		"find_bone": "Encuentra un músculo",
+		"search_ph": "p. ej. dorsal ancho, sóleo, manguito rotador",
+		"what_all": "Cambiar a los 208",
+		"what_names": "Cambiar a los 112 principales",
+		"ctx_tooth": "Eso es un diente, no un músculo.",
+		"ctx_cartilage": "Eso es cartílago costal, que une una costilla al esternón. No es un músculo.",
+		"ctx_disc": "Eso es un disco de cartílago entre vértebras, no un músculo.",
+		"ctx_other": "Eso no es uno de los músculos.",
+		"thats_the_reveal": "Has hecho clic en: {name}. Haz clic en el músculo que brilla.",
+		"show_hidden": {
+			"one": "Mostrar {n} músculo oculto",
+			"other": "Mostrar {n} músculos ocultos"
+		},
+		"zoom_head": "Cabeza",
+		"zoom_abs": "Abdomen",
+		"zoom_back": "Espalda",
+		"zoom_shoulders": "Hombros",
+		"zoom_glutes": "Glúteos",
+		"zoom_thighs": "Muslos",
+		"zoom_calves": "Pantorrillas",
+		"zoom_face": "Cara",
+		"one_thigh": [
+			"Muslo izquierdo",
+			"Muslo derecho"
+		],
+		"one_calf": [
+			"Pantorrilla izquierda",
+			"Pantorrilla derecha"
+		],
+		"voice_listening": "Escuchando… di «left leg», «back», «glutes», «whole body»",
+		"study_meta": "{i} de {n} · ← → para avanzar, o haz clic en un músculo",
+		"no_bones": "No hay músculos en esta selección",
+		"reveal_eyebrow": "Aquí está. Haz clic en el músculo que brilla",
+		"hint_study": "Recorre los músculos con las flechas o haz clic en cualquiera para ver su nombre y lo que hace. Sin puntuación.",
+		"hint_practice": "Encuentra cada músculo. Los fallos vuelven unas preguntas después hasta que aciertes.",
+		"hint_test": "Cada músculo una vez, con tiempo, sin ayuda. Tu mejor marca se guarda en este navegador.",
+		"hints_hint_on": "Los nombres incluyen nombres comunes y de gimnasio, como «Dorsal ancho (dorsales)» y «Gastrocnemio (gemelos)».",
+		"hints_hint_off": "Solo nombres anatómicos, como «Dorsal ancho» y «Gastrocnemio».",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (otra vez para izquierda, luego derecha) · <kbd>Esc</kbd> quitar selección, luego alejar · <kbd>L</kbd> quitar una capa · <kbd>V</kbd> comandos de voz · <kbd>H</kbd> pistas · <kbd>X</kbd> rayos X · <kbd>B</kbd> huesos · <kbd>C</kbd> vista limpia · <kbd>R</kbd> restablecer vista",
+		"peel_on": "Modo ocultar activado: al hacer clic en un músculo se oculta.",
+		"layer_toast": [
+			"Capas: todos los músculos",
+			"Capas: sin los músculos externos",
+			"Capas: solo los músculos profundos",
+			"Capas: solo los músculos más internos"
+		],
+		"trained": "Se entrena con:"
+	},
+	"units": {
+		"frontalis": [
+			"Frontal (músculo de la frente)",
+			"Frontal"
+		],
+		"occipitalis": [
+			"Occipital"
+		],
+		"temporoparietalis": [
+			"Temporoparietal"
+		],
+		"orbicularis_oculi": [
+			"Orbicular del ojo (cierra el ojo)",
+			"Orbicular del ojo"
+		],
+		"corrugator": [
+			"Corrugador superciliar (músculo del ceño)",
+			"Corrugador superciliar"
+		],
+		"procerus": [
+			"Prócer"
+		],
+		"nasalis": [
+			"Nasal"
+		],
+		"depressor_septi": [
+			"Depresor del tabique nasal"
+		],
+		"llsan": [
+			"Elevador del labio superior y del ala de la nariz"
+		],
+		"lls": [
+			"Elevador del labio superior"
+		],
+		"zyg_minor": [
+			"Cigomático menor"
+		],
+		"zyg_major": [
+			"Cigomático mayor (músculo de la sonrisa)",
+			"Cigomático mayor"
+		],
+		"lao": [
+			"Elevador del ángulo de la boca"
+		],
+		"risorius": [
+			"Risorio"
+		],
+		"orbicularis_oris": [
+			"Orbicular de la boca (músculo de los labios)",
+			"Orbicular de la boca"
+		],
+		"buccinator": [
+			"Buccinador (músculo de la mejilla)",
+			"Buccinador"
+		],
+		"dao": [
+			"Depresor del ángulo de la boca"
+		],
+		"dli": [
+			"Depresor del labio inferior"
+		],
+		"mentalis": [
+			"Mentoniano (músculo del mentón)",
+			"Mentoniano"
+		],
+		"lps": [
+			"Elevador del párpado superior (levanta el párpado)",
+			"Elevador del párpado superior"
+		],
+		"sup_rectus": [
+			"Recto superior"
+		],
+		"inf_rectus": [
+			"Recto inferior"
+		],
+		"med_rectus": [
+			"Recto medial"
+		],
+		"lat_rectus": [
+			"Recto lateral"
+		],
+		"sup_oblique": [
+			"Oblicuo superior"
+		],
+		"inf_oblique": [
+			"Oblicuo inferior"
+		],
+		"masseter": [
+			"Masetero (músculo de la mandíbula)",
+			"Masetero"
+		],
+		"temporalis": [
+			"Temporal"
+		],
+		"med_pterygoid": [
+			"Pterigoideo medial"
+		],
+		"lat_pterygoid": [
+			"Pterigoideo lateral"
+		],
+		"genioglossus": [
+			"Geniogloso (músculo de la lengua)",
+			"Geniogloso"
+		],
+		"hyoglossus": [
+			"Hiogloso (músculo de la lengua)",
+			"Hiogloso"
+		],
+		"platysma": [
+			"Platisma"
+		],
+		"scm": [
+			"Esternocleidomastoideo"
+		],
+		"digastric": [
+			"Digástrico"
+		],
+		"mylohyoid": [
+			"Milohioideo"
+		],
+		"stylohyoid": [
+			"Estilohioideo"
+		],
+		"geniohyoid": [
+			"Geniohioideo"
+		],
+		"sternohyoid": [
+			"Esternohioideo"
+		],
+		"omohyoid": [
+			"Omohioideo"
+		],
+		"sternothyroid": [
+			"Esternotiroideo"
+		],
+		"thyrohyoid": [
+			"Tirohioideo"
+		],
+		"scalene_ant": [
+			"Escaleno anterior"
+		],
+		"scalene_mid": [
+			"Escaleno medio"
+		],
+		"scalene_post": [
+			"Escaleno posterior"
+		],
+		"longus_colli": [
+			"Largo del cuello"
+		],
+		"longus_capitis": [
+			"Largo de la cabeza"
+		],
+		"rca": [
+			"Recto anterior de la cabeza"
+		],
+		"rcl": [
+			"Recto lateral de la cabeza"
+		],
+		"sup_constrictor": [
+			"Constrictor superior de la faringe"
+		],
+		"mid_constrictor": [
+			"Constrictor medio de la faringe"
+		],
+		"inf_constrictor": [
+			"Constrictor inferior de la faringe"
+		],
+		"stylopharyngeus": [
+			"Estilofaríngeo"
+		],
+		"palatopharyngeus": [
+			"Palatofaríngeo"
+		],
+		"cricothyroid": [
+			"Cricotiroideo"
+		],
+		"thyroarytenoid": [
+			"Tiroaritenoideo"
+		],
+		"oblique_arytenoid": [
+			"Aritenoideo oblicuo, porción ariepiglótica"
+		],
+		"transverse_arytenoid": [
+			"Aritenoideo transverso"
+		],
+		"lat_cricoarytenoid": [
+			"Cricoaritenoideo lateral"
+		],
+		"post_cricoarytenoid": [
+			"Cricoaritenoideo posterior"
+		],
+		"pec_major_clav": [
+			"Pectoral mayor, porción clavicular (pecho alto)",
+			"Pectoral mayor, porción clavicular"
+		],
+		"pec_major_stern": [
+			"Pectoral mayor, porción esternocostal (pectorales)",
+			"Pectoral mayor, porción esternocostal"
+		],
+		"pec_minor": [
+			"Pectoral menor"
+		],
+		"subclavius": [
+			"Subclavio"
+		],
+		"serratus_ant": [
+			"Serrato anterior (músculo del boxeador)",
+			"Serrato anterior"
+		],
+		"ext_intercostals": [
+			"Intercostales externos"
+		],
+		"int_intercostals": [
+			"Intercostales internos"
+		],
+		"innermost_intercostals": [
+			"Intercostales íntimos"
+		],
+		"transversus_thoracis": [
+			"Transverso del tórax"
+		],
+		"levatores_costarum": [
+			"Elevadores de las costillas"
+		],
+		"diaphragm": [
+			"Diafragma (músculo de la respiración)",
+			"Diafragma"
+		],
+		"rectus_abdominis": [
+			"Recto del abdomen (la tableta)",
+			"Recto del abdomen"
+		],
+		"ext_oblique": [
+			"Oblicuo externo del abdomen (oblicuos)",
+			"Oblicuo externo del abdomen"
+		],
+		"int_oblique": [
+			"Oblicuo interno del abdomen (oblicuos)",
+			"Oblicuo interno del abdomen"
+		],
+		"transversus_abdominis": [
+			"Transverso del abdomen (core profundo)",
+			"Transverso del abdomen"
+		],
+		"pyramidalis": [
+			"Piramidal del abdomen"
+		],
+		"quadratus_lumborum": [
+			"Cuadrado lumbar"
+		],
+		"trap_upper": [
+			"Trapecio, porción descendente (trapecio superior)",
+			"Trapecio, porción descendente"
+		],
+		"trap_middle": [
+			"Trapecio, porción transversa (trapecio medio)",
+			"Trapecio, porción transversa"
+		],
+		"trap_lower": [
+			"Trapecio, porción ascendente (trapecio inferior)",
+			"Trapecio, porción ascendente"
+		],
+		"lat_dorsi": [
+			"Dorsal ancho (dorsales)",
+			"Dorsal ancho"
+		],
+		"rhomboid_major": [
+			"Romboides mayor (romboides)",
+			"Romboides mayor"
+		],
+		"rhomboid_minor": [
+			"Romboides menor (romboides)",
+			"Romboides menor"
+		],
+		"levator_scapulae": [
+			"Elevador de la escápula"
+		],
+		"serratus_post_sup": [
+			"Serrato posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serrato posterior inferior"
+		],
+		"splenius_capitis": [
+			"Esplenio de la cabeza"
+		],
+		"splenius_cervicis": [
+			"Esplenio del cuello"
+		],
+		"iliocostalis_lumb": [
+			"Iliocostal lumbar (erector de la columna)",
+			"Iliocostal lumbar"
+		],
+		"iliocostalis_thor": [
+			"Iliocostal torácico (erector de la columna)",
+			"Iliocostal torácico"
+		],
+		"iliocostalis_cerv": [
+			"Iliocostal cervical (erector de la columna)",
+			"Iliocostal cervical"
+		],
+		"longissimus_thor": [
+			"Longísimo torácico (erector de la columna)",
+			"Longísimo torácico"
+		],
+		"longissimus_cerv": [
+			"Longísimo cervical (erector de la columna)",
+			"Longísimo cervical"
+		],
+		"longissimus_cap": [
+			"Longísimo de la cabeza (erector de la columna)",
+			"Longísimo de la cabeza"
+		],
+		"spinalis_thor": [
+			"Espinoso torácico (erector de la columna)",
+			"Espinoso torácico"
+		],
+		"spinalis_cerv": [
+			"Espinoso cervical (erector de la columna)",
+			"Espinoso cervical"
+		],
+		"semispinalis_thor": [
+			"Semiespinoso torácico"
+		],
+		"semispinalis_cerv": [
+			"Semiespinoso cervical"
+		],
+		"semispinalis_cap": [
+			"Semiespinoso de la cabeza"
+		],
+		"multifidus": [
+			"Multífidos"
+		],
+		"rotatores": [
+			"Rotadores"
+		],
+		"interspinales": [
+			"Interespinosos"
+		],
+		"intertransversarii": [
+			"Intertransversos"
+		],
+		"rcp_major": [
+			"Recto posterior mayor de la cabeza"
+		],
+		"rcp_minor": [
+			"Recto posterior menor de la cabeza"
+		],
+		"oc_superior": [
+			"Oblicuo superior de la cabeza"
+		],
+		"oc_inferior": [
+			"Oblicuo inferior de la cabeza"
+		],
+		"levator_ani": [
+			"Elevador del ano"
+		],
+		"coccygeus": [
+			"Coccígeo"
+		],
+		"ext_anal_sphincter": [
+			"Esfínter externo del ano"
+		],
+		"delt_ant": [
+			"Deltoides, porción clavicular (deltoides anterior)",
+			"Deltoides, porción clavicular"
+		],
+		"delt_mid": [
+			"Deltoides, porción acromial (deltoides lateral)",
+			"Deltoides, porción acromial"
+		],
+		"delt_post": [
+			"Deltoides, porción espinal (deltoides posterior)",
+			"Deltoides, porción espinal"
+		],
+		"supraspinatus": [
+			"Supraespinoso (manguito rotador)",
+			"Supraespinoso"
+		],
+		"infraspinatus": [
+			"Infraespinoso (manguito rotador)",
+			"Infraespinoso"
+		],
+		"teres_minor": [
+			"Redondo menor (manguito rotador)",
+			"Redondo menor"
+		],
+		"subscapularis": [
+			"Subescapular (manguito rotador)",
+			"Subescapular"
+		],
+		"teres_major": [
+			"Redondo mayor"
+		],
+		"biceps_long": [
+			"Bíceps braquial, cabeza larga (bíceps)",
+			"Bíceps braquial, cabeza larga"
+		],
+		"biceps_short": [
+			"Bíceps braquial, cabeza corta (bíceps)",
+			"Bíceps braquial, cabeza corta"
+		],
+		"brachialis": [
+			"Braquial"
+		],
+		"coracobrachialis": [
+			"Coracobraquial"
+		],
+		"triceps_long": [
+			"Tríceps braquial, cabeza larga (tríceps)",
+			"Tríceps braquial, cabeza larga"
+		],
+		"triceps_lat": [
+			"Tríceps braquial, cabeza lateral (tríceps)",
+			"Tríceps braquial, cabeza lateral"
+		],
+		"triceps_med": [
+			"Tríceps braquial, cabeza medial (tríceps)",
+			"Tríceps braquial, cabeza medial"
+		],
+		"pronator_teres": [
+			"Pronador redondo"
+		],
+		"fcr": [
+			"Flexor radial del carpo (flexor de la muñeca)",
+			"Flexor radial del carpo"
+		],
+		"palmaris_longus": [
+			"Palmar largo"
+		],
+		"fcu": [
+			"Flexor cubital del carpo (flexor de la muñeca)",
+			"Flexor cubital del carpo"
+		],
+		"fds": [
+			"Flexor superficial de los dedos (flexor de los dedos)",
+			"Flexor superficial de los dedos"
+		],
+		"fdp": [
+			"Flexor profundo de los dedos (flexor de los dedos)",
+			"Flexor profundo de los dedos"
+		],
+		"fpl": [
+			"Flexor largo del pulgar"
+		],
+		"pronator_quadratus": [
+			"Pronador cuadrado"
+		],
+		"brachioradialis": [
+			"Braquiorradial"
+		],
+		"ecrl": [
+			"Extensor radial largo del carpo (extensor de la muñeca)",
+			"Extensor radial largo del carpo"
+		],
+		"ecrb": [
+			"Extensor radial corto del carpo (extensor de la muñeca)",
+			"Extensor radial corto del carpo"
+		],
+		"extensor_digitorum": [
+			"Extensor de los dedos",
+			"Extensor de los dedos"
+		],
+		"edm": [
+			"Extensor del meñique"
+		],
+		"ecu": [
+			"Extensor cubital del carpo (extensor de la muñeca)",
+			"Extensor cubital del carpo"
+		],
+		"anconeus": [
+			"Ancóneo"
+		],
+		"supinator": [
+			"Supinador"
+		],
+		"apl": [
+			"Abductor largo del pulgar"
+		],
+		"epb": [
+			"Extensor corto del pulgar"
+		],
+		"epl": [
+			"Extensor largo del pulgar"
+		],
+		"extensor_indicis": [
+			"Extensor del índice"
+		],
+		"apb": [
+			"Abductor corto del pulgar (eminencia tenar)",
+			"Abductor corto del pulgar"
+		],
+		"fpb": [
+			"Flexor corto del pulgar (eminencia tenar)",
+			"Flexor corto del pulgar"
+		],
+		"opponens_pollicis": [
+			"Oponente del pulgar (eminencia tenar)",
+			"Oponente del pulgar"
+		],
+		"adductor_pollicis": [
+			"Aductor del pulgar"
+		],
+		"adm_hand": [
+			"Abductor del meñique (mano, eminencia hipotenar)",
+			"Abductor del meñique (mano)"
+		],
+		"fdm_hand": [
+			"Flexor corto del meñique (mano, eminencia hipotenar)",
+			"Flexor corto del meñique (mano)"
+		],
+		"odm_hand": [
+			"Oponente del meñique (eminencia hipotenar)",
+			"Oponente del meñique"
+		],
+		"lumbricals_hand": [
+			"Lumbricales (mano)"
+		],
+		"dorsal_interossei_hand": [
+			"Interóseos dorsales (mano)"
+		],
+		"palmar_interossei": [
+			"Interóseos palmares"
+		],
+		"glute_max": [
+			"Glúteo mayor (glúteos)",
+			"Glúteo mayor"
+		],
+		"glute_med": [
+			"Glúteo medio (glúteos)",
+			"Glúteo medio"
+		],
+		"glute_min": [
+			"Glúteo menor (glúteos)",
+			"Glúteo menor"
+		],
+		"tfl": [
+			"Tensor de la fascia lata"
+		],
+		"piriformis": [
+			"Piriforme"
+		],
+		"sup_gemellus": [
+			"Gemelo superior"
+		],
+		"obturator_internus": [
+			"Obturador interno"
+		],
+		"inf_gemellus": [
+			"Gemelo inferior"
+		],
+		"quadratus_femoris": [
+			"Cuadrado femoral"
+		],
+		"obturator_externus": [
+			"Obturador externo"
+		],
+		"iliacus": [
+			"Ilíaco (flexor de la cadera)",
+			"Ilíaco"
+		],
+		"psoas_major": [
+			"Psoas mayor (flexor de la cadera)",
+			"Psoas mayor"
+		],
+		"rectus_femoris": [
+			"Recto femoral (cuádriceps)",
+			"Recto femoral"
+		],
+		"vastus_lateralis": [
+			"Vasto lateral (cuádriceps)",
+			"Vasto lateral"
+		],
+		"vastus_medialis": [
+			"Vasto medial (cuádriceps)",
+			"Vasto medial"
+		],
+		"vastus_intermedius": [
+			"Vasto intermedio (cuádriceps)",
+			"Vasto intermedio"
+		],
+		"sartorius": [
+			"Sartorio"
+		],
+		"gracilis": [
+			"Grácil (cara interna del muslo)",
+			"Grácil"
+		],
+		"pectineus": [
+			"Pectíneo (cara interna del muslo)",
+			"Pectíneo"
+		],
+		"adductor_longus": [
+			"Aductor largo (cara interna del muslo)",
+			"Aductor largo"
+		],
+		"adductor_brevis": [
+			"Aductor corto (cara interna del muslo)",
+			"Aductor corto"
+		],
+		"adductor_magnus": [
+			"Aductor mayor (cara interna del muslo)",
+			"Aductor mayor"
+		],
+		"biceps_femoris_long": [
+			"Bíceps femoral, cabeza larga (isquiotibiales)",
+			"Bíceps femoral, cabeza larga"
+		],
+		"biceps_femoris_short": [
+			"Bíceps femoral, cabeza corta (isquiotibiales)",
+			"Bíceps femoral, cabeza corta"
+		],
+		"semitendinosus": [
+			"Semitendinoso (isquiotibiales)",
+			"Semitendinoso"
+		],
+		"semimembranosus": [
+			"Semimembranoso (isquiotibiales)",
+			"Semimembranoso"
+		],
+		"tibialis_anterior": [
+			"Tibial anterior (músculo de la espinilla)",
+			"Tibial anterior"
+		],
+		"edl": [
+			"Extensor largo de los dedos"
+		],
+		"ehl": [
+			"Extensor largo del dedo gordo"
+		],
+		"fibularis_tertius": [
+			"Peroneo tercero"
+		],
+		"fibularis_longus": [
+			"Peroneo largo (fibular largo)",
+			"Peroneo largo"
+		],
+		"fibularis_brevis": [
+			"Peroneo corto (fibular corto)",
+			"Peroneo corto"
+		],
+		"gastroc_med": [
+			"Gastrocnemio, cabeza medial (pantorrilla)",
+			"Gastrocnemio, cabeza medial"
+		],
+		"gastroc_lat": [
+			"Gastrocnemio, cabeza lateral (pantorrilla)",
+			"Gastrocnemio, cabeza lateral"
+		],
+		"soleus": [
+			"Sóleo (pantorrilla)",
+			"Sóleo"
+		],
+		"plantaris": [
+			"Plantar delgado"
+		],
+		"popliteus": [
+			"Poplíteo"
+		],
+		"tibialis_posterior": [
+			"Tibial posterior"
+		],
+		"fdl": [
+			"Flexor largo de los dedos"
+		],
+		"fhl": [
+			"Flexor largo del dedo gordo"
+		],
+		"edb": [
+			"Extensor corto de los dedos"
+		],
+		"ehb": [
+			"Extensor corto del dedo gordo"
+		],
+		"abductor_hallucis": [
+			"Abductor del dedo gordo"
+		],
+		"fdb": [
+			"Flexor corto de los dedos"
+		],
+		"adm_foot": [
+			"Abductor del quinto dedo (pie)"
+		],
+		"quadratus_plantae": [
+			"Cuadrado plantar"
+		],
+		"lumbricals_foot": [
+			"Lumbricales (pie)"
+		],
+		"fhb": [
+			"Flexor corto del dedo gordo"
+		],
+		"adductor_hallucis": [
+			"Aductor del dedo gordo"
+		],
+		"fdm_foot": [
+			"Flexor corto del quinto dedo (pie)"
+		],
+		"odm_foot": [
+			"Oponente del quinto dedo (pie)"
+		],
+		"dorsal_interossei_foot": [
+			"Interóseos dorsales (pie)"
+		],
+		"plantar_interossei": [
+			"Interóseos plantares"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"Frontal (músculo de la frente)",
+			"Frontal"
+		],
+		"occipitalis": [
+			"Occipital"
+		],
+		"temporoparietalis": [
+			"Temporoparietal"
+		],
+		"orbicularis_oculi": [
+			"Orbicular del ojo (cierra el ojo)",
+			"Orbicular del ojo"
+		],
+		"corrugator": [
+			"Corrugador superciliar (músculo del ceño)",
+			"Corrugador superciliar"
+		],
+		"procerus": [
+			"Prócer"
+		],
+		"nasalis": [
+			"Nasal"
+		],
+		"depressor_septi": [
+			"Depresor del tabique nasal"
+		],
+		"llsan": [
+			"Elevador del labio superior y del ala de la nariz"
+		],
+		"lls": [
+			"Elevador del labio superior"
+		],
+		"zyg_minor": [
+			"Cigomático menor"
+		],
+		"zyg_major": [
+			"Cigomático mayor (músculo de la sonrisa)",
+			"Cigomático mayor"
+		],
+		"lao": [
+			"Elevador del ángulo de la boca"
+		],
+		"risorius": [
+			"Risorio"
+		],
+		"orbicularis_oris": [
+			"Orbicular de la boca (músculo de los labios)",
+			"Orbicular de la boca"
+		],
+		"buccinator": [
+			"Buccinador (músculo de la mejilla)",
+			"Buccinador"
+		],
+		"dao": [
+			"Depresor del ángulo de la boca"
+		],
+		"dli": [
+			"Depresor del labio inferior"
+		],
+		"mentalis": [
+			"Mentoniano (músculo del mentón)",
+			"Mentoniano"
+		],
+		"lps": [
+			"Elevador del párpado superior (levanta el párpado)",
+			"Elevador del párpado superior"
+		],
+		"sup_rectus": [
+			"Recto superior"
+		],
+		"inf_rectus": [
+			"Recto inferior"
+		],
+		"med_rectus": [
+			"Recto medial"
+		],
+		"lat_rectus": [
+			"Recto lateral"
+		],
+		"sup_oblique": [
+			"Oblicuo superior"
+		],
+		"inf_oblique": [
+			"Oblicuo inferior"
+		],
+		"masseter": [
+			"Masetero (músculo de la mandíbula)",
+			"Masetero"
+		],
+		"temporalis": [
+			"Temporal"
+		],
+		"med_pterygoid": [
+			"Pterigoideo medial"
+		],
+		"lat_pterygoid": [
+			"Pterigoideo lateral"
+		],
+		"genioglossus": [
+			"Geniogloso (músculo de la lengua)",
+			"Geniogloso"
+		],
+		"hyoglossus": [
+			"Hiogloso (músculo de la lengua)",
+			"Hiogloso"
+		],
+		"platysma": [
+			"Platisma"
+		],
+		"scm": [
+			"Esternocleidomastoideo"
+		],
+		"digastric": [
+			"Digástrico"
+		],
+		"mylohyoid": [
+			"Milohioideo"
+		],
+		"stylohyoid": [
+			"Estilohioideo"
+		],
+		"geniohyoid": [
+			"Geniohioideo"
+		],
+		"sternohyoid": [
+			"Esternohioideo"
+		],
+		"omohyoid": [
+			"Omohioideo"
+		],
+		"sternothyroid": [
+			"Esternotiroideo"
+		],
+		"thyrohyoid": [
+			"Tirohioideo"
+		],
+		"scalene_ant": [
+			"Escaleno anterior"
+		],
+		"scalene_mid": [
+			"Escaleno medio"
+		],
+		"scalene_post": [
+			"Escaleno posterior"
+		],
+		"longus_colli": [
+			"Largo del cuello"
+		],
+		"longus_capitis": [
+			"Largo de la cabeza"
+		],
+		"rca": [
+			"Recto anterior de la cabeza"
+		],
+		"rcl": [
+			"Recto lateral de la cabeza"
+		],
+		"sup_constrictor": [
+			"Constrictor superior de la faringe"
+		],
+		"mid_constrictor": [
+			"Constrictor medio de la faringe"
+		],
+		"inf_constrictor": [
+			"Constrictor inferior de la faringe"
+		],
+		"stylopharyngeus": [
+			"Estilofaríngeo"
+		],
+		"palatopharyngeus": [
+			"Palatofaríngeo"
+		],
+		"cricothyroid": [
+			"Cricotiroideo"
+		],
+		"thyroarytenoid": [
+			"Tiroaritenoideo"
+		],
+		"oblique_arytenoid": [
+			"Aritenoideo oblicuo, porción ariepiglótica"
+		],
+		"transverse_arytenoid": [
+			"Aritenoideo transverso"
+		],
+		"lat_cricoarytenoid": [
+			"Cricoaritenoideo lateral"
+		],
+		"post_cricoarytenoid": [
+			"Cricoaritenoideo posterior"
+		],
+		"pec_major": [
+			"Pectoral mayor (pectorales)",
+			"Pectoral mayor"
+		],
+		"pec_minor": [
+			"Pectoral menor"
+		],
+		"subclavius": [
+			"Subclavio"
+		],
+		"serratus_ant": [
+			"Serrato anterior (músculo del boxeador)",
+			"Serrato anterior"
+		],
+		"ext_intercostals": [
+			"Intercostales externos"
+		],
+		"int_intercostals": [
+			"Intercostales internos"
+		],
+		"innermost_intercostals": [
+			"Intercostales íntimos"
+		],
+		"transversus_thoracis": [
+			"Transverso del tórax"
+		],
+		"levatores_costarum": [
+			"Elevadores de las costillas"
+		],
+		"diaphragm": [
+			"Diafragma (músculo de la respiración)",
+			"Diafragma"
+		],
+		"rectus_abdominis": [
+			"Recto del abdomen (la tableta)",
+			"Recto del abdomen"
+		],
+		"ext_oblique": [
+			"Oblicuo externo del abdomen (oblicuos)",
+			"Oblicuo externo del abdomen"
+		],
+		"int_oblique": [
+			"Oblicuo interno del abdomen (oblicuos)",
+			"Oblicuo interno del abdomen"
+		],
+		"transversus_abdominis": [
+			"Transverso del abdomen (core profundo)",
+			"Transverso del abdomen"
+		],
+		"pyramidalis": [
+			"Piramidal del abdomen"
+		],
+		"quadratus_lumborum": [
+			"Cuadrado lumbar"
+		],
+		"trapezius": [
+			"Trapecio (trapecios)",
+			"Trapecio"
+		],
+		"lat_dorsi": [
+			"Dorsal ancho (dorsales)",
+			"Dorsal ancho"
+		],
+		"rhomboid_major": [
+			"Romboides mayor (romboides)",
+			"Romboides mayor"
+		],
+		"rhomboid_minor": [
+			"Romboides menor (romboides)",
+			"Romboides menor"
+		],
+		"levator_scapulae": [
+			"Elevador de la escápula"
+		],
+		"serratus_post_sup": [
+			"Serrato posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serrato posterior inferior"
+		],
+		"splenius_capitis": [
+			"Esplenio de la cabeza"
+		],
+		"splenius_cervicis": [
+			"Esplenio del cuello"
+		],
+		"iliocostalis": [
+			"Iliocostal (erector de la columna)",
+			"Iliocostal"
+		],
+		"longissimus": [
+			"Longísimo (erector de la columna)",
+			"Longísimo"
+		],
+		"spinalis": [
+			"Espinoso (erector de la columna)",
+			"Espinoso"
+		],
+		"semispinalis": [
+			"Semiespinoso"
+		],
+		"multifidus": [
+			"Multífidos"
+		],
+		"rotatores": [
+			"Rotadores"
+		],
+		"interspinales": [
+			"Interespinosos"
+		],
+		"intertransversarii": [
+			"Intertransversos"
+		],
+		"rcp_major": [
+			"Recto posterior mayor de la cabeza"
+		],
+		"rcp_minor": [
+			"Recto posterior menor de la cabeza"
+		],
+		"oc_superior": [
+			"Oblicuo superior de la cabeza"
+		],
+		"oc_inferior": [
+			"Oblicuo inferior de la cabeza"
+		],
+		"levator_ani": [
+			"Elevador del ano"
+		],
+		"coccygeus": [
+			"Coccígeo"
+		],
+		"ext_anal_sphincter": [
+			"Esfínter externo del ano"
+		],
+		"deltoid": [
+			"Deltoides (el hombro)",
+			"Deltoides"
+		],
+		"supraspinatus": [
+			"Supraespinoso (manguito rotador)",
+			"Supraespinoso"
+		],
+		"infraspinatus": [
+			"Infraespinoso (manguito rotador)",
+			"Infraespinoso"
+		],
+		"teres_minor": [
+			"Redondo menor (manguito rotador)",
+			"Redondo menor"
+		],
+		"subscapularis": [
+			"Subescapular (manguito rotador)",
+			"Subescapular"
+		],
+		"teres_major": [
+			"Redondo mayor"
+		],
+		"biceps": [
+			"Bíceps braquial (bíceps)",
+			"Bíceps braquial"
+		],
+		"brachialis": [
+			"Braquial"
+		],
+		"coracobrachialis": [
+			"Coracobraquial"
+		],
+		"triceps": [
+			"Tríceps braquial (tríceps)",
+			"Tríceps braquial"
+		],
+		"pronator_teres": [
+			"Pronador redondo"
+		],
+		"fcr": [
+			"Flexor radial del carpo (flexor de la muñeca)",
+			"Flexor radial del carpo"
+		],
+		"palmaris_longus": [
+			"Palmar largo"
+		],
+		"fcu": [
+			"Flexor cubital del carpo (flexor de la muñeca)",
+			"Flexor cubital del carpo"
+		],
+		"fds": [
+			"Flexor superficial de los dedos (flexor de los dedos)",
+			"Flexor superficial de los dedos"
+		],
+		"fdp": [
+			"Flexor profundo de los dedos (flexor de los dedos)",
+			"Flexor profundo de los dedos"
+		],
+		"fpl": [
+			"Flexor largo del pulgar"
+		],
+		"pronator_quadratus": [
+			"Pronador cuadrado"
+		],
+		"brachioradialis": [
+			"Braquiorradial"
+		],
+		"ecrl": [
+			"Extensor radial largo del carpo (extensor de la muñeca)",
+			"Extensor radial largo del carpo"
+		],
+		"ecrb": [
+			"Extensor radial corto del carpo (extensor de la muñeca)",
+			"Extensor radial corto del carpo"
+		],
+		"extensor_digitorum": [
+			"Extensor de los dedos",
+			"Extensor de los dedos"
+		],
+		"edm": [
+			"Extensor del meñique"
+		],
+		"ecu": [
+			"Extensor cubital del carpo (extensor de la muñeca)",
+			"Extensor cubital del carpo"
+		],
+		"anconeus": [
+			"Ancóneo"
+		],
+		"supinator": [
+			"Supinador"
+		],
+		"apl": [
+			"Abductor largo del pulgar"
+		],
+		"epb": [
+			"Extensor corto del pulgar"
+		],
+		"epl": [
+			"Extensor largo del pulgar"
+		],
+		"extensor_indicis": [
+			"Extensor del índice"
+		],
+		"apb": [
+			"Abductor corto del pulgar (eminencia tenar)",
+			"Abductor corto del pulgar"
+		],
+		"fpb": [
+			"Flexor corto del pulgar (eminencia tenar)",
+			"Flexor corto del pulgar"
+		],
+		"opponens_pollicis": [
+			"Oponente del pulgar (eminencia tenar)",
+			"Oponente del pulgar"
+		],
+		"adductor_pollicis": [
+			"Aductor del pulgar"
+		],
+		"adm_hand": [
+			"Abductor del meñique (mano, eminencia hipotenar)",
+			"Abductor del meñique (mano)"
+		],
+		"fdm_hand": [
+			"Flexor corto del meñique (mano, eminencia hipotenar)",
+			"Flexor corto del meñique (mano)"
+		],
+		"odm_hand": [
+			"Oponente del meñique (eminencia hipotenar)",
+			"Oponente del meñique"
+		],
+		"lumbricals_hand": [
+			"Lumbricales (mano)"
+		],
+		"dorsal_interossei_hand": [
+			"Interóseos dorsales (mano)"
+		],
+		"palmar_interossei": [
+			"Interóseos palmares"
+		],
+		"glute_max": [
+			"Glúteo mayor (glúteos)",
+			"Glúteo mayor"
+		],
+		"glute_med": [
+			"Glúteo medio (glúteos)",
+			"Glúteo medio"
+		],
+		"glute_min": [
+			"Glúteo menor (glúteos)",
+			"Glúteo menor"
+		],
+		"tfl": [
+			"Tensor de la fascia lata"
+		],
+		"piriformis": [
+			"Piriforme"
+		],
+		"sup_gemellus": [
+			"Gemelo superior"
+		],
+		"obturator_internus": [
+			"Obturador interno"
+		],
+		"inf_gemellus": [
+			"Gemelo inferior"
+		],
+		"quadratus_femoris": [
+			"Cuadrado femoral"
+		],
+		"obturator_externus": [
+			"Obturador externo"
+		],
+		"iliacus": [
+			"Ilíaco (flexor de la cadera)",
+			"Ilíaco"
+		],
+		"psoas_major": [
+			"Psoas mayor (flexor de la cadera)",
+			"Psoas mayor"
+		],
+		"rectus_femoris": [
+			"Recto femoral (cuádriceps)",
+			"Recto femoral"
+		],
+		"vastus_lateralis": [
+			"Vasto lateral (cuádriceps)",
+			"Vasto lateral"
+		],
+		"vastus_medialis": [
+			"Vasto medial (cuádriceps)",
+			"Vasto medial"
+		],
+		"vastus_intermedius": [
+			"Vasto intermedio (cuádriceps)",
+			"Vasto intermedio"
+		],
+		"sartorius": [
+			"Sartorio"
+		],
+		"gracilis": [
+			"Grácil (cara interna del muslo)",
+			"Grácil"
+		],
+		"pectineus": [
+			"Pectíneo (cara interna del muslo)",
+			"Pectíneo"
+		],
+		"adductor_longus": [
+			"Aductor largo (cara interna del muslo)",
+			"Aductor largo"
+		],
+		"adductor_brevis": [
+			"Aductor corto (cara interna del muslo)",
+			"Aductor corto"
+		],
+		"adductor_magnus": [
+			"Aductor mayor (cara interna del muslo)",
+			"Aductor mayor"
+		],
+		"biceps_femoris": [
+			"Bíceps femoral (isquiotibiales)",
+			"Bíceps femoral"
+		],
+		"semitendinosus": [
+			"Semitendinoso (isquiotibiales)",
+			"Semitendinoso"
+		],
+		"semimembranosus": [
+			"Semimembranoso (isquiotibiales)",
+			"Semimembranoso"
+		],
+		"tibialis_anterior": [
+			"Tibial anterior (músculo de la espinilla)",
+			"Tibial anterior"
+		],
+		"edl": [
+			"Extensor largo de los dedos"
+		],
+		"ehl": [
+			"Extensor largo del dedo gordo"
+		],
+		"fibularis_tertius": [
+			"Peroneo tercero"
+		],
+		"fibularis_longus": [
+			"Peroneo largo (fibular largo)",
+			"Peroneo largo"
+		],
+		"fibularis_brevis": [
+			"Peroneo corto (fibular corto)",
+			"Peroneo corto"
+		],
+		"gastrocnemius": [
+			"Gastrocnemio (gemelos)",
+			"Gastrocnemio"
+		],
+		"soleus": [
+			"Sóleo (pantorrilla)",
+			"Sóleo"
+		],
+		"plantaris": [
+			"Plantar delgado"
+		],
+		"popliteus": [
+			"Poplíteo"
+		],
+		"tibialis_posterior": [
+			"Tibial posterior"
+		],
+		"fdl": [
+			"Flexor largo de los dedos"
+		],
+		"fhl": [
+			"Flexor largo del dedo gordo"
+		],
+		"edb": [
+			"Extensor corto de los dedos"
+		],
+		"ehb": [
+			"Extensor corto del dedo gordo"
+		],
+		"abductor_hallucis": [
+			"Abductor del dedo gordo"
+		],
+		"fdb": [
+			"Flexor corto de los dedos"
+		],
+		"adm_foot": [
+			"Abductor del quinto dedo (pie)"
+		],
+		"quadratus_plantae": [
+			"Cuadrado plantar"
+		],
+		"lumbricals_foot": [
+			"Lumbricales (pie)"
+		],
+		"fhb": [
+			"Flexor corto del dedo gordo"
+		],
+		"adductor_hallucis": [
+			"Aductor del dedo gordo"
+		],
+		"fdm_foot": [
+			"Flexor corto del quinto dedo (pie)"
+		],
+		"odm_foot": [
+			"Oponente del quinto dedo (pie)"
+		],
+		"dorsal_interossei_foot": [
+			"Interóseos dorsales (pie)"
+		],
+		"plantar_interossei": [
+			"Interóseos plantares"
+		]
+	},
+	"regions": {
+		"head": "Cabeza",
+		"neck": "Cuello",
+		"torso": "Tronco",
+		"arm": "Brazo",
+		"leg": "Pierna"
+	},
+	"subs": {
+		"face": "Cara",
+		"eye": "Ojo",
+		"jaw": "Mandíbula y lengua",
+		"neck": "Cuello",
+		"throat": "Garganta",
+		"chest": "Tórax",
+		"abs": "Abdomen",
+		"back": "Espalda alta",
+		"deepback": "Espalda profunda",
+		"pelvicfloor": "Suelo pélvico",
+		"shoulder": "Hombro",
+		"upperarm": "Brazo",
+		"forearm": "Antebrazo",
+		"hand": "Mano",
+		"hip": "Cadera y glúteos",
+		"thigh": "Muslo",
+		"lowerleg": "Pierna (bajo la rodilla)",
+		"foot": "Pie"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "Hueso frontal",
+		"b_parietal_l": "Hueso parietal izquierdo",
+		"b_parietal_r": "Hueso parietal derecho",
+		"b_temporal_l": "Hueso temporal izquierdo",
+		"b_temporal_r": "Hueso temporal derecho",
+		"b_occipital": "Hueso occipital",
+		"b_sphenoid": "Hueso esfenoides",
+		"b_ethmoid": "Hueso etmoides",
+		"b_nasal_l": "Hueso nasal izquierdo",
+		"b_nasal_r": "Hueso nasal derecho",
+		"b_lacrimal_l": "Hueso lagrimal izquierdo",
+		"b_lacrimal_r": "Hueso lagrimal derecho",
+		"b_zygomatic_l": "Hueso cigomático izquierdo (pómulo)",
+		"b_zygomatic_r": "Hueso cigomático derecho (pómulo)",
+		"b_maxilla_l": "Maxilar izquierdo",
+		"b_maxilla_r": "Maxilar derecho",
+		"b_palatine_l": "Hueso palatino izquierdo",
+		"b_palatine_r": "Hueso palatino derecho",
+		"b_inf_concha_l": "Cornete nasal inferior izquierdo",
+		"b_inf_concha_r": "Cornete nasal inferior derecho",
+		"b_vomer": "Vómer",
+		"b_mandible": "Mandíbula",
+		"b_hyoid": "Hueso hioides",
+		"b_malleus_l": "Martillo izquierdo",
+		"b_malleus_r": "Martillo derecho",
+		"b_incus_l": "Yunque izquierdo",
+		"b_incus_r": "Yunque derecho",
+		"b_stapes_l": "Estribo izquierdo",
+		"b_stapes_r": "Estribo derecho",
+		"b_c1": "Atlas (C1)",
+		"b_c2": "Axis (C2)",
+		"b_c3": "Vértebra C3",
+		"b_c4": "Vértebra C4",
+		"b_c5": "Vértebra C5",
+		"b_c6": "Vértebra C6",
+		"b_c7": "Vértebra C7",
+		"b_t1": "Vértebra T1",
+		"b_t2": "Vértebra T2",
+		"b_t3": "Vértebra T3",
+		"b_t4": "Vértebra T4",
+		"b_t5": "Vértebra T5",
+		"b_t6": "Vértebra T6",
+		"b_t7": "Vértebra T7",
+		"b_t8": "Vértebra T8",
+		"b_t9": "Vértebra T9",
+		"b_t10": "Vértebra T10",
+		"b_t11": "Vértebra T11",
+		"b_t12": "Vértebra T12",
+		"b_l1": "Vértebra L1",
+		"b_l2": "Vértebra L2",
+		"b_l3": "Vértebra L3",
+		"b_l4": "Vértebra L4",
+		"b_l5": "Vértebra L5",
+		"b_sternum": "Esternón",
+		"b_rib1_l": "1.ª costilla izquierda",
+		"b_rib1_r": "1.ª costilla derecha",
+		"b_rib2_l": "2.ª costilla izquierda",
+		"b_rib2_r": "2.ª costilla derecha",
+		"b_rib3_l": "3.ª costilla izquierda",
+		"b_rib3_r": "3.ª costilla derecha",
+		"b_rib4_l": "4.ª costilla izquierda",
+		"b_rib4_r": "4.ª costilla derecha",
+		"b_rib5_l": "5.ª costilla izquierda",
+		"b_rib5_r": "5.ª costilla derecha",
+		"b_rib6_l": "6.ª costilla izquierda",
+		"b_rib6_r": "6.ª costilla derecha",
+		"b_rib7_l": "7.ª costilla izquierda",
+		"b_rib7_r": "7.ª costilla derecha",
+		"b_rib8_l": "8.ª costilla izquierda",
+		"b_rib8_r": "8.ª costilla derecha",
+		"b_rib9_l": "9.ª costilla izquierda",
+		"b_rib9_r": "9.ª costilla derecha",
+		"b_rib10_l": "10.ª costilla izquierda",
+		"b_rib10_r": "10.ª costilla derecha",
+		"b_rib11_l": "11.ª costilla izquierda",
+		"b_rib11_r": "11.ª costilla derecha",
+		"b_rib12_l": "12.ª costilla izquierda",
+		"b_rib12_r": "12.ª costilla derecha",
+		"b_hip_l": "Hueso coxal izquierdo (hueso de la cadera)",
+		"b_hip_r": "Hueso coxal derecho (hueso de la cadera)",
+		"b_sacrum": "Sacro",
+		"b_coccyx": "Cóccix",
+		"b_clavicle_l": "Clavícula izquierda",
+		"b_clavicle_r": "Clavícula derecha",
+		"b_scapula_l": "Escápula izquierda (omóplato)",
+		"b_scapula_r": "Escápula derecha (omóplato)",
+		"b_humerus_l": "Húmero izquierdo",
+		"b_humerus_r": "Húmero derecho",
+		"b_radius_l": "Radio izquierdo",
+		"b_radius_r": "Radio derecho",
+		"b_ulna_l": "Ulna izquierda (cúbito)",
+		"b_ulna_r": "Ulna derecha (cúbito)",
+		"b_scaphoid_l": "Hueso escafoides izquierdo",
+		"b_scaphoid_r": "Hueso escafoides derecho",
+		"b_lunate_l": "Hueso semilunar izquierdo",
+		"b_lunate_r": "Hueso semilunar derecho",
+		"b_triquetrum_l": "Hueso piramidal izquierdo",
+		"b_triquetrum_r": "Hueso piramidal derecho",
+		"b_pisiform_l": "Hueso pisiforme izquierdo",
+		"b_pisiform_r": "Hueso pisiforme derecho",
+		"b_hamate_l": "Hueso ganchoso izquierdo",
+		"b_hamate_r": "Hueso ganchoso derecho",
+		"b_capitate_l": "Hueso grande izquierdo",
+		"b_capitate_r": "Hueso grande derecho",
+		"b_trapezoid_l": "Hueso trapezoide izquierdo",
+		"b_trapezoid_r": "Hueso trapezoide derecho",
+		"b_trapezium_l": "Hueso trapecio izquierdo",
+		"b_trapezium_r": "Hueso trapecio derecho",
+		"b_mc1_l": "1.er metacarpiano izquierdo (pulgar)",
+		"b_mc1_r": "1.er metacarpiano derecho (pulgar)",
+		"b_mc2_l": "2.º metacarpiano izquierdo (índice)",
+		"b_mc2_r": "2.º metacarpiano derecho (índice)",
+		"b_mc3_l": "3.er metacarpiano izquierdo (dedo medio)",
+		"b_mc3_r": "3.er metacarpiano derecho (dedo medio)",
+		"b_mc4_l": "4.º metacarpiano izquierdo (anular)",
+		"b_mc4_r": "4.º metacarpiano derecho (anular)",
+		"b_mc5_l": "5.º metacarpiano izquierdo (meñique)",
+		"b_mc5_r": "5.º metacarpiano derecho (meñique)",
+		"b_pph1_hand_l": "Falange proximal izquierda — pulgar",
+		"b_pph1_hand_r": "Falange proximal derecha — pulgar",
+		"b_pph2_hand_l": "Falange proximal izquierda — índice",
+		"b_pph2_hand_r": "Falange proximal derecha — índice",
+		"b_pph3_hand_l": "Falange proximal izquierda — dedo medio",
+		"b_pph3_hand_r": "Falange proximal derecha — dedo medio",
+		"b_pph4_hand_l": "Falange proximal izquierda — anular",
+		"b_pph4_hand_r": "Falange proximal derecha — anular",
+		"b_pph5_hand_l": "Falange proximal izquierda — meñique",
+		"b_pph5_hand_r": "Falange proximal derecha — meñique",
+		"b_mph2_hand_l": "Falange media izquierda — índice",
+		"b_mph2_hand_r": "Falange media derecha — índice",
+		"b_mph3_hand_l": "Falange media izquierda — dedo medio",
+		"b_mph3_hand_r": "Falange media derecha — dedo medio",
+		"b_mph4_hand_l": "Falange media izquierda — anular",
+		"b_mph4_hand_r": "Falange media derecha — anular",
+		"b_mph5_hand_l": "Falange media izquierda — meñique",
+		"b_mph5_hand_r": "Falange media derecha — meñique",
+		"b_dph1_hand_l": "Falange distal izquierda — pulgar",
+		"b_dph1_hand_r": "Falange distal derecha — pulgar",
+		"b_dph2_hand_l": "Falange distal izquierda — índice",
+		"b_dph2_hand_r": "Falange distal derecha — índice",
+		"b_dph3_hand_l": "Falange distal izquierda — dedo medio",
+		"b_dph3_hand_r": "Falange distal derecha — dedo medio",
+		"b_dph4_hand_l": "Falange distal izquierda — anular",
+		"b_dph4_hand_r": "Falange distal derecha — anular",
+		"b_dph5_hand_l": "Falange distal izquierda — meñique",
+		"b_dph5_hand_r": "Falange distal derecha — meñique",
+		"b_femur_l": "Fémur izquierdo",
+		"b_femur_r": "Fémur derecho",
+		"b_patella_l": "Patela izquierda (rótula)",
+		"b_patella_r": "Patela derecha (rótula)",
+		"b_tibia_l": "Tibia izquierda",
+		"b_tibia_r": "Tibia derecha",
+		"b_fibula_l": "Fíbula izquierda (peroné)",
+		"b_fibula_r": "Fíbula derecha (peroné)",
+		"b_talus_l": "Talus izquierdo (astrágalo)",
+		"b_talus_r": "Talus derecho (astrágalo)",
+		"b_calcaneus_l": "Calcáneo izquierdo (hueso del talón)",
+		"b_calcaneus_r": "Calcáneo derecho (hueso del talón)",
+		"b_navicular_l": "Hueso navicular izquierdo",
+		"b_navicular_r": "Hueso navicular derecho",
+		"b_med_cuneiform_l": "Hueso cuneiforme medial izquierdo",
+		"b_med_cuneiform_r": "Hueso cuneiforme medial derecho",
+		"b_int_cuneiform_l": "Hueso cuneiforme intermedio izquierdo",
+		"b_int_cuneiform_r": "Hueso cuneiforme intermedio derecho",
+		"b_lat_cuneiform_l": "Hueso cuneiforme lateral izquierdo",
+		"b_lat_cuneiform_r": "Hueso cuneiforme lateral derecho",
+		"b_cuboid_l": "Hueso cuboides izquierdo",
+		"b_cuboid_r": "Hueso cuboides derecho",
+		"b_mt1_l": "1.er metatarsiano izquierdo (dedo gordo)",
+		"b_mt1_r": "1.er metatarsiano derecho (dedo gordo)",
+		"b_mt2_l": "2.º metatarsiano izquierdo (2.º dedo)",
+		"b_mt2_r": "2.º metatarsiano derecho (2.º dedo)",
+		"b_mt3_l": "3.er metatarsiano izquierdo (3.er dedo)",
+		"b_mt3_r": "3.er metatarsiano derecho (3.er dedo)",
+		"b_mt4_l": "4.º metatarsiano izquierdo (4.º dedo)",
+		"b_mt4_r": "4.º metatarsiano derecho (4.º dedo)",
+		"b_mt5_l": "5.º metatarsiano izquierdo (dedo meñique)",
+		"b_mt5_r": "5.º metatarsiano derecho (dedo meñique)",
+		"b_pph1_foot_l": "Falange proximal izquierda — dedo gordo del pie",
+		"b_pph1_foot_r": "Falange proximal derecha — dedo gordo del pie",
+		"b_pph2_foot_l": "Falange proximal izquierda — 2.º dedo del pie",
+		"b_pph2_foot_r": "Falange proximal derecha — 2.º dedo del pie",
+		"b_pph3_foot_l": "Falange proximal izquierda — 3.er dedo del pie",
+		"b_pph3_foot_r": "Falange proximal derecha — 3.er dedo del pie",
+		"b_pph4_foot_l": "Falange proximal izquierda — 4.º dedo del pie",
+		"b_pph4_foot_r": "Falange proximal derecha — 4.º dedo del pie",
+		"b_pph5_foot_l": "Falange proximal izquierda — dedo meñique del pie",
+		"b_pph5_foot_r": "Falange proximal derecha — dedo meñique del pie",
+		"b_mph2_foot_l": "Falange media izquierda — 2.º dedo del pie",
+		"b_mph2_foot_r": "Falange media derecha — 2.º dedo del pie",
+		"b_mph3_foot_l": "Falange media izquierda — 3.er dedo del pie",
+		"b_mph3_foot_r": "Falange media derecha — 3.er dedo del pie",
+		"b_mph4_foot_l": "Falange media izquierda — 4.º dedo del pie",
+		"b_mph4_foot_r": "Falange media derecha — 4.º dedo del pie",
+		"b_mph5_foot_l": "Falange media izquierda — dedo meñique del pie",
+		"b_mph5_foot_r": "Falange media derecha — dedo meñique del pie",
+		"b_dph1_foot_l": "Falange distal izquierda — dedo gordo del pie",
+		"b_dph1_foot_r": "Falange distal derecha — dedo gordo del pie",
+		"b_dph2_foot_l": "Falange distal izquierda — 2.º dedo del pie",
+		"b_dph2_foot_r": "Falange distal derecha — 2.º dedo del pie",
+		"b_dph3_foot_l": "Falange distal izquierda — 3.er dedo del pie",
+		"b_dph3_foot_r": "Falange distal derecha — 3.er dedo del pie",
+		"b_dph4_foot_l": "Falange distal izquierda — 4.º dedo del pie",
+		"b_dph4_foot_r": "Falange distal derecha — 4.º dedo del pie",
+		"b_dph5_foot_l": "Falange distal izquierda — dedo meñique del pie",
+		"b_dph5_foot_r": "Falange distal derecha — dedo meñique del pie"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "Eleva las cejas y arruga la frente, como al sorprenderse."
+		},
+		"occipitalis": {
+			"does": "Tira del cuero cabelludo hacia atrás, junto con el frontal."
+		},
+		"temporoparietalis": {
+			"does": "Tensa el cuero cabelludo; una lámina delgada por encima de la oreja."
+		},
+		"orbicularis_oculi": {
+			"does": "Cierra los párpados: suavemente para parpadear, con fuerza para apretar los ojos."
+		},
+		"corrugator": {
+			"does": "Tira de las cejas hacia abajo y las junta, como al fruncir el ceño."
+		},
+		"procerus": {
+			"does": "Tira de la parte interna de las cejas hacia abajo y arruga el puente de la nariz."
+		},
+		"nasalis": {
+			"does": "Estrecha y dilata las narinas."
+		},
+		"depressor_septi": {
+			"does": "Tira de la punta de la nariz hacia abajo."
+		},
+		"llsan": {
+			"does": "Eleva el labio superior y dilata la narina, como al gruñir."
+		},
+		"lls": {
+			"does": "Eleva el labio superior."
+		},
+		"zyg_minor": {
+			"does": "Eleva el labio superior y deja ver los dientes superiores."
+		},
+		"zyg_major": {
+			"does": "Tira de las comisuras de la boca hacia arriba y hacia fuera; el principal músculo de la sonrisa."
+		},
+		"lao": {
+			"does": "Eleva las comisuras de la boca."
+		},
+		"risorius": {
+			"does": "Tira de las comisuras de la boca hacia los lados, como en una mueca."
+		},
+		"orbicularis_oris": {
+			"does": "Cierra y frunce los labios, como al dar un beso."
+		},
+		"buccinator": {
+			"does": "Presiona las mejillas contra los dientes al masticar o soplar."
+		},
+		"dao": {
+			"does": "Tira de las comisuras de la boca hacia abajo, como en una cara triste."
+		},
+		"dli": {
+			"does": "Tira del labio inferior hacia abajo."
+		},
+		"mentalis": {
+			"does": "Eleva y arruga el mentón y empuja el labio inferior hacia fuera, como al hacer pucheros."
+		},
+		"lps": {
+			"does": "Eleva el párpado superior."
+		},
+		"sup_rectus": {
+			"does": "Gira el ojo hacia arriba (y ligeramente hacia dentro)."
+		},
+		"inf_rectus": {
+			"does": "Gira el ojo hacia abajo (y ligeramente hacia dentro)."
+		},
+		"med_rectus": {
+			"does": "Gira el ojo hacia dentro, hacia la nariz."
+		},
+		"lat_rectus": {
+			"does": "Gira el ojo hacia fuera, alejándolo de la nariz."
+		},
+		"sup_oblique": {
+			"does": "Gira el ojo hacia abajo y hacia fuera. Su tendón pasa por una polea, la tróclea."
+		},
+		"inf_oblique": {
+			"does": "Gira el ojo hacia arriba y hacia fuera."
+		},
+		"masseter": {
+			"does": "Cierra la mandíbula; el principal músculo de la masticación y muy fuerte para su tamaño."
+		},
+		"temporalis": {
+			"does": "Cierra la mandíbula y la lleva hacia atrás."
+		},
+		"med_pterygoid": {
+			"does": "Cierra la mandíbula y la mueve de lado a lado al masticar."
+		},
+		"lat_pterygoid": {
+			"does": "Abre la mandíbula y la mueve hacia delante y de lado a lado."
+		},
+		"genioglossus": {
+			"does": "Saca la lengua; forma la mayor parte de la lengua."
+		},
+		"hyoglossus": {
+			"does": "Tira de la lengua hacia abajo y hacia atrás."
+		},
+		"platysma": {
+			"does": "Tensa la piel del cuello y tira de las comisuras de la boca hacia abajo."
+		},
+		"scm": {
+			"does": "Gira la cabeza hacia el lado opuesto; los músculos izquierdo y derecho juntos flexionan el cuello hacia delante."
+		},
+		"digastric": {
+			"does": "Abre la mandíbula y eleva el hueso hioides al tragar."
+		},
+		"mylohyoid": {
+			"does": "Eleva el suelo de la boca y el hueso hioides al tragar."
+		},
+		"stylohyoid": {
+			"does": "Tira del hueso hioides hacia arriba y hacia atrás al tragar."
+		},
+		"geniohyoid": {
+			"does": "Tira del hueso hioides hacia delante y hacia arriba."
+		},
+		"sternohyoid": {
+			"does": "Tira del hueso hioides hacia abajo después de tragar."
+		},
+		"omohyoid": {
+			"does": "Tira del hueso hioides hacia abajo. Tiene dos vientres unidos por un tendón."
+		},
+		"sternothyroid": {
+			"does": "Tira de la laringe hacia abajo."
+		},
+		"thyrohyoid": {
+			"does": "Tira del hueso hioides hacia abajo o eleva la laringe."
+		},
+		"scalene_ant": {
+			"does": "Inclina el cuello hacia un lado y eleva la primera costilla al respirar con esfuerzo."
+		},
+		"scalene_mid": {
+			"does": "Inclina el cuello hacia un lado y eleva la primera costilla."
+		},
+		"scalene_post": {
+			"does": "Inclina el cuello hacia un lado y eleva la segunda costilla."
+		},
+		"longus_colli": {
+			"does": "Flexiona el cuello hacia delante."
+		},
+		"longus_capitis": {
+			"does": "Flexiona la cabeza y el cuello hacia delante."
+		},
+		"rca": {
+			"does": "Inclina la cabeza hacia delante, como al asentir."
+		},
+		"rcl": {
+			"does": "Inclina la cabeza hacia un lado."
+		},
+		"sup_constrictor": {
+			"does": "Empuja el alimento hacia abajo por la garganta al tragar; el más alto de los tres."
+		},
+		"mid_constrictor": {
+			"does": "Empuja el alimento hacia abajo por la garganta al tragar; el del medio de los tres."
+		},
+		"inf_constrictor": {
+			"does": "Empuja el alimento hacia abajo por la garganta al tragar; el más bajo de los tres."
+		},
+		"stylopharyngeus": {
+			"does": "Eleva y ensancha la garganta al tragar."
+		},
+		"palatopharyngeus": {
+			"does": "Eleva la garganta y ayuda a cerrar el paso hacia la nariz al tragar."
+		},
+		"cricothyroid": {
+			"does": "Estira las cuerdas vocales para subir el tono de la voz."
+		},
+		"thyroarytenoid": {
+			"does": "Acorta y relaja las cuerdas vocales, lo que baja el tono."
+		},
+		"oblique_arytenoid": {
+			"does": "Estrecha la entrada de la laringe al tragar, para que el alimento no pase a la tráquea."
+		},
+		"transverse_arytenoid": {
+			"does": "Junta las cuerdas vocales."
+		},
+		"lat_cricoarytenoid": {
+			"does": "Junta las cuerdas vocales para hablar."
+		},
+		"post_cricoarytenoid": {
+			"does": "Separa las cuerdas vocales para abrir la vía respiratoria; es el único músculo que lo hace."
+		},
+		"pec_major": {
+			"does": "Lleva el brazo por delante del cuerpo, cruzándolo, y lo rota hacia dentro.",
+			"trained": "press de banca, flexiones, aperturas."
+		},
+		"pec_major_clav": {
+			"does": "Eleva el brazo hacia delante y lo cruza por delante del cuerpo.",
+			"trained": "press inclinado, flexiones."
+		},
+		"pec_major_stern": {
+			"does": "Tira del brazo hacia abajo y lo cruza por delante del cuerpo.",
+			"trained": "press de banca, fondos."
+		},
+		"pec_minor": {
+			"does": "Tira de la escápula hacia delante y hacia abajo."
+		},
+		"subclavius": {
+			"does": "Estabiliza la clavícula, tirando de ella hacia abajo y hacia dentro."
+		},
+		"serratus_ant": {
+			"does": "Tira de la escápula hacia delante alrededor de las costillas y ayuda a elevar el brazo por encima de la cabeza.",
+			"trained": "flexiones, golpes de boxeo."
+		},
+		"ext_intercostals": {
+			"does": "Elevan las costillas para inspirar."
+		},
+		"int_intercostals": {
+			"does": "Tiran de las costillas hacia abajo para espirar con fuerza."
+		},
+		"innermost_intercostals": {
+			"does": "Ayudan a los intercostales internos a mover las costillas."
+		},
+		"transversus_thoracis": {
+			"does": "Tira de la parte delantera de las costillas hacia abajo y te ayuda a espirar."
+		},
+		"levatores_costarum": {
+			"does": "Elevan las costillas."
+		},
+		"diaphragm": {
+			"does": "Se aplana para llevar aire a los pulmones; el principal músculo de la respiración."
+		},
+		"rectus_abdominis": {
+			"does": "Flexiona el tronco hacia delante, como al hacer un abdominal.",
+			"trained": "crunches, elevaciones de piernas, planchas."
+		},
+		"ext_oblique": {
+			"does": "Inclina el tronco hacia un lado y lo gira hacia el lado opuesto.",
+			"trained": "planchas laterales, leñadores."
+		},
+		"int_oblique": {
+			"does": "Inclina el tronco hacia un lado y lo gira hacia el mismo lado.",
+			"trained": "planchas laterales, leñadores."
+		},
+		"transversus_abdominis": {
+			"does": "Mete el vientre y da firmeza a la columna.",
+			"trained": "planchas, vacío abdominal."
+		},
+		"pyramidalis": {
+			"does": "Tensa la línea alba. Falta en algunas personas."
+		},
+		"quadratus_lumborum": {
+			"does": "Inclina el tronco hacia un lado y eleva la cadera del mismo lado.",
+			"trained": "planchas laterales, paseo de maleta."
+		},
+		"trapezius": {
+			"does": "Eleva, baja, lleva hacia atrás y rota las escápulas.",
+			"trained": "encogimientos de hombros, remo, face pulls."
+		},
+		"trap_upper": {
+			"does": "Encoge los hombros y ayuda a inclinar la cabeza hacia atrás.",
+			"trained": "encogimientos de hombros."
+		},
+		"trap_middle": {
+			"does": "Junta las escápulas.",
+			"trained": "remo, face pulls."
+		},
+		"trap_lower": {
+			"does": "Tira de las escápulas hacia abajo y las rota cuando el brazo sube.",
+			"trained": "elevaciones en Y, dominadas."
+		},
+		"lat_dorsi": {
+			"does": "Tira del brazo hacia abajo y hacia atrás, hacia el cuerpo, y lo rota hacia dentro.",
+			"trained": "dominadas, jalón al pecho, remo."
+		},
+		"rhomboid_major": {
+			"does": "Lleva la escápula hacia la columna.",
+			"trained": "remo."
+		},
+		"rhomboid_minor": {
+			"does": "Lleva la escápula hacia la columna.",
+			"trained": "remo."
+		},
+		"levator_scapulae": {
+			"does": "Eleva la escápula e inclina el cuello hacia un lado.",
+			"trained": "encogimientos de hombros."
+		},
+		"serratus_post_sup": {
+			"does": "Eleva las costillas superiores y te ayuda a inspirar."
+		},
+		"serratus_post_inf": {
+			"does": "Tira de las costillas inferiores hacia abajo y hacia atrás."
+		},
+		"splenius_capitis": {
+			"does": "Inclina la cabeza hacia atrás y la gira hacia el mismo lado."
+		},
+		"splenius_cervicis": {
+			"does": "Extiende el cuello y lo gira hacia el mismo lado."
+		},
+		"iliocostalis": {
+			"does": "Extiende la espalda y la inclina hacia un lado; la porción externa del erector de la columna.",
+			"trained": "peso muerto, hiperextensiones."
+		},
+		"longissimus": {
+			"does": "Extiende la espalda y el cuello; la porción media del erector de la columna.",
+			"trained": "peso muerto, hiperextensiones."
+		},
+		"spinalis": {
+			"does": "Extiende la columna vertebral; la porción interna del erector de la columna.",
+			"trained": "peso muerto, hiperextensiones."
+		},
+		"semispinalis": {
+			"does": "Extiende la parte superior de la espalda y el cuello y los gira hacia el lado opuesto."
+		},
+		"semispinalis_cap": {
+			"does": "Inclina la cabeza hacia atrás; el músculo grueso de la nuca, debajo del esplenio."
+		},
+		"multifidus": {
+			"does": "Estabiliza cada vértebra y extiende la columna; importante para la postura."
+		},
+		"rotatores": {
+			"does": "Estabilizan y giran las vértebras."
+		},
+		"interspinales": {
+			"does": "Ayudan a extender la columna."
+		},
+		"intertransversarii": {
+			"does": "Ayudan a inclinar la columna hacia un lado."
+		},
+		"rcp_major": {
+			"does": "Inclina la cabeza hacia atrás y la gira hacia el mismo lado."
+		},
+		"rcp_minor": {
+			"does": "Inclina la cabeza hacia atrás."
+		},
+		"oc_superior": {
+			"does": "Inclina la cabeza hacia atrás y hacia un lado."
+		},
+		"oc_inferior": {
+			"does": "Gira la cabeza hacia el mismo lado rotando la primera vértebra (atlas) sobre la segunda (axis)."
+		},
+		"levator_ani": {
+			"does": "Sostiene los órganos pélvicos y ayuda a controlar la orina y las heces.",
+			"trained": "ejercicios de Kegel."
+		},
+		"coccygeus": {
+			"does": "Sostiene el suelo pélvico y tira del cóccix hacia delante."
+		},
+		"ext_anal_sphincter": {
+			"does": "Mantiene el ano cerrado hasta que decides abrirlo."
+		},
+		"deltoid": {
+			"does": "Eleva el brazo hacia delante, hacia un lado y hacia atrás.",
+			"trained": "press militar, elevaciones laterales."
+		},
+		"delt_ant": {
+			"does": "Eleva el brazo hacia delante.",
+			"trained": "press militar, elevaciones frontales."
+		},
+		"delt_mid": {
+			"does": "Eleva el brazo hacia un lado.",
+			"trained": "elevaciones laterales."
+		},
+		"delt_post": {
+			"does": "Lleva el brazo hacia atrás.",
+			"trained": "aperturas invertidas, face pulls."
+		},
+		"supraspinatus": {
+			"does": "Inicia la elevación lateral del brazo y estabiliza el hombro.",
+			"trained": "elevaciones en el plano escapular."
+		},
+		"infraspinatus": {
+			"does": "Rota el brazo hacia fuera y estabiliza el hombro.",
+			"trained": "rotaciones externas, face pulls."
+		},
+		"teres_minor": {
+			"does": "Rota el brazo hacia fuera y estabiliza el hombro.",
+			"trained": "rotaciones externas."
+		},
+		"subscapularis": {
+			"does": "Rota el brazo hacia dentro y estabiliza el hombro.",
+			"trained": "rotaciones internas."
+		},
+		"teres_major": {
+			"does": "Tira del brazo hacia abajo y hacia atrás y lo rota hacia dentro.",
+			"trained": "remo, dominadas."
+		},
+		"biceps": {
+			"does": "Flexiona el codo y gira la palma hacia arriba.",
+			"trained": "curl de bíceps, dominadas supinas."
+		},
+		"biceps_long": {
+			"does": "Flexiona el codo y gira la palma hacia arriba. Su tendón pasa por dentro de la articulación del hombro, sobre la parte superior del húmero.",
+			"trained": "curl de bíceps, dominadas supinas."
+		},
+		"biceps_short": {
+			"does": "Flexiona el codo y gira la palma hacia arriba.",
+			"trained": "curl de bíceps, dominadas supinas."
+		},
+		"brachialis": {
+			"does": "Flexiona el codo, sea cual sea la orientación de la palma.",
+			"trained": "curl martillo, curl invertido."
+		},
+		"coracobrachialis": {
+			"does": "Eleva el brazo hacia delante y lo acerca al cuerpo."
+		},
+		"triceps": {
+			"does": "Extiende el codo.",
+			"trained": "extensiones de tríceps en polea, fondos, press de banca con agarre cerrado."
+		},
+		"triceps_long": {
+			"does": "Extiende el codo y lleva el brazo hacia atrás; la única cabeza que cruza el hombro.",
+			"trained": "extensiones de tríceps por encima de la cabeza."
+		},
+		"triceps_lat": {
+			"does": "Extiende el codo.",
+			"trained": "extensiones de tríceps en polea, fondos."
+		},
+		"triceps_med": {
+			"does": "Extiende el codo.",
+			"trained": "extensiones de tríceps en polea, fondos."
+		},
+		"pronator_teres": {
+			"does": "Gira la palma hacia abajo y ayuda a flexionar el codo."
+		},
+		"fcr": {
+			"does": "Flexiona la muñeca y la inclina hacia el pulgar.",
+			"trained": "curl de muñeca."
+		},
+		"palmaris_longus": {
+			"does": "Flexiona la muñeca. Falta en aproximadamente 1 de cada 7 personas."
+		},
+		"fcu": {
+			"does": "Flexiona la muñeca y la inclina hacia el meñique.",
+			"trained": "curl de muñeca."
+		},
+		"fds": {
+			"does": "Flexiona los dedos por sus articulaciones medias.",
+			"trained": "paseo del granjero, colgadas pasivas."
+		},
+		"fdp": {
+			"does": "Flexiona las puntas de los dedos; es el único músculo que lo hace.",
+			"trained": "paseo del granjero, colgadas pasivas."
+		},
+		"fpl": {
+			"does": "Flexiona la punta del pulgar."
+		},
+		"pronator_quadratus": {
+			"does": "Gira la palma hacia abajo; es el principal músculo que lo hace."
+		},
+		"brachioradialis": {
+			"does": "Flexiona el codo, con más fuerza cuando el pulgar apunta hacia arriba.",
+			"trained": "curl martillo."
+		},
+		"ecrl": {
+			"does": "Extiende la muñeca y la inclina hacia el pulgar.",
+			"trained": "curl de muñeca invertido."
+		},
+		"ecrb": {
+			"does": "Extiende la muñeca; el músculo que con más frecuencia se ve afectado en el codo de tenista."
+		},
+		"extensor_digitorum": {
+			"does": "Extiende los dedos y la muñeca.",
+			"trained": "extensiones de dedos con goma elástica, curl de muñeca invertido."
+		},
+		"edm": {
+			"does": "Extiende el meñique."
+		},
+		"ecu": {
+			"does": "Extiende la muñeca y la inclina hacia el meñique.",
+			"trained": "curl de muñeca invertido."
+		},
+		"anconeus": {
+			"does": "Ayuda a extender el codo y lo estabiliza."
+		},
+		"supinator": {
+			"does": "Gira la palma hacia arriba."
+		},
+		"apl": {
+			"does": "Aleja el pulgar de la palma y lo lleva hacia un lado."
+		},
+		"epb": {
+			"does": "Extiende el pulgar por su base."
+		},
+		"epl": {
+			"does": "Extiende la punta del pulgar, como al hacer el gesto de «pulgar arriba»."
+		},
+		"extensor_indicis": {
+			"does": "Extiende el dedo índice, para señalar."
+		},
+		"apb": {
+			"does": "Aleja el pulgar de la palma."
+		},
+		"fpb": {
+			"does": "Flexiona el pulgar por su base."
+		},
+		"opponens_pollicis": {
+			"does": "Lleva el pulgar por delante de la palma hasta tocar las puntas de los dedos."
+		},
+		"adductor_pollicis": {
+			"does": "Aprieta el pulgar contra la palma, como en el agarre de pinza."
+		},
+		"adm_hand": {
+			"does": "Separa el meñique de los demás dedos."
+		},
+		"fdm_hand": {
+			"does": "Flexiona el meñique por su base."
+		},
+		"odm_hand": {
+			"does": "Ahueca la palma, acercando el meñique al pulgar."
+		},
+		"lumbricals_hand": {
+			"does": "Flexionan los nudillos manteniendo los dedos estirados, como al sostener una bandeja."
+		},
+		"dorsal_interossei_hand": {
+			"does": "Separan los dedos."
+		},
+		"palmar_interossei": {
+			"does": "Juntan los dedos. Son tres, para el índice, el anular y el meñique; el modelo solo tiene el del meñique, y los otros dos están dibujados a partir de él."
+		},
+		"glute_max": {
+			"does": "Extiende la cadera, como al ponerse de pie o al subir; el músculo más grande del cuerpo.",
+			"trained": "sentadillas, hip thrust, peso muerto."
+		},
+		"glute_med": {
+			"does": "Lleva el muslo hacia un lado y mantiene la pelvis nivelada cuando caminas.",
+			"trained": "pasos laterales con banda, elevaciones de pierna acostado de lado."
+		},
+		"glute_min": {
+			"does": "Lleva el muslo hacia un lado y lo rota hacia dentro.",
+			"trained": "pasos laterales con banda."
+		},
+		"tfl": {
+			"does": "Eleva el muslo hacia delante y hacia fuera, y tensa la banda iliotibial (cintilla iliotibial)."
+		},
+		"piriformis": {
+			"does": "Rota el muslo hacia fuera."
+		},
+		"sup_gemellus": {
+			"does": "Ayuda a rotar el muslo hacia fuera."
+		},
+		"obturator_internus": {
+			"does": "Rota el muslo hacia fuera y estabiliza la cadera."
+		},
+		"inf_gemellus": {
+			"does": "Ayuda a rotar el muslo hacia fuera."
+		},
+		"quadratus_femoris": {
+			"does": "Rota el muslo hacia fuera."
+		},
+		"obturator_externus": {
+			"does": "Rota el muslo hacia fuera."
+		},
+		"iliacus": {
+			"does": "Eleva el muslo hacia el pecho.",
+			"trained": "elevaciones de rodillas colgado."
+		},
+		"psoas_major": {
+			"does": "Eleva el muslo hacia el pecho y ayuda a flexionar el tronco hacia delante.",
+			"trained": "elevaciones de piernas colgado."
+		},
+		"rectus_femoris": {
+			"does": "Extiende la rodilla y eleva el muslo; la única cabeza del cuádriceps que cruza la cadera.",
+			"trained": "sentadillas, extensiones de cuádriceps."
+		},
+		"vastus_lateralis": {
+			"does": "Extiende la rodilla; la cabeza más grande del cuádriceps.",
+			"trained": "sentadillas, prensa de piernas."
+		},
+		"vastus_medialis": {
+			"does": "Extiende la rodilla; el abultamiento en forma de lágrima por encima de la cara interna de la rodilla.",
+			"trained": "sentadillas, zancadas."
+		},
+		"vastus_intermedius": {
+			"does": "Extiende la rodilla; está debajo del recto femoral.",
+			"trained": "sentadillas, prensa de piernas."
+		},
+		"sartorius": {
+			"does": "Flexiona la cadera y la rodilla y rota el muslo hacia fuera, como al sentarse con las piernas cruzadas; el músculo más largo del cuerpo."
+		},
+		"gracilis": {
+			"does": "Lleva el muslo hacia dentro y ayuda a flexionar la rodilla."
+		},
+		"pectineus": {
+			"does": "Lleva el muslo hacia dentro y hacia delante."
+		},
+		"adductor_longus": {
+			"does": "Lleva el muslo hacia dentro.",
+			"trained": "plancha Copenhague, máquina de aductores."
+		},
+		"adductor_brevis": {
+			"does": "Lleva el muslo hacia dentro.",
+			"trained": "máquina de aductores."
+		},
+		"adductor_magnus": {
+			"does": "Lleva el muslo hacia dentro y ayuda a extender la cadera.",
+			"trained": "sentadillas, máquina de aductores."
+		},
+		"biceps_femoris": {
+			"does": "Flexiona la rodilla y extiende la cadera.",
+			"trained": "peso muerto rumano, curl femoral."
+		},
+		"biceps_femoris_long": {
+			"does": "Flexiona la rodilla y extiende la cadera.",
+			"trained": "peso muerto rumano, curl femoral."
+		},
+		"biceps_femoris_short": {
+			"does": "Flexiona la rodilla; la única parte de los isquiotibiales que no cruza la cadera.",
+			"trained": "curl femoral."
+		},
+		"semitendinosus": {
+			"does": "Flexiona la rodilla y extiende la cadera.",
+			"trained": "peso muerto rumano, curl femoral."
+		},
+		"semimembranosus": {
+			"does": "Flexiona la rodilla y extiende la cadera.",
+			"trained": "peso muerto rumano, curl femoral."
+		},
+		"tibialis_anterior": {
+			"does": "Eleva el pie hacia la espinilla e inclina la planta hacia dentro.",
+			"trained": "elevaciones de tibial."
+		},
+		"edl": {
+			"does": "Eleva los cuatro dedos más pequeños y el pie."
+		},
+		"ehl": {
+			"does": "Eleva el dedo gordo."
+		},
+		"fibularis_tertius": {
+			"does": "Eleva el pie e inclina la planta hacia fuera."
+		},
+		"fibularis_longus": {
+			"does": "Pone el pie en punta, inclina la planta hacia fuera y sostiene el arco del pie."
+		},
+		"fibularis_brevis": {
+			"does": "Pone el pie en punta e inclina la planta hacia fuera."
+		},
+		"gastrocnemius": {
+			"does": "Pone el pie en punta, levantando el talón, y ayuda a flexionar la rodilla.",
+			"trained": "elevaciones de talones de pie, saltos."
+		},
+		"gastroc_med": {
+			"does": "Pone el pie en punta, levantando el talón, y ayuda a flexionar la rodilla.",
+			"trained": "elevaciones de talones de pie."
+		},
+		"gastroc_lat": {
+			"does": "Pone el pie en punta, levantando el talón, y ayuda a flexionar la rodilla.",
+			"trained": "elevaciones de talones de pie."
+		},
+		"soleus": {
+			"does": "Pone el pie en punta, sobre todo con la rodilla flexionada, y te mantiene estable al estar de pie.",
+			"trained": "elevaciones de talones sentado."
+		},
+		"plantaris": {
+			"does": "Ayuda a los músculos de la pantorrilla a poner el pie en punta. Un músculo pequeño con un tendón muy largo; falta en algunas personas."
+		},
+		"popliteus": {
+			"does": "Desbloquea la rodilla extendida para que pueda flexionarse."
+		},
+		"tibialis_posterior": {
+			"does": "Pone el pie en punta, inclina la planta hacia dentro y sostiene el arco del pie."
+		},
+		"fdl": {
+			"does": "Encoge los cuatro dedos más pequeños."
+		},
+		"fhl": {
+			"does": "Encoge el dedo gordo y ayuda a impulsarte al caminar."
+		},
+		"edb": {
+			"does": "Eleva del 2.º al 4.º dedo."
+		},
+		"ehb": {
+			"does": "Eleva el dedo gordo por su base."
+		},
+		"abductor_hallucis": {
+			"does": "Separa el dedo gordo de los demás y sostiene el arco del pie."
+		},
+		"fdb": {
+			"does": "Flexiona los cuatro dedos más pequeños por sus articulaciones medias."
+		},
+		"adm_foot": {
+			"does": "Separa el quinto dedo de los demás."
+		},
+		"quadratus_plantae": {
+			"does": "Ayuda al flexor largo de los dedos a encoger los cuatro dedos más pequeños."
+		},
+		"lumbricals_foot": {
+			"does": "Flexionan los dedos por su base manteniendo las puntas estiradas. Son cuatro, para los dedos segundo a quinto; el modelo solo tiene el primero, y los otros tres están dibujados a partir de él."
+		},
+		"fhb": {
+			"does": "Flexiona el dedo gordo por su base."
+		},
+		"adductor_hallucis": {
+			"does": "Acerca el dedo gordo a los demás dedos."
+		},
+		"fdm_foot": {
+			"does": "Flexiona el quinto dedo por su base."
+		},
+		"odm_foot": {
+			"does": "Tira del quinto metatarsiano hacia abajo y hacia dentro. Falta en algunas personas."
+		},
+		"dorsal_interossei_foot": {
+			"does": "Separan los dedos del pie."
+		},
+		"plantar_interossei": {
+			"does": "Juntan los dedos del pie."
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "Es el tendón de Aquiles (tendón calcáneo). Une los músculos de la pantorrilla con el hueso del talón. No es un músculo.",
+		"it_band": "Es la banda iliotibial (cintilla iliotibial), una gruesa franja de fascia que recorre la cara externa del muslo. No es un músculo.",
+		"epicranial_aponeurosis": "Es la aponeurosis epicraneal (galea aponeurótica), una lámina tendinosa sobre la parte superior del cráneo que une el frontal y el occipital. No es un músculo.",
+		"linea_alba": "Es la línea alba, la banda tendinosa que recorre de arriba abajo el centro del abdomen. No es un músculo.",
+		"inguinal_ligament": "Es el ligamento inguinal, que va desde el saliente óseo de la parte delantera de la cadera hasta el pubis. No es un músculo."
+	}
+}

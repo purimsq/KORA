@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "3D اعضا۔ گھمانے کے لیے کھینچیں، زوم کے لیے اسکرول یا پنچ کریں، منتخب کرنے کے لیے کسی عضو پر کلک کریں۔",
+		"rail_aria": "اعضا کے نظام",
+		"loading_name": "اعضا",
+		"sub": "جسم کا ہر عضو سیکھیں",
+		"review_hint": "نام دیکھنے کے لیے کسی بھی عضو پر کلک کریں۔",
+		"voice_title": "صوتی احکام (V)، صرف انگریزی میں۔ کسی حصے کا نام لیں، جیسے “head”، “chest”، “abdomen”، “pelvis” یا “whole body”۔",
+		"body": "جسم",
+		"body_m": "مرد",
+		"body_f": "عورت",
+		"body_m_title": "مرد کے تولیدی اعضا اور urethra (G)",
+		"body_f_title": "عورت کے تولیدی اعضا (G)",
+		"layer_2": "گہرے",
+		"layer_1_title": "ہر عضو (L)",
+		"layer_2_title": "باہر کے اعضا (پھیپھڑے، جگر، معدہ، چھوٹی آنت، colon) چھپا کر دیکھیں کہ ان کے پیچھے کیا ہے (L)",
+		"xray_title": "اعضا کے آر پار دیکھیں اور پیچھے والوں پر کلک کریں (X)",
+		"peel_title": "کسی عضو کو چھپا کر اس کے پیچھے دیکھنے کے لیے اس پر کلک کریں۔ Shift-کلک بھی یہی کرتا ہے۔",
+		"bones_title": "اعضا کے گرد ڈھانچا دکھائیں یا چھپائیں (B)",
+		"view_hint_narrow": "زوم صرف کیمرا ہلاتا ہے؛ کوئز جاری رہتا ہے۔ گہرے باہر کے اعضا چھپاتا ہے۔ ایکسرے سے دوسروں کے پیچھے والے اعضا کو چھو سکتے ہیں۔ پرت ہٹانے کا موڈ چھوئے ہوئے عضو کو چھپا دیتا ہے۔",
+		"bones": "اعضا",
+		"set_names": "اہم {n}",
+		"set_all": "تمام {n}",
+		"set_hint_names": "پانچ نظاموں میں وہ {n} اعضا جو اناٹومی کے ابتدائی کورس میں جاننے ہوتے ہیں۔",
+		"set_hint_all": "ماڈل کا ہر حصہ، کل {n}: پھیپھڑوں اور جگر کے lobes، pharynx، pituitary اور penis کے حصے، cervix، اور بہت کچھ۔",
+		"find_bone": "عضو تلاش کریں",
+		"search_ph": "مثلاً liver، windpipe، adrenal",
+		"credit": "3D ماڈلز: {za}، {bp} پر مبنی © The Database Center for Life Science، {cc}؛ عورت کے پیڑو کے اعضا {hra} سے، {ccby}۔ بنانے والے @samplesize_1۔",
+		"what_all": "تمام والے سیٹ پر جانے",
+		"what_names": "اہم سیٹ پر جانے",
+		"what_body": "{body} جسم پر جانے",
+		"ctx_bone": "یہ ڈھانچے کا حصہ ہے، عضو نہیں۔ Bone Atlas میں تمام 206 ہڈیاں ہیں۔",
+		"ctx_heart": "یہ دل ہے۔ یہ اس اٹلس میں نہیں؛ Heart Atlas میں ہے۔",
+		"ctx_muscle": "یہ diaphragm ہے، سینے اور پیٹ کے درمیان سانس لینے والا پٹھا۔ Muscle Atlas میں یہ ہے۔",
+		"ctx_other": "یہ اعضا میں سے نہیں۔",
+		"thats_the_reveal": "یہ {name} ہے۔ چمکتے عضو پر کلک کریں۔",
+		"show_hidden": {
+			"one": "{n} چھپا عضو دکھائیں",
+			"other": "{n} چھپے اعضا دکھائیں"
+		},
+		"voice_listening": "سن رہا ہوں… کہیں “head”، “chest”، “abdomen”، “pelvis”، “whole body”",
+		"study_meta": "{n} میں سے {i} · آگے بڑھنے کو ← →، یا کسی بھی عضو پر کلک کریں",
+		"no_bones": "اس انتخاب میں کوئی عضو نہیں",
+		"reveal_eyebrow": "یہ رہا۔ چمکتے عضو پر کلک کریں",
+		"whole_body": "تمام نظام",
+		"hint_study": "تیروں سے ہر عضو پر جائیں یا نام اور کام دیکھنے کے لیے کسی بھی عضو پر کلک کریں۔ کوئی اسکور نہیں۔",
+		"hint_practice": "ہر عضو تلاش کریں۔ غلطیاں چند سوالوں بعد واپس آتی ہیں جب تک درست نہ ہوں۔",
+		"hint_test": "ہر عضو ایک بار، وقت کے ساتھ، بغیر مدد۔ آپ کا بہترین اسکور اس براؤزر میں محفوظ ہوتا ہے۔",
+		"hints_hint_on": "ناموں کے ساتھ عام نام بھی، جیسے “Trachea (سانس کی نالی)” اور “Uterus (رحم)”۔",
+		"hints_hint_off": "صرف تشریحی نام، جیسے “Trachea” اور “Uterus”۔",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> زوم (بائیں کے لیے دوبارہ، پھر دائیں) · <kbd>Esc</kbd> انتخاب ہٹائیں، پھر زوم آؤٹ · <kbd>L</kbd> گہرے اعضا · <kbd>G</kbd> مرد / عورت · <kbd>V</kbd> آواز · <kbd>H</kbd> اشارے · <kbd>X</kbd> ایکسرے · <kbd>B</kbd> ہڈیاں · <kbd>C</kbd> صاف منظر · <kbd>R</kbd> منظر ری سیٹ",
+		"peel_on": "پرت ہٹانے کا موڈ آن: عضو پر کلک کرنے سے وہ چھپ جاتا ہے۔",
+		"layer_toast": [
+			"پرتیں: تمام اعضا",
+			"پرتیں: صرف گہرے اعضا"
+		],
+		"body_toast": [
+			"مرد کا جسم",
+			"عورت کا جسم"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (نتھنوں کے درمیان کی دیوار)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (turbinates)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (ethmoid air cells)",
+			"Ethmoid cells"
+		],
+		"nasopharynx": [
+			"Nasopharynx"
+		],
+		"oropharynx": [
+			"Oropharynx"
+		],
+		"laryngopharynx": [
+			"Laryngopharynx (hypopharynx)",
+			"Laryngopharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (گلے کا ابھار)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (سانس کی نالی)",
+			"Trachea"
+		],
+		"main_bronchus_r": [
+			"Right main bronchus"
+		],
+		"main_bronchus_l": [
+			"Left main bronchus"
+		],
+		"lobar_bronchi": [
+			"Lobar bronchi (secondary bronchi)",
+			"Lobar bronchi"
+		],
+		"segmental_bronchi": [
+			"Segmental bronchi (tertiary bronchi)",
+			"Segmental bronchi"
+		],
+		"lung_r_sup": [
+			"Superior lobe of right lung"
+		],
+		"lung_r_mid": [
+			"Middle lobe of right lung"
+		],
+		"lung_r_inf": [
+			"Inferior lobe of right lung"
+		],
+		"lung_l_sup": [
+			"Superior lobe of left lung"
+		],
+		"lung_l_inf": [
+			"Inferior lobe of left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (خوراک کی نالی)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (vermiform appendix)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (سیکم کے ساتھ)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver_right": [
+			"Right lobe of liver"
+		],
+		"liver_left": [
+			"Left lobe of liver"
+		],
+		"liver_quadrate": [
+			"Quadrate lobe of liver"
+		],
+		"liver_caudate": [
+			"Caudate lobe of liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (common bile duct)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"renal_pelvis_r": [
+			"Right renal pelvis"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"renal_pelvis_l": [
+			"Left renal pelvis"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (خصیے)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (vas deferens)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (منی کی تھیلیاں)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"corpus_cavernosum": [
+			"Corpus cavernosum"
+		],
+		"corpus_spongiosum": [
+			"Corpus spongiosum"
+		],
+		"glans": [
+			"Glans penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (فیلوپین نالیاں)",
+			"Uterine tubes"
+		],
+		"uterus_body": [
+			"Body of uterus"
+		],
+		"cervix": [
+			"Cervix (رحم کا منہ)",
+			"Cervix of uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"adenohypophysis": [
+			"Anterior pituitary (adenohypophysis)",
+			"Adenohypophysis"
+		],
+		"neurohypophysis": [
+			"Posterior pituitary (neurohypophysis)",
+			"Neurohypophysis"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroid_sup": [
+			"Superior parathyroid glands"
+		],
+		"parathyroid_inf": [
+			"Inferior parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (suprarenal glands)",
+			"Suprarenal glands"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (نتھنوں کے درمیان کی دیوار)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (turbinates)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (ethmoid air cells)",
+			"Ethmoid cells"
+		],
+		"pharynx": [
+			"Pharynx (حلق)",
+			"Pharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (گلے کا ابھار)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (سانس کی نالی)",
+			"Trachea"
+		],
+		"bronchi": [
+			"Bronchi (سانس کی نالی کی شاخیں)",
+			"Bronchi"
+		],
+		"lung_r": [
+			"Right lung"
+		],
+		"lung_l": [
+			"Left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (خوراک کی نالی)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (vermiform appendix)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (سیکم کے ساتھ)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver": [
+			"Liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (common bile duct)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (خصیے)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (vas deferens)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (منی کی تھیلیاں)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (فیلوپین نالیاں)",
+			"Uterine tubes"
+		],
+		"uterus": [
+			"Uterus (رحم)",
+			"Uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"pituitary": [
+			"Pituitary gland (hypophysis)",
+			"Pituitary gland"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroids": [
+			"Parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (suprarenal glands)",
+			"Suprarenal glands"
+		]
+	},
+	"regions": {
+		"respiratory": "نظامِ تنفس",
+		"digestive": "نظامِ ہضم",
+		"urinary": "نظامِ بول",
+		"reproductive": "تولیدی نظام",
+		"endocrine": "غدودی نظام"
+	},
+	"subs": {
+		"nose": "ناک اور سائنس",
+		"pharynx": "Pharynx",
+		"larynx": "Larynx",
+		"airways": "Trachea اور bronchi",
+		"lungs": "پھیپھڑے",
+		"mouth": "منہ",
+		"oesophagus": "Pharynx اور esophagus",
+		"stomach": "معدہ",
+		"small": "چھوٹی آنت",
+		"large": "بڑی آنت",
+		"accessory": "معاون اعضا",
+		"kidneys": "گردے",
+		"ureters": "Ureters",
+		"bladder": "مثانہ اور urethra",
+		"testes": "Testes اور نالیاں",
+		"male_glands": "Prostate اور seminal vesicles",
+		"penis": "Penis",
+		"ovaries": "Ovaries اور uterine tubes",
+		"uterus": "رحم اور vagina",
+		"brain_glands": "دماغ",
+		"neck_glands": "گردن اور سینہ",
+		"abdominal_glands": "پیٹ اور پیڑو"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "سانس کے ساتھ اندر جانے والی ہوا کو گرم، نم اور صاف کرتا ہے، اور اس کی چھت میں سونگھنے کے receptors ہوتے ہیں۔"
+		},
+		"nasal_septum": {
+			"does": "‏nasal cavity کو بائیں اور دائیں دو حصوں میں تقسیم کرتی ہے؛ آگے کرکری ہڈی ہوتی ہے اور مزید پیچھے ہڈی۔"
+		},
+		"conchae": {
+			"does": "ہڈی کے مڑے ہوئے چھجے جو اندر آنے والی ہوا کو گھماتے ہیں، تاکہ وہ گرم اور نم اندرونی جھلی کے زیادہ حصے کو چھوئے۔"
+		},
+		"frontal_sinus": {
+			"does": "ماتھے کی ہڈی میں ہوا سے بھری ایک خالی جگہ جو کھوپڑی کو ہلکا رکھنے میں مدد دیتی ہے؛ اس کا اخراج nasal cavity میں ہوتا ہے۔"
+		},
+		"sphenoid_sinus": {
+			"does": "ناک کے پیچھے گہرائی میں، pituitary gland کے بالکل نیچے ہوا سے بھری ایک خالی جگہ؛ اس کا اخراج nasal cavity میں ہوتا ہے۔"
+		},
+		"ethmoid_cells": {
+			"does": "آنکھوں کے درمیان ہوا سے بھری چھوٹی چھوٹی خالی جگہوں کا شہد کے چھتے جیسا جال، جن کا اخراج nasal cavity میں ہوتا ہے۔"
+		},
+		"pharynx": {
+			"does": "ایک عضلاتی نالی جو ہوا کو larynx تک اور خوراک کو esophagus تک لے جاتی ہے۔"
+		},
+		"nasopharynx": {
+			"does": "حلق کا اوپری حصہ، ناک کے پیچھے؛ اس سے صرف ہوا گزرتی ہے۔ درمیانی کانوں تک جانے والی نالیاں (Eustachian tubes) یہیں کھلتی ہیں۔"
+		},
+		"oropharynx": {
+			"does": "حلق کا درمیانی حصہ، منہ کے پیچھے؛ ہوا اور خوراک دونوں اس سے گزرتی ہیں۔"
+		},
+		"laryngopharynx": {
+			"does": "حلق کا نچلا حصہ، جہاں ہوا larynx میں اور خوراک esophagus میں جاتی ہے۔"
+		},
+		"epiglottis": {
+			"does": "پتے کی شکل کا ایک ڈھکنا جو نگلتے وقت ہوا کے راستے پر جھک جاتا ہے، تاکہ خوراک esophagus میں نیچے جائے۔"
+		},
+		"thyroid_cartilage": {
+			"does": "‏larynx (حنجرہ) کی سب سے بڑی کرکری ہڈی؛ یہ صوتی تاروں کی حفاظت کرتی ہے، اور اس کی اگلی ابھری ہوئی دھار گلے کا ابھار (Adam’s apple) ہے۔"
+		},
+		"cricoid_cartilage": {
+			"does": "‏larynx کی بنیاد پر کرکری ہڈی کا ایک چھلا؛ ہوا کے راستے میں کرکری ہڈی کا واحد مکمل چھلا۔"
+		},
+		"arytenoid_cartilages": {
+			"does": "‏cricoid پر کرکری ہڈی کے دو چھوٹے اہرام؛ صوتی تار ان سے جڑے ہوتے ہیں، اور یہ گھوم کر تاروں کے درمیان کے خلا کو کھولتے اور بند کرتے ہیں۔"
+		},
+		"trachea": {
+			"does": "ہوا کو larynx سے bronchi تک لے جاتی ہے؛ کرکری ہڈی کے C کی شکل کے چھلے اسے کھلا رکھتے ہیں۔"
+		},
+		"bronchi": {
+			"does": "شاخ در شاخ ہوا کی نالیاں جو ہوا کو پھیپھڑوں میں لے جاتی ہیں: دو main bronchi، پھر lobar اور segmental bronchi، اور آگے بہت چھوٹی bronchioles تک۔"
+		},
+		"main_bronchus_r": {
+			"does": "دائیں پھیپھڑے تک ہوا لے جاتا ہے۔ بائیں کے مقابلے میں چوڑا، چھوٹا اور زیادہ عمودی ہوتا ہے، اس لیے سانس کے ساتھ اندر چلی جانے والی چیزیں زیادہ کثرت سے یہاں اٹکتی ہیں۔"
+		},
+		"main_bronchus_l": {
+			"does": "بائیں پھیپھڑے تک ہوا لے جاتا ہے۔ دائیں کے مقابلے میں لمبا، تنگ اور زیادہ افقی ہوتا ہے، اور arch of the aorta کے نیچے سے گزرتا ہے۔"
+		},
+		"lobar_bronchi": {
+			"does": "پھیپھڑے کے ہر lobe کے لیے ایک bronchus: دائیں طرف تین، بائیں طرف دو۔"
+		},
+		"segmental_bronchi": {
+			"does": "ہر bronchopulmonary segment کے لیے ایک bronchus: دائیں پھیپھڑے میں دس، بائیں میں آٹھ سے دس۔"
+		},
+		"bile_duct": {
+			"does": "جگر اور gallbladder سے صفرا duodenum تک لے جاتی ہے؛ اپنے سرے کے قریب یہ عموماً pancreatic duct سے مل جاتی ہے۔"
+		},
+		"ductus_deferens": {
+			"does": "ایک عضلاتی نالی جو سپرم کو epididymis سے اوپر groin سے گزار کر، پھر مثانے کے پیچھے نیچے لا کر ejaculatory duct تک لے جاتی ہے۔"
+		},
+		"lung_r": {
+			"does": "خون میں آکسیجن پہنچاتا ہے اور کاربن ڈائی آکسائیڈ نکالتا ہے (گیسوں کا تبادلہ)۔ دائیں پھیپھڑے میں تین lobes ہوتے ہیں اور یہ بائیں سے بڑا ہوتا ہے۔"
+		},
+		"lung_l": {
+			"does": "خون میں آکسیجن پہنچاتا ہے اور کاربن ڈائی آکسائیڈ نکالتا ہے (گیسوں کا تبادلہ)۔ بائیں پھیپھڑے میں دو lobes ہوتے ہیں اور ایک کٹاؤ جو دل کے لیے جگہ بناتا ہے۔"
+		},
+		"lung_r_sup": {
+			"does": "دائیں پھیپھڑے کا اوپری lobe۔"
+		},
+		"lung_r_mid": {
+			"does": "چھوٹا درمیانی lobe، جو صرف دائیں طرف ہوتا ہے؛ بائیں پھیپھڑے میں کوئی درمیانی lobe نہیں ہوتا۔"
+		},
+		"lung_r_inf": {
+			"does": "دائیں پھیپھڑے کا سب سے نچلا اور سب سے بڑا lobe، جو diaphragm پر ٹکا ہوتا ہے۔"
+		},
+		"lung_l_sup": {
+			"does": "بائیں پھیپھڑے کا اوپری lobe؛ اس کا زبان نما نچلا سرا (lingula) دل والے کٹاؤ کے نیچے مڑتا ہے۔"
+		},
+		"lung_l_inf": {
+			"does": "بائیں پھیپھڑے کا نچلا lobe، جو diaphragm پر ٹکا ہوتا ہے۔"
+		},
+		"tongue": {
+			"does": "چبانے اور نگلنے کے لیے خوراک کو منہ میں ادھر ادھر کرتی ہے، گویائی کو شکل دینے میں مدد کرتی ہے، اور زیادہ تر ذائقے کی کلیاں اسی پر ہوتی ہیں۔"
+		},
+		"soft_palate": {
+			"does": "منہ کی چھت کا نرم پچھلا حصہ؛ نگلتے وقت یہ اوپر اٹھ کر ناک کا راستہ بند کر دیتا ہے۔"
+		},
+		"uvula": {
+			"does": "‏soft palate سے لٹکتی ہوئی چھوٹی سی لو؛ نگلتے وقت یہ ناک کا راستہ بند کرنے میں مدد دیتی ہے۔"
+		},
+		"oesophagus": {
+			"does": "ایک عضلاتی نالی جو نگلی ہوئی خوراک کو دبا دبا کر تقریباً دس سیکنڈ میں حلق سے نیچے معدے تک پہنچاتی ہے۔"
+		},
+		"stomach": {
+			"does": "ایک لچکدار تھیلی جو خوراک کو تیزاب اور انزائمز کے ساتھ متھ کر کھانے کو مائع chyme میں بدل دیتی ہے۔"
+		},
+		"duodenum": {
+			"does": "چھوٹی آنت کا پہلا، C کی شکل کا حصہ؛ صفرا اور لبلبے کا رس یہیں آ کر داخل ہوتے ہیں۔"
+		},
+		"jejunum": {
+			"does": "چھوٹی آنت کا درمیانی حصہ، جہاں زیادہ تر غذائی اجزا جذب ہوتے ہیں۔"
+		},
+		"ileum": {
+			"does": "چھوٹی آنت کا آخری اور سب سے لمبا حصہ؛ وٹامن B12 اور صفراوی نمکیات جذب کرتا ہے، پھر سیکم میں کھلتا ہے۔"
+		},
+		"appendix": {
+			"does": "سیکم سے نکلی ہوئی انگلی جتنی ایک تھیلی، جو مدافعتی بافت سے بھرپور ہوتی ہے؛ اس کی سوزش کو appendicitis کہتے ہیں۔"
+		},
+		"ascending_colon": {
+			"does": "فضلے کو سیکم سے پیٹ کے دائیں جانب اوپر لے جاتا ہے۔ سیکم بڑی آنت کا پہلا حصہ ہے، جہاں چھوٹی آنت آ کر کھلتی ہے۔"
+		},
+		"transverse_colon": {
+			"does": "معدے کے نیچے پیٹ کو دائیں سے بائیں پار کرتا ہے؛ فضلے سے پانی اور نمک جذب کرتا ہے۔"
+		},
+		"descending_colon": {
+			"does": "پیٹ کے بائیں جانب نیچے کی طرف جاتا ہے، اور سخت ہوتے ہوئے پاخانے کو ذخیرہ کرتا ہے۔"
+		},
+		"sigmoid_colon": {
+			"does": "‏colon کا S کی شکل کا آخری موڑ، جو آگے rectum میں جاتا ہے۔"
+		},
+		"rectum": {
+			"does": "رفعِ حاجت تک پاخانے کو روکے رکھتا ہے؛ جب یہ پھیلتا ہے تو آپ کو اسے خالی کرنے کی حاجت محسوس ہوتی ہے۔"
+		},
+		"parotid": {
+			"does": "سب سے بڑی لعابی غدود، کانوں کے سامنے؛ یہ amylase سے بھرپور، پانی جیسا پتلا لعاب بناتی ہیں۔"
+		},
+		"submandibular": {
+			"does": "جبڑے کے نیچے کی لعابی غدود؛ آرام کی حالت میں زیادہ تر لعاب یہی بناتی ہیں۔"
+		},
+		"sublingual": {
+			"does": "بڑی لعابی غدود (major salivary glands) میں سب سے چھوٹی، زبان کے نیچے؛ ان کا لعاب زیادہ تر لیس دار مادے (mucus) پر مشتمل ہوتا ہے۔"
+		},
+		"liver": {
+			"does": "جذب شدہ غذائی اجزا کو پراسیس کرتا ہے، خون سے زہریلے مادے صاف کرتا ہے، glycogen ذخیرہ کرتا ہے اور صفرا بناتا ہے۔"
+		},
+		"liver_right": {
+			"does": "بڑا دایاں lobe؛ جگر کا زیادہ تر حجم۔"
+		},
+		"liver_left": {
+			"does": "چھوٹا بایاں lobe، جو دوسری طرف تک پھیل کر معدے کے اوپر آ جاتا ہے۔"
+		},
+		"liver_quadrate": {
+			"does": "نچلی سطح پر، gallbladder کے پہلو میں ایک چھوٹا چوکور lobe۔"
+		},
+		"liver_caudate": {
+			"does": "جگر کی پچھلی سطح پر، inferior vena cava کے پہلو میں ایک چھوٹا lobe۔"
+		},
+		"gallbladder": {
+			"does": "جگر سے آنے والے صفرا کو ذخیرہ اور گاڑھا کرتا ہے، اور چکنائی والے کھانے کے بعد اسے duodenum میں خارج کرتا ہے۔"
+		},
+		"pancreas": {
+			"does": "چھوٹی آنت کے لیے ہاضمے کے انزائمز بناتا ہے، اور خون میں شکر کو قابو میں رکھنے کے لیے insulin اور glucagon۔"
+		},
+		"kidney_r": {
+			"does": "خون کو چھان کر پیشاب بناتا ہے اور پانی، نمکیات اور تیزابیت کا توازن برقرار رکھتا ہے؛ بلڈ پریشر اور خون کے سرخ خلیوں کے لیے ہارمون بھی بناتا ہے۔ بائیں گردے سے تھوڑا نیچے، جگر کے نیچے واقع ہوتا ہے۔"
+		},
+		"kidney_l": {
+			"does": "خون کو چھان کر پیشاب بناتا ہے اور پانی، نمکیات اور تیزابیت کا توازن برقرار رکھتا ہے؛ بلڈ پریشر اور خون کے سرخ خلیوں کے لیے ہارمون بھی بناتا ہے۔ دائیں گردے سے تھوڑا اوپر، تلی کے قریب واقع ہوتا ہے۔"
+		},
+		"renal_pelvis_r": {
+			"does": "گردے کے اندر کی قیف جو پیشاب جمع کرتی ہے اور آگے ureter میں کھلتی ہے۔"
+		},
+		"renal_pelvis_l": {
+			"does": "گردے کے اندر کی قیف جو پیشاب جمع کرتی ہے اور آگے ureter میں کھلتی ہے۔"
+		},
+		"ureters": {
+			"does": "عضلاتی نالیاں جو ہر گردے سے پیشاب کو دبا کر نیچے مثانے تک پہنچاتی ہیں۔"
+		},
+		"bladder": {
+			"does": "ایک لچکدار عضلاتی تھیلی جو پیشاب کو، تقریباً آدھا لیٹر، اس وقت تک ذخیرہ رکھتی ہے جب تک آپ اسے خالی نہ کریں۔"
+		},
+		"urethra": {
+			"does": "پیشاب کو مثانے سے باہر لے جاتی ہے؛ مردوں میں یہ منی بھی لے جاتی ہے۔"
+		},
+		"testes": {
+			"does": "سپرم اور testosterone ہارمون بناتے ہیں۔ یہ scrotum میں لٹکے رہتے ہیں تاکہ جسم سے تھوڑے ٹھنڈے رہیں۔"
+		},
+		"epididymis": {
+			"does": "ہر testis کی پچھلی جانب ایک کنڈلی دار نالی، جہاں سپرم پختہ ہوتے ہیں اور ذخیرہ رہتے ہیں۔"
+		},
+		"seminal_vesicles": {
+			"does": "منی کا زیادہ تر مائع بناتی ہیں، جس میں سپرم کی غذا کے لیے fructose کثرت سے ہوتا ہے۔"
+		},
+		"prostate": {
+			"does": "مثانے کے نیچے اخروٹ کے برابر ایک غدود جو منی میں دودھیا مائع شامل کرتی ہے؛ urethra اس کے بیچ سے گزرتی ہے۔"
+		},
+		"penis": {
+			"does": "منی اور پیشاب کو باہر پہنچاتا ہے؛ ایستادگی کے لیے اسفنجی بافت کے تین استوانے خون سے بھر جاتے ہیں۔"
+		},
+		"corpus_cavernosum": {
+			"does": "‏penis کے اوپری حصے کے ساتھ ساتھ دو اسفنجی استوانے جو ایستادگی کے دوران خون سے بھر جاتے ہیں۔"
+		},
+		"corpus_spongiosum": {
+			"does": "‏penis کی نچلی سطح کے ساتھ ساتھ، urethra کے گرد اسفنجی استوانہ؛ یہ ایستادگی کے دوران urethra کو کھلا رکھتا ہے۔"
+		},
+		"glans": {
+			"does": "‏penis کا حساس سرا، جو corpus spongiosum کا پھیلا ہوا آخری حصہ ہے۔"
+		},
+		"ovaries": {
+			"does": "بیضے ذخیرہ کرتی ہیں، تقریباً مہینے میں ایک بار ایک بیضہ خارج کرتی ہیں، اور estrogen اور progesterone بناتی ہیں۔"
+		},
+		"uterine_tubes": {
+			"does": "‏ovary سے خارج ہونے والے بیضے کو پکڑ کر رحم تک لے جاتی ہیں؛ بارآوری عموماً اسی نالی میں ہوتی ہے۔"
+		},
+		"uterus": {
+			"does": "جہاں بارآور بیضہ پیوست ہوتا ہے اور بچہ نشوونما پاتا ہے؛ دردِ زہ کے دوران اس کی عضلاتی دیوار سکڑتی ہے۔"
+		},
+		"uterus_body": {
+			"does": "رحم کا مرکزی حصہ، جس کے اوپر گنبد نما fundus ہوتا ہے؛ ہر ماہواری میں اس کی اندرونی تہہ جھڑ جاتی ہے۔"
+		},
+		"cervix": {
+			"does": "رحم کی تنگ گردن جو vagina میں کھلتی ہے؛ بچے کی پیدائش کے دوران یہ پھیل جاتی ہے۔"
+		},
+		"vagina": {
+			"does": "‏cervix سے باہر تک جانے والی عضلاتی نالی: پیدائش کی نالی (birth canal)، اور ماہواری کے بہاؤ کا راستہ۔"
+		},
+		"hypothalamus": {
+			"does": "ہارمونز، بھوک، پیاس اور درجۂ حرارت کے لیے دماغ کا کنٹرول مرکز؛ یہ pituitary gland کو ہدایات دیتا ہے۔"
+		},
+		"pituitary": {
+			"does": "دماغ کے نیچے واقع “ماسٹر غدود”؛ اس کے ہارمون thyroid، adrenal glands، testes یا ovaries، نشوونما اور پانی کے توازن کو کنٹرول کرتے ہیں۔"
+		},
+		"adenohypophysis": {
+			"does": "اگلا lobe: growth hormone، prolactin اور وہ ہارمون بناتا ہے جو thyroid، adrenal glands، اور testes یا ovaries کو کنٹرول کرتے ہیں۔"
+		},
+		"neurohypophysis": {
+			"does": "پچھلا lobe: oxytocin اور antidiuretic hormone (vasopressin) خارج کرتا ہے، جو دونوں hypothalamus میں بنتے ہیں۔"
+		},
+		"pineal": {
+			"does": "‏melatonin بناتی ہے، جو نیند اور بیداری کا چکر طے کرنے میں مدد دیتا ہے؛ یہ دماغ کے اندر گہرائی میں واقع ہے۔"
+		},
+		"thyroid": {
+			"does": "‏trachea کے اگلے حصے پر تتلی کی شکل کی ایک غدود؛ اس کے ہارمون جسم کے میٹابولزم کی رفتار طے کرتے ہیں۔"
+		},
+		"parathyroids": {
+			"does": "عموماً چار، مٹر کے دانے جتنی غدود، thyroid کی پچھلی سطح پر؛ ان کا ہارمون خون میں کیلشیم بڑھاتا ہے۔"
+		},
+		"parathyroid_sup": {
+			"does": "اوپری جوڑا، thyroid کے lobes کی پچھلی سطح پر۔"
+		},
+		"parathyroid_inf": {
+			"does": "نچلا جوڑا، thyroid کے lobes کے نچلے سرے کے قریب۔"
+		},
+		"thymus": {
+			"does": "سینے کی ہڈی کے پیچھے، جہاں مدافعتی نظام کے T خلیے پختہ ہوتے ہیں۔ بچوں میں یہ بڑا ہوتا ہے اور بلوغت کے بعد سکڑ جاتا ہے۔"
+		},
+		"adrenals": {
+			"does": "‏cortisol، aldosterone اور adrenaline بناتی ہیں؛ ہر گردے کے اوپر ایک ہوتی ہے۔"
+		}
+	}
+}

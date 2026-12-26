@@ -1,0 +1,2363 @@
+{
+	"ui": {
+		"canvas_aria": "Cơ 3D. Kéo để xoay, cuộn hoặc chụm để thu phóng, bấm vào một cơ để chọn.",
+		"loading_name": "Cơ",
+		"sub": "Học mọi cơ trong cơ thể",
+		"review_hint": "Bấm vào cơ bất kỳ để xem tên.",
+		"voice_title": "Lệnh giọng nói (V), chỉ bằng tiếng Anh. Nói một vùng, ví dụ “left leg”, “back”, “glutes” hoặc “whole body”.",
+		"layer_2": "Giữa",
+		"layer_3": "Sâu",
+		"layer_4": "Sâu nhất",
+		"layer_1_title": "Mọi cơ (L)",
+		"layer_2_title": "Bóc các cơ bên ngoài (L)",
+		"layer_3_title": "Chỉ các cơ sâu (L)",
+		"layer_4_title": "Chỉ các cơ trong cùng, dưới các cơ sâu, như cơ thắt lưng lớn (L)",
+		"xray_title": "Nhìn xuyên các cơ và bấm vào cơ bên dưới (X)",
+		"peel_title": "Bấm vào một cơ để ẩn nó và xem thứ bên dưới. Shift-bấm cũng vậy.",
+		"bones_title": "Hiện hoặc ẩn bộ xương dưới các cơ (B)",
+		"view_hint_narrow": "Thu phóng chỉ di chuyển camera; bài kiểm tra vẫn tiếp tục. Các lớp bóc dần các cơ bên ngoài. X-quang cho bạn chạm vào cơ bên dưới. Chế độ ẩn sẽ ẩn cơ bạn chạm.",
+		"bones": "Cơ",
+		"set_names": "112 chính",
+		"set_all": "Tất cả 208",
+		"set_hint_names": "112 cơ mà một khóa giải phẫu nhập môn yêu cầu bạn biết.",
+		"set_hint_all": "Mọi cơ trong mô hình, tổng cộng 208, với các đầu của cơ delta, cơ tam đầu, cơ đùi sau và các cơ khác được hỏi riêng.",
+		"find_bone": "Tìm cơ",
+		"search_ph": "vd. cơ lưng rộng, cơ dép, chóp xoay",
+		"what_all": "Chuyển sang tất cả 208",
+		"what_names": "Chuyển sang 112 chính",
+		"ctx_tooth": "Đây là răng, không phải cơ.",
+		"ctx_cartilage": "Đây là sụn sườn, nối xương sườn với xương ức. Nó không phải là cơ.",
+		"ctx_disc": "Đây là một đĩa sụn giữa các đốt sống, không phải cơ.",
+		"ctx_other": "Đây không phải là một cơ.",
+		"thats_the_reveal": "Đó là {name}. Bấm vào cơ đang sáng.",
+		"show_hidden": {
+			"other": "Hiện {n} cơ đã ẩn"
+		},
+		"zoom_head": "Đầu",
+		"zoom_abs": "Bụng",
+		"zoom_back": "Lưng",
+		"zoom_shoulders": "Vai",
+		"zoom_glutes": "Mông",
+		"zoom_thighs": "Đùi",
+		"zoom_calves": "Bắp chân",
+		"zoom_face": "Mặt",
+		"one_thigh": [
+			"Đùi trái",
+			"Đùi phải"
+		],
+		"one_calf": [
+			"Bắp chân trái",
+			"Bắp chân phải"
+		],
+		"voice_listening": "Đang nghe… hãy nói “left leg”, “back”, “glutes”, “whole body”",
+		"study_meta": "{i} / {n} · ← → để di chuyển, hoặc bấm vào cơ bất kỳ",
+		"no_bones": "Không có cơ nào trong lựa chọn này",
+		"reveal_eyebrow": "Nó đây. Bấm vào cơ đang sáng",
+		"hint_study": "Đi qua từng cơ bằng phím mũi tên hoặc bấm vào cơ bất kỳ để xem tên và chức năng. Không tính điểm.",
+		"hint_practice": "Tìm từng cơ. Câu sai sẽ quay lại vài câu sau cho đến khi bạn làm đúng.",
+		"hint_test": "Mỗi cơ một lần, có tính giờ, không trợ giúp. Điểm cao nhất của bạn được lưu trong trình duyệt này.",
+		"hints_hint_on": "Tên kèm tên thường gọi và tên trong phòng tập, như “Cơ lưng rộng (cơ xô)” và “Cơ bụng chân (bắp chân)”.",
+		"hints_hint_off": "Chỉ tên giải phẫu, như “Cơ lưng rộng” và “Cơ bụng chân”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> thu phóng (bấm lại để xem bên trái, rồi bên phải) · <kbd>Esc</kbd> bỏ chọn, rồi thu nhỏ · <kbd>L</kbd> bóc một lớp · <kbd>V</kbd> lệnh giọng nói · <kbd>H</kbd> gợi ý · <kbd>X</kbd> X-quang · <kbd>B</kbd> xương · <kbd>C</kbd> chế độ gọn · <kbd>R</kbd> đặt lại góc nhìn",
+		"peel_on": "Chế độ ẩn đang bật: bấm vào cơ sẽ ẩn nó.",
+		"layer_toast": [
+			"Lớp: mọi cơ",
+			"Lớp: đã bóc các cơ bên ngoài",
+			"Lớp: chỉ các cơ sâu",
+			"Lớp: chỉ các cơ trong cùng"
+		],
+		"trained": "Bài tập rèn luyện:"
+	},
+	"units": {
+		"frontalis": [
+			"Cơ trán (cơ vùng trán)",
+			"Cơ trán"
+		],
+		"occipitalis": [
+			"Cơ chẩm"
+		],
+		"temporoparietalis": [
+			"Cơ thái dương đỉnh"
+		],
+		"orbicularis_oculi": [
+			"Cơ vòng mắt (cơ nhắm mắt)",
+			"Cơ vòng mắt"
+		],
+		"corrugator": [
+			"Cơ cau mày (cơ nhíu mày)",
+			"Cơ cau mày"
+		],
+		"procerus": [
+			"Cơ mảnh khảnh"
+		],
+		"nasalis": [
+			"Cơ mũi"
+		],
+		"depressor_septi": [
+			"Cơ hạ vách mũi"
+		],
+		"llsan": [
+			"Cơ nâng môi trên cánh mũi"
+		],
+		"lls": [
+			"Cơ nâng môi trên"
+		],
+		"zyg_minor": [
+			"Cơ gò má bé"
+		],
+		"zyg_major": [
+			"Cơ gò má lớn (cơ cười)",
+			"Cơ gò má lớn"
+		],
+		"lao": [
+			"Cơ nâng góc miệng"
+		],
+		"risorius": [
+			"Cơ cười"
+		],
+		"orbicularis_oris": [
+			"Cơ vòng miệng (cơ môi)",
+			"Cơ vòng miệng"
+		],
+		"buccinator": [
+			"Cơ mút (cơ má)",
+			"Cơ mút"
+		],
+		"dao": [
+			"Cơ hạ góc miệng"
+		],
+		"dli": [
+			"Cơ hạ môi dưới"
+		],
+		"mentalis": [
+			"Cơ cằm (cơ vùng cằm)",
+			"Cơ cằm"
+		],
+		"lps": [
+			"Cơ nâng mi trên (cơ mở mắt)",
+			"Cơ nâng mi trên"
+		],
+		"sup_rectus": [
+			"Cơ thẳng trên"
+		],
+		"inf_rectus": [
+			"Cơ thẳng dưới"
+		],
+		"med_rectus": [
+			"Cơ thẳng trong"
+		],
+		"lat_rectus": [
+			"Cơ thẳng ngoài"
+		],
+		"sup_oblique": [
+			"Cơ chéo trên"
+		],
+		"inf_oblique": [
+			"Cơ chéo dưới"
+		],
+		"masseter": [
+			"Cơ cắn (cơ hàm)",
+			"Cơ cắn"
+		],
+		"temporalis": [
+			"Cơ thái dương"
+		],
+		"med_pterygoid": [
+			"Cơ chân bướm trong"
+		],
+		"lat_pterygoid": [
+			"Cơ chân bướm ngoài"
+		],
+		"genioglossus": [
+			"Cơ cằm lưỡi (cơ lưỡi)",
+			"Cơ cằm lưỡi"
+		],
+		"hyoglossus": [
+			"Cơ móng lưỡi (cơ lưỡi)",
+			"Cơ móng lưỡi"
+		],
+		"platysma": [
+			"Cơ bám da cổ"
+		],
+		"scm": [
+			"Cơ ức đòn chũm"
+		],
+		"digastric": [
+			"Cơ hai bụng"
+		],
+		"mylohyoid": [
+			"Cơ hàm móng"
+		],
+		"stylohyoid": [
+			"Cơ trâm móng"
+		],
+		"geniohyoid": [
+			"Cơ cằm móng"
+		],
+		"sternohyoid": [
+			"Cơ ức móng"
+		],
+		"omohyoid": [
+			"Cơ vai móng"
+		],
+		"sternothyroid": [
+			"Cơ ức giáp"
+		],
+		"thyrohyoid": [
+			"Cơ giáp móng"
+		],
+		"scalene_ant": [
+			"Cơ bậc thang trước"
+		],
+		"scalene_mid": [
+			"Cơ bậc thang giữa"
+		],
+		"scalene_post": [
+			"Cơ bậc thang sau"
+		],
+		"longus_colli": [
+			"Cơ dài cổ"
+		],
+		"longus_capitis": [
+			"Cơ dài đầu"
+		],
+		"rca": [
+			"Cơ thẳng đầu trước"
+		],
+		"rcl": [
+			"Cơ thẳng đầu ngoài"
+		],
+		"sup_constrictor": [
+			"Cơ khít hầu trên"
+		],
+		"mid_constrictor": [
+			"Cơ khít hầu giữa"
+		],
+		"inf_constrictor": [
+			"Cơ khít hầu dưới"
+		],
+		"stylopharyngeus": [
+			"Cơ trâm hầu"
+		],
+		"palatopharyngeus": [
+			"Cơ khẩu cái hầu"
+		],
+		"cricothyroid": [
+			"Cơ nhẫn giáp"
+		],
+		"thyroarytenoid": [
+			"Cơ giáp phễu"
+		],
+		"oblique_arytenoid": [
+			"Cơ phễu chéo, phần phễu nắp thanh môn"
+		],
+		"transverse_arytenoid": [
+			"Cơ phễu ngang"
+		],
+		"lat_cricoarytenoid": [
+			"Cơ nhẫn phễu bên"
+		],
+		"post_cricoarytenoid": [
+			"Cơ nhẫn phễu sau"
+		],
+		"pec_major_clav": [
+			"Cơ ngực lớn, phần đòn (ngực trên)",
+			"Cơ ngực lớn, phần đòn"
+		],
+		"pec_major_stern": [
+			"Cơ ngực lớn, phần ức sườn (cơ ngực)",
+			"Cơ ngực lớn, phần ức sườn"
+		],
+		"pec_minor": [
+			"Cơ ngực bé"
+		],
+		"subclavius": [
+			"Cơ dưới đòn"
+		],
+		"serratus_ant": [
+			"Cơ răng cưa trước (cơ võ sĩ)",
+			"Cơ răng cưa trước"
+		],
+		"ext_intercostals": [
+			"Các cơ gian sườn ngoài"
+		],
+		"int_intercostals": [
+			"Các cơ gian sườn trong"
+		],
+		"innermost_intercostals": [
+			"Các cơ gian sườn trong cùng"
+		],
+		"transversus_thoracis": [
+			"Cơ ngang ngực"
+		],
+		"levatores_costarum": [
+			"Các cơ nâng sườn"
+		],
+		"diaphragm": [
+			"Cơ hoành (cơ hô hấp)",
+			"Cơ hoành"
+		],
+		"rectus_abdominis": [
+			"Cơ thẳng bụng (cơ bụng 6 múi)",
+			"Cơ thẳng bụng"
+		],
+		"ext_oblique": [
+			"Cơ chéo bụng ngoài (cơ liên sườn bụng)",
+			"Cơ chéo bụng ngoài"
+		],
+		"int_oblique": [
+			"Cơ chéo bụng trong (cơ liên sườn bụng)",
+			"Cơ chéo bụng trong"
+		],
+		"transversus_abdominis": [
+			"Cơ ngang bụng (cơ lõi sâu)",
+			"Cơ ngang bụng"
+		],
+		"pyramidalis": [
+			"Cơ tháp"
+		],
+		"quadratus_lumborum": [
+			"Cơ vuông thắt lưng"
+		],
+		"trap_upper": [
+			"Cơ thang trên (cầu vai trên)",
+			"Cơ thang trên"
+		],
+		"trap_middle": [
+			"Cơ thang giữa (cầu vai giữa)",
+			"Cơ thang giữa"
+		],
+		"trap_lower": [
+			"Cơ thang dưới (cầu vai dưới)",
+			"Cơ thang dưới"
+		],
+		"lat_dorsi": [
+			"Cơ lưng rộng (cơ xô)",
+			"Cơ lưng rộng"
+		],
+		"rhomboid_major": [
+			"Cơ trám lớn (cơ trám)",
+			"Cơ trám lớn"
+		],
+		"rhomboid_minor": [
+			"Cơ trám bé (cơ trám)",
+			"Cơ trám bé"
+		],
+		"levator_scapulae": [
+			"Cơ nâng vai"
+		],
+		"serratus_post_sup": [
+			"Cơ răng cưa sau trên"
+		],
+		"serratus_post_inf": [
+			"Cơ răng cưa sau dưới"
+		],
+		"splenius_capitis": [
+			"Cơ gối đầu"
+		],
+		"splenius_cervicis": [
+			"Cơ gối cổ"
+		],
+		"iliocostalis_lumb": [
+			"Cơ chậu sườn thắt lưng (cơ dựng sống)",
+			"Cơ chậu sườn thắt lưng"
+		],
+		"iliocostalis_thor": [
+			"Cơ chậu sườn ngực (cơ dựng sống)",
+			"Cơ chậu sườn ngực"
+		],
+		"iliocostalis_cerv": [
+			"Cơ chậu sườn cổ (cơ dựng sống)",
+			"Cơ chậu sườn cổ"
+		],
+		"longissimus_thor": [
+			"Cơ dài nhất ngực (cơ dựng sống)",
+			"Cơ dài nhất ngực"
+		],
+		"longissimus_cerv": [
+			"Cơ dài nhất cổ (cơ dựng sống)",
+			"Cơ dài nhất cổ"
+		],
+		"longissimus_cap": [
+			"Cơ dài nhất đầu (cơ dựng sống)",
+			"Cơ dài nhất đầu"
+		],
+		"spinalis_thor": [
+			"Cơ gai ngực (cơ dựng sống)",
+			"Cơ gai ngực"
+		],
+		"spinalis_cerv": [
+			"Cơ gai cổ (cơ dựng sống)",
+			"Cơ gai cổ"
+		],
+		"semispinalis_thor": [
+			"Cơ bán gai ngực"
+		],
+		"semispinalis_cerv": [
+			"Cơ bán gai cổ"
+		],
+		"semispinalis_cap": [
+			"Cơ bán gai đầu"
+		],
+		"multifidus": [
+			"Cơ nhiều chân"
+		],
+		"rotatores": [
+			"Các cơ xoay"
+		],
+		"interspinales": [
+			"Các cơ gian gai"
+		],
+		"intertransversarii": [
+			"Các cơ gian mỏm ngang"
+		],
+		"rcp_major": [
+			"Cơ thẳng đầu sau lớn"
+		],
+		"rcp_minor": [
+			"Cơ thẳng đầu sau bé"
+		],
+		"oc_superior": [
+			"Cơ chéo đầu trên"
+		],
+		"oc_inferior": [
+			"Cơ chéo đầu dưới"
+		],
+		"levator_ani": [
+			"Cơ nâng hậu môn"
+		],
+		"coccygeus": [
+			"Cơ cụt"
+		],
+		"ext_anal_sphincter": [
+			"Cơ thắt ngoài hậu môn"
+		],
+		"delt_ant": [
+			"Cơ delta trước (vai trước)",
+			"Cơ delta trước"
+		],
+		"delt_mid": [
+			"Cơ delta giữa (vai giữa)",
+			"Cơ delta giữa"
+		],
+		"delt_post": [
+			"Cơ delta sau (vai sau)",
+			"Cơ delta sau"
+		],
+		"supraspinatus": [
+			"Cơ trên gai (chóp xoay)",
+			"Cơ trên gai"
+		],
+		"infraspinatus": [
+			"Cơ dưới gai (chóp xoay)",
+			"Cơ dưới gai"
+		],
+		"teres_minor": [
+			"Cơ tròn bé (chóp xoay)",
+			"Cơ tròn bé"
+		],
+		"subscapularis": [
+			"Cơ dưới vai (chóp xoay)",
+			"Cơ dưới vai"
+		],
+		"teres_major": [
+			"Cơ tròn lớn"
+		],
+		"biceps_long": [
+			"Cơ nhị đầu cánh tay, đầu dài (cơ tay trước)",
+			"Cơ nhị đầu cánh tay, đầu dài"
+		],
+		"biceps_short": [
+			"Cơ nhị đầu cánh tay, đầu ngắn (cơ tay trước)",
+			"Cơ nhị đầu cánh tay, đầu ngắn"
+		],
+		"brachialis": [
+			"Cơ cánh tay"
+		],
+		"coracobrachialis": [
+			"Cơ quạ cánh tay"
+		],
+		"triceps_long": [
+			"Cơ tam đầu cánh tay, đầu dài (cơ tay sau)",
+			"Cơ tam đầu cánh tay, đầu dài"
+		],
+		"triceps_lat": [
+			"Cơ tam đầu cánh tay, đầu ngoài (cơ tay sau)",
+			"Cơ tam đầu cánh tay, đầu ngoài"
+		],
+		"triceps_med": [
+			"Cơ tam đầu cánh tay, đầu trong (cơ tay sau)",
+			"Cơ tam đầu cánh tay, đầu trong"
+		],
+		"pronator_teres": [
+			"Cơ sấp tròn"
+		],
+		"fcr": [
+			"Cơ gấp cổ tay quay (cơ gấp cổ tay)",
+			"Cơ gấp cổ tay quay"
+		],
+		"palmaris_longus": [
+			"Cơ gan tay dài"
+		],
+		"fcu": [
+			"Cơ gấp cổ tay trụ (cơ gấp cổ tay)",
+			"Cơ gấp cổ tay trụ"
+		],
+		"fds": [
+			"Cơ gấp các ngón nông (cơ gấp ngón tay)",
+			"Cơ gấp các ngón nông"
+		],
+		"fdp": [
+			"Cơ gấp các ngón sâu (cơ gấp ngón tay)",
+			"Cơ gấp các ngón sâu"
+		],
+		"fpl": [
+			"Cơ gấp ngón cái dài"
+		],
+		"pronator_quadratus": [
+			"Cơ sấp vuông"
+		],
+		"brachioradialis": [
+			"Cơ cánh tay quay"
+		],
+		"ecrl": [
+			"Cơ duỗi cổ tay quay dài (cơ duỗi cổ tay)",
+			"Cơ duỗi cổ tay quay dài"
+		],
+		"ecrb": [
+			"Cơ duỗi cổ tay quay ngắn (cơ duỗi cổ tay)",
+			"Cơ duỗi cổ tay quay ngắn"
+		],
+		"extensor_digitorum": [
+			"Cơ duỗi các ngón (cơ duỗi ngón tay)",
+			"Cơ duỗi các ngón"
+		],
+		"edm": [
+			"Cơ duỗi ngón út"
+		],
+		"ecu": [
+			"Cơ duỗi cổ tay trụ (cơ duỗi cổ tay)",
+			"Cơ duỗi cổ tay trụ"
+		],
+		"anconeus": [
+			"Cơ khuỷu"
+		],
+		"supinator": [
+			"Cơ ngửa"
+		],
+		"apl": [
+			"Cơ dạng ngón cái dài"
+		],
+		"epb": [
+			"Cơ duỗi ngón cái ngắn"
+		],
+		"epl": [
+			"Cơ duỗi ngón cái dài"
+		],
+		"extensor_indicis": [
+			"Cơ duỗi ngón trỏ"
+		],
+		"apb": [
+			"Cơ dạng ngón cái ngắn (mô cái)",
+			"Cơ dạng ngón cái ngắn"
+		],
+		"fpb": [
+			"Cơ gấp ngón cái ngắn (mô cái)",
+			"Cơ gấp ngón cái ngắn"
+		],
+		"opponens_pollicis": [
+			"Cơ đối chiếu ngón cái (mô cái)",
+			"Cơ đối chiếu ngón cái"
+		],
+		"adductor_pollicis": [
+			"Cơ khép ngón cái"
+		],
+		"adm_hand": [
+			"Cơ dạng ngón út (mô út)",
+			"Cơ dạng ngón út"
+		],
+		"fdm_hand": [
+			"Cơ gấp ngón út ngắn (mô út)",
+			"Cơ gấp ngón út ngắn"
+		],
+		"odm_hand": [
+			"Cơ đối chiếu ngón út (mô út)",
+			"Cơ đối chiếu ngón út"
+		],
+		"lumbricals_hand": [
+			"Các cơ giun (bàn tay)"
+		],
+		"dorsal_interossei_hand": [
+			"Các cơ gian cốt mu tay"
+		],
+		"palmar_interossei": [
+			"Các cơ gian cốt gan tay"
+		],
+		"glute_max": [
+			"Cơ mông lớn (cơ mông)",
+			"Cơ mông lớn"
+		],
+		"glute_med": [
+			"Cơ mông nhỡ (cơ mông)",
+			"Cơ mông nhỡ"
+		],
+		"glute_min": [
+			"Cơ mông bé (cơ mông)",
+			"Cơ mông bé"
+		],
+		"tfl": [
+			"Cơ căng mạc đùi"
+		],
+		"piriformis": [
+			"Cơ hình lê"
+		],
+		"sup_gemellus": [
+			"Cơ sinh đôi trên"
+		],
+		"obturator_internus": [
+			"Cơ bịt trong"
+		],
+		"inf_gemellus": [
+			"Cơ sinh đôi dưới"
+		],
+		"quadratus_femoris": [
+			"Cơ vuông đùi"
+		],
+		"obturator_externus": [
+			"Cơ bịt ngoài"
+		],
+		"iliacus": [
+			"Cơ chậu (cơ gấp hông)",
+			"Cơ chậu"
+		],
+		"psoas_major": [
+			"Cơ thắt lưng lớn (cơ gấp hông)",
+			"Cơ thắt lưng lớn"
+		],
+		"rectus_femoris": [
+			"Cơ thẳng đùi (cơ tứ đầu đùi)",
+			"Cơ thẳng đùi"
+		],
+		"vastus_lateralis": [
+			"Cơ rộng ngoài (cơ tứ đầu đùi)",
+			"Cơ rộng ngoài"
+		],
+		"vastus_medialis": [
+			"Cơ rộng trong (cơ tứ đầu đùi)",
+			"Cơ rộng trong"
+		],
+		"vastus_intermedius": [
+			"Cơ rộng giữa (cơ tứ đầu đùi)",
+			"Cơ rộng giữa"
+		],
+		"sartorius": [
+			"Cơ may"
+		],
+		"gracilis": [
+			"Cơ thon (đùi trong)",
+			"Cơ thon"
+		],
+		"pectineus": [
+			"Cơ lược (đùi trong)",
+			"Cơ lược"
+		],
+		"adductor_longus": [
+			"Cơ khép dài (đùi trong)",
+			"Cơ khép dài"
+		],
+		"adductor_brevis": [
+			"Cơ khép ngắn (đùi trong)",
+			"Cơ khép ngắn"
+		],
+		"adductor_magnus": [
+			"Cơ khép lớn (đùi trong)",
+			"Cơ khép lớn"
+		],
+		"biceps_femoris_long": [
+			"Cơ nhị đầu đùi, đầu dài (cơ đùi sau)",
+			"Cơ nhị đầu đùi, đầu dài"
+		],
+		"biceps_femoris_short": [
+			"Cơ nhị đầu đùi, đầu ngắn (cơ đùi sau)",
+			"Cơ nhị đầu đùi, đầu ngắn"
+		],
+		"semitendinosus": [
+			"Cơ bán gân (cơ đùi sau)",
+			"Cơ bán gân"
+		],
+		"semimembranosus": [
+			"Cơ bán màng (cơ đùi sau)",
+			"Cơ bán màng"
+		],
+		"tibialis_anterior": [
+			"Cơ chày trước (cơ ống quyển)",
+			"Cơ chày trước"
+		],
+		"edl": [
+			"Cơ duỗi các ngón chân dài"
+		],
+		"ehl": [
+			"Cơ duỗi ngón chân cái dài"
+		],
+		"fibularis_tertius": [
+			"Cơ mác ba"
+		],
+		"fibularis_longus": [
+			"Cơ mác dài (cơ xoay ngoài bàn chân)",
+			"Cơ mác dài"
+		],
+		"fibularis_brevis": [
+			"Cơ mác ngắn (cơ xoay ngoài bàn chân)",
+			"Cơ mác ngắn"
+		],
+		"gastroc_med": [
+			"Cơ bụng chân, đầu trong (bắp chân)",
+			"Cơ bụng chân, đầu trong"
+		],
+		"gastroc_lat": [
+			"Cơ bụng chân, đầu ngoài (bắp chân)",
+			"Cơ bụng chân, đầu ngoài"
+		],
+		"soleus": [
+			"Cơ dép (bắp chân)",
+			"Cơ dép"
+		],
+		"plantaris": [
+			"Cơ gan chân"
+		],
+		"popliteus": [
+			"Cơ khoeo"
+		],
+		"tibialis_posterior": [
+			"Cơ chày sau"
+		],
+		"fdl": [
+			"Cơ gấp các ngón chân dài"
+		],
+		"fhl": [
+			"Cơ gấp ngón chân cái dài"
+		],
+		"edb": [
+			"Cơ duỗi các ngón chân ngắn"
+		],
+		"ehb": [
+			"Cơ duỗi ngón chân cái ngắn"
+		],
+		"abductor_hallucis": [
+			"Cơ dạng ngón chân cái"
+		],
+		"fdb": [
+			"Cơ gấp các ngón chân ngắn"
+		],
+		"adm_foot": [
+			"Cơ dạng ngón chân út"
+		],
+		"quadratus_plantae": [
+			"Cơ vuông gan chân"
+		],
+		"lumbricals_foot": [
+			"Các cơ giun (bàn chân)"
+		],
+		"fhb": [
+			"Cơ gấp ngón chân cái ngắn"
+		],
+		"adductor_hallucis": [
+			"Cơ khép ngón chân cái"
+		],
+		"fdm_foot": [
+			"Cơ gấp ngón chân út ngắn"
+		],
+		"odm_foot": [
+			"Cơ đối chiếu ngón chân út"
+		],
+		"dorsal_interossei_foot": [
+			"Các cơ gian cốt mu chân"
+		],
+		"plantar_interossei": [
+			"Các cơ gian cốt gan chân"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"Cơ trán (cơ vùng trán)",
+			"Cơ trán"
+		],
+		"occipitalis": [
+			"Cơ chẩm"
+		],
+		"temporoparietalis": [
+			"Cơ thái dương đỉnh"
+		],
+		"orbicularis_oculi": [
+			"Cơ vòng mắt (cơ nhắm mắt)",
+			"Cơ vòng mắt"
+		],
+		"corrugator": [
+			"Cơ cau mày (cơ nhíu mày)",
+			"Cơ cau mày"
+		],
+		"procerus": [
+			"Cơ mảnh khảnh"
+		],
+		"nasalis": [
+			"Cơ mũi"
+		],
+		"depressor_septi": [
+			"Cơ hạ vách mũi"
+		],
+		"llsan": [
+			"Cơ nâng môi trên cánh mũi"
+		],
+		"lls": [
+			"Cơ nâng môi trên"
+		],
+		"zyg_minor": [
+			"Cơ gò má bé"
+		],
+		"zyg_major": [
+			"Cơ gò má lớn (cơ cười)",
+			"Cơ gò má lớn"
+		],
+		"lao": [
+			"Cơ nâng góc miệng"
+		],
+		"risorius": [
+			"Cơ cười"
+		],
+		"orbicularis_oris": [
+			"Cơ vòng miệng (cơ môi)",
+			"Cơ vòng miệng"
+		],
+		"buccinator": [
+			"Cơ mút (cơ má)",
+			"Cơ mút"
+		],
+		"dao": [
+			"Cơ hạ góc miệng"
+		],
+		"dli": [
+			"Cơ hạ môi dưới"
+		],
+		"mentalis": [
+			"Cơ cằm (cơ vùng cằm)",
+			"Cơ cằm"
+		],
+		"lps": [
+			"Cơ nâng mi trên (cơ mở mắt)",
+			"Cơ nâng mi trên"
+		],
+		"sup_rectus": [
+			"Cơ thẳng trên"
+		],
+		"inf_rectus": [
+			"Cơ thẳng dưới"
+		],
+		"med_rectus": [
+			"Cơ thẳng trong"
+		],
+		"lat_rectus": [
+			"Cơ thẳng ngoài"
+		],
+		"sup_oblique": [
+			"Cơ chéo trên"
+		],
+		"inf_oblique": [
+			"Cơ chéo dưới"
+		],
+		"masseter": [
+			"Cơ cắn (cơ hàm)",
+			"Cơ cắn"
+		],
+		"temporalis": [
+			"Cơ thái dương"
+		],
+		"med_pterygoid": [
+			"Cơ chân bướm trong"
+		],
+		"lat_pterygoid": [
+			"Cơ chân bướm ngoài"
+		],
+		"genioglossus": [
+			"Cơ cằm lưỡi (cơ lưỡi)",
+			"Cơ cằm lưỡi"
+		],
+		"hyoglossus": [
+			"Cơ móng lưỡi (cơ lưỡi)",
+			"Cơ móng lưỡi"
+		],
+		"platysma": [
+			"Cơ bám da cổ"
+		],
+		"scm": [
+			"Cơ ức đòn chũm"
+		],
+		"digastric": [
+			"Cơ hai bụng"
+		],
+		"mylohyoid": [
+			"Cơ hàm móng"
+		],
+		"stylohyoid": [
+			"Cơ trâm móng"
+		],
+		"geniohyoid": [
+			"Cơ cằm móng"
+		],
+		"sternohyoid": [
+			"Cơ ức móng"
+		],
+		"omohyoid": [
+			"Cơ vai móng"
+		],
+		"sternothyroid": [
+			"Cơ ức giáp"
+		],
+		"thyrohyoid": [
+			"Cơ giáp móng"
+		],
+		"scalene_ant": [
+			"Cơ bậc thang trước"
+		],
+		"scalene_mid": [
+			"Cơ bậc thang giữa"
+		],
+		"scalene_post": [
+			"Cơ bậc thang sau"
+		],
+		"longus_colli": [
+			"Cơ dài cổ"
+		],
+		"longus_capitis": [
+			"Cơ dài đầu"
+		],
+		"rca": [
+			"Cơ thẳng đầu trước"
+		],
+		"rcl": [
+			"Cơ thẳng đầu ngoài"
+		],
+		"sup_constrictor": [
+			"Cơ khít hầu trên"
+		],
+		"mid_constrictor": [
+			"Cơ khít hầu giữa"
+		],
+		"inf_constrictor": [
+			"Cơ khít hầu dưới"
+		],
+		"stylopharyngeus": [
+			"Cơ trâm hầu"
+		],
+		"palatopharyngeus": [
+			"Cơ khẩu cái hầu"
+		],
+		"cricothyroid": [
+			"Cơ nhẫn giáp"
+		],
+		"thyroarytenoid": [
+			"Cơ giáp phễu"
+		],
+		"oblique_arytenoid": [
+			"Cơ phễu chéo, phần phễu nắp thanh môn"
+		],
+		"transverse_arytenoid": [
+			"Cơ phễu ngang"
+		],
+		"lat_cricoarytenoid": [
+			"Cơ nhẫn phễu bên"
+		],
+		"post_cricoarytenoid": [
+			"Cơ nhẫn phễu sau"
+		],
+		"pec_major": [
+			"Cơ ngực lớn (cơ ngực)",
+			"Cơ ngực lớn"
+		],
+		"pec_minor": [
+			"Cơ ngực bé"
+		],
+		"subclavius": [
+			"Cơ dưới đòn"
+		],
+		"serratus_ant": [
+			"Cơ răng cưa trước (cơ võ sĩ)",
+			"Cơ răng cưa trước"
+		],
+		"ext_intercostals": [
+			"Các cơ gian sườn ngoài"
+		],
+		"int_intercostals": [
+			"Các cơ gian sườn trong"
+		],
+		"innermost_intercostals": [
+			"Các cơ gian sườn trong cùng"
+		],
+		"transversus_thoracis": [
+			"Cơ ngang ngực"
+		],
+		"levatores_costarum": [
+			"Các cơ nâng sườn"
+		],
+		"diaphragm": [
+			"Cơ hoành (cơ hô hấp)",
+			"Cơ hoành"
+		],
+		"rectus_abdominis": [
+			"Cơ thẳng bụng (cơ bụng 6 múi)",
+			"Cơ thẳng bụng"
+		],
+		"ext_oblique": [
+			"Cơ chéo bụng ngoài (cơ liên sườn bụng)",
+			"Cơ chéo bụng ngoài"
+		],
+		"int_oblique": [
+			"Cơ chéo bụng trong (cơ liên sườn bụng)",
+			"Cơ chéo bụng trong"
+		],
+		"transversus_abdominis": [
+			"Cơ ngang bụng (cơ lõi sâu)",
+			"Cơ ngang bụng"
+		],
+		"pyramidalis": [
+			"Cơ tháp"
+		],
+		"quadratus_lumborum": [
+			"Cơ vuông thắt lưng"
+		],
+		"trapezius": [
+			"Cơ thang (cơ cầu vai)",
+			"Cơ thang"
+		],
+		"lat_dorsi": [
+			"Cơ lưng rộng (cơ xô)",
+			"Cơ lưng rộng"
+		],
+		"rhomboid_major": [
+			"Cơ trám lớn (cơ trám)",
+			"Cơ trám lớn"
+		],
+		"rhomboid_minor": [
+			"Cơ trám bé (cơ trám)",
+			"Cơ trám bé"
+		],
+		"levator_scapulae": [
+			"Cơ nâng vai"
+		],
+		"serratus_post_sup": [
+			"Cơ răng cưa sau trên"
+		],
+		"serratus_post_inf": [
+			"Cơ răng cưa sau dưới"
+		],
+		"splenius_capitis": [
+			"Cơ gối đầu"
+		],
+		"splenius_cervicis": [
+			"Cơ gối cổ"
+		],
+		"iliocostalis": [
+			"Cơ chậu sườn (cơ dựng sống)",
+			"Cơ chậu sườn"
+		],
+		"longissimus": [
+			"Cơ dài nhất (cơ dựng sống)",
+			"Cơ dài nhất"
+		],
+		"spinalis": [
+			"Cơ gai (cơ dựng sống)",
+			"Cơ gai"
+		],
+		"semispinalis": [
+			"Cơ bán gai"
+		],
+		"multifidus": [
+			"Cơ nhiều chân"
+		],
+		"rotatores": [
+			"Các cơ xoay"
+		],
+		"interspinales": [
+			"Các cơ gian gai"
+		],
+		"intertransversarii": [
+			"Các cơ gian mỏm ngang"
+		],
+		"rcp_major": [
+			"Cơ thẳng đầu sau lớn"
+		],
+		"rcp_minor": [
+			"Cơ thẳng đầu sau bé"
+		],
+		"oc_superior": [
+			"Cơ chéo đầu trên"
+		],
+		"oc_inferior": [
+			"Cơ chéo đầu dưới"
+		],
+		"levator_ani": [
+			"Cơ nâng hậu môn"
+		],
+		"coccygeus": [
+			"Cơ cụt"
+		],
+		"ext_anal_sphincter": [
+			"Cơ thắt ngoài hậu môn"
+		],
+		"deltoid": [
+			"Cơ delta (cơ vai)",
+			"Cơ delta"
+		],
+		"supraspinatus": [
+			"Cơ trên gai (chóp xoay)",
+			"Cơ trên gai"
+		],
+		"infraspinatus": [
+			"Cơ dưới gai (chóp xoay)",
+			"Cơ dưới gai"
+		],
+		"teres_minor": [
+			"Cơ tròn bé (chóp xoay)",
+			"Cơ tròn bé"
+		],
+		"subscapularis": [
+			"Cơ dưới vai (chóp xoay)",
+			"Cơ dưới vai"
+		],
+		"teres_major": [
+			"Cơ tròn lớn"
+		],
+		"biceps": [
+			"Cơ nhị đầu cánh tay (cơ tay trước, bắp tay)",
+			"Cơ nhị đầu cánh tay"
+		],
+		"brachialis": [
+			"Cơ cánh tay"
+		],
+		"coracobrachialis": [
+			"Cơ quạ cánh tay"
+		],
+		"triceps": [
+			"Cơ tam đầu cánh tay (cơ tay sau)",
+			"Cơ tam đầu cánh tay"
+		],
+		"pronator_teres": [
+			"Cơ sấp tròn"
+		],
+		"fcr": [
+			"Cơ gấp cổ tay quay (cơ gấp cổ tay)",
+			"Cơ gấp cổ tay quay"
+		],
+		"palmaris_longus": [
+			"Cơ gan tay dài"
+		],
+		"fcu": [
+			"Cơ gấp cổ tay trụ (cơ gấp cổ tay)",
+			"Cơ gấp cổ tay trụ"
+		],
+		"fds": [
+			"Cơ gấp các ngón nông (cơ gấp ngón tay)",
+			"Cơ gấp các ngón nông"
+		],
+		"fdp": [
+			"Cơ gấp các ngón sâu (cơ gấp ngón tay)",
+			"Cơ gấp các ngón sâu"
+		],
+		"fpl": [
+			"Cơ gấp ngón cái dài"
+		],
+		"pronator_quadratus": [
+			"Cơ sấp vuông"
+		],
+		"brachioradialis": [
+			"Cơ cánh tay quay"
+		],
+		"ecrl": [
+			"Cơ duỗi cổ tay quay dài (cơ duỗi cổ tay)",
+			"Cơ duỗi cổ tay quay dài"
+		],
+		"ecrb": [
+			"Cơ duỗi cổ tay quay ngắn (cơ duỗi cổ tay)",
+			"Cơ duỗi cổ tay quay ngắn"
+		],
+		"extensor_digitorum": [
+			"Cơ duỗi các ngón (cơ duỗi ngón tay)",
+			"Cơ duỗi các ngón"
+		],
+		"edm": [
+			"Cơ duỗi ngón út"
+		],
+		"ecu": [
+			"Cơ duỗi cổ tay trụ (cơ duỗi cổ tay)",
+			"Cơ duỗi cổ tay trụ"
+		],
+		"anconeus": [
+			"Cơ khuỷu"
+		],
+		"supinator": [
+			"Cơ ngửa"
+		],
+		"apl": [
+			"Cơ dạng ngón cái dài"
+		],
+		"epb": [
+			"Cơ duỗi ngón cái ngắn"
+		],
+		"epl": [
+			"Cơ duỗi ngón cái dài"
+		],
+		"extensor_indicis": [
+			"Cơ duỗi ngón trỏ"
+		],
+		"apb": [
+			"Cơ dạng ngón cái ngắn (mô cái)",
+			"Cơ dạng ngón cái ngắn"
+		],
+		"fpb": [
+			"Cơ gấp ngón cái ngắn (mô cái)",
+			"Cơ gấp ngón cái ngắn"
+		],
+		"opponens_pollicis": [
+			"Cơ đối chiếu ngón cái (mô cái)",
+			"Cơ đối chiếu ngón cái"
+		],
+		"adductor_pollicis": [
+			"Cơ khép ngón cái"
+		],
+		"adm_hand": [
+			"Cơ dạng ngón út (mô út)",
+			"Cơ dạng ngón út"
+		],
+		"fdm_hand": [
+			"Cơ gấp ngón út ngắn (mô út)",
+			"Cơ gấp ngón út ngắn"
+		],
+		"odm_hand": [
+			"Cơ đối chiếu ngón út (mô út)",
+			"Cơ đối chiếu ngón út"
+		],
+		"lumbricals_hand": [
+			"Các cơ giun (bàn tay)"
+		],
+		"dorsal_interossei_hand": [
+			"Các cơ gian cốt mu tay"
+		],
+		"palmar_interossei": [
+			"Các cơ gian cốt gan tay"
+		],
+		"glute_max": [
+			"Cơ mông lớn (cơ mông)",
+			"Cơ mông lớn"
+		],
+		"glute_med": [
+			"Cơ mông nhỡ (cơ mông)",
+			"Cơ mông nhỡ"
+		],
+		"glute_min": [
+			"Cơ mông bé (cơ mông)",
+			"Cơ mông bé"
+		],
+		"tfl": [
+			"Cơ căng mạc đùi"
+		],
+		"piriformis": [
+			"Cơ hình lê"
+		],
+		"sup_gemellus": [
+			"Cơ sinh đôi trên"
+		],
+		"obturator_internus": [
+			"Cơ bịt trong"
+		],
+		"inf_gemellus": [
+			"Cơ sinh đôi dưới"
+		],
+		"quadratus_femoris": [
+			"Cơ vuông đùi"
+		],
+		"obturator_externus": [
+			"Cơ bịt ngoài"
+		],
+		"iliacus": [
+			"Cơ chậu (cơ gấp hông)",
+			"Cơ chậu"
+		],
+		"psoas_major": [
+			"Cơ thắt lưng lớn (cơ gấp hông)",
+			"Cơ thắt lưng lớn"
+		],
+		"rectus_femoris": [
+			"Cơ thẳng đùi (cơ tứ đầu đùi)",
+			"Cơ thẳng đùi"
+		],
+		"vastus_lateralis": [
+			"Cơ rộng ngoài (cơ tứ đầu đùi)",
+			"Cơ rộng ngoài"
+		],
+		"vastus_medialis": [
+			"Cơ rộng trong (cơ tứ đầu đùi)",
+			"Cơ rộng trong"
+		],
+		"vastus_intermedius": [
+			"Cơ rộng giữa (cơ tứ đầu đùi)",
+			"Cơ rộng giữa"
+		],
+		"sartorius": [
+			"Cơ may"
+		],
+		"gracilis": [
+			"Cơ thon (đùi trong)",
+			"Cơ thon"
+		],
+		"pectineus": [
+			"Cơ lược (đùi trong)",
+			"Cơ lược"
+		],
+		"adductor_longus": [
+			"Cơ khép dài (đùi trong)",
+			"Cơ khép dài"
+		],
+		"adductor_brevis": [
+			"Cơ khép ngắn (đùi trong)",
+			"Cơ khép ngắn"
+		],
+		"adductor_magnus": [
+			"Cơ khép lớn (đùi trong)",
+			"Cơ khép lớn"
+		],
+		"biceps_femoris": [
+			"Cơ nhị đầu đùi (cơ đùi sau)",
+			"Cơ nhị đầu đùi"
+		],
+		"semitendinosus": [
+			"Cơ bán gân (cơ đùi sau)",
+			"Cơ bán gân"
+		],
+		"semimembranosus": [
+			"Cơ bán màng (cơ đùi sau)",
+			"Cơ bán màng"
+		],
+		"tibialis_anterior": [
+			"Cơ chày trước (cơ ống quyển)",
+			"Cơ chày trước"
+		],
+		"edl": [
+			"Cơ duỗi các ngón chân dài"
+		],
+		"ehl": [
+			"Cơ duỗi ngón chân cái dài"
+		],
+		"fibularis_tertius": [
+			"Cơ mác ba"
+		],
+		"fibularis_longus": [
+			"Cơ mác dài (cơ xoay ngoài bàn chân)",
+			"Cơ mác dài"
+		],
+		"fibularis_brevis": [
+			"Cơ mác ngắn (cơ xoay ngoài bàn chân)",
+			"Cơ mác ngắn"
+		],
+		"gastrocnemius": [
+			"Cơ bụng chân (bắp chân)",
+			"Cơ bụng chân"
+		],
+		"soleus": [
+			"Cơ dép (bắp chân)",
+			"Cơ dép"
+		],
+		"plantaris": [
+			"Cơ gan chân"
+		],
+		"popliteus": [
+			"Cơ khoeo"
+		],
+		"tibialis_posterior": [
+			"Cơ chày sau"
+		],
+		"fdl": [
+			"Cơ gấp các ngón chân dài"
+		],
+		"fhl": [
+			"Cơ gấp ngón chân cái dài"
+		],
+		"edb": [
+			"Cơ duỗi các ngón chân ngắn"
+		],
+		"ehb": [
+			"Cơ duỗi ngón chân cái ngắn"
+		],
+		"abductor_hallucis": [
+			"Cơ dạng ngón chân cái"
+		],
+		"fdb": [
+			"Cơ gấp các ngón chân ngắn"
+		],
+		"adm_foot": [
+			"Cơ dạng ngón chân út"
+		],
+		"quadratus_plantae": [
+			"Cơ vuông gan chân"
+		],
+		"lumbricals_foot": [
+			"Các cơ giun (bàn chân)"
+		],
+		"fhb": [
+			"Cơ gấp ngón chân cái ngắn"
+		],
+		"adductor_hallucis": [
+			"Cơ khép ngón chân cái"
+		],
+		"fdm_foot": [
+			"Cơ gấp ngón chân út ngắn"
+		],
+		"odm_foot": [
+			"Cơ đối chiếu ngón chân út"
+		],
+		"dorsal_interossei_foot": [
+			"Các cơ gian cốt mu chân"
+		],
+		"plantar_interossei": [
+			"Các cơ gian cốt gan chân"
+		]
+	},
+	"regions": {
+		"head": "Đầu",
+		"neck": "Cổ",
+		"torso": "Thân mình",
+		"arm": "Tay",
+		"leg": "Chân"
+	},
+	"subs": {
+		"face": "Mặt",
+		"eye": "Mắt",
+		"jaw": "Hàm",
+		"neck": "Cổ",
+		"throat": "Họng",
+		"chest": "Ngực",
+		"abs": "Bụng",
+		"back": "Lưng",
+		"deepback": "Lưng sâu",
+		"pelvicfloor": "Sàn chậu",
+		"shoulder": "Vai",
+		"upperarm": "Cánh tay",
+		"forearm": "Cẳng tay",
+		"hand": "Bàn tay",
+		"hip": "Hông và mông",
+		"thigh": "Đùi",
+		"lowerleg": "Cẳng chân",
+		"foot": "Bàn chân"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "Xương trán",
+		"b_parietal_l": "Xương đỉnh trái",
+		"b_parietal_r": "Xương đỉnh phải",
+		"b_temporal_l": "Xương thái dương trái",
+		"b_temporal_r": "Xương thái dương phải",
+		"b_occipital": "Xương chẩm",
+		"b_sphenoid": "Xương bướm",
+		"b_ethmoid": "Xương sàng",
+		"b_nasal_l": "Xương mũi trái",
+		"b_nasal_r": "Xương mũi phải",
+		"b_lacrimal_l": "Xương lệ trái",
+		"b_lacrimal_r": "Xương lệ phải",
+		"b_zygomatic_l": "Xương gò má trái",
+		"b_zygomatic_r": "Xương gò má phải",
+		"b_maxilla_l": "Xương hàm trên trái",
+		"b_maxilla_r": "Xương hàm trên phải",
+		"b_palatine_l": "Xương khẩu cái trái",
+		"b_palatine_r": "Xương khẩu cái phải",
+		"b_inf_concha_l": "Xương xoăn mũi dưới trái",
+		"b_inf_concha_r": "Xương xoăn mũi dưới phải",
+		"b_vomer": "Xương lá mía",
+		"b_mandible": "Xương hàm dưới",
+		"b_hyoid": "Xương móng",
+		"b_malleus_l": "Xương búa trái",
+		"b_malleus_r": "Xương búa phải",
+		"b_incus_l": "Xương đe trái",
+		"b_incus_r": "Xương đe phải",
+		"b_stapes_l": "Xương bàn đạp trái",
+		"b_stapes_r": "Xương bàn đạp phải",
+		"b_c1": "Đốt đội (C1)",
+		"b_c2": "Đốt trục (C2)",
+		"b_c3": "Đốt sống C3",
+		"b_c4": "Đốt sống C4",
+		"b_c5": "Đốt sống C5",
+		"b_c6": "Đốt sống C6",
+		"b_c7": "Đốt sống C7",
+		"b_t1": "Đốt sống T1",
+		"b_t2": "Đốt sống T2",
+		"b_t3": "Đốt sống T3",
+		"b_t4": "Đốt sống T4",
+		"b_t5": "Đốt sống T5",
+		"b_t6": "Đốt sống T6",
+		"b_t7": "Đốt sống T7",
+		"b_t8": "Đốt sống T8",
+		"b_t9": "Đốt sống T9",
+		"b_t10": "Đốt sống T10",
+		"b_t11": "Đốt sống T11",
+		"b_t12": "Đốt sống T12",
+		"b_l1": "Đốt sống L1",
+		"b_l2": "Đốt sống L2",
+		"b_l3": "Đốt sống L3",
+		"b_l4": "Đốt sống L4",
+		"b_l5": "Đốt sống L5",
+		"b_sternum": "Xương ức",
+		"b_rib1_l": "Xương sườn 1 trái",
+		"b_rib1_r": "Xương sườn 1 phải",
+		"b_rib2_l": "Xương sườn 2 trái",
+		"b_rib2_r": "Xương sườn 2 phải",
+		"b_rib3_l": "Xương sườn 3 trái",
+		"b_rib3_r": "Xương sườn 3 phải",
+		"b_rib4_l": "Xương sườn 4 trái",
+		"b_rib4_r": "Xương sườn 4 phải",
+		"b_rib5_l": "Xương sườn 5 trái",
+		"b_rib5_r": "Xương sườn 5 phải",
+		"b_rib6_l": "Xương sườn 6 trái",
+		"b_rib6_r": "Xương sườn 6 phải",
+		"b_rib7_l": "Xương sườn 7 trái",
+		"b_rib7_r": "Xương sườn 7 phải",
+		"b_rib8_l": "Xương sườn 8 trái",
+		"b_rib8_r": "Xương sườn 8 phải",
+		"b_rib9_l": "Xương sườn 9 trái",
+		"b_rib9_r": "Xương sườn 9 phải",
+		"b_rib10_l": "Xương sườn 10 trái",
+		"b_rib10_r": "Xương sườn 10 phải",
+		"b_rib11_l": "Xương sườn 11 trái",
+		"b_rib11_r": "Xương sườn 11 phải",
+		"b_rib12_l": "Xương sườn 12 trái",
+		"b_rib12_r": "Xương sườn 12 phải",
+		"b_hip_l": "Xương chậu trái",
+		"b_hip_r": "Xương chậu phải",
+		"b_sacrum": "Xương cùng",
+		"b_coccyx": "Xương cụt",
+		"b_clavicle_l": "Xương đòn trái",
+		"b_clavicle_r": "Xương đòn phải",
+		"b_scapula_l": "Xương bả vai trái",
+		"b_scapula_r": "Xương bả vai phải",
+		"b_humerus_l": "Xương cánh tay trái",
+		"b_humerus_r": "Xương cánh tay phải",
+		"b_radius_l": "Xương quay trái",
+		"b_radius_r": "Xương quay phải",
+		"b_ulna_l": "Xương trụ trái",
+		"b_ulna_r": "Xương trụ phải",
+		"b_scaphoid_l": "Xương thuyền trái",
+		"b_scaphoid_r": "Xương thuyền phải",
+		"b_lunate_l": "Xương nguyệt trái",
+		"b_lunate_r": "Xương nguyệt phải",
+		"b_triquetrum_l": "Xương tháp trái",
+		"b_triquetrum_r": "Xương tháp phải",
+		"b_pisiform_l": "Xương đậu trái",
+		"b_pisiform_r": "Xương đậu phải",
+		"b_hamate_l": "Xương móc trái",
+		"b_hamate_r": "Xương móc phải",
+		"b_capitate_l": "Xương cả trái",
+		"b_capitate_r": "Xương cả phải",
+		"b_trapezoid_l": "Xương thê trái",
+		"b_trapezoid_r": "Xương thê phải",
+		"b_trapezium_l": "Xương thang trái",
+		"b_trapezium_r": "Xương thang phải",
+		"b_mc1_l": "Xương đốt bàn tay 1 trái",
+		"b_mc1_r": "Xương đốt bàn tay 1 phải",
+		"b_mc2_l": "Xương đốt bàn tay 2 trái",
+		"b_mc2_r": "Xương đốt bàn tay 2 phải",
+		"b_mc3_l": "Xương đốt bàn tay 3 trái",
+		"b_mc3_r": "Xương đốt bàn tay 3 phải",
+		"b_mc4_l": "Xương đốt bàn tay 4 trái",
+		"b_mc4_r": "Xương đốt bàn tay 4 phải",
+		"b_mc5_l": "Xương đốt bàn tay 5 trái",
+		"b_mc5_r": "Xương đốt bàn tay 5 phải",
+		"b_pph1_hand_l": "Đốt gần ngón tay 1 trái",
+		"b_pph1_hand_r": "Đốt gần ngón tay 1 phải",
+		"b_pph2_hand_l": "Đốt gần ngón tay 2 trái",
+		"b_pph2_hand_r": "Đốt gần ngón tay 2 phải",
+		"b_pph3_hand_l": "Đốt gần ngón tay 3 trái",
+		"b_pph3_hand_r": "Đốt gần ngón tay 3 phải",
+		"b_pph4_hand_l": "Đốt gần ngón tay 4 trái",
+		"b_pph4_hand_r": "Đốt gần ngón tay 4 phải",
+		"b_pph5_hand_l": "Đốt gần ngón tay 5 trái",
+		"b_pph5_hand_r": "Đốt gần ngón tay 5 phải",
+		"b_mph2_hand_l": "Đốt giữa ngón tay 2 trái",
+		"b_mph2_hand_r": "Đốt giữa ngón tay 2 phải",
+		"b_mph3_hand_l": "Đốt giữa ngón tay 3 trái",
+		"b_mph3_hand_r": "Đốt giữa ngón tay 3 phải",
+		"b_mph4_hand_l": "Đốt giữa ngón tay 4 trái",
+		"b_mph4_hand_r": "Đốt giữa ngón tay 4 phải",
+		"b_mph5_hand_l": "Đốt giữa ngón tay 5 trái",
+		"b_mph5_hand_r": "Đốt giữa ngón tay 5 phải",
+		"b_dph1_hand_l": "Đốt xa ngón tay 1 trái",
+		"b_dph1_hand_r": "Đốt xa ngón tay 1 phải",
+		"b_dph2_hand_l": "Đốt xa ngón tay 2 trái",
+		"b_dph2_hand_r": "Đốt xa ngón tay 2 phải",
+		"b_dph3_hand_l": "Đốt xa ngón tay 3 trái",
+		"b_dph3_hand_r": "Đốt xa ngón tay 3 phải",
+		"b_dph4_hand_l": "Đốt xa ngón tay 4 trái",
+		"b_dph4_hand_r": "Đốt xa ngón tay 4 phải",
+		"b_dph5_hand_l": "Đốt xa ngón tay 5 trái",
+		"b_dph5_hand_r": "Đốt xa ngón tay 5 phải",
+		"b_femur_l": "Xương đùi trái",
+		"b_femur_r": "Xương đùi phải",
+		"b_patella_l": "Xương bánh chè trái",
+		"b_patella_r": "Xương bánh chè phải",
+		"b_tibia_l": "Xương chày trái",
+		"b_tibia_r": "Xương chày phải",
+		"b_fibula_l": "Xương mác trái",
+		"b_fibula_r": "Xương mác phải",
+		"b_talus_l": "Xương sên trái",
+		"b_talus_r": "Xương sên phải",
+		"b_calcaneus_l": "Xương gót trái",
+		"b_calcaneus_r": "Xương gót phải",
+		"b_navicular_l": "Xương ghe trái",
+		"b_navicular_r": "Xương ghe phải",
+		"b_med_cuneiform_l": "Xương chêm trong trái",
+		"b_med_cuneiform_r": "Xương chêm trong phải",
+		"b_int_cuneiform_l": "Xương chêm giữa trái",
+		"b_int_cuneiform_r": "Xương chêm giữa phải",
+		"b_lat_cuneiform_l": "Xương chêm ngoài trái",
+		"b_lat_cuneiform_r": "Xương chêm ngoài phải",
+		"b_cuboid_l": "Xương hộp trái",
+		"b_cuboid_r": "Xương hộp phải",
+		"b_mt1_l": "Xương đốt bàn chân 1 trái",
+		"b_mt1_r": "Xương đốt bàn chân 1 phải",
+		"b_mt2_l": "Xương đốt bàn chân 2 trái",
+		"b_mt2_r": "Xương đốt bàn chân 2 phải",
+		"b_mt3_l": "Xương đốt bàn chân 3 trái",
+		"b_mt3_r": "Xương đốt bàn chân 3 phải",
+		"b_mt4_l": "Xương đốt bàn chân 4 trái",
+		"b_mt4_r": "Xương đốt bàn chân 4 phải",
+		"b_mt5_l": "Xương đốt bàn chân 5 trái",
+		"b_mt5_r": "Xương đốt bàn chân 5 phải",
+		"b_pph1_foot_l": "Đốt gần ngón chân 1 trái",
+		"b_pph1_foot_r": "Đốt gần ngón chân 1 phải",
+		"b_pph2_foot_l": "Đốt gần ngón chân 2 trái",
+		"b_pph2_foot_r": "Đốt gần ngón chân 2 phải",
+		"b_pph3_foot_l": "Đốt gần ngón chân 3 trái",
+		"b_pph3_foot_r": "Đốt gần ngón chân 3 phải",
+		"b_pph4_foot_l": "Đốt gần ngón chân 4 trái",
+		"b_pph4_foot_r": "Đốt gần ngón chân 4 phải",
+		"b_pph5_foot_l": "Đốt gần ngón chân 5 trái",
+		"b_pph5_foot_r": "Đốt gần ngón chân 5 phải",
+		"b_mph2_foot_l": "Đốt giữa ngón chân 2 trái",
+		"b_mph2_foot_r": "Đốt giữa ngón chân 2 phải",
+		"b_mph3_foot_l": "Đốt giữa ngón chân 3 trái",
+		"b_mph3_foot_r": "Đốt giữa ngón chân 3 phải",
+		"b_mph4_foot_l": "Đốt giữa ngón chân 4 trái",
+		"b_mph4_foot_r": "Đốt giữa ngón chân 4 phải",
+		"b_mph5_foot_l": "Đốt giữa ngón chân 5 trái",
+		"b_mph5_foot_r": "Đốt giữa ngón chân 5 phải",
+		"b_dph1_foot_l": "Đốt xa ngón chân 1 trái",
+		"b_dph1_foot_r": "Đốt xa ngón chân 1 phải",
+		"b_dph2_foot_l": "Đốt xa ngón chân 2 trái",
+		"b_dph2_foot_r": "Đốt xa ngón chân 2 phải",
+		"b_dph3_foot_l": "Đốt xa ngón chân 3 trái",
+		"b_dph3_foot_r": "Đốt xa ngón chân 3 phải",
+		"b_dph4_foot_l": "Đốt xa ngón chân 4 trái",
+		"b_dph4_foot_r": "Đốt xa ngón chân 4 phải",
+		"b_dph5_foot_l": "Đốt xa ngón chân 5 trái",
+		"b_dph5_foot_r": "Đốt xa ngón chân 5 phải"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "Nâng lông mày và làm nhăn trán, như khi ngạc nhiên."
+		},
+		"occipitalis": {
+			"does": "Kéo da đầu ra sau, phối hợp với cơ trán."
+		},
+		"temporoparietalis": {
+			"does": "Làm căng da đầu; một lớp cơ mỏng phía trên tai."
+		},
+		"orbicularis_oculi": {
+			"does": "Nhắm mí mắt: nhẹ nhàng để chớp mắt, mạnh để nhắm chặt mắt."
+		},
+		"corrugator": {
+			"does": "Kéo lông mày xuống và vào nhau, như khi cau mày."
+		},
+		"procerus": {
+			"does": "Kéo đầu trong của lông mày xuống, làm nhăn sống mũi."
+		},
+		"nasalis": {
+			"does": "Làm hẹp và làm nở lỗ mũi."
+		},
+		"depressor_septi": {
+			"does": "Kéo chóp mũi xuống."
+		},
+		"llsan": {
+			"does": "Nâng môi trên và làm nở lỗ mũi, như khi nhe răng gầm gừ."
+		},
+		"lls": {
+			"does": "Nâng môi trên."
+		},
+		"zyg_minor": {
+			"does": "Nâng môi trên, để lộ hàm răng trên."
+		},
+		"zyg_major": {
+			"does": "Kéo góc miệng lên trên và ra ngoài; cơ chính khi cười."
+		},
+		"lao": {
+			"does": "Nâng góc miệng."
+		},
+		"risorius": {
+			"does": "Kéo góc miệng sang ngang, như khi nhăn mặt."
+		},
+		"orbicularis_oris": {
+			"does": "Khép và chu môi, như khi hôn."
+		},
+		"buccinator": {
+			"does": "Ép má vào răng khi nhai hoặc khi thổi."
+		},
+		"dao": {
+			"does": "Kéo góc miệng xuống, như khi mặt buồn."
+		},
+		"dli": {
+			"does": "Kéo môi dưới xuống."
+		},
+		"mentalis": {
+			"does": "Nâng và làm nhăn cằm, đẩy môi dưới ra, như khi bĩu môi."
+		},
+		"lps": {
+			"does": "Nâng mi trên."
+		},
+		"sup_rectus": {
+			"does": "Đưa mắt lên trên (và hơi vào trong)."
+		},
+		"inf_rectus": {
+			"does": "Đưa mắt xuống dưới (và hơi vào trong)."
+		},
+		"med_rectus": {
+			"does": "Đưa mắt vào trong, về phía mũi."
+		},
+		"lat_rectus": {
+			"does": "Đưa mắt ra ngoài, xa khỏi mũi."
+		},
+		"sup_oblique": {
+			"does": "Đưa mắt xuống dưới và ra ngoài. Gân của nó luồn qua một ròng rọc (trochlea)."
+		},
+		"inf_oblique": {
+			"does": "Đưa mắt lên trên và ra ngoài."
+		},
+		"masseter": {
+			"does": "Đóng hàm; cơ nhai chính, và rất khỏe so với kích thước của nó."
+		},
+		"temporalis": {
+			"does": "Đóng hàm và kéo hàm ra sau."
+		},
+		"med_pterygoid": {
+			"does": "Đóng hàm và đưa hàm sang hai bên khi nhai."
+		},
+		"lat_pterygoid": {
+			"does": "Mở hàm và đưa hàm ra trước và sang hai bên."
+		},
+		"genioglossus": {
+			"does": "Thè lưỡi ra; nó chiếm phần lớn khối lưỡi."
+		},
+		"hyoglossus": {
+			"does": "Kéo lưỡi xuống dưới và ra sau."
+		},
+		"platysma": {
+			"does": "Làm căng da cổ và kéo góc miệng xuống."
+		},
+		"scm": {
+			"does": "Xoay đầu sang phía đối diện; cơ hai bên cùng co thì gập cổ ra trước."
+		},
+		"digastric": {
+			"does": "Mở hàm và nâng xương móng khi nuốt."
+		},
+		"mylohyoid": {
+			"does": "Nâng sàn miệng và xương móng khi nuốt."
+		},
+		"stylohyoid": {
+			"does": "Kéo xương móng lên trên và ra sau khi nuốt."
+		},
+		"geniohyoid": {
+			"does": "Kéo xương móng ra trước và lên trên."
+		},
+		"sternohyoid": {
+			"does": "Kéo xương móng xuống sau khi nuốt."
+		},
+		"omohyoid": {
+			"does": "Kéo xương móng xuống. Nó có hai bụng nối với nhau bằng một gân."
+		},
+		"sternothyroid": {
+			"does": "Kéo thanh quản (hộp thanh âm) xuống."
+		},
+		"thyrohyoid": {
+			"does": "Kéo xương móng xuống, hoặc nâng thanh quản lên."
+		},
+		"scalene_ant": {
+			"does": "Nghiêng cổ sang bên và nâng xương sườn thứ nhất khi thở gắng sức."
+		},
+		"scalene_mid": {
+			"does": "Nghiêng cổ sang bên và nâng xương sườn thứ nhất."
+		},
+		"scalene_post": {
+			"does": "Nghiêng cổ sang bên và nâng xương sườn thứ hai."
+		},
+		"longus_colli": {
+			"does": "Gập cổ ra trước."
+		},
+		"longus_capitis": {
+			"does": "Gập đầu và cổ ra trước."
+		},
+		"rca": {
+			"does": "Gật đầu về phía trước."
+		},
+		"rcl": {
+			"does": "Nghiêng đầu sang bên."
+		},
+		"sup_constrictor": {
+			"does": "Bóp đẩy thức ăn xuống họng khi nuốt; cơ nằm cao nhất trong ba cơ."
+		},
+		"mid_constrictor": {
+			"does": "Bóp đẩy thức ăn xuống họng khi nuốt; cơ nằm giữa trong ba cơ."
+		},
+		"inf_constrictor": {
+			"does": "Bóp đẩy thức ăn xuống họng khi nuốt; cơ nằm thấp nhất trong ba cơ."
+		},
+		"stylopharyngeus": {
+			"does": "Nâng và mở rộng họng khi nuốt."
+		},
+		"palatopharyngeus": {
+			"does": "Nâng họng và giúp bịt đường lên mũi khi nuốt."
+		},
+		"cricothyroid": {
+			"does": "Kéo căng dây thanh âm để nâng cao độ của giọng nói."
+		},
+		"thyroarytenoid": {
+			"does": "Làm ngắn và chùng dây thanh âm, hạ cao độ của giọng."
+		},
+		"oblique_arytenoid": {
+			"does": "Thu hẹp lối vào thanh quản khi nuốt, để thức ăn không đi vào khí quản."
+		},
+		"transverse_arytenoid": {
+			"does": "Khép hai dây thanh âm lại gần nhau."
+		},
+		"lat_cricoarytenoid": {
+			"does": "Khép hai dây thanh âm lại để nói."
+		},
+		"post_cricoarytenoid": {
+			"does": "Kéo hai dây thanh âm tách xa nhau để mở đường thở; cơ duy nhất làm được việc này."
+		},
+		"pec_major": {
+			"does": "Đưa cánh tay ngang qua thân và xoay nó vào trong.",
+			"trained": "đẩy ngực nằm (bench press), chống đẩy, bay ngực (fly)."
+		},
+		"pec_major_clav": {
+			"does": "Đưa cánh tay ra trước và ngang qua thân.",
+			"trained": "đẩy ngực dốc lên (incline press), chống đẩy."
+		},
+		"pec_major_stern": {
+			"does": "Kéo cánh tay xuống và ngang qua thân.",
+			"trained": "đẩy ngực nằm (bench press), chống xà kép (dips)."
+		},
+		"pec_minor": {
+			"does": "Kéo xương bả vai ra trước và xuống dưới."
+		},
+		"subclavius": {
+			"does": "Giữ vững xương đòn, kéo nó xuống dưới và vào trong."
+		},
+		"serratus_ant": {
+			"does": "Kéo xương bả vai ra trước, vòng quanh lồng sườn, và giúp giơ cánh tay lên quá đầu.",
+			"trained": "chống đẩy, đấm."
+		},
+		"ext_intercostals": {
+			"does": "Nâng các xương sườn để hít vào."
+		},
+		"int_intercostals": {
+			"does": "Kéo các xương sườn xuống để thở ra mạnh."
+		},
+		"innermost_intercostals": {
+			"does": "Giúp các cơ gian sườn trong cử động xương sườn."
+		},
+		"transversus_thoracis": {
+			"does": "Kéo phần trước của các xương sườn xuống, giúp bạn thở ra."
+		},
+		"levatores_costarum": {
+			"does": "Nâng các xương sườn."
+		},
+		"diaphragm": {
+			"does": "Dẹt xuống để hút không khí vào phổi; cơ hô hấp chính."
+		},
+		"rectus_abdominis": {
+			"does": "Gập thân mình ra trước, như khi gập bụng ngồi dậy.",
+			"trained": "gập bụng (crunch), nâng chân, plank."
+		},
+		"ext_oblique": {
+			"does": "Nghiêng thân sang bên và xoay thân sang phía đối diện.",
+			"trained": "plank nghiêng, bổ củi (woodchop)."
+		},
+		"int_oblique": {
+			"does": "Nghiêng thân sang bên và xoay thân về cùng phía.",
+			"trained": "plank nghiêng, bổ củi (woodchop)."
+		},
+		"transversus_abdominis": {
+			"does": "Hóp bụng vào và giữ vững cột sống.",
+			"trained": "plank, hóp bụng (stomach vacuum)."
+		},
+		"pyramidalis": {
+			"does": "Làm căng đường trắng giữa. Một số người không có cơ này."
+		},
+		"quadratus_lumborum": {
+			"does": "Nghiêng thân sang bên và nâng hông cùng bên lên.",
+			"trained": "plank nghiêng, xách tạ một tay đi bộ (suitcase carry)."
+		},
+		"trapezius": {
+			"does": "Nâng, hạ, kéo ra sau và xoay hai xương bả vai.",
+			"trained": "nhún vai, kéo tạ (row), face pull."
+		},
+		"trap_upper": {
+			"does": "Nhún vai lên và giúp ngửa đầu ra sau.",
+			"trained": "nhún vai."
+		},
+		"trap_middle": {
+			"does": "Kéo hai xương bả vai lại gần nhau.",
+			"trained": "kéo tạ (row), face pull."
+		},
+		"trap_lower": {
+			"does": "Kéo hai xương bả vai xuống và xoay chúng khi cánh tay giơ lên.",
+			"trained": "nâng tay chữ Y (Y-raise), kéo xà (pull-up)."
+		},
+		"lat_dorsi": {
+			"does": "Kéo cánh tay xuống và ra sau về phía thân, và xoay nó vào trong.",
+			"trained": "kéo xà (pull-up), kéo cáp xô (lat pulldown), kéo tạ (row)."
+		},
+		"rhomboid_major": {
+			"does": "Kéo xương bả vai về phía cột sống.",
+			"trained": "kéo tạ (row)."
+		},
+		"rhomboid_minor": {
+			"does": "Kéo xương bả vai về phía cột sống.",
+			"trained": "kéo tạ (row)."
+		},
+		"levator_scapulae": {
+			"does": "Nâng xương bả vai và nghiêng cổ sang bên.",
+			"trained": "nhún vai."
+		},
+		"serratus_post_sup": {
+			"does": "Nâng các xương sườn trên, giúp bạn hít vào."
+		},
+		"serratus_post_inf": {
+			"does": "Kéo các xương sườn dưới xuống dưới và ra sau."
+		},
+		"splenius_capitis": {
+			"does": "Ngửa đầu ra sau và xoay đầu về cùng phía."
+		},
+		"splenius_cervicis": {
+			"does": "Duỗi thẳng cổ và xoay cổ về cùng phía."
+		},
+		"iliocostalis": {
+			"does": "Duỗi thẳng lưng và nghiêng lưng sang bên; cột ngoài cùng của cơ dựng sống.",
+			"trained": "deadlift, ưỡn lưng (back extension)."
+		},
+		"longissimus": {
+			"does": "Duỗi thẳng lưng và cổ; cột giữa của cơ dựng sống.",
+			"trained": "deadlift, ưỡn lưng (back extension)."
+		},
+		"spinalis": {
+			"does": "Duỗi thẳng cột sống; cột trong cùng của cơ dựng sống.",
+			"trained": "deadlift, ưỡn lưng (back extension)."
+		},
+		"semispinalis": {
+			"does": "Duỗi thẳng phần lưng trên và cổ, và xoay chúng sang phía đối diện."
+		},
+		"semispinalis_cap": {
+			"does": "Ngửa đầu ra sau; khối cơ dày ở sau gáy, nằm dưới cơ gối đầu."
+		},
+		"multifidus": {
+			"does": "Giữ vững từng đốt sống và duỗi thẳng cột sống; quan trọng cho tư thế."
+		},
+		"rotatores": {
+			"does": "Giữ vững và xoay các đốt sống."
+		},
+		"interspinales": {
+			"does": "Giúp duỗi thẳng cột sống."
+		},
+		"intertransversarii": {
+			"does": "Giúp nghiêng cột sống sang bên."
+		},
+		"rcp_major": {
+			"does": "Ngửa đầu ra sau và xoay đầu về cùng phía."
+		},
+		"rcp_minor": {
+			"does": "Ngửa đầu ra sau."
+		},
+		"oc_superior": {
+			"does": "Ngửa đầu ra sau và nghiêng đầu sang bên."
+		},
+		"oc_inferior": {
+			"does": "Xoay đầu về cùng phía bằng cách xoay đốt sống thứ nhất (đốt đội) trên đốt thứ hai (đốt trục)."
+		},
+		"levator_ani": {
+			"does": "Nâng đỡ các tạng trong chậu hông và giúp kiểm soát nước tiểu và phân.",
+			"trained": "bài tập Kegel."
+		},
+		"coccygeus": {
+			"does": "Nâng đỡ sàn chậu và kéo xương cụt ra trước."
+		},
+		"ext_anal_sphincter": {
+			"does": "Giữ hậu môn đóng kín cho đến khi bạn chủ động mở nó."
+		},
+		"deltoid": {
+			"does": "Nâng cánh tay ra phía trước, sang bên và ra phía sau.",
+			"trained": "đẩy tạ qua đầu (overhead press), nâng tạ sang bên (lateral raise)."
+		},
+		"delt_ant": {
+			"does": "Nâng cánh tay ra trước.",
+			"trained": "đẩy tạ qua đầu (overhead press), nâng tạ ra trước (front raise)."
+		},
+		"delt_mid": {
+			"does": "Nâng cánh tay sang ngang.",
+			"trained": "nâng tạ sang bên (lateral raise)."
+		},
+		"delt_post": {
+			"does": "Kéo cánh tay ra sau.",
+			"trained": "bay ngược (reverse fly), face pull."
+		},
+		"supraspinatus": {
+			"does": "Khởi đầu động tác giơ cánh tay sang bên và giữ vững khớp vai.",
+			"trained": "nâng tạ chéo (scaption raise)."
+		},
+		"infraspinatus": {
+			"does": "Xoay cánh tay ra ngoài và giữ vững khớp vai.",
+			"trained": "xoay vai ra ngoài, face pull."
+		},
+		"teres_minor": {
+			"does": "Xoay cánh tay ra ngoài và giữ vững khớp vai.",
+			"trained": "xoay vai ra ngoài."
+		},
+		"subscapularis": {
+			"does": "Xoay cánh tay vào trong và giữ vững khớp vai.",
+			"trained": "xoay vai vào trong."
+		},
+		"teres_major": {
+			"does": "Kéo cánh tay xuống, ra sau và xoay nó vào trong.",
+			"trained": "kéo tạ (row), kéo xà (pull-up)."
+		},
+		"biceps": {
+			"does": "Gập khuỷu tay và ngửa lòng bàn tay lên.",
+			"trained": "cuốn tạ tay (curl), kéo xà tay ngửa (chin-up)."
+		},
+		"biceps_long": {
+			"does": "Gập khuỷu tay và ngửa lòng bàn tay lên. Gân của nó chạy bên trong khớp vai, vắt qua đỉnh xương cánh tay.",
+			"trained": "cuốn tạ tay (curl), kéo xà tay ngửa (chin-up)."
+		},
+		"biceps_short": {
+			"does": "Gập khuỷu tay và ngửa lòng bàn tay lên.",
+			"trained": "cuốn tạ tay (curl), kéo xà tay ngửa (chin-up)."
+		},
+		"brachialis": {
+			"does": "Gập khuỷu tay, dù lòng bàn tay hướng về phía nào.",
+			"trained": "cuốn tạ kiểu búa (hammer curl), cuốn tạ tay úp (reverse curl)."
+		},
+		"coracobrachialis": {
+			"does": "Đưa cánh tay ra trước và về phía thân."
+		},
+		"triceps": {
+			"does": "Duỗi thẳng khuỷu tay.",
+			"trained": "đẩy cáp xuống (push-down), chống xà kép (dips), đẩy ngực tay hẹp."
+		},
+		"triceps_long": {
+			"does": "Duỗi thẳng khuỷu tay và kéo cánh tay ra sau; đầu duy nhất đi qua khớp vai.",
+			"trained": "duỗi tay sau đầu (overhead extension)."
+		},
+		"triceps_lat": {
+			"does": "Duỗi thẳng khuỷu tay.",
+			"trained": "đẩy cáp xuống (push-down), chống xà kép (dips)."
+		},
+		"triceps_med": {
+			"does": "Duỗi thẳng khuỷu tay.",
+			"trained": "đẩy cáp xuống (push-down), chống xà kép (dips)."
+		},
+		"pronator_teres": {
+			"does": "Úp lòng bàn tay xuống và giúp gập khuỷu tay."
+		},
+		"fcr": {
+			"does": "Gập cổ tay và nghiêng cổ tay về phía ngón cái.",
+			"trained": "cuốn cổ tay (wrist curl)."
+		},
+		"palmaris_longus": {
+			"does": "Gập cổ tay. Khoảng 1 trong 7 người không có cơ này."
+		},
+		"fcu": {
+			"does": "Gập cổ tay và nghiêng cổ tay về phía ngón út.",
+			"trained": "cuốn cổ tay (wrist curl)."
+		},
+		"fds": {
+			"does": "Gập các ngón tay ở khớp giữa.",
+			"trained": "xách tạ đi bộ (farmer’s carry), treo xà."
+		},
+		"fdp": {
+			"does": "Gập đốt đầu các ngón tay; cơ duy nhất làm được việc này.",
+			"trained": "xách tạ đi bộ (farmer’s carry), treo xà."
+		},
+		"fpl": {
+			"does": "Gập đốt đầu ngón cái."
+		},
+		"pronator_quadratus": {
+			"does": "Úp lòng bàn tay xuống; cơ chính làm việc này."
+		},
+		"brachioradialis": {
+			"does": "Gập khuỷu tay, mạnh nhất khi ngón cái hướng lên trên.",
+			"trained": "cuốn tạ kiểu búa (hammer curl)."
+		},
+		"ecrl": {
+			"does": "Gập cổ tay ra sau và nghiêng cổ tay về phía ngón cái.",
+			"trained": "cuốn cổ tay ngược (reverse wrist curl)."
+		},
+		"ecrb": {
+			"does": "Gập cổ tay ra sau; cơ hay liên quan nhất đến chứng khuỷu tay tennis."
+		},
+		"extensor_digitorum": {
+			"does": "Duỗi thẳng các ngón tay và gập cổ tay ra sau.",
+			"trained": "mở ngón tay chống lực dây chun, cuốn cổ tay ngược (reverse wrist curl)."
+		},
+		"edm": {
+			"does": "Duỗi thẳng ngón út."
+		},
+		"ecu": {
+			"does": "Gập cổ tay ra sau và nghiêng cổ tay về phía ngón út.",
+			"trained": "cuốn cổ tay ngược (reverse wrist curl)."
+		},
+		"anconeus": {
+			"does": "Giúp duỗi thẳng khuỷu tay và giữ vững khuỷu."
+		},
+		"supinator": {
+			"does": "Ngửa lòng bàn tay lên."
+		},
+		"apl": {
+			"does": "Đưa ngón cái ra xa lòng bàn tay và sang bên."
+		},
+		"epb": {
+			"does": "Duỗi thẳng ngón cái ở gốc ngón."
+		},
+		"epl": {
+			"does": "Duỗi thẳng đốt đầu ngón cái, như khi giơ ngón cái lên khen."
+		},
+		"extensor_indicis": {
+			"does": "Duỗi thẳng ngón trỏ, để chỉ trỏ."
+		},
+		"apb": {
+			"does": "Đưa ngón cái ra xa lòng bàn tay."
+		},
+		"fpb": {
+			"does": "Gập ngón cái ở gốc ngón."
+		},
+		"opponens_pollicis": {
+			"does": "Đưa ngón cái ngang qua lòng bàn tay để chạm các đầu ngón tay."
+		},
+		"adductor_pollicis": {
+			"does": "Kéo ngón cái áp vào lòng bàn tay, như khi kẹp nhón một vật."
+		},
+		"adm_hand": {
+			"does": "Dang ngón út ra xa các ngón khác."
+		},
+		"fdm_hand": {
+			"does": "Gập ngón út ở gốc ngón."
+		},
+		"odm_hand": {
+			"does": "Khum lòng bàn tay, đưa ngón út về phía ngón cái."
+		},
+		"lumbricals_hand": {
+			"does": "Gập các khớp gốc ngón trong khi giữ các ngón thẳng, như khi bưng một cái khay."
+		},
+		"dorsal_interossei_hand": {
+			"does": "Dang các ngón tay ra."
+		},
+		"palmar_interossei": {
+			"does": "Khép các ngón tay lại. Có ba cơ, cho ngón trỏ, ngón nhẫn và ngón út; mô hình chỉ có cơ của ngón út, hai cơ còn lại được vẽ theo cơ đó."
+		},
+		"glute_max": {
+			"does": "Duỗi thẳng khớp hông, như khi đứng dậy hoặc leo trèo; cơ lớn nhất cơ thể.",
+			"trained": "squat, đẩy hông (hip thrust), deadlift."
+		},
+		"glute_med": {
+			"does": "Đưa đùi sang bên và giữ hông thăng bằng khi bạn đi bộ.",
+			"trained": "bước ngang với dây kháng lực, nằm nghiêng nâng chân."
+		},
+		"glute_min": {
+			"does": "Đưa đùi sang bên và xoay đùi vào trong.",
+			"trained": "bước ngang với dây kháng lực."
+		},
+		"tfl": {
+			"does": "Nâng đùi ra trước và ra ngoài, và làm căng dải chậu chày (IT band)."
+		},
+		"piriformis": {
+			"does": "Xoay đùi ra ngoài."
+		},
+		"sup_gemellus": {
+			"does": "Giúp xoay đùi ra ngoài."
+		},
+		"obturator_internus": {
+			"does": "Xoay đùi ra ngoài và giữ vững khớp hông."
+		},
+		"inf_gemellus": {
+			"does": "Giúp xoay đùi ra ngoài."
+		},
+		"quadratus_femoris": {
+			"does": "Xoay đùi ra ngoài."
+		},
+		"obturator_externus": {
+			"does": "Xoay đùi ra ngoài."
+		},
+		"iliacus": {
+			"does": "Nâng đùi về phía ngực.",
+			"trained": "treo xà nâng gối."
+		},
+		"psoas_major": {
+			"does": "Nâng đùi về phía ngực và giúp gập thân ra trước.",
+			"trained": "treo xà nâng chân."
+		},
+		"rectus_femoris": {
+			"does": "Duỗi thẳng gối và nâng đùi; phần duy nhất của cơ tứ đầu đùi đi qua khớp hông.",
+			"trained": "squat, đá đùi (leg extension)."
+		},
+		"vastus_lateralis": {
+			"does": "Duỗi thẳng gối; phần lớn nhất của cơ tứ đầu đùi.",
+			"trained": "squat, đạp đùi (leg press)."
+		},
+		"vastus_medialis": {
+			"does": "Duỗi thẳng gối; khối phồng hình giọt nước phía trên mặt trong của gối.",
+			"trained": "squat, chùng chân (lunge)."
+		},
+		"vastus_intermedius": {
+			"does": "Duỗi thẳng gối; nó nằm dưới cơ thẳng đùi.",
+			"trained": "squat, đạp đùi (leg press)."
+		},
+		"sartorius": {
+			"does": "Gập hông và gối và xoay đùi ra ngoài, như khi ngồi xếp bằng; cơ dài nhất cơ thể."
+		},
+		"gracilis": {
+			"does": "Kéo đùi vào trong và giúp gập gối."
+		},
+		"pectineus": {
+			"does": "Kéo đùi vào trong và ra trước."
+		},
+		"adductor_longus": {
+			"does": "Kéo đùi vào trong.",
+			"trained": "plank Copenhagen, máy khép đùi."
+		},
+		"adductor_brevis": {
+			"does": "Kéo đùi vào trong.",
+			"trained": "máy khép đùi."
+		},
+		"adductor_magnus": {
+			"does": "Kéo đùi vào trong và giúp duỗi thẳng khớp hông.",
+			"trained": "squat, máy khép đùi."
+		},
+		"biceps_femoris": {
+			"does": "Gập gối và duỗi thẳng khớp hông.",
+			"trained": "Romanian deadlift, móc đùi (leg curl)."
+		},
+		"biceps_femoris_long": {
+			"does": "Gập gối và duỗi thẳng khớp hông.",
+			"trained": "Romanian deadlift, móc đùi (leg curl)."
+		},
+		"biceps_femoris_short": {
+			"does": "Gập gối; phần duy nhất của nhóm cơ đùi sau không đi qua khớp hông.",
+			"trained": "móc đùi (leg curl)."
+		},
+		"semitendinosus": {
+			"does": "Gập gối và duỗi thẳng khớp hông.",
+			"trained": "Romanian deadlift, móc đùi (leg curl)."
+		},
+		"semimembranosus": {
+			"does": "Gập gối và duỗi thẳng khớp hông.",
+			"trained": "Romanian deadlift, móc đùi (leg curl)."
+		},
+		"tibialis_anterior": {
+			"does": "Kéo bàn chân lên về phía ống chân và nghiêng lòng bàn chân vào trong.",
+			"trained": "nâng mũi chân (tibialis raise)."
+		},
+		"edl": {
+			"does": "Nâng bốn ngón chân nhỏ và bàn chân lên."
+		},
+		"ehl": {
+			"does": "Nâng ngón chân cái lên."
+		},
+		"fibularis_tertius": {
+			"does": "Nâng bàn chân lên và nghiêng lòng bàn chân ra ngoài."
+		},
+		"fibularis_longus": {
+			"does": "Gấp gan chân, nghiêng lòng bàn chân ra ngoài và nâng đỡ vòm bàn chân."
+		},
+		"fibularis_brevis": {
+			"does": "Gấp gan chân và nghiêng lòng bàn chân ra ngoài."
+		},
+		"gastrocnemius": {
+			"does": "Gấp gan chân, nâng gót lên, và giúp gập gối.",
+			"trained": "nhón gót tư thế đứng, bật nhảy."
+		},
+		"gastroc_med": {
+			"does": "Gấp gan chân, nâng gót lên, và giúp gập gối.",
+			"trained": "nhón gót tư thế đứng."
+		},
+		"gastroc_lat": {
+			"does": "Gấp gan chân, nâng gót lên, và giúp gập gối.",
+			"trained": "nhón gót tư thế đứng."
+		},
+		"soleus": {
+			"does": "Gấp gan chân, nhất là khi gối gập, và giữ bạn vững khi đứng.",
+			"trained": "nhón gót tư thế ngồi."
+		},
+		"plantaris": {
+			"does": "Giúp các cơ bắp chân gấp gan chân. Một cơ nhỏ có gân rất dài; một số người không có cơ này."
+		},
+		"popliteus": {
+			"does": "Mở khóa khớp gối đang duỗi thẳng để gối có thể gập."
+		},
+		"tibialis_posterior": {
+			"does": "Gấp gan chân, nghiêng lòng bàn chân vào trong và nâng đỡ vòm bàn chân."
+		},
+		"fdl": {
+			"does": "Gập quắp bốn ngón chân nhỏ."
+		},
+		"fhl": {
+			"does": "Gập quắp ngón chân cái và giúp đẩy bàn chân rời mặt đất khi bạn bước đi."
+		},
+		"edb": {
+			"does": "Nâng các ngón chân thứ 2 đến thứ 4."
+		},
+		"ehb": {
+			"does": "Nâng ngón chân cái ở gốc ngón."
+		},
+		"abductor_hallucis": {
+			"does": "Đưa ngón chân cái ra xa các ngón khác và nâng đỡ vòm bàn chân."
+		},
+		"fdb": {
+			"does": "Gập bốn ngón chân nhỏ ở khớp giữa."
+		},
+		"adm_foot": {
+			"does": "Đưa ngón chân út ra xa các ngón khác."
+		},
+		"quadratus_plantae": {
+			"does": "Giúp cơ gấp các ngón chân dài gập quắp bốn ngón chân nhỏ."
+		},
+		"lumbricals_foot": {
+			"does": "Gập các ngón chân ở gốc ngón trong khi giữ đầu ngón thẳng. Có bốn cơ, cho ngón chân thứ hai đến thứ năm; mô hình chỉ có cơ thứ nhất, ba cơ còn lại được vẽ theo cơ đó."
+		},
+		"fhb": {
+			"does": "Gập ngón chân cái ở gốc ngón."
+		},
+		"adductor_hallucis": {
+			"does": "Kéo ngón chân cái về phía các ngón khác."
+		},
+		"fdm_foot": {
+			"does": "Gập ngón chân út ở gốc ngón."
+		},
+		"odm_foot": {
+			"does": "Kéo xương đốt bàn chân thứ năm xuống dưới và vào trong. Một số người không có cơ này."
+		},
+		"dorsal_interossei_foot": {
+			"does": "Dang các ngón chân ra."
+		},
+		"plantar_interossei": {
+			"does": "Khép các ngón chân lại."
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "Đây là gân gót (gân Achilles). Nó nối các cơ bắp chân với xương gót. Nó không phải là cơ.",
+		"it_band": "Đây là dải chậu chày (IT band), một dải mạc dày chạy dọc mặt ngoài đùi. Nó không phải là cơ.",
+		"epicranial_aponeurosis": "Đây là cân trên sọ, một tấm gân phủ trên đỉnh hộp sọ, nối cơ trán với cơ chẩm. Nó không phải là cơ.",
+		"linea_alba": "Đây là đường trắng giữa, dải gân chạy dọc chính giữa bụng. Nó không phải là cơ.",
+		"inguinal_ligament": "Đây là dây chằng bẹn, chạy từ mỏm xương nhô ra ở phía trước hông đến xương mu. Nó không phải là cơ."
+	}
+}

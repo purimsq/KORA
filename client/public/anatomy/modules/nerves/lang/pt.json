@@ -1,0 +1,1739 @@
+{
+	"ui": {
+		"canvas_aria": "Nervos em 3D. Arraste para girar, role ou faça pinça para dar zoom, clique em um nervo para selecioná-lo.",
+		"loading_name": "Nervos",
+		"sub": "Aprenda todos os nervos do corpo",
+		"review_hint": "Clique em qualquer nervo para ver o nome.",
+		"voice_title": "Comandos de voz (V), só em inglês. Diga uma área, como “left arm”, “head”, “spine” ou “whole body”.",
+		"layer_2": "Todos",
+		"layer_3": "Todos",
+		"layer_1_title": "",
+		"layer_2_title": "",
+		"xray_title": "Ver através de tudo e clicar no nervo por baixo (X)",
+		"peel_title": "Clique em um nervo para escondê-lo e ver o que passa por baixo. Shift+clique faz o mesmo.",
+		"bones_title": "Mostrar ou esconder o esqueleto, o encéfalo e os órgãos por onde os nervos passam (B)",
+		"view_hint_narrow": "O zoom só move a câmera; o quiz continua. Raio-X deixa tocar um nervo através do que estiver na frente. O modo ocultar esconde o nervo tocado.",
+		"bones": "Nervos",
+		"set_names": "Principais 50",
+		"set_all": "Todos 127",
+		"set_hint_names": "Os 50 nervos que os cursos de anatomia ensinam pelo nome: os 12 nervos cranianos, os plexos e os grandes nervos dos membros. Qualquer ramo de um nervo conta para ele.",
+		"set_hint_all": "Cada nervo e ramo do modelo, 127 no total, perguntados um a um.",
+		"find_bone": "Encontre um nervo",
+		"search_ph": "ex.: vago, isquiático, mediano",
+		"what_all": "Mudar para os 127",
+		"what_names": "Mudar para os 50 principais",
+		"ctx_cns": "Isso é: {name}. O Brain Atlas tem as partes dele.",
+		"ctx_organ": "Isso é: {name}. Não é um dos nervos.",
+		"ctx_other": "Isso não é um dos nervos.",
+		"thats_the_reveal": "Você clicou: {name}. Clique no nervo que brilha.",
+		"zoom_spine": "Coluna",
+		"zoom_trunk": "Tronco",
+		"zoom_plexus": "Plexo",
+		"zoom_thigh": "Coxa",
+		"zoom_face": "Face e mandíbula",
+		"one_plexus": [
+			"Plexo esquerdo",
+			"Plexo direito"
+		],
+		"voice_listening": "Ouvindo… diga “left arm”, “head”, “spine”, “whole body”",
+		"study_meta": "{i} de {n} · ← → para avançar, clique em um nervo, Esc para limpar",
+		"peek_meta": "Não está no conjunto principal: mude Nervos para Todos 127 para ser perguntado sobre ele · ← → voltar à lista",
+		"no_bones": "Nenhum nervo nesta seleção",
+		"reveal_eyebrow": "Aqui está. Clique no nervo que brilha",
+		"hint_study": "Percorra os nervos com as setas ou clique em qualquer um para ver o nome, de onde vem e o que inerva. Esc limpa a seleção. Sem pontuação.",
+		"hint_practice": "Encontre cada nervo. Os erros voltam algumas perguntas depois até você acertar. Os nervos são finos: dá para clicar um pouco ao lado e acertar.",
+		"hint_test": "Cada nervo uma vez, cronometrado, sem ajuda. Sua melhor pontuação fica salva neste navegador.",
+		"hints_hint_on": "Os nomes dizem para que serve o nervo, como “Nervo ulnar (o nervo do choque no cotovelo)” e “Nervo troclear (IV, olha para baixo e para dentro)”.",
+		"hints_hint_off": "Só nomes anatômicos, como “Nervo ulnar” e “Nervo troclear (IV)”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (de novo para esquerda, depois direita) · <kbd>Esc</kbd> limpar seleção, depois afastar · <kbd>V</kbd> comandos de voz · <kbd>H</kbd> dicas · <kbd>X</kbd> raio-X · <kbd>B</kbd> ossos · <kbd>C</kbd> visão limpa · <kbd>R</kbd> redefinir visão",
+		"peel_on": "Modo ocultar ligado: clicar em um nervo o esconde.",
+		"layer_toast": [
+			"",
+			"",
+			""
+		],
+		"injury": "Lesão:"
+	},
+	"units": {
+		"cn1": [
+			"Nervo olfatório (I, olfato)",
+			"Nervo olfatório (I)"
+		],
+		"cn2": [
+			"Nervo óptico (II, visão)",
+			"Nervo óptico (II)"
+		],
+		"cn3": [
+			"Nervo oculomotor (III, a maioria dos movimentos do olho)",
+			"Nervo oculomotor (III)"
+		],
+		"cn4": [
+			"Nervo troclear (IV, olha para baixo e para dentro)",
+			"Nervo troclear (IV)"
+		],
+		"cn5": [
+			"Nervo trigêmeo (V, tronco)",
+			"Nervo trigêmeo (V)"
+		],
+		"cn5_sensory_root": [
+			"Raiz sensitiva do nervo trigêmeo",
+			"Raiz sensitiva do nervo trigêmeo"
+		],
+		"cn5_motor_root": [
+			"Raiz motora do nervo trigêmeo",
+			"Raiz motora do nervo trigêmeo"
+		],
+		"cn6": [
+			"Nervo abducente (VI, olha para fora)",
+			"Nervo abducente (VI)"
+		],
+		"cn7": [
+			"Nervo facial (VII, tronco)",
+			"Nervo facial (VII)"
+		],
+		"chorda_tympani": [
+			"Corda do tímpano (ramo gustativo do nervo facial)",
+			"Corda do tímpano"
+		],
+		"cn8": [
+			"Nervo vestibulococlear (VIII, tronco)",
+			"Nervo vestibulococlear (VIII)"
+		],
+		"vestibular_n": [
+			"Nervo vestibular (equilíbrio)",
+			"Nervo vestibular"
+		],
+		"cochlear_n": [
+			"Nervo coclear (audição)",
+			"Nervo coclear"
+		],
+		"cn9": [
+			"Nervo glossofaríngeo (IX, garganta e paladar no fundo da língua)",
+			"Nervo glossofaríngeo (IX)"
+		],
+		"cn10": [
+			"Nervo vago (X, o nervo errante para o coração e o intestino)",
+			"Nervo vago (X)"
+		],
+		"cn11": [
+			"Nervo acessório (XI, encolhe os ombros e gira a cabeça)",
+			"Nervo acessório (XI)"
+		],
+		"cn12": [
+			"Nervo hipoglosso (XII, move a língua)",
+			"Nervo hipoglosso (XII)"
+		],
+		"ophthalmic_n": [
+			"Nervo oftálmico (V1)",
+			"Nervo oftálmico"
+		],
+		"maxillary_n": [
+			"Nervo maxilar (V2)",
+			"Nervo maxilar"
+		],
+		"meningeal_maxillary": [
+			"Ramo meníngeo do nervo maxilar",
+			"Ramo meníngeo do nervo maxilar"
+		],
+		"mandibular_ant_div": [
+			"Divisão anterior do nervo mandibular (para os músculos da mastigação)",
+			"Divisão anterior do nervo mandibular"
+		],
+		"mandibular_post_div": [
+			"Divisão posterior do nervo mandibular (para a língua, os dentes e o queixo)",
+			"Divisão posterior do nervo mandibular"
+		],
+		"buccal_n": [
+			"Nervo bucal (bochecha)",
+			"Nervo bucal"
+		],
+		"lingual_n": [
+			"Nervo lingual (sensibilidade da língua)",
+			"Nervo lingual"
+		],
+		"inferior_alveolar": [
+			"Nervo alveolar inferior (dentes inferiores, o nervo do dentista)",
+			"Nervo alveolar inferior"
+		],
+		"mental_n": [
+			"Nervo mentual (queixo e lábio inferior)",
+			"Nervo mentual"
+		],
+		"n_mylohyoid": [
+			"Nervo milo-hióideo (assoalho da boca)",
+			"Nervo milo-hióideo"
+		],
+		"anterior_root": [
+			"Raízes anteriores dos nervos espinais (motoras, saem da medula)",
+			"Raízes anteriores dos nervos espinais"
+		],
+		"posterior_root": [
+			"Raízes posteriores dos nervos espinais (sensitivas, entram na medula)",
+			"Raízes posteriores dos nervos espinais"
+		],
+		"cauda_equina": [
+			"Cauda equina (a cauda de raízes abaixo da medula)",
+			"Cauda equina"
+		],
+		"intercostal_nn": [
+			"Nervos intercostais (entre as costelas)",
+			"Nervos intercostais"
+		],
+		"sympathetic_trunk": [
+			"Tronco simpático"
+		],
+		"sympathetic_ganglia": [
+			"Gânglios do tronco simpático (as contas da cadeia)",
+			"Gânglios do tronco simpático"
+		],
+		"sympathetic_nn": [
+			"Nervos simpáticos (ramos que saem do tronco)",
+			"Nervos simpáticos"
+		],
+		"iliohypogastric": [
+			"Nervo ilio-hipogástrico (parede do baixo-ventre)",
+			"Nervo ilio-hipogástrico"
+		],
+		"ilioinguinal": [
+			"Nervo ilioinguinal (virilha)",
+			"Nervo ilioinguinal"
+		],
+		"genitofemoral_n": [
+			"Nervo genitofemoral (tronco)",
+			"Nervo genitofemoral"
+		],
+		"genital_br": [
+			"Ramo genital do nervo genitofemoral",
+			"Ramo genital do nervo genitofemoral"
+		],
+		"femoral_br_gf": [
+			"Ramo femoral do nervo genitofemoral (pele abaixo da prega inguinal)",
+			"Ramo femoral do nervo genitofemoral"
+		],
+		"pudendal": [
+			"Nervo pudendo (o períneo)",
+			"Nervo pudendo"
+		],
+		"bp_roots": [
+			"Raízes do plexo braquial (C5–T1)",
+			"Raízes do plexo braquial"
+		],
+		"bp_sup_trunk": [
+			"Tronco superior do plexo braquial (C5–C6)",
+			"Tronco superior do plexo braquial"
+		],
+		"bp_mid_trunk": [
+			"Tronco médio do plexo braquial (C7)",
+			"Tronco médio do plexo braquial"
+		],
+		"bp_inf_trunk": [
+			"Tronco inferior do plexo braquial (C8–T1)",
+			"Tronco inferior do plexo braquial"
+		],
+		"bp_sup_ant": [
+			"Divisão anterior do tronco superior",
+			"Divisão anterior do tronco superior"
+		],
+		"bp_sup_post": [
+			"Divisão posterior do tronco superior",
+			"Divisão posterior do tronco superior"
+		],
+		"bp_mid_ant": [
+			"Divisão anterior do tronco médio",
+			"Divisão anterior do tronco médio"
+		],
+		"bp_mid_post": [
+			"Divisão posterior do tronco médio",
+			"Divisão posterior do tronco médio"
+		],
+		"bp_inf_ant": [
+			"Divisão anterior do tronco inferior",
+			"Divisão anterior do tronco inferior"
+		],
+		"bp_inf_post": [
+			"Divisão posterior do tronco inferior",
+			"Divisão posterior do tronco inferior"
+		],
+		"posterior_cord": [
+			"Fascículo posterior do plexo braquial (dá os nervos radial e axilar)",
+			"Fascículo posterior do plexo braquial"
+		],
+		"dorsal_scapular": [
+			"Nervo dorsal da escápula (romboides)",
+			"Nervo dorsal da escápula"
+		],
+		"long_thoracic": [
+			"Nervo torácico longo (serrátil anterior, escápula alada)",
+			"Nervo torácico longo"
+		],
+		"suprascapular": [
+			"Nervo supraescapular (supraespinal e infraespinal)",
+			"Nervo supraescapular"
+		],
+		"subclavian_n": [
+			"Nervo subclávio (o músculo subclávio)",
+			"Nervo subclávio"
+		],
+		"lateral_pectoral": [
+			"Nervo peitoral lateral (peitoral maior)",
+			"Nervo peitoral lateral"
+		],
+		"medial_pectoral": [
+			"Nervo peitoral medial (peitoral menor e maior)",
+			"Nervo peitoral medial"
+		],
+		"sup_subscapular": [
+			"Nervo subescapular superior (subescapular)",
+			"Nervo subescapular superior"
+		],
+		"inf_subscapular": [
+			"Nervo subescapular inferior (subescapular e redondo maior)",
+			"Nervo subescapular inferior"
+		],
+		"thoracodorsal": [
+			"Nervo toracodorsal (latíssimo do dorso)",
+			"Nervo toracodorsal"
+		],
+		"axillary_n": [
+			"Nervo axilar (tronco)",
+			"Nervo axilar"
+		],
+		"axillary_muscular": [
+			"Ramos musculares do nervo axilar (deltoide, redondo menor)",
+			"Ramos musculares do nervo axilar"
+		],
+		"sup_lat_brachial_cut": [
+			"Nervo cutâneo lateral superior do braço (pele sobre o deltoide)",
+			"Nervo cutâneo lateral superior do braço"
+		],
+		"musculocutaneous_n": [
+			"Nervo musculocutâneo (tronco)",
+			"Nervo musculocutâneo"
+		],
+		"lat_antebrachial_cut": [
+			"Nervo cutâneo lateral do antebraço (pele da face externa do antebraço)",
+			"Nervo cutâneo lateral do antebraço"
+		],
+		"median_n": [
+			"Nervo mediano (tronco)",
+			"Nervo mediano"
+		],
+		"ulnar_n": [
+			"Nervo ulnar (tronco)",
+			"Nervo ulnar"
+		],
+		"radial_n": [
+			"Nervo radial (tronco)",
+			"Nervo radial"
+		],
+		"radial_muscular": [
+			"Ramos musculares do nervo radial (tríceps)",
+			"Ramos musculares do nervo radial"
+		],
+		"inf_lat_brachial_cut": [
+			"Nervo cutâneo lateral inferior do braço (pele da parte baixa externa do braço)",
+			"Nervo cutâneo lateral inferior do braço"
+		],
+		"post_antebrachial_cut": [
+			"Nervo cutâneo posterior do antebraço (pele da face posterior do antebraço)",
+			"Nervo cutâneo posterior do antebraço"
+		],
+		"medial_brachial_cut": [
+			"Nervo cutâneo medial do braço (pele da face interna do braço)",
+			"Nervo cutâneo medial do braço"
+		],
+		"med_antebrachial_cut_n": [
+			"Nervo cutâneo medial do antebraço (tronco)",
+			"Nervo cutâneo medial do antebraço"
+		],
+		"med_antebrachial_ant": [
+			"Ramo anterior do nervo cutâneo medial do antebraço",
+			"Ramo anterior do nervo cutâneo medial do antebraço"
+		],
+		"med_antebrachial_post": [
+			"Ramo posterior do nervo cutâneo medial do antebraço",
+			"Ramo posterior do nervo cutâneo medial do antebraço"
+		],
+		"ant_interosseous": [
+			"Nervo interósseo anterior (flexores profundos do antebraço)",
+			"Nervo interósseo anterior"
+		],
+		"median_muscular": [
+			"Ramos musculares do nervo mediano (flexores do antebraço, músculos do polegar)",
+			"Ramos musculares do nervo mediano"
+		],
+		"palmar_br_median": [
+			"Ramo palmar do nervo mediano (pele da palma)",
+			"Ramo palmar do nervo mediano"
+		],
+		"common_palmar_median": [
+			"Nervos digitais palmares comuns do nervo mediano",
+			"Nervos digitais palmares comuns do nervo mediano"
+		],
+		"proper_palmar_median": [
+			"Nervos digitais palmares próprios do nervo mediano (do polegar à metade do anelar)",
+			"Nervos digitais palmares próprios do nervo mediano"
+		],
+		"median_ulnar_comm": [
+			"Ramo comunicante entre os nervos mediano e ulnar",
+			"Ramo comunicante do nervo mediano com o ulnar"
+		],
+		"ulnar_muscular": [
+			"Ramos musculares do nervo ulnar (flexor ulnar do carpo)",
+			"Ramos musculares do nervo ulnar"
+		],
+		"palmar_br_ulnar": [
+			"Ramo palmar do nervo ulnar",
+			"Ramo palmar do nervo ulnar"
+		],
+		"dorsal_br_ulnar": [
+			"Ramo dorsal do nervo ulnar (dorso da mão)",
+			"Ramo dorsal do nervo ulnar"
+		],
+		"dorsal_digital_ulnar": [
+			"Nervos digitais dorsais do nervo ulnar",
+			"Nervos digitais dorsais do nervo ulnar"
+		],
+		"superficial_br_ulnar": [
+			"Ramo superficial do nervo ulnar (pele do lado do dedo mínimo)",
+			"Ramo superficial do nervo ulnar"
+		],
+		"deep_br_ulnar": [
+			"Ramo profundo do nervo ulnar (os pequenos músculos da mão)",
+			"Ramo profundo do nervo ulnar"
+		],
+		"common_palmar_ulnar": [
+			"Nervos digitais palmares comuns do nervo ulnar",
+			"Nervos digitais palmares comuns do nervo ulnar"
+		],
+		"proper_palmar_ulnar": [
+			"Nervos digitais palmares próprios do nervo ulnar (dedo mínimo, metade do anelar)",
+			"Nervos digitais palmares próprios do nervo ulnar"
+		],
+		"deep_br_radial": [
+			"Ramo profundo do nervo radial (entra no supinador)",
+			"Ramo profundo do nervo radial"
+		],
+		"post_interosseous": [
+			"Nervo interósseo posterior (extensores do antebraço)",
+			"Nervo interósseo posterior"
+		],
+		"superficial_br_radial": [
+			"Ramo superficial do nervo radial (dorso do lado do polegar)",
+			"Ramo superficial do nervo radial"
+		],
+		"dorsal_digital_radial": [
+			"Nervos digitais dorsais do nervo radial",
+			"Nervos digitais dorsais do nervo radial"
+		],
+		"femoral_n": [
+			"Nervo femoral (tronco)",
+			"Nervo femoral"
+		],
+		"ant_cut_femoral": [
+			"Ramos cutâneos anteriores do nervo femoral (pele da face anterior da coxa)",
+			"Ramos cutâneos anteriores do nervo femoral"
+		],
+		"lat_fem_cut": [
+			"Nervo cutâneo femoral lateral (pele da face externa da coxa)",
+			"Nervo cutâneo femoral lateral"
+		],
+		"obturator_n": [
+			"Nervo obturatório (tronco)",
+			"Nervo obturatório"
+		],
+		"obturator_ant": [
+			"Ramo anterior do nervo obturatório",
+			"Ramo anterior do nervo obturatório"
+		],
+		"obturator_post": [
+			"Ramo posterior do nervo obturatório",
+			"Ramo posterior do nervo obturatório"
+		],
+		"sciatic": [
+			"Nervo isquiático (o grande nervo da parte de trás da coxa)",
+			"Nervo isquiático"
+		],
+		"post_fem_cut_n": [
+			"Nervo cutâneo femoral posterior (tronco)",
+			"Nervo cutâneo femoral posterior"
+		],
+		"post_fem_cut_ant_root": [
+			"Raiz anterior do nervo cutâneo femoral posterior",
+			"Raiz anterior do nervo cutâneo femoral posterior"
+		],
+		"post_fem_cut_post_root": [
+			"Raiz posterior do nervo cutâneo femoral posterior",
+			"Raiz posterior do nervo cutâneo femoral posterior"
+		],
+		"superior_gluteal": [
+			"Nervo glúteo superior (glúteo médio e mínimo, o nervo do quadril caído)",
+			"Nervo glúteo superior"
+		],
+		"n_piriformis": [
+			"Nervo para o músculo piriforme",
+			"Nervo para o músculo piriforme"
+		],
+		"n_quadratus_femoris": [
+			"Nervo para o músculo quadrado femoral",
+			"Nervo para o músculo quadrado femoral"
+		],
+		"saphenous_n": [
+			"Nervo safeno (tronco)",
+			"Nervo safeno"
+		],
+		"infrapatellar_saph": [
+			"Ramo infrapatelar do nervo safeno (pele abaixo da patela)",
+			"Ramo infrapatelar do nervo safeno"
+		],
+		"medial_crural_cut": [
+			"Ramos cutâneos mediais da perna do nervo safeno (pele da face interna da perna)",
+			"Ramos cutâneos mediais da perna do nervo safeno"
+		],
+		"tibial_n": [
+			"Nervo tibial (tronco)",
+			"Nervo tibial"
+		],
+		"medial_sural_cut": [
+			"Nervo cutâneo sural medial (sai do tibial, une-se ao sural)",
+			"Nervo cutâneo sural medial"
+		],
+		"common_fibular_n": [
+			"Nervo fibular comum (tronco, em volta do colo da fíbula)",
+			"Nervo fibular comum"
+		],
+		"sural_comm": [
+			"Ramo comunicante sural do nervo fibular comum",
+			"Ramo comunicante sural do nervo fibular comum"
+		],
+		"sural_n": [
+			"Nervo sural (tronco)",
+			"Nervo sural"
+		],
+		"superficial_fibular_n": [
+			"Nervo fibular superficial (tronco)",
+			"Nervo fibular superficial"
+		],
+		"deep_fibular_n": [
+			"Nervo fibular profundo (tronco)",
+			"Nervo fibular profundo"
+		],
+		"deep_fibular_muscular": [
+			"Ramos musculares do nervo fibular profundo (tibial anterior, extensores dos dedos)",
+			"Ramos musculares do nervo fibular profundo"
+		],
+		"medial_dorsal_cut_foot": [
+			"Nervo cutâneo dorsal medial do pé",
+			"Nervo cutâneo dorsal medial do pé"
+		],
+		"intermediate_dorsal_cut_foot": [
+			"Nervo cutâneo dorsal intermédio do pé",
+			"Nervo cutâneo dorsal intermédio do pé"
+		],
+		"dorsal_digital_sup_fib": [
+			"Nervos digitais dorsais do nervo fibular superficial",
+			"Nervos digitais dorsais do nervo fibular superficial"
+		],
+		"dorsal_digital_deep_fib": [
+			"Nervos digitais dorsais do nervo fibular profundo (o espaço entre o hálux e o segundo dedo)",
+			"Nervos digitais dorsais do nervo fibular profundo"
+		],
+		"medial_plantar_n": [
+			"Nervo plantar medial (tronco)",
+			"Nervo plantar medial"
+		],
+		"common_plantar_medial": [
+			"Nervos digitais plantares comuns do nervo plantar medial",
+			"Nervos digitais plantares comuns do nervo plantar medial"
+		],
+		"proper_plantar_medial": [
+			"Nervos digitais plantares próprios do nervo plantar medial (do hálux à metade do quarto dedo)",
+			"Nervos digitais plantares próprios do nervo plantar medial"
+		],
+		"lateral_plantar_n": [
+			"Nervo plantar lateral (tronco)",
+			"Nervo plantar lateral"
+		],
+		"common_plantar_lateral": [
+			"Nervos digitais plantares comuns do nervo plantar lateral",
+			"Nervos digitais plantares comuns do nervo plantar lateral"
+		],
+		"proper_plantar_lateral": [
+			"Nervos digitais plantares próprios do nervo plantar lateral (dedo mínimo, metade do quarto)",
+			"Nervos digitais plantares próprios do nervo plantar lateral"
+		]
+	},
+	"groups": {
+		"cn1": [
+			"Nervo olfatório (I, olfato)",
+			"Nervo olfatório (I)"
+		],
+		"cn2": [
+			"Nervo óptico (II, visão)",
+			"Nervo óptico (II)"
+		],
+		"cn3": [
+			"Nervo oculomotor (III, a maioria dos movimentos do olho)",
+			"Nervo oculomotor (III)"
+		],
+		"cn4": [
+			"Nervo troclear (IV, olha para baixo e para dentro)",
+			"Nervo troclear (IV)"
+		],
+		"trigeminal": [
+			"Nervo trigêmeo (V, sensibilidade da face, mastigação)",
+			"Nervo trigêmeo (V)"
+		],
+		"cn6": [
+			"Nervo abducente (VI, olha para fora)",
+			"Nervo abducente (VI)"
+		],
+		"facial": [
+			"Nervo facial (VII, movimentos da face, paladar)",
+			"Nervo facial (VII)"
+		],
+		"vestibulocochlear": [
+			"Nervo vestibulococlear (VIII, audição e equilíbrio)",
+			"Nervo vestibulococlear (VIII)"
+		],
+		"cn9": [
+			"Nervo glossofaríngeo (IX, garganta e paladar no fundo da língua)",
+			"Nervo glossofaríngeo (IX)"
+		],
+		"cn10": [
+			"Nervo vago (X, o nervo errante para o coração e o intestino)",
+			"Nervo vago (X)"
+		],
+		"cn11": [
+			"Nervo acessório (XI, encolhe os ombros e gira a cabeça)",
+			"Nervo acessório (XI)"
+		],
+		"cn12": [
+			"Nervo hipoglosso (XII, move a língua)",
+			"Nervo hipoglosso (XII)"
+		],
+		"ophthalmic": [
+			"Nervo oftálmico (V1, testa e olho)",
+			"Nervo oftálmico"
+		],
+		"maxillary": [
+			"Nervo maxilar (V2, bochecha e dentes superiores)",
+			"Nervo maxilar"
+		],
+		"mandibular": [
+			"Nervo mandibular (V3, mandíbula, dentes inferiores, músculos da mastigação)",
+			"Nervo mandibular"
+		],
+		"spinal_roots": [
+			"Raízes dos nervos espinais",
+			"Raízes dos nervos espinais"
+		],
+		"cauda_equina": [
+			"Cauda equina (a cauda de raízes abaixo da medula)",
+			"Cauda equina"
+		],
+		"intercostal_nn": [
+			"Nervos intercostais (entre as costelas)",
+			"Nervos intercostais"
+		],
+		"sympathetic": [
+			"Tronco simpático (a cadeia de luta ou fuga)",
+			"Tronco simpático"
+		],
+		"iliohypogastric": [
+			"Nervo ilio-hipogástrico (parede do baixo-ventre)",
+			"Nervo ilio-hipogástrico"
+		],
+		"ilioinguinal": [
+			"Nervo ilioinguinal (virilha)",
+			"Nervo ilioinguinal"
+		],
+		"genitofemoral": [
+			"Nervo genitofemoral"
+		],
+		"pudendal": [
+			"Nervo pudendo (o períneo)",
+			"Nervo pudendo"
+		],
+		"bp_roots": [
+			"Raízes do plexo braquial (C5–T1)",
+			"Raízes do plexo braquial"
+		],
+		"bp_trunks": [
+			"Troncos do plexo braquial (superior, médio, inferior)",
+			"Troncos do plexo braquial"
+		],
+		"posterior_cord": [
+			"Fascículo posterior do plexo braquial (dá os nervos radial e axilar)",
+			"Fascículo posterior do plexo braquial"
+		],
+		"dorsal_scapular": [
+			"Nervo dorsal da escápula (romboides)",
+			"Nervo dorsal da escápula"
+		],
+		"long_thoracic": [
+			"Nervo torácico longo (serrátil anterior, escápula alada)",
+			"Nervo torácico longo"
+		],
+		"suprascapular": [
+			"Nervo supraescapular (supraespinal e infraespinal)",
+			"Nervo supraescapular"
+		],
+		"subclavian_n": [
+			"Nervo subclávio (o músculo subclávio)",
+			"Nervo subclávio"
+		],
+		"pectoral_nn": [
+			"Nervos peitorais (medial e lateral)",
+			"Nervos peitorais"
+		],
+		"subscapular_nn": [
+			"Nervos subescapulares e toracodorsal",
+			"Nervos subescapulares"
+		],
+		"axillary": [
+			"Nervo axilar (deltoide e pele do ombro)",
+			"Nervo axilar"
+		],
+		"musculocutaneous": [
+			"Nervo musculocutâneo (nervo do bíceps)",
+			"Nervo musculocutâneo"
+		],
+		"median": [
+			"Nervo mediano (nervo do túnel do carpo)",
+			"Nervo mediano"
+		],
+		"ulnar": [
+			"Nervo ulnar (o nervo do choque no cotovelo)",
+			"Nervo ulnar"
+		],
+		"radial": [
+			"Nervo radial (nervo da mão caída)",
+			"Nervo radial"
+		],
+		"medial_brachial_cut": [
+			"Nervo cutâneo medial do braço (pele da face interna do braço)",
+			"Nervo cutâneo medial do braço"
+		],
+		"med_antebrachial_cut": [
+			"Nervo cutâneo medial do antebraço (pele da face interna do antebraço)",
+			"Nervo cutâneo medial do antebraço"
+		],
+		"femoral": [
+			"Nervo femoral (nervo do quadríceps)",
+			"Nervo femoral"
+		],
+		"lat_fem_cut": [
+			"Nervo cutâneo femoral lateral (pele da face externa da coxa)",
+			"Nervo cutâneo femoral lateral"
+		],
+		"obturator": [
+			"Nervo obturatório (nervo da face interna da coxa)",
+			"Nervo obturatório"
+		],
+		"sciatic": [
+			"Nervo isquiático (o grande nervo da parte de trás da coxa)",
+			"Nervo isquiático"
+		],
+		"post_fem_cut": [
+			"Nervo cutâneo femoral posterior (pele da parte de trás da coxa)",
+			"Nervo cutâneo femoral posterior"
+		],
+		"superior_gluteal": [
+			"Nervo glúteo superior (glúteo médio e mínimo, o nervo do quadril caído)",
+			"Nervo glúteo superior"
+		],
+		"n_piriformis": [
+			"Nervo para o músculo piriforme",
+			"Nervo para o músculo piriforme"
+		],
+		"n_quadratus_femoris": [
+			"Nervo para o músculo quadrado femoral",
+			"Nervo para o músculo quadrado femoral"
+		],
+		"saphenous": [
+			"Nervo safeno (pele da face interna da perna)",
+			"Nervo safeno"
+		],
+		"tibial": [
+			"Nervo tibial (panturrilha e sola)",
+			"Nervo tibial"
+		],
+		"common_fibular": [
+			"Nervo fibular comum (nervo do pé caído)",
+			"Nervo fibular comum"
+		],
+		"sural": [
+			"Nervo sural (pele da face externa do tornozelo)",
+			"Nervo sural"
+		],
+		"superficial_fibular": [
+			"Nervo fibular superficial (pele do dorso do pé)",
+			"Nervo fibular superficial"
+		],
+		"deep_fibular": [
+			"Nervo fibular profundo (levanta o pé)",
+			"Nervo fibular profundo"
+		],
+		"medial_plantar": [
+			"Nervo plantar medial (sola interna)",
+			"Nervo plantar medial"
+		],
+		"lateral_plantar": [
+			"Nervo plantar lateral (sola externa)",
+			"Nervo plantar lateral"
+		]
+	},
+	"regions": {
+		"head": "Cabeça e pescoço",
+		"torso": "Tronco",
+		"arm": "Braço",
+		"leg": "Perna"
+	},
+	"subs": {
+		"cranial": "Nervos cranianos",
+		"face": "Face e mandíbula",
+		"spine": "Medula e raízes",
+		"chest": "Tórax",
+		"pelvis": "Abdome e pelve",
+		"plexus": "Plexo braquial",
+		"upperarm": "Ombro e braço",
+		"hand": "Antebraço e mão",
+		"thigh": "Quadril e coxa",
+		"lowerleg": "Perna (abaixo do joelho)",
+		"foot": "Pé"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Osso parietal direito",
+		"b_parietal_bone_l": "Osso parietal esquerdo",
+		"b_frontal_bone": "Osso frontal",
+		"b_occipital_bone": "Osso occipital",
+		"b_sphenoid_bone": "Osso esfenoide",
+		"b_temporal_bone_r": "Osso temporal direito",
+		"b_ethmoid_bone": "Osso etmoide",
+		"b_inferior_nasal_concha_bone_r": "Concha nasal inferior direita",
+		"b_lacrimal_bone_r": "Osso lacrimal direito",
+		"b_nasal_bone_r": "Osso nasal direito",
+		"b_maxilla_r": "Maxila direita",
+		"b_palatine_bone_r": "Osso palatino direito",
+		"b_zygomatic_bone_r": "Osso zigomático direito (maçã do rosto)",
+		"b_mandible": "Mandíbula",
+		"b_hyoid_bone": "Osso hioide",
+		"b_malleus_r": "Martelo direito",
+		"b_incus_r": "Bigorna direita",
+		"b_stapes_r": "Estribo direito",
+		"b_atlas_c1": "Atlas (C1)",
+		"b_vertebra_c6": "Vértebra C6",
+		"b_vertebra_c3": "Vértebra C3",
+		"b_vertebra_c5": "Vértebra C5",
+		"b_vertebra_c7": "Vértebra C7",
+		"b_vertebra_c4": "Vértebra C4",
+		"b_vertebra_t2": "Vértebra T2",
+		"b_vertebra_t3": "Vértebra T3",
+		"b_vertebra_t4": "Vértebra T4",
+		"b_vertebra_t5": "Vértebra T5",
+		"b_vertebra_t6": "Vértebra T6",
+		"b_vertebra_t7": "Vértebra T7",
+		"b_vertebra_t9": "Vértebra T9",
+		"b_vertebra_t10": "Vértebra T10",
+		"b_vertebra_t11": "Vértebra T11",
+		"b_vertebra_t12": "Vértebra T12",
+		"b_vertebra_t8": "Vértebra T8",
+		"b_vertebra_t1": "Vértebra T1",
+		"b_vertebra_l1": "Vértebra L1",
+		"b_vertebra_l2": "Vértebra L2",
+		"b_vertebra_l4": "Vértebra L4",
+		"b_vertebra_l5": "Vértebra L5",
+		"b_vertebra_l3": "Vértebra L3",
+		"b_coccyx": "Cóccix",
+		"b_fifth_rib_r": "5ª costela direita",
+		"b_first_rib_r": "1ª costela direita",
+		"b_fourth_rib_r": "4ª costela direita",
+		"b_second_rib_r": "2ª costela direita",
+		"b_seventh_rib_r": "7ª costela direita",
+		"b_sixth_rib_r": "6ª costela direita",
+		"b_third_rib_r": "3ª costela direita",
+		"b_eleventh_rib_r": "11ª costela direita",
+		"b_twelfth_rib_r": "12ª costela direita",
+		"b_eighth_rib_r": "8ª costela direita",
+		"b_ninth_rib_r": "9ª costela direita",
+		"b_tenth_rib_r": "10ª costela direita",
+		"b_manubrium_of_sternum": "Manúbrio do esterno",
+		"b_xiphoid_process": "Processo xifoide",
+		"b_body_of_sternum": "Corpo do esterno",
+		"b_clavicle_r": "Clavícula direita",
+		"b_humerus_r": "Úmero direito",
+		"b_patella_r": "Patela direita (rótula)",
+		"b_talus_r": "Tálus direito (astrágalo)",
+		"b_calcaneus_r": "Calcâneo direito (osso do calcanhar)",
+		"b_navicular_bone_r": "Navicular direito",
+		"b_cuboid_bone_r": "Cuboide direito",
+		"b_intermediate_cuneiform_bone_r": "Cuneiforme intermédio direito",
+		"b_lateral_cuneiform_bone_r": "Cuneiforme lateral direito",
+		"b_medial_cuneiform_bone_r": "Cuneiforme medial direito",
+		"b_first_metatarsal_bone_r": "1º metatarsal direito (dedão)",
+		"b_fifth_metatarsal_bone_r": "5º metatarsal direito (dedo mínimo)",
+		"b_second_metatarsal_bone_r": "2º metatarsal direito (2º dedo)",
+		"b_third_metatarsal_bone_r": "3º metatarsal direito (3º dedo)",
+		"b_fourth_metatarsal_bone_r": "4º metatarsal direito (4º dedo)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Falange distal direita — dedo mínimo do pé",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Falange distal direita — dedão do pé",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Falange distal direita — 4º dedo do pé",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Falange distal direita — 2º dedo do pé",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Falange distal direita — 3º dedo do pé",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Falange média direita — 2º dedo do pé",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Falange média direita — 3º dedo do pé",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Falange média direita — 4º dedo do pé",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Falange média direita — dedo mínimo do pé",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Falange proximal direita — dedão do pé",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Falange proximal direita — 2º dedo do pé",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Falange proximal direita — 3º dedo do pé",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Falange proximal direita — 4º dedo do pé",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Falange proximal direita — dedo mínimo do pé",
+		"b_sesamoid_bones_of_foot_r": "Ossos sesamoides do pé direito",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Falange distal direita — polegar",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Falange distal direita — indicador",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Falange distal direita — dedo médio",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Falange distal direita — anelar",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Falange distal direita — dedo mínimo",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Falange média direita — indicador",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Falange média direita — dedo médio",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Falange média direita — anelar",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Falange média direita — dedo mínimo",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Falange proximal direita — polegar",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Falange proximal direita — indicador",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Falange proximal direita — dedo médio",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Falange proximal direita — anelar",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Falange proximal direita — dedo mínimo",
+		"b_first_metacarpal_bone_r": "1º metacarpal direito (polegar)",
+		"b_second_metacarpal_bone_r": "2º metacarpal direito (indicador)",
+		"b_third_metacarpal_bone_r": "3º metacarpal direito (dedo médio)",
+		"b_fourth_metacarpal_bone_r": "4º metacarpal direito (anelar)",
+		"b_fifth_metacarpal_bone_r": "5º metacarpal direito (dedo mínimo)",
+		"b_capitate_bone_r": "Capitato direito",
+		"b_hamate_bone_r": "Hamato direito",
+		"b_lunate_bone_r": "Semilunar direito",
+		"b_pisiform_bone_r": "Pisiforme direito",
+		"b_scaphoid_bone_r": "Escafoide direito",
+		"b_trapezium_bone_r": "Trapézio direito",
+		"b_trapezoid_bone_r": "Trapezoide direito",
+		"b_triquetrum_bone_r": "Piramidal direito",
+		"b_axis_c2": "Áxis (C2)",
+		"b_scapula_r": "Escápula direita (omoplata)",
+		"b_radius_r": "Rádio direito",
+		"b_ulna_r": "Ulna direita (cúbito)",
+		"b_femur_r": "Fêmur direito",
+		"b_hip_bone_r": "Osso do quadril direito",
+		"b_tibia_r": "Tíbia direita",
+		"b_fibula_r": "Fíbula direita (perônio)",
+		"b_sacrum": "Sacro",
+		"b_temporal_bone_l": "Osso temporal esquerdo",
+		"b_inferior_nasal_concha_bone_l": "Concha nasal inferior esquerda",
+		"b_lacrimal_bone_l": "Osso lacrimal esquerdo",
+		"b_nasal_bone_l": "Osso nasal esquerdo",
+		"b_vomer": "Vômer",
+		"b_maxilla_l": "Maxila esquerda",
+		"b_palatine_bone_l": "Osso palatino esquerdo",
+		"b_zygomatic_bone_l": "Osso zigomático esquerdo (maçã do rosto)",
+		"b_malleus_l": "Martelo esquerdo",
+		"b_incus_l": "Bigorna esquerda",
+		"b_stapes_l": "Estribo esquerdo",
+		"b_fifth_rib_l": "5ª costela esquerda",
+		"b_first_rib_l": "1ª costela esquerda",
+		"b_fourth_rib_l": "4ª costela esquerda",
+		"b_second_rib_l": "2ª costela esquerda",
+		"b_seventh_rib_l": "7ª costela esquerda",
+		"b_sixth_rib_l": "6ª costela esquerda",
+		"b_third_rib_l": "3ª costela esquerda",
+		"b_eleventh_rib_l": "11ª costela esquerda",
+		"b_twelfth_rib_l": "12ª costela esquerda",
+		"b_ninth_rib_l": "9ª costela esquerda",
+		"b_tenth_rib_l": "10ª costela esquerda",
+		"b_clavicle_l": "Clavícula esquerda",
+		"b_humerus_l": "Úmero esquerdo",
+		"b_patella_l": "Patela esquerda (rótula)",
+		"b_talus_l": "Tálus esquerdo (astrágalo)",
+		"b_calcaneus_l": "Calcâneo esquerdo (osso do calcanhar)",
+		"b_navicular_bone_l": "Navicular esquerdo",
+		"b_cuboid_bone_l": "Cuboide esquerdo",
+		"b_intermediate_cuneiform_bone_l": "Cuneiforme intermédio esquerdo",
+		"b_lateral_cuneiform_bone_l": "Cuneiforme lateral esquerdo",
+		"b_medial_cuneiform_bone_l": "Cuneiforme medial esquerdo",
+		"b_first_metatarsal_bone_l": "1º metatarsal esquerdo (dedão)",
+		"b_fifth_metatarsal_bone_l": "5º metatarsal esquerdo (dedo mínimo)",
+		"b_second_metatarsal_bone_l": "2º metatarsal esquerdo (2º dedo)",
+		"b_third_metatarsal_bone_l": "3º metatarsal esquerdo (3º dedo)",
+		"b_fourth_metatarsal_bone_l": "4º metatarsal esquerdo (4º dedo)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Falange distal esquerda — dedo mínimo do pé",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Falange distal esquerda — dedão do pé",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Falange distal esquerda — 4º dedo do pé",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Falange distal esquerda — 2º dedo do pé",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Falange distal esquerda — 3º dedo do pé",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Falange média esquerda — 2º dedo do pé",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Falange média esquerda — 3º dedo do pé",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Falange média esquerda — 4º dedo do pé",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Falange média esquerda — dedo mínimo do pé",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Falange proximal esquerda — dedão do pé",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Falange proximal esquerda — 2º dedo do pé",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Falange proximal esquerda — 3º dedo do pé",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Falange proximal esquerda — 4º dedo do pé",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Falange proximal esquerda — dedo mínimo do pé",
+		"b_sesamoid_bones_of_foot_l": "Ossos sesamoides do pé esquerdo",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Falange distal esquerda — polegar",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Falange distal esquerda — indicador",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Falange distal esquerda — dedo médio",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Falange distal esquerda — anelar",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Falange distal esquerda — dedo mínimo",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Falange média esquerda — indicador",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Falange média esquerda — dedo médio",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Falange média esquerda — anelar",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Falange média esquerda — dedo mínimo",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Falange proximal esquerda — polegar",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Falange proximal esquerda — indicador",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Falange proximal esquerda — dedo médio",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Falange proximal esquerda — anelar",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Falange proximal esquerda — dedo mínimo",
+		"b_first_metacarpal_bone_l": "1º metacarpal esquerdo (polegar)",
+		"b_second_metacarpal_bone_l": "2º metacarpal esquerdo (indicador)",
+		"b_third_metacarpal_bone_l": "3º metacarpal esquerdo (dedo médio)",
+		"b_fourth_metacarpal_bone_l": "4º metacarpal esquerdo (anelar)",
+		"b_fifth_metacarpal_bone_l": "5º metacarpal esquerdo (dedo mínimo)",
+		"b_capitate_bone_l": "Capitato esquerdo",
+		"b_hamate_bone_l": "Hamato esquerdo",
+		"b_lunate_bone_l": "Semilunar esquerdo",
+		"b_pisiform_bone_l": "Pisiforme esquerdo",
+		"b_scaphoid_bone_l": "Escafoide esquerdo",
+		"b_trapezium_bone_l": "Trapézio esquerdo",
+		"b_trapezoid_bone_l": "Trapezoide esquerdo",
+		"b_triquetrum_bone_l": "Piramidal esquerdo",
+		"b_scapula_l": "Escápula esquerda (omoplata)",
+		"b_radius_l": "Rádio esquerdo",
+		"b_ulna_l": "Ulna esquerda (cúbito)",
+		"b_femur_l": "Fêmur esquerdo",
+		"b_hip_bone_l": "Osso do quadril esquerdo",
+		"b_tibia_l": "Tíbia esquerda",
+		"b_fibula_l": "Fíbula esquerda (perônio)",
+		"b_eighth_rib_l": "8ª costela esquerda",
+		"spinal_dura": "Saco dural ao redor da medula espinal",
+		"eyeball_l": "Globo ocular esquerdo",
+		"eyeball_r": "Globo ocular direito",
+		"cornea_l": "Córnea esquerda",
+		"cornea_r": "Córnea direita",
+		"cochlea_l": "Cóclea esquerda (orelha interna)",
+		"cochlea_r": "Cóclea direita (orelha interna)",
+		"vestibule_l": "Vestíbulo esquerdo (orelha interna)",
+		"vestibule_r": "Vestíbulo direito (orelha interna)",
+		"brain": "Encéfalo",
+		"t_lower_canine_l": "Canino inferior esquerdo",
+		"t_lower_canine_r": "Canino inferior direito",
+		"t_lower_first_molar_tooth_l": "Primeiro molar inferior esquerdo",
+		"t_lower_first_molar_tooth_r": "Primeiro molar inferior direito",
+		"t_lower_first_premolar_l": "Primeiro pré-molar inferior esquerdo",
+		"t_lower_first_premolar_r": "Primeiro pré-molar inferior direito",
+		"t_lower_lateral_incisor_l": "Incisivo lateral inferior esquerdo",
+		"t_lower_lateral_incisor_r": "Incisivo lateral inferior direito",
+		"t_lower_medial_incisor_l": "Incisivo central inferior esquerdo",
+		"t_lower_medial_incisor_r": "Incisivo central inferior direito",
+		"t_lower_second_molar_tooth_l": "Segundo molar inferior esquerdo",
+		"t_lower_second_molar_tooth_r": "Segundo molar inferior direito",
+		"t_lower_second_premolar_l": "Segundo pré-molar inferior esquerdo",
+		"t_lower_second_premolar_r": "Segundo pré-molar inferior direito",
+		"t_upper_canine_l": "Canino superior esquerdo",
+		"t_upper_canine_r": "Canino superior direito",
+		"t_upper_first_molar_tooth_l": "Primeiro molar superior esquerdo",
+		"t_upper_first_molar_tooth_r": "Primeiro molar superior direito",
+		"t_upper_first_premolar_l": "Primeiro pré-molar superior esquerdo",
+		"t_upper_first_premolar_r": "Primeiro pré-molar superior direito",
+		"t_upper_lateral_incisor_l": "Incisivo lateral superior esquerdo",
+		"t_upper_lateral_incisor_r": "Incisivo lateral superior direito",
+		"t_upper_medial_incisor_l": "Incisivo central superior esquerdo",
+		"t_upper_medial_incisor_r": "Incisivo central superior direito",
+		"t_upper_second_molar_tooth_l": "Segundo molar superior esquerdo",
+		"t_upper_second_molar_tooth_r": "Segundo molar superior direito",
+		"t_upper_second_premolar_l": "Segundo pré-molar superior esquerdo",
+		"t_upper_second_premolar_r": "Segundo pré-molar superior direito"
+	},
+	"notes": {
+		"cn1": {
+			"from": "O bulbo olfatório, sob o lobo frontal; suas fibras passam pelos orifícios da lâmina cribriforme.",
+			"supplies": "Olfato: a mucosa do teto da cavidade nasal.",
+			"injury": "Rompido na lâmina cribriforme em traumatismos cranianos que sacodem o encéfalo: perda do olfato."
+		},
+		"cn2": {
+			"from": "A retina, para trás pelo canal óptico até o quiasma óptico.",
+			"supplies": "Visão. Na verdade, um trato do encéfalo, envolto por meninges.",
+			"injury": "Sua extremidade no olho (o disco óptico) incha quando a pressão dentro do crânio sobe (papiledema); a inflamação (neurite óptica), muitas vezes ligada à esclerose múltipla, embaça a visão."
+		},
+		"cn3": {
+			"from": "O mesencéfalo, para a frente pela fissura orbital superior.",
+			"supplies": "Quatro dos seis músculos que movem o olho (todos menos o reto lateral e o oblíquo superior), o músculo que levanta a pálpebra e os músculos que contraem a pupila e focam o cristalino.",
+			"injury": "A paralisia causa pálpebra caída e olho desviado para baixo e para fora; uma pupila dilatada junto sugere compressão do nervo."
+		},
+		"cn4": {
+			"from": "A parte de trás do mesencéfalo: o único nervo craniano que sai por trás, o mais fino e o de trajeto mais longo dentro do crânio.",
+			"supplies": "Um músculo: o oblíquo superior, que gira o olho para baixo (com mais força quando o olho olha para dentro, em direção ao nariz) e o roda para dentro.",
+			"injury": "A paralisia causa visão dupla ao olhar para baixo, como ao descer escadas; a cabeça se inclina para o lado oposto ao afetado."
+		},
+		"trigeminal": {
+			"from": "A lateral da ponte, por uma grande raiz sensitiva e uma pequena raiz motora; divide-se nos nervos oftálmico, maxilar e mandibular.",
+			"supplies": "Sensibilidade da face, dos dentes, da mucosa da boca e do nariz e da dura-máter; os músculos da mastigação.",
+			"injury": "Neuralgia do trigêmeo: pontadas de dor na face desencadeadas por toque ou mastigação. O herpes-zóster afeta com mais frequência a divisão oftálmica."
+		},
+		"cn5": {
+			"from": "A lateral da ponte, seguindo para a frente até o gânglio trigeminal.",
+			"supplies": "O tronco que leva as três divisões."
+		},
+		"cn5_sensory_root": {
+			"from": "A ponte até o gânglio trigeminal.",
+			"supplies": "A raiz grande: toda a sensibilidade da face entra por aqui."
+		},
+		"cn5_motor_root": {
+			"from": "A ponte, passando sob o gânglio para dentro do nervo mandibular.",
+			"supplies": "A raiz pequena: as fibras motoras dos músculos da mastigação."
+		},
+		"cn6": {
+			"from": "A junção entre a ponte e o bulbo, com um longo trajeto dentro do crânio.",
+			"supplies": "Um músculo: o reto lateral, que gira o olho para fora.",
+			"injury": "Muitas vezes o primeiro nervo a falhar quando a pressão dentro do crânio sobe: o olho não consegue girar para fora, e a pessoa vê dobrado."
+		},
+		"facial": {
+			"from": "A junção entre a ponte e o bulbo, pelo meato acústico interno e pelo canal facial, saindo pelo forame estilomastóideo.",
+			"supplies": "Todos os músculos da expressão facial; o paladar nos dois terços anteriores da língua; lágrimas e saliva.",
+			"injury": "Paralisia de Bell: todo um lado da face cai, inclusive a testa, o olho não fecha, e o paladar pode se alterar."
+		},
+		"cn7": {
+			"from": "O tronco encefálico até a face, através do osso temporal.",
+			"supplies": "O tronco, antes de se abrir em leque pela glândula parótida para a face."
+		},
+		"chorda_tympani": {
+			"from": "O nervo facial dentro do osso temporal, cruzando a face interna da membrana timpânica para se unir ao nervo lingual.",
+			"supplies": "O paladar nos dois terços anteriores da língua e as glândulas salivares sob a mandíbula e a língua."
+		},
+		"vestibulocochlear": {
+			"from": "A junção entre a ponte e o bulbo, entrando no meato acústico interno ao lado do nervo facial.",
+			"supplies": "Audição (parte coclear) e equilíbrio (parte vestibular).",
+			"injury": "Um schwannoma vestibular (neurinoma do acústico) no nervo causa perda auditiva e zumbido em um ouvido; a inflamação (neurite vestibular) causa vertigem rotatória."
+		},
+		"cn8": {
+			"from": "O tronco encefálico até a orelha interna.",
+			"supplies": "O tronco, antes de se dividir para a cóclea e os órgãos do equilíbrio."
+		},
+		"vestibular_n": {
+			"from": "O vestíbulo e os canais semicirculares.",
+			"supplies": "Equilíbrio: para que lado fica o alto e como a cabeça está girando."
+		},
+		"cochlear_n": {
+			"from": "A cóclea.",
+			"supplies": "Audição."
+		},
+		"cn9": {
+			"from": "O bulbo, saindo pelo forame jugular.",
+			"supplies": "Sensibilidade e paladar no terço posterior da língua, sensibilidade da garganta (para o reflexo do vômito), a glândula parótida, um músculo da deglutição (o estilofaríngeo) e os sensores de pressão arterial da carótida.",
+			"injury": "Raramente lesado isoladamente; a perda do reflexo do vômito desse lado é o sinal."
+		},
+		"cn10": {
+			"from": "O bulbo, saindo pelo forame jugular, depois descendo pelo pescoço até o tórax e o abdome.",
+			"supplies": "A laringe e os músculos da deglutição; a inervação parassimpática (de “repouso e digestão”) do coração, dos pulmões e do intestino, até dois terços do comprimento do cólon transverso.",
+			"injury": "Seu ramo laríngeo recorrente pode ser lesado em cirurgias da tireoide e do tórax: voz rouca."
+		},
+		"cn11": {
+			"from": "A parte alta da medula espinal, subindo pelo forame magno e saindo pelo forame jugular.",
+			"supplies": "Dois músculos: o esternocleidomastóideo (gira a cabeça) e o trapézio (encolhe os ombros).",
+			"injury": "Seccionado em cirurgias do pescoço, como uma biópsia de linfonodo na lateral do pescoço: ombro caído e fraqueza para encolher o ombro."
+		},
+		"cn12": {
+			"from": "O bulbo, saindo pelo canal do nervo hipoglosso.",
+			"supplies": "Todos os músculos da língua menos um (o palatoglosso, inervado pelo vago).",
+			"injury": "Na paralisia, a língua se desvia para o lado afetado quando é colocada para fora."
+		},
+		"ophthalmic": {
+			"from": "O gânglio trigeminal, pela fissura orbital superior.",
+			"supplies": "Sensibilidade da testa, do couro cabeludo, da pálpebra superior, da córnea, do dorso e da ponta do nariz e da parte anterior da mucosa nasal.",
+			"injury": "A divisão afetada com mais frequência pelo herpes-zóster; uma córnea insensível pode desenvolver úlceras."
+		},
+		"ophthalmic_n": {
+			"from": "O gânglio trigeminal até a órbita.",
+			"supplies": "A primeira e menor divisão, apenas sensitiva."
+		},
+		"maxillary": {
+			"from": "O gânglio trigeminal, pelo forame redondo.",
+			"supplies": "Sensibilidade da bochecha, da pálpebra inferior, do lábio superior, dos dentes e da gengiva superiores, do palato e da maior parte da mucosa nasal.",
+			"injury": "Anestesiado pelo dentista para tratar os dentes superiores; lesado em fraturas do osso zigomático (bochecha dormente)."
+		},
+		"maxillary_n": {
+			"from": "O gânglio trigeminal até a fossa pterigopalatina.",
+			"supplies": "A segunda divisão, apenas sensitiva."
+		},
+		"meningeal_maxillary": {
+			"from": "O nervo maxilar, dentro do crânio, antes de sair pelo forame redondo.",
+			"supplies": "Sensibilidade da dura-máter da fossa média do crânio."
+		},
+		"mandibular": {
+			"from": "O gânglio trigeminal, pelo forame oval; a única divisão com fibras motoras.",
+			"supplies": "Sensibilidade da mandíbula, dos dentes inferiores, do lábio inferior, do queixo, da mucosa da bochecha e da parte anterior da língua; os músculos da mastigação.",
+			"injury": "Seu ramo alveolar inferior é o nervo que o dentista anestesia para os dentes inferiores; um lábio inferior dormente após uma cirurgia de dente do siso indica que esse ramo foi lesado."
+		},
+		"mandibular_ant_div": {
+			"from": "O nervo mandibular, logo abaixo do forame oval.",
+			"supplies": "Principalmente motora: o masseter, o temporal e o pterigóideo lateral; e também o nervo bucal, para a sensibilidade da bochecha."
+		},
+		"mandibular_post_div": {
+			"from": "O nervo mandibular, logo abaixo do forame oval.",
+			"supplies": "Principalmente sensitiva: os nervos lingual, alveolar inferior e auriculotemporal."
+		},
+		"buccal_n": {
+			"from": "A divisão anterior do nervo mandibular.",
+			"supplies": "Sensibilidade da bochecha, por dentro e por fora. Não confundir com os ramos bucais do nervo facial, que movem a bochecha."
+		},
+		"lingual_n": {
+			"from": "A divisão posterior do nervo mandibular, à qual se une a corda do tímpano.",
+			"supplies": "Sensibilidade dos dois terços anteriores da língua e do assoalho da boca; leva as fibras gustativas do nervo facial."
+		},
+		"inferior_alveolar": {
+			"from": "A divisão posterior do nervo mandibular, entrando no canal da mandíbula.",
+			"supplies": "Os dentes e a gengiva inferiores; depois sai pelo forame mentual como nervo mentual.",
+			"injury": "O nervo anestesiado para tratar os dentes inferiores; lesado na extração do dente do siso e em fraturas da mandíbula (lábio inferior e queixo dormentes)."
+		},
+		"mental_n": {
+			"from": "O nervo alveolar inferior, saindo pelo forame mentual.",
+			"supplies": "Sensibilidade do queixo e do lábio inferior."
+		},
+		"n_mylohyoid": {
+			"from": "O nervo alveolar inferior, antes de entrar na mandíbula.",
+			"supplies": "O milo-hióideo e o ventre anterior do digástrico: o assoalho da boca."
+		},
+		"spinal_roots": {
+			"from": "Cada segmento da medula espinal, com duas raízes de cada lado: anterior (motora) e posterior (sensitiva, com seu gânglio), que se unem em um único nervo espinal no forame intervertebral.",
+			"supplies": "A pele e os músculos do pescoço, do tronco e dos membros: 31 pares de nervos espinais.",
+			"injury": "Uma hérnia de disco comprime uma raiz: dor e formigamento que descem pelo membro na faixa de pele dessa raiz (ciática, no caso de L5 ou S1)."
+		},
+		"anterior_root": {
+			"from": "A frente da medula espinal, uma raiz por segmento.",
+			"supplies": "Leva as fibras motoras da medula até os músculos."
+		},
+		"posterior_root": {
+			"from": "A parte de trás da medula espinal, uma raiz por segmento, dilatada pelo gânglio da raiz posterior (dorsal).",
+			"supplies": "Leva a sensibilidade para dentro da medula: tato, dor, temperatura, posição."
+		},
+		"cauda_equina": {
+			"from": "O fim da medula espinal, que termina por volta de L1 nos adultos; as raízes lombares e sacrais continuam descendo até seus pontos de saída.",
+			"supplies": "As pernas, a bexiga, o intestino e o períneo.",
+			"injury": "Síndrome da cauda equina: uma grande hérnia de disco comprime o feixe, causando dormência na região em sela, fraqueza nas pernas e perda do controle da bexiga e do intestino. Uma emergência cirúrgica."
+		},
+		"intercostal_nn": {
+			"from": "Os ramos anteriores dos nervos espinais torácicos, de T1 a T11, um em cada espaço intercostal.",
+			"supplies": "Os músculos intercostais e a pele e o revestimento interno da parede do tórax; os inferiores continuam para a frente até os músculos e a pele da parede abdominal.",
+			"injury": "Lesados em fraturas de costela e cirurgias do tórax; o herpes-zóster segue a faixa de pele de um nervo em volta do tórax, como uma faixa de bolhas."
+		},
+		"sympathetic": {
+			"from": "Duas cadeias ao lado dos corpos vertebrais, da base do crânio até o cóccix. Recebem fibras da medula de T1 a L2 e enviam ramos comunicantes a todos os nervos espinais.",
+			"supplies": "Luta ou fuga: pupilas, frequência cardíaca, vasos sanguíneos, glândulas sudoríparas e, pelos nervos esplâncnicos, o intestino.",
+			"injury": "Síndrome de Horner quando a parte cervical é lesada (tumores do ápice pulmonar, lesões no pescoço): pálpebra caída, pupila pequena e face seca desse lado."
+		},
+		"sympathetic_trunk": {
+			"from": "Ao lado da coluna, da base do crânio até o cóccix.",
+			"supplies": "A própria cadeia, que leva fibras simpáticas para cima e para baixo pelo corpo."
+		},
+		"sympathetic_ganglia": {
+			"from": "Ao longo do tronco, mais ou menos um por segmento da medula (no pescoço, fundidos em três).",
+			"supplies": "Onde a maioria das fibras simpáticas vindas da medula faz sinapse com os neurônios que chegam aos órgãos e à pele."
+		},
+		"sympathetic_nn": {
+			"from": "Os gânglios torácicos do tronco.",
+			"supplies": "Os nervos esplâncnicos e os ramos comunicantes: inervação simpática do intestino e dos nervos espinais."
+		},
+		"iliohypogastric": {
+			"from": "L1, o topo do plexo lombar, contornando o flanco entre os músculos do abdome.",
+			"supplies": "Os músculos da parte baixa do abdome e a pele acima da virilha e da face lateral do quadril.",
+			"injury": "Lesado em cirurgias de hérnia e de apêndice: dor em queimação acima da virilha."
+		},
+		"ilioinguinal": {
+			"from": "L1, logo abaixo do ilio-hipogástrico, pelo canal inguinal.",
+			"supplies": "Os músculos da parte baixa do abdome e a pele da virilha, da parte alta da face interna da coxa e da parte da frente dos genitais.",
+			"injury": "O nervo lesado com mais frequência nas cirurgias de hérnia inguinal: dor e dormência na virilha."
+		},
+		"genitofemoral": {
+			"from": "L1–L2, descendo pela frente do músculo psoas e dividindo-se em um ramo genital e um ramo femoral.",
+			"supplies": "O músculo cremaster e a pele do escroto ou dos lábios; a pele da parte alta da coxa abaixo da prega inguinal.",
+			"injury": "Lesado em cirurgias de hérnia e da pelve: dor na virilha e na parte alta da coxa. Seu ramo genital é o lado motor do reflexo cremastérico."
+		},
+		"genitofemoral_n": {
+			"from": "L1–L2, sobre o músculo psoas.",
+			"supplies": "O tronco, antes de se dividir."
+		},
+		"genital_br": {
+			"from": "O nervo genitofemoral, pelo canal inguinal.",
+			"supplies": "O músculo cremaster e a pele do escroto ou dos lábios maiores."
+		},
+		"femoral_br_gf": {
+			"from": "O nervo genitofemoral, sob o ligamento inguinal, ao lado da artéria femoral.",
+			"supplies": "Uma área de pele no alto da face anterior da coxa."
+		},
+		"pudendal": {
+			"from": "S2–S4 do plexo sacral, saindo da pelve pelo forame isquiático maior, contornando a espinha isquiática e entrando pelo forame isquiático menor até o períneo.",
+			"supplies": "O períneo: os esfíncteres voluntários (externos) do ânus e da uretra, o assoalho pélvico e a sensibilidade dos genitais.",
+			"injury": "Comprimido por longas horas no selim da bicicleta (dormência); anestesiado por um bloqueio do nervo pudendo no parto."
+		},
+		"bp_roots": {
+			"from": "Os ramos anteriores de C5, C6, C7, C8 e T1, entre os músculos escalenos.",
+			"supplies": "O membro superior inteiro, pelos troncos, divisões e fascículos.",
+			"injury": "Raízes são arrancadas da medula em acidentes de moto e partos difíceis; a lesão das raízes superiores (C5–C6) deixa o braço na “posição de gorjeta de garçom” (paralisia de Erb)."
+		},
+		"bp_trunks": {
+			"from": "As raízes, no pescoço: C5 e C6 formam o tronco superior, C7 o médio, C8 e T1 o inferior.",
+			"supplies": "Cada tronco se divide em uma divisão anterior e uma posterior; as anteriores vão para a parte da frente do membro superior, as posteriores para a de trás.",
+			"injury": "O tronco superior é estirado quando a cabeça e o ombro são forçados a se afastar; o tronco inferior é comprimido por uma costela cervical ou por um tumor do ápice pulmonar (músculos da mão fracos e atrofiados)."
+		},
+		"bp_sup_trunk": {
+			"from": "C5 e C6.",
+			"supplies": "Os nervos supraescapular e subclávio saem dele; suas divisões alimentam os fascículos lateral e posterior."
+		},
+		"bp_mid_trunk": {
+			"from": "Apenas C7.",
+			"supplies": "Suas divisões alimentam os fascículos lateral e posterior."
+		},
+		"bp_inf_trunk": {
+			"from": "C8 e T1, arqueando-se sobre a primeira costela.",
+			"supplies": "Suas divisões alimentam os fascículos medial e posterior: as fibras dos pequenos músculos da mão passam por aqui."
+		},
+		"bp_sup_ant": {
+			"from": "O tronco superior.",
+			"supplies": "Une-se à divisão anterior do tronco médio para formar o fascículo lateral."
+		},
+		"bp_sup_post": {
+			"from": "O tronco superior.",
+			"supplies": "Uma das três divisões que formam o fascículo posterior."
+		},
+		"bp_mid_ant": {
+			"from": "O tronco médio.",
+			"supplies": "Une-se à divisão anterior do tronco superior para formar o fascículo lateral."
+		},
+		"bp_mid_post": {
+			"from": "O tronco médio.",
+			"supplies": "Uma das três divisões que formam o fascículo posterior."
+		},
+		"bp_inf_ant": {
+			"from": "O tronco inferior.",
+			"supplies": "Continua como fascículo medial."
+		},
+		"bp_inf_post": {
+			"from": "O tronco inferior.",
+			"supplies": "Uma das três divisões que formam o fascículo posterior."
+		},
+		"posterior_cord": {
+			"from": "As divisões posteriores dos três troncos, atrás da artéria axilar.",
+			"supplies": "A parte de trás do membro superior: os nervos axilar e radial, além dos nervos subescapulares e toracodorsal.",
+			"injury": "Comprimido por uma muleta na axila: deltoide e tríceps fracos e mão caída."
+		},
+		"dorsal_scapular": {
+			"from": "A raiz C5, perfurando o escaleno médio.",
+			"supplies": "Os romboides e o levantador da escápula, que puxam a escápula para dentro e para cima.",
+			"injury": "Pode ficar preso onde perfura o escaleno médio: romboides fracos deixam a escápula se afastar da coluna."
+		},
+		"long_thoracic": {
+			"from": "As raízes C5, C6 e C7, descendo pela lateral do tórax sobre o serrátil anterior.",
+			"supplies": "Um músculo: o serrátil anterior, que mantém a escápula achatada contra o tórax e a gira para elevar o braço.",
+			"injury": "Lesado em cirurgias da mama e por alças pesadas: a escápula se projeta (escápula alada) quando o braço empurra para a frente."
+		},
+		"suprascapular": {
+			"from": "O tronco superior, pela incisura da escápula, sob o ligamento que a fecha.",
+			"supplies": "Supraespinal e infraespinal: o início da elevação do braço para o lado e a rotação lateral.",
+			"injury": "Preso na incisura pelo ligamento ou por um cisto, em jogadores de vôlei e arremessadores: músculos atrofiados sobre a escápula e rotação lateral fraca."
+		},
+		"subclavian_n": {
+			"from": "O tronco superior.",
+			"supplies": "O músculo subclávio, sob a clavícula, e às vezes um ramo para o nervo frênico."
+		},
+		"pectoral_nn": {
+			"from": "O nervo peitoral lateral, do fascículo lateral, e o medial, do fascículo medial; formam uma alça em volta da artéria axilar.",
+			"supplies": "Peitoral maior (ambos) e peitoral menor (o medial).",
+			"injury": "Raramente lesados; identificados e preservados nas cirurgias da mama."
+		},
+		"lateral_pectoral": {
+			"from": "O fascículo lateral (C5–C7).",
+			"supplies": "As partes clavicular e esternal superior do peitoral maior."
+		},
+		"medial_pectoral": {
+			"from": "O fascículo medial (C8–T1).",
+			"supplies": "O peitoral menor e a parte inferior do peitoral maior."
+		},
+		"subscapular_nn": {
+			"from": "O fascículo posterior, sobre o subescapular.",
+			"supplies": "Subescapular e redondo maior (os dois nervos subescapulares) e latíssimo do dorso (o nervo toracodorsal): os músculos que puxam o braço para junto do corpo e o giram para dentro.",
+			"injury": "O nervo toracodorsal corre risco nas cirurgias da axila: latíssimo do dorso fraco."
+		},
+		"sup_subscapular": {
+			"from": "O fascículo posterior.",
+			"supplies": "A parte superior do subescapular."
+		},
+		"inf_subscapular": {
+			"from": "O fascículo posterior.",
+			"supplies": "A parte inferior do subescapular e o redondo maior."
+		},
+		"thoracodorsal": {
+			"from": "O fascículo posterior, entre os dois nervos subescapulares.",
+			"supplies": "O latíssimo do dorso, o grande músculo de puxar das costas."
+		},
+		"axillary": {
+			"from": "O fascículo posterior (C5–C6), indo para trás pelo espaço quadrangular, em volta do colo cirúrgico do úmero.",
+			"supplies": "Deltoide e redondo menor; a pele sobre o deltoide.",
+			"injury": "Estirado em luxações do ombro e fraturas do colo cirúrgico do úmero: deltoide fraco e pele dormente sobre a parte inferior do deltoide (a área do “distintivo do regimento”)."
+		},
+		"axillary_n": {
+			"from": "O fascículo posterior, em volta do colo cirúrgico do úmero.",
+			"supplies": "O tronco, antes de se dividir para o deltoide e para a pele."
+		},
+		"axillary_muscular": {
+			"from": "O nervo axilar, atrás do úmero.",
+			"supplies": "Deltoide e redondo menor."
+		},
+		"sup_lat_brachial_cut": {
+			"from": "O nervo axilar, contornando a borda posterior do deltoide.",
+			"supplies": "A pele sobre a parte inferior do deltoide: a área do “distintivo do regimento”."
+		},
+		"musculocutaneous": {
+			"from": "O fascículo lateral (C5–C7), perfurando o coracobraquial.",
+			"supplies": "A parte da frente do braço: bíceps, braquial e coracobraquial; depois, a pele da face externa do antebraço.",
+			"injury": "Raramente lesado isoladamente; quando isso acontece, bíceps fraco e face externa do antebraço dormente."
+		},
+		"musculocutaneous_n": {
+			"from": "O fascículo lateral, atravessando o coracobraquial e descendo entre o bíceps e o braquial.",
+			"supplies": "Os músculos da parte da frente do braço."
+		},
+		"lat_antebrachial_cut": {
+			"from": "O nervo musculocutâneo, emergindo ao lado do tendão do bíceps.",
+			"supplies": "A pele da face externa (lado do polegar) do antebraço."
+		},
+		"median": {
+			"from": "Os fascículos lateral e medial (C6–T1), descendo pela face interna do braço com a artéria braquial, pelo túnel do carpo.",
+			"supplies": "A maioria dos flexores e pronadores do antebraço, a eminência tenar e a sensibilidade da face palmar do polegar, do indicador, do dedo médio e de metade do anelar.",
+			"injury": "Síndrome do túnel do carpo: formigamento nos dedos à noite e eminência tenar atrofiada. Também lesado por cortes na parte da frente do punho."
+		},
+		"median_n": {
+			"from": "Os dois fascículos, unidos na frente da artéria axilar.",
+			"supplies": "O tronco: sem ramos no braço, depois segue para o antebraço."
+		},
+		"ant_interosseous": {
+			"from": "O nervo mediano abaixo do cotovelo, sobre a membrana interóssea.",
+			"supplies": "Flexor longo do polegar, a metade do flexor profundo dos dedos que vai para o indicador e o dedo médio, e pronador quadrado: os músculos que fazem o sinal de OK.",
+			"injury": "A paralisia impede que as pontas do polegar e do indicador se dobrem: eles não conseguem formar um O redondo, e a sensibilidade é normal."
+		},
+		"median_muscular": {
+			"from": "O nervo mediano no cotovelo e na mão.",
+			"supplies": "O pronador redondo, a maioria dos flexores do punho e dos dedos, e o ramo recorrente para os músculos do polegar."
+		},
+		"palmar_br_median": {
+			"from": "O nervo mediano, logo acima do punho.",
+			"supplies": "A pele da palma na base do polegar; poupado na síndrome do túnel do carpo, porque passa por cima do túnel, não por dentro."
+		},
+		"common_palmar_median": {
+			"from": "O nervo mediano na palma.",
+			"supplies": "Os três nervos que se dividem nos nervos digitais do lado do polegar."
+		},
+		"proper_palmar_median": {
+			"from": "Os nervos digitais palmares comuns.",
+			"supplies": "Sensibilidade da face palmar do polegar, do indicador, do dedo médio e de metade do anelar, e os lumbricais do indicador e do dedo médio."
+		},
+		"median_ulnar_comm": {
+			"from": "A palma, entre os nervos mediano e ulnar.",
+			"supplies": "Uma conexão que compartilha a inervação do anelar; varia de pessoa para pessoa."
+		},
+		"ulnar": {
+			"from": "O fascículo medial (C8–T1), atrás do epicôndilo medial do cotovelo, descendo pelo lado do dedo mínimo do antebraço.",
+			"supplies": "O flexor ulnar do carpo e metade do flexor profundo dos dedos, quase todos os pequenos músculos da mão e a sensibilidade do dedo mínimo e de metade do anelar.",
+			"injury": "Atingido por pancadas no cotovelo (o famoso “choque” no cotovelo) e preso ali na síndrome do túnel cubital. A paralisia enfraquece os pequenos músculos da mão e curva o anelar e o dedo mínimo (mão em garra)."
+		},
+		"ulnar_n": {
+			"from": "O fascículo medial, descendo pela face interna do braço e por trás do cotovelo.",
+			"supplies": "O tronco, sem ramos acima do cotovelo."
+		},
+		"ulnar_muscular": {
+			"from": "O nervo ulnar, logo abaixo do cotovelo.",
+			"supplies": "O flexor ulnar do carpo e a metade ulnar do flexor profundo dos dedos."
+		},
+		"palmar_br_ulnar": {
+			"from": "O nervo ulnar na parte baixa do antebraço.",
+			"supplies": "A pele da palma do lado do dedo mínimo."
+		},
+		"dorsal_br_ulnar": {
+			"from": "O nervo ulnar acima do punho, contornando até o dorso da mão.",
+			"supplies": "A pele do dorso da mão do lado do dedo mínimo."
+		},
+		"dorsal_digital_ulnar": {
+			"from": "O ramo dorsal do nervo ulnar.",
+			"supplies": "O dorso do dedo mínimo e de metade do anelar."
+		},
+		"superficial_br_ulnar": {
+			"from": "O nervo ulnar no canal de Guyon, no punho.",
+			"supplies": "O palmar curto e a pele da face palmar do dedo mínimo e de metade do anelar."
+		},
+		"deep_br_ulnar": {
+			"from": "O nervo ulnar no canal de Guyon, aprofundando-se na palma.",
+			"supplies": "Os pequenos músculos da mão: os músculos hipotenares, todos os interósseos, dois lumbricais e o adutor do polegar.",
+			"injury": "Comprimido pelo guidão em ciclistas: dedos fracos e desajeitados, com sensibilidade normal."
+		},
+		"common_palmar_ulnar": {
+			"from": "O ramo superficial do nervo ulnar.",
+			"supplies": "Divide-se nos nervos digitais do anelar e do dedo mínimo."
+		},
+		"proper_palmar_ulnar": {
+			"from": "O nervo digital palmar comum.",
+			"supplies": "Sensibilidade do dedo mínimo e da metade ulnar do anelar."
+		},
+		"radial": {
+			"from": "O fascículo posterior (C5–T1), em espiral em volta da parte de trás do úmero, no seu sulco, depois na frente da face lateral do cotovelo.",
+			"supplies": "Todos os músculos da parte de trás do braço e do antebraço (tríceps, extensores do punho e dos dedos); a pele da parte de trás do braço e do antebraço e do lado do polegar no dorso da mão.",
+			"injury": "Lesado em fraturas da diáfise do úmero, onde o nervo fica encostado no osso, ou comprimido ao dormir com o braço apoiado no encosto de uma cadeira (paralisia do sábado à noite): mão caída."
+		},
+		"radial_n": {
+			"from": "O fascículo posterior, em volta da parte de trás do úmero.",
+			"supplies": "O tronco, descendo até o cotovelo, onde se divide."
+		},
+		"radial_muscular": {
+			"from": "O nervo radial no braço.",
+			"supplies": "As três cabeças do tríceps, o ancôneo, o braquiorradial e o extensor radial longo do carpo."
+		},
+		"inf_lat_brachial_cut": {
+			"from": "O nervo radial no sulco do nervo radial.",
+			"supplies": "A pele da face externa do braço, abaixo do deltoide."
+		},
+		"post_antebrachial_cut": {
+			"from": "O nervo radial no sulco do nervo radial.",
+			"supplies": "A pele ao longo da parte de trás do antebraço."
+		},
+		"deep_br_radial": {
+			"from": "O nervo radial no cotovelo, entrando no músculo supinador.",
+			"supplies": "O supinador e o extensor radial curto do carpo; continua como nervo interósseo posterior."
+		},
+		"post_interosseous": {
+			"from": "O ramo profundo do nervo radial, saindo do supinador.",
+			"supplies": "Os extensores dos dedos e do polegar, o abdutor longo do polegar e o extensor ulnar do carpo.",
+			"injury": "Preso no supinador: os dedos caem, mas o punho ainda se estende e a sensibilidade é normal."
+		},
+		"superficial_br_radial": {
+			"from": "O nervo radial no cotovelo, descendo sob o braquiorradial.",
+			"supplies": "Apenas sensibilidade: o dorso da mão do lado do polegar.",
+			"injury": "Comprimido por pulseiras de relógio apertadas e algemas: dormência no dorso da prega entre o polegar e o indicador."
+		},
+		"dorsal_digital_radial": {
+			"from": "O ramo superficial do nervo radial.",
+			"supplies": "O dorso do polegar, do indicador, do dedo médio e de metade do anelar, sem chegar às pontas dos dedos."
+		},
+		"med_antebrachial_cut": {
+			"from": "O fascículo medial (C8–T1), descendo pela face interna do braço ao lado da veia basílica.",
+			"supplies": "A pele da face interna do antebraço, na frente e atrás."
+		},
+		"medial_brachial_cut": {
+			"from": "O fascículo medial (C8–T1), o menor ramo do plexo.",
+			"supplies": "A pele da face interna do braço, até o cotovelo."
+		},
+		"med_antebrachial_cut_n": {
+			"from": "O fascículo medial.",
+			"supplies": "O tronco, descendo pela face interna do braço até o cotovelo."
+		},
+		"med_antebrachial_ant": {
+			"from": "O nervo cutâneo medial do antebraço, no cotovelo.",
+			"supplies": "A pele da frente da face interna do antebraço."
+		},
+		"med_antebrachial_post": {
+			"from": "O nervo cutâneo medial do antebraço, no cotovelo.",
+			"supplies": "A pele da parte de trás da face interna do antebraço."
+		},
+		"femoral": {
+			"from": "L2–L4 do plexo lombar, descendo entre o psoas e o ilíaco e passando sob o ligamento inguinal.",
+			"supplies": "O quadríceps, o sartório, o pectíneo e o ilíaco; a sensibilidade da face anterior da coxa e, pelo nervo safeno, da face interna da perna até o pé.",
+			"injury": "Lesado em cirurgias do quadril e sangramentos na pelve: o joelho falseia e o reflexo patelar desaparece."
+		},
+		"femoral_n": {
+			"from": "L2–L4, sob o ligamento inguinal, ao lado da artéria femoral.",
+			"supplies": "O tronco, que se ramifica logo abaixo da virilha."
+		},
+		"ant_cut_femoral": {
+			"from": "O nervo femoral abaixo do ligamento inguinal.",
+			"supplies": "A pele das faces anterior e interna da coxa."
+		},
+		"lat_fem_cut": {
+			"from": "L2–L3, passando sobre o ilíaco e sob o ligamento inguinal, perto da sua extremidade lateral.",
+			"supplies": "Apenas sensibilidade: a pele da face externa da coxa.",
+			"injury": "Meralgia parestésica: preso por cintos apertados, gravidez ou ganho de peso, causando uma área dormente e com queimação na face externa da coxa."
+		},
+		"obturator": {
+			"from": "L2–L4 do plexo lombar, pelo canal obturatório até a face interna da coxa.",
+			"supplies": "Os músculos adutores e o grácil; uma área de pele na face interna da coxa.",
+			"injury": "Comprimido por tumores pélvicos e no parto: dor na face interna da coxa e fraqueza para apertar um joelho contra o outro."
+		},
+		"obturator_n": {
+			"from": "L2–L4, pelo canal obturatório.",
+			"supplies": "O tronco, que se divide em ramos na frente e atrás do adutor curto."
+		},
+		"obturator_ant": {
+			"from": "O nervo obturatório, na frente do adutor curto.",
+			"supplies": "Adutor longo, adutor curto, grácil e a pele da face interna da coxa."
+		},
+		"obturator_post": {
+			"from": "O nervo obturatório, atrás do adutor curto.",
+			"supplies": "Obturador externo e adutor magno (sua parte adutora)."
+		},
+		"sciatic": {
+			"from": "L4–S3 do plexo sacral, saindo pelo forame isquiático maior sob o piriforme e descendo pela parte de trás da coxa. O nervo mais grosso do corpo.",
+			"supplies": "Os isquiotibiais e, pelos nervos tibial e fibular comum em que se divide, todos os músculos abaixo do joelho e a maior parte da pele dessa região.",
+			"injury": "A ciática geralmente é um disco comprimindo suas raízes, não o próprio nervo; o nervo é lesado em luxações do quadril e em injeções na nádega aplicadas no lugar errado."
+		},
+		"post_fem_cut": {
+			"from": "S1–S3 do plexo sacral, descendo pela parte de trás da coxa sob a fáscia.",
+			"supplies": "Apenas sensibilidade: a pele da parte baixa da nádega, de parte do períneo, da parte de trás da coxa e da parte de trás do joelho.",
+			"injury": "Raramente lesado; irritado por ficar sentado por muito tempo."
+		},
+		"post_fem_cut_n": {
+			"from": "S1–S3, pelo forame isquiático maior.",
+			"supplies": "O tronco, descendo pela parte de trás da coxa."
+		},
+		"post_fem_cut_ant_root": {
+			"from": "S2–S3.",
+			"supplies": "Uma das duas raízes que se unem para formar o nervo."
+		},
+		"post_fem_cut_post_root": {
+			"from": "S1–S2.",
+			"supplies": "Uma das duas raízes que se unem para formar o nervo."
+		},
+		"superior_gluteal": {
+			"from": "L4–S1, saindo pelo forame isquiático maior acima do piriforme.",
+			"supplies": "Glúteo médio, glúteo mínimo e tensor da fáscia lata: os músculos que mantêm a pelve nivelada quando você se apoia em uma perna só.",
+			"injury": "Lesado por próteses de quadril e injeções na nádega: a pelve cai do outro lado a cada passo sobre a perna afetada (marcha de Trendelenburg)."
+		},
+		"n_piriformis": {
+			"from": "S1–S2, dentro da pelve.",
+			"supplies": "O músculo piriforme."
+		},
+		"n_quadratus_femoris": {
+			"from": "L4–S1, profundamente ao nervo isquiático.",
+			"supplies": "Quadrado femoral e gêmeo inferior, e um pequeno ramo para a articulação do quadril."
+		},
+		"saphenous": {
+			"from": "O nervo femoral, descendo pelo canal dos adutores, saindo na face interna do joelho e descendo pela face interna da canela com a veia safena magna.",
+			"supplies": "Apenas sensibilidade: a pele da face interna do joelho, da canela e do tornozelo e da borda interna do pé. O ramo mais longo do nervo femoral.",
+			"injury": "Seccionado em cirurgias do joelho e de varizes: face interna da canela dormente."
+		},
+		"saphenous_n": {
+			"from": "O nervo femoral, pelo canal dos adutores.",
+			"supplies": "O tronco, descendo pela face interna da perna."
+		},
+		"infrapatellar_saph": {
+			"from": "O nervo safeno no joelho.",
+			"supplies": "A pele abaixo da patela.",
+			"injury": "Muitas vezes seccionado em cirurgias do joelho (artroscopia, prótese de joelho): uma área dormente abaixo da patela."
+		},
+		"medial_crural_cut": {
+			"from": "O nervo safeno na perna.",
+			"supplies": "A pele da face interna da canela até o tornozelo."
+		},
+		"tibial": {
+			"from": "O nervo isquiático, separando-se acima do joelho, descendo reto pela fossa poplítea e passando atrás do maléolo medial.",
+			"supplies": "A panturrilha (gastrocnêmio, sóleo, flexores profundos) e, pelos nervos plantares, a sola do pé.",
+			"injury": "Preso atrás do maléolo medial na síndrome do túnel do tarso: queimação na sola do pé."
+		},
+		"tibial_n": {
+			"from": "O nervo isquiático, acima do joelho.",
+			"supplies": "O tronco, passando pela parte de trás do joelho e pela panturrilha."
+		},
+		"medial_sural_cut": {
+			"from": "O nervo tibial na fossa poplítea.",
+			"supplies": "Une-se ao ramo do fibular comum para formar o nervo sural."
+		},
+		"common_fibular": {
+			"from": "O nervo isquiático acima do joelho, ao longo da borda interna do tendão do bíceps femoral e em volta do colo da fíbula, onde fica sobre o osso, logo abaixo da pele.",
+			"supplies": "Por seus dois ramos: os músculos que levantam o pé e o viram para fora, e a pele da face externa da perna e do dorso do pé.",
+			"injury": "O nervo mais lesado do membro inferior: atingido no colo da fíbula por uma pancada, um gesso apertado ou pernas cruzadas. Pé caído, com marcha escarvante."
+		},
+		"common_fibular_n": {
+			"from": "O nervo isquiático, em volta do colo da fíbula.",
+			"supplies": "O tronco, que se divide nos nervos fibulares superficial e profundo."
+		},
+		"sural_comm": {
+			"from": "O nervo fibular comum na fossa poplítea.",
+			"supplies": "Une-se ao nervo cutâneo sural medial para formar o nervo sural."
+		},
+		"sural": {
+			"from": "Ramos dos nervos tibial e fibular comum, que se unem na panturrilha e descem atrás do maléolo lateral.",
+			"supplies": "Apenas sensibilidade: a face externa do calcanhar, o maléolo lateral e a borda externa do pé.",
+			"injury": "O nervo que os cirurgiões mais usam como enxerto; seccionado em cirurgias do tendão de Aquiles e do tornozelo (face externa do pé dormente)."
+		},
+		"sural_n": {
+			"from": "A panturrilha, atrás do maléolo lateral.",
+			"supplies": "A pele da face externa do pé e do tornozelo."
+		},
+		"superficial_fibular": {
+			"from": "O nervo fibular comum no colo da fíbula, descendo pela face externa da perna entre os músculos fibulares.",
+			"supplies": "Fibular longo e fibular curto (viram o pé para fora) e a pele da parte baixa da face externa da perna e da maior parte do dorso do pé.",
+			"injury": "Estirado em entorses do tornozelo: dorso do pé dormente."
+		},
+		"superficial_fibular_n": {
+			"from": "O nervo fibular comum, descendo pelo compartimento lateral.",
+			"supplies": "O tronco, que perfura a fáscia na parte baixa da perna."
+		},
+		"deep_fibular": {
+			"from": "O nervo fibular comum no colo da fíbula, contornando para a frente da perna com a artéria tibial anterior.",
+			"supplies": "Tibial anterior, os extensores dos dedos e o fibular terceiro (levantam o pé e os dedos), e a pele do espaço entre o hálux e o segundo dedo.",
+			"injury": "Lesado na síndrome compartimental anterior e comprimido por botas apertadas: fraqueza para levantar o pé e pele dormente no espaço entre o hálux e o segundo dedo."
+		},
+		"deep_fibular_n": {
+			"from": "O nervo fibular comum, entrando no compartimento anterior.",
+			"supplies": "O tronco, descendo pela frente da perna até o tornozelo."
+		},
+		"deep_fibular_muscular": {
+			"from": "O nervo fibular profundo na frente da perna.",
+			"supplies": "Tibial anterior, extensor longo do hálux, extensor longo dos dedos, fibular terceiro e os extensores curtos dos dedos."
+		},
+		"medial_dorsal_cut_foot": {
+			"from": "O nervo fibular superficial acima do tornozelo.",
+			"supplies": "A pele da parte interna do dorso do pé, da face interna do hálux e das faces voltadas uma para a outra do segundo e do terceiro dedos."
+		},
+		"intermediate_dorsal_cut_foot": {
+			"from": "O nervo fibular superficial acima do tornozelo.",
+			"supplies": "A pele da parte externa do dorso do pé e das faces voltadas umas para as outras do terceiro, do quarto e do quinto dedos."
+		},
+		"dorsal_digital_sup_fib": {
+			"from": "Os dois nervos cutâneos dorsais do pé.",
+			"supplies": "O dorso dos dedos, exceto o espaço entre o hálux e o segundo dedo e a face externa do dedo mínimo."
+		},
+		"dorsal_digital_deep_fib": {
+			"from": "O nervo fibular profundo no dorso do pé.",
+			"supplies": "A pele do espaço entre o hálux e o segundo dedo: a área de teste do nervo fibular profundo."
+		},
+		"medial_plantar": {
+			"from": "O nervo tibial atrás do maléolo medial, sob o abdutor do hálux. É o equivalente do nervo mediano no pé.",
+			"supplies": "Abdutor do hálux, flexor curto dos dedos, flexor curto do hálux e o primeiro lumbrical; a sensibilidade da parte interna da sola e dos três primeiros dedos e meio.",
+			"injury": "Pé do corredor: preso sob o arco do pé, com queimação na parte interna da sola."
+		},
+		"medial_plantar_n": {
+			"from": "O nervo tibial no túnel do tarso.",
+			"supplies": "O tronco, seguindo para a frente ao longo da parte interna da sola."
+		},
+		"common_plantar_medial": {
+			"from": "O nervo plantar medial na sola do pé.",
+			"supplies": "Três nervos que se dividem nos nervos digitais do lado do hálux."
+		},
+		"proper_plantar_medial": {
+			"from": "Os nervos digitais plantares comuns.",
+			"supplies": "A face plantar do hálux, do segundo e do terceiro dedos e de metade do quarto dedo."
+		},
+		"lateral_plantar": {
+			"from": "O nervo tibial atrás do maléolo medial, cruzando a sola até o lado externo. É o equivalente do nervo ulnar no pé.",
+			"supplies": "A maioria dos pequenos músculos do pé (interósseos, os três lumbricais laterais, adutor do hálux, quadrado plantar, os músculos do dedo mínimo); a sensibilidade da parte externa da sola e do último dedo e meio.",
+			"injury": "Seu primeiro ramo fica preso sob o calcanhar em alguns casos de dor no calcanhar (nervo de Baxter)."
+		},
+		"lateral_plantar_n": {
+			"from": "O nervo tibial no túnel do tarso, cruzando a sola.",
+			"supplies": "O tronco, com seu ramo profundo para os pequenos músculos."
+		},
+		"common_plantar_lateral": {
+			"from": "O ramo superficial do nervo plantar lateral.",
+			"supplies": "Divide-se nos nervos digitais do lado do dedo mínimo."
+		},
+		"proper_plantar_lateral": {
+			"from": "O nervo digital plantar comum.",
+			"supplies": "A face plantar do dedo mínimo e da metade externa do quarto dedo."
+		}
+	}
+}

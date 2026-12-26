@@ -1,0 +1,2551 @@
+{
+	"ui": {
+		"canvas_aria": "3D जोड़। घुमाने के लिए खींचें, ज़ूम के लिए स्क्रॉल करें या पिंच करें, चुनने के लिए किसी लिगामेंट पर क्लिक करें।",
+		"loading_name": "जोड़",
+		"sub": "हर जोड़ के लिगामेंट सीखें",
+		"review_hint": "नाम देखने के लिए किसी भी लिगामेंट पर क्लिक करें।",
+		"voice_title": "आवाज़ से आदेश (V), सिर्फ़ अंग्रेज़ी में। कोई जोड़ बोलें, जैसे “left knee”, “shoulder”, “spine” या “whole body”।",
+		"layer_2": "लिगामेंट",
+		"layer_3": "गहरे",
+		"layer_1_title": "सब कुछ: कैप्सूल (हल्के), झिल्लियाँ (गुलाबी) और लिगामेंट (बैंगनी; गहरे वाले गाढ़े बैंगनी) (L)",
+		"layer_2_title": "जोड़ों के कैप्सूल और झिल्लियाँ छिपाएँ ताकि सिर्फ़ लिगामेंट दिखें (L)",
+		"layer_3_title": "सिर्फ़ गहरे हिस्से: जोड़ों के अंदर वाले (cruciate ligaments, menisci, labra, discs) या दूसरे लिगामेंट के नीचे वाले (L)",
+		"xray_title": "लिगामेंट और हड्डियों के आर-पार देखें और नीचे वाले पर क्लिक करें (X)",
+		"peel_title": "किसी लिगामेंट पर क्लिक करके उसे छिपाएँ और देखें कि उसके नीचे क्या है। Shift-क्लिक भी यही करता है।",
+		"bones_title": "वह कंकाल दिखाएँ या छिपाएँ जिससे लिगामेंट जुड़े हैं (B)",
+		"view_hint_narrow": "ज़ूम सिर्फ़ कैमरा हिलाता है; क्विज़ चलता रहता है। परतें पहले कैप्सूल छिपाती हैं, फिर गहरे हिस्सों के सिवा सब कुछ। एक्स-रे से आप नीचे वाले हिस्से छू सकते हैं। छिपाने वाला मोड छुए गए लिगामेंट को छिपाता है। कैप्सूल हल्के हैं, झिल्लियाँ गुलाबी, लिगामेंट बैंगनी और गहरे लिगामेंट गाढ़े बैंगनी।",
+		"bones": "लिगामेंट",
+		"set_names": "मुख्य 88",
+		"set_all": "सभी 188",
+		"set_hint_names": "वे 88 लिगामेंट, कैप्सूल, डिस्क और menisci जिन्हें एनाटॉमी कोर्स नाम से पढ़ाते हैं।",
+		"set_hint_all": "मॉडल का हर हिस्सा, कुल 188, जिनमें iliofemoral, deltoid और दूसरे लिगामेंट के हिस्से अलग-अलग पूछे जाते हैं।",
+		"find_bone": "कोई लिगामेंट खोजें",
+		"search_ph": "जैसे ACL, labrum, spring ligament",
+		"what_all": "सभी 188 पर जाने",
+		"what_names": "मुख्य 88 पर जाने",
+		"ctx_tooth": "यह दाँत है, लिगामेंट नहीं।",
+		"ctx_cartilage": "यह {name} है, एक उपास्थि। यह इन लिगामेंट में से एक नहीं है।",
+		"ctx_disc": "यह कशेरुकाओं के बीच की उपास्थि की डिस्क है।",
+		"ctx_other": "यह इन लिगामेंट में से एक नहीं है।",
+		"thats_the_reveal": "यह {name} है। चमकते लिगामेंट पर क्लिक करें।",
+		"zoom_spine": "रीढ़ और पसलियाँ",
+		"zoom_shoulder": "कंधा",
+		"zoom_elbow": "कोहनी",
+		"zoom_hand": "कलाई और हाथ",
+		"zoom_hip": "कूल्हा",
+		"zoom_knee": "घुटना",
+		"zoom_foot": "टखना और पंजा",
+		"zoom_jaw": "जबड़ा",
+		"zoom_throat": "गला",
+		"zoom_wrist": "कलाई",
+		"zoom_ankle": "टखना",
+		"one_elbow": [
+			"बाईं कोहनी",
+			"दाईं कोहनी"
+		],
+		"one_hand": [
+			"बाईं कलाई और हाथ",
+			"दाईं कलाई और हाथ"
+		],
+		"one_hip": [
+			"बायाँ कूल्हा",
+			"दायाँ कूल्हा"
+		],
+		"one_knee": [
+			"बायाँ घुटना",
+			"दायाँ घुटना"
+		],
+		"one_foot": [
+			"बायाँ टखना और पंजा",
+			"दायाँ टखना और पंजा"
+		],
+		"one_wrist": [
+			"बाईं कलाई",
+			"दाईं कलाई"
+		],
+		"one_ankle": [
+			"बायाँ टखना",
+			"दायाँ टखना"
+		],
+		"voice_listening": "सुन रहा है… बोलें “left knee”, “shoulder”, “spine”, “whole body”",
+		"study_meta": "{n} में से {i} · आगे-पीछे जाने के लिए ← →, या किसी भी लिगामेंट पर क्लिक करें",
+		"peek_meta": "मुख्य सेट में नहीं: इस पर क्विज़ के लिए लिगामेंट को सभी 188 पर करें · सूची पर लौटने के लिए ← →",
+		"no_bones": "इस चयन में कोई लिगामेंट नहीं",
+		"reveal_eyebrow": "यह रहा। चमकते लिगामेंट पर क्लिक करें",
+		"hint_study": "तीरों से हर लिगामेंट पर जाएँ या किसी पर भी क्लिक करके उसका नाम, वह क्या जोड़ता है और क्या करता है, देखें। कोई स्कोर नहीं।",
+		"hint_practice": "हर लिगामेंट ढूँढें। गलतियाँ कुछ सवालों बाद तब तक लौटती हैं जब तक आप उन्हें सही न कर लें। जोड़ के अंदर वाले हिस्सों (cruciates, menisci, labra) के लिए एक्स-रे चाहिए, या हड्डियाँ छिपाएँ।",
+		"hint_test": "हर लिगामेंट एक बार, समय के साथ, बिना मदद के। आपका सबसे अच्छा स्कोर इस ब्राउज़र में सहेजा जाता है।",
+		"hints_hint_on": "नामों के साथ आम नाम और संक्षिप्त रूप भी, जैसे “Anterior cruciate ligament (ACL)” और “Plantar calcaneonavicular ligament (spring ligament)”।",
+		"hints_hint_off": "सिर्फ़ शारीरिक नाम, जैसे “Anterior cruciate ligament” और “Plantar calcaneonavicular ligament”।",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> ज़ूम (तरफ़ बदलने के लिए दोबारा दबाएँ) · <kbd>Esc</kbd> चयन हटाएँ, फिर ज़ूम आउट · <kbd>L</kbd> एक परत हटाएँ · <kbd>V</kbd> आवाज़ से आदेश · <kbd>H</kbd> संकेत · <kbd>X</kbd> एक्स-रे · <kbd>B</kbd> हड्डियाँ · <kbd>C</kbd> साफ़ दृश्य · <kbd>R</kbd> दृश्य रीसेट",
+		"peel_on": "छिपाने वाला मोड चालू: किसी लिगामेंट पर क्लिक करने से वह छिप जाता है।",
+		"layer_toast": [
+			"परतें: सब कुछ",
+			"परतें: कैप्सूल और झिल्लियाँ छिपी",
+			"परतें: सिर्फ़ गहरे हिस्से"
+		],
+		"joins": "जोड़ता है:",
+		"does": "काम:",
+		"injury": "चोट:"
+	},
+	"units": {
+		"tmj_capsule": [
+			"Capsule of the jaw joint (TMJ का कैप्सूल)",
+			"Articular capsule of temporomandibular joint"
+		],
+		"tmj_disc": [
+			"Articular disc of the jaw joint (TMJ की डिस्क)",
+			"Articular disc of temporomandibular joint"
+		],
+		"lateral_tm": [
+			"Lateral temporomandibular ligament (जबड़े का बाहरी लिगामेंट)",
+			"Lateral temporomandibular ligament"
+		],
+		"sphenomandibular": [
+			"Sphenomandibular ligament (जबड़े का भीतरी लिगामेंट)",
+			"Sphenomandibular ligament"
+		],
+		"stylomandibular": [
+			"Stylomandibular ligament (styloid से जबड़े के कोण तक)",
+			"Stylomandibular ligament"
+		],
+		"pterygospinous": [
+			"Pterygospinous ligament"
+		],
+		"stylohyoid_lig": [
+			"Stylohyoid ligament (styloid से hyoid तक)",
+			"Stylohyoid ligament"
+		],
+		"median_thyrohyoid": [
+			"Median thyrohyoid ligament (झिल्ली का बीच का भाग)",
+			"Median thyrohyoid ligament"
+		],
+		"lateral_thyrohyoid": [
+			"Lateral thyrohyoid ligament (झिल्ली का किनारा)",
+			"Lateral thyrohyoid ligament"
+		],
+		"median_cricothyroid": [
+			"Median cricothyroid ligament (cricothyroid membrane)",
+			"Median cricothyroid ligament"
+		],
+		"quadrangular_membrane": [
+			"Quadrangular membrane (स्वरयंत्र के अंदर)",
+			"Quadrangular membrane"
+		],
+		"cricopharyngeal_lig": [
+			"Cricopharyngeal ligament (cricoid के पीछे)",
+			"Cricopharyngeal ligament"
+		],
+		"all": [
+			"Anterior longitudinal ligament (रीढ़ के आगे)",
+			"Anterior longitudinal ligament"
+		],
+		"pll": [
+			"Posterior longitudinal ligament (रीढ़ की नली के अंदर)",
+			"Posterior longitudinal ligament"
+		],
+		"ligamenta_flava": [
+			"Ligamenta flava (पीले लिगामेंट)",
+			"Ligamenta flava"
+		],
+		"interspinous": [
+			"Interspinous ligaments (spinous processes के बीच)",
+			"Interspinous ligaments"
+		],
+		"supraspinous": [
+			"Supraspinous ligament (रीढ़ के सिरों के साथ-साथ नीचे)",
+			"Supraspinous ligament"
+		],
+		"nuchal": [
+			"Nuchal ligament (गर्दन का पिछला भाग)",
+			"Nuchal ligament"
+		],
+		"iv_disc": [
+			"Intervertebral disc (रीढ़ की डिस्क)",
+			"Intervertebral disc"
+		],
+		"nucleus_pulposus": [
+			"Nucleus pulposus (डिस्क का जेली जैसा केंद्र)",
+			"Nucleus pulposus"
+		],
+		"sacrococcygeal": [
+			"Sacrococcygeal symphysis (पूँछ की हड्डी का जोड़)",
+			"Sacrococcygeal symphysis"
+		],
+		"intercornual": [
+			"Intercornual ligament (sacral से coccygeal horn तक)",
+			"Intercornual ligament"
+		],
+		"radiate_rib": [
+			"Radiate ligament of the rib head",
+			"Radiate ligament of head of rib"
+		],
+		"intraarticular_rib": [
+			"Intra-articular ligament of the rib head",
+			"Intra-articular ligament of head of rib"
+		],
+		"costotransverse": [
+			"Costotransverse ligaments (पसली से transverse process तक)",
+			"Costotransverse ligaments"
+		],
+		"ext_intercostal_membrane": [
+			"External intercostal membrane (पसलियों के बीच की जगह का अगला भाग)",
+			"External intercostal membrane"
+		],
+		"int_intercostal_membrane": [
+			"Internal intercostal membrane (पसलियों के बीच की जगह का पिछला भाग)",
+			"Internal intercostal membrane"
+		],
+		"ant_si": [
+			"Anterior sacroiliac ligament"
+		],
+		"post_si": [
+			"Posterior sacroiliac ligament"
+		],
+		"interosseous_si": [
+			"Interosseous sacroiliac ligament (गहरा, सबसे मज़बूत)",
+			"Interosseous sacroiliac ligament"
+		],
+		"sacrotuberous": [
+			"Sacrotuberous ligament (sacrum से बैठने की हड्डी तक)",
+			"Sacrotuberous ligament"
+		],
+		"sacrospinous": [
+			"Sacrospinous ligament (sacrum से ischial spine तक)",
+			"Sacrospinous ligament"
+		],
+		"iliolumbar": [
+			"Iliolumbar ligament (L5 से कूल्हे की हड्डी तक)",
+			"Iliolumbar ligament"
+		],
+		"interpubic_disc": [
+			"Interpubic disc (symphysis की उपास्थि)",
+			"Interpubic disc"
+		],
+		"superior_pubic": [
+			"Superior pubic ligament"
+		],
+		"inferior_pubic": [
+			"Inferior pubic ligament (arcuate pubic ligament)",
+			"Inferior pubic ligament"
+		],
+		"obturator_membrane": [
+			"Obturator membrane (कूल्हे की हड्डी की खिड़की को ढकता है)",
+			"Obturator membrane"
+		],
+		"sc_capsule": [
+			"Capsule of the sternoclavicular joint",
+			"Articular capsule of sternoclavicular joint"
+		],
+		"ant_sc": [
+			"Anterior sternoclavicular ligament"
+		],
+		"post_sc": [
+			"Posterior sternoclavicular ligament"
+		],
+		"interclavicular_lig": [
+			"Interclavicular ligament (sternum के ऊपरी भाग के आर-पार)",
+			"Interclavicular ligament"
+		],
+		"costoclavicular": [
+			"Costoclavicular ligament (पहली पसली से हंसली तक)",
+			"Costoclavicular ligament"
+		],
+		"sc_disc": [
+			"Articular disc of the sternoclavicular joint",
+			"Articular disc of sternoclavicular joint"
+		],
+		"ac_lig": [
+			"Acromioclavicular ligament (AC ligament)",
+			"Acromioclavicular ligament"
+		],
+		"ac_capsule": [
+			"Capsule of the acromioclavicular joint",
+			"Articular capsule of acromioclavicular joint"
+		],
+		"ac_disc": [
+			"Articular disc of the acromioclavicular joint",
+			"Articular disc of acromioclavicular joint"
+		],
+		"conoid": [
+			"Conoid ligament (भीतरी, शंकु जैसा भाग)",
+			"Conoid ligament"
+		],
+		"trapezoid": [
+			"Trapezoid ligament (बाहरी, चपटा भाग)",
+			"Trapezoid ligament"
+		],
+		"coracoacromial": [
+			"Coracoacromial ligament (कंधे के जोड़ के ऊपर की छत)",
+			"Coracoacromial ligament"
+		],
+		"sup_transverse_scapular": [
+			"Superior transverse scapular ligament (scapular notch पर पुल)",
+			"Superior transverse scapular ligament"
+		],
+		"inf_transverse_scapular": [
+			"Inferior transverse scapular ligament (spinoglenoid ligament)",
+			"Inferior transverse scapular ligament"
+		],
+		"gh_capsule": [
+			"Capsule of the shoulder joint",
+			"Articular capsule of glenohumeral joint"
+		],
+		"sup_gh": [
+			"Superior glenohumeral ligament"
+		],
+		"mid_gh": [
+			"Middle glenohumeral ligament"
+		],
+		"inf_gh": [
+			"Inferior glenohumeral ligament"
+		],
+		"coracohumeral": [
+			"Coracohumeral ligament (coracoid से humerus के सिर तक)",
+			"Coracohumeral ligament"
+		],
+		"transverse_humeral": [
+			"Transverse humeral ligament (biceps टेंडन को उसकी नाली में रखता है)",
+			"Transverse humeral ligament"
+		],
+		"glenoid_labrum": [
+			"Glenoid labrum (कंधे के सॉकेट का किनारा)",
+			"Glenoid labrum"
+		],
+		"elbow_capsule": [
+			"Capsule of the elbow joint",
+			"Articular capsule of elbow joint"
+		],
+		"ucl_elbow": [
+			"Ulnar collateral ligament of the elbow (UCL, Tommy John ligament)",
+			"Ulnar collateral ligament of elbow joint"
+		],
+		"rcl_elbow": [
+			"Radial collateral ligament of the elbow (RCL)",
+			"Radial collateral ligament of elbow joint"
+		],
+		"annular": [
+			"Annular ligament of the radius (radius के सिर के चारों ओर छल्ला)",
+			"Annular ligament of radius"
+		],
+		"quadrate": [
+			"Quadrate ligament (annular ligament के नीचे)",
+			"Quadrate ligament"
+		],
+		"oblique_cord": [
+			"Oblique cord (कोहनी के नीचे, ulna से radius तक)",
+			"Oblique cord"
+		],
+		"iom_forearm": [
+			"Interosseous membrane of the forearm (radius और ulna के बीच की झिल्ली)",
+			"Interosseous membrane of forearm"
+		],
+		"druj_disc": [
+			"Articular disc of the wrist (TFCC, triangular fibrocartilage)",
+			"Articular disc of distal radio-ulnar joint"
+		],
+		"palmar_radioulnar": [
+			"Palmar radioulnar ligament"
+		],
+		"dorsal_radioulnar": [
+			"Dorsal radioulnar ligament"
+		],
+		"radiocarpal_capsule": [
+			"Capsule of the wrist joint",
+			"Articular capsule of radiocarpal joint"
+		],
+		"radioscaphocapitate": [
+			"Radioscaphocapitate ligament"
+		],
+		"radiocapitate": [
+			"Radiocapitate ligament"
+		],
+		"dorsal_radiocarpal": [
+			"Dorsal radiocarpal ligament"
+		],
+		"rcl_wrist": [
+			"Radial collateral ligament of the wrist (अंगूठे की ओर)",
+			"Radial collateral ligament of wrist joint"
+		],
+		"ucl_wrist": [
+			"Ulnar collateral ligament of the wrist (छोटी उँगली की ओर)",
+			"Ulnar collateral ligament of wrist joint"
+		],
+		"ulnolunate": [
+			"Ulnolunate ligament"
+		],
+		"ulnotriquetral": [
+			"Ulnotriquetral ligament"
+		],
+		"ulnocapitate": [
+			"Ulnocapitate ligament"
+		],
+		"ulnopisiform": [
+			"Ulnopisiform ligament"
+		],
+		"dorsal_ulnocarpal": [
+			"Dorsal ulnocarpal ligament"
+		],
+		"radiate_carpal": [
+			"Radiate carpal ligament (capitate से पंखे की तरह फैलता है)",
+			"Radiate carpal ligament"
+		],
+		"dorsal_intercarpal_lig": [
+			"Dorsal intercarpal ligaments"
+		],
+		"dorsal_scaphotriquetral": [
+			"Dorsal scaphotriquetral ligament"
+		],
+		"palmar_capitohamate": [
+			"Palmar capitohamate ligament"
+		],
+		"palmar_lunotriquetral": [
+			"Palmar lunotriquetral ligament"
+		],
+		"palmar_scaphotriquetral": [
+			"Palmar scaphotriquetral ligament"
+		],
+		"palmar_trapezoideocapitate": [
+			"Palmar trapezoideocapitate ligament"
+		],
+		"pisotriquetral": [
+			"Pisotriquetral ligament"
+		],
+		"scaphocapitate": [
+			"Scaphocapitate ligament"
+		],
+		"stt_lig": [
+			"Scaphotrapeziotrapezoidal ligament (STT ligament)",
+			"Scaphotrapeziotrapezoidal ligament"
+		],
+		"triquetrocapitate": [
+			"Triquetrocapitate ligament"
+		],
+		"triquetrohamate": [
+			"Triquetrohamate ligament"
+		],
+		"scapholunate": [
+			"Scapholunate interosseous ligament (SL ligament)",
+			"Scapholunate interosseous ligament"
+		],
+		"lunotriquetral_io": [
+			"Lunotriquetral interosseous ligament (LT ligament)",
+			"Lunotriquetral interosseous ligament"
+		],
+		"capitohamate_io": [
+			"Capitohamate interosseous ligament"
+		],
+		"trapeziotrapezoidal_io": [
+			"Trapeziotrapezoidal interosseous ligament"
+		],
+		"trapezoideocapitate_io": [
+			"Trapezoideocapitate interosseous ligament"
+		],
+		"pisohamate": [
+			"Pisohamate ligament"
+		],
+		"pisometacarpal": [
+			"Pisometacarpal ligament"
+		],
+		"dorsal_cmc": [
+			"Dorsal carpometacarpal ligaments"
+		],
+		"palmar_cmc": [
+			"Palmar carpometacarpal ligaments"
+		],
+		"dorsal_metacarpal": [
+			"Dorsal metacarpal ligaments"
+		],
+		"palmar_metacarpal": [
+			"Palmar metacarpal ligaments"
+		],
+		"interosseous_metacarpal": [
+			"Interosseous metacarpal ligaments"
+		],
+		"deep_transverse_metacarpal": [
+			"Deep transverse metacarpal ligament (पोरों को आपस में बाँधता है)",
+			"Deep transverse metacarpal ligament"
+		],
+		"mcp_capsules": [
+			"Capsules of the knuckle joints (MCP joints)",
+			"Articular capsules of metacarpophalangeal joints"
+		],
+		"collateral_mcp": [
+			"Collateral ligaments of the knuckles (MCP joints)",
+			"Collateral metacarpophalangeal ligaments"
+		],
+		"pip_capsules_hand": [
+			"Capsules of the middle finger joints (PIP joints)",
+			"Articular capsules of proximal interphalangeal joints"
+		],
+		"dip_capsules_hand": [
+			"Capsules of the fingertip joints (DIP joints)",
+			"Articular capsules of distal interphalangeal joints"
+		],
+		"collateral_ip_hand": [
+			"Collateral ligaments of the finger joints (IP joints)",
+			"Collateral interphalangeal ligaments of hand"
+		],
+		"palmar_ip_hand": [
+			"Palmar ligaments of the finger joints (volar plates)",
+			"Palmar interphalangeal ligaments"
+		],
+		"hip_capsule": [
+			"Capsule of the hip joint",
+			"Articular capsule of hip joint"
+		],
+		"iliofemoral_desc": [
+			"Descending part of the iliofemoral ligament (Y की भीतरी भुजा)",
+			"Descending part of iliofemoral ligament"
+		],
+		"iliofemoral_trans": [
+			"Transverse part of the iliofemoral ligament (Y की बाहरी भुजा)",
+			"Transverse part of iliofemoral ligament"
+		],
+		"pubofemoral": [
+			"Pubofemoral ligament (Y के नीचे, pubis से femur तक)",
+			"Pubofemoral ligament"
+		],
+		"ischiofemoral": [
+			"Ischiofemoral ligament (कूल्हे का पिछला भाग)",
+			"Ischiofemoral ligament"
+		],
+		"lig_head_femur": [
+			"Ligament of the head of the femur (ligamentum teres)",
+			"Ligament of head of femur"
+		],
+		"acetabular_labrum": [
+			"Acetabular labrum (कूल्हे के सॉकेट का किनारा)",
+			"Acetabular labrum"
+		],
+		"transverse_acetabular": [
+			"Transverse acetabular ligament (सॉकेट के notch पर पुल)",
+			"Transverse acetabular ligament"
+		],
+		"frenula_capsulae": [
+			"Frenula capsulae (कूल्हे के कैप्सूल के अंदर की तहें)",
+			"Frenula capsulae"
+		],
+		"knee_capsule": [
+			"Capsule of the knee joint",
+			"Articular capsule of knee joint"
+		],
+		"acl": [
+			"Anterior cruciate ligament (ACL)",
+			"Anterior cruciate ligament"
+		],
+		"pcl": [
+			"Posterior cruciate ligament (PCL)",
+			"Posterior cruciate ligament"
+		],
+		"tcl_superficial": [
+			"Superficial part of the tibial collateral ligament (MCL, लंबी पट्टी)",
+			"Superficial part of tibial collateral ligament"
+		],
+		"tcl_deep": [
+			"Deep part of the tibial collateral ligament (MCL, meniscus से जुड़ा)",
+			"Deep part of tibial collateral ligament"
+		],
+		"fcl": [
+			"Fibular collateral ligament (LCL)",
+			"Fibular collateral ligament"
+		],
+		"medial_meniscus": [
+			"Medial meniscus (घुटने की भीतरी उपास्थि)",
+			"Medial meniscus"
+		],
+		"lateral_meniscus": [
+			"Lateral meniscus (घुटने की बाहरी उपास्थि)",
+			"Lateral meniscus"
+		],
+		"transverse_knee": [
+			"Transverse ligament of the knee (आगे से दोनों menisci को जोड़ता है)",
+			"Transverse ligament of knee"
+		],
+		"ant_meniscotibial_med": [
+			"Anterior meniscotibial ligament of the medial meniscus"
+		],
+		"post_meniscotibial_med": [
+			"Posterior meniscotibial ligament of the medial meniscus"
+		],
+		"ant_meniscotibial_lat": [
+			"Anterior meniscotibial ligament of the lateral meniscus"
+		],
+		"post_meniscotibial_lat": [
+			"Posterior meniscotibial ligament of the lateral meniscus"
+		],
+		"oblique_popliteal": [
+			"Oblique popliteal ligament (घुटने के पीछे, semimembranosus से)",
+			"Oblique popliteal ligament"
+		],
+		"arcuate_popliteal": [
+			"Arcuate popliteal ligament (popliteus के ऊपर मेहराब)",
+			"Arcuate popliteal ligament"
+		],
+		"popliteofibular": [
+			"Popliteofibular ligament"
+		],
+		"meniscopatellar": [
+			"Meniscopatellar ligament (meniscus से घुटने की कटोरी तक)",
+			"Meniscopatellar ligament"
+		],
+		"infrapatellar_fat": [
+			"Infrapatellar fat pad (Hoffa’s fat pad)",
+			"Infrapatellar fat pad"
+		],
+		"stf_capsule": [
+			"Capsule of the upper tibiofibular joint",
+			"Articular capsule of superior tibiofibular joint"
+		],
+		"ant_fibular_head": [
+			"Anterior ligament of the fibular head",
+			"Anterior ligament of fibular head"
+		],
+		"post_fibular_head": [
+			"Posterior ligament of the fibular head",
+			"Posterior ligament of fibular head"
+		],
+		"iom_leg": [
+			"Interosseous membrane of the leg (tibia और fibula के बीच की झिल्ली)",
+			"Interosseous membrane of leg"
+		],
+		"ant_tibiofibular": [
+			"Anterior tibiofibular ligament (AITFL, high-ankle मोच का लिगामेंट)",
+			"Anterior tibiofibular ligament"
+		],
+		"post_tibiofibular": [
+			"Posterior tibiofibular ligament (PITFL)",
+			"Posterior tibiofibular ligament"
+		],
+		"transverse_tibiofibular": [
+			"Transverse tibiofibular ligament (गहरा, टखने के पीछे)",
+			"Transverse tibiofibular ligament"
+		],
+		"atfl": [
+			"Anterior talofibular ligament (ATFL, टखने की आम मोच का लिगामेंट)",
+			"Anterior talofibular ligament"
+		],
+		"cfl": [
+			"Calcaneofibular ligament (CFL)",
+			"Calcaneofibular ligament"
+		],
+		"ptfl": [
+			"Posterior talofibular ligament (PTFL)",
+			"Posterior talofibular ligament"
+		],
+		"tibionavicular": [
+			"Tibionavicular ligament (deltoid का अगला भाग)",
+			"Tibionavicular ligament"
+		],
+		"tibiocalcaneal": [
+			"Tibiocalcaneal ligament (deltoid का बीच का भाग)",
+			"Tibiocalcaneal ligament"
+		],
+		"post_tibiotalar": [
+			"Posterior tibiotalar ligament (deltoid का पिछला भाग)",
+			"Posterior tibiotalar ligament"
+		],
+		"talocalcaneal_io": [
+			"Talocalcaneal interosseous ligament (sinus tarsi में)",
+			"Talocalcaneal interosseous ligament"
+		],
+		"ant_talocalcaneal": [
+			"Anterior talocalcaneal ligament"
+		],
+		"lat_talocalcaneal": [
+			"Lateral talocalcaneal ligament"
+		],
+		"med_talocalcaneal": [
+			"Medial talocalcaneal ligament"
+		],
+		"post_talocalcaneal": [
+			"Posterior talocalcaneal ligament"
+		],
+		"spring": [
+			"Plantar calcaneonavicular ligament (spring ligament)",
+			"Plantar calcaneonavicular ligament"
+		],
+		"long_plantar": [
+			"Long plantar ligament (तलवे के साथ-साथ)",
+			"Long plantar ligament"
+		],
+		"short_plantar": [
+			"Plantar calcaneocuboid ligament (short plantar ligament)",
+			"Plantar calcaneocuboid ligament"
+		],
+		"bifurcate_cn": [
+			"Calcaneonavicular part of the bifurcate ligament",
+			"Calcaneonavicular ligament"
+		],
+		"bifurcate_cc": [
+			"Calcaneocuboid part of the bifurcate ligament",
+			"Calcaneocuboid ligament"
+		],
+		"dorsal_calcaneocuboid": [
+			"Dorsal calcaneocuboid ligament"
+		],
+		"talonavicular": [
+			"Talonavicular ligament (पैर का ऊपरी भाग)",
+			"Talonavicular ligament"
+		],
+		"dorsal_cuboideonavicular": [
+			"Dorsal cuboideonavicular ligament"
+		],
+		"plantar_cuboideonavicular": [
+			"Plantar cuboideonavicular ligament"
+		],
+		"dorsal_cuneocuboid": [
+			"Dorsal cuneocuboid ligament"
+		],
+		"plantar_cuneocuboid": [
+			"Plantar cuneocuboid ligament"
+		],
+		"io_cuneocuboid": [
+			"Cuneocuboid interosseous ligament"
+		],
+		"dorsal_cuneonavicular": [
+			"Dorsal cuneonavicular ligaments"
+		],
+		"plantar_cuneonavicular": [
+			"Plantar cuneonavicular ligaments"
+		],
+		"dorsal_intercuneiform": [
+			"Dorsal intercuneiform ligaments"
+		],
+		"plantar_intercuneiform": [
+			"Plantar intercuneiform ligaments"
+		],
+		"io_intercuneiform": [
+			"Intercuneiform interosseous ligaments"
+		],
+		"dorsal_tmt": [
+			"Dorsal tarsometatarsal ligaments"
+		],
+		"plantar_tmt": [
+			"Plantar tarsometatarsal ligaments"
+		],
+		"lisfranc": [
+			"Cuneometatarsal interosseous ligaments (Lisfranc ligament और उसके पड़ोसी)",
+			"Cuneometatarsal interosseous ligaments"
+		],
+		"dorsal_metatarsal": [
+			"Dorsal metatarsal ligaments"
+		],
+		"plantar_metatarsal": [
+			"Plantar metatarsal ligaments"
+		],
+		"io_metatarsal": [
+			"Metatarsal interosseous ligaments"
+		],
+		"deep_transverse_metatarsal": [
+			"Deep transverse metatarsal ligament (पंजे के गद्दे को आपस में बाँधता है)",
+			"Deep transverse metatarsal ligament"
+		],
+		"intersesamoid": [
+			"Intersesamoid ligament (अंगूठे की sesamoid हड्डियों के बीच)",
+			"Intersesamoid ligament"
+		],
+		"mtp_capsules": [
+			"Capsules of the toe-base joints (MTP joints)",
+			"Articular capsules of metatarsophalangeal joints"
+		],
+		"collateral_mtp": [
+			"Collateral ligaments of the toe-base joints (MTP joints)",
+			"Collateral metatarsophalangeal ligaments"
+		],
+		"plantar_mtp": [
+			"Plantar ligaments of the toe-base joints (plantar plates)",
+			"Plantar metatarsophalangeal ligaments"
+		],
+		"ip_capsule_great_toe": [
+			"Capsule of the big-toe joint (IP joint)",
+			"Articular capsule of interphalangeal joint of great toe"
+		],
+		"pip_capsules_foot": [
+			"Capsules of the middle toe joints (PIP joints)",
+			"Articular capsules of proximal interphalangeal joints of foot"
+		],
+		"dip_capsules_foot": [
+			"Capsules of the toe-tip joints (DIP joints)",
+			"Articular capsules of distal interphalangeal joints of foot"
+		],
+		"collateral_ip_foot": [
+			"Collateral ligaments of the toe joints (IP joints)",
+			"Collateral interphalangeal ligaments of foot"
+		],
+		"plantar_ip_foot": [
+			"Plantar ligaments of the toe joints (plantar plates)",
+			"Plantar interphalangeal ligaments of foot"
+		]
+	},
+	"groups": {
+		"tmj_capsule": [
+			"Capsule of the jaw joint (TMJ का कैप्सूल)",
+			"Articular capsule of temporomandibular joint"
+		],
+		"tmj_disc": [
+			"Articular disc of the jaw joint (TMJ की डिस्क)",
+			"Articular disc of temporomandibular joint"
+		],
+		"lateral_tm": [
+			"Lateral temporomandibular ligament (जबड़े का बाहरी लिगामेंट)",
+			"Lateral temporomandibular ligament"
+		],
+		"sphenomandibular": [
+			"Sphenomandibular ligament (जबड़े का भीतरी लिगामेंट)",
+			"Sphenomandibular ligament"
+		],
+		"stylomandibular": [
+			"Stylomandibular ligament (styloid से जबड़े के कोण तक)",
+			"Stylomandibular ligament"
+		],
+		"pterygospinous": [
+			"Pterygospinous ligament"
+		],
+		"stylohyoid_lig": [
+			"Stylohyoid ligament (styloid से hyoid तक)",
+			"Stylohyoid ligament"
+		],
+		"thyrohyoid_membrane": [
+			"Thyrohyoid membrane"
+		],
+		"median_cricothyroid": [
+			"Median cricothyroid ligament (cricothyroid membrane)",
+			"Median cricothyroid ligament"
+		],
+		"quadrangular_membrane": [
+			"Quadrangular membrane (स्वरयंत्र के अंदर)",
+			"Quadrangular membrane"
+		],
+		"cricopharyngeal_lig": [
+			"Cricopharyngeal ligament (cricoid के पीछे)",
+			"Cricopharyngeal ligament"
+		],
+		"all": [
+			"Anterior longitudinal ligament (रीढ़ के आगे)",
+			"Anterior longitudinal ligament"
+		],
+		"pll": [
+			"Posterior longitudinal ligament (रीढ़ की नली के अंदर)",
+			"Posterior longitudinal ligament"
+		],
+		"ligamenta_flava": [
+			"Ligamenta flava (पीले लिगामेंट)",
+			"Ligamenta flava"
+		],
+		"interspinous": [
+			"Interspinous ligaments (spinous processes के बीच)",
+			"Interspinous ligaments"
+		],
+		"supraspinous": [
+			"Supraspinous ligament (रीढ़ के सिरों के साथ-साथ नीचे)",
+			"Supraspinous ligament"
+		],
+		"nuchal": [
+			"Nuchal ligament (गर्दन का पिछला भाग)",
+			"Nuchal ligament"
+		],
+		"iv_disc": [
+			"Intervertebral disc (रीढ़ की डिस्क)",
+			"Intervertebral disc"
+		],
+		"nucleus_pulposus": [
+			"Nucleus pulposus (डिस्क का जेली जैसा केंद्र)",
+			"Nucleus pulposus"
+		],
+		"sacrococcygeal": [
+			"Sacrococcygeal symphysis (पूँछ की हड्डी का जोड़)",
+			"Sacrococcygeal symphysis"
+		],
+		"intercornual": [
+			"Intercornual ligament (sacral से coccygeal horn तक)",
+			"Intercornual ligament"
+		],
+		"radiate_rib": [
+			"Radiate ligament of the rib head",
+			"Radiate ligament of head of rib"
+		],
+		"intraarticular_rib": [
+			"Intra-articular ligament of the rib head",
+			"Intra-articular ligament of head of rib"
+		],
+		"costotransverse": [
+			"Costotransverse ligaments (पसली से transverse process तक)",
+			"Costotransverse ligaments"
+		],
+		"ext_intercostal_membrane": [
+			"External intercostal membrane (पसलियों के बीच की जगह का अगला भाग)",
+			"External intercostal membrane"
+		],
+		"int_intercostal_membrane": [
+			"Internal intercostal membrane (पसलियों के बीच की जगह का पिछला भाग)",
+			"Internal intercostal membrane"
+		],
+		"ant_si": [
+			"Anterior sacroiliac ligament"
+		],
+		"post_si": [
+			"Posterior sacroiliac ligament"
+		],
+		"interosseous_si": [
+			"Interosseous sacroiliac ligament (गहरा, सबसे मज़बूत)",
+			"Interosseous sacroiliac ligament"
+		],
+		"sacrotuberous": [
+			"Sacrotuberous ligament (sacrum से बैठने की हड्डी तक)",
+			"Sacrotuberous ligament"
+		],
+		"sacrospinous": [
+			"Sacrospinous ligament (sacrum से ischial spine तक)",
+			"Sacrospinous ligament"
+		],
+		"iliolumbar": [
+			"Iliolumbar ligament (L5 से कूल्हे की हड्डी तक)",
+			"Iliolumbar ligament"
+		],
+		"pubic_symphysis": [
+			"Pubic symphysis"
+		],
+		"obturator_membrane": [
+			"Obturator membrane (कूल्हे की हड्डी की खिड़की को ढकता है)",
+			"Obturator membrane"
+		],
+		"sc_capsule": [
+			"Capsule of the sternoclavicular joint",
+			"Articular capsule of sternoclavicular joint"
+		],
+		"ant_sc": [
+			"Anterior sternoclavicular ligament"
+		],
+		"post_sc": [
+			"Posterior sternoclavicular ligament"
+		],
+		"interclavicular": [
+			"Interclavicular ligament"
+		],
+		"costoclavicular": [
+			"Costoclavicular ligament (पहली पसली से हंसली तक)",
+			"Costoclavicular ligament"
+		],
+		"sc_disc": [
+			"Articular disc of the sternoclavicular joint",
+			"Articular disc of sternoclavicular joint"
+		],
+		"ac_lig": [
+			"Acromioclavicular ligament (AC ligament)",
+			"Acromioclavicular ligament"
+		],
+		"ac_capsule": [
+			"Capsule of the acromioclavicular joint",
+			"Articular capsule of acromioclavicular joint"
+		],
+		"ac_disc": [
+			"Articular disc of the acromioclavicular joint",
+			"Articular disc of acromioclavicular joint"
+		],
+		"coracoclavicular": [
+			"Coracoclavicular ligament (conoid + trapezoid)",
+			"Coracoclavicular ligament"
+		],
+		"coracoacromial": [
+			"Coracoacromial ligament (कंधे के जोड़ के ऊपर की छत)",
+			"Coracoacromial ligament"
+		],
+		"sup_transverse_scapular": [
+			"Superior transverse scapular ligament (scapular notch पर पुल)",
+			"Superior transverse scapular ligament"
+		],
+		"inf_transverse_scapular": [
+			"Inferior transverse scapular ligament (spinoglenoid ligament)",
+			"Inferior transverse scapular ligament"
+		],
+		"gh_capsule": [
+			"Capsule of the shoulder joint",
+			"Articular capsule of glenohumeral joint"
+		],
+		"glenohumeral_ligs": [
+			"Glenohumeral ligaments (कंधे के कैप्सूल का अगला भाग)",
+			"Glenohumeral ligaments"
+		],
+		"coracohumeral": [
+			"Coracohumeral ligament (coracoid से humerus के सिर तक)",
+			"Coracohumeral ligament"
+		],
+		"transverse_humeral": [
+			"Transverse humeral ligament (biceps टेंडन को उसकी नाली में रखता है)",
+			"Transverse humeral ligament"
+		],
+		"glenoid_labrum": [
+			"Glenoid labrum (कंधे के सॉकेट का किनारा)",
+			"Glenoid labrum"
+		],
+		"elbow_capsule": [
+			"Capsule of the elbow joint",
+			"Articular capsule of elbow joint"
+		],
+		"ucl_elbow": [
+			"Ulnar collateral ligament of the elbow (UCL, Tommy John ligament)",
+			"Ulnar collateral ligament of elbow joint"
+		],
+		"rcl_elbow": [
+			"Radial collateral ligament of the elbow (RCL)",
+			"Radial collateral ligament of elbow joint"
+		],
+		"annular": [
+			"Annular ligament of the radius (radius के सिर के चारों ओर छल्ला)",
+			"Annular ligament of radius"
+		],
+		"quadrate": [
+			"Quadrate ligament (annular ligament के नीचे)",
+			"Quadrate ligament"
+		],
+		"oblique_cord": [
+			"Oblique cord (कोहनी के नीचे, ulna से radius तक)",
+			"Oblique cord"
+		],
+		"iom_forearm": [
+			"Interosseous membrane of the forearm (radius और ulna के बीच की झिल्ली)",
+			"Interosseous membrane of forearm"
+		],
+		"druj_disc": [
+			"Articular disc of the wrist (TFCC, triangular fibrocartilage)",
+			"Articular disc of distal radio-ulnar joint"
+		],
+		"palmar_radioulnar": [
+			"Palmar radioulnar ligament"
+		],
+		"dorsal_radioulnar": [
+			"Dorsal radioulnar ligament"
+		],
+		"radiocarpal_capsule": [
+			"Capsule of the wrist joint",
+			"Articular capsule of radiocarpal joint"
+		],
+		"palmar_radiocarpal": [
+			"Palmar radiocarpal ligament"
+		],
+		"dorsal_radiocarpal": [
+			"Dorsal radiocarpal ligament"
+		],
+		"rcl_wrist": [
+			"Radial collateral ligament of the wrist (अंगूठे की ओर)",
+			"Radial collateral ligament of wrist joint"
+		],
+		"ucl_wrist": [
+			"Ulnar collateral ligament of the wrist (छोटी उँगली की ओर)",
+			"Ulnar collateral ligament of wrist joint"
+		],
+		"palmar_ulnocarpal": [
+			"Palmar ulnocarpal ligament"
+		],
+		"dorsal_ulnocarpal": [
+			"Dorsal ulnocarpal ligament"
+		],
+		"radiate_carpal": [
+			"Radiate carpal ligament (capitate से पंखे की तरह फैलता है)",
+			"Radiate carpal ligament"
+		],
+		"dorsal_intercarpal": [
+			"Dorsal intercarpal ligaments"
+		],
+		"palmar_intercarpal": [
+			"Palmar intercarpal ligaments"
+		],
+		"interosseous_intercarpal": [
+			"Interosseous intercarpal ligaments (कलाई की हड्डियों के बीच)",
+			"Interosseous intercarpal ligaments"
+		],
+		"pisiform_ligs": [
+			"Pisohamate and pisometacarpal ligaments"
+		],
+		"cmc_ligs": [
+			"Carpometacarpal ligaments"
+		],
+		"intermetacarpal": [
+			"Intermetacarpal ligaments"
+		],
+		"deep_transverse_metacarpal": [
+			"Deep transverse metacarpal ligament (पोरों को आपस में बाँधता है)",
+			"Deep transverse metacarpal ligament"
+		],
+		"mcp_capsules": [
+			"Capsules of the knuckle joints (MCP joints)",
+			"Articular capsules of metacarpophalangeal joints"
+		],
+		"collateral_mcp": [
+			"Collateral ligaments of the knuckles (MCP joints)",
+			"Collateral metacarpophalangeal ligaments"
+		],
+		"pip_capsules_hand": [
+			"Capsules of the middle finger joints (PIP joints)",
+			"Articular capsules of proximal interphalangeal joints"
+		],
+		"dip_capsules_hand": [
+			"Capsules of the fingertip joints (DIP joints)",
+			"Articular capsules of distal interphalangeal joints"
+		],
+		"collateral_ip_hand": [
+			"Collateral ligaments of the finger joints (IP joints)",
+			"Collateral interphalangeal ligaments of hand"
+		],
+		"palmar_ip_hand": [
+			"Palmar ligaments of the finger joints (volar plates)",
+			"Palmar interphalangeal ligaments"
+		],
+		"hip_capsule": [
+			"Capsule of the hip joint",
+			"Articular capsule of hip joint"
+		],
+		"iliofemoral": [
+			"Iliofemoral ligament (Y ligament)",
+			"Iliofemoral ligament"
+		],
+		"pubofemoral": [
+			"Pubofemoral ligament (Y के नीचे, pubis से femur तक)",
+			"Pubofemoral ligament"
+		],
+		"ischiofemoral": [
+			"Ischiofemoral ligament (कूल्हे का पिछला भाग)",
+			"Ischiofemoral ligament"
+		],
+		"lig_head_femur": [
+			"Ligament of the head of the femur (ligamentum teres)",
+			"Ligament of head of femur"
+		],
+		"acetabular_labrum": [
+			"Acetabular labrum (कूल्हे के सॉकेट का किनारा)",
+			"Acetabular labrum"
+		],
+		"transverse_acetabular": [
+			"Transverse acetabular ligament (सॉकेट के notch पर पुल)",
+			"Transverse acetabular ligament"
+		],
+		"frenula_capsulae": [
+			"Frenula capsulae (कूल्हे के कैप्सूल के अंदर की तहें)",
+			"Frenula capsulae"
+		],
+		"knee_capsule": [
+			"Capsule of the knee joint",
+			"Articular capsule of knee joint"
+		],
+		"acl": [
+			"Anterior cruciate ligament (ACL)",
+			"Anterior cruciate ligament"
+		],
+		"pcl": [
+			"Posterior cruciate ligament (PCL)",
+			"Posterior cruciate ligament"
+		],
+		"tibial_collateral": [
+			"Tibial collateral ligament (MCL)",
+			"Tibial collateral ligament"
+		],
+		"fcl": [
+			"Fibular collateral ligament (LCL)",
+			"Fibular collateral ligament"
+		],
+		"medial_meniscus": [
+			"Medial meniscus (घुटने की भीतरी उपास्थि)",
+			"Medial meniscus"
+		],
+		"lateral_meniscus": [
+			"Lateral meniscus (घुटने की बाहरी उपास्थि)",
+			"Lateral meniscus"
+		],
+		"transverse_knee": [
+			"Transverse ligament of the knee (आगे से दोनों menisci को जोड़ता है)",
+			"Transverse ligament of knee"
+		],
+		"meniscotibial": [
+			"Meniscotibial ligaments (coronary ligaments)",
+			"Meniscotibial ligaments"
+		],
+		"oblique_popliteal": [
+			"Oblique popliteal ligament (घुटने के पीछे, semimembranosus से)",
+			"Oblique popliteal ligament"
+		],
+		"arcuate_popliteal": [
+			"Arcuate popliteal ligament (popliteus के ऊपर मेहराब)",
+			"Arcuate popliteal ligament"
+		],
+		"popliteofibular": [
+			"Popliteofibular ligament"
+		],
+		"meniscopatellar": [
+			"Meniscopatellar ligament (meniscus से घुटने की कटोरी तक)",
+			"Meniscopatellar ligament"
+		],
+		"infrapatellar_fat": [
+			"Infrapatellar fat pad (Hoffa’s fat pad)",
+			"Infrapatellar fat pad"
+		],
+		"stf_capsule": [
+			"Capsule of the upper tibiofibular joint",
+			"Articular capsule of superior tibiofibular joint"
+		],
+		"fibular_head_ligs": [
+			"Ligaments of the fibular head",
+			"Anterior and posterior ligaments of fibular head"
+		],
+		"iom_leg": [
+			"Interosseous membrane of the leg (tibia और fibula के बीच की झिल्ली)",
+			"Interosseous membrane of leg"
+		],
+		"ant_tibiofibular": [
+			"Anterior tibiofibular ligament (AITFL, high-ankle मोच का लिगामेंट)",
+			"Anterior tibiofibular ligament"
+		],
+		"post_tibiofibular": [
+			"Posterior tibiofibular ligament (PITFL)",
+			"Posterior tibiofibular ligament"
+		],
+		"transverse_tibiofibular": [
+			"Transverse tibiofibular ligament (गहरा, टखने के पीछे)",
+			"Transverse tibiofibular ligament"
+		],
+		"atfl": [
+			"Anterior talofibular ligament (ATFL, टखने की आम मोच का लिगामेंट)",
+			"Anterior talofibular ligament"
+		],
+		"cfl": [
+			"Calcaneofibular ligament (CFL)",
+			"Calcaneofibular ligament"
+		],
+		"ptfl": [
+			"Posterior talofibular ligament (PTFL)",
+			"Posterior talofibular ligament"
+		],
+		"deltoid": [
+			"Deltoid ligament (टखने का भीतरी लिगामेंट)",
+			"Medial collateral ligament of ankle"
+		],
+		"talocalcaneal_io": [
+			"Talocalcaneal interosseous ligament (sinus tarsi में)",
+			"Talocalcaneal interosseous ligament"
+		],
+		"talocalcaneal_ligs": [
+			"Talocalcaneal ligaments"
+		],
+		"spring": [
+			"Plantar calcaneonavicular ligament (spring ligament)",
+			"Plantar calcaneonavicular ligament"
+		],
+		"long_plantar": [
+			"Long plantar ligament (तलवे के साथ-साथ)",
+			"Long plantar ligament"
+		],
+		"short_plantar": [
+			"Plantar calcaneocuboid ligament (short plantar ligament)",
+			"Plantar calcaneocuboid ligament"
+		],
+		"bifurcate": [
+			"Bifurcate ligament"
+		],
+		"dorsal_calcaneocuboid": [
+			"Dorsal calcaneocuboid ligament"
+		],
+		"talonavicular": [
+			"Talonavicular ligament (पैर का ऊपरी भाग)",
+			"Talonavicular ligament"
+		],
+		"cuboideonavicular": [
+			"Cuboideonavicular ligaments"
+		],
+		"cuneocuboid": [
+			"Cuneocuboid ligaments"
+		],
+		"cuneonavicular": [
+			"Cuneonavicular ligaments"
+		],
+		"intercuneiform": [
+			"Intercuneiform ligaments"
+		],
+		"tmt_ligs": [
+			"Tarsometatarsal ligaments"
+		],
+		"lisfranc": [
+			"Cuneometatarsal interosseous ligaments (Lisfranc ligament और उसके पड़ोसी)",
+			"Cuneometatarsal interosseous ligaments"
+		],
+		"intermetatarsal": [
+			"Intermetatarsal ligaments"
+		],
+		"deep_transverse_metatarsal": [
+			"Deep transverse metatarsal ligament (पंजे के गद्दे को आपस में बाँधता है)",
+			"Deep transverse metatarsal ligament"
+		],
+		"intersesamoid": [
+			"Intersesamoid ligament (अंगूठे की sesamoid हड्डियों के बीच)",
+			"Intersesamoid ligament"
+		],
+		"mtp_capsules": [
+			"Capsules of the toe-base joints (MTP joints)",
+			"Articular capsules of metatarsophalangeal joints"
+		],
+		"collateral_mtp": [
+			"Collateral ligaments of the toe-base joints (MTP joints)",
+			"Collateral metatarsophalangeal ligaments"
+		],
+		"plantar_mtp": [
+			"Plantar ligaments of the toe-base joints (plantar plates)",
+			"Plantar metatarsophalangeal ligaments"
+		],
+		"ip_capsule_great_toe": [
+			"Capsule of the big-toe joint (IP joint)",
+			"Articular capsule of interphalangeal joint of great toe"
+		],
+		"pip_capsules_foot": [
+			"Capsules of the middle toe joints (PIP joints)",
+			"Articular capsules of proximal interphalangeal joints of foot"
+		],
+		"dip_capsules_foot": [
+			"Capsules of the toe-tip joints (DIP joints)",
+			"Articular capsules of distal interphalangeal joints of foot"
+		],
+		"collateral_ip_foot": [
+			"Collateral ligaments of the toe joints (IP joints)",
+			"Collateral interphalangeal ligaments of foot"
+		],
+		"plantar_ip_foot": [
+			"Plantar ligaments of the toe joints (plantar plates)",
+			"Plantar interphalangeal ligaments of foot"
+		]
+	},
+	"regions": {
+		"head": "सिर और गर्दन",
+		"torso": "धड़",
+		"arm": "बाँह",
+		"leg": "पैर"
+	},
+	"subs": {
+		"jaw": "जबड़ा",
+		"throat": "गला",
+		"spine": "रीढ़",
+		"ribs": "पसलियाँ",
+		"pelvis": "श्रोणि",
+		"shoulder": "कंधा",
+		"elbow": "कोहनी और अग्रबाहु",
+		"wrist": "कलाई",
+		"hand": "हाथ",
+		"hip": "कूल्हा",
+		"knee": "घुटना",
+		"ankle": "टखना",
+		"foot": "पैर का पंजा"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "right parietal bone",
+		"b_parietal_bone_l": "left parietal bone",
+		"b_frontal_bone": "frontal bone",
+		"b_occipital_bone": "occipital bone",
+		"b_sphenoid_bone": "sphenoid bone",
+		"b_temporal_bone_r": "right temporal bone",
+		"b_ethmoid_bone": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"b_maxilla_r": "right maxilla",
+		"b_palatine_bone_r": "right palatine bone",
+		"b_zygomatic_bone_r": "right zygomatic bone",
+		"b_mandible": "mandible",
+		"b_hyoid_bone": "hyoid bone",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_canine_r": "right upper canine",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_canine_r": "right lower canine",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_second_premolar_r": "right upper second premolar",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"c_major_alar_cartilage_r": "right major alar cartilage",
+		"c_lateral_process_of_nasal_septal_cartilage_r": "right lateral process of nasal septal cartilage",
+		"c_nasal_septal_cartilage": "nasal septal cartilage",
+		"c_thyroid_cartilage": "thyroid cartilage",
+		"c_cricoid_cartilage": "cricoid cartilage",
+		"c_arytenoid_cartilage_r": "right arytenoid cartilage",
+		"c_corniculate_cartilage_r": "right corniculate cartilage",
+		"b_atlas_c1": "atlas (C1)",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"b_vertebra_c4": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"b_vertebra_t8": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"b_vertebra_l3": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_first_rib_r": "right first rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_sixth_rib_r": "right sixth rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"b_manubrium_of_sternum": "manubrium of sternum",
+		"b_xiphoid_process": "xiphoid process",
+		"b_body_of_sternum": "body of sternum",
+		"c_costal_cartilage_of_first_rib_r": "costal cartilage of the right first rib",
+		"c_costal_cartilage_of_second_rib_r": "costal cartilage of the right second rib",
+		"c_costal_cartilage_of_third_rib_r": "costal cartilage of the right third rib",
+		"c_costal_cartilage_of_fourth_rib_r": "costal cartilage of the right fourth rib",
+		"c_costal_cartilage_of_fifth_rib_r": "costal cartilage of the right fifth rib",
+		"c_costal_cartilage_of_sixth_rib_r": "costal cartilage of the right sixth rib",
+		"c_costal_cartilage_of_seventh_rib_r": "costal cartilage of the right seventh rib",
+		"c_costal_cartilage_of_eighth_rib_r": "costal cartilage of the right eighth rib",
+		"c_costal_cartilage_of_tenth_rib_r": "costal cartilage of the right tenth rib",
+		"c_costal_cartilage_of_ninth_rib_r": "costal cartilage of the right ninth rib",
+		"b_clavicle_r": "right clavicle",
+		"b_humerus_r": "right humerus",
+		"b_patella_r": "right patella",
+		"b_talus_r": "right talus",
+		"b_calcaneus_r": "right calcaneus",
+		"b_navicular_bone_r": "right navicular bone",
+		"b_cuboid_bone_r": "right cuboid bone",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform bone",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform bone",
+		"b_first_metatarsal_bone_r": "right first metatarsal bone",
+		"b_fifth_metatarsal_bone_r": "right fifth metatarsal bone",
+		"b_second_metatarsal_bone_r": "right second metatarsal bone",
+		"b_third_metatarsal_bone_r": "right third metatarsal bone",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of index finger",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "right proximal phalanx of middle finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of little finger",
+		"b_first_metacarpal_bone_r": "right first metacarpal bone",
+		"b_second_metacarpal_bone_r": "right second metacarpal bone",
+		"b_third_metacarpal_bone_r": "right third metacarpal bone",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal bone",
+		"b_capitate_bone_r": "right capitate bone",
+		"b_hamate_bone_r": "right hamate bone",
+		"b_lunate_bone_r": "right lunate bone",
+		"b_pisiform_bone_r": "right pisiform bone",
+		"b_scaphoid_bone_r": "right scaphoid bone",
+		"b_trapezium_bone_r": "right trapezium bone",
+		"b_trapezoid_bone_r": "right trapezoid bone",
+		"b_triquetrum_bone_r": "right triquetrum bone",
+		"b_axis_c2": "axis (C2)",
+		"b_scapula_r": "right scapula",
+		"b_radius_r": "right radius",
+		"b_ulna_r": "right ulna",
+		"b_femur_r": "right femur",
+		"b_hip_bone_r": "right hip bone",
+		"b_tibia_r": "right tibia",
+		"b_fibula_r": "right fibula",
+		"b_sacrum": "sacrum",
+		"b_temporal_bone_l": "left temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"b_maxilla_l": "left maxilla",
+		"b_palatine_bone_l": "left palatine bone",
+		"b_zygomatic_bone_l": "left zygomatic bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_canine_l": "left upper canine",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_canine_l": "left lower canine",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"c_major_alar_cartilage_l": "left major alar cartilage",
+		"c_lateral_process_of_nasal_septal_cartilage_l": "left lateral process of nasal septal cartilage",
+		"c_arytenoid_cartilage_l": "left arytenoid cartilage",
+		"c_corniculate_cartilage_l": "left corniculate cartilage",
+		"b_fifth_rib_l": "left fifth rib",
+		"b_first_rib_l": "left first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_sixth_rib_l": "left sixth rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"c_costal_cartilage_of_first_rib_l": "costal cartilage of the left first rib",
+		"c_costal_cartilage_of_second_rib_l": "costal cartilage of the left second rib",
+		"c_costal_cartilage_of_third_rib_l": "costal cartilage of the left third rib",
+		"c_costal_cartilage_of_fourth_rib_l": "costal cartilage of the left fourth rib",
+		"c_costal_cartilage_of_fifth_rib_l": "costal cartilage of the left fifth rib",
+		"c_costal_cartilage_of_sixth_rib_l": "costal cartilage of the left sixth rib",
+		"c_costal_cartilage_of_seventh_rib_l": "costal cartilage of the left seventh rib",
+		"c_costal_cartilage_of_eighth_rib_l": "costal cartilage of the left eighth rib",
+		"c_costal_cartilage_of_tenth_rib_l": "costal cartilage of the left tenth rib",
+		"c_costal_cartilage_of_ninth_rib_l": "costal cartilage of the left ninth rib",
+		"b_clavicle_l": "left clavicle",
+		"b_humerus_l": "left humerus",
+		"b_patella_l": "left patella",
+		"b_talus_l": "left talus",
+		"b_calcaneus_l": "left calcaneus",
+		"b_navicular_bone_l": "left navicular bone",
+		"b_cuboid_bone_l": "left cuboid bone",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform bone",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform bone",
+		"b_first_metatarsal_bone_l": "left first metatarsal bone",
+		"b_fifth_metatarsal_bone_l": "left fifth metatarsal bone",
+		"b_second_metatarsal_bone_l": "left second metatarsal bone",
+		"b_third_metatarsal_bone_l": "left third metatarsal bone",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of little toe",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of big toe",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of 4th toe",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of 2nd toe",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of 3rd toe",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of 2nd toe",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of 3rd toe",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of 4th toe",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of little toe",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of big toe",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of 2nd toe",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of 3rd toe",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of 4th toe",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of little toe",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of thumb",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of index finger",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of middle finger",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of ring finger",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of little finger",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of index finger",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of middle finger",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of ring finger",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of little finger",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of thumb",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of index finger",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "left proximal phalanx of middle finger",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of ring finger",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of little finger",
+		"b_first_metacarpal_bone_l": "left first metacarpal bone",
+		"b_second_metacarpal_bone_l": "left second metacarpal bone",
+		"b_third_metacarpal_bone_l": "left third metacarpal bone",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal bone",
+		"b_capitate_bone_l": "left capitate bone",
+		"b_hamate_bone_l": "left hamate bone",
+		"b_lunate_bone_l": "left lunate bone",
+		"b_pisiform_bone_l": "left pisiform bone",
+		"b_scaphoid_bone_l": "left scaphoid bone",
+		"b_trapezium_bone_l": "left trapezium bone",
+		"b_trapezoid_bone_l": "left trapezoid bone",
+		"b_triquetrum_bone_l": "left triquetrum bone",
+		"b_scapula_l": "left scapula",
+		"b_radius_l": "left radius",
+		"b_ulna_l": "left ulna",
+		"b_femur_l": "left femur",
+		"b_hip_bone_l": "left hip bone",
+		"b_tibia_l": "left tibia",
+		"b_fibula_l": "left fibula",
+		"b_eighth_rib_l": "left eighth rib"
+	},
+	"notes": {
+		"tmj_capsule": {
+			"joins": "temporal bone को mandible की गर्दन से।",
+			"does": "जबड़े के जोड़ को घेरता है और उसके चिकनाई देने वाले द्रव को भीतर रखता है।"
+		},
+		"tmj_disc": {
+			"joins": "mandibular condyle और temporal bone के बीच स्थित होती है।",
+			"does": "जबड़े को एक साथ कब्ज़े की तरह घूमने और आगे सरकने देती है; जब आप मुँह पूरा खोलते हैं, तो यह condyle के साथ खिसकती है।",
+			"injury": "आगे की ओर अपनी जगह से खिसक जाती है (disc displacement): यही वह क्लिक या पॉप है जो कुछ जबड़ों में मुँह खोलते समय होता है।"
+		},
+		"lateral_tm": {
+			"joins": "zygomatic arch को mandible की गर्दन से, जोड़ की बाहरी ओर।",
+			"does": "जबड़े के जोड़ का मुख्य लिगामेंट। जबड़े को पीछे की ओर सरकने और अपनी जगह से उतरने से रोकता है।",
+			"injury": "जबड़े पर मार पड़ने या बहुत बड़ी जम्हाई लेने से इसमें खिंचाव आता है।"
+		},
+		"sphenomandibular": {
+			"joins": "sphenoid की spine को lingula से, जबड़े की भीतरी ओर।",
+			"does": "एक ढीली पट्टी जो सीमित करती है कि mandible कितना नीचे जा सकता है।",
+			"injury": "शायद ही कभी चोटिल होता है। निचले दाँतों की तंत्रिका इसके और mandible के बीच से गुज़रती है, जहाँ दंत चिकित्सक उन दाँतों को सुन्न करने के लिए इंजेक्शन लगाते हैं।"
+		},
+		"stylomandibular": {
+			"joins": "styloid process को mandible के कोण से।",
+			"does": "गर्दन की fascia की एक मोटी पट्टी जो सीमित करती है कि जबड़ा कितना आगे सरक सकता है।",
+			"injury": "अकेले शायद ही कभी चोटिल होता है।"
+		},
+		"pterygospinous": {
+			"joins": "sphenoid की lateral pterygoid plate को उसी की spine से।",
+			"does": "खोपड़ी के आधार पर एक छोटी पट्टी; कभी-कभी हड्डी में बदल जाती है और mandibular nerve की शाखाओं पर दबाव डालती है।"
+		},
+		"stylohyoid_lig": {
+			"joins": "styloid process के सिरे को hyoid के lesser horn से।",
+			"does": "hyoid bone को खोपड़ी से लटकाए रखता है, ताकि जीभ और स्वरयंत्र को लटकने के लिए कोई आधार मिले।",
+			"injury": "हड्डी में बदल सकता है और निगलते या सिर घुमाते समय गले में दर्द पैदा कर सकता है (Eagle syndrome)।"
+		},
+		"thyrohyoid_membrane": {
+			"joins": "thyroid cartilage के ऊपरी किनारे को hyoid bone से।",
+			"does": "स्वरयंत्र को hyoid से लटकाती है और दोनों के बीच की खाली जगह को बंद करती है; internal laryngeal nerve और superior laryngeal vessels इसे भेदकर गुज़रती हैं।",
+			"injury": "शायद ही कभी चोटिल होती है। स्वरयंत्र से निकली हवा की एक थैली इसमें से उभरकर गर्दन में आ सकती है (external laryngocele)।"
+		},
+		"median_thyrohyoid": {
+			"joins": "thyroid cartilage के ऊपरी किनारे के बीच वाले भाग को hyoid से।",
+			"does": "thyrohyoid membrane की मोटी, बीच वाली पट्टी।"
+		},
+		"lateral_thyrohyoid": {
+			"joins": "thyroid cartilage के superior horn को hyoid के greater horn से।",
+			"does": "thyrohyoid membrane का मोटा पिछला किनारा।"
+		},
+		"median_cricothyroid": {
+			"joins": "cricoid cartilage को thyroid cartilage के निचले किनारे से।",
+			"does": "vocal cords के नीचे, दोनों उपास्थियों के बीच की खाली जगह के अगले भाग को बंद करता है। यह त्वचा के ठीक नीचे होता है।",
+			"injury": "जब ऊपर का श्वासमार्ग बंद हो, तो आपातकालीन श्वासमार्ग (cricothyrotomy) के लिए इसी जगह को खोला जाता है।"
+		},
+		"quadrangular_membrane": {
+			"joins": "epiglottis को arytenoid cartilage से।",
+			"does": "स्वरयंत्र के अंदर की एक परत; इसका मुक्त निचला किनारा false vocal cord का मूल भाग है।"
+		},
+		"cricopharyngeal_lig": {
+			"joins": "arytenoids के ऊपर स्थित corniculate cartilages को cricoid cartilage के पिछले भाग और pharynx की दीवार से।",
+			"does": "एक छोटी लचीली पट्टी जो स्वरयंत्र के पिछले भाग को उसके पीछे स्थित pharynx से बाँधती है।"
+		},
+		"all": {
+			"joins": "खोपड़ी से sacrum तक, हर vertebral body और डिस्क का अगला भाग।",
+			"does": "रीढ़ को पीछे की ओर बहुत ज़्यादा मुड़ने से रोकता है और डिस्कों को आगे की ओर उभरने नहीं देता।",
+			"injury": "whiplash में फट जाता है, जब गर्दन झटके से ज़ोर से पीछे की ओर जाती है।"
+		},
+		"pll": {
+			"joins": "रीढ़ की नली के अंदर, vertebral bodies और डिस्कों का पिछला भाग।",
+			"does": "रीढ़ को आगे की ओर बहुत ज़्यादा मुड़ने से रोकता है। कमर में यह संकरा होता है, इसलिए डिस्क आमतौर पर इसके एक ओर हर्निएट होती हैं।",
+			"injury": "मोटा हो सकता है या हड्डी में बदल सकता है और मेरुरज्जु पर दबाव डाल सकता है।"
+		},
+		"ligamenta_flava": {
+			"joins": "रीढ़ की नली के पिछले भाग के अंदर, पास-पास की laminae को; हर स्तर पर एक जोड़ी।",
+			"does": "लचीली पीली पट्टियाँ जो आगे झुकने के बाद रीढ़ को सीधा करने में मदद करती हैं और नली की पिछली दीवार को चिकना रखती हैं।",
+			"injury": "उम्र के साथ मोटी हो सकती हैं और कमर की तंत्रिकाओं को दबा सकती हैं (spinal stenosis)।"
+		},
+		"interspinous": {
+			"joins": "पास-पास की spinous processes को; हर जोड़ी के बीच एक।",
+			"does": "आगे झुकने को सीमित करता है और spinous processes को एक सीध में रखता है।",
+			"injury": "जब पीठ ज़ोर से आगे झुकती है, जैसे वज़न उठाते समय, तो इसमें मोच आती है या यह फट जाता है।"
+		},
+		"supraspinous": {
+			"joins": "C7 से नीचे sacrum तक, spinous processes के सिरों को।",
+			"does": "पीठ के बीचों-बीच नीचे तक जाती एक मज़बूत डोरी जो आगे झुकने को सीमित करती है।",
+			"injury": "पीठ गोल करके भारी वज़न उठाने पर इसमें खिंचाव आता है।"
+		},
+		"nuchal": {
+			"joins": "खोपड़ी के external occipital protuberance को C7 की spinous process से।",
+			"does": "supraspinous ligament को गर्दन में ऊपर तक आगे बढ़ाता है: गर्दन के आगे झुकने को सीमित करता है और गर्दन की मांसपेशियों को खींचने के लिए बीच की एक रेखा देता है।",
+			"injury": "whiplash में इसमें खिंचाव आता है; गर्दन के दर्द और सिरदर्द का एक स्रोत।"
+		},
+		"iv_disc": {
+			"joins": "C2 से नीचे sacrum तक, पड़ोसी vertebral bodies के बीच स्थित होती है।",
+			"does": "झटके सहने वाली और दूरी बनाए रखने वाली गद्दी: जेली जैसे केंद्र के चारों ओर एक सख़्त छल्ला। डिस्कों की वजह से रीढ़ मुड़ और घूम पाती है, और रीढ़ की ऊँचाई का लगभग एक-चौथाई हिस्सा इन्हीं से बनता है।",
+			"injury": "हर्निएटेड (स्लिप) डिस्क: जेली छल्ले को पार करके बाहर निकलती है और किसी तंत्रिका पर दबाव डालती है, आमतौर पर कमर या गर्दन में।"
+		},
+		"nucleus_pulposus": {
+			"joins": "हर intervertebral disc का केंद्र।",
+			"does": "जेली जैसा केंद्र जो भार को पूरी डिस्क पर फैलाता है। उम्र के साथ यह सूख जाता है, और लोगों का कद घटने का एक कारण यही है।"
+		},
+		"sacrococcygeal": {
+			"joins": "sacrum को coccyx से।",
+			"does": "एक छोटी डिस्क जो बैठते समय या प्रसव के समय coccyx को थोड़ा हिलने देती है।"
+		},
+		"intercornual": {
+			"joins": "sacral cornua को coccygeal cornua से।",
+			"does": "sacrococcygeal joint के पिछले भाग में छोटी पट्टियाँ।"
+		},
+		"radiate_rib": {
+			"joins": "हर पसली के सिर को उन vertebral bodies और उस डिस्क से, जिनसे वह टिका होता है।",
+			"does": "पसली के सिर को अपनी जगह पर टिकाए रखने के लिए जोड़ के अगले भाग पर पंखे की तरह फैलता है।",
+			"injury": "ज़ोर से मुड़ने या खाँसने पर इसमें मोच आती है; रीढ़ के बगल में तेज़ दर्द का एक कारण।"
+		},
+		"intraarticular_rib": {
+			"joins": "पसली के सिर की crest को intervertebral disc से।",
+			"does": "पसली के सिर वाले जोड़ को दो भागों में बाँटता है। पसलियाँ 1, 10, 11 और 12, जो केवल एक कशेरुका से मिलती हैं, उनमें यह नहीं होता।"
+		},
+		"costotransverse": {
+			"joins": "हर पसली को उसकी कशेरुका की transverse process से।",
+			"does": "ज़्यादातर पसलियों पर तीन पट्टियाँ, जो साँस लेते समय पसली के झूलने के दौरान उसे transverse process से जोड़े रखती हैं।",
+			"injury": "मुड़ते हुए गिरने पर इनमें मोच आती है; गहरी साँस लेने पर दर्द का एक कारण।"
+		},
+		"ext_intercostal_membrane": {
+			"joins": "पास-पास की पसलियों को, पसलियों के बीच की हर जगह के अगले भाग में।",
+			"does": "छाती की हड्डी के पास external intercostal muscle की जगह एक पतली परत के रूप में होती है।"
+		},
+		"int_intercostal_membrane": {
+			"joins": "पास-पास की पसलियों को, पसलियों के बीच की हर जगह के पिछले भाग में।",
+			"does": "रीढ़ के पास internal intercostal muscle की जगह एक पतली परत के रूप में होती है।"
+		},
+		"ant_si": {
+			"joins": "sacrum के अगले भाग को ilium से।",
+			"does": "sacroiliac ligaments में सबसे पतला: आगे की ओर जोड़ के कैप्सूल का मोटा हुआ भाग।",
+			"injury": "प्रसव में और नितंबों के बल गिरने पर इसमें मोच आती है; sacroiliac दर्द अक्सर कमर में नीचे की ओर महसूस होता है।"
+		},
+		"post_si": {
+			"joins": "sacrum के पिछले भाग को ilium के पिछले भाग से।",
+			"does": "शरीर का भार sacrum को आगे की ओर झुकाने की कोशिश करता है; यह उसके विरुद्ध sacrum को पीछे से थामे रखता है।",
+			"injury": "गर्भावस्था में, गिरने पर और भारी वज़न उठाने पर इसमें खिंचाव आता है।"
+		},
+		"interosseous_si": {
+			"joins": "sacroiliac joint के पीछे, sacrum और ilium के बीच की खाली जगह को भरता है।",
+			"does": "शरीर के सबसे मज़बूत लिगामेंट में से एक: sacrum को, और इसलिए पूरी रीढ़ को, कूल्हे की दोनों हड्डियों से लटकाए रखता है।",
+			"injury": "बहुत ज़ोरदार टक्कर से होने वाले श्रोणि के फ्रैक्चर के सिवा शायद ही कभी फटता है।"
+		},
+		"sacrotuberous": {
+			"joins": "sacrum और coccyx को ischial tuberosity (बैठने की हड्डी) से।",
+			"does": "sacrum के निचले भाग को पीछे की ओर झुकने से रोकता है। sacrospinous ligament के साथ मिलकर यह sciatic notches को तंत्रिकाओं और वाहिकाओं के लिए छिद्रों (foramina) में बदल देता है।",
+			"injury": "pudendal nerve इसके और sacrospinous ligament के बीच दब सकती है, जिससे बैठने पर दर्द होता है।"
+		},
+		"sacrospinous": {
+			"joins": "sacrum और coccyx को ischial spine से।",
+			"does": "sacrotuberous ligament के साथ मिलकर sacrum को झुकने से रोकता है। pudendal nerve इसके चारों ओर मुड़कर जाती है।",
+			"injury": "pelvic floor की सर्जरी में आधार के रूप में इस्तेमाल होता है; शायद ही कभी फटता है।"
+		},
+		"iliolumbar": {
+			"joins": "L5 की transverse process को iliac crest से।",
+			"does": "रीढ़ के निचले सिरे को श्रोणि से जकड़े रखता है, जिससे L5 आगे की ओर नहीं सरकती।",
+			"injury": "झुकने और मुड़ने से इसमें खिंचाव आता है; iliac crest के ठीक ऊपर कमर दर्द का एक संभावित स्रोत।"
+		},
+		"pubic_symphysis": {
+			"joins": "श्रोणि के अगले भाग में, दोनों pubic bones को।",
+			"does": "उपास्थि का एक जोड़ जो कुछ मिलीमीटर हिलता है, ताकि श्रोणि झटके सह सके और प्रसव के समय चौड़ी हो सके।",
+			"injury": "गर्भावस्था में ढीला होकर दर्द करता है (symphysis pubis dysfunction); किक मारने और दौड़ने वाले खेलों में ज़्यादा इस्तेमाल से इसमें सूजन आ जाती है (osteitis pubis)।"
+		},
+		"interpubic_disc": {
+			"joins": "दोनों pubic bones के बीच स्थित होती है।",
+			"does": "pubic symphysis की fibrocartilage की गद्दी।"
+		},
+		"superior_pubic": {
+			"joins": "symphysis के ऊपरी भाग के साथ-साथ, दोनों pubic bones को।",
+			"does": "pubic symphysis के ऊपरी भाग को मज़बूती देता है।"
+		},
+		"inferior_pubic": {
+			"joins": "दोनों pubic bones के निचले किनारों को।",
+			"does": "symphysis के नीचे एक मोटी मेहराब; pubic arch का ऊपरी भाग बनाती है।"
+		},
+		"obturator_membrane": {
+			"joins": "obturator foramen का किनारा, जो कूल्हे की हड्डी का बड़ा छिद्र है।",
+			"does": "इस छिद्र को बंद करती है और ऊपर obturator nerve और vessels के लिए एक छोटी नली छोड़ देती है। इसकी दोनों ओर मांसपेशियाँ जुड़ती हैं।",
+			"injury": "शायद ही कभी चोटिल होती है; आँत का एक लूप इस नली से होकर बाहर खिसक सकता है (obturator hernia)।"
+		},
+		"sc_capsule": {
+			"joins": "छाती की हड्डी और पहली पसली की उपास्थि को clavicle के भीतरी सिरे से।",
+			"does": "बाँह और धड़ के बीच के इकलौते हड्डी वाले जोड़ को घेरता है।"
+		},
+		"ant_sc": {
+			"joins": "आगे की ओर, छाती की हड्डी को clavicle के भीतरी सिरे से।",
+			"does": "कैप्सूल के अगले भाग को मोटा करता है; clavicle को आगे की ओर सरकने से रोकता है।",
+			"injury": "कंधे के बल गिरने पर इसमें मोच आती है; इसके फटने पर clavicle आगे की ओर उतर जाती है, जो ज़्यादा आम और कम ख़तरनाक दिशा है।"
+		},
+		"post_sc": {
+			"joins": "पीछे की ओर, छाती की हड्डी को clavicle के भीतरी सिरे से।",
+			"does": "कैप्सूल के पिछले भाग को मोटा करता है; clavicle को पीछे की ओर श्वासनली की तरफ़ सरकने से रोकता है।"
+		},
+		"interclavicular": {
+			"joins": "छाती की हड्डी के ऊपरी भाग के आर-पार, दोनों clavicles के भीतरी सिरों को।",
+			"does": "जब भार से कंधे नीचे झुक जाते हैं, तब clavicles के भीतरी सिरों को नीचे थामे रखता है।",
+			"injury": "हाथों में भारी बोझ उठाकर ले जाने पर इसमें खिंचाव आता है।"
+		},
+		"costoclavicular": {
+			"joins": "पहली पसली और उसकी उपास्थि को clavicle की निचली सतह से।",
+			"does": "sternoclavicular joint का मुख्य सहारा: clavicle को पसली से ऊपर उठने से रोकता है।",
+			"injury": "फैली हुई बाँह के बल गिरने पर इसमें मोच आती है।"
+		},
+		"sc_disc": {
+			"joins": "clavicle और छाती की हड्डी के बीच, sternoclavicular joint को दो भागों में बाँटती है।",
+			"does": "जोड़ को बॉल-और-सॉकेट की तरह काम करने देती है और clavicle को छाती की हड्डी पर ज़ोर से धकेले जाने से रोकती है।"
+		},
+		"ac_lig": {
+			"joins": "जोड़ के ऊपर, acromion को clavicle के बाहरी सिरे से।",
+			"does": "acromioclavicular (AC) joint को जोड़े रखता है; clavicle को acromion पर आगे-पीछे सरकने से रोकता है।",
+			"injury": "AC separation (कंधे की नोक के बल गिरना) में फटने वाला पहला लिगामेंट।"
+		},
+		"ac_capsule": {
+			"joins": "acromion को clavicle के बाहरी सिरे से।",
+			"does": "कंधे के ऊपर के छोटे, फिसलने वाले जोड़ को घेरता है।"
+		},
+		"ac_disc": {
+			"joins": "acromioclavicular joint के अंदर स्थित होती है।",
+			"does": "fibrocartilage की एक छोटी, अक्सर अधूरी गद्दी।"
+		},
+		"coracoclavicular": {
+			"joins": "coracoid process को clavicle की निचली सतह से।",
+			"does": "clavicle को scapula से बाँधने वाला मुख्य सहारा: scapula और बाँह को clavicle से लटकाए रखता है।",
+			"injury": "गंभीर AC separation में फट जाता है: बाँह और scapula नीचे गिर जाते हैं, इसलिए clavicle का सिरा ऊपर उभरकर साफ़ दिखने वाली सीढ़ी जैसा बनाता है।"
+		},
+		"conoid": {
+			"joins": "coracoid process को clavicle के conoid tubercle से।",
+			"does": "coracoclavicular ligament का भीतरी, शंकु के आकार का भाग।"
+		},
+		"trapezoid": {
+			"joins": "coracoid process को clavicle की trapezoid line से।",
+			"does": "coracoclavicular ligament का बाहरी, चपटा भाग।"
+		},
+		"coracoacromial": {
+			"joins": "coracoid process को acromion से; दोनों scapula के ही भाग हैं।",
+			"does": "एक ही हड्डी के दो भागों के बीच का लिगामेंट: कंधे के जोड़ के ऊपर एक छत बनाता है, जो humerus के सिर को ऊपर की ओर जाने से रोकती है।",
+			"injury": "rotator cuff के टेंडन नीचे से इससे रगड़ खा सकते हैं (impingement); सर्जरी में कभी-कभी इसे काटा जाता है।"
+		},
+		"sup_transverse_scapular": {
+			"joins": "scapula के ऊपरी भाग में suprascapular notch के आर-पार।",
+			"does": "notch को एक सुरंग में बदल देता है: suprascapular nerve इसके नीचे से गुज़रती है, और उसकी धमनी इसके ऊपर से।",
+			"injury": "तंत्रिका को दबा सकता है, जिससे वे मांसपेशियाँ कमज़ोर हो जाती हैं जो बाँह को बगल की ओर उठाती हैं और बाहर की ओर घुमाती हैं।"
+		},
+		"inf_transverse_scapular": {
+			"joins": "scapula की spine को glenoid के किनारे से।",
+			"does": "एक पतली पट्टी, जिसके नीचे से suprascapular nerve infraspinatus तक जाते हुए गुज़रती है।"
+		},
+		"gh_capsule": {
+			"joins": "glenoid सॉकेट के किनारे को humerus की गर्दन से।",
+			"does": "इतना ढीला कि कंधा किसी भी दूसरे जोड़ से ज़्यादा हिल पाता है, और इसी कारण कंधा सबसे ज़्यादा उतरता भी है।",
+			"injury": "frozen shoulder में मोटा होकर सिकुड़ जाता है; जोड़ उतरने पर खिंच जाता है या फट जाता है।"
+		},
+		"glenohumeral_ligs": {
+			"joins": "आगे की ओर, glenoid सॉकेट के किनारे को humerus की गर्दन से।",
+			"does": "कैप्सूल के अगले भाग के तीन मोटे हिस्से, जो कंधे को आगे की ओर खिसकने से थामे रखते हैं।",
+			"injury": "कंधे के आगे की ओर उतरने पर खिंच जाते हैं या फट जाते हैं।"
+		},
+		"sup_gh": {
+			"joins": "glenoid के ऊपरी भाग को humerus के lesser tubercle से।",
+			"does": "जब बाँह आपके बगल में लटकी हो, तब humerus के सिर को नीचे की ओर सॉकेट से बाहर खिसकने से रोकता है।"
+		},
+		"mid_gh": {
+			"joins": "glenoid के अगले भाग को lesser tubercle से।",
+			"does": "जब बाँह बगल की ओर कुछ ऊपर उठी हो, तब humerus के सिर को आगे की ओर खिसकने से रोकता है।"
+		},
+		"inf_gh": {
+			"joins": "glenoid के निचले-अगले भाग को humerus की गर्दन से।",
+			"does": "तीनों में सबसे मज़बूत: जब बाँह ऊपर उठी हो और बाहर की ओर घूमी हो, यानी फेंकने की मुद्रा में, तब humerus के सिर को अंदर थामे रखता है।"
+		},
+		"coracohumeral": {
+			"joins": "coracoid process को humerus के greater tubercle से।",
+			"does": "कैप्सूल के ऊपरी भाग को मज़बूती देता है और जब बाँह आपके बगल में लटकी हो, तब उसे गुरुत्वाकर्षण के विरुद्ध ऊपर थामे रखता है।",
+			"injury": "frozen shoulder में मोटा हो जाता है, जिससे बाँह बाहर की ओर नहीं घूम पाती।"
+		},
+		"transverse_humeral": {
+			"joins": "humerus के greater tubercle को lesser tubercle से।",
+			"does": "bicipital groove के ऊपर पुल बनाकर biceps के लंबे टेंडन को उसमें टिकाए रखता है।",
+			"injury": "इसके फटने पर biceps टेंडन अपनी नाली में अंदर-बाहर खिसक सकता है।"
+		},
+		"glenoid_labrum": {
+			"joins": "glenoid सॉकेट का किनारा।",
+			"does": "fibrocartilage का होंठ जैसा किनारा, जो कंधे के उथले सॉकेट को गहरा करता है और biceps टेंडन और glenohumeral ligaments को टिकने का आधार देता है।",
+			"injury": "जोड़ उतरने पर (Bankart tear) और फेंकने वाले खिलाड़ियों में (SLAP tear) फट जाता है।"
+		},
+		"elbow_capsule": {
+			"joins": "humerus के निचले भाग को ulna और annular ligament से।",
+			"does": "कोहनी के तीनों जोड़ों को एक ही गुहा में घेरता है।"
+		},
+		"ucl_elbow": {
+			"joins": "humerus के medial epicondyle को ulna से।",
+			"does": "अग्रबाहु को बाहर की ओर धकेलने वाले बलों के विरुद्ध, जैसे फेंकते समय, कोहनी की भीतरी ओर को जोड़े रखता है।",
+			"injury": "बार-बार फेंकने से फट जाता है; Tommy John surgery में टेंडन ग्राफ़्ट से इसे दोबारा बनाया जाता है।"
+		},
+		"rcl_elbow": {
+			"joins": "humerus के lateral epicondyle को annular ligament से।",
+			"does": "अग्रबाहु को अंदर की ओर धकेलने वाले बलों के विरुद्ध कोहनी की बाहरी ओर को जोड़े रखता है।",
+			"injury": "कोहनी उतरने पर फट जाता है; ढीली कोहनी का एक कारण, जिसमें क्लिक या खट की आवाज़ होती है।"
+		},
+		"annular": {
+			"joins": "radius के सिर के चारों ओर छल्ले की तरह, ulna के radial notch के अगले सिरे को पिछले सिरे से।",
+			"does": "घूमते समय radius के सिर को ulna से सटाए रखता है, ताकि आप हथेली को ऊपर और नीचे की ओर घुमा सकें।",
+			"injury": "जब छोटे बच्चे की बाँह ज़ोर से खींची जाती है, तो उसके radius का सिर इसमें से आंशिक रूप से बाहर खिसक जाता है (nursemaid’s elbow)।"
+		},
+		"quadrate": {
+			"joins": "annular ligament के नीचे, radius की गर्दन को ulna से।",
+			"does": "एक छोटी पट्टी जो सीमित करती है कि radius कितना घूम सकता है।"
+		},
+		"oblique_cord": {
+			"joins": "radial notch के नीचे ulna को, tuberosity के ठीक नीचे radius से।",
+			"does": "एक पतली पट्टी, जिसके तंतु interosseous membrane के तंतुओं से उलटी दिशा में चलते हैं; इसकी भूमिका मामूली है।"
+		},
+		"iom_forearm": {
+			"joins": "radius और ulna के shafts को, उनकी पूरी लंबाई में।",
+			"does": "अग्रबाहु की दोनों हड्डियों को आपस में बाँधती है और हाथ से आने वाले भार को (radius के रास्ते) ऊपर ulna और कोहनी तक पहुँचाती है।",
+			"injury": "हाथ के बल ज़ोर से गिरने पर radius के सिर के फ्रैक्चर के साथ फट जाती है, जिससे radius ऊपर कोहनी की ओर सरक जाता है (Essex-Lopresti injury)।"
+		},
+		"druj_disc": {
+			"joins": "radius के किनारे को ulna की styloid process के आधार से।",
+			"does": "fibrocartilage का एक त्रिकोण, जो कलाई की छोटी उँगली वाली ओर गद्दी का काम करता है और अग्रबाहु के घूमते समय radius और ulna को आपस में जोड़े रखता है।",
+			"injury": "हाथ के बल गिरने या निचोड़ने जैसे मरोड़ से फट जाती है; कलाई की छोटी उँगली वाली ओर दर्द का एक जाना-माना कारण।"
+		},
+		"palmar_radioulnar": {
+			"joins": "कलाई पर radius और ulna के अगले किनारों को।",
+			"does": "distal radioulnar joint को स्थिर रखता है, ख़ासकर जब हथेली ऊपर की ओर हो।"
+		},
+		"dorsal_radioulnar": {
+			"joins": "कलाई पर radius और ulna के पिछले किनारों को।",
+			"does": "distal radioulnar joint को स्थिर रखता है, ख़ासकर जब हथेली नीचे की ओर हो।"
+		},
+		"radiocarpal_capsule": {
+			"joins": "radius और ulna के सिरों को कलाई की हड्डियों की पहली पंक्ति से।",
+			"does": "कलाई के मुख्य जोड़ को घेरता है।"
+		},
+		"palmar_radiocarpal": {
+			"joins": "radius के अगले भाग को scaphoid, lunate और capitate से।",
+			"does": "कैप्सूल की हथेली वाली ओर की मोटी पट्टियाँ, जो कलाई के पीछे की ओर मुड़ने पर, जैसे पुश-अप में, कस जाती हैं।",
+			"injury": "फैले हुए हाथ के बल गिरने पर इनमें मोच आती है।"
+		},
+		"radioscaphocapitate": {
+			"joins": "radial styloid को scaphoid और capitate से।",
+			"does": "वह झोली जिसके ऊपर scaphoid घूमता है।"
+		},
+		"radiocapitate": {
+			"joins": "radius को capitate से।",
+			"does": "palmar radiocarpal पट्टियों में से एक।"
+		},
+		"dorsal_radiocarpal": {
+			"joins": "radius के पिछले भाग को lunate और triquetrum से।",
+			"does": "कैप्सूल के पिछले भाग को मोटा करता है; कलाई के आगे की ओर मुड़ने पर कस जाता है।",
+			"injury": "कलाई आगे की ओर मुड़ी होने पर गिरने से इसमें मोच आती है।"
+		},
+		"rcl_wrist": {
+			"joins": "radial styloid को scaphoid से।",
+			"does": "कलाई की अंगूठे वाली ओर को छोटी उँगली की ओर मुड़ने से थामे रखता है।",
+			"injury": "हाथ के बल गिरने पर इसमें मोच आती है; यहाँ का दर्द scaphoid का फ्रैक्चर भी हो सकता है।"
+		},
+		"ucl_wrist": {
+			"joins": "ulnar styloid को triquetrum और pisiform से।",
+			"does": "कलाई की छोटी उँगली वाली ओर को अंगूठे की ओर मुड़ने से थामे रखता है।",
+			"injury": "गिरने पर और रैकेट वाले खेलों में इसमें मोच आती है।"
+		},
+		"palmar_ulnocarpal": {
+			"joins": "ulna और triangular fibrocartilage complex (TFCC) को lunate, triquetrum, capitate और pisiform से।",
+			"does": "कलाई की छोटी उँगली वाली ओर को ulna से लटकाए रखता है; TFCC का हिस्सा।",
+			"injury": "मुड़ते हुए गिरने पर TFCC के साथ फट जाता है।"
+		},
+		"ulnolunate": {
+			"joins": "ulna को lunate से।",
+			"does": "palmar ulnocarpal ligament का हिस्सा।"
+		},
+		"ulnotriquetral": {
+			"joins": "ulna को triquetrum से।",
+			"does": "palmar ulnocarpal ligament का हिस्सा।"
+		},
+		"ulnocapitate": {
+			"joins": "ulna को capitate से।",
+			"does": "palmar ulnocarpal पट्टियों में सबसे सतही।"
+		},
+		"ulnopisiform": {
+			"joins": "ulna को pisiform से।",
+			"does": "palmar ulnocarpal ligament की एक छोटी पट्टी।"
+		},
+		"dorsal_ulnocarpal": {
+			"joins": "ulna के पिछले भाग को triquetrum से।",
+			"does": "कलाई की छोटी उँगली वाली ओर के पिछले भाग को स्थिर रखता है।"
+		},
+		"radiate_carpal": {
+			"joins": "capitate के सिर को उसके आसपास की हड्डियों से।",
+			"does": "कलाई की हड्डियों की हथेली वाली ओर पंखे की तरह फैलता है।"
+		},
+		"dorsal_intercarpal": {
+			"joins": "दोनों पंक्तियों के आर-पार, कलाई की हड्डियों के पिछले भागों को।",
+			"does": "कलाई की हड्डियों को पीछे से आपस में जोड़े रखते हैं; dorsal intercarpal ligament triquetrum से आर-पार scaphoid तक जाता है।",
+			"injury": "कलाई आगे की ओर मुड़ी होने पर गिरने से इनमें मोच आती है।"
+		},
+		"dorsal_intercarpal_lig": {
+			"joins": "कलाई के पिछले भाग के आर-पार, triquetrum को lunate, scaphoid और trapezium से।",
+			"does": "कलाई की हड्डियों के पिछले भाग के आर-पार जाने वाला मुख्य लिगामेंट।"
+		},
+		"dorsal_scaphotriquetral": {
+			"joins": "कलाई के पिछले भाग के आर-पार, scaphoid को triquetrum से।",
+			"does": "कलाई की हड्डियों की पहली पंक्ति को पीछे से थामे रखता है।"
+		},
+		"palmar_intercarpal": {
+			"joins": "दोनों पंक्तियों के आर-पार और उनके बीच, कलाई की हड्डियों की हथेली वाली सतहों को।",
+			"does": "छोटी पट्टियों का एक जाल, जो कलाई की हड्डियों को हथेली वाली ओर से आपस में जोड़े रखता है।",
+			"injury": "हाथ के बल गिरने पर इनमें मोच आती है।"
+		},
+		"palmar_capitohamate": {
+			"joins": "हथेली वाली ओर, capitate को hamate से।",
+			"does": "palmar intercarpal जाल का हिस्सा।"
+		},
+		"palmar_lunotriquetral": {
+			"joins": "हथेली वाली ओर, lunate को triquetrum से।",
+			"does": "palmar intercarpal जाल का हिस्सा।"
+		},
+		"palmar_scaphotriquetral": {
+			"joins": "हथेली वाली ओर, scaphoid को triquetrum से।",
+			"does": "कलाई की हड्डियों की पहली पंक्ति को हथेली वाली ओर से थामे रखता है।"
+		},
+		"palmar_trapezoideocapitate": {
+			"joins": "हथेली वाली ओर, trapezoid को capitate से।",
+			"does": "palmar intercarpal जाल का हिस्सा।"
+		},
+		"pisotriquetral": {
+			"joins": "pisiform को triquetrum से।",
+			"does": "pisiform को triquetrum पर टिकाए रखता है, जहाँ flexor carpi ulnaris उसे खींचती है।"
+		},
+		"scaphocapitate": {
+			"joins": "हथेली वाली ओर, scaphoid को capitate से।",
+			"does": "palmar intercarpal जाल का हिस्सा।"
+		},
+		"stt_lig": {
+			"joins": "scaphoid को trapezium और trapezoid से।",
+			"does": "scaphoid के दूर वाले सिरे को स्थिर रखता है।"
+		},
+		"triquetrocapitate": {
+			"joins": "हथेली वाली ओर, triquetrum को capitate से।",
+			"does": "palmar intercarpal जाल का हिस्सा।"
+		},
+		"triquetrohamate": {
+			"joins": "हथेली वाली ओर, triquetrum को hamate से।",
+			"does": "palmar intercarpal जाल का हिस्सा।"
+		},
+		"interosseous_intercarpal": {
+			"joins": "एक ही पंक्ति की पड़ोसी कलाई की हड्डियों को, उनकी आमने-सामने की सतहों के बीच।",
+			"does": "छोटे, गहरे लिगामेंट जो कलाई की हर पंक्ति की हड्डियों को आपस में बाँधते हैं।",
+			"injury": "हाथ के बल गिरने पर scapholunate ligament फट जाता है; फिर scaphoid और lunate धीरे-धीरे एक-दूसरे से दूर खिसक जाते हैं।"
+		},
+		"scapholunate": {
+			"joins": "scaphoid को lunate से।",
+			"does": "कलाई की हड्डियों की पहली पंक्ति का मुख्य स्थिरक: यह सुनिश्चित करता है कि scaphoid और lunate साथ-साथ हिलें।",
+			"injury": "फैले हुए हाथ के बल गिरने पर फट जाता है; एक्स-रे पर दोनों हड्डियों के बीच जो खाली जगह खुल जाती है, वही Terry Thomas sign है।"
+		},
+		"lunotriquetral_io": {
+			"joins": "lunate को triquetrum से।",
+			"does": "पहली पंक्ति के छोटी उँगली वाले सिरे को जोड़े रखता है।"
+		},
+		"capitohamate_io": {
+			"joins": "capitate को hamate से।",
+			"does": "दूसरी पंक्ति को छोटी उँगली वाली ओर जोड़े रखता है।"
+		},
+		"trapeziotrapezoidal_io": {
+			"joins": "trapezium को trapezoid से।",
+			"does": "दूसरी पंक्ति को अंगूठे वाली ओर जोड़े रखता है।"
+		},
+		"trapezoideocapitate_io": {
+			"joins": "trapezoid को capitate से।",
+			"does": "दूसरी पंक्ति के बीच वाले भाग को जोड़े रखता है।"
+		},
+		"pisiform_ligs": {
+			"joins": "pisiform को hamate और 5वीं metacarpal से।",
+			"does": "flexor carpi ulnaris के खिंचाव को pisiform से आगे हाथ तक पहुँचाते हैं।"
+		},
+		"pisohamate": {
+			"joins": "pisiform को hamate के hook से।",
+			"does": "flexor carpi ulnaris के टेंडन को आगे हाथ में जारी रखता है।"
+		},
+		"pisometacarpal": {
+			"joins": "pisiform को 5वीं metacarpal के आधार से।",
+			"does": "flexor carpi ulnaris के टेंडन को आगे हाथ में जारी रखता है।"
+		},
+		"cmc_ligs": {
+			"joins": "कलाई की हड्डियों की दूसरी पंक्ति को metacarpals के आधारों से, आगे और पीछे।",
+			"does": "2री और 3री metacarpal को मज़बूती से स्थिर रखते हैं, जो हाथ का स्थिर केंद्र हैं। 4थी और 5वीं हथेली को कटोरी जैसा बनाने के लिए थोड़ा हिलती हैं; अंगूठे के लिगामेंट सबसे ढीले हैं, इसलिए अंगूठा हथेली के आर-पार घूम सकता है।",
+			"injury": "सबसे ज़्यादा अंगूठे के आधार पर चोट लगती है: मोच, और घिसाव (basal thumb arthritis)।"
+		},
+		"dorsal_cmc": {
+			"joins": "कलाई की हड्डियों को metacarpal आधारों के पिछले भागों से।",
+			"does": "metacarpals को पीछे से कलाई से जोड़े रखते हैं।"
+		},
+		"palmar_cmc": {
+			"joins": "कलाई की हड्डियों को metacarpal आधारों की हथेली वाली सतहों से।",
+			"does": "metacarpals को हथेली वाली ओर से कलाई से जोड़े रखते हैं।"
+		},
+		"intermetacarpal": {
+			"joins": "2री से 5वीं metacarpal तक के आधारों को आपस में।",
+			"does": "metacarpal आधारों को अगल-बगल आपस में बाँधते हैं।",
+			"injury": "कुचलने वाली चोटों और metacarpal फ्रैक्चर में फट जाते हैं।"
+		},
+		"dorsal_metacarpal": {
+			"joins": "metacarpal आधारों के पिछले भागों को।",
+			"does": "intermetacarpal ligaments का हिस्सा।"
+		},
+		"palmar_metacarpal": {
+			"joins": "metacarpal आधारों की हथेली वाली सतहों को।",
+			"does": "intermetacarpal ligaments का हिस्सा।"
+		},
+		"interosseous_metacarpal": {
+			"joins": "metacarpal आधारों की आमने-सामने की सतहों को।",
+			"does": "metacarpal आधारों के बीच गहरी पट्टियाँ।"
+		},
+		"deep_transverse_metacarpal": {
+			"joins": "हथेली के आर-पार, 2री से 5वीं metacarpal तक के सिरों को।",
+			"does": "पोरों को आपस में जोड़े रखता है, ताकि हथेली पर उँगलियाँ फैलकर अलग न हो सकें।",
+			"injury": "शायद ही कभी फटता है। यह 3री और 4थी metacarpal को दोनों ओर की हड्डियों से बाँधे रखता है, इसलिए टूटने पर वे कम छोटी होती हैं।"
+		},
+		"mcp_capsules": {
+			"joins": "metacarpal के सिरों को उँगलियों की पहली हड्डियों के आधारों से।",
+			"does": "पोरों के जोड़ों को घेरते हैं।"
+		},
+		"collateral_mcp": {
+			"joins": "हर metacarpal के सिर के किनारों को उँगली की पहली हड्डी के आधार से।",
+			"does": "उँगलियाँ सीधी होने पर ढीले और पोर मुड़े होने पर कसे रहते हैं; इसीलिए हाथ की स्प्लिंट पोरों को मोड़कर रखती है: तब ये लिगामेंट छोटे नहीं हो पाते।",
+			"injury": "जब अंगूठे को ज़बरदस्ती हाथ से दूर धकेला जाता है, जैसे स्की पोल से, तो अंगूठे का ulnar collateral ligament फट जाता है (skier’s thumb या gamekeeper’s thumb)।"
+		},
+		"pip_capsules_hand": {
+			"joins": "उँगलियों की पहली हड्डियों को दूसरी हड्डियों से।",
+			"does": "उँगलियों के बीच वाले जोड़ों को घेरते हैं।"
+		},
+		"dip_capsules_hand": {
+			"joins": "उँगलियों की दूसरी हड्डियों को सिरे वाली हड्डियों से।",
+			"does": "उँगलियों के सिरे वाले जोड़ों को घेरते हैं।"
+		},
+		"collateral_ip_hand": {
+			"joins": "उँगली के हर जोड़ के दोनों किनारे।",
+			"does": "उँगलियों के जोड़ों को शुद्ध कब्ज़े बनाते हैं: अगल-बगल कोई डगमगाहट नहीं।",
+			"injury": "जब गेंद लगने या गिरने से उँगली बगल की ओर मुड़ जाती है, तो इनमें मोच आती है (jammed finger)।"
+		},
+		"palmar_ip_hand": {
+			"joins": "उँगली के हर जोड़ की हथेली वाली ओर।",
+			"does": "मोटी प्लेटें जो उँगलियों के जोड़ों को पीछे की ओर मुड़ने से रोकती हैं।",
+			"injury": "जब उँगली ज़ोर से पीछे की ओर मुड़ती है, तो फट जाती हैं, अक्सर हड्डी के एक छोटे टुकड़े के साथ।"
+		},
+		"hip_capsule": {
+			"joins": "कूल्हे के सॉकेट के किनारे को femur की गर्दन से।",
+			"does": "आस्तीन जैसी एक मोटी परत, आगे की ओर सबसे मज़बूत, जो गेंद को उसके गहरे सॉकेट में थामे रखती है। सीधे खड़े होने पर इसके घुमावदार तंतु कस जाते हैं।",
+			"injury": "कूल्हे के गठिया में कस जाता है और अकड़ जाता है; जोड़ उतरने पर फट जाता है।"
+		},
+		"iliofemoral": {
+			"joins": "anterior inferior iliac spine के ठीक नीचे ilium को femur की intertrochanteric line से।",
+			"does": "शरीर का सबसे मज़बूत लिगामेंट: कूल्हे को पीछे की ओर मुड़ने से रोककर लॉक कर देता है, जिससे आप मांसपेशियों की थोड़ी-सी मेहनत से सीधे खड़े रह पाते हैं।",
+			"injury": "शायद ही कभी फटता है; फ्रंट स्प्लिट्स में पीछे वाली टाँग की ओर यह खिंचता है।"
+		},
+		"iliofemoral_desc": {
+			"joins": "ilium को intertrochanteric line के निचले सिरे से।",
+			"does": "Y की भीतरी, ज़्यादा खड़ी भुजा।"
+		},
+		"iliofemoral_trans": {
+			"joins": "ilium को intertrochanteric line के ऊपरी सिरे से।",
+			"does": "Y की बाहरी, ज़्यादा आड़ी भुजा।"
+		},
+		"pubofemoral": {
+			"joins": "acetabulum के किनारे के pubic भाग को femur की गर्दन के निचले भाग से।",
+			"does": "कूल्हे को बगल की ओर बहुत ज़्यादा बाहर या बहुत ज़्यादा पीछे जाने से रोकता है।",
+			"injury": "साइड स्प्लिट्स में और पैरों को बहुत चौड़ा फैलाकर खड़े होने पर खिंच जाता है।"
+		},
+		"ischiofemoral": {
+			"joins": "सॉकेट के पीछे ischium को femur की गर्दन से।",
+			"does": "कूल्हे के पिछले भाग का इकलौता लिगामेंट: पेंच की तरह घूमता हुआ ऊपर जाता है और पीछे की ओर मुड़ने और अंदर की ओर घूमने को सीमित करता है।",
+			"injury": "कूल्हा उतरने पर खिंच जाता है; कूल्हा आमतौर पर पीछे की ओर उतरता है।"
+		},
+		"lig_head_femur": {
+			"joins": "कूल्हे के सॉकेट के notch को femur के सिर पर बने गड्ढे से।",
+			"does": "कूल्हे की स्थिरता में थोड़ा ही योगदान देता है, लेकिन femur के सिर तक एक छोटी धमनी ले जाता है।",
+			"injury": "जोड़ उतरने पर फट जाता है; कूल्हे के गहरे दर्द का एक कारण, जो arthroscopy में मिलता है।"
+		},
+		"acetabular_labrum": {
+			"joins": "कूल्हे के सॉकेट का किनारा।",
+			"does": "fibrocartilage का होंठ जैसा किनारा, जो सॉकेट को गहरा करता है, femur के सिर को पकड़े रखता है और जोड़ के द्रव को अंदर बंद रखता है।",
+			"injury": "दबने (femoroacetabular impingement), मुड़ने-घूमने वाले खेलों और उथले सॉकेट (hip dysplasia) से फट जाता है: ग्रोइन में दर्द और क्लिक की आवाज़ का एक कारण।"
+		},
+		"transverse_acetabular": {
+			"joins": "नीचे की ओर, कूल्हे के सॉकेट के notch के दोनों सिरों को।",
+			"does": "जहाँ हड्डी में खाली जगह रह जाती है, वहाँ किनारे को पूरा करता है, और वाहिकाओं को जोड़ के अंदर जाने देता है।",
+			"injury": "शायद ही कभी चोटिल होता है।"
+		},
+		"frenula_capsulae": {
+			"joins": "femur की गर्दन के साथ-साथ कूल्हे के कैप्सूल की तहें।",
+			"does": "femur के सिर को पोषण देने वाली रक्त वाहिकाओं को गर्दन के साथ-साथ ले जाती हैं।"
+		},
+		"knee_capsule": {
+			"joins": "femur के निचले भाग को tibia के ऊपरी भाग और patella से।",
+			"does": "शरीर के सबसे बड़े जोड़ को घेरता है। आगे की ओर इसकी जगह quadriceps tendon, patella और patellar ligament ले लेते हैं; दोनों किनारों और पीछे की ओर यह मोटा होता है।",
+			"injury": "घुटने की कई चोटों के बाद इसमें द्रव भर जाता है (effusion)।"
+		},
+		"acl": {
+			"joins": "lateral femoral condyle के पिछले भाग को tibial plateau के अगले भाग से।",
+			"does": "tibia को femur के नीचे आगे की ओर सरकने से रोकता है और मुड़ने-घूमने को सीमित करता है।",
+			"injury": "घुटने की सबसे जानी-मानी चोट: ज़मीन पर टिके पैर पर मुड़ने या ज़ोर से नीचे उतरने पर फट जाता है, अक्सर पॉप की आवाज़ और सूजे हुए घुटने के साथ।"
+		},
+		"pcl": {
+			"joins": "medial femoral condyle को tibial plateau के पिछले भाग से।",
+			"does": "tibia को femur के नीचे पीछे की ओर सरकने से रोकता है। ACL से ज़्यादा मज़बूत।",
+			"injury": "जब घुटना मुड़ा हो और टाँग का अगला हिस्सा डैशबोर्ड या ज़मीन से टकराए, तो फट जाता है।"
+		},
+		"tibial_collateral": {
+			"joins": "femur के medial epicondyle को tibia के ऊपरी, भीतरी भाग से।",
+			"does": "घुटने को अंदर की ओर धकेलने वाले बलों (valgus) के विरुद्ध उसकी भीतरी ओर को थामे रखता है। इसका गहरा भाग medial meniscus से जुड़ा होता है।",
+			"injury": "घुटने के लिगामेंट की सबसे आम चोट, आमतौर पर घुटने की बाहरी ओर चोट लगने से। कभी-कभी ACL और किसी meniscus के साथ फटता है।"
+		},
+		"tcl_superficial": {
+			"joins": "medial epicondyle को tibia से, जोड़ की रेखा से काफ़ी नीचे।",
+			"does": "वह लंबी, मज़बूत पट्टी जिसे आमतौर पर MCL कहा जाता है।"
+		},
+		"tcl_deep": {
+			"joins": "femur और tibia को उनके बीच स्थित medial meniscus से।",
+			"does": "छोटे तंतु जो medial meniscus को दोनों हड्डियों से बाँधते हैं।"
+		},
+		"fcl": {
+			"joins": "femur के lateral epicondyle को fibula के सिर से।",
+			"does": "घुटने की बाहरी ओर की एक डोरी, जो घुटने को बाहर की ओर धकेलने वाले बलों (varus) का विरोध करती है। lateral meniscus से जुड़ी नहीं होती।",
+			"injury": "घुटने की भीतरी ओर चोट लगने से फट जाता है; MCL के फटने से कम आम।"
+		},
+		"medial_meniscus": {
+			"joins": "tibial plateau के भीतरी आधे भाग पर स्थित, C के आकार का।",
+			"does": "femur और tibia के बीच भार फैलाता है, उथले plateau को गहरा करता है और झटके सहता है। MCL से जुड़ा होता है, इसलिए कम हिलता है और आसानी से दब जाता है।",
+			"injury": "घुटने की सबसे ज़्यादा फटने वाली उपास्थि: ज़मीन पर टिके पैर पर मुड़ने से, या उम्र के साथ घिसाव से। फटा हुआ टुकड़ा घुटने को लॉक कर सकता है या उसमें अटक सकता है।"
+		},
+		"lateral_meniscus": {
+			"joins": "tibial plateau के बाहरी आधे भाग पर स्थित, लगभग पूरा छल्ला।",
+			"does": "भार फैलाता है और plateau के बाहरी आधे भाग को गहरा करता है; medial meniscus से ज़्यादा गतिशील है, इसलिए कम फटता है।",
+			"injury": "मुड़ने वाली चोटों में फट जाता है; कुछ लोगों में इसका आकार discoid (पूरी डिस्क जैसा) होता है, जो ज़्यादा आसानी से फटता है।"
+		},
+		"transverse_knee": {
+			"joins": "दोनों menisci के अगले horns को।",
+			"does": "menisci को आगे की ओर आपस में जोड़ता है, ताकि वे साथ-साथ हिलें।",
+			"injury": "अकेले शायद ही कभी चोटिल होता है।"
+		},
+		"meniscotibial": {
+			"joins": "menisci के बाहरी किनारों को tibia के किनारे से।",
+			"does": "कैप्सूल के छोटे तंतु, जो menisci को tibia से बाँधे रखते हैं और उन्हें थोड़ा सरकने देते हैं।"
+		},
+		"ant_meniscotibial_med": {
+			"joins": "medial meniscus के अगले भाग को tibia से।",
+			"does": "medial meniscus के coronary ligament का हिस्सा।"
+		},
+		"post_meniscotibial_med": {
+			"joins": "medial meniscus के पिछले भाग को tibia से।",
+			"does": "medial meniscus के coronary ligament का हिस्सा।"
+		},
+		"ant_meniscotibial_lat": {
+			"joins": "lateral meniscus के अगले भाग को tibia से।",
+			"does": "lateral meniscus के coronary ligament का हिस्सा।"
+		},
+		"post_meniscotibial_lat": {
+			"joins": "lateral meniscus के पिछले भाग को tibia से।",
+			"does": "lateral meniscus के coronary ligament का हिस्सा।"
+		},
+		"oblique_popliteal": {
+			"joins": "घुटने के भीतरी भाग के पीछे semimembranosus के टेंडन को lateral femoral condyle से।",
+			"does": "कैप्सूल के पिछले भाग को मज़बूत करता है और घुटने को पीछे की ओर मुड़ने से रोकता है। popliteal artery इसी पर टिकी होती है।",
+			"injury": "जब घुटना ज़बरदस्ती पीछे की ओर मुड़ता है (hyperextension), तो खिंच जाता है।"
+		},
+		"arcuate_popliteal": {
+			"joins": "fibula के सिर को, popliteus के टेंडन के ऊपर से मेहराब बनाते हुए, कैप्सूल के पिछले भाग से।",
+			"does": "घुटने के पिछले-बाहरी कोने को मज़बूत करता है।",
+			"injury": "घुटने के पिछले-बाहरी (posterolateral) कोने की चोटों में फट जाता है, अक्सर PCL के साथ।"
+		},
+		"popliteofibular": {
+			"joins": "popliteus के टेंडन को fibula के सिर से।",
+			"does": "घुटने के पिछले-बाहरी कोने का एक अहम स्थिरक।"
+		},
+		"meniscopatellar": {
+			"joins": "menisci के किनारों को patella के किनारों से।",
+			"does": "पतली पट्टियाँ जो घुटने के सीधा होने पर menisci को आगे की ओर खींचती हैं।"
+		},
+		"infrapatellar_fat": {
+			"joins": "कैप्सूल के अंदर, patellar ligament के पीछे स्थित।",
+			"does": "चर्बी की एक गद्दी, जो patella के नीचे की जगह को भरती है और घुटने के हिलने पर अपना आकार बदलती है।"
+		},
+		"stf_capsule": {
+			"joins": "fibula के सिर को tibia के बाहरी किनारे से।",
+			"does": "घुटने के नीचे fibula और tibia के बीच के छोटे जोड़ को घेरता है।"
+		},
+		"fibular_head_ligs": {
+			"joins": "fibula के सिर को tibia से, आगे और पीछे।",
+			"does": "घुटने पर fibula को tibia से जोड़े रखते हैं, जबकि टखने की हरकत से fibula थोड़ा खिसकता है।"
+		},
+		"ant_fibular_head": {
+			"joins": "fibula के सिर के अगले भाग को tibia से।",
+			"does": "fibula को आगे से tibia से जोड़े रखता है।"
+		},
+		"post_fibular_head": {
+			"joins": "fibula के सिर के पिछले भाग को tibia से।",
+			"does": "popliteus के टेंडन के नीचे, fibula को पीछे से tibia से जोड़े रखता है।"
+		},
+		"iom_leg": {
+			"joins": "tibia और fibula के shafts को, उनकी पूरी लंबाई में।",
+			"does": "tibia और fibula को आपस में बाँधती है और टाँग के अगले भाग की मांसपेशियों को पिछले भाग की मांसपेशियों से अलग करती है।",
+			"injury": "high-ankle मोच में और ऐसे फ्रैक्चर में फट जाती है जो हड्डियों को ज़बरदस्ती अलग कर देते हैं।"
+		},
+		"ant_tibiofibular": {
+			"joins": "tibia के निचले भाग के अगले हिस्से को fibula के निचले भाग के अगले हिस्से से।",
+			"does": "टखने के ठीक ऊपर tibia और fibula को आपस में जोड़े रखता है, ताकि talus अपने सॉकेट (mortise) में कसकर बैठा रहे।",
+			"injury": "high-ankle मोच: जब पैर बाहर की ओर मुड़ता है, जैसे फ़ुटबॉल और स्कीइंग में, तो फट जाता है। धीरे-धीरे ठीक होता है।"
+		},
+		"post_tibiofibular": {
+			"joins": "tibia के निचले भाग के पिछले हिस्से को fibula के निचले भाग के पिछले हिस्से से।",
+			"does": "निचले tibiofibular joint (syndesmosis) का पिछला लिगामेंट; अगले वाले से ज़्यादा मज़बूत।",
+			"injury": "high-ankle मोच और टखने के फ्रैक्चर में फट जाता है।"
+		},
+		"transverse_tibiofibular": {
+			"joins": "posterior tibiofibular ligament के नीचे, tibia के पिछले भाग को fibula के पिछले भाग से।",
+			"does": "एक गहरी पट्टी, जो टखने के सॉकेट की पिछली दीवार का हिस्सा बनाती है।"
+		},
+		"atfl": {
+			"joins": "lateral malleolus के अगले भाग को talus की गर्दन से।",
+			"does": "पैर को टाँग के नीचे आगे की ओर सरकने और अंदर की ओर मुड़ने से रोकता है। टखने के lateral ligaments में सबसे कमज़ोर।",
+			"injury": "टखना मुड़ने की आम चोट का लिगामेंट: जब पंजा नीचे की ओर तना हो और पैर अंदर की ओर मुड़ जाए, तो सबसे पहले यही फटता है।"
+		},
+		"cfl": {
+			"joins": "lateral malleolus के सिरे को एड़ी की हड्डी की बाहरी ओर से।",
+			"does": "टखने और subtalar joint को पैर के अंदर की ओर मुड़ने से थामे रखता है।",
+			"injury": "पैर के अंदर की ओर मुड़ने वाली गंभीर मोच (inversion sprain) में फटने वाला दूसरा लिगामेंट।"
+		},
+		"ptfl": {
+			"joins": "lateral malleolus के पिछले भाग को talus के पिछले भाग से।",
+			"does": "टखने के lateral ligaments में सबसे मज़बूत; पैर के पीछे की ओर सरकने और मुड़ने को सीमित करता है।",
+			"injury": "केवल गंभीर मोच और जोड़ उतरने पर ही फटता है।"
+		},
+		"deltoid": {
+			"joins": "medial malleolus को talus, एड़ी की हड्डी और navicular से।",
+			"does": "चार पट्टियों का एक पंखा, जो टखने की भीतरी ओर को पैर के बाहर की ओर मुड़ने से थामे रखता है। lateral ligaments से कहीं ज़्यादा मज़बूत।",
+			"injury": "जब पैर बाहर की ओर मुड़ता है (eversion sprain), तो फट जाता है, अक्सर fibula के फ्रैक्चर के साथ।"
+		},
+		"tibionavicular": {
+			"joins": "medial malleolus को navicular से।",
+			"does": "deltoid की अगली पट्टी; spring ligament को भी सहारा देती है।"
+		},
+		"tibiocalcaneal": {
+			"joins": "medial malleolus को एड़ी की हड्डी के sustentaculum tali से।",
+			"does": "deltoid की बीच वाली, खड़ी पट्टी।"
+		},
+		"post_tibiotalar": {
+			"joins": "medial malleolus को talus के पिछले भाग से।",
+			"does": "deltoid की गहरी पिछली पट्टी; सबसे मज़बूत भाग।"
+		},
+		"talocalcaneal_io": {
+			"joins": "दोनों के बीच के sinus tarsi में, talus को एड़ी की हड्डी से।",
+			"does": "subtalar joint का मुख्य बंधन: पैर के अंदर और बाहर की ओर मुड़ते समय talus को एड़ी की हड्डी पर टिकाए रखता है।",
+			"injury": "टखने की मोच में इसमें खिंचाव आता है; टखना मुड़ने के बाद sinus tarsi में लंबे समय तक रहने वाले दर्द का एक कारण।"
+		},
+		"talocalcaneal_ligs": {
+			"joins": "subtalar joint के किनारों के चारों ओर, talus को एड़ी की हड्डी से।",
+			"does": "छोटी पट्टियाँ जो subtalar joint के कैप्सूल को मोटा करती हैं।"
+		},
+		"ant_talocalcaneal": {
+			"joins": "आगे की ओर, talus की गर्दन को एड़ी की हड्डी से।",
+			"does": "subtalar joint के कैप्सूल का हिस्सा।"
+		},
+		"lat_talocalcaneal": {
+			"joins": "talus की बाहरी ओर को एड़ी की हड्डी से।",
+			"does": "subtalar joint के कैप्सूल का हिस्सा; calcaneofibular ligament के बगल में चलता है।"
+		},
+		"med_talocalcaneal": {
+			"joins": "talus की भीतरी ओर को sustentaculum tali से।",
+			"does": "subtalar joint के कैप्सूल का हिस्सा।"
+		},
+		"post_talocalcaneal": {
+			"joins": "talus के पिछले भाग को एड़ी की हड्डी से।",
+			"does": "subtalar joint के कैप्सूल का हिस्सा।"
+		},
+		"spring": {
+			"joins": "एड़ी की हड्डी के sustentaculum tali को navicular से।",
+			"does": "talus के सिर के नीचे एक झोली, जो पैर की भीतरी मेहराब को ऊपर थामे रखती है।",
+			"injury": "वयस्कों के फ्लैट फुट में खिंचकर नाकाम हो जाता है, जिससे मेहराब बैठ जाती है।"
+		},
+		"long_plantar": {
+			"joins": "एड़ी की हड्डी की निचली सतह को cuboid और 2री से 4थी metatarsal तक के आधारों से।",
+			"does": "पैर का सबसे लंबा लिगामेंट: बाहरी मेहराब को थामे रखता है और cuboid के नीचे की नाली को fibularis longus के टेंडन के लिए एक सुरंग में बदल देता है।",
+			"injury": "कूदने वाले खेलों में और फ्लैट फुट में इसमें खिंचाव आता है।"
+		},
+		"short_plantar": {
+			"joins": "long plantar ligament से गहराई में, एड़ी की हड्डी की निचली सतह को cuboid से।",
+			"does": "calcaneocuboid joint पर बाहरी मेहराब को थामे रखता है।",
+			"injury": "long plantar ligament के साथ इसमें भी खिंचाव आता है।"
+		},
+		"bifurcate": {
+			"joins": "एड़ी की हड्डी के ऊपरी भाग को, दो भागों में बँटकर, navicular और cuboid से।",
+			"does": "पैर के ऊपर Y के आकार की एक पट्टी, जो पंजे के बीच वाले भाग को एड़ी से जोड़े रखती है।",
+			"injury": "inversion sprain में फट जाता है; एड़ी की हड्डी के अगले भाग से हड्डी का एक टुकड़ा उखाड़ सकता है।"
+		},
+		"bifurcate_cn": {
+			"joins": "एड़ी की हड्डी को navicular से।",
+			"does": "bifurcate ligament की भीतरी भुजा।"
+		},
+		"bifurcate_cc": {
+			"joins": "एड़ी की हड्डी को cuboid से।",
+			"does": "bifurcate ligament की बाहरी भुजा।"
+		},
+		"dorsal_calcaneocuboid": {
+			"joins": "एड़ी की हड्डी के ऊपरी भाग को cuboid से।",
+			"does": "calcaneocuboid joint के ऊपरी भाग को मोटा करता है।"
+		},
+		"talonavicular": {
+			"joins": "talus की गर्दन को navicular के ऊपरी भाग से।",
+			"does": "talonavicular joint के ऊपरी भाग को मोटा करता है।"
+		},
+		"cuboideonavicular": {
+			"joins": "cuboid को navicular से, ऊपर और नीचे।",
+			"does": "पंजे के बीच वाले भाग की इन दो हड्डियों को पैर के आर-पार आपस में जोड़े रखते हैं।"
+		},
+		"dorsal_cuboideonavicular": {
+			"joins": "ऊपर की ओर, cuboid को navicular से।",
+			"does": "cuboideonavicular ligaments का हिस्सा।"
+		},
+		"plantar_cuboideonavicular": {
+			"joins": "नीचे की ओर, cuboid को navicular से।",
+			"does": "cuboideonavicular ligaments का हिस्सा।"
+		},
+		"cuneocuboid": {
+			"joins": "lateral cuneiform को cuboid से: ऊपर, नीचे और बीच में।",
+			"does": "lateral cuneiform को cuboid से जोड़े रखते हैं।"
+		},
+		"dorsal_cuneocuboid": {
+			"joins": "ऊपर की ओर, lateral cuneiform को cuboid से।",
+			"does": "cuneocuboid ligaments का हिस्सा।"
+		},
+		"plantar_cuneocuboid": {
+			"joins": "नीचे की ओर, lateral cuneiform को cuboid से।",
+			"does": "cuneocuboid ligaments का हिस्सा।"
+		},
+		"io_cuneocuboid": {
+			"joins": "lateral cuneiform और cuboid की आमने-सामने की सतहों को।",
+			"does": "दोनों हड्डियों के बीच का गहरा बंधन।"
+		},
+		"cuneonavicular": {
+			"joins": "navicular को तीनों cuneiforms से, ऊपर और नीचे।",
+			"does": "cuneiforms को navicular के अगले भाग पर टिकाए रखते हैं।"
+		},
+		"dorsal_cuneonavicular": {
+			"joins": "ऊपर की ओर, navicular को cuneiforms से।",
+			"does": "cuneonavicular ligaments का हिस्सा।"
+		},
+		"plantar_cuneonavicular": {
+			"joins": "नीचे की ओर, navicular को cuneiforms से।",
+			"does": "cuneonavicular ligaments का हिस्सा।"
+		},
+		"intercuneiform": {
+			"joins": "तीनों cuneiforms को आपस में।",
+			"does": "पैर की मेहराब के आर-पार, पच्चर के आकार की तीनों cuneiforms को आपस में जोड़े रखते हैं।"
+		},
+		"dorsal_intercuneiform": {
+			"joins": "ऊपर की ओर, cuneiforms को आपस में।",
+			"does": "intercuneiform ligaments का हिस्सा।"
+		},
+		"plantar_intercuneiform": {
+			"joins": "नीचे की ओर, cuneiforms को आपस में।",
+			"does": "intercuneiform ligaments का हिस्सा।"
+		},
+		"io_intercuneiform": {
+			"joins": "cuneiforms की आमने-सामने की सतहों को।",
+			"does": "cuneiforms के बीच गहरे बंधन।"
+		},
+		"tmt_ligs": {
+			"joins": "cuneiforms और cuboid को metatarsals के आधारों से, ऊपर और नीचे।",
+			"does": "Lisfranc joint line पर metatarsals को पंजे के बीच वाले भाग से जोड़े रखते हैं।",
+			"injury": "जब पैर कुचल जाए, या पैर की उँगलियाँ ज़मीन पर टिकी रहते हुए पैर मुड़ जाए, तो इनमें मोच आती है या ये फट जाते हैं (Lisfranc injury)।"
+		},
+		"dorsal_tmt": {
+			"joins": "ऊपर की ओर, पंजे के बीच वाले भाग की हड्डियों को metatarsal आधारों से।",
+			"does": "tarsometatarsal ligaments का हिस्सा।"
+		},
+		"plantar_tmt": {
+			"joins": "नीचे की ओर, पंजे के बीच वाले भाग की हड्डियों को metatarsal आधारों से।",
+			"does": "tarsometatarsal ligaments का हिस्सा।"
+		},
+		"lisfranc": {
+			"joins": "हड्डियों के बीच, cuneiforms को metatarsals के आधारों से।",
+			"does": "Lisfranc ligament medial cuneiform से 2री metatarsal के आधार तक जाता है। 1ली और 2री metatarsal के आधारों को कोई लिगामेंट नहीं जोड़ता, इसलिए यही पंजे के बीच वाले भाग का मुख्य बंधन है।",
+			"injury": "Lisfranc injury: पैर की उँगलियाँ ज़मीन पर टिकी रहते हुए पैर का मुड़ना, या कुचल जाना। एक्स-रे पर आसानी से छूट जाती है, और छूट जाए तो अक्षम कर देने वाली होती है।"
+		},
+		"intermetatarsal": {
+			"joins": "2री से 5वीं metatarsal तक के आधारों को आपस में।",
+			"does": "metatarsal आधारों को आपस में बाँधते हैं।"
+		},
+		"dorsal_metatarsal": {
+			"joins": "metatarsal आधारों की ऊपरी सतहों को।",
+			"does": "intermetatarsal ligaments का हिस्सा।"
+		},
+		"plantar_metatarsal": {
+			"joins": "metatarsal आधारों की निचली सतहों को।",
+			"does": "intermetatarsal ligaments का हिस्सा।"
+		},
+		"io_metatarsal": {
+			"joins": "metatarsal आधारों की आमने-सामने की सतहों को।",
+			"does": "metatarsal आधारों के बीच गहरे बंधन।"
+		},
+		"deep_transverse_metatarsal": {
+			"joins": "पंजे के गद्दे के आर-पार, पाँचों metatarsals के सिरों को।",
+			"does": "पंजे के गद्दे को एकजुट रखता है, ताकि metatarsals के सिरे फैलकर अलग न हो सकें।",
+			"injury": "फैले हुए पंजे (splayfoot) में खिंच जाता है; इसके नीचे से गुज़रने वाली पैर की उँगली की एक तंत्रिका दब सकती है (Morton’s neuroma)।"
+		},
+		"intersesamoid": {
+			"joins": "पैर के अंगूठे के नीचे की दोनों sesamoid हड्डियों को।",
+			"does": "1ली metatarsal के सिर के नीचे, sesamoids को उनकी नाली में आपस में जोड़े रखता है।"
+		},
+		"mtp_capsules": {
+			"joins": "metatarsals के सिरों को पैर की उँगलियों की पहली हड्डियों के आधारों से।",
+			"does": "पैर की उँगलियों के आधार वाले जोड़ों को घेरते हैं।"
+		},
+		"collateral_mtp": {
+			"joins": "हर metatarsal के सिर के किनारों को पैर की उँगली की पहली हड्डी के आधार से।",
+			"does": "पैर की उँगलियों के आधार वाले जोड़ों को अगल-बगल की हरकत के विरुद्ध स्थिर रखते हैं।",
+			"injury": "जब पैर का अंगूठा ज़बरदस्ती ऊपर की ओर मुड़ता है, तो अंगूठे वाले लिगामेंट में plantar plate के साथ मोच आ सकती है (turf toe)।"
+		},
+		"plantar_mtp": {
+			"joins": "हर metatarsal के सिर की निचली सतह को पैर की उँगली के आधार से।",
+			"does": "मोटी प्लेटें जो पैर की उँगलियों को बहुत ज़्यादा पीछे की ओर मुड़ने से रोकती हैं; अंगूठे वाली प्लेट में sesamoid हड्डियाँ होती हैं।",
+			"injury": "turf toe में अंगूठे वाली प्लेट फट जाती है; छोटी उँगलियों में इसके फटने से उँगली धीरे-धीरे अपनी सीध से हट जाती है।"
+		},
+		"ip_capsule_great_toe": {
+			"joins": "पैर के अंगूठे की दोनों हड्डियों को।",
+			"does": "पैर के अंगूठे के इकलौते जोड़ को घेरता है।"
+		},
+		"pip_capsules_foot": {
+			"joins": "पैर की उँगलियों की पहली हड्डियों को दूसरी हड्डियों से।",
+			"does": "पैर की उँगलियों के बीच वाले जोड़ों को घेरते हैं।"
+		},
+		"dip_capsules_foot": {
+			"joins": "पैर की उँगलियों की दूसरी हड्डियों को सिरे वाली हड्डियों से।",
+			"does": "पैर की उँगलियों के सिरे वाले जोड़ों को घेरते हैं।"
+		},
+		"collateral_ip_foot": {
+			"joins": "पैर की उँगली के हर जोड़ के दोनों किनारे।",
+			"does": "पैर की उँगलियों के जोड़ों को शुद्ध कब्ज़े बनाते हैं।"
+		},
+		"plantar_ip_foot": {
+			"joins": "पैर की उँगली के हर जोड़ की निचली ओर।",
+			"does": "मोटी प्लेटें जो पैर की उँगलियों को पीछे की ओर मुड़ने से रोकती हैं।"
+		}
+	}
+}

@@ -1,0 +1,1007 @@
+{
+	"ui": {
+		"canvas_aria": "Scheletro in 3D. Trascina per ruotare, scorri o pizzica per lo zoom, clicca un osso per selezionarlo.",
+		"loading_name": "Scheletro",
+		"sub": "Impara tutte le ossa del corpo",
+		"review_hint": "Clicca un osso per vederne il nome.",
+		"voice_title": "Comandi vocali (V), solo in inglese. Di’ una zona, come “left foot”, “spine” o “whole body”.",
+		"left_title": "La sinistra dello scheletro stesso",
+		"right_title": "La destra dello scheletro stesso",
+		"look_left_title": "Guarda il lato sinistro dello scheletro",
+		"look_right_title": "Guarda il lato destro dello scheletro",
+		"xray_title": "Guarda attraverso le ossa e clicca quelle nascoste dentro altre (X)",
+		"peel_title": "Clicca un osso per nasconderlo e vedere cosa c’è sotto. Maiusc+clic fa lo stesso.",
+		"view_hint_narrow": "Lo zoom sposta solo la telecamera; il quiz continua. Raggi X ti fa toccare le ossa nascoste dentro altre. La modalità nascondi nasconde l’osso che tocchi.",
+		"bones": "Ossa",
+		"set_names": "60 nomi",
+		"set_all": "Tutte le 206",
+		"set_hint_names": "I 60 nomi di osso diversi. Un nome che più ossa condividono (costole, vertebre, falangi, uno sinistro e uno destro) viene chiesto una volta sola.",
+		"set_hint_all": "Tutte le 206 ossa una per una: ogni costola, ogni vertebra e ogni falange, a sinistra e a destra.",
+		"find_bone": "Trova un osso",
+		"search_ph": "es. uncinato, 7ª costa, T4",
+		"what_all": "Passare a tutte le 206 ossa",
+		"what_names": "Passare ai 60 nomi",
+		"ctx_tooth": "È un dente. I denti non sono ossa, quindi non fanno parte delle 206.",
+		"ctx_cartilage": "È una cartilagine costale, che unisce una costa allo sterno. Non è osso.",
+		"ctx_disc": "È un disco di cartilagine tra due ossa, non un osso.",
+		"ctx_other": "Non è una delle 206 ossa.",
+		"thats_the_reveal": "Hai cliccato: {name}. Clicca l’osso che si illumina.",
+		"show_hidden": {
+			"one": "Mostra {n} osso nascosto",
+			"other": "Mostra {n} ossa nascoste"
+		},
+		"zoom_head": "Testa",
+		"zoom_ears": "Orecchie",
+		"zoom_spine": "Colonna",
+		"zoom_ribcage": "Torace",
+		"zoom_cervical": "Colonna cervicale",
+		"zoom_thoracic": "Colonna toracica",
+		"zoom_lumbar": "Colonna lombare",
+		"one_ear": [
+			"Orecchio sinistro",
+			"Orecchio destro"
+		],
+		"voice_listening": "In ascolto… di’ “left foot”, “spine”, “whole body”",
+		"study_meta": "{i} di {n} · ← → per spostarti, o clicca un osso",
+		"no_bones": "Nessun osso in questa selezione",
+		"reveal_eyebrow": "Eccolo. Clicca l’osso che si illumina",
+		"hint_study": "Scorri le ossa con le frecce o clicca un osso per vederne il nome. Senza punteggio.",
+		"hint_practice": "Trova ogni osso. Gli errori tornano qualche domanda dopo finché non rispondi giusto.",
+		"hint_test": "Ogni osso una volta, a tempo, senza aiuti. Il tuo record è salvato in questo browser.",
+		"hints_hint_on": "I nomi includono aiuti di tutti i giorni, come “Fibula (perone)” e “5º metacarpo (mignolo)”.",
+		"hints_hint_off": "Solo nomi tecnici, come “Fibula” e “Falange distale del 5º dito del piede”. Le dita si contano dal pollice e dall’alluce (1º).",
+		"toast_hints_off": "Suggerimenti disattivati: solo nomi tecnici",
+		"peel_on": "Modalità nascondi attiva: cliccando un osso lo nascondi.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (di nuovo per sinistra, poi destra) · <kbd>Esc</kbd> togli selezione, poi allontana · <kbd>V</kbd> comandi vocali · <kbd>H</kbd> suggerimenti · <kbd>X</kbd> raggi X · <kbd>C</kbd> vista pulita · <kbd>R</kbd> reimposta vista"
+	},
+	"units": {
+		"frontal": [
+			"Osso frontale"
+		],
+		"parietal_l": [
+			"Osso parietale sinistro"
+		],
+		"parietal_r": [
+			"Osso parietale destro"
+		],
+		"temporal_l": [
+			"Osso temporale sinistro"
+		],
+		"temporal_r": [
+			"Osso temporale destro"
+		],
+		"occipital": [
+			"Osso occipitale"
+		],
+		"sphenoid": [
+			"Osso sfenoide"
+		],
+		"ethmoid": [
+			"Osso etmoide"
+		],
+		"nasal_l": [
+			"Osso nasale sinistro"
+		],
+		"nasal_r": [
+			"Osso nasale destro"
+		],
+		"lacrimal_l": [
+			"Osso lacrimale sinistro"
+		],
+		"lacrimal_r": [
+			"Osso lacrimale destro"
+		],
+		"zygomatic_l": [
+			"Osso zigomatico sinistro (zigomo)",
+			"Osso zigomatico sinistro"
+		],
+		"zygomatic_r": [
+			"Osso zigomatico destro (zigomo)",
+			"Osso zigomatico destro"
+		],
+		"maxilla_l": [
+			"Osso mascellare sinistro (mascella)",
+			"Osso mascellare sinistro"
+		],
+		"maxilla_r": [
+			"Osso mascellare destro (mascella)",
+			"Osso mascellare destro"
+		],
+		"palatine_l": [
+			"Osso palatino sinistro"
+		],
+		"palatine_r": [
+			"Osso palatino destro"
+		],
+		"inf_concha_l": [
+			"Cornetto nasale inferiore sinistro"
+		],
+		"inf_concha_r": [
+			"Cornetto nasale inferiore destro"
+		],
+		"vomer": [
+			"Vomere"
+		],
+		"mandible": [
+			"Mandibola"
+		],
+		"hyoid": [
+			"Osso ioide"
+		],
+		"malleus_l": [
+			"Martello sinistro"
+		],
+		"incus_l": [
+			"Incudine sinistra"
+		],
+		"stapes_l": [
+			"Staffa sinistra"
+		],
+		"malleus_r": [
+			"Martello destro"
+		],
+		"incus_r": [
+			"Incudine destra"
+		],
+		"stapes_r": [
+			"Staffa destra"
+		],
+		"c1": [
+			"Atlante (C1)"
+		],
+		"c2": [
+			"Epistrofeo (C2, asse)",
+			"Epistrofeo (C2)"
+		],
+		"c3": [
+			"Vertebra C3"
+		],
+		"c4": [
+			"Vertebra C4"
+		],
+		"c5": [
+			"Vertebra C5"
+		],
+		"c6": [
+			"Vertebra C6"
+		],
+		"c7": [
+			"Vertebra C7"
+		],
+		"t1": [
+			"Vertebra T1"
+		],
+		"t2": [
+			"Vertebra T2"
+		],
+		"t3": [
+			"Vertebra T3"
+		],
+		"t4": [
+			"Vertebra T4"
+		],
+		"t5": [
+			"Vertebra T5"
+		],
+		"t6": [
+			"Vertebra T6"
+		],
+		"t7": [
+			"Vertebra T7"
+		],
+		"t8": [
+			"Vertebra T8"
+		],
+		"t9": [
+			"Vertebra T9"
+		],
+		"t10": [
+			"Vertebra T10"
+		],
+		"t11": [
+			"Vertebra T11"
+		],
+		"t12": [
+			"Vertebra T12"
+		],
+		"l1": [
+			"Vertebra L1"
+		],
+		"l2": [
+			"Vertebra L2"
+		],
+		"l3": [
+			"Vertebra L3"
+		],
+		"l4": [
+			"Vertebra L4"
+		],
+		"l5": [
+			"Vertebra L5"
+		],
+		"sternum": [
+			"Sterno"
+		],
+		"rib1_l": [
+			"1ª costa sinistra"
+		],
+		"rib1_r": [
+			"1ª costa destra"
+		],
+		"rib2_l": [
+			"2ª costa sinistra"
+		],
+		"rib2_r": [
+			"2ª costa destra"
+		],
+		"rib3_l": [
+			"3ª costa sinistra"
+		],
+		"rib3_r": [
+			"3ª costa destra"
+		],
+		"rib4_l": [
+			"4ª costa sinistra"
+		],
+		"rib4_r": [
+			"4ª costa destra"
+		],
+		"rib5_l": [
+			"5ª costa sinistra"
+		],
+		"rib5_r": [
+			"5ª costa destra"
+		],
+		"rib6_l": [
+			"6ª costa sinistra"
+		],
+		"rib6_r": [
+			"6ª costa destra"
+		],
+		"rib7_l": [
+			"7ª costa sinistra"
+		],
+		"rib7_r": [
+			"7ª costa destra"
+		],
+		"rib8_l": [
+			"8ª costa sinistra"
+		],
+		"rib8_r": [
+			"8ª costa destra"
+		],
+		"rib9_l": [
+			"9ª costa sinistra"
+		],
+		"rib9_r": [
+			"9ª costa destra"
+		],
+		"rib10_l": [
+			"10ª costa sinistra"
+		],
+		"rib10_r": [
+			"10ª costa destra"
+		],
+		"rib11_l": [
+			"11ª costa sinistra"
+		],
+		"rib11_r": [
+			"11ª costa destra"
+		],
+		"rib12_l": [
+			"12ª costa sinistra"
+		],
+		"rib12_r": [
+			"12ª costa destra"
+		],
+		"hip_l": [
+			"Osso dell’anca sinistro (osso coxale)",
+			"Osso dell’anca sinistro"
+		],
+		"hip_r": [
+			"Osso dell’anca destro (osso coxale)",
+			"Osso dell’anca destro"
+		],
+		"sacrum": [
+			"Osso sacro"
+		],
+		"coccyx": [
+			"Coccige"
+		],
+		"clavicle_l": [
+			"Clavicola sinistra"
+		],
+		"clavicle_r": [
+			"Clavicola destra"
+		],
+		"scapula_l": [
+			"Scapola sinistra"
+		],
+		"scapula_r": [
+			"Scapola destra"
+		],
+		"humerus_l": [
+			"Omero sinistro"
+		],
+		"humerus_r": [
+			"Omero destro"
+		],
+		"radius_l": [
+			"Radio sinistro"
+		],
+		"radius_r": [
+			"Radio destro"
+		],
+		"ulna_l": [
+			"Ulna sinistra"
+		],
+		"ulna_r": [
+			"Ulna destra"
+		],
+		"scaphoid_l": [
+			"Scafoide sinistro"
+		],
+		"lunate_l": [
+			"Semilunare sinistro"
+		],
+		"triquetrum_l": [
+			"Piramidale sinistro"
+		],
+		"pisiform_l": [
+			"Pisiforme sinistro"
+		],
+		"hamate_l": [
+			"Uncinato sinistro"
+		],
+		"capitate_l": [
+			"Capitato sinistro"
+		],
+		"trapezoid_l": [
+			"Trapezoide sinistro"
+		],
+		"trapezium_l": [
+			"Trapezio sinistro"
+		],
+		"mc1_l": [
+			"1º metacarpo sinistro (pollice)",
+			"1º metacarpo sinistro"
+		],
+		"mc2_l": [
+			"2º metacarpo sinistro (indice)",
+			"2º metacarpo sinistro"
+		],
+		"mc3_l": [
+			"3º metacarpo sinistro (medio)",
+			"3º metacarpo sinistro"
+		],
+		"mc4_l": [
+			"4º metacarpo sinistro (anulare)",
+			"4º metacarpo sinistro"
+		],
+		"mc5_l": [
+			"5º metacarpo sinistro (mignolo)",
+			"5º metacarpo sinistro"
+		],
+		"pph1_hand_l": [
+			"Falange prossimale sinistra — pollice",
+			"Falange prossimale sinistra del 1º dito"
+		],
+		"pph2_hand_l": [
+			"Falange prossimale sinistra — indice",
+			"Falange prossimale sinistra del 2º dito"
+		],
+		"pph3_hand_l": [
+			"Falange prossimale sinistra — medio",
+			"Falange prossimale sinistra del 3º dito"
+		],
+		"pph4_hand_l": [
+			"Falange prossimale sinistra — anulare",
+			"Falange prossimale sinistra del 4º dito"
+		],
+		"pph5_hand_l": [
+			"Falange prossimale sinistra — mignolo",
+			"Falange prossimale sinistra del 5º dito"
+		],
+		"mph2_hand_l": [
+			"Falange media sinistra — indice",
+			"Falange media sinistra del 2º dito"
+		],
+		"mph3_hand_l": [
+			"Falange media sinistra — medio",
+			"Falange media sinistra del 3º dito"
+		],
+		"mph4_hand_l": [
+			"Falange media sinistra — anulare",
+			"Falange media sinistra del 4º dito"
+		],
+		"mph5_hand_l": [
+			"Falange media sinistra — mignolo",
+			"Falange media sinistra del 5º dito"
+		],
+		"dph1_hand_l": [
+			"Falange distale sinistra — pollice",
+			"Falange distale sinistra del 1º dito"
+		],
+		"dph2_hand_l": [
+			"Falange distale sinistra — indice",
+			"Falange distale sinistra del 2º dito"
+		],
+		"dph3_hand_l": [
+			"Falange distale sinistra — medio",
+			"Falange distale sinistra del 3º dito"
+		],
+		"dph4_hand_l": [
+			"Falange distale sinistra — anulare",
+			"Falange distale sinistra del 4º dito"
+		],
+		"dph5_hand_l": [
+			"Falange distale sinistra — mignolo",
+			"Falange distale sinistra del 5º dito"
+		],
+		"scaphoid_r": [
+			"Scafoide destro"
+		],
+		"lunate_r": [
+			"Semilunare destro"
+		],
+		"triquetrum_r": [
+			"Piramidale destro"
+		],
+		"pisiform_r": [
+			"Pisiforme destro"
+		],
+		"hamate_r": [
+			"Uncinato destro"
+		],
+		"capitate_r": [
+			"Capitato destro"
+		],
+		"trapezoid_r": [
+			"Trapezoide destro"
+		],
+		"trapezium_r": [
+			"Trapezio destro"
+		],
+		"mc1_r": [
+			"1º metacarpo destro (pollice)",
+			"1º metacarpo destro"
+		],
+		"mc2_r": [
+			"2º metacarpo destro (indice)",
+			"2º metacarpo destro"
+		],
+		"mc3_r": [
+			"3º metacarpo destro (medio)",
+			"3º metacarpo destro"
+		],
+		"mc4_r": [
+			"4º metacarpo destro (anulare)",
+			"4º metacarpo destro"
+		],
+		"mc5_r": [
+			"5º metacarpo destro (mignolo)",
+			"5º metacarpo destro"
+		],
+		"pph1_hand_r": [
+			"Falange prossimale destra — pollice",
+			"Falange prossimale destra del 1º dito"
+		],
+		"pph2_hand_r": [
+			"Falange prossimale destra — indice",
+			"Falange prossimale destra del 2º dito"
+		],
+		"pph3_hand_r": [
+			"Falange prossimale destra — medio",
+			"Falange prossimale destra del 3º dito"
+		],
+		"pph4_hand_r": [
+			"Falange prossimale destra — anulare",
+			"Falange prossimale destra del 4º dito"
+		],
+		"pph5_hand_r": [
+			"Falange prossimale destra — mignolo",
+			"Falange prossimale destra del 5º dito"
+		],
+		"mph2_hand_r": [
+			"Falange media destra — indice",
+			"Falange media destra del 2º dito"
+		],
+		"mph3_hand_r": [
+			"Falange media destra — medio",
+			"Falange media destra del 3º dito"
+		],
+		"mph4_hand_r": [
+			"Falange media destra — anulare",
+			"Falange media destra del 4º dito"
+		],
+		"mph5_hand_r": [
+			"Falange media destra — mignolo",
+			"Falange media destra del 5º dito"
+		],
+		"dph1_hand_r": [
+			"Falange distale destra — pollice",
+			"Falange distale destra del 1º dito"
+		],
+		"dph2_hand_r": [
+			"Falange distale destra — indice",
+			"Falange distale destra del 2º dito"
+		],
+		"dph3_hand_r": [
+			"Falange distale destra — medio",
+			"Falange distale destra del 3º dito"
+		],
+		"dph4_hand_r": [
+			"Falange distale destra — anulare",
+			"Falange distale destra del 4º dito"
+		],
+		"dph5_hand_r": [
+			"Falange distale destra — mignolo",
+			"Falange distale destra del 5º dito"
+		],
+		"femur_l": [
+			"Femore sinistro"
+		],
+		"femur_r": [
+			"Femore destro"
+		],
+		"patella_l": [
+			"Rotula sinistra"
+		],
+		"patella_r": [
+			"Rotula destra"
+		],
+		"tibia_l": [
+			"Tibia sinistra (stinco)",
+			"Tibia sinistra"
+		],
+		"tibia_r": [
+			"Tibia destra (stinco)",
+			"Tibia destra"
+		],
+		"fibula_l": [
+			"Fibula sinistra (perone)",
+			"Fibula sinistra"
+		],
+		"fibula_r": [
+			"Fibula destra (perone)",
+			"Fibula destra"
+		],
+		"talus_l": [
+			"Astragalo sinistro (talo)",
+			"Astragalo sinistro"
+		],
+		"calcaneus_l": [
+			"Calcagno sinistro"
+		],
+		"navicular_l": [
+			"Navicolare sinistro"
+		],
+		"med_cuneiform_l": [
+			"Cuneiforme mediale sinistro"
+		],
+		"int_cuneiform_l": [
+			"Cuneiforme intermedio sinistro"
+		],
+		"lat_cuneiform_l": [
+			"Cuneiforme laterale sinistro"
+		],
+		"cuboid_l": [
+			"Cuboide sinistro"
+		],
+		"mt1_l": [
+			"1º metatarso sinistro (alluce)",
+			"1º metatarso sinistro"
+		],
+		"mt2_l": [
+			"2º metatarso sinistro (2º dito del piede)",
+			"2º metatarso sinistro"
+		],
+		"mt3_l": [
+			"3º metatarso sinistro (3º dito del piede)",
+			"3º metatarso sinistro"
+		],
+		"mt4_l": [
+			"4º metatarso sinistro (4º dito del piede)",
+			"4º metatarso sinistro"
+		],
+		"mt5_l": [
+			"5º metatarso sinistro (mignolo del piede)",
+			"5º metatarso sinistro"
+		],
+		"pph1_foot_l": [
+			"Falange prossimale sinistra — alluce",
+			"Falange prossimale sinistra del 1º dito del piede"
+		],
+		"pph2_foot_l": [
+			"Falange prossimale sinistra — 2º dito del piede",
+			"Falange prossimale sinistra del 2º dito del piede"
+		],
+		"pph3_foot_l": [
+			"Falange prossimale sinistra — 3º dito del piede",
+			"Falange prossimale sinistra del 3º dito del piede"
+		],
+		"pph4_foot_l": [
+			"Falange prossimale sinistra — 4º dito del piede",
+			"Falange prossimale sinistra del 4º dito del piede"
+		],
+		"pph5_foot_l": [
+			"Falange prossimale sinistra — mignolo del piede",
+			"Falange prossimale sinistra del 5º dito del piede"
+		],
+		"mph2_foot_l": [
+			"Falange media sinistra — 2º dito del piede",
+			"Falange media sinistra del 2º dito del piede"
+		],
+		"mph3_foot_l": [
+			"Falange media sinistra — 3º dito del piede",
+			"Falange media sinistra del 3º dito del piede"
+		],
+		"mph4_foot_l": [
+			"Falange media sinistra — 4º dito del piede",
+			"Falange media sinistra del 4º dito del piede"
+		],
+		"mph5_foot_l": [
+			"Falange media sinistra — mignolo del piede",
+			"Falange media sinistra del 5º dito del piede"
+		],
+		"dph1_foot_l": [
+			"Falange distale sinistra — alluce",
+			"Falange distale sinistra del 1º dito del piede"
+		],
+		"dph2_foot_l": [
+			"Falange distale sinistra — 2º dito del piede",
+			"Falange distale sinistra del 2º dito del piede"
+		],
+		"dph3_foot_l": [
+			"Falange distale sinistra — 3º dito del piede",
+			"Falange distale sinistra del 3º dito del piede"
+		],
+		"dph4_foot_l": [
+			"Falange distale sinistra — 4º dito del piede",
+			"Falange distale sinistra del 4º dito del piede"
+		],
+		"dph5_foot_l": [
+			"Falange distale sinistra — mignolo del piede",
+			"Falange distale sinistra del 5º dito del piede"
+		],
+		"talus_r": [
+			"Astragalo destro (talo)",
+			"Astragalo destro"
+		],
+		"calcaneus_r": [
+			"Calcagno destro"
+		],
+		"navicular_r": [
+			"Navicolare destro"
+		],
+		"med_cuneiform_r": [
+			"Cuneiforme mediale destro"
+		],
+		"int_cuneiform_r": [
+			"Cuneiforme intermedio destro"
+		],
+		"lat_cuneiform_r": [
+			"Cuneiforme laterale destro"
+		],
+		"cuboid_r": [
+			"Cuboide destro"
+		],
+		"mt1_r": [
+			"1º metatarso destro (alluce)",
+			"1º metatarso destro"
+		],
+		"mt2_r": [
+			"2º metatarso destro (2º dito del piede)",
+			"2º metatarso destro"
+		],
+		"mt3_r": [
+			"3º metatarso destro (3º dito del piede)",
+			"3º metatarso destro"
+		],
+		"mt4_r": [
+			"4º metatarso destro (4º dito del piede)",
+			"4º metatarso destro"
+		],
+		"mt5_r": [
+			"5º metatarso destro (mignolo del piede)",
+			"5º metatarso destro"
+		],
+		"pph1_foot_r": [
+			"Falange prossimale destra — alluce",
+			"Falange prossimale destra del 1º dito del piede"
+		],
+		"pph2_foot_r": [
+			"Falange prossimale destra — 2º dito del piede",
+			"Falange prossimale destra del 2º dito del piede"
+		],
+		"pph3_foot_r": [
+			"Falange prossimale destra — 3º dito del piede",
+			"Falange prossimale destra del 3º dito del piede"
+		],
+		"pph4_foot_r": [
+			"Falange prossimale destra — 4º dito del piede",
+			"Falange prossimale destra del 4º dito del piede"
+		],
+		"pph5_foot_r": [
+			"Falange prossimale destra — mignolo del piede",
+			"Falange prossimale destra del 5º dito del piede"
+		],
+		"mph2_foot_r": [
+			"Falange media destra — 2º dito del piede",
+			"Falange media destra del 2º dito del piede"
+		],
+		"mph3_foot_r": [
+			"Falange media destra — 3º dito del piede",
+			"Falange media destra del 3º dito del piede"
+		],
+		"mph4_foot_r": [
+			"Falange media destra — 4º dito del piede",
+			"Falange media destra del 4º dito del piede"
+		],
+		"mph5_foot_r": [
+			"Falange media destra — mignolo del piede",
+			"Falange media destra del 5º dito del piede"
+		],
+		"dph1_foot_r": [
+			"Falange distale destra — alluce",
+			"Falange distale destra del 1º dito del piede"
+		],
+		"dph2_foot_r": [
+			"Falange distale destra — 2º dito del piede",
+			"Falange distale destra del 2º dito del piede"
+		],
+		"dph3_foot_r": [
+			"Falange distale destra — 3º dito del piede",
+			"Falange distale destra del 3º dito del piede"
+		],
+		"dph4_foot_r": [
+			"Falange distale destra — 4º dito del piede",
+			"Falange distale destra del 4º dito del piede"
+		],
+		"dph5_foot_r": [
+			"Falange distale destra — mignolo del piede",
+			"Falange distale destra del 5º dito del piede"
+		]
+	},
+	"groups": {
+		"frontal": [
+			"Osso frontale"
+		],
+		"parietal": [
+			"Osso parietale"
+		],
+		"temporal": [
+			"Osso temporale"
+		],
+		"occipital": [
+			"Osso occipitale"
+		],
+		"sphenoid": [
+			"Osso sfenoide"
+		],
+		"ethmoid": [
+			"Osso etmoide"
+		],
+		"nasal": [
+			"Osso nasale"
+		],
+		"lacrimal": [
+			"Osso lacrimale"
+		],
+		"zygomatic": [
+			"Osso zigomatico (zigomo)",
+			"Osso zigomatico"
+		],
+		"maxilla": [
+			"Osso mascellare (mascella)",
+			"Osso mascellare"
+		],
+		"palatine": [
+			"Osso palatino"
+		],
+		"inf_concha": [
+			"Cornetto nasale inferiore"
+		],
+		"vomer": [
+			"Vomere"
+		],
+		"mandible": [
+			"Mandibola"
+		],
+		"hyoid": [
+			"Osso ioide"
+		],
+		"malleus": [
+			"Martello"
+		],
+		"incus": [
+			"Incudine"
+		],
+		"stapes": [
+			"Staffa"
+		],
+		"atlas": [
+			"Atlante (C1)"
+		],
+		"axis": [
+			"Epistrofeo (C2, asse)",
+			"Epistrofeo (C2)"
+		],
+		"cervical": [
+			"Vertebra cervicale (C3–C7)"
+		],
+		"thoracic": [
+			"Vertebra toracica (T1–T12)"
+		],
+		"lumbar": [
+			"Vertebra lombare (L1–L5)"
+		],
+		"sternum": [
+			"Sterno"
+		],
+		"rib": [
+			"Costa (costola)",
+			"Costa"
+		],
+		"hip": [
+			"Osso dell’anca (osso coxale)",
+			"Osso dell’anca"
+		],
+		"sacrum": [
+			"Osso sacro"
+		],
+		"coccyx": [
+			"Coccige"
+		],
+		"clavicle": [
+			"Clavicola"
+		],
+		"scapula": [
+			"Scapola"
+		],
+		"humerus": [
+			"Omero"
+		],
+		"radius": [
+			"Radio"
+		],
+		"ulna": [
+			"Ulna"
+		],
+		"scaphoid": [
+			"Scafoide"
+		],
+		"lunate": [
+			"Semilunare"
+		],
+		"triquetrum": [
+			"Piramidale"
+		],
+		"pisiform": [
+			"Pisiforme"
+		],
+		"hamate": [
+			"Uncinato"
+		],
+		"capitate": [
+			"Capitato"
+		],
+		"trapezoid": [
+			"Trapezoide"
+		],
+		"trapezium": [
+			"Trapezio"
+		],
+		"metacarpal": [
+			"Metacarpo"
+		],
+		"proximal_ph_hand": [
+			"Falange prossimale (mano)"
+		],
+		"middle_ph_hand": [
+			"Falange media (mano)"
+		],
+		"distal_ph_hand": [
+			"Falange distale (mano)"
+		],
+		"femur": [
+			"Femore"
+		],
+		"patella": [
+			"Rotula"
+		],
+		"tibia": [
+			"Tibia (stinco)",
+			"Tibia"
+		],
+		"fibula": [
+			"Fibula (perone)",
+			"Fibula"
+		],
+		"talus": [
+			"Astragalo (talo)",
+			"Astragalo"
+		],
+		"calcaneus": [
+			"Calcagno"
+		],
+		"navicular": [
+			"Navicolare"
+		],
+		"med_cuneiform": [
+			"Cuneiforme mediale"
+		],
+		"int_cuneiform": [
+			"Cuneiforme intermedio"
+		],
+		"lat_cuneiform": [
+			"Cuneiforme laterale"
+		],
+		"cuboid": [
+			"Cuboide"
+		],
+		"metatarsal": [
+			"Metatarso"
+		],
+		"proximal_ph_foot": [
+			"Falange prossimale (piede)"
+		],
+		"middle_ph_foot": [
+			"Falange media (piede)"
+		],
+		"distal_ph_foot": [
+			"Falange distale (piede)"
+		]
+	},
+	"regions": {
+		"head": "Testa",
+		"torso": "Tronco",
+		"arm": "Braccio",
+		"hand": "Mano",
+		"leg": "Gamba",
+		"foot": "Piede"
+	},
+	"subs": {
+		"cranium": "Cranio",
+		"face": "Viso e mandibola",
+		"ear": "Orecchio",
+		"spine": "Colonna vertebrale",
+		"ribcage": "Gabbia toracica",
+		"pelvis": "Bacino",
+		"shoulder": "Spalla",
+		"armbones": "Braccio e avambraccio",
+		"carpals": "Carpo (polso)",
+		"metacarpals": "Metacarpo (palmo)",
+		"fingers": "Dita",
+		"thigh": "Coscia e ginocchio",
+		"lowerleg": "Gamba (sotto il ginocchio)",
+		"tarsals": "Tarso (caviglia)",
+		"metatarsals": "Metatarso",
+		"toes": "Dita del piede"
+	},
+	"tips": {
+		"all": "206 ossa in uno scheletro adulto tipico.",
+		"head": "29 ossa: 22 nel cranio, 6 nelle orecchie, più l’osso ioide.",
+		"cranium": "Il cranio ha 8 ossa: frontale, occipitale, sfenoide, etmoide, più due parietali e due temporali.",
+		"face": "14 ossa nel viso: nasali, lacrimali, zigomatici, mascellari, palatini e cornetti nasali inferiori (a coppie), più il vomere e la mandibola. L’osso ioide sta sotto la mandibola e non tocca nessun altro osso.",
+		"ear": "Martello, incudine e staffa portano il suono dal timpano verso l’orecchio interno. La staffa è l’osso più piccolo del corpo.",
+		"torso": "53 ossa: 24 vertebre, 24 coste, lo sterno e il bacino (2 ossa dell’anca, osso sacro, coccige).",
+		"spine": "Colazione alle 7, pranzo alle 12, merenda alle 5: 7 vertebre cervicali, 12 toraciche, 5 lombari. C1 (atlante) regge la testa; C2 (epistrofeo) la fa ruotare.",
+		"ribcage": "Le coste 1–7 sono coste vere (unite direttamente allo sterno), le 8–10 coste false (unite tramite cartilagine), le 11–12 coste fluttuanti.",
+		"pelvis": "Ogni osso dell’anca è formato da tre ossa fuse: ileo, ischio e pube. L’osso sacro è formato da 5 vertebre fuse; il coccige di solito da 4.",
+		"arm": "10 ossa: clavicola, scapola, omero, radio e ulna per lato.",
+		"shoulder": "La clavicola e la scapola formano il cingolo scapolare. La clavicola è l’unico legame osseo tra il braccio e il tronco.",
+		"armbones": "Il radio sta dal lato del pollice. L’ulna forma la punta del gomito.",
+		"hand": "27 ossa in ogni mano: 8 ossa del carpo, 5 metacarpi, 14 falangi.",
+		"carpals": "Fila prossimale (vicina all’avambraccio), dal pollice al mignolo: scafoide, semilunare, piramidale, pisiforme. Fila distale (vicina alle dita), dal mignolo al pollice: uncinato, capitato, trapezoide, trapezio.",
+		"metacarpals": "I metacarpi sono numerati da 1 a 5, partendo dal pollice.",
+		"fingers": "Ogni dito ha una falange prossimale, una media e una distale. Il pollice non ha la falange media, quindi ogni mano ne ha 14.",
+		"leg": "8 ossa: femore, rotula, tibia e fibula per lato.",
+		"thigh": "Il femore è l’osso più lungo e più robusto del corpo. La rotula è il più grande osso sesamoide, un osso che si forma dentro un tendine.",
+		"lowerleg": "La tibia porta il peso del corpo. La fibula (perone) è l’osso sottile sul lato esterno della gamba.",
+		"foot": "26 ossa in ogni piede: 7 ossa del tarso, 5 metatarsi, 14 falangi.",
+		"tarsals": "7 ossa: astragalo, calcagno, navicolare, cuboide e tre cuneiformi (mediale, intermedio, laterale).",
+		"metatarsals": "I metatarsi sono numerati da 1 a 5, partendo dall’alluce.",
+		"toes": "Come le dita della mano: falangi prossimale, media e distale, senza falange media nell’alluce. 14 per piede."
+	}
+}

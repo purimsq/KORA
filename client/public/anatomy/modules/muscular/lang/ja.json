@@ -1,0 +1,2363 @@
+{
+	"ui": {
+		"canvas_aria": "3D の筋肉。ドラッグで回転、スクロールかピンチでズーム、筋肉をクリックで選択します。",
+		"loading_name": "筋肉",
+		"sub": "全身の筋肉をすべて覚えよう",
+		"review_hint": "筋肉をクリックすると名前が出ます。",
+		"voice_title": "音声コマンド（V）、英語のみ。部位を言います。たとえば「left leg」「back」「glutes」「whole body」。",
+		"layer_2": "中層",
+		"layer_3": "深層",
+		"layer_4": "最深層",
+		"layer_1_title": "すべての筋肉（L）",
+		"layer_2_title": "外側の筋肉をはがします（L）",
+		"layer_3_title": "深層の筋肉だけ（L）",
+		"layer_4_title": "深層のさらに下、大腰筋のような最も内側の筋肉だけ（L）",
+		"xray_title": "筋肉を透かして、その下の筋肉をクリックします（X）",
+		"peel_title": "筋肉をクリックすると隠れて、その下が見えます。Shift クリックでも同じです。",
+		"bones_title": "筋肉の下の骨格の表示を切り替えます（B）",
+		"view_hint_narrow": "ズームはカメラを動かすだけで、クイズはそのまま続きます。レイヤーは外側の筋肉をはがします。X線で下にある筋肉をタップできます。非表示モードではタップした筋肉が隠れます。",
+		"bones": "筋肉",
+		"set_names": "主要 112",
+		"set_all": "全 208",
+		"set_hint_names": "解剖学の入門で覚える 112 の筋肉。",
+		"set_hint_all": "モデルのすべての筋肉、全部で 208。三角筋、上腕三頭筋、ハムストリングスなどの各頭も別々に出題します。",
+		"find_bone": "筋肉を探す",
+		"search_ph": "例：広背筋、ヒラメ筋、回旋筋腱板",
+		"what_all": "全 208 に切り替える",
+		"what_names": "主要 112 に切り替える",
+		"ctx_tooth": "これは歯で、筋肉ではありません。",
+		"ctx_cartilage": "これは肋軟骨で、肋骨と胸骨をつないでいます。筋肉ではありません。",
+		"ctx_disc": "これは椎骨の間の軟骨の円板で、筋肉ではありません。",
+		"ctx_other": "これは筋肉ではありません。",
+		"thats_the_reveal": "これが{name}です。光っている筋肉をクリックしてください。",
+		"show_hidden": {
+			"other": "隠した筋肉 {n} 個を表示"
+		},
+		"zoom_head": "頭",
+		"zoom_abs": "腹",
+		"zoom_back": "背中",
+		"zoom_shoulders": "肩",
+		"zoom_glutes": "お尻",
+		"zoom_thighs": "太もも",
+		"zoom_calves": "ふくらはぎ",
+		"zoom_face": "顔",
+		"one_thigh": [
+			"左の太もも",
+			"右の太もも"
+		],
+		"one_calf": [
+			"左のふくらはぎ",
+			"右のふくらはぎ"
+		],
+		"voice_listening": "聞いています…「left leg」「back」「glutes」「whole body」と言ってください",
+		"study_meta": "{i} / {n} · ← → で移動、または筋肉をクリック",
+		"no_bones": "この選択には筋肉がありません",
+		"reveal_eyebrow": "ここです。光っている筋肉をクリック",
+		"hint_study": "矢印で筋肉を順に見るか、筋肉をクリックして名前と働きを見ます。採点はありません。",
+		"hint_practice": "筋肉をひとつずつ見つけます。間違えた筋肉は、正解するまで数問後にまた出ます。",
+		"hint_test": "すべての筋肉を 1 回ずつ、時間を計って、助けなしで。ベストスコアはこのブラウザに保存されます。",
+		"hints_hint_on": "名前に通称やジムでの呼び名が付きます。たとえば「広背筋（ラット）」「腓腹筋（ふくらはぎ）」。",
+		"hints_hint_off": "解剖学の名前だけ。たとえば「広背筋」「腓腹筋」。",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> ズーム（もう一度で左、さらに右）· <kbd>Esc</kbd> 選択解除、次にズームアウト · <kbd>L</kbd> レイヤーを1枚はがす · <kbd>V</kbd> 音声コマンド · <kbd>H</kbd> ヒント · <kbd>X</kbd> X線 · <kbd>B</kbd> 骨 · <kbd>C</kbd> すっきり表示 · <kbd>R</kbd> 表示をリセット",
+		"peel_on": "非表示モードオン：筋肉をクリックすると隠れます。",
+		"layer_toast": [
+			"レイヤー：すべての筋肉",
+			"レイヤー：外側の筋肉をはがした",
+			"レイヤー：深層の筋肉だけ",
+			"レイヤー：最深層の筋肉だけ"
+		],
+		"trained": "鍛える種目："
+	},
+	"units": {
+		"frontalis": [
+			"前頭筋（おでこの筋肉）",
+			"前頭筋"
+		],
+		"occipitalis": [
+			"後頭筋"
+		],
+		"temporoparietalis": [
+			"側頭頭頂筋"
+		],
+		"orbicularis_oculi": [
+			"眼輪筋（目を閉じる筋肉）",
+			"眼輪筋"
+		],
+		"corrugator": [
+			"皺眉筋（しかめっ面の筋肉）",
+			"皺眉筋"
+		],
+		"procerus": [
+			"鼻根筋"
+		],
+		"nasalis": [
+			"鼻筋"
+		],
+		"depressor_septi": [
+			"鼻中隔下制筋"
+		],
+		"llsan": [
+			"上唇鼻翼挙筋"
+		],
+		"lls": [
+			"上唇挙筋"
+		],
+		"zyg_minor": [
+			"小頬骨筋"
+		],
+		"zyg_major": [
+			"大頬骨筋（笑顔の筋肉）",
+			"大頬骨筋"
+		],
+		"lao": [
+			"口角挙筋"
+		],
+		"risorius": [
+			"笑筋"
+		],
+		"orbicularis_oris": [
+			"口輪筋（唇の筋肉）",
+			"口輪筋"
+		],
+		"buccinator": [
+			"頬筋（頬の筋肉）",
+			"頬筋"
+		],
+		"dao": [
+			"口角下制筋"
+		],
+		"dli": [
+			"下唇下制筋"
+		],
+		"mentalis": [
+			"オトガイ筋（あご先の筋肉）",
+			"オトガイ筋"
+		],
+		"lps": [
+			"上眼瞼挙筋（まぶたを上げる筋肉）",
+			"上眼瞼挙筋"
+		],
+		"sup_rectus": [
+			"上直筋"
+		],
+		"inf_rectus": [
+			"下直筋"
+		],
+		"med_rectus": [
+			"内側直筋"
+		],
+		"lat_rectus": [
+			"外側直筋"
+		],
+		"sup_oblique": [
+			"上斜筋"
+		],
+		"inf_oblique": [
+			"下斜筋"
+		],
+		"masseter": [
+			"咬筋（あごの筋肉）",
+			"咬筋"
+		],
+		"temporalis": [
+			"側頭筋"
+		],
+		"med_pterygoid": [
+			"内側翼突筋"
+		],
+		"lat_pterygoid": [
+			"外側翼突筋"
+		],
+		"genioglossus": [
+			"オトガイ舌筋（舌の筋肉）",
+			"オトガイ舌筋"
+		],
+		"hyoglossus": [
+			"舌骨舌筋（舌の筋肉）",
+			"舌骨舌筋"
+		],
+		"platysma": [
+			"広頸筋"
+		],
+		"scm": [
+			"胸鎖乳突筋"
+		],
+		"digastric": [
+			"顎二腹筋"
+		],
+		"mylohyoid": [
+			"顎舌骨筋"
+		],
+		"stylohyoid": [
+			"茎突舌骨筋"
+		],
+		"geniohyoid": [
+			"オトガイ舌骨筋"
+		],
+		"sternohyoid": [
+			"胸骨舌骨筋"
+		],
+		"omohyoid": [
+			"肩甲舌骨筋"
+		],
+		"sternothyroid": [
+			"胸骨甲状筋"
+		],
+		"thyrohyoid": [
+			"甲状舌骨筋"
+		],
+		"scalene_ant": [
+			"前斜角筋"
+		],
+		"scalene_mid": [
+			"中斜角筋"
+		],
+		"scalene_post": [
+			"後斜角筋"
+		],
+		"longus_colli": [
+			"頸長筋"
+		],
+		"longus_capitis": [
+			"頭長筋"
+		],
+		"rca": [
+			"前頭直筋"
+		],
+		"rcl": [
+			"外側頭直筋"
+		],
+		"sup_constrictor": [
+			"上咽頭収縮筋"
+		],
+		"mid_constrictor": [
+			"中咽頭収縮筋"
+		],
+		"inf_constrictor": [
+			"下咽頭収縮筋"
+		],
+		"stylopharyngeus": [
+			"茎突咽頭筋"
+		],
+		"palatopharyngeus": [
+			"口蓋咽頭筋"
+		],
+		"cricothyroid": [
+			"輪状甲状筋"
+		],
+		"thyroarytenoid": [
+			"甲状披裂筋"
+		],
+		"oblique_arytenoid": [
+			"斜披裂筋の披裂喉頭蓋部"
+		],
+		"transverse_arytenoid": [
+			"横披裂筋"
+		],
+		"lat_cricoarytenoid": [
+			"外側輪状披裂筋"
+		],
+		"post_cricoarytenoid": [
+			"後輪状披裂筋"
+		],
+		"pec_major_clav": [
+			"大胸筋鎖骨部（胸の上部）",
+			"大胸筋鎖骨部"
+		],
+		"pec_major_stern": [
+			"大胸筋胸肋部（胸筋）",
+			"大胸筋胸肋部"
+		],
+		"pec_minor": [
+			"小胸筋"
+		],
+		"subclavius": [
+			"鎖骨下筋"
+		],
+		"serratus_ant": [
+			"前鋸筋（ボクサー筋）",
+			"前鋸筋"
+		],
+		"ext_intercostals": [
+			"外肋間筋"
+		],
+		"int_intercostals": [
+			"内肋間筋"
+		],
+		"innermost_intercostals": [
+			"最内肋間筋"
+		],
+		"transversus_thoracis": [
+			"胸横筋"
+		],
+		"levatores_costarum": [
+			"肋骨挙筋"
+		],
+		"diaphragm": [
+			"横隔膜（呼吸の筋肉）",
+			"横隔膜"
+		],
+		"rectus_abdominis": [
+			"腹直筋（シックスパック）",
+			"腹直筋"
+		],
+		"ext_oblique": [
+			"外腹斜筋（腹斜筋）",
+			"外腹斜筋"
+		],
+		"int_oblique": [
+			"内腹斜筋（腹斜筋）",
+			"内腹斜筋"
+		],
+		"transversus_abdominis": [
+			"腹横筋（深部体幹）",
+			"腹横筋"
+		],
+		"pyramidalis": [
+			"錐体筋"
+		],
+		"quadratus_lumborum": [
+			"腰方形筋"
+		],
+		"trap_upper": [
+			"僧帽筋上部（上部トラップ）",
+			"僧帽筋上部"
+		],
+		"trap_middle": [
+			"僧帽筋中部（中部トラップ）",
+			"僧帽筋中部"
+		],
+		"trap_lower": [
+			"僧帽筋下部（下部トラップ）",
+			"僧帽筋下部"
+		],
+		"lat_dorsi": [
+			"広背筋（ラット）",
+			"広背筋"
+		],
+		"rhomboid_major": [
+			"大菱形筋（菱形筋）",
+			"大菱形筋"
+		],
+		"rhomboid_minor": [
+			"小菱形筋（菱形筋）",
+			"小菱形筋"
+		],
+		"levator_scapulae": [
+			"肩甲挙筋"
+		],
+		"serratus_post_sup": [
+			"上後鋸筋"
+		],
+		"serratus_post_inf": [
+			"下後鋸筋"
+		],
+		"splenius_capitis": [
+			"頭板状筋"
+		],
+		"splenius_cervicis": [
+			"頸板状筋"
+		],
+		"iliocostalis_lumb": [
+			"腰腸肋筋（脊柱起立筋）",
+			"腰腸肋筋"
+		],
+		"iliocostalis_thor": [
+			"胸腸肋筋（脊柱起立筋）",
+			"胸腸肋筋"
+		],
+		"iliocostalis_cerv": [
+			"頸腸肋筋（脊柱起立筋）",
+			"頸腸肋筋"
+		],
+		"longissimus_thor": [
+			"胸最長筋（脊柱起立筋）",
+			"胸最長筋"
+		],
+		"longissimus_cerv": [
+			"頸最長筋（脊柱起立筋）",
+			"頸最長筋"
+		],
+		"longissimus_cap": [
+			"頭最長筋（脊柱起立筋）",
+			"頭最長筋"
+		],
+		"spinalis_thor": [
+			"胸棘筋（脊柱起立筋）",
+			"胸棘筋"
+		],
+		"spinalis_cerv": [
+			"頸棘筋（脊柱起立筋）",
+			"頸棘筋"
+		],
+		"semispinalis_thor": [
+			"胸半棘筋"
+		],
+		"semispinalis_cerv": [
+			"頸半棘筋"
+		],
+		"semispinalis_cap": [
+			"頭半棘筋"
+		],
+		"multifidus": [
+			"多裂筋"
+		],
+		"rotatores": [
+			"回旋筋"
+		],
+		"interspinales": [
+			"棘間筋"
+		],
+		"intertransversarii": [
+			"横突間筋"
+		],
+		"rcp_major": [
+			"大後頭直筋"
+		],
+		"rcp_minor": [
+			"小後頭直筋"
+		],
+		"oc_superior": [
+			"上頭斜筋"
+		],
+		"oc_inferior": [
+			"下頭斜筋"
+		],
+		"levator_ani": [
+			"肛門挙筋"
+		],
+		"coccygeus": [
+			"尾骨筋"
+		],
+		"ext_anal_sphincter": [
+			"外肛門括約筋"
+		],
+		"delt_ant": [
+			"三角筋前部（フロントデルト）",
+			"三角筋前部"
+		],
+		"delt_mid": [
+			"三角筋中部（サイドデルト）",
+			"三角筋中部"
+		],
+		"delt_post": [
+			"三角筋後部（リアデルト）",
+			"三角筋後部"
+		],
+		"supraspinatus": [
+			"棘上筋（回旋筋腱板）",
+			"棘上筋"
+		],
+		"infraspinatus": [
+			"棘下筋（回旋筋腱板）",
+			"棘下筋"
+		],
+		"teres_minor": [
+			"小円筋（回旋筋腱板）",
+			"小円筋"
+		],
+		"subscapularis": [
+			"肩甲下筋（回旋筋腱板）",
+			"肩甲下筋"
+		],
+		"teres_major": [
+			"大円筋"
+		],
+		"biceps_long": [
+			"上腕二頭筋長頭（力こぶ）",
+			"上腕二頭筋長頭"
+		],
+		"biceps_short": [
+			"上腕二頭筋短頭（力こぶ）",
+			"上腕二頭筋短頭"
+		],
+		"brachialis": [
+			"上腕筋"
+		],
+		"coracobrachialis": [
+			"烏口腕筋"
+		],
+		"triceps_long": [
+			"上腕三頭筋長頭（二の腕）",
+			"上腕三頭筋長頭"
+		],
+		"triceps_lat": [
+			"上腕三頭筋外側頭（二の腕）",
+			"上腕三頭筋外側頭"
+		],
+		"triceps_med": [
+			"上腕三頭筋内側頭（二の腕）",
+			"上腕三頭筋内側頭"
+		],
+		"pronator_teres": [
+			"円回内筋"
+		],
+		"fcr": [
+			"橈側手根屈筋（手首の屈筋）",
+			"橈側手根屈筋"
+		],
+		"palmaris_longus": [
+			"長掌筋"
+		],
+		"fcu": [
+			"尺側手根屈筋（手首の屈筋）",
+			"尺側手根屈筋"
+		],
+		"fds": [
+			"浅指屈筋（指の屈筋）",
+			"浅指屈筋"
+		],
+		"fdp": [
+			"深指屈筋（指の屈筋）",
+			"深指屈筋"
+		],
+		"fpl": [
+			"長母指屈筋"
+		],
+		"pronator_quadratus": [
+			"方形回内筋"
+		],
+		"brachioradialis": [
+			"腕橈骨筋"
+		],
+		"ecrl": [
+			"長橈側手根伸筋（手首の伸筋）",
+			"長橈側手根伸筋"
+		],
+		"ecrb": [
+			"短橈側手根伸筋（手首の伸筋）",
+			"短橈側手根伸筋"
+		],
+		"extensor_digitorum": [
+			"総指伸筋（指の伸筋）",
+			"総指伸筋"
+		],
+		"edm": [
+			"小指伸筋"
+		],
+		"ecu": [
+			"尺側手根伸筋（手首の伸筋）",
+			"尺側手根伸筋"
+		],
+		"anconeus": [
+			"肘筋"
+		],
+		"supinator": [
+			"回外筋"
+		],
+		"apl": [
+			"長母指外転筋"
+		],
+		"epb": [
+			"短母指伸筋"
+		],
+		"epl": [
+			"長母指伸筋"
+		],
+		"extensor_indicis": [
+			"示指伸筋"
+		],
+		"apb": [
+			"短母指外転筋（母指球）",
+			"短母指外転筋"
+		],
+		"fpb": [
+			"短母指屈筋（母指球）",
+			"短母指屈筋"
+		],
+		"opponens_pollicis": [
+			"母指対立筋（母指球）",
+			"母指対立筋"
+		],
+		"adductor_pollicis": [
+			"母指内転筋"
+		],
+		"adm_hand": [
+			"小指外転筋（手）（小指球）",
+			"小指外転筋（手）"
+		],
+		"fdm_hand": [
+			"短小指屈筋（手）（小指球）",
+			"短小指屈筋（手）"
+		],
+		"odm_hand": [
+			"小指対立筋（小指球）",
+			"小指対立筋"
+		],
+		"lumbricals_hand": [
+			"虫様筋（手）"
+		],
+		"dorsal_interossei_hand": [
+			"背側骨間筋（手）"
+		],
+		"palmar_interossei": [
+			"掌側骨間筋"
+		],
+		"glute_max": [
+			"大殿筋（お尻の筋肉）",
+			"大殿筋"
+		],
+		"glute_med": [
+			"中殿筋（お尻の筋肉）",
+			"中殿筋"
+		],
+		"glute_min": [
+			"小殿筋（お尻の筋肉）",
+			"小殿筋"
+		],
+		"tfl": [
+			"大腿筋膜張筋"
+		],
+		"piriformis": [
+			"梨状筋"
+		],
+		"sup_gemellus": [
+			"上双子筋"
+		],
+		"obturator_internus": [
+			"内閉鎖筋"
+		],
+		"inf_gemellus": [
+			"下双子筋"
+		],
+		"quadratus_femoris": [
+			"大腿方形筋"
+		],
+		"obturator_externus": [
+			"外閉鎖筋"
+		],
+		"iliacus": [
+			"腸骨筋（股関節屈筋）",
+			"腸骨筋"
+		],
+		"psoas_major": [
+			"大腰筋（股関節屈筋）",
+			"大腰筋"
+		],
+		"rectus_femoris": [
+			"大腿直筋（大腿四頭筋）",
+			"大腿直筋"
+		],
+		"vastus_lateralis": [
+			"外側広筋（大腿四頭筋）",
+			"外側広筋"
+		],
+		"vastus_medialis": [
+			"内側広筋（大腿四頭筋）",
+			"内側広筋"
+		],
+		"vastus_intermedius": [
+			"中間広筋（大腿四頭筋）",
+			"中間広筋"
+		],
+		"sartorius": [
+			"縫工筋"
+		],
+		"gracilis": [
+			"薄筋（内もも）",
+			"薄筋"
+		],
+		"pectineus": [
+			"恥骨筋（内もも）",
+			"恥骨筋"
+		],
+		"adductor_longus": [
+			"長内転筋（内もも）",
+			"長内転筋"
+		],
+		"adductor_brevis": [
+			"短内転筋（内もも）",
+			"短内転筋"
+		],
+		"adductor_magnus": [
+			"大内転筋（内もも）",
+			"大内転筋"
+		],
+		"biceps_femoris_long": [
+			"大腿二頭筋長頭（ハムストリングス）",
+			"大腿二頭筋長頭"
+		],
+		"biceps_femoris_short": [
+			"大腿二頭筋短頭（ハムストリングス）",
+			"大腿二頭筋短頭"
+		],
+		"semitendinosus": [
+			"半腱様筋（ハムストリングス）",
+			"半腱様筋"
+		],
+		"semimembranosus": [
+			"半膜様筋（ハムストリングス）",
+			"半膜様筋"
+		],
+		"tibialis_anterior": [
+			"前脛骨筋（すねの筋肉）",
+			"前脛骨筋"
+		],
+		"edl": [
+			"長趾伸筋"
+		],
+		"ehl": [
+			"長母趾伸筋"
+		],
+		"fibularis_tertius": [
+			"第三腓骨筋"
+		],
+		"fibularis_longus": [
+			"長腓骨筋（足を外へ返す筋肉）",
+			"長腓骨筋"
+		],
+		"fibularis_brevis": [
+			"短腓骨筋（足を外へ返す筋肉）",
+			"短腓骨筋"
+		],
+		"gastroc_med": [
+			"腓腹筋内側頭（ふくらはぎ）",
+			"腓腹筋内側頭"
+		],
+		"gastroc_lat": [
+			"腓腹筋外側頭（ふくらはぎ）",
+			"腓腹筋外側頭"
+		],
+		"soleus": [
+			"ヒラメ筋（ふくらはぎ）",
+			"ヒラメ筋"
+		],
+		"plantaris": [
+			"足底筋"
+		],
+		"popliteus": [
+			"膝窩筋"
+		],
+		"tibialis_posterior": [
+			"後脛骨筋"
+		],
+		"fdl": [
+			"長趾屈筋"
+		],
+		"fhl": [
+			"長母趾屈筋"
+		],
+		"edb": [
+			"短趾伸筋"
+		],
+		"ehb": [
+			"短母趾伸筋"
+		],
+		"abductor_hallucis": [
+			"母趾外転筋"
+		],
+		"fdb": [
+			"短趾屈筋"
+		],
+		"adm_foot": [
+			"小趾外転筋（足）"
+		],
+		"quadratus_plantae": [
+			"足底方形筋"
+		],
+		"lumbricals_foot": [
+			"虫様筋（足）"
+		],
+		"fhb": [
+			"短母趾屈筋"
+		],
+		"adductor_hallucis": [
+			"母趾内転筋"
+		],
+		"fdm_foot": [
+			"短小趾屈筋（足）"
+		],
+		"odm_foot": [
+			"小趾対立筋（足）"
+		],
+		"dorsal_interossei_foot": [
+			"背側骨間筋（足）"
+		],
+		"plantar_interossei": [
+			"底側骨間筋"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"前頭筋（おでこの筋肉）",
+			"前頭筋"
+		],
+		"occipitalis": [
+			"後頭筋"
+		],
+		"temporoparietalis": [
+			"側頭頭頂筋"
+		],
+		"orbicularis_oculi": [
+			"眼輪筋（目を閉じる筋肉）",
+			"眼輪筋"
+		],
+		"corrugator": [
+			"皺眉筋（しかめっ面の筋肉）",
+			"皺眉筋"
+		],
+		"procerus": [
+			"鼻根筋"
+		],
+		"nasalis": [
+			"鼻筋"
+		],
+		"depressor_septi": [
+			"鼻中隔下制筋"
+		],
+		"llsan": [
+			"上唇鼻翼挙筋"
+		],
+		"lls": [
+			"上唇挙筋"
+		],
+		"zyg_minor": [
+			"小頬骨筋"
+		],
+		"zyg_major": [
+			"大頬骨筋（笑顔の筋肉）",
+			"大頬骨筋"
+		],
+		"lao": [
+			"口角挙筋"
+		],
+		"risorius": [
+			"笑筋"
+		],
+		"orbicularis_oris": [
+			"口輪筋（唇の筋肉）",
+			"口輪筋"
+		],
+		"buccinator": [
+			"頬筋（頬の筋肉）",
+			"頬筋"
+		],
+		"dao": [
+			"口角下制筋"
+		],
+		"dli": [
+			"下唇下制筋"
+		],
+		"mentalis": [
+			"オトガイ筋（あご先の筋肉）",
+			"オトガイ筋"
+		],
+		"lps": [
+			"上眼瞼挙筋（まぶたを上げる筋肉）",
+			"上眼瞼挙筋"
+		],
+		"sup_rectus": [
+			"上直筋"
+		],
+		"inf_rectus": [
+			"下直筋"
+		],
+		"med_rectus": [
+			"内側直筋"
+		],
+		"lat_rectus": [
+			"外側直筋"
+		],
+		"sup_oblique": [
+			"上斜筋"
+		],
+		"inf_oblique": [
+			"下斜筋"
+		],
+		"masseter": [
+			"咬筋（あごの筋肉）",
+			"咬筋"
+		],
+		"temporalis": [
+			"側頭筋"
+		],
+		"med_pterygoid": [
+			"内側翼突筋"
+		],
+		"lat_pterygoid": [
+			"外側翼突筋"
+		],
+		"genioglossus": [
+			"オトガイ舌筋（舌の筋肉）",
+			"オトガイ舌筋"
+		],
+		"hyoglossus": [
+			"舌骨舌筋（舌の筋肉）",
+			"舌骨舌筋"
+		],
+		"platysma": [
+			"広頸筋"
+		],
+		"scm": [
+			"胸鎖乳突筋"
+		],
+		"digastric": [
+			"顎二腹筋"
+		],
+		"mylohyoid": [
+			"顎舌骨筋"
+		],
+		"stylohyoid": [
+			"茎突舌骨筋"
+		],
+		"geniohyoid": [
+			"オトガイ舌骨筋"
+		],
+		"sternohyoid": [
+			"胸骨舌骨筋"
+		],
+		"omohyoid": [
+			"肩甲舌骨筋"
+		],
+		"sternothyroid": [
+			"胸骨甲状筋"
+		],
+		"thyrohyoid": [
+			"甲状舌骨筋"
+		],
+		"scalene_ant": [
+			"前斜角筋"
+		],
+		"scalene_mid": [
+			"中斜角筋"
+		],
+		"scalene_post": [
+			"後斜角筋"
+		],
+		"longus_colli": [
+			"頸長筋"
+		],
+		"longus_capitis": [
+			"頭長筋"
+		],
+		"rca": [
+			"前頭直筋"
+		],
+		"rcl": [
+			"外側頭直筋"
+		],
+		"sup_constrictor": [
+			"上咽頭収縮筋"
+		],
+		"mid_constrictor": [
+			"中咽頭収縮筋"
+		],
+		"inf_constrictor": [
+			"下咽頭収縮筋"
+		],
+		"stylopharyngeus": [
+			"茎突咽頭筋"
+		],
+		"palatopharyngeus": [
+			"口蓋咽頭筋"
+		],
+		"cricothyroid": [
+			"輪状甲状筋"
+		],
+		"thyroarytenoid": [
+			"甲状披裂筋"
+		],
+		"oblique_arytenoid": [
+			"斜披裂筋の披裂喉頭蓋部"
+		],
+		"transverse_arytenoid": [
+			"横披裂筋"
+		],
+		"lat_cricoarytenoid": [
+			"外側輪状披裂筋"
+		],
+		"post_cricoarytenoid": [
+			"後輪状披裂筋"
+		],
+		"pec_major": [
+			"大胸筋（胸筋）",
+			"大胸筋"
+		],
+		"pec_minor": [
+			"小胸筋"
+		],
+		"subclavius": [
+			"鎖骨下筋"
+		],
+		"serratus_ant": [
+			"前鋸筋（ボクサー筋）",
+			"前鋸筋"
+		],
+		"ext_intercostals": [
+			"外肋間筋"
+		],
+		"int_intercostals": [
+			"内肋間筋"
+		],
+		"innermost_intercostals": [
+			"最内肋間筋"
+		],
+		"transversus_thoracis": [
+			"胸横筋"
+		],
+		"levatores_costarum": [
+			"肋骨挙筋"
+		],
+		"diaphragm": [
+			"横隔膜（呼吸の筋肉）",
+			"横隔膜"
+		],
+		"rectus_abdominis": [
+			"腹直筋（シックスパック）",
+			"腹直筋"
+		],
+		"ext_oblique": [
+			"外腹斜筋（腹斜筋）",
+			"外腹斜筋"
+		],
+		"int_oblique": [
+			"内腹斜筋（腹斜筋）",
+			"内腹斜筋"
+		],
+		"transversus_abdominis": [
+			"腹横筋（深部体幹）",
+			"腹横筋"
+		],
+		"pyramidalis": [
+			"錐体筋"
+		],
+		"quadratus_lumborum": [
+			"腰方形筋"
+		],
+		"trapezius": [
+			"僧帽筋（トラップ）",
+			"僧帽筋"
+		],
+		"lat_dorsi": [
+			"広背筋（ラット）",
+			"広背筋"
+		],
+		"rhomboid_major": [
+			"大菱形筋（菱形筋）",
+			"大菱形筋"
+		],
+		"rhomboid_minor": [
+			"小菱形筋（菱形筋）",
+			"小菱形筋"
+		],
+		"levator_scapulae": [
+			"肩甲挙筋"
+		],
+		"serratus_post_sup": [
+			"上後鋸筋"
+		],
+		"serratus_post_inf": [
+			"下後鋸筋"
+		],
+		"splenius_capitis": [
+			"頭板状筋"
+		],
+		"splenius_cervicis": [
+			"頸板状筋"
+		],
+		"iliocostalis": [
+			"腸肋筋（脊柱起立筋）",
+			"腸肋筋"
+		],
+		"longissimus": [
+			"最長筋（脊柱起立筋）",
+			"最長筋"
+		],
+		"spinalis": [
+			"棘筋（脊柱起立筋）",
+			"棘筋"
+		],
+		"semispinalis": [
+			"半棘筋"
+		],
+		"multifidus": [
+			"多裂筋"
+		],
+		"rotatores": [
+			"回旋筋"
+		],
+		"interspinales": [
+			"棘間筋"
+		],
+		"intertransversarii": [
+			"横突間筋"
+		],
+		"rcp_major": [
+			"大後頭直筋"
+		],
+		"rcp_minor": [
+			"小後頭直筋"
+		],
+		"oc_superior": [
+			"上頭斜筋"
+		],
+		"oc_inferior": [
+			"下頭斜筋"
+		],
+		"levator_ani": [
+			"肛門挙筋"
+		],
+		"coccygeus": [
+			"尾骨筋"
+		],
+		"ext_anal_sphincter": [
+			"外肛門括約筋"
+		],
+		"deltoid": [
+			"三角筋（デルト）",
+			"三角筋"
+		],
+		"supraspinatus": [
+			"棘上筋（回旋筋腱板）",
+			"棘上筋"
+		],
+		"infraspinatus": [
+			"棘下筋（回旋筋腱板）",
+			"棘下筋"
+		],
+		"teres_minor": [
+			"小円筋（回旋筋腱板）",
+			"小円筋"
+		],
+		"subscapularis": [
+			"肩甲下筋（回旋筋腱板）",
+			"肩甲下筋"
+		],
+		"teres_major": [
+			"大円筋"
+		],
+		"biceps": [
+			"上腕二頭筋（力こぶ）",
+			"上腕二頭筋"
+		],
+		"brachialis": [
+			"上腕筋"
+		],
+		"coracobrachialis": [
+			"烏口腕筋"
+		],
+		"triceps": [
+			"上腕三頭筋（二の腕）",
+			"上腕三頭筋"
+		],
+		"pronator_teres": [
+			"円回内筋"
+		],
+		"fcr": [
+			"橈側手根屈筋（手首の屈筋）",
+			"橈側手根屈筋"
+		],
+		"palmaris_longus": [
+			"長掌筋"
+		],
+		"fcu": [
+			"尺側手根屈筋（手首の屈筋）",
+			"尺側手根屈筋"
+		],
+		"fds": [
+			"浅指屈筋（指の屈筋）",
+			"浅指屈筋"
+		],
+		"fdp": [
+			"深指屈筋（指の屈筋）",
+			"深指屈筋"
+		],
+		"fpl": [
+			"長母指屈筋"
+		],
+		"pronator_quadratus": [
+			"方形回内筋"
+		],
+		"brachioradialis": [
+			"腕橈骨筋"
+		],
+		"ecrl": [
+			"長橈側手根伸筋（手首の伸筋）",
+			"長橈側手根伸筋"
+		],
+		"ecrb": [
+			"短橈側手根伸筋（手首の伸筋）",
+			"短橈側手根伸筋"
+		],
+		"extensor_digitorum": [
+			"総指伸筋（指の伸筋）",
+			"総指伸筋"
+		],
+		"edm": [
+			"小指伸筋"
+		],
+		"ecu": [
+			"尺側手根伸筋（手首の伸筋）",
+			"尺側手根伸筋"
+		],
+		"anconeus": [
+			"肘筋"
+		],
+		"supinator": [
+			"回外筋"
+		],
+		"apl": [
+			"長母指外転筋"
+		],
+		"epb": [
+			"短母指伸筋"
+		],
+		"epl": [
+			"長母指伸筋"
+		],
+		"extensor_indicis": [
+			"示指伸筋"
+		],
+		"apb": [
+			"短母指外転筋（母指球）",
+			"短母指外転筋"
+		],
+		"fpb": [
+			"短母指屈筋（母指球）",
+			"短母指屈筋"
+		],
+		"opponens_pollicis": [
+			"母指対立筋（母指球）",
+			"母指対立筋"
+		],
+		"adductor_pollicis": [
+			"母指内転筋"
+		],
+		"adm_hand": [
+			"小指外転筋（手）（小指球）",
+			"小指外転筋（手）"
+		],
+		"fdm_hand": [
+			"短小指屈筋（手）（小指球）",
+			"短小指屈筋（手）"
+		],
+		"odm_hand": [
+			"小指対立筋（小指球）",
+			"小指対立筋"
+		],
+		"lumbricals_hand": [
+			"虫様筋（手）"
+		],
+		"dorsal_interossei_hand": [
+			"背側骨間筋（手）"
+		],
+		"palmar_interossei": [
+			"掌側骨間筋"
+		],
+		"glute_max": [
+			"大殿筋（お尻の筋肉）",
+			"大殿筋"
+		],
+		"glute_med": [
+			"中殿筋（お尻の筋肉）",
+			"中殿筋"
+		],
+		"glute_min": [
+			"小殿筋（お尻の筋肉）",
+			"小殿筋"
+		],
+		"tfl": [
+			"大腿筋膜張筋"
+		],
+		"piriformis": [
+			"梨状筋"
+		],
+		"sup_gemellus": [
+			"上双子筋"
+		],
+		"obturator_internus": [
+			"内閉鎖筋"
+		],
+		"inf_gemellus": [
+			"下双子筋"
+		],
+		"quadratus_femoris": [
+			"大腿方形筋"
+		],
+		"obturator_externus": [
+			"外閉鎖筋"
+		],
+		"iliacus": [
+			"腸骨筋（股関節屈筋）",
+			"腸骨筋"
+		],
+		"psoas_major": [
+			"大腰筋（股関節屈筋）",
+			"大腰筋"
+		],
+		"rectus_femoris": [
+			"大腿直筋（大腿四頭筋）",
+			"大腿直筋"
+		],
+		"vastus_lateralis": [
+			"外側広筋（大腿四頭筋）",
+			"外側広筋"
+		],
+		"vastus_medialis": [
+			"内側広筋（大腿四頭筋）",
+			"内側広筋"
+		],
+		"vastus_intermedius": [
+			"中間広筋（大腿四頭筋）",
+			"中間広筋"
+		],
+		"sartorius": [
+			"縫工筋"
+		],
+		"gracilis": [
+			"薄筋（内もも）",
+			"薄筋"
+		],
+		"pectineus": [
+			"恥骨筋（内もも）",
+			"恥骨筋"
+		],
+		"adductor_longus": [
+			"長内転筋（内もも）",
+			"長内転筋"
+		],
+		"adductor_brevis": [
+			"短内転筋（内もも）",
+			"短内転筋"
+		],
+		"adductor_magnus": [
+			"大内転筋（内もも）",
+			"大内転筋"
+		],
+		"biceps_femoris": [
+			"大腿二頭筋（ハムストリングス）",
+			"大腿二頭筋"
+		],
+		"semitendinosus": [
+			"半腱様筋（ハムストリングス）",
+			"半腱様筋"
+		],
+		"semimembranosus": [
+			"半膜様筋（ハムストリングス）",
+			"半膜様筋"
+		],
+		"tibialis_anterior": [
+			"前脛骨筋（すねの筋肉）",
+			"前脛骨筋"
+		],
+		"edl": [
+			"長趾伸筋"
+		],
+		"ehl": [
+			"長母趾伸筋"
+		],
+		"fibularis_tertius": [
+			"第三腓骨筋"
+		],
+		"fibularis_longus": [
+			"長腓骨筋（足を外へ返す筋肉）",
+			"長腓骨筋"
+		],
+		"fibularis_brevis": [
+			"短腓骨筋（足を外へ返す筋肉）",
+			"短腓骨筋"
+		],
+		"gastrocnemius": [
+			"腓腹筋（ふくらはぎ）",
+			"腓腹筋"
+		],
+		"soleus": [
+			"ヒラメ筋（ふくらはぎ）",
+			"ヒラメ筋"
+		],
+		"plantaris": [
+			"足底筋"
+		],
+		"popliteus": [
+			"膝窩筋"
+		],
+		"tibialis_posterior": [
+			"後脛骨筋"
+		],
+		"fdl": [
+			"長趾屈筋"
+		],
+		"fhl": [
+			"長母趾屈筋"
+		],
+		"edb": [
+			"短趾伸筋"
+		],
+		"ehb": [
+			"短母趾伸筋"
+		],
+		"abductor_hallucis": [
+			"母趾外転筋"
+		],
+		"fdb": [
+			"短趾屈筋"
+		],
+		"adm_foot": [
+			"小趾外転筋（足）"
+		],
+		"quadratus_plantae": [
+			"足底方形筋"
+		],
+		"lumbricals_foot": [
+			"虫様筋（足）"
+		],
+		"fhb": [
+			"短母趾屈筋"
+		],
+		"adductor_hallucis": [
+			"母趾内転筋"
+		],
+		"fdm_foot": [
+			"短小趾屈筋（足）"
+		],
+		"odm_foot": [
+			"小趾対立筋（足）"
+		],
+		"dorsal_interossei_foot": [
+			"背側骨間筋（足）"
+		],
+		"plantar_interossei": [
+			"底側骨間筋"
+		]
+	},
+	"regions": {
+		"head": "頭",
+		"neck": "首",
+		"torso": "体幹",
+		"arm": "腕",
+		"leg": "脚"
+	},
+	"subs": {
+		"face": "顔",
+		"eye": "目",
+		"jaw": "あご",
+		"neck": "首",
+		"throat": "のど",
+		"chest": "胸",
+		"abs": "腹",
+		"back": "背中",
+		"deepback": "背中の深層",
+		"pelvicfloor": "骨盤底",
+		"shoulder": "肩",
+		"upperarm": "上腕",
+		"forearm": "前腕",
+		"hand": "手",
+		"hip": "殿部と股関節",
+		"thigh": "大腿",
+		"lowerleg": "下腿",
+		"foot": "足"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "前頭骨",
+		"b_parietal_l": "左頭頂骨",
+		"b_parietal_r": "右頭頂骨",
+		"b_temporal_l": "左側頭骨",
+		"b_temporal_r": "右側頭骨",
+		"b_occipital": "後頭骨",
+		"b_sphenoid": "蝶形骨",
+		"b_ethmoid": "篩骨",
+		"b_nasal_l": "左鼻骨",
+		"b_nasal_r": "右鼻骨",
+		"b_lacrimal_l": "左涙骨",
+		"b_lacrimal_r": "右涙骨",
+		"b_zygomatic_l": "左頬骨",
+		"b_zygomatic_r": "右頬骨",
+		"b_maxilla_l": "左上顎骨",
+		"b_maxilla_r": "右上顎骨",
+		"b_palatine_l": "左口蓋骨",
+		"b_palatine_r": "右口蓋骨",
+		"b_inf_concha_l": "左下鼻甲介",
+		"b_inf_concha_r": "右下鼻甲介",
+		"b_vomer": "鋤骨",
+		"b_mandible": "下顎骨",
+		"b_hyoid": "舌骨",
+		"b_malleus_l": "左ツチ骨",
+		"b_malleus_r": "右ツチ骨",
+		"b_incus_l": "左キヌタ骨",
+		"b_incus_r": "右キヌタ骨",
+		"b_stapes_l": "左アブミ骨",
+		"b_stapes_r": "右アブミ骨",
+		"b_c1": "環椎（C1）",
+		"b_c2": "軸椎（C2）",
+		"b_c3": "第3頸椎",
+		"b_c4": "第4頸椎",
+		"b_c5": "第5頸椎",
+		"b_c6": "第6頸椎",
+		"b_c7": "第7頸椎",
+		"b_t1": "第1胸椎",
+		"b_t2": "第2胸椎",
+		"b_t3": "第3胸椎",
+		"b_t4": "第4胸椎",
+		"b_t5": "第5胸椎",
+		"b_t6": "第6胸椎",
+		"b_t7": "第7胸椎",
+		"b_t8": "第8胸椎",
+		"b_t9": "第9胸椎",
+		"b_t10": "第10胸椎",
+		"b_t11": "第11胸椎",
+		"b_t12": "第12胸椎",
+		"b_l1": "第1腰椎",
+		"b_l2": "第2腰椎",
+		"b_l3": "第3腰椎",
+		"b_l4": "第4腰椎",
+		"b_l5": "第5腰椎",
+		"b_sternum": "胸骨",
+		"b_rib1_l": "左第1肋骨",
+		"b_rib1_r": "右第1肋骨",
+		"b_rib2_l": "左第2肋骨",
+		"b_rib2_r": "右第2肋骨",
+		"b_rib3_l": "左第3肋骨",
+		"b_rib3_r": "右第3肋骨",
+		"b_rib4_l": "左第4肋骨",
+		"b_rib4_r": "右第4肋骨",
+		"b_rib5_l": "左第5肋骨",
+		"b_rib5_r": "右第5肋骨",
+		"b_rib6_l": "左第6肋骨",
+		"b_rib6_r": "右第6肋骨",
+		"b_rib7_l": "左第7肋骨",
+		"b_rib7_r": "右第7肋骨",
+		"b_rib8_l": "左第8肋骨",
+		"b_rib8_r": "右第8肋骨",
+		"b_rib9_l": "左第9肋骨",
+		"b_rib9_r": "右第9肋骨",
+		"b_rib10_l": "左第10肋骨",
+		"b_rib10_r": "右第10肋骨",
+		"b_rib11_l": "左第11肋骨",
+		"b_rib11_r": "右第11肋骨",
+		"b_rib12_l": "左第12肋骨",
+		"b_rib12_r": "右第12肋骨",
+		"b_hip_l": "左寛骨",
+		"b_hip_r": "右寛骨",
+		"b_sacrum": "仙骨",
+		"b_coccyx": "尾骨",
+		"b_clavicle_l": "左鎖骨",
+		"b_clavicle_r": "右鎖骨",
+		"b_scapula_l": "左肩甲骨",
+		"b_scapula_r": "右肩甲骨",
+		"b_humerus_l": "左上腕骨",
+		"b_humerus_r": "右上腕骨",
+		"b_radius_l": "左橈骨",
+		"b_radius_r": "右橈骨",
+		"b_ulna_l": "左尺骨",
+		"b_ulna_r": "右尺骨",
+		"b_scaphoid_l": "左舟状骨（手）",
+		"b_scaphoid_r": "右舟状骨（手）",
+		"b_lunate_l": "左月状骨",
+		"b_lunate_r": "右月状骨",
+		"b_triquetrum_l": "左三角骨",
+		"b_triquetrum_r": "右三角骨",
+		"b_pisiform_l": "左豆状骨",
+		"b_pisiform_r": "右豆状骨",
+		"b_hamate_l": "左有鉤骨",
+		"b_hamate_r": "右有鉤骨",
+		"b_capitate_l": "左有頭骨",
+		"b_capitate_r": "右有頭骨",
+		"b_trapezoid_l": "左小菱形骨",
+		"b_trapezoid_r": "右小菱形骨",
+		"b_trapezium_l": "左大菱形骨",
+		"b_trapezium_r": "右大菱形骨",
+		"b_mc1_l": "左第1中手骨",
+		"b_mc1_r": "右第1中手骨",
+		"b_mc2_l": "左第2中手骨",
+		"b_mc2_r": "右第2中手骨",
+		"b_mc3_l": "左第3中手骨",
+		"b_mc3_r": "右第3中手骨",
+		"b_mc4_l": "左第4中手骨",
+		"b_mc4_r": "右第4中手骨",
+		"b_mc5_l": "左第5中手骨",
+		"b_mc5_r": "右第5中手骨",
+		"b_pph1_hand_l": "左第1指基節骨",
+		"b_pph1_hand_r": "右第1指基節骨",
+		"b_pph2_hand_l": "左第2指基節骨",
+		"b_pph2_hand_r": "右第2指基節骨",
+		"b_pph3_hand_l": "左第3指基節骨",
+		"b_pph3_hand_r": "右第3指基節骨",
+		"b_pph4_hand_l": "左第4指基節骨",
+		"b_pph4_hand_r": "右第4指基節骨",
+		"b_pph5_hand_l": "左第5指基節骨",
+		"b_pph5_hand_r": "右第5指基節骨",
+		"b_mph2_hand_l": "左第2指中節骨",
+		"b_mph2_hand_r": "右第2指中節骨",
+		"b_mph3_hand_l": "左第3指中節骨",
+		"b_mph3_hand_r": "右第3指中節骨",
+		"b_mph4_hand_l": "左第4指中節骨",
+		"b_mph4_hand_r": "右第4指中節骨",
+		"b_mph5_hand_l": "左第5指中節骨",
+		"b_mph5_hand_r": "右第5指中節骨",
+		"b_dph1_hand_l": "左第1指末節骨",
+		"b_dph1_hand_r": "右第1指末節骨",
+		"b_dph2_hand_l": "左第2指末節骨",
+		"b_dph2_hand_r": "右第2指末節骨",
+		"b_dph3_hand_l": "左第3指末節骨",
+		"b_dph3_hand_r": "右第3指末節骨",
+		"b_dph4_hand_l": "左第4指末節骨",
+		"b_dph4_hand_r": "右第4指末節骨",
+		"b_dph5_hand_l": "左第5指末節骨",
+		"b_dph5_hand_r": "右第5指末節骨",
+		"b_femur_l": "左大腿骨",
+		"b_femur_r": "右大腿骨",
+		"b_patella_l": "左膝蓋骨",
+		"b_patella_r": "右膝蓋骨",
+		"b_tibia_l": "左脛骨",
+		"b_tibia_r": "右脛骨",
+		"b_fibula_l": "左腓骨",
+		"b_fibula_r": "右腓骨",
+		"b_talus_l": "左距骨",
+		"b_talus_r": "右距骨",
+		"b_calcaneus_l": "左踵骨",
+		"b_calcaneus_r": "右踵骨",
+		"b_navicular_l": "左舟状骨（足）",
+		"b_navicular_r": "右舟状骨（足）",
+		"b_med_cuneiform_l": "左内側楔状骨",
+		"b_med_cuneiform_r": "右内側楔状骨",
+		"b_int_cuneiform_l": "左中間楔状骨",
+		"b_int_cuneiform_r": "右中間楔状骨",
+		"b_lat_cuneiform_l": "左外側楔状骨",
+		"b_lat_cuneiform_r": "右外側楔状骨",
+		"b_cuboid_l": "左立方骨",
+		"b_cuboid_r": "右立方骨",
+		"b_mt1_l": "左第1中足骨",
+		"b_mt1_r": "右第1中足骨",
+		"b_mt2_l": "左第2中足骨",
+		"b_mt2_r": "右第2中足骨",
+		"b_mt3_l": "左第3中足骨",
+		"b_mt3_r": "右第3中足骨",
+		"b_mt4_l": "左第4中足骨",
+		"b_mt4_r": "右第4中足骨",
+		"b_mt5_l": "左第5中足骨",
+		"b_mt5_r": "右第5中足骨",
+		"b_pph1_foot_l": "左第1趾基節骨",
+		"b_pph1_foot_r": "右第1趾基節骨",
+		"b_pph2_foot_l": "左第2趾基節骨",
+		"b_pph2_foot_r": "右第2趾基節骨",
+		"b_pph3_foot_l": "左第3趾基節骨",
+		"b_pph3_foot_r": "右第3趾基節骨",
+		"b_pph4_foot_l": "左第4趾基節骨",
+		"b_pph4_foot_r": "右第4趾基節骨",
+		"b_pph5_foot_l": "左第5趾基節骨",
+		"b_pph5_foot_r": "右第5趾基節骨",
+		"b_mph2_foot_l": "左第2趾中節骨",
+		"b_mph2_foot_r": "右第2趾中節骨",
+		"b_mph3_foot_l": "左第3趾中節骨",
+		"b_mph3_foot_r": "右第3趾中節骨",
+		"b_mph4_foot_l": "左第4趾中節骨",
+		"b_mph4_foot_r": "右第4趾中節骨",
+		"b_mph5_foot_l": "左第5趾中節骨",
+		"b_mph5_foot_r": "右第5趾中節骨",
+		"b_dph1_foot_l": "左第1趾末節骨",
+		"b_dph1_foot_r": "右第1趾末節骨",
+		"b_dph2_foot_l": "左第2趾末節骨",
+		"b_dph2_foot_r": "右第2趾末節骨",
+		"b_dph3_foot_l": "左第3趾末節骨",
+		"b_dph3_foot_r": "右第3趾末節骨",
+		"b_dph4_foot_l": "左第4趾末節骨",
+		"b_dph4_foot_r": "右第4趾末節骨",
+		"b_dph5_foot_l": "左第5趾末節骨",
+		"b_dph5_foot_r": "右第5趾末節骨"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "眉を上げ、額にしわを寄せます。驚いたときの表情です。"
+		},
+		"occipitalis": {
+			"does": "前頭筋と協力して、頭皮を後ろへ引きます。"
+		},
+		"temporoparietalis": {
+			"does": "頭皮を張ります。耳の上にある薄い膜状の筋肉です。"
+		},
+		"orbicularis_oculi": {
+			"does": "まぶたを閉じます。まばたきでは軽く、目をぎゅっとつぶるときは強く閉じます。"
+		},
+		"corrugator": {
+			"does": "眉を下へ、内側へ寄せます。しかめっ面のときの動きです。"
+		},
+		"procerus": {
+			"does": "眉の内側を引き下げ、鼻の付け根にしわを寄せます。"
+		},
+		"nasalis": {
+			"does": "鼻の穴をすぼめたり広げたりします。"
+		},
+		"depressor_septi": {
+			"does": "鼻先を引き下げます。"
+		},
+		"llsan": {
+			"does": "上唇を引き上げ、鼻の穴を広げます。歯をむいてうなるときの表情です。"
+		},
+		"lls": {
+			"does": "上唇を引き上げます。"
+		},
+		"zyg_minor": {
+			"does": "上唇を引き上げ、上の歯を見せます。"
+		},
+		"zyg_major": {
+			"does": "口角を上外側へ引きます。笑顔をつくる主な筋肉です。"
+		},
+		"lao": {
+			"does": "口角を引き上げます。"
+		},
+		"risorius": {
+			"does": "口角を横へ引きます。顔をゆがめるときの動きです。"
+		},
+		"orbicularis_oris": {
+			"does": "唇を閉じたり、すぼめたりします。キスをするときの動きです。"
+		},
+		"buccinator": {
+			"does": "かむときや息を吹くときに、頬を歯に押し付けます。"
+		},
+		"dao": {
+			"does": "口角を引き下げます。悲しい顔のときの動きです。"
+		},
+		"dli": {
+			"does": "下唇を引き下げます。"
+		},
+		"mentalis": {
+			"does": "あご先を持ち上げてしわを寄せ、下唇を突き出します。口をとがらせるときの動きです。"
+		},
+		"lps": {
+			"does": "上まぶたを持ち上げます。"
+		},
+		"sup_rectus": {
+			"does": "眼球を上へ（そしてわずかに内側へ）向けます。"
+		},
+		"inf_rectus": {
+			"does": "眼球を下へ（そしてわずかに内側へ）向けます。"
+		},
+		"med_rectus": {
+			"does": "眼球を内側、鼻のほうへ向けます。"
+		},
+		"lat_rectus": {
+			"does": "眼球を外側、鼻から離れる方向へ向けます。"
+		},
+		"sup_oblique": {
+			"does": "眼球を下外側へ向けます。その腱は滑車という輪を通ります。"
+		},
+		"inf_oblique": {
+			"does": "眼球を上外側へ向けます。"
+		},
+		"masseter": {
+			"does": "あごを閉じます。かむための主な筋肉で、大きさのわりにとても強い筋肉です。"
+		},
+		"temporalis": {
+			"does": "あごを閉じ、後ろへ引きます。"
+		},
+		"med_pterygoid": {
+			"does": "あごを閉じ、かむときにあごを左右に動かします。"
+		},
+		"lat_pterygoid": {
+			"does": "あごを開き、前や左右に動かします。"
+		},
+		"genioglossus": {
+			"does": "舌を突き出します。舌の大部分をつくる筋肉です。"
+		},
+		"hyoglossus": {
+			"does": "舌を下後方へ引きます。"
+		},
+		"platysma": {
+			"does": "首の皮膚を張り、口角を引き下げます。"
+		},
+		"scm": {
+			"does": "頭を反対側へ回します。左右が同時に働くと、首を前に曲げます。"
+		},
+		"digastric": {
+			"does": "あごを開き、飲み込むときに舌骨を持ち上げます。"
+		},
+		"mylohyoid": {
+			"does": "飲み込むときに、口の底と舌骨を持ち上げます。"
+		},
+		"stylohyoid": {
+			"does": "飲み込むときに、舌骨を後上方へ引きます。"
+		},
+		"geniohyoid": {
+			"does": "舌骨を前上方へ引きます。"
+		},
+		"sternohyoid": {
+			"does": "飲み込んだあと、舌骨を引き下げます。"
+		},
+		"omohyoid": {
+			"does": "舌骨を引き下げます。腱でつながった2つの筋腹があります。"
+		},
+		"sternothyroid": {
+			"does": "喉頭（声を出す器官）を引き下げます。"
+		},
+		"thyrohyoid": {
+			"does": "舌骨を引き下げるか、喉頭を持ち上げます。"
+		},
+		"scalene_ant": {
+			"does": "首を横に曲げ、呼吸が激しいときに第1肋骨を持ち上げます。"
+		},
+		"scalene_mid": {
+			"does": "首を横に曲げ、第1肋骨を持ち上げます。"
+		},
+		"scalene_post": {
+			"does": "首を横に曲げ、第2肋骨を持ち上げます。"
+		},
+		"longus_colli": {
+			"does": "首を前に曲げます。"
+		},
+		"longus_capitis": {
+			"does": "頭と首を前に曲げます。"
+		},
+		"rca": {
+			"does": "頭を前に傾け、うなずく動きをします。"
+		},
+		"rcl": {
+			"does": "頭を横に傾けます。"
+		},
+		"sup_constrictor": {
+			"does": "飲み込むときに、食べ物をのどの下へ押し送ります。3つのうちいちばん上の筋肉です。"
+		},
+		"mid_constrictor": {
+			"does": "飲み込むときに、食べ物をのどの下へ押し送ります。3つのうち真ん中の筋肉です。"
+		},
+		"inf_constrictor": {
+			"does": "飲み込むときに、食べ物をのどの下へ押し送ります。3つのうちいちばん下の筋肉です。"
+		},
+		"stylopharyngeus": {
+			"does": "飲み込むときに、のどを持ち上げて広げます。"
+		},
+		"palatopharyngeus": {
+			"does": "飲み込むときに、のどを持ち上げ、鼻への通り道をふさぐのを助けます。"
+		},
+		"cricothyroid": {
+			"does": "声帯を引き伸ばして、声の高さを上げます。"
+		},
+		"thyroarytenoid": {
+			"does": "声帯を短くゆるめて、声の高さを下げます。"
+		},
+		"oblique_arytenoid": {
+			"does": "飲み込むときに喉頭の入口を狭め、食べ物が気管に入らないようにします。"
+		},
+		"transverse_arytenoid": {
+			"does": "左右の声帯を寄せます。"
+		},
+		"lat_cricoarytenoid": {
+			"does": "話すときに左右の声帯を寄せます。"
+		},
+		"post_cricoarytenoid": {
+			"does": "左右の声帯を引き離して気道を開きます。この働きをする唯一の筋肉です。"
+		},
+		"pec_major": {
+			"does": "腕を体の前を横切るように動かし、内側へひねります。",
+			"trained": "ベンチプレス、腕立て伏せ、フライ。"
+		},
+		"pec_major_clav": {
+			"does": "腕を前方へ、体の前を横切るように上げます。",
+			"trained": "インクラインプレス、腕立て伏せ。"
+		},
+		"pec_major_stern": {
+			"does": "腕を体の前を横切るように引き下げます。",
+			"trained": "ベンチプレス、ディップス。"
+		},
+		"pec_minor": {
+			"does": "肩甲骨を前下方へ引きます。"
+		},
+		"subclavius": {
+			"does": "鎖骨を下内側へ引いて安定させます。"
+		},
+		"serratus_ant": {
+			"does": "肩甲骨を肋骨に沿って前へ引き、腕を頭上へ上げるのを助けます。",
+			"trained": "腕立て伏せ、パンチ。"
+		},
+		"ext_intercostals": {
+			"does": "肋骨を引き上げて息を吸います。"
+		},
+		"int_intercostals": {
+			"does": "肋骨を引き下げて、息を強く吐きます。"
+		},
+		"innermost_intercostals": {
+			"does": "内肋間筋が肋骨を動かすのを助けます。"
+		},
+		"transversus_thoracis": {
+			"does": "肋骨の前部を引き下げ、息を吐くのを助けます。"
+		},
+		"levatores_costarum": {
+			"does": "肋骨を持ち上げます。"
+		},
+		"diaphragm": {
+			"does": "平らになって肺に空気を引き込みます。呼吸の主な筋肉です。"
+		},
+		"rectus_abdominis": {
+			"does": "体幹を前に曲げます。上体起こしのときの動きです。",
+			"trained": "クランチ、レッグレイズ、プランク。"
+		},
+		"ext_oblique": {
+			"does": "体幹を横に曲げ、反対側へひねります。",
+			"trained": "サイドプランク、ウッドチョップ。"
+		},
+		"int_oblique": {
+			"does": "体幹を横に曲げ、同じ側へひねります。",
+			"trained": "サイドプランク、ウッドチョップ。"
+		},
+		"transversus_abdominis": {
+			"does": "お腹を引っ込め、背骨を支えて安定させます。",
+			"trained": "プランク、ストマックバキューム。"
+		},
+		"pyramidalis": {
+			"does": "白線を張ります。この筋肉がない人もいます。"
+		},
+		"quadratus_lumborum": {
+			"does": "体幹を横に曲げ、同じ側の骨盤を引き上げます。",
+			"trained": "サイドプランク、スーツケースキャリー。"
+		},
+		"trapezius": {
+			"does": "肩甲骨を持ち上げ、下げ、後ろへ引き、回します。",
+			"trained": "シュラッグ、ローイング、フェイスプル。"
+		},
+		"trap_upper": {
+			"does": "肩をすくめ、頭を後ろへ傾けるのを助けます。",
+			"trained": "シュラッグ。"
+		},
+		"trap_middle": {
+			"does": "左右の肩甲骨を寄せます。",
+			"trained": "ローイング、フェイスプル。"
+		},
+		"trap_lower": {
+			"does": "肩甲骨を引き下げ、腕を上げるときに肩甲骨を回します。",
+			"trained": "Yレイズ、懸垂。"
+		},
+		"lat_dorsi": {
+			"does": "腕を体のほうへ下後方に引き、内側へひねります。",
+			"trained": "懸垂、ラットプルダウン、ローイング。"
+		},
+		"rhomboid_major": {
+			"does": "肩甲骨を背骨のほうへ引き寄せます。",
+			"trained": "ローイング。"
+		},
+		"rhomboid_minor": {
+			"does": "肩甲骨を背骨のほうへ引き寄せます。",
+			"trained": "ローイング。"
+		},
+		"levator_scapulae": {
+			"does": "肩甲骨を持ち上げ、首を横に曲げます。",
+			"trained": "シュラッグ。"
+		},
+		"serratus_post_sup": {
+			"does": "上部の肋骨を持ち上げ、息を吸うのを助けます。"
+		},
+		"serratus_post_inf": {
+			"does": "下部の肋骨を下後方へ引きます。"
+		},
+		"splenius_capitis": {
+			"does": "頭を後ろへ傾け、同じ側へ回します。"
+		},
+		"splenius_cervicis": {
+			"does": "首をまっすぐ伸ばし、同じ側へ回します。"
+		},
+		"iliocostalis": {
+			"does": "背中をまっすぐ伸ばし、横に曲げます。脊柱起立筋の外側の列です。",
+			"trained": "デッドリフト、バックエクステンション。"
+		},
+		"longissimus": {
+			"does": "背中と首をまっすぐ伸ばします。脊柱起立筋の真ん中の列です。",
+			"trained": "デッドリフト、バックエクステンション。"
+		},
+		"spinalis": {
+			"does": "背骨をまっすぐ伸ばします。脊柱起立筋の内側の列です。",
+			"trained": "デッドリフト、バックエクステンション。"
+		},
+		"semispinalis": {
+			"does": "背中の上部と首をまっすぐ伸ばし、反対側へ回します。"
+		},
+		"semispinalis_cap": {
+			"does": "頭を後ろへ傾けます。首の後ろにある厚い筋肉で、板状筋の下にあります。"
+		},
+		"multifidus": {
+			"does": "椎骨を一つずつ安定させ、背骨をまっすぐ伸ばします。姿勢に重要な筋肉です。"
+		},
+		"rotatores": {
+			"does": "椎骨を安定させ、回します。"
+		},
+		"interspinales": {
+			"does": "背骨をまっすぐ伸ばすのを助けます。"
+		},
+		"intertransversarii": {
+			"does": "背骨を横に曲げるのを助けます。"
+		},
+		"rcp_major": {
+			"does": "頭を後ろへ傾け、同じ側へ回します。"
+		},
+		"rcp_minor": {
+			"does": "頭を後ろへ傾けます。"
+		},
+		"oc_superior": {
+			"does": "頭を後ろへ、そして横へ傾けます。"
+		},
+		"oc_inferior": {
+			"does": "第1頸椎（環椎）を第2頸椎（軸椎）の上で回して、頭を同じ側へ回します。"
+		},
+		"levator_ani": {
+			"does": "骨盤内の臓器を下から支え、排尿と排便のコントロールを助けます。",
+			"trained": "ケーゲル体操。"
+		},
+		"coccygeus": {
+			"does": "骨盤底を支え、尾骨を前へ引きます。"
+		},
+		"ext_anal_sphincter": {
+			"does": "自分で開こうと決めるまで、肛門を閉じておきます。"
+		},
+		"deltoid": {
+			"does": "腕を前、横、後ろへ上げます。",
+			"trained": "オーバーヘッドプレス、サイドレイズ。"
+		},
+		"delt_ant": {
+			"does": "腕を前へ上げます。",
+			"trained": "オーバーヘッドプレス、フロントレイズ。"
+		},
+		"delt_mid": {
+			"does": "腕を横へ上げます。",
+			"trained": "サイドレイズ。"
+		},
+		"delt_post": {
+			"does": "腕を後ろへ引きます。",
+			"trained": "リバースフライ、フェイスプル。"
+		},
+		"supraspinatus": {
+			"does": "腕を横へ上げる動きの始めを担い、肩を安定させます。",
+			"trained": "スキャプションレイズ。"
+		},
+		"infraspinatus": {
+			"does": "腕を外側へひねり、肩を安定させます。",
+			"trained": "エクスターナルローテーション、フェイスプル。"
+		},
+		"teres_minor": {
+			"does": "腕を外側へひねり、肩を安定させます。",
+			"trained": "エクスターナルローテーション。"
+		},
+		"subscapularis": {
+			"does": "腕を内側へひねり、肩を安定させます。",
+			"trained": "インターナルローテーション。"
+		},
+		"teres_major": {
+			"does": "腕を下後方へ引き、内側へひねります。",
+			"trained": "ローイング、懸垂。"
+		},
+		"biceps": {
+			"does": "肘を曲げ、手のひらを上に向けます。",
+			"trained": "アームカール、チンアップ。"
+		},
+		"biceps_long": {
+			"does": "肘を曲げ、手のひらを上に向けます。その腱は肩関節の中を通り、上腕骨の上端を越えていきます。",
+			"trained": "アームカール、チンアップ。"
+		},
+		"biceps_short": {
+			"does": "肘を曲げ、手のひらを上に向けます。",
+			"trained": "アームカール、チンアップ。"
+		},
+		"brachialis": {
+			"does": "手のひらがどちらを向いていても、肘を曲げます。",
+			"trained": "ハンマーカール、リバースカール。"
+		},
+		"coracobrachialis": {
+			"does": "腕を前方へ、体に寄せるように上げます。"
+		},
+		"triceps": {
+			"does": "肘を伸ばします。",
+			"trained": "プッシュダウン、ディップス、ナローグリップベンチプレス。"
+		},
+		"triceps_long": {
+			"does": "肘を伸ばし、腕を後ろへ引きます。肩関節をまたぐ唯一の頭です。",
+			"trained": "オーバーヘッドエクステンション。"
+		},
+		"triceps_lat": {
+			"does": "肘を伸ばします。",
+			"trained": "プッシュダウン、ディップス。"
+		},
+		"triceps_med": {
+			"does": "肘を伸ばします。",
+			"trained": "プッシュダウン、ディップス。"
+		},
+		"pronator_teres": {
+			"does": "手のひらを下に向け、肘を曲げるのを助けます。"
+		},
+		"fcr": {
+			"does": "手首を曲げ、親指側へ傾けます。",
+			"trained": "リストカール。"
+		},
+		"palmaris_longus": {
+			"does": "手首を曲げます。約7人に1人はこの筋肉がありません。"
+		},
+		"fcu": {
+			"does": "手首を曲げ、小指側へ傾けます。",
+			"trained": "リストカール。"
+		},
+		"fds": {
+			"does": "指を真ん中の関節で曲げます。",
+			"trained": "ファーマーズキャリー、デッドハング。"
+		},
+		"fdp": {
+			"does": "指先を曲げます。この働きをする唯一の筋肉です。",
+			"trained": "ファーマーズキャリー、デッドハング。"
+		},
+		"fpl": {
+			"does": "親指の先を曲げます。"
+		},
+		"pronator_quadratus": {
+			"does": "手のひらを下に向けます。この働きを担う主な筋肉です。"
+		},
+		"brachioradialis": {
+			"does": "肘を曲げます。親指を上に向けた状態で最も強く働きます。",
+			"trained": "ハンマーカール。"
+		},
+		"ecrl": {
+			"does": "手首を反らせ、親指側へ傾けます。",
+			"trained": "リバースリストカール。"
+		},
+		"ecrb": {
+			"does": "手首を反らせます。テニス肘に最もよく関わる筋肉です。"
+		},
+		"extensor_digitorum": {
+			"does": "指を伸ばし、手首を反らせます。",
+			"trained": "輪ゴムを使った指の伸展運動、リバースリストカール。"
+		},
+		"edm": {
+			"does": "小指を伸ばします。"
+		},
+		"ecu": {
+			"does": "手首を反らせ、小指側へ傾けます。",
+			"trained": "リバースリストカール。"
+		},
+		"anconeus": {
+			"does": "肘を伸ばすのを助け、肘を安定させます。"
+		},
+		"supinator": {
+			"does": "手のひらを上に向けます。"
+		},
+		"apl": {
+			"does": "親指を手のひらから離し、横へ開きます。"
+		},
+		"epb": {
+			"does": "親指を付け根で伸ばします。"
+		},
+		"epl": {
+			"does": "親指の先を伸ばします。親指を立てて「いいね」をするときの動きです。"
+		},
+		"extensor_indicis": {
+			"does": "人差し指を伸ばします。指さしに使います。"
+		},
+		"apb": {
+			"does": "親指を手のひらから離します。"
+		},
+		"fpb": {
+			"does": "親指を付け根で曲げます。"
+		},
+		"opponens_pollicis": {
+			"does": "親指を手のひらを横切るように動かし、ほかの指先と合わせます。"
+		},
+		"adductor_pollicis": {
+			"does": "親指を手のひらに引き寄せます。物をつまむときの動きです。"
+		},
+		"adm_hand": {
+			"does": "小指をほかの指から離して広げます。"
+		},
+		"fdm_hand": {
+			"does": "小指を付け根で曲げます。"
+		},
+		"odm_hand": {
+			"does": "手のひらをくぼませ、小指を親指のほうへ寄せます。"
+		},
+		"lumbricals_hand": {
+			"does": "指をまっすぐ伸ばしたまま、付け根の関節を曲げます。お盆を持つときの形です。"
+		},
+		"dorsal_interossei_hand": {
+			"does": "指を広げます。"
+		},
+		"palmar_interossei": {
+			"does": "指を閉じます。人差し指・薬指・小指用の3つがありますが、モデルにあるのは小指用だけで、ほかの2つはそれをもとに描いたものです。"
+		},
+		"glute_max": {
+			"does": "股関節を伸ばします。立ち上がるときや登るときの動きです。体でいちばん大きな筋肉です。",
+			"trained": "スクワット、ヒップスラスト、デッドリフト。"
+		},
+		"glute_med": {
+			"does": "太ももを横へ上げ、歩くときに骨盤を水平に保ちます。",
+			"trained": "バンドを付けたサイドウォーク、横向きに寝て行うレッグレイズ。"
+		},
+		"glute_min": {
+			"does": "太ももを横へ上げ、内側へひねります。",
+			"trained": "バンドを付けたサイドウォーク。"
+		},
+		"tfl": {
+			"does": "太ももを前外側へ上げ、腸脛靱帯（ITバンド）を張ります。"
+		},
+		"piriformis": {
+			"does": "太ももを外側へひねります。"
+		},
+		"sup_gemellus": {
+			"does": "太ももを外側へひねるのを助けます。"
+		},
+		"obturator_internus": {
+			"does": "太ももを外側へひねり、股関節を安定させます。"
+		},
+		"inf_gemellus": {
+			"does": "太ももを外側へひねるのを助けます。"
+		},
+		"quadratus_femoris": {
+			"does": "太ももを外側へひねります。"
+		},
+		"obturator_externus": {
+			"does": "太ももを外側へひねります。"
+		},
+		"iliacus": {
+			"does": "太ももを胸のほうへ引き上げます。",
+			"trained": "ハンギングニーレイズ。"
+		},
+		"psoas_major": {
+			"does": "太ももを胸のほうへ引き上げ、体幹を前に曲げるのを助けます。",
+			"trained": "ハンギングレッグレイズ。"
+		},
+		"rectus_femoris": {
+			"does": "膝を伸ばし、太ももを持ち上げます。股関節をまたぐ唯一の大腿四頭筋です。",
+			"trained": "スクワット、レッグエクステンション。"
+		},
+		"vastus_lateralis": {
+			"does": "膝を伸ばします。大腿四頭筋のうち最も大きな筋肉です。",
+			"trained": "スクワット、レッグプレス。"
+		},
+		"vastus_medialis": {
+			"does": "膝を伸ばします。膝の内側の上にある、涙のしずく形のふくらみです。",
+			"trained": "スクワット、ランジ。"
+		},
+		"vastus_intermedius": {
+			"does": "膝を伸ばします。大腿直筋の下にあります。",
+			"trained": "スクワット、レッグプレス。"
+		},
+		"sartorius": {
+			"does": "股関節と膝を曲げ、太ももを外側へひねります。あぐらをかくときの動きです。体でいちばん長い筋肉です。"
+		},
+		"gracilis": {
+			"does": "太ももを内側へ引き寄せ、膝を曲げるのを助けます。"
+		},
+		"pectineus": {
+			"does": "太ももを前内側へ引き寄せます。"
+		},
+		"adductor_longus": {
+			"does": "太ももを内側へ引き寄せます。",
+			"trained": "コペンハーゲンプランク、アダクターマシン。"
+		},
+		"adductor_brevis": {
+			"does": "太ももを内側へ引き寄せます。",
+			"trained": "アダクターマシン。"
+		},
+		"adductor_magnus": {
+			"does": "太ももを内側へ引き寄せ、股関節を伸ばすのを助けます。",
+			"trained": "スクワット、アダクターマシン。"
+		},
+		"biceps_femoris": {
+			"does": "膝を曲げ、股関節を伸ばします。",
+			"trained": "ルーマニアンデッドリフト、レッグカール。"
+		},
+		"biceps_femoris_long": {
+			"does": "膝を曲げ、股関節を伸ばします。",
+			"trained": "ルーマニアンデッドリフト、レッグカール。"
+		},
+		"biceps_femoris_short": {
+			"does": "膝を曲げます。ハムストリングスのうち、股関節をまたがない唯一の部分です。",
+			"trained": "レッグカール。"
+		},
+		"semitendinosus": {
+			"does": "膝を曲げ、股関節を伸ばします。",
+			"trained": "ルーマニアンデッドリフト、レッグカール。"
+		},
+		"semimembranosus": {
+			"does": "膝を曲げ、股関節を伸ばします。",
+			"trained": "ルーマニアンデッドリフト、レッグカール。"
+		},
+		"tibialis_anterior": {
+			"does": "足をすねのほうへ引き上げ、足の裏を内側へ向けます。",
+			"trained": "ティビアリスレイズ。"
+		},
+		"edl": {
+			"does": "親指以外の4本の足指と、足を持ち上げます。"
+		},
+		"ehl": {
+			"does": "足の親指を持ち上げます。"
+		},
+		"fibularis_tertius": {
+			"does": "足を持ち上げ、足の裏を外側へ向けます。"
+		},
+		"fibularis_longus": {
+			"does": "つま先を下に向け、足の裏を外側へ向け、土踏まずを支えます。"
+		},
+		"fibularis_brevis": {
+			"does": "つま先を下に向け、足の裏を外側へ向けます。"
+		},
+		"gastrocnemius": {
+			"does": "かかとを持ち上げてつま先を下に向け、膝を曲げるのを助けます。",
+			"trained": "スタンディングカーフレイズ、ジャンプ。"
+		},
+		"gastroc_med": {
+			"does": "かかとを持ち上げてつま先を下に向け、膝を曲げるのを助けます。",
+			"trained": "スタンディングカーフレイズ。"
+		},
+		"gastroc_lat": {
+			"does": "かかとを持ち上げてつま先を下に向け、膝を曲げるのを助けます。",
+			"trained": "スタンディングカーフレイズ。"
+		},
+		"soleus": {
+			"does": "つま先を下に向けます。膝を曲げているときに特によく働き、立っているときに体を安定させます。",
+			"trained": "シーテッドカーフレイズ。"
+		},
+		"plantaris": {
+			"does": "ふくらはぎの筋肉がつま先を下に向けるのを助けます。非常に長い腱を持つ小さな筋肉で、ない人もいます。"
+		},
+		"popliteus": {
+			"does": "伸びきった膝のロックを解き、曲げられるようにします。"
+		},
+		"tibialis_posterior": {
+			"does": "つま先を下に向け、足の裏を内側へ向け、土踏まずを支えます。"
+		},
+		"fdl": {
+			"does": "親指以外の4本の足指を丸めます。"
+		},
+		"fhl": {
+			"does": "足の親指を丸め、歩くときに地面を蹴り出すのを助けます。"
+		},
+		"edb": {
+			"does": "2〜4番目の足指を持ち上げます。"
+		},
+		"ehb": {
+			"does": "足の親指を付け根で持ち上げます。"
+		},
+		"abductor_hallucis": {
+			"does": "足の親指をほかの指から離し、土踏まずを支えます。"
+		},
+		"fdb": {
+			"does": "親指以外の4本の足指を、真ん中の関節で曲げます。"
+		},
+		"adm_foot": {
+			"does": "足の小指をほかの指から離します。"
+		},
+		"quadratus_plantae": {
+			"does": "長趾屈筋が親指以外の4本の足指を丸めるのを助けます。"
+		},
+		"lumbricals_foot": {
+			"does": "足指の先をまっすぐに保ったまま、付け根で曲げます。第2〜第5趾用の4つがありますが、モデルにあるのは1つ目だけで、ほかの3つはそれをもとに描いたものです。"
+		},
+		"fhb": {
+			"does": "足の親指を付け根で曲げます。"
+		},
+		"adductor_hallucis": {
+			"does": "足の親指をほかの指のほうへ引き寄せます。"
+		},
+		"fdm_foot": {
+			"does": "足の小指を付け根で曲げます。"
+		},
+		"odm_foot": {
+			"does": "第5中足骨を下内側へ引きます。この筋肉がない人もいます。"
+		},
+		"dorsal_interossei_foot": {
+			"does": "足の指を広げます。"
+		},
+		"plantar_interossei": {
+			"does": "足の指を閉じます。"
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "これはアキレス腱（踵骨腱）です。ふくらはぎの筋肉を踵骨につなぎます。筋肉ではありません。",
+		"it_band": "これは腸脛靱帯（ITバンド）で、太ももの外側を縦に走る厚い帯状の筋膜です。筋肉ではありません。",
+		"epicranial_aponeurosis": "これは帽状腱膜で、頭蓋骨の上を覆う腱の膜です。前頭筋と後頭筋をつないでいます。筋肉ではありません。",
+		"linea_alba": "これは白線で、お腹の真ん中を縦に走る腱の帯です。筋肉ではありません。",
+		"inguinal_ligament": "これは鼡径靱帯で、腰の前にある骨の出っ張りから恥骨まで延びています。筋肉ではありません。"
+	}
+}

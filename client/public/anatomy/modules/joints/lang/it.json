@@ -1,0 +1,2551 @@
+{
+	"ui": {
+		"canvas_aria": "Articolazioni in 3D. Trascina per ruotare, scorri o pizzica per lo zoom, clicca un legamento per selezionarlo.",
+		"loading_name": "Articolazioni",
+		"sub": "Impara i legamenti di ogni articolazione",
+		"review_hint": "Clicca un legamento per vederne il nome.",
+		"voice_title": "Comandi vocali (V), solo in inglese. Di’ un’articolazione, come “left knee”, “shoulder”, “spine” o “whole body”.",
+		"layer_2": "Legamenti",
+		"layer_3": "Profondo",
+		"layer_1_title": "Tutto: capsule (chiare), membrane (rosa) e legamenti (viola; quelli profondi viola scuro) (L)",
+		"layer_2_title": "Nascondi le capsule e le membrane per vedere solo i legamenti (L)",
+		"layer_3_title": "Solo i pezzi profondi: dentro le articolazioni (crociati, menischi, cercini, dischi) o sotto altri legamenti (L)",
+		"xray_title": "Guarda attraverso legamenti e ossa e clicca ciò che c’è sotto (X)",
+		"peel_title": "Clicca un legamento per nasconderlo e vedere cosa c’è sotto. Maiusc+clic fa lo stesso.",
+		"bones_title": "Mostra o nascondi lo scheletro a cui si attaccano i legamenti (B)",
+		"view_hint_narrow": "Lo zoom sposta solo la telecamera; il quiz continua. Gli strati nascondono le capsule, poi tutto tranne i pezzi profondi. Raggi X ti fa toccare ciò che c’è sotto. La modalità nascondi nasconde il legamento che tocchi. Le capsule sono chiare, le membrane rosa, i legamenti viola e quelli profondi viola scuro.",
+		"bones": "Legamenti",
+		"set_names": "Principali 88",
+		"set_all": "Tutti 188",
+		"set_hint_names": "Gli 88 legamenti, capsule, dischi e menischi che i corsi di anatomia insegnano per nome.",
+		"set_hint_all": "Ogni pezzo del modello, 188 in tutto, con le parti dell’ileofemorale, del deltoideo e di altri legamenti chieste separatamente.",
+		"find_bone": "Trova un legamento",
+		"search_ph": "es. LCA, cercine, crociato",
+		"what_all": "Passare a tutti i 188",
+		"what_names": "Passare agli 88 principali",
+		"ctx_tooth": "È un dente, non un legamento.",
+		"ctx_cartilage": "È: {name}, una cartilagine. Non è uno dei legamenti.",
+		"ctx_disc": "È un disco di cartilagine tra le vertebre.",
+		"ctx_other": "Non è uno dei legamenti.",
+		"thats_the_reveal": "Hai cliccato: {name}. Clicca il legamento che si illumina.",
+		"zoom_spine": "Tronco",
+		"zoom_shoulder": "Spalla",
+		"zoom_elbow": "Gomito",
+		"zoom_hand": "Polso e mano",
+		"zoom_hip": "Anca",
+		"zoom_knee": "Ginocchio",
+		"zoom_foot": "Piede",
+		"zoom_jaw": "Mandibola",
+		"zoom_throat": "Gola",
+		"zoom_wrist": "Polso",
+		"zoom_ankle": "Caviglia",
+		"one_elbow": [
+			"Gomito sinistro",
+			"Gomito destro"
+		],
+		"one_hand": [
+			"Polso e mano sinistri",
+			"Polso e mano destri"
+		],
+		"one_hip": [
+			"Anca sinistra",
+			"Anca destra"
+		],
+		"one_knee": [
+			"Ginocchio sinistro",
+			"Ginocchio destro"
+		],
+		"one_foot": [
+			"Caviglia e piede sinistri",
+			"Caviglia e piede destri"
+		],
+		"one_wrist": [
+			"Polso sinistro",
+			"Polso destro"
+		],
+		"one_ankle": [
+			"Caviglia sinistra",
+			"Caviglia destra"
+		],
+		"voice_listening": "In ascolto… di’ “left knee”, “shoulder”, “spine”, “whole body”",
+		"study_meta": "{i} di {n} · ← → per spostarti, o clicca un legamento",
+		"peek_meta": "Non è nel set principale: passa Legamenti a Tutti 188 per esserne interrogato · ← → torna alla lista",
+		"no_bones": "Nessun legamento in questa selezione",
+		"reveal_eyebrow": "Eccolo. Clicca il legamento che si illumina",
+		"hint_study": "Scorri i legamenti con le frecce o clicca su uno per vederne il nome, cosa unisce e cosa fa. Senza punteggio.",
+		"hint_practice": "Trova ogni legamento. Gli errori tornano qualche domanda dopo finché non rispondi giusto. I pezzi dentro un’articolazione (crociati, menischi, cercini) richiedono i raggi X o le ossa nascoste.",
+		"hint_test": "Ogni legamento una volta, a tempo, senza aiuti. Il tuo record è salvato in questo browser.",
+		"hints_hint_on": "I nomi includono nomi comuni e sigle, come “Legamento crociato anteriore (LCA)” e “Legamento calcaneonavicolare plantare (legamento a molla)”.",
+		"hints_hint_off": "Solo nomi anatomici, come “Legamento crociato anteriore” e “Legamento calcaneonavicolare plantare”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (di nuovo per cambiare lato) · <kbd>Esc</kbd> togli selezione, poi allontana · <kbd>L</kbd> togli uno strato · <kbd>V</kbd> comandi vocali · <kbd>H</kbd> suggerimenti · <kbd>X</kbd> raggi X · <kbd>B</kbd> ossa · <kbd>C</kbd> vista pulita · <kbd>R</kbd> reimposta vista",
+		"peel_on": "Modalità nascondi attiva: cliccando un legamento lo nascondi.",
+		"layer_toast": [
+			"Strati: tutto",
+			"Strati: senza capsule e membrane",
+			"Strati: solo i pezzi profondi"
+		],
+		"joins": "Unisce:",
+		"does": "Funzione:",
+		"injury": "Lesione:"
+	},
+	"units": {
+		"tmj_capsule": [
+			"Capsula articolare dell’articolazione temporo-mandibolare (capsula dell’ATM)",
+			"Capsula articolare dell’articolazione temporo-mandibolare"
+		],
+		"tmj_disc": [
+			"Disco articolare dell’articolazione temporo-mandibolare (disco dell’ATM)",
+			"Disco articolare dell’articolazione temporo-mandibolare"
+		],
+		"lateral_tm": [
+			"Legamento laterale dell’articolazione temporo-mandibolare (legamento esterno della mandibola)",
+			"Legamento laterale dell’articolazione temporo-mandibolare"
+		],
+		"sphenomandibular": [
+			"Legamento sfenomandibolare (legamento interno della mandibola)",
+			"Legamento sfenomandibolare"
+		],
+		"stylomandibular": [
+			"Legamento stilomandibolare (dal processo stiloideo all’angolo della mandibola)",
+			"Legamento stilomandibolare"
+		],
+		"pterygospinous": [
+			"Legamento pterigospinoso"
+		],
+		"stylohyoid_lig": [
+			"Legamento stiloioideo (dal processo stiloideo all’osso ioide)",
+			"Legamento stiloioideo"
+		],
+		"median_thyrohyoid": [
+			"Legamento tiroioideo mediano (parte centrale della membrana)",
+			"Legamento tiroioideo mediano"
+		],
+		"lateral_thyrohyoid": [
+			"Legamento tiroioideo laterale (bordo della membrana)",
+			"Legamento tiroioideo laterale"
+		],
+		"median_cricothyroid": [
+			"Legamento cricotiroideo mediano (membrana cricotiroidea)",
+			"Legamento cricotiroideo mediano"
+		],
+		"quadrangular_membrane": [
+			"Membrana quadrangolare (dentro la laringe)",
+			"Membrana quadrangolare"
+		],
+		"cricopharyngeal_lig": [
+			"Legamento cricofaringeo (dietro la cricoide)",
+			"Legamento cricofaringeo"
+		],
+		"all": [
+			"Legamento longitudinale anteriore (davanti alla colonna)",
+			"Legamento longitudinale anteriore"
+		],
+		"pll": [
+			"Legamento longitudinale posteriore (dentro il canale vertebrale)",
+			"Legamento longitudinale posteriore"
+		],
+		"ligamenta_flava": [
+			"Legamenti gialli (ligamenta flava)",
+			"Legamenti gialli"
+		],
+		"interspinous": [
+			"Legamenti interspinosi (tra i processi spinosi)",
+			"Legamenti interspinosi"
+		],
+		"supraspinous": [
+			"Legamento sovraspinoso (lungo le punte della colonna)",
+			"Legamento sovraspinoso"
+		],
+		"nuchal": [
+			"Legamento nucale (nuca)",
+			"Legamento nucale"
+		],
+		"iv_disc": [
+			"Disco intervertebrale (disco della colonna)",
+			"Disco intervertebrale"
+		],
+		"nucleus_pulposus": [
+			"Nucleo polposo (il centro gelatinoso del disco)",
+			"Nucleo polposo"
+		],
+		"sacrococcygeal": [
+			"Sinfisi sacrococcigea (articolazione del coccige)",
+			"Sinfisi sacrococcigea"
+		],
+		"intercornual": [
+			"Legamento intercornuale (dal corno sacrale al corno coccigeo)",
+			"Legamento intercornuale"
+		],
+		"radiate_rib": [
+			"Legamento raggiato della testa della costa",
+			"Legamento raggiato della testa della costa"
+		],
+		"intraarticular_rib": [
+			"Legamento intrarticolare della testa della costa",
+			"Legamento intrarticolare della testa della costa"
+		],
+		"costotransverse": [
+			"Legamenti costotrasversari (dalla costa al processo trasverso)",
+			"Legamenti costotrasversari"
+		],
+		"ext_intercostal_membrane": [
+			"Membrana intercostale esterna (parte anteriore degli spazi intercostali)",
+			"Membrana intercostale esterna"
+		],
+		"int_intercostal_membrane": [
+			"Membrana intercostale interna (parte posteriore degli spazi intercostali)",
+			"Membrana intercostale interna"
+		],
+		"ant_si": [
+			"Legamento sacroiliaco anteriore"
+		],
+		"post_si": [
+			"Legamento sacroiliaco posteriore"
+		],
+		"interosseous_si": [
+			"Legamento sacroiliaco interosseo (profondo, il più forte)",
+			"Legamento sacroiliaco interosseo"
+		],
+		"sacrotuberous": [
+			"Legamento sacrotuberoso (dal sacro alla tuberosità ischiatica)",
+			"Legamento sacrotuberoso"
+		],
+		"sacrospinous": [
+			"Legamento sacrospinoso (dal sacro alla spina ischiatica)",
+			"Legamento sacrospinoso"
+		],
+		"iliolumbar": [
+			"Legamento ileolombare (da L5 all’osso dell’anca)",
+			"Legamento ileolombare"
+		],
+		"interpubic_disc": [
+			"Disco interpubico (la cartilagine della sinfisi)",
+			"Disco interpubico"
+		],
+		"superior_pubic": [
+			"Legamento pubico superiore"
+		],
+		"inferior_pubic": [
+			"Legamento pubico inferiore (legamento arcuato del pube)",
+			"Legamento pubico inferiore"
+		],
+		"obturator_membrane": [
+			"Membrana otturatoria (chiude la finestra dell’osso dell’anca)",
+			"Membrana otturatoria"
+		],
+		"sc_capsule": [
+			"Capsula articolare dell’articolazione sternoclavicolare",
+			"Capsula articolare dell’articolazione sternoclavicolare"
+		],
+		"ant_sc": [
+			"Legamento sternoclavicolare anteriore"
+		],
+		"post_sc": [
+			"Legamento sternoclavicolare posteriore"
+		],
+		"interclavicular_lig": [
+			"Legamento interclavicolare (sopra il margine superiore dello sterno)",
+			"Legamento interclavicolare"
+		],
+		"costoclavicular": [
+			"Legamento costoclavicolare (dalla 1ª costa alla clavicola)",
+			"Legamento costoclavicolare"
+		],
+		"sc_disc": [
+			"Disco articolare dell’articolazione sternoclavicolare",
+			"Disco articolare dell’articolazione sternoclavicolare"
+		],
+		"ac_lig": [
+			"Legamento acromioclavicolare (legamento AC)",
+			"Legamento acromioclavicolare"
+		],
+		"ac_capsule": [
+			"Capsula articolare dell’articolazione acromioclavicolare",
+			"Capsula articolare dell’articolazione acromioclavicolare"
+		],
+		"ac_disc": [
+			"Disco articolare dell’articolazione acromioclavicolare",
+			"Disco articolare dell’articolazione acromioclavicolare"
+		],
+		"conoid": [
+			"Legamento conoide (parte interna, a forma di cono)",
+			"Legamento conoide"
+		],
+		"trapezoid": [
+			"Legamento trapezoide (parte esterna, piatta)",
+			"Legamento trapezoide"
+		],
+		"coracoacromial": [
+			"Legamento coracoacromiale (tetto sopra la spalla)",
+			"Legamento coracoacromiale"
+		],
+		"sup_transverse_scapular": [
+			"Legamento trasverso superiore della scapola (chiude l’incisura della scapola)",
+			"Legamento trasverso superiore della scapola"
+		],
+		"inf_transverse_scapular": [
+			"Legamento trasverso inferiore della scapola (legamento spinoglenoideo)",
+			"Legamento trasverso inferiore della scapola"
+		],
+		"gh_capsule": [
+			"Capsula articolare dell’articolazione glenomerale",
+			"Capsula articolare dell’articolazione glenomerale"
+		],
+		"sup_gh": [
+			"Legamento glenomerale superiore"
+		],
+		"mid_gh": [
+			"Legamento glenomerale medio"
+		],
+		"inf_gh": [
+			"Legamento glenomerale inferiore"
+		],
+		"coracohumeral": [
+			"Legamento coracomerale (dalla coracoide alla testa dell’omero)",
+			"Legamento coracomerale"
+		],
+		"transverse_humeral": [
+			"Legamento omerale trasverso (tiene il tendine del bicipite nel solco)",
+			"Legamento omerale trasverso"
+		],
+		"glenoid_labrum": [
+			"Cercine glenoideo (bordo della cavità della spalla)",
+			"Cercine glenoideo"
+		],
+		"elbow_capsule": [
+			"Capsula articolare del gomito",
+			"Capsula articolare del gomito"
+		],
+		"ucl_elbow": [
+			"Legamento collaterale ulnare del gomito (LCU, legamento di Tommy John)",
+			"Legamento collaterale ulnare del gomito"
+		],
+		"rcl_elbow": [
+			"Legamento collaterale radiale del gomito (LCR)",
+			"Legamento collaterale radiale del gomito"
+		],
+		"annular": [
+			"Legamento anulare del radio (anello attorno alla testa del radio)",
+			"Legamento anulare del radio"
+		],
+		"quadrate": [
+			"Legamento quadrato (sotto il legamento anulare)",
+			"Legamento quadrato"
+		],
+		"oblique_cord": [
+			"Corda obliqua (dall’ulna al radio, sotto il gomito)",
+			"Corda obliqua"
+		],
+		"iom_forearm": [
+			"Membrana interossea dell’avambraccio (lamina tra radio e ulna)",
+			"Membrana interossea dell’avambraccio"
+		],
+		"druj_disc": [
+			"Disco articolare dell’articolazione radioulnare distale (TFCC, fibrocartilagine triangolare)",
+			"Disco articolare dell’articolazione radioulnare distale"
+		],
+		"palmar_radioulnar": [
+			"Legamento radioulnare palmare"
+		],
+		"dorsal_radioulnar": [
+			"Legamento radioulnare dorsale"
+		],
+		"radiocarpal_capsule": [
+			"Capsula articolare dell’articolazione radiocarpica",
+			"Capsula articolare dell’articolazione radiocarpica"
+		],
+		"radioscaphocapitate": [
+			"Legamento radioscafocapitato"
+		],
+		"radiocapitate": [
+			"Legamento radiocapitato"
+		],
+		"dorsal_radiocarpal": [
+			"Legamento radiocarpico dorsale"
+		],
+		"rcl_wrist": [
+			"Legamento collaterale radiale del carpo (lato del pollice)",
+			"Legamento collaterale radiale del carpo"
+		],
+		"ucl_wrist": [
+			"Legamento collaterale ulnare del carpo (lato del mignolo)",
+			"Legamento collaterale ulnare del carpo"
+		],
+		"ulnolunate": [
+			"Legamento ulnolunato"
+		],
+		"ulnotriquetral": [
+			"Legamento ulnopiramidale"
+		],
+		"ulnocapitate": [
+			"Legamento ulnocapitato"
+		],
+		"ulnopisiform": [
+			"Legamento ulnopisiforme"
+		],
+		"dorsal_ulnocarpal": [
+			"Legamento ulnocarpico dorsale"
+		],
+		"radiate_carpal": [
+			"Legamento raggiato del carpo (a ventaglio dal capitato)",
+			"Legamento raggiato del carpo"
+		],
+		"dorsal_intercarpal_lig": [
+			"Legamenti intercarpici dorsali"
+		],
+		"dorsal_scaphotriquetral": [
+			"Legamento scafopiramidale dorsale"
+		],
+		"palmar_capitohamate": [
+			"Legamento capitato-uncinato palmare"
+		],
+		"palmar_lunotriquetral": [
+			"Legamento lunopiramidale palmare"
+		],
+		"palmar_scaphotriquetral": [
+			"Legamento scafopiramidale palmare"
+		],
+		"palmar_trapezoideocapitate": [
+			"Legamento trapezoide-capitato palmare"
+		],
+		"pisotriquetral": [
+			"Legamento pisopiramidale"
+		],
+		"scaphocapitate": [
+			"Legamento scafocapitato"
+		],
+		"stt_lig": [
+			"Legamento scafotrapeziotrapezoidale (legamento STT)",
+			"Legamento scafotrapeziotrapezoidale"
+		],
+		"triquetrocapitate": [
+			"Legamento piramidocapitato"
+		],
+		"triquetrohamate": [
+			"Legamento piramidouncinato"
+		],
+		"scapholunate": [
+			"Legamento scafolunato interosseo (legamento SL)",
+			"Legamento scafolunato interosseo"
+		],
+		"lunotriquetral_io": [
+			"Legamento lunopiramidale interosseo (legamento LT)",
+			"Legamento lunopiramidale interosseo"
+		],
+		"capitohamate_io": [
+			"Legamento capitato-uncinato interosseo"
+		],
+		"trapeziotrapezoidal_io": [
+			"Legamento trapeziotrapezoidale interosseo"
+		],
+		"trapezoideocapitate_io": [
+			"Legamento trapezoide-capitato interosseo"
+		],
+		"pisohamate": [
+			"Legamento pisouncinato"
+		],
+		"pisometacarpal": [
+			"Legamento pisometacarpico"
+		],
+		"dorsal_cmc": [
+			"Legamenti carpometacarpici dorsali"
+		],
+		"palmar_cmc": [
+			"Legamenti carpometacarpici palmari"
+		],
+		"dorsal_metacarpal": [
+			"Legamenti metacarpici dorsali"
+		],
+		"palmar_metacarpal": [
+			"Legamenti metacarpici palmari"
+		],
+		"interosseous_metacarpal": [
+			"Legamenti metacarpici interossei"
+		],
+		"deep_transverse_metacarpal": [
+			"Legamento metacarpico trasverso profondo (unisce le nocche)",
+			"Legamento metacarpico trasverso profondo"
+		],
+		"mcp_capsules": [
+			"Capsule articolari delle articolazioni metacarpofalangee (nocche)",
+			"Capsule articolari delle articolazioni metacarpofalangee"
+		],
+		"collateral_mcp": [
+			"Legamenti collaterali delle articolazioni metacarpofalangee (nocche)",
+			"Legamenti collaterali delle articolazioni metacarpofalangee"
+		],
+		"pip_capsules_hand": [
+			"Capsule articolari delle articolazioni interfalangee prossimali della mano (articolazioni IFP)",
+			"Capsule articolari delle articolazioni interfalangee prossimali della mano"
+		],
+		"dip_capsules_hand": [
+			"Capsule articolari delle articolazioni interfalangee distali della mano (articolazioni IFD)",
+			"Capsule articolari delle articolazioni interfalangee distali della mano"
+		],
+		"collateral_ip_hand": [
+			"Legamenti collaterali delle articolazioni interfalangee della mano (articolazioni IF)",
+			"Legamenti collaterali delle articolazioni interfalangee della mano"
+		],
+		"palmar_ip_hand": [
+			"Legamenti palmari delle articolazioni interfalangee della mano (placche volari)",
+			"Legamenti palmari delle articolazioni interfalangee della mano"
+		],
+		"hip_capsule": [
+			"Capsula articolare dell’anca",
+			"Capsula articolare dell’anca"
+		],
+		"iliofemoral_desc": [
+			"Parte discendente del legamento ileofemorale (braccio interno della Y)",
+			"Parte discendente del legamento ileofemorale"
+		],
+		"iliofemoral_trans": [
+			"Parte trasversa del legamento ileofemorale (braccio esterno della Y)",
+			"Parte trasversa del legamento ileofemorale"
+		],
+		"pubofemoral": [
+			"Legamento pubofemorale (dal pube al femore, sotto la Y)",
+			"Legamento pubofemorale"
+		],
+		"ischiofemoral": [
+			"Legamento ischiofemorale (retro dell’anca)",
+			"Legamento ischiofemorale"
+		],
+		"lig_head_femur": [
+			"Legamento della testa del femore (ligamentum teres)",
+			"Legamento della testa del femore"
+		],
+		"acetabular_labrum": [
+			"Cercine acetabolare (bordo della cavità dell’anca)",
+			"Cercine acetabolare"
+		],
+		"transverse_acetabular": [
+			"Legamento trasverso dell’acetabolo (chiude l’incisura dell’acetabolo)",
+			"Legamento trasverso dell’acetabolo"
+		],
+		"frenula_capsulae": [
+			"Frenuli della capsula (pieghe nella capsula dell’anca)",
+			"Frenuli della capsula"
+		],
+		"knee_capsule": [
+			"Capsula articolare del ginocchio",
+			"Capsula articolare del ginocchio"
+		],
+		"acl": [
+			"Legamento crociato anteriore (LCA)",
+			"Legamento crociato anteriore"
+		],
+		"pcl": [
+			"Legamento crociato posteriore (LCP)",
+			"Legamento crociato posteriore"
+		],
+		"tcl_superficial": [
+			"Parte superficiale del legamento collaterale tibiale (LCM, la banda lunga)",
+			"Parte superficiale del legamento collaterale tibiale"
+		],
+		"tcl_deep": [
+			"Parte profonda del legamento collaterale tibiale (LCM, attaccata al menisco)",
+			"Parte profonda del legamento collaterale tibiale"
+		],
+		"fcl": [
+			"Legamento collaterale peroneale (LCL)",
+			"Legamento collaterale peroneale"
+		],
+		"medial_meniscus": [
+			"Menisco mediale (cartilagine interna del ginocchio)",
+			"Menisco mediale"
+		],
+		"lateral_meniscus": [
+			"Menisco laterale (cartilagine esterna del ginocchio)",
+			"Menisco laterale"
+		],
+		"transverse_knee": [
+			"Legamento trasverso del ginocchio (unisce i menischi davanti)",
+			"Legamento trasverso del ginocchio"
+		],
+		"ant_meniscotibial_med": [
+			"Legamento meniscotibiale anteriore del menisco mediale"
+		],
+		"post_meniscotibial_med": [
+			"Legamento meniscotibiale posteriore del menisco mediale"
+		],
+		"ant_meniscotibial_lat": [
+			"Legamento meniscotibiale anteriore del menisco laterale"
+		],
+		"post_meniscotibial_lat": [
+			"Legamento meniscotibiale posteriore del menisco laterale"
+		],
+		"oblique_popliteal": [
+			"Legamento popliteo obliquo (retro del ginocchio, dal semimembranoso)",
+			"Legamento popliteo obliquo"
+		],
+		"arcuate_popliteal": [
+			"Legamento popliteo arcuato (ad arco sopra il popliteo)",
+			"Legamento popliteo arcuato"
+		],
+		"popliteofibular": [
+			"Legamento popliteofibulare"
+		],
+		"meniscopatellar": [
+			"Legamento meniscorotuleo (dal menisco alla rotula)",
+			"Legamento meniscorotuleo"
+		],
+		"infrapatellar_fat": [
+			"Corpo adiposo infrapatellare (cuscinetto di Hoffa)",
+			"Corpo adiposo infrapatellare"
+		],
+		"stf_capsule": [
+			"Capsula articolare dell’articolazione tibioperoneale prossimale",
+			"Capsula articolare dell’articolazione tibioperoneale prossimale"
+		],
+		"ant_fibular_head": [
+			"Legamento anteriore della testa del perone",
+			"Legamento anteriore della testa del perone"
+		],
+		"post_fibular_head": [
+			"Legamento posteriore della testa del perone",
+			"Legamento posteriore della testa del perone"
+		],
+		"iom_leg": [
+			"Membrana interossea della gamba (lamina tra tibia e perone)",
+			"Membrana interossea della gamba"
+		],
+		"ant_tibiofibular": [
+			"Legamento tibioperoneale anteriore (LTPAI, quello della distorsione alta della caviglia)",
+			"Legamento tibioperoneale anteriore"
+		],
+		"post_tibiofibular": [
+			"Legamento tibioperoneale posteriore (LTPPI)",
+			"Legamento tibioperoneale posteriore"
+		],
+		"transverse_tibiofibular": [
+			"Legamento tibioperoneale trasverso (profondo, dietro la caviglia)",
+			"Legamento tibioperoneale trasverso"
+		],
+		"atfl": [
+			"Legamento peroneoastragalico anteriore (LPAA, quello della comune distorsione)",
+			"Legamento peroneoastragalico anteriore"
+		],
+		"cfl": [
+			"Legamento peroneocalcaneare (LPC)",
+			"Legamento peroneocalcaneare"
+		],
+		"ptfl": [
+			"Legamento peroneoastragalico posteriore (LPAP)",
+			"Legamento peroneoastragalico posteriore"
+		],
+		"tibionavicular": [
+			"Legamento tibionavicolare (parte anteriore del deltoideo)",
+			"Legamento tibionavicolare"
+		],
+		"tibiocalcaneal": [
+			"Legamento tibiocalcaneare (parte media del deltoideo)",
+			"Legamento tibiocalcaneare"
+		],
+		"post_tibiotalar": [
+			"Legamento tibioastragalico posteriore (parte posteriore del deltoideo)",
+			"Legamento tibioastragalico posteriore"
+		],
+		"talocalcaneal_io": [
+			"Legamento astragalocalcaneare interosseo (nel seno del tarso)",
+			"Legamento astragalocalcaneare interosseo"
+		],
+		"ant_talocalcaneal": [
+			"Legamento astragalocalcaneare anteriore"
+		],
+		"lat_talocalcaneal": [
+			"Legamento astragalocalcaneare laterale"
+		],
+		"med_talocalcaneal": [
+			"Legamento astragalocalcaneare mediale"
+		],
+		"post_talocalcaneal": [
+			"Legamento astragalocalcaneare posteriore"
+		],
+		"spring": [
+			"Legamento calcaneonavicolare plantare (legamento a molla)",
+			"Legamento calcaneonavicolare plantare"
+		],
+		"long_plantar": [
+			"Legamento plantare lungo (lungo la pianta del piede)",
+			"Legamento plantare lungo"
+		],
+		"short_plantar": [
+			"Legamento calcaneocuboideo plantare (legamento plantare breve)",
+			"Legamento calcaneocuboideo plantare"
+		],
+		"bifurcate_cn": [
+			"Legamento calcaneonavicolare (parte del legamento biforcato)",
+			"Legamento calcaneonavicolare"
+		],
+		"bifurcate_cc": [
+			"Legamento calcaneocuboideo (parte del legamento biforcato)",
+			"Legamento calcaneocuboideo"
+		],
+		"dorsal_calcaneocuboid": [
+			"Legamento calcaneocuboideo dorsale"
+		],
+		"talonavicular": [
+			"Legamento astragaloscafoideo (dorso del piede)",
+			"Legamento astragaloscafoideo"
+		],
+		"dorsal_cuboideonavicular": [
+			"Legamento cuboideonavicolare dorsale"
+		],
+		"plantar_cuboideonavicular": [
+			"Legamento cuboideonavicolare plantare"
+		],
+		"dorsal_cuneocuboid": [
+			"Legamento cuneocuboideo dorsale"
+		],
+		"plantar_cuneocuboid": [
+			"Legamento cuneocuboideo plantare"
+		],
+		"io_cuneocuboid": [
+			"Legamento cuneocuboideo interosseo"
+		],
+		"dorsal_cuneonavicular": [
+			"Legamenti cuneonavicolari dorsali"
+		],
+		"plantar_cuneonavicular": [
+			"Legamenti cuneonavicolari plantari"
+		],
+		"dorsal_intercuneiform": [
+			"Legamenti intercuneiformi dorsali"
+		],
+		"plantar_intercuneiform": [
+			"Legamenti intercuneiformi plantari"
+		],
+		"io_intercuneiform": [
+			"Legamenti intercuneiformi interossei"
+		],
+		"dorsal_tmt": [
+			"Legamenti tarsometatarsali dorsali"
+		],
+		"plantar_tmt": [
+			"Legamenti tarsometatarsali plantari"
+		],
+		"lisfranc": [
+			"Legamenti cuneometatarsali interossei (il legamento di Lisfranc e i suoi vicini)",
+			"Legamenti cuneometatarsali interossei"
+		],
+		"dorsal_metatarsal": [
+			"Legamenti metatarsali dorsali"
+		],
+		"plantar_metatarsal": [
+			"Legamenti metatarsali plantari"
+		],
+		"io_metatarsal": [
+			"Legamenti metatarsali interossei"
+		],
+		"deep_transverse_metatarsal": [
+			"Legamento metatarsale trasverso profondo (unisce l’avampiede)",
+			"Legamento metatarsale trasverso profondo"
+		],
+		"intersesamoid": [
+			"Legamento intersesamoideo (tra i sesamoidi dell’alluce)",
+			"Legamento intersesamoideo"
+		],
+		"mtp_capsules": [
+			"Capsule articolari delle articolazioni metatarsofalangee (articolazioni MTF)",
+			"Capsule articolari delle articolazioni metatarsofalangee"
+		],
+		"collateral_mtp": [
+			"Legamenti collaterali delle articolazioni metatarsofalangee (articolazioni MTF)",
+			"Legamenti collaterali delle articolazioni metatarsofalangee"
+		],
+		"plantar_mtp": [
+			"Legamenti plantari delle articolazioni metatarsofalangee (placche plantari)",
+			"Legamenti plantari delle articolazioni metatarsofalangee"
+		],
+		"ip_capsule_great_toe": [
+			"Capsula articolare dell’articolazione interfalangea dell’alluce (articolazione IF)",
+			"Capsula articolare dell’articolazione interfalangea dell’alluce"
+		],
+		"pip_capsules_foot": [
+			"Capsule articolari delle articolazioni interfalangee prossimali del piede (articolazioni IFP)",
+			"Capsule articolari delle articolazioni interfalangee prossimali del piede"
+		],
+		"dip_capsules_foot": [
+			"Capsule articolari delle articolazioni interfalangee distali del piede (articolazioni IFD)",
+			"Capsule articolari delle articolazioni interfalangee distali del piede"
+		],
+		"collateral_ip_foot": [
+			"Legamenti collaterali delle articolazioni interfalangee del piede (articolazioni IF)",
+			"Legamenti collaterali delle articolazioni interfalangee del piede"
+		],
+		"plantar_ip_foot": [
+			"Legamenti plantari delle articolazioni interfalangee del piede (placche plantari)",
+			"Legamenti plantari delle articolazioni interfalangee del piede"
+		]
+	},
+	"groups": {
+		"tmj_capsule": [
+			"Capsula articolare dell’articolazione temporo-mandibolare (capsula dell’ATM)",
+			"Capsula articolare dell’articolazione temporo-mandibolare"
+		],
+		"tmj_disc": [
+			"Disco articolare dell’articolazione temporo-mandibolare (disco dell’ATM)",
+			"Disco articolare dell’articolazione temporo-mandibolare"
+		],
+		"lateral_tm": [
+			"Legamento laterale dell’articolazione temporo-mandibolare (legamento esterno della mandibola)",
+			"Legamento laterale dell’articolazione temporo-mandibolare"
+		],
+		"sphenomandibular": [
+			"Legamento sfenomandibolare (legamento interno della mandibola)",
+			"Legamento sfenomandibolare"
+		],
+		"stylomandibular": [
+			"Legamento stilomandibolare (dal processo stiloideo all’angolo della mandibola)",
+			"Legamento stilomandibolare"
+		],
+		"pterygospinous": [
+			"Legamento pterigospinoso"
+		],
+		"stylohyoid_lig": [
+			"Legamento stiloioideo (dal processo stiloideo all’osso ioide)",
+			"Legamento stiloioideo"
+		],
+		"thyrohyoid_membrane": [
+			"Membrana tiroioidea"
+		],
+		"median_cricothyroid": [
+			"Legamento cricotiroideo mediano (membrana cricotiroidea)",
+			"Legamento cricotiroideo mediano"
+		],
+		"quadrangular_membrane": [
+			"Membrana quadrangolare (dentro la laringe)",
+			"Membrana quadrangolare"
+		],
+		"cricopharyngeal_lig": [
+			"Legamento cricofaringeo (dietro la cricoide)",
+			"Legamento cricofaringeo"
+		],
+		"all": [
+			"Legamento longitudinale anteriore (davanti alla colonna)",
+			"Legamento longitudinale anteriore"
+		],
+		"pll": [
+			"Legamento longitudinale posteriore (dentro il canale vertebrale)",
+			"Legamento longitudinale posteriore"
+		],
+		"ligamenta_flava": [
+			"Legamenti gialli (ligamenta flava)",
+			"Legamenti gialli"
+		],
+		"interspinous": [
+			"Legamenti interspinosi (tra i processi spinosi)",
+			"Legamenti interspinosi"
+		],
+		"supraspinous": [
+			"Legamento sovraspinoso (lungo le punte della colonna)",
+			"Legamento sovraspinoso"
+		],
+		"nuchal": [
+			"Legamento nucale (nuca)",
+			"Legamento nucale"
+		],
+		"iv_disc": [
+			"Disco intervertebrale (disco della colonna)",
+			"Disco intervertebrale"
+		],
+		"nucleus_pulposus": [
+			"Nucleo polposo (il centro gelatinoso del disco)",
+			"Nucleo polposo"
+		],
+		"sacrococcygeal": [
+			"Sinfisi sacrococcigea (articolazione del coccige)",
+			"Sinfisi sacrococcigea"
+		],
+		"intercornual": [
+			"Legamento intercornuale (dal corno sacrale al corno coccigeo)",
+			"Legamento intercornuale"
+		],
+		"radiate_rib": [
+			"Legamento raggiato della testa della costa",
+			"Legamento raggiato della testa della costa"
+		],
+		"intraarticular_rib": [
+			"Legamento intrarticolare della testa della costa",
+			"Legamento intrarticolare della testa della costa"
+		],
+		"costotransverse": [
+			"Legamenti costotrasversari (dalla costa al processo trasverso)",
+			"Legamenti costotrasversari"
+		],
+		"ext_intercostal_membrane": [
+			"Membrana intercostale esterna (parte anteriore degli spazi intercostali)",
+			"Membrana intercostale esterna"
+		],
+		"int_intercostal_membrane": [
+			"Membrana intercostale interna (parte posteriore degli spazi intercostali)",
+			"Membrana intercostale interna"
+		],
+		"ant_si": [
+			"Legamento sacroiliaco anteriore"
+		],
+		"post_si": [
+			"Legamento sacroiliaco posteriore"
+		],
+		"interosseous_si": [
+			"Legamento sacroiliaco interosseo (profondo, il più forte)",
+			"Legamento sacroiliaco interosseo"
+		],
+		"sacrotuberous": [
+			"Legamento sacrotuberoso (dal sacro alla tuberosità ischiatica)",
+			"Legamento sacrotuberoso"
+		],
+		"sacrospinous": [
+			"Legamento sacrospinoso (dal sacro alla spina ischiatica)",
+			"Legamento sacrospinoso"
+		],
+		"iliolumbar": [
+			"Legamento ileolombare (da L5 all’osso dell’anca)",
+			"Legamento ileolombare"
+		],
+		"pubic_symphysis": [
+			"Sinfisi pubica"
+		],
+		"obturator_membrane": [
+			"Membrana otturatoria (chiude la finestra dell’osso dell’anca)",
+			"Membrana otturatoria"
+		],
+		"sc_capsule": [
+			"Capsula articolare dell’articolazione sternoclavicolare",
+			"Capsula articolare dell’articolazione sternoclavicolare"
+		],
+		"ant_sc": [
+			"Legamento sternoclavicolare anteriore"
+		],
+		"post_sc": [
+			"Legamento sternoclavicolare posteriore"
+		],
+		"interclavicular": [
+			"Legamento interclavicolare"
+		],
+		"costoclavicular": [
+			"Legamento costoclavicolare (dalla 1ª costa alla clavicola)",
+			"Legamento costoclavicolare"
+		],
+		"sc_disc": [
+			"Disco articolare dell’articolazione sternoclavicolare",
+			"Disco articolare dell’articolazione sternoclavicolare"
+		],
+		"ac_lig": [
+			"Legamento acromioclavicolare (legamento AC)",
+			"Legamento acromioclavicolare"
+		],
+		"ac_capsule": [
+			"Capsula articolare dell’articolazione acromioclavicolare",
+			"Capsula articolare dell’articolazione acromioclavicolare"
+		],
+		"ac_disc": [
+			"Disco articolare dell’articolazione acromioclavicolare",
+			"Disco articolare dell’articolazione acromioclavicolare"
+		],
+		"coracoclavicular": [
+			"Legamento coracoclavicolare (conoide + trapezoide)",
+			"Legamento coracoclavicolare"
+		],
+		"coracoacromial": [
+			"Legamento coracoacromiale (tetto sopra la spalla)",
+			"Legamento coracoacromiale"
+		],
+		"sup_transverse_scapular": [
+			"Legamento trasverso superiore della scapola (chiude l’incisura della scapola)",
+			"Legamento trasverso superiore della scapola"
+		],
+		"inf_transverse_scapular": [
+			"Legamento trasverso inferiore della scapola (legamento spinoglenoideo)",
+			"Legamento trasverso inferiore della scapola"
+		],
+		"gh_capsule": [
+			"Capsula articolare dell’articolazione glenomerale",
+			"Capsula articolare dell’articolazione glenomerale"
+		],
+		"glenohumeral_ligs": [
+			"Legamenti glenomerali (parte anteriore della capsula della spalla)",
+			"Legamenti glenomerali"
+		],
+		"coracohumeral": [
+			"Legamento coracomerale (dalla coracoide alla testa dell’omero)",
+			"Legamento coracomerale"
+		],
+		"transverse_humeral": [
+			"Legamento omerale trasverso (tiene il tendine del bicipite nel solco)",
+			"Legamento omerale trasverso"
+		],
+		"glenoid_labrum": [
+			"Cercine glenoideo (bordo della cavità della spalla)",
+			"Cercine glenoideo"
+		],
+		"elbow_capsule": [
+			"Capsula articolare del gomito",
+			"Capsula articolare del gomito"
+		],
+		"ucl_elbow": [
+			"Legamento collaterale ulnare del gomito (LCU, legamento di Tommy John)",
+			"Legamento collaterale ulnare del gomito"
+		],
+		"rcl_elbow": [
+			"Legamento collaterale radiale del gomito (LCR)",
+			"Legamento collaterale radiale del gomito"
+		],
+		"annular": [
+			"Legamento anulare del radio (anello attorno alla testa del radio)",
+			"Legamento anulare del radio"
+		],
+		"quadrate": [
+			"Legamento quadrato (sotto il legamento anulare)",
+			"Legamento quadrato"
+		],
+		"oblique_cord": [
+			"Corda obliqua (dall’ulna al radio, sotto il gomito)",
+			"Corda obliqua"
+		],
+		"iom_forearm": [
+			"Membrana interossea dell’avambraccio (lamina tra radio e ulna)",
+			"Membrana interossea dell’avambraccio"
+		],
+		"druj_disc": [
+			"Disco articolare dell’articolazione radioulnare distale (TFCC, fibrocartilagine triangolare)",
+			"Disco articolare dell’articolazione radioulnare distale"
+		],
+		"palmar_radioulnar": [
+			"Legamento radioulnare palmare"
+		],
+		"dorsal_radioulnar": [
+			"Legamento radioulnare dorsale"
+		],
+		"radiocarpal_capsule": [
+			"Capsula articolare dell’articolazione radiocarpica",
+			"Capsula articolare dell’articolazione radiocarpica"
+		],
+		"palmar_radiocarpal": [
+			"Legamento radiocarpico palmare"
+		],
+		"dorsal_radiocarpal": [
+			"Legamento radiocarpico dorsale"
+		],
+		"rcl_wrist": [
+			"Legamento collaterale radiale del carpo (lato del pollice)",
+			"Legamento collaterale radiale del carpo"
+		],
+		"ucl_wrist": [
+			"Legamento collaterale ulnare del carpo (lato del mignolo)",
+			"Legamento collaterale ulnare del carpo"
+		],
+		"palmar_ulnocarpal": [
+			"Legamento ulnocarpico palmare"
+		],
+		"dorsal_ulnocarpal": [
+			"Legamento ulnocarpico dorsale"
+		],
+		"radiate_carpal": [
+			"Legamento raggiato del carpo (a ventaglio dal capitato)",
+			"Legamento raggiato del carpo"
+		],
+		"dorsal_intercarpal": [
+			"Legamenti intercarpici dorsali"
+		],
+		"palmar_intercarpal": [
+			"Legamenti intercarpici palmari"
+		],
+		"interosseous_intercarpal": [
+			"Legamenti intercarpici interossei (tra le ossa del carpo)",
+			"Legamenti intercarpici interossei"
+		],
+		"pisiform_ligs": [
+			"Legamenti pisouncinato e pisometacarpico"
+		],
+		"cmc_ligs": [
+			"Legamenti carpometacarpici"
+		],
+		"intermetacarpal": [
+			"Legamenti intermetacarpici"
+		],
+		"deep_transverse_metacarpal": [
+			"Legamento metacarpico trasverso profondo (unisce le nocche)",
+			"Legamento metacarpico trasverso profondo"
+		],
+		"mcp_capsules": [
+			"Capsule articolari delle articolazioni metacarpofalangee (nocche)",
+			"Capsule articolari delle articolazioni metacarpofalangee"
+		],
+		"collateral_mcp": [
+			"Legamenti collaterali delle articolazioni metacarpofalangee (nocche)",
+			"Legamenti collaterali delle articolazioni metacarpofalangee"
+		],
+		"pip_capsules_hand": [
+			"Capsule articolari delle articolazioni interfalangee prossimali della mano (articolazioni IFP)",
+			"Capsule articolari delle articolazioni interfalangee prossimali della mano"
+		],
+		"dip_capsules_hand": [
+			"Capsule articolari delle articolazioni interfalangee distali della mano (articolazioni IFD)",
+			"Capsule articolari delle articolazioni interfalangee distali della mano"
+		],
+		"collateral_ip_hand": [
+			"Legamenti collaterali delle articolazioni interfalangee della mano (articolazioni IF)",
+			"Legamenti collaterali delle articolazioni interfalangee della mano"
+		],
+		"palmar_ip_hand": [
+			"Legamenti palmari delle articolazioni interfalangee della mano (placche volari)",
+			"Legamenti palmari delle articolazioni interfalangee della mano"
+		],
+		"hip_capsule": [
+			"Capsula articolare dell’anca",
+			"Capsula articolare dell’anca"
+		],
+		"iliofemoral": [
+			"Legamento ileofemorale (legamento a Y)",
+			"Legamento ileofemorale"
+		],
+		"pubofemoral": [
+			"Legamento pubofemorale (dal pube al femore, sotto la Y)",
+			"Legamento pubofemorale"
+		],
+		"ischiofemoral": [
+			"Legamento ischiofemorale (retro dell’anca)",
+			"Legamento ischiofemorale"
+		],
+		"lig_head_femur": [
+			"Legamento della testa del femore (ligamentum teres)",
+			"Legamento della testa del femore"
+		],
+		"acetabular_labrum": [
+			"Cercine acetabolare (bordo della cavità dell’anca)",
+			"Cercine acetabolare"
+		],
+		"transverse_acetabular": [
+			"Legamento trasverso dell’acetabolo (chiude l’incisura dell’acetabolo)",
+			"Legamento trasverso dell’acetabolo"
+		],
+		"frenula_capsulae": [
+			"Frenuli della capsula (pieghe nella capsula dell’anca)",
+			"Frenuli della capsula"
+		],
+		"knee_capsule": [
+			"Capsula articolare del ginocchio",
+			"Capsula articolare del ginocchio"
+		],
+		"acl": [
+			"Legamento crociato anteriore (LCA)",
+			"Legamento crociato anteriore"
+		],
+		"pcl": [
+			"Legamento crociato posteriore (LCP)",
+			"Legamento crociato posteriore"
+		],
+		"tibial_collateral": [
+			"Legamento collaterale tibiale (LCM)",
+			"Legamento collaterale tibiale"
+		],
+		"fcl": [
+			"Legamento collaterale peroneale (LCL)",
+			"Legamento collaterale peroneale"
+		],
+		"medial_meniscus": [
+			"Menisco mediale (cartilagine interna del ginocchio)",
+			"Menisco mediale"
+		],
+		"lateral_meniscus": [
+			"Menisco laterale (cartilagine esterna del ginocchio)",
+			"Menisco laterale"
+		],
+		"transverse_knee": [
+			"Legamento trasverso del ginocchio (unisce i menischi davanti)",
+			"Legamento trasverso del ginocchio"
+		],
+		"meniscotibial": [
+			"Legamenti meniscotibiali (legamenti coronari)",
+			"Legamenti meniscotibiali"
+		],
+		"oblique_popliteal": [
+			"Legamento popliteo obliquo (retro del ginocchio, dal semimembranoso)",
+			"Legamento popliteo obliquo"
+		],
+		"arcuate_popliteal": [
+			"Legamento popliteo arcuato (ad arco sopra il popliteo)",
+			"Legamento popliteo arcuato"
+		],
+		"popliteofibular": [
+			"Legamento popliteofibulare"
+		],
+		"meniscopatellar": [
+			"Legamento meniscorotuleo (dal menisco alla rotula)",
+			"Legamento meniscorotuleo"
+		],
+		"infrapatellar_fat": [
+			"Corpo adiposo infrapatellare (cuscinetto di Hoffa)",
+			"Corpo adiposo infrapatellare"
+		],
+		"stf_capsule": [
+			"Capsula articolare dell’articolazione tibioperoneale prossimale",
+			"Capsula articolare dell’articolazione tibioperoneale prossimale"
+		],
+		"fibular_head_ligs": [
+			"Legamenti anteriore e posteriore della testa del perone",
+			"Legamenti anteriore e posteriore della testa del perone"
+		],
+		"iom_leg": [
+			"Membrana interossea della gamba (lamina tra tibia e perone)",
+			"Membrana interossea della gamba"
+		],
+		"ant_tibiofibular": [
+			"Legamento tibioperoneale anteriore (LTPAI, quello della distorsione alta della caviglia)",
+			"Legamento tibioperoneale anteriore"
+		],
+		"post_tibiofibular": [
+			"Legamento tibioperoneale posteriore (LTPPI)",
+			"Legamento tibioperoneale posteriore"
+		],
+		"transverse_tibiofibular": [
+			"Legamento tibioperoneale trasverso (profondo, dietro la caviglia)",
+			"Legamento tibioperoneale trasverso"
+		],
+		"atfl": [
+			"Legamento peroneoastragalico anteriore (LPAA, quello della comune distorsione)",
+			"Legamento peroneoastragalico anteriore"
+		],
+		"cfl": [
+			"Legamento peroneocalcaneare (LPC)",
+			"Legamento peroneocalcaneare"
+		],
+		"ptfl": [
+			"Legamento peroneoastragalico posteriore (LPAP)",
+			"Legamento peroneoastragalico posteriore"
+		],
+		"deltoid": [
+			"Legamento collaterale mediale della caviglia (legamento deltoideo)",
+			"Legamento collaterale mediale della caviglia"
+		],
+		"talocalcaneal_io": [
+			"Legamento astragalocalcaneare interosseo (nel seno del tarso)",
+			"Legamento astragalocalcaneare interosseo"
+		],
+		"talocalcaneal_ligs": [
+			"Legamenti astragalocalcaneari"
+		],
+		"spring": [
+			"Legamento calcaneonavicolare plantare (legamento a molla)",
+			"Legamento calcaneonavicolare plantare"
+		],
+		"long_plantar": [
+			"Legamento plantare lungo (lungo la pianta del piede)",
+			"Legamento plantare lungo"
+		],
+		"short_plantar": [
+			"Legamento calcaneocuboideo plantare (legamento plantare breve)",
+			"Legamento calcaneocuboideo plantare"
+		],
+		"bifurcate": [
+			"Legamento biforcato"
+		],
+		"dorsal_calcaneocuboid": [
+			"Legamento calcaneocuboideo dorsale"
+		],
+		"talonavicular": [
+			"Legamento astragaloscafoideo (dorso del piede)",
+			"Legamento astragaloscafoideo"
+		],
+		"cuboideonavicular": [
+			"Legamenti cuboideonavicolari"
+		],
+		"cuneocuboid": [
+			"Legamenti cuneocuboidei"
+		],
+		"cuneonavicular": [
+			"Legamenti cuneonavicolari"
+		],
+		"intercuneiform": [
+			"Legamenti intercuneiformi"
+		],
+		"tmt_ligs": [
+			"Legamenti tarsometatarsali"
+		],
+		"lisfranc": [
+			"Legamenti cuneometatarsali interossei (il legamento di Lisfranc e i suoi vicini)",
+			"Legamenti cuneometatarsali interossei"
+		],
+		"intermetatarsal": [
+			"Legamenti intermetatarsali"
+		],
+		"deep_transverse_metatarsal": [
+			"Legamento metatarsale trasverso profondo (unisce l’avampiede)",
+			"Legamento metatarsale trasverso profondo"
+		],
+		"intersesamoid": [
+			"Legamento intersesamoideo (tra i sesamoidi dell’alluce)",
+			"Legamento intersesamoideo"
+		],
+		"mtp_capsules": [
+			"Capsule articolari delle articolazioni metatarsofalangee (articolazioni MTF)",
+			"Capsule articolari delle articolazioni metatarsofalangee"
+		],
+		"collateral_mtp": [
+			"Legamenti collaterali delle articolazioni metatarsofalangee (articolazioni MTF)",
+			"Legamenti collaterali delle articolazioni metatarsofalangee"
+		],
+		"plantar_mtp": [
+			"Legamenti plantari delle articolazioni metatarsofalangee (placche plantari)",
+			"Legamenti plantari delle articolazioni metatarsofalangee"
+		],
+		"ip_capsule_great_toe": [
+			"Capsula articolare dell’articolazione interfalangea dell’alluce (articolazione IF)",
+			"Capsula articolare dell’articolazione interfalangea dell’alluce"
+		],
+		"pip_capsules_foot": [
+			"Capsule articolari delle articolazioni interfalangee prossimali del piede (articolazioni IFP)",
+			"Capsule articolari delle articolazioni interfalangee prossimali del piede"
+		],
+		"dip_capsules_foot": [
+			"Capsule articolari delle articolazioni interfalangee distali del piede (articolazioni IFD)",
+			"Capsule articolari delle articolazioni interfalangee distali del piede"
+		],
+		"collateral_ip_foot": [
+			"Legamenti collaterali delle articolazioni interfalangee del piede (articolazioni IF)",
+			"Legamenti collaterali delle articolazioni interfalangee del piede"
+		],
+		"plantar_ip_foot": [
+			"Legamenti plantari delle articolazioni interfalangee del piede (placche plantari)",
+			"Legamenti plantari delle articolazioni interfalangee del piede"
+		]
+	},
+	"regions": {
+		"head": "Testa e collo",
+		"torso": "Tronco",
+		"arm": "Braccio",
+		"leg": "Gamba"
+	},
+	"subs": {
+		"jaw": "Mandibola",
+		"throat": "Gola",
+		"spine": "Colonna",
+		"ribs": "Coste",
+		"pelvis": "Pelvi",
+		"shoulder": "Spalla",
+		"elbow": "Gomito e avambraccio",
+		"wrist": "Polso",
+		"hand": "Mano",
+		"hip": "Anca",
+		"knee": "Ginocchio",
+		"ankle": "Caviglia",
+		"foot": "Piede"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Osso parietale destro",
+		"b_parietal_bone_l": "Osso parietale sinistro",
+		"b_frontal_bone": "Osso frontale",
+		"b_occipital_bone": "Osso occipitale",
+		"b_sphenoid_bone": "Osso sfenoide",
+		"b_temporal_bone_r": "Osso temporale destro",
+		"b_ethmoid_bone": "Osso etmoide",
+		"b_inferior_nasal_concha_bone_r": "Cornetto nasale inferiore destro",
+		"b_lacrimal_bone_r": "Osso lacrimale destro",
+		"b_nasal_bone_r": "Osso nasale destro",
+		"b_maxilla_r": "Osso mascellare destro (mascella)",
+		"b_palatine_bone_r": "Osso palatino destro",
+		"b_zygomatic_bone_r": "Osso zigomatico destro (zigomo)",
+		"b_mandible": "Mandibola",
+		"b_hyoid_bone": "Osso ioide",
+		"b_malleus_r": "Martello destro",
+		"b_incus_r": "Incudine destra",
+		"b_stapes_r": "Staffa destra",
+		"t_upper_medial_incisor_r": "Incisivo centrale superiore destro",
+		"t_upper_lateral_incisor_r": "Incisivo laterale superiore destro",
+		"t_upper_canine_r": "Canino superiore destro",
+		"t_lower_medial_incisor_r": "Incisivo centrale inferiore destro",
+		"t_lower_lateral_incisor_r": "Incisivo laterale inferiore destro",
+		"t_lower_canine_r": "Canino inferiore destro",
+		"t_upper_first_premolar_r": "Primo premolare superiore destro",
+		"t_upper_second_premolar_r": "Secondo premolare superiore destro",
+		"t_upper_first_molar_tooth_r": "Primo molare superiore destro",
+		"t_upper_second_molar_tooth_r": "Secondo molare superiore destro",
+		"t_lower_first_premolar_r": "Primo premolare inferiore destro",
+		"t_lower_second_premolar_r": "Secondo premolare inferiore destro",
+		"t_lower_first_molar_tooth_r": "Primo molare inferiore destro",
+		"t_lower_second_molar_tooth_r": "Secondo molare inferiore destro",
+		"c_major_alar_cartilage_r": "Cartilagine alare maggiore destra",
+		"c_lateral_process_of_nasal_septal_cartilage_r": "Processo laterale destro della cartilagine del setto nasale",
+		"c_nasal_septal_cartilage": "Cartilagine del setto nasale",
+		"c_thyroid_cartilage": "Cartilagine tiroidea",
+		"c_cricoid_cartilage": "Cartilagine cricoidea",
+		"c_arytenoid_cartilage_r": "Cartilagine aritenoidea destra",
+		"c_corniculate_cartilage_r": "Cartilagine corniculata destra",
+		"b_atlas_c1": "Atlante (C1)",
+		"b_vertebra_c6": "Vertebra C6",
+		"b_vertebra_c3": "Vertebra C3",
+		"b_vertebra_c5": "Vertebra C5",
+		"b_vertebra_c7": "Vertebra C7",
+		"b_vertebra_c4": "Vertebra C4",
+		"b_vertebra_t2": "Vertebra T2",
+		"b_vertebra_t3": "Vertebra T3",
+		"b_vertebra_t4": "Vertebra T4",
+		"b_vertebra_t5": "Vertebra T5",
+		"b_vertebra_t6": "Vertebra T6",
+		"b_vertebra_t7": "Vertebra T7",
+		"b_vertebra_t9": "Vertebra T9",
+		"b_vertebra_t10": "Vertebra T10",
+		"b_vertebra_t11": "Vertebra T11",
+		"b_vertebra_t12": "Vertebra T12",
+		"b_vertebra_t8": "Vertebra T8",
+		"b_vertebra_t1": "Vertebra T1",
+		"b_vertebra_l1": "Vertebra L1",
+		"b_vertebra_l2": "Vertebra L2",
+		"b_vertebra_l4": "Vertebra L4",
+		"b_vertebra_l5": "Vertebra L5",
+		"b_vertebra_l3": "Vertebra L3",
+		"b_coccyx": "Coccige",
+		"b_fifth_rib_r": "5ª costa destra",
+		"b_first_rib_r": "1ª costa destra",
+		"b_fourth_rib_r": "4ª costa destra",
+		"b_second_rib_r": "2ª costa destra",
+		"b_seventh_rib_r": "7ª costa destra",
+		"b_sixth_rib_r": "6ª costa destra",
+		"b_third_rib_r": "3ª costa destra",
+		"b_eleventh_rib_r": "11ª costa destra",
+		"b_twelfth_rib_r": "12ª costa destra",
+		"b_eighth_rib_r": "8ª costa destra",
+		"b_ninth_rib_r": "9ª costa destra",
+		"b_tenth_rib_r": "10ª costa destra",
+		"b_manubrium_of_sternum": "Manubrio dello sterno",
+		"b_xiphoid_process": "Processo xifoideo",
+		"b_body_of_sternum": "Corpo dello sterno",
+		"c_costal_cartilage_of_first_rib_r": "Cartilagine costale della 1ª costa destra",
+		"c_costal_cartilage_of_second_rib_r": "Cartilagine costale della 2ª costa destra",
+		"c_costal_cartilage_of_third_rib_r": "Cartilagine costale della 3ª costa destra",
+		"c_costal_cartilage_of_fourth_rib_r": "Cartilagine costale della 4ª costa destra",
+		"c_costal_cartilage_of_fifth_rib_r": "Cartilagine costale della 5ª costa destra",
+		"c_costal_cartilage_of_sixth_rib_r": "Cartilagine costale della 6ª costa destra",
+		"c_costal_cartilage_of_seventh_rib_r": "Cartilagine costale della 7ª costa destra",
+		"c_costal_cartilage_of_eighth_rib_r": "Cartilagine costale della 8ª costa destra",
+		"c_costal_cartilage_of_tenth_rib_r": "Cartilagine costale della 10ª costa destra",
+		"c_costal_cartilage_of_ninth_rib_r": "Cartilagine costale della 9ª costa destra",
+		"b_clavicle_r": "Clavicola destra",
+		"b_humerus_r": "Omero destro",
+		"b_patella_r": "Rotula destra",
+		"b_talus_r": "Astragalo destro (talo)",
+		"b_calcaneus_r": "Calcagno destro",
+		"b_navicular_bone_r": "Navicolare destro",
+		"b_cuboid_bone_r": "Cuboide destro",
+		"b_intermediate_cuneiform_bone_r": "Cuneiforme intermedio destro",
+		"b_lateral_cuneiform_bone_r": "Cuneiforme laterale destro",
+		"b_medial_cuneiform_bone_r": "Cuneiforme mediale destro",
+		"b_first_metatarsal_bone_r": "1º metatarso destro (alluce)",
+		"b_fifth_metatarsal_bone_r": "5º metatarso destro (mignolo del piede)",
+		"b_second_metatarsal_bone_r": "2º metatarso destro (2º dito del piede)",
+		"b_third_metatarsal_bone_r": "3º metatarso destro (3º dito del piede)",
+		"b_fourth_metatarsal_bone_r": "4º metatarso destro (4º dito del piede)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Falange distale destra — mignolo del piede",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Falange distale destra — alluce",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Falange distale destra — 4º dito del piede",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Falange distale destra — 2º dito del piede",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Falange distale destra — 3º dito del piede",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Falange media destra — 2º dito del piede",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Falange media destra — 3º dito del piede",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Falange media destra — 4º dito del piede",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Falange media destra — mignolo del piede",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Falange prossimale destra — alluce",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Falange prossimale destra — 2º dito del piede",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Falange prossimale destra — 3º dito del piede",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Falange prossimale destra — 4º dito del piede",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Falange prossimale destra — mignolo del piede",
+		"b_sesamoid_bones_of_foot_r": "Ossa sesamoidi del piede destro",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Falange distale destra — pollice",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Falange distale destra — indice",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Falange distale destra — medio",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Falange distale destra — anulare",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Falange distale destra — mignolo",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Falange media destra — indice",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Falange media destra — medio",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Falange media destra — anulare",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Falange media destra — mignolo",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Falange prossimale destra — pollice",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Falange prossimale destra — indice",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Falange prossimale destra — medio",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Falange prossimale destra — anulare",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Falange prossimale destra — mignolo",
+		"b_first_metacarpal_bone_r": "1º metacarpo destro (pollice)",
+		"b_second_metacarpal_bone_r": "2º metacarpo destro (indice)",
+		"b_third_metacarpal_bone_r": "3º metacarpo destro (medio)",
+		"b_fourth_metacarpal_bone_r": "4º metacarpo destro (anulare)",
+		"b_fifth_metacarpal_bone_r": "5º metacarpo destro (mignolo)",
+		"b_capitate_bone_r": "Capitato destro",
+		"b_hamate_bone_r": "Uncinato destro",
+		"b_lunate_bone_r": "Semilunare destro",
+		"b_pisiform_bone_r": "Pisiforme destro",
+		"b_scaphoid_bone_r": "Scafoide destro",
+		"b_trapezium_bone_r": "Trapezio destro",
+		"b_trapezoid_bone_r": "Trapezoide destro",
+		"b_triquetrum_bone_r": "Piramidale destro",
+		"b_axis_c2": "Epistrofeo (C2, asse)",
+		"b_scapula_r": "Scapola destra",
+		"b_radius_r": "Radio destro",
+		"b_ulna_r": "Ulna destra",
+		"b_femur_r": "Femore destro",
+		"b_hip_bone_r": "Osso dell’anca destro (osso coxale)",
+		"b_tibia_r": "Tibia destra (stinco)",
+		"b_fibula_r": "Fibula destra (perone)",
+		"b_sacrum": "Osso sacro",
+		"b_temporal_bone_l": "Osso temporale sinistro",
+		"b_inferior_nasal_concha_bone_l": "Cornetto nasale inferiore sinistro",
+		"b_lacrimal_bone_l": "Osso lacrimale sinistro",
+		"b_nasal_bone_l": "Osso nasale sinistro",
+		"b_vomer": "Vomere",
+		"b_maxilla_l": "Osso mascellare sinistro (mascella)",
+		"b_palatine_bone_l": "Osso palatino sinistro",
+		"b_zygomatic_bone_l": "Osso zigomatico sinistro (zigomo)",
+		"b_malleus_l": "Martello sinistro",
+		"b_incus_l": "Incudine sinistra",
+		"b_stapes_l": "Staffa sinistra",
+		"t_upper_medial_incisor_l": "Incisivo centrale superiore sinistro",
+		"t_upper_lateral_incisor_l": "Incisivo laterale superiore sinistro",
+		"t_upper_canine_l": "Canino superiore sinistro",
+		"t_lower_medial_incisor_l": "Incisivo centrale inferiore sinistro",
+		"t_lower_lateral_incisor_l": "Incisivo laterale inferiore sinistro",
+		"t_lower_canine_l": "Canino inferiore sinistro",
+		"t_upper_first_premolar_l": "Primo premolare superiore sinistro",
+		"t_upper_second_premolar_l": "Secondo premolare superiore sinistro",
+		"t_upper_first_molar_tooth_l": "Primo molare superiore sinistro",
+		"t_upper_second_molar_tooth_l": "Secondo molare superiore sinistro",
+		"t_lower_first_premolar_l": "Primo premolare inferiore sinistro",
+		"t_lower_second_premolar_l": "Secondo premolare inferiore sinistro",
+		"t_lower_first_molar_tooth_l": "Primo molare inferiore sinistro",
+		"t_lower_second_molar_tooth_l": "Secondo molare inferiore sinistro",
+		"c_major_alar_cartilage_l": "Cartilagine alare maggiore sinistra",
+		"c_lateral_process_of_nasal_septal_cartilage_l": "Processo laterale sinistro della cartilagine del setto nasale",
+		"c_arytenoid_cartilage_l": "Cartilagine aritenoidea sinistra",
+		"c_corniculate_cartilage_l": "Cartilagine corniculata sinistra",
+		"b_fifth_rib_l": "5ª costa sinistra",
+		"b_first_rib_l": "1ª costa sinistra",
+		"b_fourth_rib_l": "4ª costa sinistra",
+		"b_second_rib_l": "2ª costa sinistra",
+		"b_seventh_rib_l": "7ª costa sinistra",
+		"b_sixth_rib_l": "6ª costa sinistra",
+		"b_third_rib_l": "3ª costa sinistra",
+		"b_eleventh_rib_l": "11ª costa sinistra",
+		"b_twelfth_rib_l": "12ª costa sinistra",
+		"b_ninth_rib_l": "9ª costa sinistra",
+		"b_tenth_rib_l": "10ª costa sinistra",
+		"c_costal_cartilage_of_first_rib_l": "Cartilagine costale della 1ª costa sinistra",
+		"c_costal_cartilage_of_second_rib_l": "Cartilagine costale della 2ª costa sinistra",
+		"c_costal_cartilage_of_third_rib_l": "Cartilagine costale della 3ª costa sinistra",
+		"c_costal_cartilage_of_fourth_rib_l": "Cartilagine costale della 4ª costa sinistra",
+		"c_costal_cartilage_of_fifth_rib_l": "Cartilagine costale della 5ª costa sinistra",
+		"c_costal_cartilage_of_sixth_rib_l": "Cartilagine costale della 6ª costa sinistra",
+		"c_costal_cartilage_of_seventh_rib_l": "Cartilagine costale della 7ª costa sinistra",
+		"c_costal_cartilage_of_eighth_rib_l": "Cartilagine costale della 8ª costa sinistra",
+		"c_costal_cartilage_of_tenth_rib_l": "Cartilagine costale della 10ª costa sinistra",
+		"c_costal_cartilage_of_ninth_rib_l": "Cartilagine costale della 9ª costa sinistra",
+		"b_clavicle_l": "Clavicola sinistra",
+		"b_humerus_l": "Omero sinistro",
+		"b_patella_l": "Rotula sinistra",
+		"b_talus_l": "Astragalo sinistro (talo)",
+		"b_calcaneus_l": "Calcagno sinistro",
+		"b_navicular_bone_l": "Navicolare sinistro",
+		"b_cuboid_bone_l": "Cuboide sinistro",
+		"b_intermediate_cuneiform_bone_l": "Cuneiforme intermedio sinistro",
+		"b_lateral_cuneiform_bone_l": "Cuneiforme laterale sinistro",
+		"b_medial_cuneiform_bone_l": "Cuneiforme mediale sinistro",
+		"b_first_metatarsal_bone_l": "1º metatarso sinistro (alluce)",
+		"b_fifth_metatarsal_bone_l": "5º metatarso sinistro (mignolo del piede)",
+		"b_second_metatarsal_bone_l": "2º metatarso sinistro (2º dito del piede)",
+		"b_third_metatarsal_bone_l": "3º metatarso sinistro (3º dito del piede)",
+		"b_fourth_metatarsal_bone_l": "4º metatarso sinistro (4º dito del piede)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Falange distale sinistra — mignolo del piede",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Falange distale sinistra — alluce",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Falange distale sinistra — 4º dito del piede",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Falange distale sinistra — 2º dito del piede",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Falange distale sinistra — 3º dito del piede",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Falange media sinistra — 2º dito del piede",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Falange media sinistra — 3º dito del piede",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Falange media sinistra — 4º dito del piede",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Falange media sinistra — mignolo del piede",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Falange prossimale sinistra — alluce",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Falange prossimale sinistra — 2º dito del piede",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Falange prossimale sinistra — 3º dito del piede",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Falange prossimale sinistra — 4º dito del piede",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Falange prossimale sinistra — mignolo del piede",
+		"b_sesamoid_bones_of_foot_l": "Ossa sesamoidi del piede sinistro",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Falange distale sinistra — pollice",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Falange distale sinistra — indice",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Falange distale sinistra — medio",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Falange distale sinistra — anulare",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Falange distale sinistra — mignolo",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Falange media sinistra — indice",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Falange media sinistra — medio",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Falange media sinistra — anulare",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Falange media sinistra — mignolo",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Falange prossimale sinistra — pollice",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Falange prossimale sinistra — indice",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Falange prossimale sinistra — medio",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Falange prossimale sinistra — anulare",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Falange prossimale sinistra — mignolo",
+		"b_first_metacarpal_bone_l": "1º metacarpo sinistro (pollice)",
+		"b_second_metacarpal_bone_l": "2º metacarpo sinistro (indice)",
+		"b_third_metacarpal_bone_l": "3º metacarpo sinistro (medio)",
+		"b_fourth_metacarpal_bone_l": "4º metacarpo sinistro (anulare)",
+		"b_fifth_metacarpal_bone_l": "5º metacarpo sinistro (mignolo)",
+		"b_capitate_bone_l": "Capitato sinistro",
+		"b_hamate_bone_l": "Uncinato sinistro",
+		"b_lunate_bone_l": "Semilunare sinistro",
+		"b_pisiform_bone_l": "Pisiforme sinistro",
+		"b_scaphoid_bone_l": "Scafoide sinistro",
+		"b_trapezium_bone_l": "Trapezio sinistro",
+		"b_trapezoid_bone_l": "Trapezoide sinistro",
+		"b_triquetrum_bone_l": "Piramidale sinistro",
+		"b_scapula_l": "Scapola sinistra",
+		"b_radius_l": "Radio sinistro",
+		"b_ulna_l": "Ulna sinistra",
+		"b_femur_l": "Femore sinistro",
+		"b_hip_bone_l": "Osso dell’anca sinistro (osso coxale)",
+		"b_tibia_l": "Tibia sinistra (stinco)",
+		"b_fibula_l": "Fibula sinistra (perone)",
+		"b_eighth_rib_l": "8ª costa sinistra"
+	},
+	"notes": {
+		"tmj_capsule": {
+			"joins": "L’osso temporale al collo della mandibola.",
+			"does": "Racchiude l’articolazione temporo-mandibolare e ne contiene il liquido lubrificante."
+		},
+		"tmj_disc": {
+			"joins": "Si trova tra il condilo mandibolare e l’osso temporale.",
+			"does": "Permette alla mandibola di ruotare come una cerniera e di scivolare in avanti nello stesso tempo; si sposta con il condilo quando si apre molto la bocca.",
+			"injury": "Scivola in avanti fuori posto (dislocazione del disco): è il clic o lo schiocco che alcune mandibole fanno all’apertura."
+		},
+		"lateral_tm": {
+			"joins": "L’arco zigomatico al collo della mandibola, sul lato esterno dell’articolazione.",
+			"does": "Il legamento principale dell’articolazione temporo-mandibolare. Impedisce alla mandibola di scivolare all’indietro e di lussarsi.",
+			"injury": "Si stira per colpi alla mandibola o sbadigli troppo ampi."
+		},
+		"sphenomandibular": {
+			"joins": "La spina dello sfenoide alla lingula, sul lato interno della mandibola.",
+			"does": "Una banda lassa che limita quanto può abbassarsi la mandibola.",
+			"injury": "Raramente si lesiona. Il nervo dei denti inferiori passa tra esso e la mandibola, dove i dentisti iniettano l’anestetico per addormentare quei denti."
+		},
+		"stylomandibular": {
+			"joins": "Il processo stiloideo all’angolo della mandibola.",
+			"does": "Una banda ispessita della fascia del collo che limita quanto la mandibola può scivolare in avanti.",
+			"injury": "Raramente si lesiona da solo."
+		},
+		"pterygospinous": {
+			"joins": "La lamina laterale del processo pterigoideo dello sfenoide alla spina dello stesso osso.",
+			"does": "Una piccola banda alla base del cranio; a volte si ossifica e comprime rami del nervo mandibolare."
+		},
+		"stylohyoid_lig": {
+			"joins": "La punta del processo stiloideo al piccolo corno dell’osso ioide.",
+			"does": "Sospende l’osso ioide al cranio, così che la lingua e la laringe abbiano qualcosa a cui appendersi.",
+			"injury": "Può ossificarsi e causare dolore alla gola quando si deglutisce o si gira la testa (sindrome di Eagle)."
+		},
+		"thyrohyoid_membrane": {
+			"joins": "Il margine superiore della cartilagine tiroidea all’osso ioide.",
+			"does": "Sospende la laringe all’osso ioide e chiude lo spazio tra i due; è attraversata dal nervo laringeo interno e dai vasi laringei superiori.",
+			"injury": "Raramente si lesiona. Un sacco d’aria della laringe può sporgere attraverso di essa nel collo (laringocele esterno)."
+		},
+		"median_thyrohyoid": {
+			"joins": "La parte centrale del margine superiore della cartilagine tiroidea all’osso ioide.",
+			"does": "La spessa striscia centrale della membrana tiroioidea."
+		},
+		"lateral_thyrohyoid": {
+			"joins": "Il corno superiore della cartilagine tiroidea al grande corno dell’osso ioide.",
+			"does": "Il margine posteriore ispessito della membrana tiroioidea."
+		},
+		"median_cricothyroid": {
+			"joins": "La cartilagine cricoidea al margine inferiore della cartilagine tiroidea.",
+			"does": "Chiude la parte anteriore dello spazio tra le due cartilagini, sotto le corde vocali. Si trova appena sotto la pelle.",
+			"injury": "Il punto che si apre per garantire una via aerea d’emergenza (cricotiroidotomia) quando le vie aeree sono ostruite più in alto."
+		},
+		"quadrangular_membrane": {
+			"joins": "L’epiglottide alla cartilagine aritenoidea.",
+			"does": "Una lamina all’interno della laringe; il suo margine libero inferiore costituisce l’asse della falsa corda vocale."
+		},
+		"cricopharyngeal_lig": {
+			"joins": "Le cartilagini corniculate, poste sopra le aritenoidi, alla faccia posteriore della cartilagine cricoidea e alla parete della faringe.",
+			"does": "Una piccola banda elastica che lega la parte posteriore della laringe alla faringe, che le sta dietro."
+		},
+		"all": {
+			"joins": "La faccia anteriore di tutti i corpi vertebrali e dei dischi, dal cranio al sacro.",
+			"does": "Impedisce alla colonna di piegarsi troppo all’indietro e trattiene i dischi perché non sporgano in avanti.",
+			"injury": "Si rompe nel colpo di frusta, quando il collo viene proiettato con violenza all’indietro."
+		},
+		"pll": {
+			"joins": "La faccia posteriore dei corpi vertebrali e dei dischi, all’interno del canale vertebrale.",
+			"does": "Impedisce alla colonna di piegarsi troppo in avanti. È stretto nella parte bassa della schiena, per cui i dischi di solito erniano a lato di esso.",
+			"injury": "Può ispessirsi o ossificarsi e comprimere il midollo spinale."
+		},
+		"ligamenta_flava": {
+			"joins": "Le lamine adiacenti, una coppia per livello, all’interno della parete posteriore del canale vertebrale.",
+			"does": "Bande elastiche gialle che aiutano a raddrizzare la colonna dopo che ci si è piegati in avanti e mantengono liscia la parete posteriore del canale.",
+			"injury": "Possono ispessirsi con l’età e comprimere i nervi nella parte bassa della schiena (stenosi spinale)."
+		},
+		"interspinous": {
+			"joins": "I processi spinosi adiacenti, uno tra ogni coppia.",
+			"does": "Limitano la flessione in avanti e mantengono allineati i processi spinosi.",
+			"injury": "Subiscono distorsioni o rotture quando la schiena viene piegata con forza in avanti, come nel sollevare pesi."
+		},
+		"supraspinous": {
+			"joins": "Le punte dei processi spinosi, da C7 fino al sacro.",
+			"does": "Un cordone robusto lungo la linea mediana della schiena che limita la flessione in avanti.",
+			"injury": "Si stira sollevando carichi pesanti con la schiena curva."
+		},
+		"nuchal": {
+			"joins": "La protuberanza occipitale esterna del cranio al processo spinoso di C7.",
+			"does": "Prolunga il legamento sovraspinoso lungo il collo: limita la flessione del collo in avanti e offre ai muscoli del collo una linea mediana su cui tirare.",
+			"injury": "Si stira nel colpo di frusta; una fonte di dolore al collo e di mal di testa."
+		},
+		"iv_disc": {
+			"joins": "Si trova tra corpi vertebrali vicini, da C2 fino al sacro.",
+			"does": "Un ammortizzatore e distanziatore: un anello resistente attorno a un centro gelatinoso. I dischi permettono alla colonna di piegarsi e ruotare e costituiscono circa un quarto della sua altezza.",
+			"injury": "L’ernia del disco (ernia discale): il centro gelatinoso spinge attraverso l’anello e comprime un nervo, di solito nella parte bassa della schiena o nel collo."
+		},
+		"nucleus_pulposus": {
+			"joins": "Il centro di ogni disco intervertebrale.",
+			"does": "Il nucleo gelatinoso che distribuisce il carico su tutto il disco. Si disidrata con l’età, ed è uno dei motivi per cui ci si accorcia."
+		},
+		"sacrococcygeal": {
+			"joins": "Il sacro al coccige.",
+			"does": "Un piccolo disco che permette al coccige di muoversi un po’ quando ci si siede o durante il parto."
+		},
+		"intercornual": {
+			"joins": "Le corna sacrali alle corna coccigee.",
+			"does": "Piccole bande nella parte posteriore della sinfisi sacrococcigea."
+		},
+		"radiate_rib": {
+			"joins": "La testa di ogni costa ai corpi vertebrali e al disco su cui poggia.",
+			"does": "Si apre a ventaglio sulla parte anteriore dell’articolazione per tenere in sede la testa della costa.",
+			"injury": "Subisce distorsioni con una torsione brusca o un forte colpo di tosse; una causa di dolore acuto accanto alla colonna."
+		},
+		"intraarticular_rib": {
+			"joins": "La cresta della testa della costa al disco intervertebrale.",
+			"does": "Divide in due l’articolazione della testa della costa. Le coste 1, 10, 11 e 12, che si articolano con una sola vertebra, non ne hanno uno."
+		},
+		"costotransverse": {
+			"joins": "Ogni costa al processo trasverso della sua vertebra.",
+			"does": "Tre bande sulla maggior parte delle coste, che tengono la costa unita al processo trasverso mentre oscilla con il respiro.",
+			"injury": "Subiscono distorsioni nelle cadute con torsione; una causa di dolore ai respiri profondi."
+		},
+		"ext_intercostal_membrane": {
+			"joins": "Coste adiacenti, nella parte anteriore di ogni spazio intercostale.",
+			"does": "Sostituisce il muscolo intercostale esterno come una lamina sottile vicino allo sterno."
+		},
+		"int_intercostal_membrane": {
+			"joins": "Coste adiacenti, nella parte posteriore di ogni spazio intercostale.",
+			"does": "Sostituisce il muscolo intercostale interno come una lamina sottile vicino alla colonna."
+		},
+		"ant_si": {
+			"joins": "La faccia anteriore del sacro all’ileo.",
+			"does": "Il più sottile dei legamenti sacroiliaci: un ispessimento della capsula articolare nella parte anteriore.",
+			"injury": "Subisce distorsioni durante il parto e nelle cadute sui glutei; il dolore sacroiliaco si avverte spesso nella parte bassa della schiena."
+		},
+		"post_si": {
+			"joins": "La faccia posteriore del sacro alla faccia posteriore dell’ileo.",
+			"does": "Trattiene il sacro da dietro contro il peso del corpo, che tende a farlo ruotare in avanti.",
+			"injury": "Si stira in gravidanza, nelle cadute e nel sollevamento di carichi pesanti."
+		},
+		"interosseous_si": {
+			"joins": "Riempie lo spazio dietro l’articolazione sacroiliaca, tra il sacro e l’ileo.",
+			"does": "Uno dei legamenti più forti del corpo: sospende il sacro, e con esso tutta la colonna, alle due ossa dell’anca.",
+			"injury": "Raramente si rompe, tranne nelle fratture del bacino ad alta energia."
+		},
+		"sacrotuberous": {
+			"joins": "Il sacro e il coccige alla tuberosità ischiatica (l’osso su cui ci si siede).",
+			"does": "Impedisce alla parte inferiore del sacro di ruotare all’indietro. Insieme al legamento sacrospinoso trasforma le incisure ischiatiche in aperture (forami) per nervi e vasi.",
+			"injury": "Il nervo pudendo può restare intrappolato tra esso e il legamento sacrospinoso, causando dolore da seduti."
+		},
+		"sacrospinous": {
+			"joins": "Il sacro e il coccige alla spina ischiatica.",
+			"does": "Insieme al legamento sacrotuberoso impedisce al sacro di ruotare. Il nervo pudendo gli gira attorno.",
+			"injury": "Usato come punto di ancoraggio nella chirurgia del pavimento pelvico; raramente si rompe."
+		},
+		"iliolumbar": {
+			"joins": "Il processo trasverso di L5 alla cresta iliaca.",
+			"does": "Ancora la base della colonna al bacino, impedendo a L5 di scivolare in avanti.",
+			"injury": "Si stira con piegamenti e torsioni; una possibile fonte di dolore lombare appena sopra la cresta iliaca."
+		},
+		"pubic_symphysis": {
+			"joins": "Le due ossa pubiche, nella parte anteriore del bacino.",
+			"does": "Un’articolazione cartilaginea che si muove di pochi millimetri perché il bacino possa assorbire gli urti e allargarsi durante il parto.",
+			"injury": "Si allenta e fa male in gravidanza (disfunzione della sinfisi pubica); si infiamma per sovraccarico negli sport con calci e corsa (osteite pubica)."
+		},
+		"interpubic_disc": {
+			"joins": "Si trova tra le due ossa pubiche.",
+			"does": "Il cuscinetto fibrocartilagineo della sinfisi pubica."
+		},
+		"superior_pubic": {
+			"joins": "Le due ossa pubiche, lungo il margine superiore della sinfisi.",
+			"does": "Rinforza la parte superiore della sinfisi pubica."
+		},
+		"inferior_pubic": {
+			"joins": "I margini inferiori delle due ossa pubiche.",
+			"does": "Un arco spesso sotto la sinfisi; forma la sommità dell’arcata pubica."
+		},
+		"obturator_membrane": {
+			"joins": "Il margine del forame otturato, la grande apertura dell’osso dell’anca.",
+			"does": "Chiude l’apertura lasciando in alto un piccolo canale per il nervo e i vasi otturatori. Su entrambe le facce si inseriscono muscoli.",
+			"injury": "Raramente si lesiona; un’ansa intestinale può infilarsi nel canale (ernia otturatoria)."
+		},
+		"sc_capsule": {
+			"joins": "Lo sterno e la cartilagine della prima costa all’estremità interna della clavicola.",
+			"does": "Racchiude l’unica articolazione ossea tra il braccio e il tronco."
+		},
+		"ant_sc": {
+			"joins": "Lo sterno all’estremità interna della clavicola, nella parte anteriore.",
+			"does": "Ispessisce la parte anteriore della capsula; impedisce alla clavicola di scivolare in avanti.",
+			"injury": "Subisce distorsioni nelle cadute sulla spalla; la sua rottura permette alla clavicola di lussarsi in avanti, la direzione più frequente e meno pericolosa."
+		},
+		"post_sc": {
+			"joins": "Lo sterno all’estremità interna della clavicola, nella parte posteriore.",
+			"does": "Ispessisce la parte posteriore della capsula; impedisce alla clavicola di scivolare all’indietro, verso la trachea."
+		},
+		"interclavicular": {
+			"joins": "Le estremità interne delle due clavicole, passando sopra lo sterno.",
+			"does": "Tiene abbassate le estremità interne delle clavicole quando le spalle si abbassano sotto un carico.",
+			"injury": "Si stira portando carichi pesanti con le mani."
+		},
+		"costoclavicular": {
+			"joins": "La prima costa e la sua cartilagine alla faccia inferiore della clavicola.",
+			"does": "Il principale ancoraggio dell’articolazione sternoclavicolare: impedisce alla clavicola di sollevarsi dalla costa.",
+			"injury": "Subisce distorsioni nelle cadute sul braccio teso."
+		},
+		"sc_disc": {
+			"joins": "Divide in due l’articolazione sternoclavicolare, tra la clavicola e lo sterno.",
+			"does": "Permette all’articolazione di funzionare come un’articolazione sferica e impedisce che la clavicola venga spinta contro lo sterno."
+		},
+		"ac_lig": {
+			"joins": "L’acromion all’estremità esterna della clavicola, sopra l’articolazione.",
+			"does": "Tiene unita l’articolazione acromioclavicolare (AC); impedisce alla clavicola di scivolare in avanti e indietro sull’acromion.",
+			"injury": "Il primo legamento a rompersi in una lussazione acromioclavicolare (caduta sulla punta della spalla)."
+		},
+		"ac_capsule": {
+			"joins": "L’acromion all’estremità esterna della clavicola.",
+			"does": "Racchiude la piccola articolazione di scivolamento sulla sommità della spalla."
+		},
+		"ac_disc": {
+			"joins": "Si trova all’interno dell’articolazione acromioclavicolare.",
+			"does": "Un piccolo cuscinetto di fibrocartilagine, spesso incompleto."
+		},
+		"coracoclavicular": {
+			"joins": "Il processo coracoideo alla faccia inferiore della clavicola.",
+			"does": "Il principale ancoraggio della clavicola alla scapola: sospende la scapola e il braccio alla clavicola.",
+			"injury": "Si rompe in una lussazione acromioclavicolare grave: il braccio e la scapola si abbassano, così l’estremità della clavicola sporge come un gradino visibile."
+		},
+		"conoid": {
+			"joins": "Il processo coracoideo al tubercolo conoide della clavicola.",
+			"does": "La parte interna, a forma di cono, del legamento coracoclavicolare."
+		},
+		"trapezoid": {
+			"joins": "Il processo coracoideo alla linea trapezoidea della clavicola.",
+			"does": "La parte esterna, piatta, del legamento coracoclavicolare."
+		},
+		"coracoacromial": {
+			"joins": "Il processo coracoideo all’acromion, entrambi della scapola.",
+			"does": "Un legamento tra due parti dello stesso osso: forma sopra l’articolazione della spalla un tetto che impedisce alla testa dell’omero di salire.",
+			"injury": "I tendini della cuffia dei rotatori possono sfregare contro di esso dal basso (conflitto subacromiale); a volte viene sezionato in chirurgia."
+		},
+		"sup_transverse_scapular": {
+			"joins": "Attraversa l’incisura della scapola, sul suo margine superiore.",
+			"does": "Trasforma l’incisura in un tunnel: il nervo soprascapolare passa sotto di esso, la sua arteria sopra.",
+			"injury": "Può intrappolare il nervo, indebolendo i muscoli che sollevano il braccio di lato e lo ruotano verso l’esterno."
+		},
+		"inf_transverse_scapular": {
+			"joins": "La spina della scapola al margine della cavità glenoidea.",
+			"does": "Una banda sottile sotto cui passa il nervo soprascapolare diretto all’infraspinato."
+		},
+		"gh_capsule": {
+			"joins": "Il margine della cavità glenoidea al collo dell’omero.",
+			"does": "Abbastanza lassa da permettere alla spalla di muoversi più di qualunque altra articolazione, ed è per questo che è anche quella che si lussa più spesso.",
+			"injury": "Si ispessisce e si retrae nella spalla congelata; si allunga o si rompe nelle lussazioni."
+		},
+		"glenohumeral_ligs": {
+			"joins": "Il margine della cavità glenoidea al collo dell’omero, nella parte anteriore.",
+			"does": "Tre ispessimenti nella parte anteriore della capsula che sostengono la spalla contro lo scivolamento in avanti.",
+			"injury": "Si allungano o si rompono in una lussazione anteriore."
+		},
+		"sup_gh": {
+			"joins": "La parte superiore della cavità glenoidea al tubercolo minore dell’omero.",
+			"does": "Impedisce alla testa dell’omero di scivolare verso il basso fuori dalla cavità quando il braccio pende lungo il fianco."
+		},
+		"mid_gh": {
+			"joins": "La parte anteriore della cavità glenoidea al tubercolo minore.",
+			"does": "Impedisce alla testa dell’omero di scivolare in avanti quando il braccio è sollevato a metà di lato."
+		},
+		"inf_gh": {
+			"joins": "La parte anteriore e inferiore della cavità glenoidea al collo dell’omero.",
+			"does": "Il più forte dei tre: tiene in sede la testa dell’omero quando il braccio è sollevato e ruotato verso l’esterno, la posizione di lancio."
+		},
+		"coracohumeral": {
+			"joins": "Il processo coracoideo al tubercolo maggiore dell’omero.",
+			"does": "Rinforza la parte superiore della capsula e sostiene il braccio contro la gravità quando pende lungo il fianco.",
+			"injury": "Si ispessisce nella spalla congelata, impedendo al braccio di ruotare verso l’esterno."
+		},
+		"transverse_humeral": {
+			"joins": "Il tubercolo maggiore al tubercolo minore dell’omero.",
+			"does": "Fa da ponte sul solco bicipitale per trattenervi il tendine del capo lungo del bicipite.",
+			"injury": "Se si rompe, il tendine del bicipite può uscire dal suo solco e rientrarvi."
+		},
+		"glenoid_labrum": {
+			"joins": "Il margine della cavità glenoidea.",
+			"does": "Un bordo di fibrocartilagine che rende più profonda la cavità poco profonda della spalla e ancora il tendine del bicipite e i legamenti glenomerali.",
+			"injury": "Si lacera nelle lussazioni (lesione di Bankart) e nei lanciatori (lesione SLAP)."
+		},
+		"elbow_capsule": {
+			"joins": "L’estremità inferiore dell’omero all’ulna e al legamento anulare.",
+			"does": "Racchiude tutte e tre le articolazioni del gomito in un’unica cavità."
+		},
+		"ucl_elbow": {
+			"joins": "L’epicondilo mediale dell’omero all’ulna.",
+			"does": "Tiene unito il lato interno del gomito contro le forze che spingono l’avambraccio verso l’esterno, come nel lancio.",
+			"injury": "Si rompe per lanci ripetuti; viene ricostruito con un innesto tendineo nell’intervento di Tommy John."
+		},
+		"rcl_elbow": {
+			"joins": "L’epicondilo laterale dell’omero al legamento anulare.",
+			"does": "Tiene unito il lato esterno del gomito contro le forze che spingono l’avambraccio verso l’interno.",
+			"injury": "Si rompe nelle lussazioni del gomito; una causa di gomito instabile che fa clic o scrocchia."
+		},
+		"annular": {
+			"joins": "Il margine anteriore al margine posteriore dell’incisura radiale dell’ulna, come un anello attorno alla testa del radio.",
+			"does": "Tiene la testa del radio contro l’ulna mentre ruota, così si può girare il palmo verso l’alto e verso il basso.",
+			"injury": "Nei bambini piccoli la testa del radio ne esce in parte quando si tira forte il braccio (pronazione dolorosa)."
+		},
+		"quadrate": {
+			"joins": "Il collo del radio all’ulna, sotto il legamento anulare.",
+			"does": "Una piccola banda che limita quanto può ruotare il radio."
+		},
+		"oblique_cord": {
+			"joins": "L’ulna, sotto la sua incisura radiale, al radio, appena sotto la sua tuberosità.",
+			"does": "Una banda sottile le cui fibre corrono in senso opposto a quelle della membrana interossea; il suo ruolo è secondario."
+		},
+		"iom_forearm": {
+			"joins": "Le diafisi del radio e dell’ulna per tutta la loro lunghezza.",
+			"does": "Lega tra loro le due ossa dell’avambraccio e trasmette il carico dalla mano (tramite il radio) all’ulna e al gomito.",
+			"injury": "Si rompe insieme a una frattura della testa del radio in una forte caduta sulla mano, lasciando risalire il radio verso il gomito (lesione di Essex-Lopresti)."
+		},
+		"druj_disc": {
+			"joins": "Il margine del radio alla base del processo stiloideo dell’ulna.",
+			"does": "Un triangolo di fibrocartilagine che ammortizza il lato del mignolo del polso e tiene uniti radio e ulna mentre l’avambraccio ruota.",
+			"injury": "Si lacera nelle cadute sulla mano o nelle torsioni come quella di strizzare un panno; una causa classica di dolore sul lato del mignolo del polso."
+		},
+		"palmar_radioulnar": {
+			"joins": "I margini anteriori del radio e dell’ulna all’altezza del polso.",
+			"does": "Stabilizza l’articolazione radioulnare distale, soprattutto con il palmo rivolto verso l’alto."
+		},
+		"dorsal_radioulnar": {
+			"joins": "I margini posteriori del radio e dell’ulna all’altezza del polso.",
+			"does": "Stabilizza l’articolazione radioulnare distale, soprattutto con il palmo rivolto verso il basso."
+		},
+		"radiocarpal_capsule": {
+			"joins": "Le estremità del radio e dell’ulna alla prima fila delle ossa del carpo.",
+			"does": "Racchiude l’articolazione principale del polso."
+		},
+		"palmar_radiocarpal": {
+			"joins": "La faccia anteriore del radio allo scafoide, al semilunare e al capitato.",
+			"does": "Bande spesse nella parte palmare della capsula che si tendono quando il polso si piega all’indietro, come in un piegamento sulle braccia.",
+			"injury": "Subisce distorsioni nelle cadute sulla mano tesa."
+		},
+		"radioscaphocapitate": {
+			"joins": "Il processo stiloideo del radio allo scafoide e al capitato.",
+			"does": "L’imbracatura su cui ruota lo scafoide."
+		},
+		"radiocapitate": {
+			"joins": "Il radio al capitato.",
+			"does": "Una delle bande radiocarpiche palmari."
+		},
+		"dorsal_radiocarpal": {
+			"joins": "La faccia posteriore del radio al semilunare e al piramidale.",
+			"does": "Ispessisce la parte posteriore della capsula; si tende quando il polso si piega in avanti.",
+			"injury": "Subisce distorsioni nelle cadute con il polso piegato in avanti."
+		},
+		"rcl_wrist": {
+			"joins": "Il processo stiloideo del radio allo scafoide.",
+			"does": "Sostiene il lato del pollice del polso contro la flessione verso il lato del mignolo.",
+			"injury": "Subisce distorsioni nelle cadute sulla mano; il dolore in questo punto può anche essere una frattura dello scafoide."
+		},
+		"ucl_wrist": {
+			"joins": "Il processo stiloideo dell’ulna al piramidale e al pisiforme.",
+			"does": "Sostiene il lato del mignolo del polso contro la flessione verso il lato del pollice.",
+			"injury": "Subisce distorsioni nelle cadute e negli sport con la racchetta."
+		},
+		"palmar_ulnocarpal": {
+			"joins": "L’ulna e il complesso della fibrocartilagine triangolare (TFCC) al semilunare, al piramidale, al capitato e al pisiforme.",
+			"does": "Sospende all’ulna il lato del mignolo del polso; fa parte del TFCC.",
+			"injury": "Si lacera insieme al TFCC nelle cadute con torsione."
+		},
+		"ulnolunate": {
+			"joins": "L’ulna al semilunare.",
+			"does": "Parte del legamento ulnocarpico palmare."
+		},
+		"ulnotriquetral": {
+			"joins": "L’ulna al piramidale.",
+			"does": "Parte del legamento ulnocarpico palmare."
+		},
+		"ulnocapitate": {
+			"joins": "L’ulna al capitato.",
+			"does": "La più superficiale delle bande ulnocarpiche palmari."
+		},
+		"ulnopisiform": {
+			"joins": "L’ulna al pisiforme.",
+			"does": "Una piccola banda del legamento ulnocarpico palmare."
+		},
+		"dorsal_ulnocarpal": {
+			"joins": "La faccia posteriore dell’ulna al piramidale.",
+			"does": "Stabilizza la parte posteriore del lato del mignolo del polso."
+		},
+		"radiate_carpal": {
+			"joins": "La testa del capitato alle ossa che lo circondano.",
+			"does": "Si apre a ventaglio sulla faccia palmare delle ossa del carpo."
+		},
+		"dorsal_intercarpal": {
+			"joins": "Le facce posteriori delle ossa del carpo, attraverso le due file.",
+			"does": "Tengono unite le ossa del carpo da dietro; il legamento intercarpico dorsale va di traverso dal piramidale allo scafoide.",
+			"injury": "Subiscono distorsioni nelle cadute con il polso piegato in avanti."
+		},
+		"dorsal_intercarpal_lig": {
+			"joins": "Il piramidale al semilunare, allo scafoide e al trapezio, di traverso sul dorso del polso.",
+			"does": "Il principale legamento che attraversa il dorso delle ossa del carpo."
+		},
+		"dorsal_scaphotriquetral": {
+			"joins": "Lo scafoide al piramidale, di traverso sul dorso del polso.",
+			"does": "Sostiene da dietro la prima fila delle ossa del carpo."
+		},
+		"palmar_intercarpal": {
+			"joins": "Le facce palmari delle ossa del carpo, attraverso le due file e tra di esse.",
+			"does": "Una rete di bande corte che tiene unite le ossa del carpo dal lato del palmo.",
+			"injury": "Subiscono distorsioni nelle cadute sulla mano."
+		},
+		"palmar_capitohamate": {
+			"joins": "Il capitato all’uncinato, sul lato palmare.",
+			"does": "Parte della rete intercarpica palmare."
+		},
+		"palmar_lunotriquetral": {
+			"joins": "Il semilunare al piramidale, sul lato palmare.",
+			"does": "Parte della rete intercarpica palmare."
+		},
+		"palmar_scaphotriquetral": {
+			"joins": "Lo scafoide al piramidale, sul lato palmare.",
+			"does": "Sostiene la prima fila delle ossa del carpo dal lato del palmo."
+		},
+		"palmar_trapezoideocapitate": {
+			"joins": "Il trapezoide al capitato, sul lato palmare.",
+			"does": "Parte della rete intercarpica palmare."
+		},
+		"pisotriquetral": {
+			"joins": "Il pisiforme al piramidale.",
+			"does": "Tiene il pisiforme sul piramidale, nel punto in cui il flessore ulnare del carpo lo tira."
+		},
+		"scaphocapitate": {
+			"joins": "Lo scafoide al capitato, sul lato palmare.",
+			"does": "Parte della rete intercarpica palmare."
+		},
+		"stt_lig": {
+			"joins": "Lo scafoide al trapezio e al trapezoide.",
+			"does": "Stabilizza l’estremità distale dello scafoide."
+		},
+		"triquetrocapitate": {
+			"joins": "Il piramidale al capitato, sul lato palmare.",
+			"does": "Parte della rete intercarpica palmare."
+		},
+		"triquetrohamate": {
+			"joins": "Il piramidale all’uncinato, sul lato palmare.",
+			"does": "Parte della rete intercarpica palmare."
+		},
+		"interosseous_intercarpal": {
+			"joins": "Ossa del carpo vicine della stessa fila, tra le loro facce affrontate.",
+			"does": "Legamenti corti e profondi che legano tra loro le ossa di ciascuna fila del carpo.",
+			"injury": "Il legamento scafolunato si rompe nelle cadute sulla mano; scafoide e semilunare poi si allontanano a poco a poco."
+		},
+		"scapholunate": {
+			"joins": "Lo scafoide al semilunare.",
+			"does": "Il principale stabilizzatore della prima fila delle ossa del carpo: fa muovere insieme scafoide e semilunare.",
+			"injury": "Si rompe nelle cadute sulla mano tesa; alla radiografia, lo spazio che si apre tra le due ossa è il segno di Terry Thomas."
+		},
+		"lunotriquetral_io": {
+			"joins": "Il semilunare al piramidale.",
+			"does": "Tiene unita l’estremità della prima fila dal lato del mignolo."
+		},
+		"capitohamate_io": {
+			"joins": "Il capitato all’uncinato.",
+			"does": "Tiene unita la seconda fila dal lato del mignolo."
+		},
+		"trapeziotrapezoidal_io": {
+			"joins": "Il trapezio al trapezoide.",
+			"does": "Tiene unita la seconda fila dal lato del pollice."
+		},
+		"trapezoideocapitate_io": {
+			"joins": "Il trapezoide al capitato.",
+			"does": "Tiene unita la parte centrale della seconda fila."
+		},
+		"pisiform_ligs": {
+			"joins": "Il pisiforme all’uncinato e al 5º metacarpo.",
+			"does": "Trasmettono la trazione del flessore ulnare del carpo oltre il pisiforme, fino alla mano."
+		},
+		"pisohamate": {
+			"joins": "Il pisiforme all’uncino dell’uncinato.",
+			"does": "Prolunga il tendine del flessore ulnare del carpo nella mano."
+		},
+		"pisometacarpal": {
+			"joins": "Il pisiforme alla base del 5º metacarpo.",
+			"does": "Prolunga il tendine del flessore ulnare del carpo nella mano."
+		},
+		"cmc_ligs": {
+			"joins": "La seconda fila delle ossa del carpo alle basi dei metacarpi, davanti e dietro.",
+			"does": "Fissano saldamente il 2º e il 3º metacarpo, il centro stabile della mano. Il 4º e il 5º si muovono un po’ per incavare il palmo; quelli del pollice sono i più lassi, perché possa spostarsi davanti al palmo.",
+			"injury": "Si lesionano più spesso alla base del pollice: distorsioni e usura (rizoartrosi)."
+		},
+		"dorsal_cmc": {
+			"joins": "Le ossa del carpo alla faccia posteriore delle basi dei metacarpi.",
+			"does": "Tengono i metacarpi uniti al carpo da dietro."
+		},
+		"palmar_cmc": {
+			"joins": "Le ossa del carpo alla faccia palmare delle basi dei metacarpi.",
+			"does": "Tengono i metacarpi uniti al carpo dal lato del palmo."
+		},
+		"intermetacarpal": {
+			"joins": "Le basi dal 2º al 5º metacarpo tra loro.",
+			"does": "Legano tra loro, fianco a fianco, le basi dei metacarpi.",
+			"injury": "Si rompono negli schiacciamenti e nelle fratture dei metacarpi."
+		},
+		"dorsal_metacarpal": {
+			"joins": "Le facce posteriori delle basi dei metacarpi.",
+			"does": "Parte dei legamenti intermetacarpici."
+		},
+		"palmar_metacarpal": {
+			"joins": "Le facce palmari delle basi dei metacarpi.",
+			"does": "Parte dei legamenti intermetacarpici."
+		},
+		"interosseous_metacarpal": {
+			"joins": "Le facce affrontate delle basi dei metacarpi.",
+			"does": "Bande profonde tra le basi dei metacarpi."
+		},
+		"deep_transverse_metacarpal": {
+			"joins": "Le teste dal 2º al 5º metacarpo, di traverso sul palmo.",
+			"does": "Tiene unite le nocche perché le dita non possano divaricarsi a ventaglio all’altezza del palmo.",
+			"injury": "Raramente si rompe. Lega il 3º e il 4º metacarpo alle ossa ai due lati, così in caso di frattura si accorciano meno."
+		},
+		"mcp_capsules": {
+			"joins": "Le teste dei metacarpi alle basi delle prime falangi delle dita.",
+			"does": "Racchiudono le articolazioni delle nocche."
+		},
+		"collateral_mcp": {
+			"joins": "I lati di ogni testa metacarpale alla base della prima falange del dito.",
+			"does": "Lassi con le dita distese e tesi con le nocche piegate; per questo un tutore per la mano tiene le nocche piegate: così i legamenti non possono accorciarsi.",
+			"injury": "Il legamento collaterale ulnare del pollice si rompe quando il pollice viene forzato lontano dalla mano, per esempio da un bastoncino da sci (pollice dello sciatore o del guardiacaccia)."
+		},
+		"pip_capsules_hand": {
+			"joins": "Le prime falangi delle dita alle seconde.",
+			"does": "Racchiudono le articolazioni centrali delle dita."
+		},
+		"dip_capsules_hand": {
+			"joins": "Le seconde falangi delle dita alle falangi della punta.",
+			"does": "Racchiudono le articolazioni della punta delle dita."
+		},
+		"collateral_ip_hand": {
+			"joins": "I lati di ogni articolazione delle dita.",
+			"does": "Fanno delle articolazioni delle dita delle cerniere pure: nessun gioco da un lato all’altro.",
+			"injury": "Subiscono distorsioni quando una palla o una caduta piega un dito di lato (dito slogato)."
+		},
+		"palmar_ip_hand": {
+			"joins": "Il lato palmare di ogni articolazione delle dita.",
+			"does": "Placche spesse che impediscono alle articolazioni delle dita di piegarsi all’indietro.",
+			"injury": "Si rompono quando un dito viene piegato con forza all’indietro, spesso con una piccola scheggia d’osso."
+		},
+		"hip_capsule": {
+			"joins": "Il margine dell’acetabolo al collo del femore.",
+			"does": "Un manicotto spesso, più robusto davanti, che tiene la testa del femore nella sua cavità profonda. Le sue fibre a spirale si tendono quando ci si raddrizza in piedi.",
+			"injury": "Si retrae e si irrigidisce nell’artrosi dell’anca; si rompe nelle lussazioni."
+		},
+		"iliofemoral": {
+			"joins": "L’ileo, appena sotto la spina iliaca anteriore inferiore, alla linea intertrocanterica del femore.",
+			"does": "Il legamento più forte del corpo: permette di stare in piedi con poco sforzo muscolare, bloccando l’anca contro l’estensione all’indietro.",
+			"injury": "Raramente si rompe; la spaccata frontale lo allunga dal lato della gamba posteriore."
+		},
+		"iliofemoral_desc": {
+			"joins": "L’ileo all’estremità inferiore della linea intertrocanterica.",
+			"does": "Il braccio interno, più verticale, della Y."
+		},
+		"iliofemoral_trans": {
+			"joins": "L’ileo all’estremità superiore della linea intertrocanterica.",
+			"does": "Il braccio esterno, più orizzontale, della Y."
+		},
+		"pubofemoral": {
+			"joins": "La parte pubica del margine dell’acetabolo alla parte inferiore del collo del femore.",
+			"does": "Impedisce all’anca di portare la gamba troppo in fuori di lato o troppo indietro.",
+			"injury": "Si allunga nella spaccata laterale e nelle posizioni a gambe molto divaricate."
+		},
+		"ischiofemoral": {
+			"joins": "L’ischio, dietro l’acetabolo, al collo del femore.",
+			"does": "L’unico legamento nella parte posteriore dell’anca: sale a spirale e limita l’estensione all’indietro e la rotazione verso l’interno.",
+			"injury": "Si allunga nelle lussazioni dell’anca, che di solito avvengono all’indietro."
+		},
+		"lig_head_femur": {
+			"joins": "L’incisura dell’acetabolo alla fossetta della testa del femore.",
+			"does": "Contribuisce poco alla stabilità dell’anca, ma porta una piccola arteria alla testa del femore.",
+			"injury": "Si rompe nelle lussazioni; una causa di dolore profondo all’anca che si scopre in artroscopia."
+		},
+		"acetabular_labrum": {
+			"joins": "Il margine dell’acetabolo.",
+			"does": "Un bordo di fibrocartilagine che rende più profondo l’acetabolo, stringe la testa del femore e sigilla all’interno il liquido articolare.",
+			"injury": "Si lacera per pizzicamento (conflitto femoro-acetabolare), negli sport con torsioni e per un acetabolo poco profondo (displasia dell’anca): una causa di dolore inguinale e di scatti."
+		},
+		"transverse_acetabular": {
+			"joins": "Le due estremità dell’incisura dell’acetabolo, in basso.",
+			"does": "Completa il margine dove l’osso lascia un vuoto e lascia entrare vasi nell’articolazione.",
+			"injury": "Raramente si lesiona."
+		},
+		"frenula_capsulae": {
+			"joins": "Pieghe della capsula dell’anca lungo il collo del femore.",
+			"does": "Portano lungo il collo i vasi sanguigni che nutrono la testa del femore."
+		},
+		"knee_capsule": {
+			"joins": "L’estremità inferiore del femore all’estremità superiore della tibia e alla rotula.",
+			"does": "Racchiude l’articolazione più grande del corpo. Davanti ne prendono il posto il tendine quadricipitale, la rotula e il legamento rotuleo; ai lati e dietro è ispessita.",
+			"injury": "Si riempie di liquido dopo molte lesioni del ginocchio (versamento)."
+		},
+		"acl": {
+			"joins": "La parte posteriore del condilo femorale laterale alla parte anteriore del piatto tibiale.",
+			"does": "Impedisce alla tibia di scivolare in avanti sotto il femore e limita le torsioni.",
+			"injury": "La lesione del ginocchio più nota: si rompe in una torsione con il piede piantato a terra o in un atterraggio violento, spesso con uno schiocco e il ginocchio gonfio."
+		},
+		"pcl": {
+			"joins": "Il condilo femorale mediale alla parte posteriore del piatto tibiale.",
+			"does": "Impedisce alla tibia di scivolare all’indietro sotto il femore. È più forte del LCA.",
+			"injury": "Si rompe quando lo stinco urta il cruscotto o il terreno a ginocchio piegato."
+		},
+		"tibial_collateral": {
+			"joins": "L’epicondilo mediale del femore alla parte superiore e interna della tibia.",
+			"does": "Sostiene il lato interno del ginocchio contro le forze che lo spingono verso l’interno (valgo). La sua parte profonda è attaccata al menisco mediale.",
+			"injury": "La lesione legamentosa del ginocchio più frequente, di solito per un colpo sul lato esterno del ginocchio. A volte si rompe insieme al LCA e a un menisco."
+		},
+		"tcl_superficial": {
+			"joins": "L’epicondilo mediale alla tibia, ben al di sotto della rima articolare.",
+			"does": "La banda lunga e robusta che di solito si chiama LCM."
+		},
+		"tcl_deep": {
+			"joins": "Il femore e la tibia al menisco mediale, che sta tra i due.",
+			"does": "Fibre corte che legano il menisco mediale a entrambe le ossa."
+		},
+		"fcl": {
+			"joins": "L’epicondilo laterale del femore alla testa del perone.",
+			"does": "Un cordone sul lato esterno del ginocchio che resiste alle forze che spingono il ginocchio verso l’esterno (varo). Non è attaccato al menisco laterale.",
+			"injury": "Si rompe per un colpo sul lato interno del ginocchio; meno frequente di una rottura del LCM."
+		},
+		"medial_meniscus": {
+			"joins": "Poggia sulla metà interna del piatto tibiale, a forma di C.",
+			"does": "Distribuisce il carico tra femore e tibia, rende più profondo il piatto, che è poco profondo, e assorbe gli urti. È attaccato al LCM, quindi si muove meno e resta intrappolato più facilmente.",
+			"injury": "La cartilagine del ginocchio che si lacera più spesso: per una torsione con il piede piantato a terra o per usura con l’età. Un lembo lacerato può bloccare il ginocchio o farlo incastrare."
+		},
+		"lateral_meniscus": {
+			"joins": "Poggia sulla metà esterna del piatto tibiale, quasi un anello completo.",
+			"does": "Distribuisce il carico e rende più profonda la metà esterna del piatto; è più mobile del mediale, quindi si lacera meno spesso.",
+			"injury": "Si lacera nei traumi in torsione; la forma discoide (a disco pieno) che ha in alcune persone si lacera più facilmente."
+		},
+		"transverse_knee": {
+			"joins": "I corni anteriori dei due menischi.",
+			"does": "Collega i menischi davanti perché si muovano insieme.",
+			"injury": "Raramente si lesiona da solo."
+		},
+		"meniscotibial": {
+			"joins": "I margini esterni dei menischi al bordo della tibia.",
+			"does": "Fibre capsulari corte che ancorano i menischi alla tibia e li lasciano scivolare un po’."
+		},
+		"ant_meniscotibial_med": {
+			"joins": "La parte anteriore del menisco mediale alla tibia.",
+			"does": "Parte del legamento coronario del menisco mediale."
+		},
+		"post_meniscotibial_med": {
+			"joins": "La parte posteriore del menisco mediale alla tibia.",
+			"does": "Parte del legamento coronario del menisco mediale."
+		},
+		"ant_meniscotibial_lat": {
+			"joins": "La parte anteriore del menisco laterale alla tibia.",
+			"does": "Parte del legamento coronario del menisco laterale."
+		},
+		"post_meniscotibial_lat": {
+			"joins": "La parte posteriore del menisco laterale alla tibia.",
+			"does": "Parte del legamento coronario del menisco laterale."
+		},
+		"oblique_popliteal": {
+			"joins": "Il tendine del semimembranoso, dietro il lato interno del ginocchio, al condilo femorale laterale.",
+			"does": "Rinforza la parte posteriore della capsula e impedisce al ginocchio di piegarsi all’indietro. L’arteria poplitea vi poggia sopra.",
+			"injury": "Si allunga quando il ginocchio viene forzato a piegarsi all’indietro (iperestensione)."
+		},
+		"arcuate_popliteal": {
+			"joins": "La testa del perone alla parte posteriore della capsula, con un arco che passa sopra il tendine del popliteo.",
+			"does": "Rinforza l’angolo posteriore ed esterno del ginocchio.",
+			"injury": "Si rompe nelle lesioni dell’angolo posteriore ed esterno (posterolaterale) del ginocchio, spesso insieme al LCP."
+		},
+		"popliteofibular": {
+			"joins": "Il tendine del popliteo alla testa del perone.",
+			"does": "Uno stabilizzatore chiave dell’angolo posteriore ed esterno del ginocchio."
+		},
+		"meniscopatellar": {
+			"joins": "I margini dei menischi ai lati della rotula.",
+			"does": "Bande sottili che tirano in avanti i menischi quando il ginocchio si distende."
+		},
+		"infrapatellar_fat": {
+			"joins": "Si trova dietro il legamento rotuleo, all’interno della capsula.",
+			"does": "Un cuscinetto di grasso che riempie lo spazio sotto la rotula e cambia forma quando il ginocchio si muove."
+		},
+		"stf_capsule": {
+			"joins": "La testa del perone al margine esterno della tibia.",
+			"does": "Racchiude la piccola articolazione tra perone e tibia, sotto il ginocchio."
+		},
+		"fibular_head_ligs": {
+			"joins": "La testa del perone alla tibia, davanti e dietro.",
+			"does": "Tengono il perone unito alla tibia all’altezza del ginocchio, mentre i movimenti della caviglia spostano un po’ il perone."
+		},
+		"ant_fibular_head": {
+			"joins": "La parte anteriore della testa del perone alla tibia.",
+			"does": "Tiene il perone unito alla tibia dal davanti."
+		},
+		"post_fibular_head": {
+			"joins": "La parte posteriore della testa del perone alla tibia.",
+			"does": "Tiene il perone unito alla tibia da dietro, sotto il tendine del popliteo."
+		},
+		"iom_leg": {
+			"joins": "Le diafisi della tibia e del perone per tutta la loro lunghezza.",
+			"does": "Lega tra loro tibia e perone e separa i muscoli della parte anteriore della gamba da quelli della parte posteriore.",
+			"injury": "Si rompe nelle distorsioni alte della caviglia e nelle fratture che allontanano le ossa."
+		},
+		"ant_tibiofibular": {
+			"joins": "La parte anteriore dell’estremità inferiore della tibia alla parte anteriore dell’estremità inferiore del perone.",
+			"does": "Tiene unite tibia e perone appena sopra la caviglia, così che l’astragalo resti ben serrato nella sua cavità (la mortasa).",
+			"injury": "La distorsione alta della caviglia: si rompe quando il piede viene ruotato verso l’esterno, come nel calcio e nello sci. Guarisce lentamente."
+		},
+		"post_tibiofibular": {
+			"joins": "La parte posteriore dell’estremità inferiore della tibia alla parte posteriore dell’estremità inferiore del perone.",
+			"does": "Il legamento posteriore dell’articolazione tibioperoneale distale (la sindesmosi); più forte di quello anteriore.",
+			"injury": "Si rompe nelle distorsioni alte della caviglia e nelle fratture della caviglia."
+		},
+		"transverse_tibiofibular": {
+			"joins": "La faccia posteriore della tibia alla faccia posteriore del perone, sotto il legamento tibioperoneale posteriore.",
+			"does": "Una banda profonda che forma parte della parete posteriore della mortasa della caviglia."
+		},
+		"atfl": {
+			"joins": "La parte anteriore del malleolo laterale al collo dell’astragalo.",
+			"does": "Impedisce al piede di scivolare in avanti e di ruotare verso l’interno sotto la gamba. È il più debole dei legamenti laterali della caviglia.",
+			"injury": "Il legamento della classica distorsione della caviglia: il primo a rompersi quando il piede si gira verso l’interno con la punta rivolta in basso."
+		},
+		"cfl": {
+			"joins": "La punta del malleolo laterale alla faccia esterna del calcagno.",
+			"does": "Sostiene la caviglia e l’articolazione sottoastragalica contro la rotazione del piede verso l’interno.",
+			"injury": "Il secondo legamento a rompersi in una grave distorsione in inversione, quando il piede ruota verso l’interno."
+		},
+		"ptfl": {
+			"joins": "La parte posteriore del malleolo laterale alla parte posteriore dell’astragalo.",
+			"does": "Il più forte dei legamenti laterali della caviglia; limita lo scivolamento del piede all’indietro e le torsioni.",
+			"injury": "Si rompe solo nelle distorsioni gravi e nelle lussazioni."
+		},
+		"deltoid": {
+			"joins": "Il malleolo mediale all’astragalo, al calcagno e al navicolare.",
+			"does": "Un ventaglio di quattro bande che sostiene il lato interno della caviglia contro la rotazione del piede verso l’esterno. Molto più forte dei legamenti laterali.",
+			"injury": "Si rompe quando il piede ruota verso l’esterno (distorsione in eversione), spesso insieme a una frattura del perone."
+		},
+		"tibionavicular": {
+			"joins": "Il malleolo mediale al navicolare.",
+			"does": "La banda anteriore del legamento deltoideo; sostiene anche il legamento calcaneonavicolare plantare."
+		},
+		"tibiocalcaneal": {
+			"joins": "Il malleolo mediale al sustentaculum tali del calcagno.",
+			"does": "La banda media, verticale, del legamento deltoideo."
+		},
+		"post_tibiotalar": {
+			"joins": "Il malleolo mediale alla parte posteriore dell’astragalo.",
+			"does": "La banda posteriore profonda del legamento deltoideo; la sua parte più forte."
+		},
+		"talocalcaneal_io": {
+			"joins": "L’astragalo al calcagno, nel seno del tarso che li separa.",
+			"does": "Il principale collegamento dell’articolazione sottoastragalica: tiene l’astragalo sul calcagno mentre il piede ruota verso l’interno e verso l’esterno.",
+			"injury": "Si stira nelle distorsioni della caviglia; una causa di dolore persistente nel seno del tarso dopo una distorsione."
+		},
+		"talocalcaneal_ligs": {
+			"joins": "L’astragalo al calcagno, lungo i margini dell’articolazione sottoastragalica.",
+			"does": "Bande più piccole che ispessiscono la capsula dell’articolazione sottoastragalica."
+		},
+		"ant_talocalcaneal": {
+			"joins": "Il collo dell’astragalo al calcagno, davanti.",
+			"does": "Parte della capsula dell’articolazione sottoastragalica."
+		},
+		"lat_talocalcaneal": {
+			"joins": "La faccia esterna dell’astragalo al calcagno.",
+			"does": "Parte della capsula dell’articolazione sottoastragalica; corre accanto al legamento peroneocalcaneare."
+		},
+		"med_talocalcaneal": {
+			"joins": "La faccia interna dell’astragalo al sustentaculum tali.",
+			"does": "Parte della capsula dell’articolazione sottoastragalica."
+		},
+		"post_talocalcaneal": {
+			"joins": "La parte posteriore dell’astragalo al calcagno.",
+			"does": "Parte della capsula dell’articolazione sottoastragalica."
+		},
+		"spring": {
+			"joins": "Il sustentaculum tali del calcagno al navicolare.",
+			"does": "Un’amaca sotto la testa dell’astragalo che sostiene l’arco interno del piede.",
+			"injury": "Si allunga e cede nel piede piatto dell’adulto, lasciando crollare l’arco."
+		},
+		"long_plantar": {
+			"joins": "La faccia inferiore del calcagno al cuboide e alle basi dal 2º al 4º metatarso.",
+			"does": "Il legamento più lungo del piede: sostiene l’arco esterno e trasforma il solco sotto il cuboide in un tunnel per il tendine del peroneo lungo.",
+			"injury": "Si stira negli sport di salto e nel piede piatto."
+		},
+		"short_plantar": {
+			"joins": "La faccia inferiore del calcagno al cuboide, in profondità rispetto al legamento plantare lungo.",
+			"does": "Sostiene l’arco esterno all’altezza dell’articolazione calcaneocuboidea.",
+			"injury": "Si stira insieme al legamento plantare lungo."
+		},
+		"bifurcate": {
+			"joins": "La faccia superiore del calcagno al navicolare e al cuboide, dividendosi in due.",
+			"does": "Una banda a forma di Y sul dorso del piede che lega il mesopiede al tallone.",
+			"injury": "Si rompe nelle distorsioni in inversione; può strappare un frammento dalla parte anteriore del calcagno."
+		},
+		"bifurcate_cn": {
+			"joins": "Il calcagno al navicolare.",
+			"does": "Il braccio interno del legamento biforcato."
+		},
+		"bifurcate_cc": {
+			"joins": "Il calcagno al cuboide.",
+			"does": "Il braccio esterno del legamento biforcato."
+		},
+		"dorsal_calcaneocuboid": {
+			"joins": "La faccia superiore del calcagno al cuboide.",
+			"does": "Ispessisce la parte superiore dell’articolazione calcaneocuboidea."
+		},
+		"talonavicular": {
+			"joins": "Il collo dell’astragalo alla faccia superiore del navicolare.",
+			"does": "Ispessisce la parte superiore dell’articolazione astragaloscafoidea."
+		},
+		"cuboideonavicular": {
+			"joins": "Il cuboide al navicolare, sopra e sotto.",
+			"does": "Tengono unite queste due ossa del mesopiede, di traverso sul piede."
+		},
+		"dorsal_cuboideonavicular": {
+			"joins": "Il cuboide al navicolare, sopra.",
+			"does": "Parte dei legamenti cuboideonavicolari."
+		},
+		"plantar_cuboideonavicular": {
+			"joins": "Il cuboide al navicolare, sotto.",
+			"does": "Parte dei legamenti cuboideonavicolari."
+		},
+		"cuneocuboid": {
+			"joins": "Il cuneiforme laterale al cuboide, sopra, sotto e tra i due.",
+			"does": "Tengono il cuneiforme laterale unito al cuboide."
+		},
+		"dorsal_cuneocuboid": {
+			"joins": "Il cuneiforme laterale al cuboide, sopra.",
+			"does": "Parte dei legamenti cuneocuboidei."
+		},
+		"plantar_cuneocuboid": {
+			"joins": "Il cuneiforme laterale al cuboide, sotto.",
+			"does": "Parte dei legamenti cuneocuboidei."
+		},
+		"io_cuneocuboid": {
+			"joins": "Le facce affrontate del cuneiforme laterale e del cuboide.",
+			"does": "Il collegamento profondo tra le due ossa."
+		},
+		"cuneonavicular": {
+			"joins": "Il navicolare ai tre cuneiformi, sopra e sotto.",
+			"does": "Tengono i cuneiformi uniti alla parte anteriore del navicolare."
+		},
+		"dorsal_cuneonavicular": {
+			"joins": "Il navicolare ai cuneiformi, sopra.",
+			"does": "Parte dei legamenti cuneonavicolari."
+		},
+		"plantar_cuneonavicular": {
+			"joins": "Il navicolare ai cuneiformi, sotto.",
+			"does": "Parte dei legamenti cuneonavicolari."
+		},
+		"intercuneiform": {
+			"joins": "I tre cuneiformi tra loro.",
+			"does": "Tengono uniti i tre cuneiformi, a forma di cuneo, di traverso sull’arco del piede."
+		},
+		"dorsal_intercuneiform": {
+			"joins": "I cuneiformi tra loro, sopra.",
+			"does": "Parte dei legamenti intercuneiformi."
+		},
+		"plantar_intercuneiform": {
+			"joins": "I cuneiformi tra loro, sotto.",
+			"does": "Parte dei legamenti intercuneiformi."
+		},
+		"io_intercuneiform": {
+			"joins": "Le facce affrontate dei cuneiformi.",
+			"does": "Collegamenti profondi tra i cuneiformi."
+		},
+		"tmt_ligs": {
+			"joins": "I cuneiformi e il cuboide alle basi dei metatarsi, sopra e sotto.",
+			"does": "Tengono i metatarsi uniti al mesopiede lungo la linea articolare di Lisfranc.",
+			"injury": "Subiscono distorsioni o rotture quando il piede viene schiacciato o ruotato con le dita piantate a terra (lesione di Lisfranc)."
+		},
+		"dorsal_tmt": {
+			"joins": "Le ossa del mesopiede alle basi dei metatarsi, sopra.",
+			"does": "Parte dei legamenti tarsometatarsali."
+		},
+		"plantar_tmt": {
+			"joins": "Le ossa del mesopiede alle basi dei metatarsi, sotto.",
+			"does": "Parte dei legamenti tarsometatarsali."
+		},
+		"lisfranc": {
+			"joins": "I cuneiformi alle basi dei metatarsi, tra le ossa.",
+			"does": "Il legamento di Lisfranc va dal cuneiforme mediale alla base del 2º metatarso. Nessun legamento unisce le basi del 1º e del 2º metatarso, quindi è il principale collegamento del mesopiede.",
+			"injury": "La lesione di Lisfranc: una torsione con le dita piantate a terra, o uno schiacciamento. Facile da non vedere in radiografia, e invalidante se non viene vista."
+		},
+		"intermetatarsal": {
+			"joins": "Le basi dal 2º al 5º metatarso tra loro.",
+			"does": "Legano tra loro le basi dei metatarsi."
+		},
+		"dorsal_metatarsal": {
+			"joins": "Le facce dorsali delle basi dei metatarsi.",
+			"does": "Parte dei legamenti intermetatarsali."
+		},
+		"plantar_metatarsal": {
+			"joins": "Le facce inferiori delle basi dei metatarsi.",
+			"does": "Parte dei legamenti intermetatarsali."
+		},
+		"io_metatarsal": {
+			"joins": "Le facce affrontate delle basi dei metatarsi.",
+			"does": "Collegamenti profondi tra le basi dei metatarsi."
+		},
+		"deep_transverse_metatarsal": {
+			"joins": "Le teste di tutti e cinque i metatarsi, di traverso sull’avampiede.",
+			"does": "Tiene unito l’avampiede perché le teste dei metatarsi non possano divaricarsi a ventaglio.",
+			"injury": "Si allunga nel piede piatto trasverso; un nervo delle dita che passa sotto di esso può essere compresso (neuroma di Morton)."
+		},
+		"intersesamoid": {
+			"joins": "Le due ossa sesamoidi sotto l’alluce.",
+			"does": "Tiene uniti i sesamoidi nel loro solco sotto la testa del 1º metatarso."
+		},
+		"mtp_capsules": {
+			"joins": "Le teste dei metatarsi alle basi delle prime falangi delle dita del piede.",
+			"does": "Racchiudono le articolazioni alla base delle dita del piede."
+		},
+		"collateral_mtp": {
+			"joins": "I lati di ogni testa metatarsale alla base della prima falange del dito.",
+			"does": "Stabilizzano le articolazioni alla base delle dita contro i movimenti laterali.",
+			"injury": "Quelli dell’alluce possono subire una distorsione insieme alla placca plantare quando il dito viene forzato verso l’alto (“turf toe”)."
+		},
+		"plantar_mtp": {
+			"joins": "La faccia inferiore di ogni testa metatarsale alla base del dito.",
+			"does": "Placche spesse che impediscono alle dita di piegarsi troppo all’indietro; quella dell’alluce contiene le ossa sesamoidi.",
+			"injury": "Quella dell’alluce si rompe nel “turf toe”; nelle dita più piccole una rottura lascia che il dito devii dal suo asse."
+		},
+		"ip_capsule_great_toe": {
+			"joins": "Le due falangi dell’alluce.",
+			"does": "Racchiude l’unica articolazione dell’alluce."
+		},
+		"pip_capsules_foot": {
+			"joins": "Le prime falangi delle dita del piede alle seconde.",
+			"does": "Racchiudono le articolazioni centrali delle dita del piede."
+		},
+		"dip_capsules_foot": {
+			"joins": "Le seconde falangi delle dita del piede alle falangi della punta.",
+			"does": "Racchiudono le articolazioni della punta delle dita del piede."
+		},
+		"collateral_ip_foot": {
+			"joins": "I lati di ogni articolazione delle dita del piede.",
+			"does": "Fanno delle articolazioni delle dita del piede delle cerniere pure."
+		},
+		"plantar_ip_foot": {
+			"joins": "La faccia inferiore di ogni articolazione delle dita del piede.",
+			"does": "Placche spesse che impediscono alle dita del piede di piegarsi all’indietro."
+		}
+	}
+}

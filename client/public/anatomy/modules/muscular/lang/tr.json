@@ -1,0 +1,2363 @@
+{
+	"ui": {
+		"canvas_aria": "3D kaslar. Döndürmek için sürükleyin, yakınlaştırmak için kaydırın ya da iki parmakla sıkıştırın, seçmek için bir kasa tıklayın.",
+		"loading_name": "Kaslar",
+		"sub": "Vücuttaki tüm kasları öğrenin",
+		"review_hint": "Adını görmek için herhangi bir kasa tıklayın.",
+		"voice_title": "Sesli komutlar (V), yalnızca İngilizce. Bir bölge söyleyin, örneğin “left leg”, “back”, “glutes” ya da “whole body”.",
+		"layer_2": "Orta",
+		"layer_3": "Derin",
+		"layer_4": "En derin",
+		"layer_1_title": "Tüm kaslar (L)",
+		"layer_2_title": "Dış kasları soyun (L)",
+		"layer_3_title": "Yalnızca derin kaslar (L)",
+		"layer_4_title": "Yalnızca derin kasların altındaki en içteki kaslar, psoas gibi (L)",
+		"xray_title": "Kasların içini görün ve alttakilere tıklayın (X)",
+		"peel_title": "Bir kasa tıklayın, gizlensin ve altında ne olduğunu görün. Shift ile tıklamak da aynısını yapar.",
+		"bones_title": "Kasların altındaki iskeleti gösterin ya da gizleyin (B)",
+		"view_hint_narrow": "Yakınlaştırma yalnızca kamerayı hareket ettirir; test sürer. Katmanlar dış kasları soyar. Röntgen, alttaki kaslara dokunmanızı sağlar. Gizleme modu dokunduğunuz kası gizler.",
+		"bones": "Kaslar",
+		"set_names": "Temel 112",
+		"set_all": "Tümü 208",
+		"set_hint_names": "Giriş düzeyindeki bir anatomi dersinin bilmenizi istediği 112 kas.",
+		"set_hint_all": "Modeldeki her kas, toplam 208; deltoid, triseps, hamstring ve diğerlerinin başları ayrı ayrı sorulur.",
+		"find_bone": "Kas bulun",
+		"search_ph": "örn. latissimus, soleus, rotator manşet",
+		"what_all": "Tümü 208’e geçmek",
+		"what_names": "Temel 112’ye geçmek",
+		"ctx_tooth": "Bu bir diş, kas değil.",
+		"ctx_cartilage": "Bu, kaburgayı göğüs kemiğine bağlayan kostal kıkırdak. Kas değil.",
+		"ctx_disc": "Bu, omurlar arasındaki bir kıkırdak disk; kas değil.",
+		"ctx_other": "Bu, kaslardan biri değil.",
+		"thats_the_reveal": "Bu: {name}. Parlayan kasa tıklayın.",
+		"show_hidden": {
+			"other": "{n} gizli kası göster"
+		},
+		"zoom_head": "Baş",
+		"zoom_abs": "Karın",
+		"zoom_back": "Sırt",
+		"zoom_shoulders": "Omuzlar",
+		"zoom_glutes": "Kalça",
+		"zoom_thighs": "Uyluklar",
+		"zoom_calves": "Baldırlar",
+		"zoom_face": "Yüz",
+		"one_thigh": [
+			"Sol uyluk",
+			"Sağ uyluk"
+		],
+		"one_calf": [
+			"Sol baldır",
+			"Sağ baldır"
+		],
+		"voice_listening": "Dinliyor… “left leg”, “back”, “glutes”, “whole body” deyin",
+		"study_meta": "{i} / {n} · ← → ile ilerleyin ya da bir kasa tıklayın",
+		"no_bones": "Bu seçimde kas yok",
+		"reveal_eyebrow": "İşte burada. Parlayan kasa tıklayın",
+		"hint_study": "Oklarla kasları tek tek gezin ya da bir kasa tıklayıp adını ve ne yaptığını görün. Puan yok.",
+		"hint_practice": "Her kası bulun. Kaçırdıklarınız, doğru bulana dek birkaç soru sonra yeniden gelir.",
+		"hint_test": "Her kas bir kez, süreli, yardımsız. En iyi puanınız bu tarayıcıda saklanır.",
+		"hints_hint_on": "Adlar gündelik ve spor salonu adlarını da içerir, örneğin “Latissimus dorsi kası (kanat kası)” ve “Gastrocnemius kası (baldır)”.",
+		"hints_hint_off": "Yalnızca anatomik adlar, örneğin “Latissimus dorsi kası” ve “Gastrocnemius kası”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> yakınlaştır (sol için yine, sonra sağ) · <kbd>Esc</kbd> seçimi kaldır, sonra uzaklaştır · <kbd>L</kbd> bir katmanı soy · <kbd>V</kbd> sesli komutlar · <kbd>H</kbd> ipuçları · <kbd>X</kbd> röntgen · <kbd>B</kbd> kemikler · <kbd>C</kbd> sade görünüm · <kbd>R</kbd> görünümü sıfırla",
+		"peel_on": "Gizleme modu açık: bir kasa tıklamak onu gizler.",
+		"layer_toast": [
+			"Katmanlar: tüm kaslar",
+			"Katmanlar: dış kaslar soyuldu",
+			"Katmanlar: yalnızca derin kaslar",
+			"Katmanlar: yalnızca en içteki kaslar"
+		],
+		"trained": "Çalıştıran hareketler:"
+	},
+	"units": {
+		"frontalis": [
+			"Frontalis kası (alın kası)",
+			"Frontalis kası"
+		],
+		"occipitalis": [
+			"Occipitalis kası"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis kası"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi kası (gözü kapatan kas)",
+			"Orbicularis oculi kası"
+		],
+		"corrugator": [
+			"Corrugator supercilii kası (kaş çatma kası)",
+			"Corrugator supercilii kası"
+		],
+		"procerus": [
+			"Procerus kası"
+		],
+		"nasalis": [
+			"Nasalis kası"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi kası"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi kası"
+		],
+		"lls": [
+			"Levator labii superioris kası"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor kası"
+		],
+		"zyg_major": [
+			"Zygomaticus major kası (gülme kası)",
+			"Zygomaticus major kası"
+		],
+		"lao": [
+			"Levator anguli oris kası"
+		],
+		"risorius": [
+			"Risorius kası"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris kası (dudak kası)",
+			"Orbicularis oris kası"
+		],
+		"buccinator": [
+			"Buccinator kası (yanak kası)",
+			"Buccinator kası"
+		],
+		"dao": [
+			"Depressor anguli oris kası"
+		],
+		"dli": [
+			"Depressor labii inferioris kası"
+		],
+		"mentalis": [
+			"Mentalis kası (çene ucu kası)",
+			"Mentalis kası"
+		],
+		"lps": [
+			"Levator palpebrae superioris kası (göz kapağını kaldıran kas)",
+			"Levator palpebrae superioris kası"
+		],
+		"sup_rectus": [
+			"Rectus superior kası"
+		],
+		"inf_rectus": [
+			"Rectus inferior kası"
+		],
+		"med_rectus": [
+			"Rectus medialis kası"
+		],
+		"lat_rectus": [
+			"Rectus lateralis kası"
+		],
+		"sup_oblique": [
+			"Obliquus superior kası"
+		],
+		"inf_oblique": [
+			"Obliquus inferior kası"
+		],
+		"masseter": [
+			"Masseter kası (çiğneme kası)",
+			"Masseter kası"
+		],
+		"temporalis": [
+			"Temporalis kası"
+		],
+		"med_pterygoid": [
+			"Pterygoideus medialis kası"
+		],
+		"lat_pterygoid": [
+			"Pterygoideus lateralis kası"
+		],
+		"genioglossus": [
+			"Genioglossus kası (dil kası)",
+			"Genioglossus kası"
+		],
+		"hyoglossus": [
+			"Hyoglossus kası (dil kası)",
+			"Hyoglossus kası"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoideus kası"
+		],
+		"digastric": [
+			"Digastricus kası"
+		],
+		"mylohyoid": [
+			"Mylohyoideus kası"
+		],
+		"stylohyoid": [
+			"Stylohyoideus kası"
+		],
+		"geniohyoid": [
+			"Geniohyoideus kası"
+		],
+		"sternohyoid": [
+			"Sternohyoideus kası"
+		],
+		"omohyoid": [
+			"Omohyoideus kası"
+		],
+		"sternothyroid": [
+			"Sternothyroideus kası"
+		],
+		"thyrohyoid": [
+			"Thyrohyoideus kası"
+		],
+		"scalene_ant": [
+			"Scalenus anterior kası"
+		],
+		"scalene_mid": [
+			"Scalenus medius kası"
+		],
+		"scalene_post": [
+			"Scalenus posterior kası"
+		],
+		"longus_colli": [
+			"Longus colli kası"
+		],
+		"longus_capitis": [
+			"Longus capitis kası"
+		],
+		"rca": [
+			"Rectus capitis anterior kası"
+		],
+		"rcl": [
+			"Rectus capitis lateralis kası"
+		],
+		"sup_constrictor": [
+			"Constrictor pharyngis superior kası"
+		],
+		"mid_constrictor": [
+			"Constrictor pharyngis medius kası"
+		],
+		"inf_constrictor": [
+			"Constrictor pharyngis inferior kası"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus kası"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus kası"
+		],
+		"cricothyroid": [
+			"Cricothyroideus kası"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoideus kası"
+		],
+		"oblique_arytenoid": [
+			"Arytenoideus obliquus kası, ariepiglottik kısım"
+		],
+		"transverse_arytenoid": [
+			"Arytenoideus transversus kası"
+		],
+		"lat_cricoarytenoid": [
+			"Cricoarytenoideus lateralis kası"
+		],
+		"post_cricoarytenoid": [
+			"Cricoarytenoideus posterior kası"
+		],
+		"pec_major_clav": [
+			"Pectoralis major, klaviküler baş (üst göğüs)",
+			"Pectoralis major, klaviküler baş"
+		],
+		"pec_major_stern": [
+			"Pectoralis major, sternokostal baş (göğüs kası)",
+			"Pectoralis major, sternokostal baş"
+		],
+		"pec_minor": [
+			"Pectoralis minor kası"
+		],
+		"subclavius": [
+			"Subclavius kası"
+		],
+		"serratus_ant": [
+			"Serratus anterior kası (boksör kası)",
+			"Serratus anterior kası"
+		],
+		"ext_intercostals": [
+			"Intercostales externi kasları"
+		],
+		"int_intercostals": [
+			"Intercostales interni kasları"
+		],
+		"innermost_intercostals": [
+			"Intercostales intimi kasları"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis kası"
+		],
+		"levatores_costarum": [
+			"Levatores costarum kasları"
+		],
+		"diaphragm": [
+			"Diyafram (solunum kası)",
+			"Diyafram"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis kası (karın kası, six-pack)",
+			"Rectus abdominis kası"
+		],
+		"ext_oblique": [
+			"Obliquus externus abdominis kası (yan karın kası)",
+			"Obliquus externus abdominis kası"
+		],
+		"int_oblique": [
+			"Obliquus internus abdominis kası (yan karın kası)",
+			"Obliquus internus abdominis kası"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis kası (derin karın kası)",
+			"Transversus abdominis kası"
+		],
+		"pyramidalis": [
+			"Pyramidalis kası"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum kası"
+		],
+		"trap_upper": [
+			"Üst trapezius (üst trapez)",
+			"Üst trapezius"
+		],
+		"trap_middle": [
+			"Orta trapezius (orta trapez)",
+			"Orta trapezius"
+		],
+		"trap_lower": [
+			"Alt trapezius (alt trapez)",
+			"Alt trapezius"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi kası (kanat kası)",
+			"Latissimus dorsi kası"
+		],
+		"rhomboid_major": [
+			"Rhomboideus major kası (romboidler)",
+			"Rhomboideus major kası"
+		],
+		"rhomboid_minor": [
+			"Rhomboideus minor kası (romboidler)",
+			"Rhomboideus minor kası"
+		],
+		"levator_scapulae": [
+			"Levator scapulae kası"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior kası"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior kası"
+		],
+		"splenius_capitis": [
+			"Splenius capitis kası"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis kası"
+		],
+		"iliocostalis_lumb": [
+			"Iliocostalis lumborum kası (erektör spina)",
+			"Iliocostalis lumborum kası"
+		],
+		"iliocostalis_thor": [
+			"Iliocostalis thoracis kası (erektör spina)",
+			"Iliocostalis thoracis kası"
+		],
+		"iliocostalis_cerv": [
+			"Iliocostalis cervicis kası (erektör spina)",
+			"Iliocostalis cervicis kası"
+		],
+		"longissimus_thor": [
+			"Longissimus thoracis kası (erektör spina)",
+			"Longissimus thoracis kası"
+		],
+		"longissimus_cerv": [
+			"Longissimus cervicis kası (erektör spina)",
+			"Longissimus cervicis kası"
+		],
+		"longissimus_cap": [
+			"Longissimus capitis kası (erektör spina)",
+			"Longissimus capitis kası"
+		],
+		"spinalis_thor": [
+			"Spinalis thoracis kası (erektör spina)",
+			"Spinalis thoracis kası"
+		],
+		"spinalis_cerv": [
+			"Spinalis cervicis kası (erektör spina)",
+			"Spinalis cervicis kası"
+		],
+		"semispinalis_thor": [
+			"Semispinalis thoracis kası"
+		],
+		"semispinalis_cerv": [
+			"Semispinalis cervicis kası"
+		],
+		"semispinalis_cap": [
+			"Semispinalis capitis kası"
+		],
+		"multifidus": [
+			"Multifidus kası"
+		],
+		"rotatores": [
+			"Rotatores kasları"
+		],
+		"interspinales": [
+			"Interspinales kasları"
+		],
+		"intertransversarii": [
+			"Intertransversarii kasları"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major kası"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor kası"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior kası"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior kası"
+		],
+		"levator_ani": [
+			"Levator ani kası"
+		],
+		"coccygeus": [
+			"Coccygeus kası"
+		],
+		"ext_anal_sphincter": [
+			"Sphincter ani externus kası"
+		],
+		"delt_ant": [
+			"Ön deltoid (ön omuz)",
+			"Ön deltoid"
+		],
+		"delt_mid": [
+			"Orta deltoid (yan omuz)",
+			"Orta deltoid"
+		],
+		"delt_post": [
+			"Arka deltoid (arka omuz)",
+			"Arka deltoid"
+		],
+		"supraspinatus": [
+			"Supraspinatus kası (rotator manşet)",
+			"Supraspinatus kası"
+		],
+		"infraspinatus": [
+			"Infraspinatus kası (rotator manşet)",
+			"Infraspinatus kası"
+		],
+		"teres_minor": [
+			"Teres minor kası (rotator manşet)",
+			"Teres minor kası"
+		],
+		"subscapularis": [
+			"Subscapularis kası (rotator manşet)",
+			"Subscapularis kası"
+		],
+		"teres_major": [
+			"Teres major kası"
+		],
+		"biceps_long": [
+			"Biceps brachii, uzun baş (pazu)",
+			"Biceps brachii, uzun baş"
+		],
+		"biceps_short": [
+			"Biceps brachii, kısa baş (pazu)",
+			"Biceps brachii, kısa baş"
+		],
+		"brachialis": [
+			"Brachialis kası"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis kası"
+		],
+		"triceps_long": [
+			"Triceps brachii, uzun baş (arka kol)",
+			"Triceps brachii, uzun baş"
+		],
+		"triceps_lat": [
+			"Triceps brachii, lateral baş (arka kol)",
+			"Triceps brachii, lateral baş"
+		],
+		"triceps_med": [
+			"Triceps brachii, medial baş (arka kol)",
+			"Triceps brachii, medial baş"
+		],
+		"pronator_teres": [
+			"Pronator teres kası"
+		],
+		"fcr": [
+			"Flexor carpi radialis kası (bilek bükücü)",
+			"Flexor carpi radialis kası"
+		],
+		"palmaris_longus": [
+			"Palmaris longus kası"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris kası (bilek bükücü)",
+			"Flexor carpi ulnaris kası"
+		],
+		"fds": [
+			"Flexor digitorum superficialis kası (parmak bükücü)",
+			"Flexor digitorum superficialis kası"
+		],
+		"fdp": [
+			"Flexor digitorum profundus kası (parmak bükücü)",
+			"Flexor digitorum profundus kası"
+		],
+		"fpl": [
+			"Flexor pollicis longus kası"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus kası"
+		],
+		"brachioradialis": [
+			"Brachioradialis kası"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus kası (bilek açıcı)",
+			"Extensor carpi radialis longus kası"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis kası (bilek açıcı)",
+			"Extensor carpi radialis brevis kası"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum kası (parmak açıcı)",
+			"Extensor digitorum kası"
+		],
+		"edm": [
+			"Extensor digiti minimi kası"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris kası (bilek açıcı)",
+			"Extensor carpi ulnaris kası"
+		],
+		"anconeus": [
+			"Anconeus kası"
+		],
+		"supinator": [
+			"Supinator kası"
+		],
+		"apl": [
+			"Abductor pollicis longus kası"
+		],
+		"epb": [
+			"Extensor pollicis brevis kası"
+		],
+		"epl": [
+			"Extensor pollicis longus kası"
+		],
+		"extensor_indicis": [
+			"Extensor indicis kası"
+		],
+		"apb": [
+			"Abductor pollicis brevis kası (tenar)",
+			"Abductor pollicis brevis kası"
+		],
+		"fpb": [
+			"Flexor pollicis brevis kası (tenar)",
+			"Flexor pollicis brevis kası"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis kası (tenar)",
+			"Opponens pollicis kası"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis kası"
+		],
+		"adm_hand": [
+			"Abductor digiti minimi kası (el) (hipotenar)",
+			"Abductor digiti minimi kası (el)"
+		],
+		"fdm_hand": [
+			"Flexor digiti minimi brevis kası (el) (hipotenar)",
+			"Flexor digiti minimi brevis kası (el)"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi kası (hipotenar)",
+			"Opponens digiti minimi kası"
+		],
+		"lumbricals_hand": [
+			"Lumbricales kasları (el)"
+		],
+		"dorsal_interossei_hand": [
+			"Interossei dorsales kasları (el)"
+		],
+		"palmar_interossei": [
+			"Interossei palmares kasları"
+		],
+		"glute_max": [
+			"Gluteus maximus kası (kalça kası)",
+			"Gluteus maximus kası"
+		],
+		"glute_med": [
+			"Gluteus medius kası (kalça kası)",
+			"Gluteus medius kası"
+		],
+		"glute_min": [
+			"Gluteus minimus kası (kalça kası)",
+			"Gluteus minimus kası"
+		],
+		"tfl": [
+			"Tensor fasciae latae kası"
+		],
+		"piriformis": [
+			"Piriformis kası"
+		],
+		"sup_gemellus": [
+			"Gemellus superior kası"
+		],
+		"obturator_internus": [
+			"Obturator internus kası"
+		],
+		"inf_gemellus": [
+			"Gemellus inferior kası"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris kası"
+		],
+		"obturator_externus": [
+			"Obturator externus kası"
+		],
+		"iliacus": [
+			"Iliacus kası (kalça fleksörü)",
+			"Iliacus kası"
+		],
+		"psoas_major": [
+			"Psoas major kası (kalça fleksörü)",
+			"Psoas major kası"
+		],
+		"rectus_femoris": [
+			"Rectus femoris kası (ön bacak, kuadriseps)",
+			"Rectus femoris kası"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis kası (ön bacak, kuadriseps)",
+			"Vastus lateralis kası"
+		],
+		"vastus_medialis": [
+			"Vastus medialis kası (ön bacak, kuadriseps)",
+			"Vastus medialis kası"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius kası (ön bacak, kuadriseps)",
+			"Vastus intermedius kası"
+		],
+		"sartorius": [
+			"Sartorius kası"
+		],
+		"gracilis": [
+			"Gracilis kası (iç bacak)",
+			"Gracilis kası"
+		],
+		"pectineus": [
+			"Pectineus kası (iç bacak)",
+			"Pectineus kası"
+		],
+		"adductor_longus": [
+			"Adductor longus kası (iç bacak)",
+			"Adductor longus kası"
+		],
+		"adductor_brevis": [
+			"Adductor brevis kası (iç bacak)",
+			"Adductor brevis kası"
+		],
+		"adductor_magnus": [
+			"Adductor magnus kası (iç bacak)",
+			"Adductor magnus kası"
+		],
+		"biceps_femoris_long": [
+			"Biceps femoris, uzun baş (arka bacak, hamstring)",
+			"Biceps femoris, uzun baş"
+		],
+		"biceps_femoris_short": [
+			"Biceps femoris, kısa baş (arka bacak, hamstring)",
+			"Biceps femoris, kısa baş"
+		],
+		"semitendinosus": [
+			"Semitendinosus kası (arka bacak, hamstring)",
+			"Semitendinosus kası"
+		],
+		"semimembranosus": [
+			"Semimembranosus kası (arka bacak, hamstring)",
+			"Semimembranosus kası"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior kası (kaval kası)",
+			"Tibialis anterior kası"
+		],
+		"edl": [
+			"Extensor digitorum longus kası"
+		],
+		"ehl": [
+			"Extensor hallucis longus kası"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius kası"
+		],
+		"fibularis_longus": [
+			"Fibularis longus kası (peroneus longus)",
+			"Fibularis longus kası"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis kası (peroneus brevis)",
+			"Fibularis brevis kası"
+		],
+		"gastroc_med": [
+			"Gastrocnemius, medial baş (baldır)",
+			"Gastrocnemius, medial baş"
+		],
+		"gastroc_lat": [
+			"Gastrocnemius, lateral baş (baldır)",
+			"Gastrocnemius, lateral baş"
+		],
+		"soleus": [
+			"Soleus kası (baldır)",
+			"Soleus kası"
+		],
+		"plantaris": [
+			"Plantaris kası"
+		],
+		"popliteus": [
+			"Popliteus kası"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior kası"
+		],
+		"fdl": [
+			"Flexor digitorum longus kası"
+		],
+		"fhl": [
+			"Flexor hallucis longus kası"
+		],
+		"edb": [
+			"Extensor digitorum brevis kası"
+		],
+		"ehb": [
+			"Extensor hallucis brevis kası"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis kası"
+		],
+		"fdb": [
+			"Flexor digitorum brevis kası"
+		],
+		"adm_foot": [
+			"Abductor digiti minimi kası (ayak)"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae kası"
+		],
+		"lumbricals_foot": [
+			"Lumbricales kasları (ayak)"
+		],
+		"fhb": [
+			"Flexor hallucis brevis kası"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis kası"
+		],
+		"fdm_foot": [
+			"Flexor digiti minimi brevis kası (ayak)"
+		],
+		"odm_foot": [
+			"Opponens digiti minimi kası (ayak)"
+		],
+		"dorsal_interossei_foot": [
+			"Interossei dorsales kasları (ayak)"
+		],
+		"plantar_interossei": [
+			"Interossei plantares kasları"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"Frontalis kası (alın kası)",
+			"Frontalis kası"
+		],
+		"occipitalis": [
+			"Occipitalis kası"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis kası"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi kası (gözü kapatan kas)",
+			"Orbicularis oculi kası"
+		],
+		"corrugator": [
+			"Corrugator supercilii kası (kaş çatma kası)",
+			"Corrugator supercilii kası"
+		],
+		"procerus": [
+			"Procerus kası"
+		],
+		"nasalis": [
+			"Nasalis kası"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi kası"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi kası"
+		],
+		"lls": [
+			"Levator labii superioris kası"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor kası"
+		],
+		"zyg_major": [
+			"Zygomaticus major kası (gülme kası)",
+			"Zygomaticus major kası"
+		],
+		"lao": [
+			"Levator anguli oris kası"
+		],
+		"risorius": [
+			"Risorius kası"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris kası (dudak kası)",
+			"Orbicularis oris kası"
+		],
+		"buccinator": [
+			"Buccinator kası (yanak kası)",
+			"Buccinator kası"
+		],
+		"dao": [
+			"Depressor anguli oris kası"
+		],
+		"dli": [
+			"Depressor labii inferioris kası"
+		],
+		"mentalis": [
+			"Mentalis kası (çene ucu kası)",
+			"Mentalis kası"
+		],
+		"lps": [
+			"Levator palpebrae superioris kası (göz kapağını kaldıran kas)",
+			"Levator palpebrae superioris kası"
+		],
+		"sup_rectus": [
+			"Rectus superior kası"
+		],
+		"inf_rectus": [
+			"Rectus inferior kası"
+		],
+		"med_rectus": [
+			"Rectus medialis kası"
+		],
+		"lat_rectus": [
+			"Rectus lateralis kası"
+		],
+		"sup_oblique": [
+			"Obliquus superior kası"
+		],
+		"inf_oblique": [
+			"Obliquus inferior kası"
+		],
+		"masseter": [
+			"Masseter kası (çiğneme kası)",
+			"Masseter kası"
+		],
+		"temporalis": [
+			"Temporalis kası"
+		],
+		"med_pterygoid": [
+			"Pterygoideus medialis kası"
+		],
+		"lat_pterygoid": [
+			"Pterygoideus lateralis kası"
+		],
+		"genioglossus": [
+			"Genioglossus kası (dil kası)",
+			"Genioglossus kası"
+		],
+		"hyoglossus": [
+			"Hyoglossus kası (dil kası)",
+			"Hyoglossus kası"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoideus kası"
+		],
+		"digastric": [
+			"Digastricus kası"
+		],
+		"mylohyoid": [
+			"Mylohyoideus kası"
+		],
+		"stylohyoid": [
+			"Stylohyoideus kası"
+		],
+		"geniohyoid": [
+			"Geniohyoideus kası"
+		],
+		"sternohyoid": [
+			"Sternohyoideus kası"
+		],
+		"omohyoid": [
+			"Omohyoideus kası"
+		],
+		"sternothyroid": [
+			"Sternothyroideus kası"
+		],
+		"thyrohyoid": [
+			"Thyrohyoideus kası"
+		],
+		"scalene_ant": [
+			"Scalenus anterior kası"
+		],
+		"scalene_mid": [
+			"Scalenus medius kası"
+		],
+		"scalene_post": [
+			"Scalenus posterior kası"
+		],
+		"longus_colli": [
+			"Longus colli kası"
+		],
+		"longus_capitis": [
+			"Longus capitis kası"
+		],
+		"rca": [
+			"Rectus capitis anterior kası"
+		],
+		"rcl": [
+			"Rectus capitis lateralis kası"
+		],
+		"sup_constrictor": [
+			"Constrictor pharyngis superior kası"
+		],
+		"mid_constrictor": [
+			"Constrictor pharyngis medius kası"
+		],
+		"inf_constrictor": [
+			"Constrictor pharyngis inferior kası"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus kası"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus kası"
+		],
+		"cricothyroid": [
+			"Cricothyroideus kası"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoideus kası"
+		],
+		"oblique_arytenoid": [
+			"Arytenoideus obliquus kası, ariepiglottik kısım"
+		],
+		"transverse_arytenoid": [
+			"Arytenoideus transversus kası"
+		],
+		"lat_cricoarytenoid": [
+			"Cricoarytenoideus lateralis kası"
+		],
+		"post_cricoarytenoid": [
+			"Cricoarytenoideus posterior kası"
+		],
+		"pec_major": [
+			"Pectoralis major kası (göğüs kası)",
+			"Pectoralis major kası"
+		],
+		"pec_minor": [
+			"Pectoralis minor kası"
+		],
+		"subclavius": [
+			"Subclavius kası"
+		],
+		"serratus_ant": [
+			"Serratus anterior kası (boksör kası)",
+			"Serratus anterior kası"
+		],
+		"ext_intercostals": [
+			"Intercostales externi kasları"
+		],
+		"int_intercostals": [
+			"Intercostales interni kasları"
+		],
+		"innermost_intercostals": [
+			"Intercostales intimi kasları"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis kası"
+		],
+		"levatores_costarum": [
+			"Levatores costarum kasları"
+		],
+		"diaphragm": [
+			"Diyafram (solunum kası)",
+			"Diyafram"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis kası (karın kası, six-pack)",
+			"Rectus abdominis kası"
+		],
+		"ext_oblique": [
+			"Obliquus externus abdominis kası (yan karın kası)",
+			"Obliquus externus abdominis kası"
+		],
+		"int_oblique": [
+			"Obliquus internus abdominis kası (yan karın kası)",
+			"Obliquus internus abdominis kası"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis kası (derin karın kası)",
+			"Transversus abdominis kası"
+		],
+		"pyramidalis": [
+			"Pyramidalis kası"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum kası"
+		],
+		"trapezius": [
+			"Trapezius kası (trapez)",
+			"Trapezius kası"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi kası (kanat kası)",
+			"Latissimus dorsi kası"
+		],
+		"rhomboid_major": [
+			"Rhomboideus major kası (romboidler)",
+			"Rhomboideus major kası"
+		],
+		"rhomboid_minor": [
+			"Rhomboideus minor kası (romboidler)",
+			"Rhomboideus minor kası"
+		],
+		"levator_scapulae": [
+			"Levator scapulae kası"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior kası"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior kası"
+		],
+		"splenius_capitis": [
+			"Splenius capitis kası"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis kası"
+		],
+		"iliocostalis": [
+			"Iliocostalis kası (erektör spina)",
+			"Iliocostalis kası"
+		],
+		"longissimus": [
+			"Longissimus kası (erektör spina)",
+			"Longissimus kası"
+		],
+		"spinalis": [
+			"Spinalis kası (erektör spina)",
+			"Spinalis kası"
+		],
+		"semispinalis": [
+			"Semispinalis kası"
+		],
+		"multifidus": [
+			"Multifidus kası"
+		],
+		"rotatores": [
+			"Rotatores kasları"
+		],
+		"interspinales": [
+			"Interspinales kasları"
+		],
+		"intertransversarii": [
+			"Intertransversarii kasları"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major kası"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor kası"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior kası"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior kası"
+		],
+		"levator_ani": [
+			"Levator ani kası"
+		],
+		"coccygeus": [
+			"Coccygeus kası"
+		],
+		"ext_anal_sphincter": [
+			"Sphincter ani externus kası"
+		],
+		"deltoid": [
+			"Deltoideus kası (omuz kası)",
+			"Deltoideus kası"
+		],
+		"supraspinatus": [
+			"Supraspinatus kası (rotator manşet)",
+			"Supraspinatus kası"
+		],
+		"infraspinatus": [
+			"Infraspinatus kası (rotator manşet)",
+			"Infraspinatus kası"
+		],
+		"teres_minor": [
+			"Teres minor kası (rotator manşet)",
+			"Teres minor kası"
+		],
+		"subscapularis": [
+			"Subscapularis kası (rotator manşet)",
+			"Subscapularis kası"
+		],
+		"teres_major": [
+			"Teres major kası"
+		],
+		"biceps": [
+			"Biceps brachii kası (pazu)",
+			"Biceps brachii kası"
+		],
+		"brachialis": [
+			"Brachialis kası"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis kası"
+		],
+		"triceps": [
+			"Triceps brachii kası (arka kol)",
+			"Triceps brachii kası"
+		],
+		"pronator_teres": [
+			"Pronator teres kası"
+		],
+		"fcr": [
+			"Flexor carpi radialis kası (bilek bükücü)",
+			"Flexor carpi radialis kası"
+		],
+		"palmaris_longus": [
+			"Palmaris longus kası"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris kası (bilek bükücü)",
+			"Flexor carpi ulnaris kası"
+		],
+		"fds": [
+			"Flexor digitorum superficialis kası (parmak bükücü)",
+			"Flexor digitorum superficialis kası"
+		],
+		"fdp": [
+			"Flexor digitorum profundus kası (parmak bükücü)",
+			"Flexor digitorum profundus kası"
+		],
+		"fpl": [
+			"Flexor pollicis longus kası"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus kası"
+		],
+		"brachioradialis": [
+			"Brachioradialis kası"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus kası (bilek açıcı)",
+			"Extensor carpi radialis longus kası"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis kası (bilek açıcı)",
+			"Extensor carpi radialis brevis kası"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum kası (parmak açıcı)",
+			"Extensor digitorum kası"
+		],
+		"edm": [
+			"Extensor digiti minimi kası"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris kası (bilek açıcı)",
+			"Extensor carpi ulnaris kası"
+		],
+		"anconeus": [
+			"Anconeus kası"
+		],
+		"supinator": [
+			"Supinator kası"
+		],
+		"apl": [
+			"Abductor pollicis longus kası"
+		],
+		"epb": [
+			"Extensor pollicis brevis kası"
+		],
+		"epl": [
+			"Extensor pollicis longus kası"
+		],
+		"extensor_indicis": [
+			"Extensor indicis kası"
+		],
+		"apb": [
+			"Abductor pollicis brevis kası (tenar)",
+			"Abductor pollicis brevis kası"
+		],
+		"fpb": [
+			"Flexor pollicis brevis kası (tenar)",
+			"Flexor pollicis brevis kası"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis kası (tenar)",
+			"Opponens pollicis kası"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis kası"
+		],
+		"adm_hand": [
+			"Abductor digiti minimi kası (el) (hipotenar)",
+			"Abductor digiti minimi kası (el)"
+		],
+		"fdm_hand": [
+			"Flexor digiti minimi brevis kası (el) (hipotenar)",
+			"Flexor digiti minimi brevis kası (el)"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi kası (hipotenar)",
+			"Opponens digiti minimi kası"
+		],
+		"lumbricals_hand": [
+			"Lumbricales kasları (el)"
+		],
+		"dorsal_interossei_hand": [
+			"Interossei dorsales kasları (el)"
+		],
+		"palmar_interossei": [
+			"Interossei palmares kasları"
+		],
+		"glute_max": [
+			"Gluteus maximus kası (kalça kası)",
+			"Gluteus maximus kası"
+		],
+		"glute_med": [
+			"Gluteus medius kası (kalça kası)",
+			"Gluteus medius kası"
+		],
+		"glute_min": [
+			"Gluteus minimus kası (kalça kası)",
+			"Gluteus minimus kası"
+		],
+		"tfl": [
+			"Tensor fasciae latae kası"
+		],
+		"piriformis": [
+			"Piriformis kası"
+		],
+		"sup_gemellus": [
+			"Gemellus superior kası"
+		],
+		"obturator_internus": [
+			"Obturator internus kası"
+		],
+		"inf_gemellus": [
+			"Gemellus inferior kası"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris kası"
+		],
+		"obturator_externus": [
+			"Obturator externus kası"
+		],
+		"iliacus": [
+			"Iliacus kası (kalça fleksörü)",
+			"Iliacus kası"
+		],
+		"psoas_major": [
+			"Psoas major kası (kalça fleksörü)",
+			"Psoas major kası"
+		],
+		"rectus_femoris": [
+			"Rectus femoris kası (ön bacak, kuadriseps)",
+			"Rectus femoris kası"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis kası (ön bacak, kuadriseps)",
+			"Vastus lateralis kası"
+		],
+		"vastus_medialis": [
+			"Vastus medialis kası (ön bacak, kuadriseps)",
+			"Vastus medialis kası"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius kası (ön bacak, kuadriseps)",
+			"Vastus intermedius kası"
+		],
+		"sartorius": [
+			"Sartorius kası"
+		],
+		"gracilis": [
+			"Gracilis kası (iç bacak)",
+			"Gracilis kası"
+		],
+		"pectineus": [
+			"Pectineus kası (iç bacak)",
+			"Pectineus kası"
+		],
+		"adductor_longus": [
+			"Adductor longus kası (iç bacak)",
+			"Adductor longus kası"
+		],
+		"adductor_brevis": [
+			"Adductor brevis kası (iç bacak)",
+			"Adductor brevis kası"
+		],
+		"adductor_magnus": [
+			"Adductor magnus kası (iç bacak)",
+			"Adductor magnus kası"
+		],
+		"biceps_femoris": [
+			"Biceps femoris kası (arka bacak, hamstring)",
+			"Biceps femoris kası"
+		],
+		"semitendinosus": [
+			"Semitendinosus kası (arka bacak, hamstring)",
+			"Semitendinosus kası"
+		],
+		"semimembranosus": [
+			"Semimembranosus kası (arka bacak, hamstring)",
+			"Semimembranosus kası"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior kası (kaval kası)",
+			"Tibialis anterior kası"
+		],
+		"edl": [
+			"Extensor digitorum longus kası"
+		],
+		"ehl": [
+			"Extensor hallucis longus kası"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius kası"
+		],
+		"fibularis_longus": [
+			"Fibularis longus kası (peroneus longus)",
+			"Fibularis longus kası"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis kası (peroneus brevis)",
+			"Fibularis brevis kası"
+		],
+		"gastrocnemius": [
+			"Gastrocnemius kası (baldır)",
+			"Gastrocnemius kası"
+		],
+		"soleus": [
+			"Soleus kası (baldır)",
+			"Soleus kası"
+		],
+		"plantaris": [
+			"Plantaris kası"
+		],
+		"popliteus": [
+			"Popliteus kası"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior kası"
+		],
+		"fdl": [
+			"Flexor digitorum longus kası"
+		],
+		"fhl": [
+			"Flexor hallucis longus kası"
+		],
+		"edb": [
+			"Extensor digitorum brevis kası"
+		],
+		"ehb": [
+			"Extensor hallucis brevis kası"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis kası"
+		],
+		"fdb": [
+			"Flexor digitorum brevis kası"
+		],
+		"adm_foot": [
+			"Abductor digiti minimi kası (ayak)"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae kası"
+		],
+		"lumbricals_foot": [
+			"Lumbricales kasları (ayak)"
+		],
+		"fhb": [
+			"Flexor hallucis brevis kası"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis kası"
+		],
+		"fdm_foot": [
+			"Flexor digiti minimi brevis kası (ayak)"
+		],
+		"odm_foot": [
+			"Opponens digiti minimi kası (ayak)"
+		],
+		"dorsal_interossei_foot": [
+			"Interossei dorsales kasları (ayak)"
+		],
+		"plantar_interossei": [
+			"Interossei plantares kasları"
+		]
+	},
+	"regions": {
+		"head": "Baş",
+		"neck": "Boyun",
+		"torso": "Gövde",
+		"arm": "Kol",
+		"leg": "Bacak"
+	},
+	"subs": {
+		"face": "Yüz",
+		"eye": "Göz",
+		"jaw": "Çene",
+		"neck": "Boyun",
+		"throat": "Boğaz",
+		"chest": "Göğüs",
+		"abs": "Karın",
+		"back": "Sırt",
+		"deepback": "Derin sırt",
+		"pelvicfloor": "Pelvik taban",
+		"shoulder": "Omuz",
+		"upperarm": "Üst kol",
+		"forearm": "Ön kol",
+		"hand": "El",
+		"hip": "Kalça",
+		"thigh": "Uyluk",
+		"lowerleg": "Alt bacak",
+		"foot": "Ayak"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "Frontal kemik",
+		"b_parietal_l": "Sol parietal kemik",
+		"b_parietal_r": "Sağ parietal kemik",
+		"b_temporal_l": "Sol temporal kemik",
+		"b_temporal_r": "Sağ temporal kemik",
+		"b_occipital": "Oksipital kemik",
+		"b_sphenoid": "Sfenoid kemik",
+		"b_ethmoid": "Etmoid kemik",
+		"b_nasal_l": "Sol nazal kemik",
+		"b_nasal_r": "Sağ nazal kemik",
+		"b_lacrimal_l": "Sol lakrimal kemik",
+		"b_lacrimal_r": "Sağ lakrimal kemik",
+		"b_zygomatic_l": "Sol zigomatik kemik",
+		"b_zygomatic_r": "Sağ zigomatik kemik",
+		"b_maxilla_l": "Sol maksilla",
+		"b_maxilla_r": "Sağ maksilla",
+		"b_palatine_l": "Sol palatin kemik",
+		"b_palatine_r": "Sağ palatin kemik",
+		"b_inf_concha_l": "Sol alt nazal konka",
+		"b_inf_concha_r": "Sağ alt nazal konka",
+		"b_vomer": "Vomer",
+		"b_mandible": "Mandibula",
+		"b_hyoid": "Hiyoid kemik",
+		"b_malleus_l": "Sol malleus",
+		"b_malleus_r": "Sağ malleus",
+		"b_incus_l": "Sol inkus",
+		"b_incus_r": "Sağ inkus",
+		"b_stapes_l": "Sol stapes",
+		"b_stapes_r": "Sağ stapes",
+		"b_c1": "Atlas (C1)",
+		"b_c2": "Aksis (C2)",
+		"b_c3": "C3 omuru",
+		"b_c4": "C4 omuru",
+		"b_c5": "C5 omuru",
+		"b_c6": "C6 omuru",
+		"b_c7": "C7 omuru",
+		"b_t1": "T1 omuru",
+		"b_t2": "T2 omuru",
+		"b_t3": "T3 omuru",
+		"b_t4": "T4 omuru",
+		"b_t5": "T5 omuru",
+		"b_t6": "T6 omuru",
+		"b_t7": "T7 omuru",
+		"b_t8": "T8 omuru",
+		"b_t9": "T9 omuru",
+		"b_t10": "T10 omuru",
+		"b_t11": "T11 omuru",
+		"b_t12": "T12 omuru",
+		"b_l1": "L1 omuru",
+		"b_l2": "L2 omuru",
+		"b_l3": "L3 omuru",
+		"b_l4": "L4 omuru",
+		"b_l5": "L5 omuru",
+		"b_sternum": "Sternum",
+		"b_rib1_l": "Sol 1. kaburga",
+		"b_rib1_r": "Sağ 1. kaburga",
+		"b_rib2_l": "Sol 2. kaburga",
+		"b_rib2_r": "Sağ 2. kaburga",
+		"b_rib3_l": "Sol 3. kaburga",
+		"b_rib3_r": "Sağ 3. kaburga",
+		"b_rib4_l": "Sol 4. kaburga",
+		"b_rib4_r": "Sağ 4. kaburga",
+		"b_rib5_l": "Sol 5. kaburga",
+		"b_rib5_r": "Sağ 5. kaburga",
+		"b_rib6_l": "Sol 6. kaburga",
+		"b_rib6_r": "Sağ 6. kaburga",
+		"b_rib7_l": "Sol 7. kaburga",
+		"b_rib7_r": "Sağ 7. kaburga",
+		"b_rib8_l": "Sol 8. kaburga",
+		"b_rib8_r": "Sağ 8. kaburga",
+		"b_rib9_l": "Sol 9. kaburga",
+		"b_rib9_r": "Sağ 9. kaburga",
+		"b_rib10_l": "Sol 10. kaburga",
+		"b_rib10_r": "Sağ 10. kaburga",
+		"b_rib11_l": "Sol 11. kaburga",
+		"b_rib11_r": "Sağ 11. kaburga",
+		"b_rib12_l": "Sol 12. kaburga",
+		"b_rib12_r": "Sağ 12. kaburga",
+		"b_hip_l": "Sol kalça kemiği",
+		"b_hip_r": "Sağ kalça kemiği",
+		"b_sacrum": "Sakrum",
+		"b_coccyx": "Koksiks",
+		"b_clavicle_l": "Sol klavikula",
+		"b_clavicle_r": "Sağ klavikula",
+		"b_scapula_l": "Sol skapula",
+		"b_scapula_r": "Sağ skapula",
+		"b_humerus_l": "Sol humerus",
+		"b_humerus_r": "Sağ humerus",
+		"b_radius_l": "Sol radius",
+		"b_radius_r": "Sağ radius",
+		"b_ulna_l": "Sol ulna",
+		"b_ulna_r": "Sağ ulna",
+		"b_scaphoid_l": "Sol skafoid",
+		"b_scaphoid_r": "Sağ skafoid",
+		"b_lunate_l": "Sol lunat",
+		"b_lunate_r": "Sağ lunat",
+		"b_triquetrum_l": "Sol triketrum",
+		"b_triquetrum_r": "Sağ triketrum",
+		"b_pisiform_l": "Sol pisiform",
+		"b_pisiform_r": "Sağ pisiform",
+		"b_hamate_l": "Sol hamat",
+		"b_hamate_r": "Sağ hamat",
+		"b_capitate_l": "Sol kapitat",
+		"b_capitate_r": "Sağ kapitat",
+		"b_trapezoid_l": "Sol trapezoid",
+		"b_trapezoid_r": "Sağ trapezoid",
+		"b_trapezium_l": "Sol trapezyum",
+		"b_trapezium_r": "Sağ trapezyum",
+		"b_mc1_l": "Sol 1. metakarp kemiği",
+		"b_mc1_r": "Sağ 1. metakarp kemiği",
+		"b_mc2_l": "Sol 2. metakarp kemiği",
+		"b_mc2_r": "Sağ 2. metakarp kemiği",
+		"b_mc3_l": "Sol 3. metakarp kemiği",
+		"b_mc3_r": "Sağ 3. metakarp kemiği",
+		"b_mc4_l": "Sol 4. metakarp kemiği",
+		"b_mc4_r": "Sağ 4. metakarp kemiği",
+		"b_mc5_l": "Sol 5. metakarp kemiği",
+		"b_mc5_r": "Sağ 5. metakarp kemiği",
+		"b_pph1_hand_l": "Sol 1. el parmağının proksimal falanksı",
+		"b_pph1_hand_r": "Sağ 1. el parmağının proksimal falanksı",
+		"b_pph2_hand_l": "Sol 2. el parmağının proksimal falanksı",
+		"b_pph2_hand_r": "Sağ 2. el parmağının proksimal falanksı",
+		"b_pph3_hand_l": "Sol 3. el parmağının proksimal falanksı",
+		"b_pph3_hand_r": "Sağ 3. el parmağının proksimal falanksı",
+		"b_pph4_hand_l": "Sol 4. el parmağının proksimal falanksı",
+		"b_pph4_hand_r": "Sağ 4. el parmağının proksimal falanksı",
+		"b_pph5_hand_l": "Sol 5. el parmağının proksimal falanksı",
+		"b_pph5_hand_r": "Sağ 5. el parmağının proksimal falanksı",
+		"b_mph2_hand_l": "Sol 2. el parmağının orta falanksı",
+		"b_mph2_hand_r": "Sağ 2. el parmağının orta falanksı",
+		"b_mph3_hand_l": "Sol 3. el parmağının orta falanksı",
+		"b_mph3_hand_r": "Sağ 3. el parmağının orta falanksı",
+		"b_mph4_hand_l": "Sol 4. el parmağının orta falanksı",
+		"b_mph4_hand_r": "Sağ 4. el parmağının orta falanksı",
+		"b_mph5_hand_l": "Sol 5. el parmağının orta falanksı",
+		"b_mph5_hand_r": "Sağ 5. el parmağının orta falanksı",
+		"b_dph1_hand_l": "Sol 1. el parmağının distal falanksı",
+		"b_dph1_hand_r": "Sağ 1. el parmağının distal falanksı",
+		"b_dph2_hand_l": "Sol 2. el parmağının distal falanksı",
+		"b_dph2_hand_r": "Sağ 2. el parmağının distal falanksı",
+		"b_dph3_hand_l": "Sol 3. el parmağının distal falanksı",
+		"b_dph3_hand_r": "Sağ 3. el parmağının distal falanksı",
+		"b_dph4_hand_l": "Sol 4. el parmağının distal falanksı",
+		"b_dph4_hand_r": "Sağ 4. el parmağının distal falanksı",
+		"b_dph5_hand_l": "Sol 5. el parmağının distal falanksı",
+		"b_dph5_hand_r": "Sağ 5. el parmağının distal falanksı",
+		"b_femur_l": "Sol femur",
+		"b_femur_r": "Sağ femur",
+		"b_patella_l": "Sol patella",
+		"b_patella_r": "Sağ patella",
+		"b_tibia_l": "Sol tibia",
+		"b_tibia_r": "Sağ tibia",
+		"b_fibula_l": "Sol fibula",
+		"b_fibula_r": "Sağ fibula",
+		"b_talus_l": "Sol talus",
+		"b_talus_r": "Sağ talus",
+		"b_calcaneus_l": "Sol kalkaneus",
+		"b_calcaneus_r": "Sağ kalkaneus",
+		"b_navicular_l": "Sol naviküler kemik",
+		"b_navicular_r": "Sağ naviküler kemik",
+		"b_med_cuneiform_l": "Sol medial kuneiform",
+		"b_med_cuneiform_r": "Sağ medial kuneiform",
+		"b_int_cuneiform_l": "Sol ara kuneiform",
+		"b_int_cuneiform_r": "Sağ ara kuneiform",
+		"b_lat_cuneiform_l": "Sol lateral kuneiform",
+		"b_lat_cuneiform_r": "Sağ lateral kuneiform",
+		"b_cuboid_l": "Sol küboid",
+		"b_cuboid_r": "Sağ küboid",
+		"b_mt1_l": "Sol 1. metatars kemiği",
+		"b_mt1_r": "Sağ 1. metatars kemiği",
+		"b_mt2_l": "Sol 2. metatars kemiği",
+		"b_mt2_r": "Sağ 2. metatars kemiği",
+		"b_mt3_l": "Sol 3. metatars kemiği",
+		"b_mt3_r": "Sağ 3. metatars kemiği",
+		"b_mt4_l": "Sol 4. metatars kemiği",
+		"b_mt4_r": "Sağ 4. metatars kemiği",
+		"b_mt5_l": "Sol 5. metatars kemiği",
+		"b_mt5_r": "Sağ 5. metatars kemiği",
+		"b_pph1_foot_l": "Sol 1. ayak parmağının proksimal falanksı",
+		"b_pph1_foot_r": "Sağ 1. ayak parmağının proksimal falanksı",
+		"b_pph2_foot_l": "Sol 2. ayak parmağının proksimal falanksı",
+		"b_pph2_foot_r": "Sağ 2. ayak parmağının proksimal falanksı",
+		"b_pph3_foot_l": "Sol 3. ayak parmağının proksimal falanksı",
+		"b_pph3_foot_r": "Sağ 3. ayak parmağının proksimal falanksı",
+		"b_pph4_foot_l": "Sol 4. ayak parmağının proksimal falanksı",
+		"b_pph4_foot_r": "Sağ 4. ayak parmağının proksimal falanksı",
+		"b_pph5_foot_l": "Sol 5. ayak parmağının proksimal falanksı",
+		"b_pph5_foot_r": "Sağ 5. ayak parmağının proksimal falanksı",
+		"b_mph2_foot_l": "Sol 2. ayak parmağının orta falanksı",
+		"b_mph2_foot_r": "Sağ 2. ayak parmağının orta falanksı",
+		"b_mph3_foot_l": "Sol 3. ayak parmağının orta falanksı",
+		"b_mph3_foot_r": "Sağ 3. ayak parmağının orta falanksı",
+		"b_mph4_foot_l": "Sol 4. ayak parmağının orta falanksı",
+		"b_mph4_foot_r": "Sağ 4. ayak parmağının orta falanksı",
+		"b_mph5_foot_l": "Sol 5. ayak parmağının orta falanksı",
+		"b_mph5_foot_r": "Sağ 5. ayak parmağının orta falanksı",
+		"b_dph1_foot_l": "Sol 1. ayak parmağının distal falanksı",
+		"b_dph1_foot_r": "Sağ 1. ayak parmağının distal falanksı",
+		"b_dph2_foot_l": "Sol 2. ayak parmağının distal falanksı",
+		"b_dph2_foot_r": "Sağ 2. ayak parmağının distal falanksı",
+		"b_dph3_foot_l": "Sol 3. ayak parmağının distal falanksı",
+		"b_dph3_foot_r": "Sağ 3. ayak parmağının distal falanksı",
+		"b_dph4_foot_l": "Sol 4. ayak parmağının distal falanksı",
+		"b_dph4_foot_r": "Sağ 4. ayak parmağının distal falanksı",
+		"b_dph5_foot_l": "Sol 5. ayak parmağının distal falanksı",
+		"b_dph5_foot_r": "Sağ 5. ayak parmağının distal falanksı"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "Kaşları kaldırır ve alnı kırıştırır; şaşırınca olduğu gibi."
+		},
+		"occipitalis": {
+			"does": "Frontalis kasıyla birlikte çalışarak saçlı deriyi geriye çeker."
+		},
+		"temporoparietalis": {
+			"does": "Saçlı deriyi gerer; kulağın üstünde ince bir tabakadır."
+		},
+		"orbicularis_oculi": {
+			"does": "Göz kapaklarını kapatır: göz kırpmak için hafifçe, gözleri sımsıkı yummak için güçlüce."
+		},
+		"corrugator": {
+			"does": "Kaşları aşağı ve birbirine doğru çeker; kaş çatarken olduğu gibi."
+		},
+		"procerus": {
+			"does": "Kaşların iç uçlarını aşağı çeker ve burun kökünü kırıştırır."
+		},
+		"nasalis": {
+			"does": "Burun deliklerini daraltır ve genişletir."
+		},
+		"depressor_septi": {
+			"does": "Burun ucunu aşağı çeker."
+		},
+		"llsan": {
+			"does": "Üst dudağı kaldırır ve burun deliğini genişletir; dişlerini göstererek hırlarken olduğu gibi."
+		},
+		"lls": {
+			"does": "Üst dudağı kaldırır."
+		},
+		"zyg_minor": {
+			"does": "Üst dudağı kaldırarak üst dişleri gösterir."
+		},
+		"zyg_major": {
+			"does": "Ağız köşelerini yukarı ve dışa çeker; başlıca gülümseme kasıdır."
+		},
+		"lao": {
+			"does": "Ağız köşelerini kaldırır."
+		},
+		"risorius": {
+			"does": "Ağız köşelerini yanlara çeker; yüzünü buruştururken olduğu gibi."
+		},
+		"orbicularis_oris": {
+			"does": "Dudakları kapatır ve büzer; öpücük verirken olduğu gibi."
+		},
+		"buccinator": {
+			"does": "Çiğnerken ya da üflerken yanakları dişlere bastırır."
+		},
+		"dao": {
+			"does": "Ağız köşelerini aşağı çeker; üzgün bir yüz ifadesinde olduğu gibi."
+		},
+		"dli": {
+			"does": "Alt dudağı aşağı çeker."
+		},
+		"mentalis": {
+			"does": "Çene ucunu kaldırıp kırıştırır ve alt dudağı dışa iter; dudak bükerken olduğu gibi."
+		},
+		"lps": {
+			"does": "Üst göz kapağını kaldırır."
+		},
+		"sup_rectus": {
+			"does": "Gözü yukarı (ve hafifçe içe) çevirir."
+		},
+		"inf_rectus": {
+			"does": "Gözü aşağı (ve hafifçe içe) çevirir."
+		},
+		"med_rectus": {
+			"does": "Gözü içe, buruna doğru çevirir."
+		},
+		"lat_rectus": {
+			"does": "Gözü dışa, burundan uzağa çevirir."
+		},
+		"sup_oblique": {
+			"does": "Gözü aşağı ve dışa çevirir. Tendonu bir makaradan, trochlea'dan geçer."
+		},
+		"inf_oblique": {
+			"does": "Gözü yukarı ve dışa çevirir."
+		},
+		"masseter": {
+			"does": "Çeneyi kapatır; başlıca çiğneme kasıdır ve boyutuna göre çok güçlüdür."
+		},
+		"temporalis": {
+			"does": "Çeneyi kapatır ve geriye çeker."
+		},
+		"med_pterygoid": {
+			"does": "Çeneyi kapatır ve çiğnerken iki yana hareket ettirir."
+		},
+		"lat_pterygoid": {
+			"does": "Çeneyi açar, öne ve iki yana hareket ettirir."
+		},
+		"genioglossus": {
+			"does": "Dili dışarı çıkarır; dilin büyük kısmını oluşturur."
+		},
+		"hyoglossus": {
+			"does": "Dili aşağı ve geriye çeker."
+		},
+		"platysma": {
+			"does": "Boyun derisini gerer ve ağız köşelerini aşağı çeker."
+		},
+		"scm": {
+			"does": "Başı karşı tarafa çevirir; sol ve sağ kaslar birlikte boynu öne büker."
+		},
+		"digastric": {
+			"does": "Çeneyi açar ve yutkunurken hiyoid kemiği kaldırır."
+		},
+		"mylohyoid": {
+			"does": "Yutkunurken ağız tabanını ve hiyoid kemiği kaldırır."
+		},
+		"stylohyoid": {
+			"does": "Yutkunurken hiyoid kemiği yukarı ve geriye çeker."
+		},
+		"geniohyoid": {
+			"does": "Hiyoid kemiği öne ve yukarı çeker."
+		},
+		"sternohyoid": {
+			"does": "Yutkunduktan sonra hiyoid kemiği aşağı çeker."
+		},
+		"omohyoid": {
+			"does": "Hiyoid kemiği aşağı çeker. Bir tendonla birbirine bağlanan iki karnı vardır."
+		},
+		"sternothyroid": {
+			"does": "Larinksi (gırtlağı) aşağı çeker."
+		},
+		"thyrohyoid": {
+			"does": "Hiyoid kemiği aşağı çeker ya da larinksi kaldırır."
+		},
+		"scalene_ant": {
+			"does": "Boynu yana büker ve zorlu solunumda birinci kaburgayı kaldırır."
+		},
+		"scalene_mid": {
+			"does": "Boynu yana büker ve birinci kaburgayı kaldırır."
+		},
+		"scalene_post": {
+			"does": "Boynu yana büker ve ikinci kaburgayı kaldırır."
+		},
+		"longus_colli": {
+			"does": "Boynu öne büker."
+		},
+		"longus_capitis": {
+			"does": "Başı ve boynu öne büker."
+		},
+		"rca": {
+			"does": "Başı öne doğru eğer."
+		},
+		"rcl": {
+			"does": "Başı yana yatırır."
+		},
+		"sup_constrictor": {
+			"does": "Yutkunurken lokmayı sıkıştırarak boğazdan aşağı iter; üçünün en üsttekidir."
+		},
+		"mid_constrictor": {
+			"does": "Yutkunurken lokmayı sıkıştırarak boğazdan aşağı iter; üçünün ortadakidir."
+		},
+		"inf_constrictor": {
+			"does": "Yutkunurken lokmayı sıkıştırarak boğazdan aşağı iter; üçünün en alttakidir."
+		},
+		"stylopharyngeus": {
+			"does": "Yutkunurken boğazı kaldırır ve genişletir."
+		},
+		"palatopharyngeus": {
+			"does": "Yutkunurken boğazı kaldırır ve burnun yolunu kapatmaya yardım eder."
+		},
+		"cricothyroid": {
+			"does": "Sesin perdesini yükseltmek için ses tellerini gerer."
+		},
+		"thyroarytenoid": {
+			"does": "Ses tellerini kısaltır ve gevşetir; böylece sesin perdesini düşürür."
+		},
+		"oblique_arytenoid": {
+			"does": "Yutkunurken larinksin girişini daraltır; böylece yiyecek soluk borusuna kaçmaz."
+		},
+		"transverse_arytenoid": {
+			"does": "Ses tellerini birbirine yaklaştırır."
+		},
+		"lat_cricoarytenoid": {
+			"does": "Konuşmak için ses tellerini birbirine yaklaştırır."
+		},
+		"post_cricoarytenoid": {
+			"does": "Hava yolunu açmak için ses tellerini birbirinden ayırır; bunu yapan tek kastır."
+		},
+		"pec_major": {
+			"does": "Kolu gövdenin önünden karşı tarafa getirir ve içe döndürür.",
+			"trained": "bench press, şınav, fly."
+		},
+		"pec_major_clav": {
+			"does": "Kolu öne ve gövdenin önünden karşı tarafa doğru kaldırır.",
+			"trained": "eğimli bench press, şınav."
+		},
+		"pec_major_stern": {
+			"does": "Kolu aşağı ve gövdenin önünden karşı tarafa doğru çeker.",
+			"trained": "bench press, dips."
+		},
+		"pec_minor": {
+			"does": "Kürek kemiğini öne ve aşağı çeker."
+		},
+		"subclavius": {
+			"does": "Köprücük kemiğini aşağı ve içe çekerek sabitler."
+		},
+		"serratus_ant": {
+			"does": "Kürek kemiğini kaburgaların çevresinden öne doğru çeker ve kolu baş üstüne kaldırmaya yardım eder.",
+			"trained": "şınav, yumruk atma."
+		},
+		"ext_intercostals": {
+			"does": "Nefes almak için kaburgaları kaldırırlar."
+		},
+		"int_intercostals": {
+			"does": "Güçlü nefes vermek için kaburgaları aşağı çekerler."
+		},
+		"innermost_intercostals": {
+			"does": "Intercostales interni kaslarına kaburgaları hareket ettirmede yardım ederler."
+		},
+		"transversus_thoracis": {
+			"does": "Kaburgaların ön kısmını aşağı çeker; nefes vermeye yardım eder."
+		},
+		"levatores_costarum": {
+			"does": "Kaburgaları kaldırırlar."
+		},
+		"diaphragm": {
+			"does": "Düzleşerek havayı akciğerlere çeker; başlıca solunum kasıdır."
+		},
+		"rectus_abdominis": {
+			"does": "Gövdeyi öne büker; mekikte olduğu gibi.",
+			"trained": "crunch, bacak kaldırma, plank."
+		},
+		"ext_oblique": {
+			"does": "Gövdeyi yana büker ve karşı tarafa döndürür.",
+			"trained": "yan plank, odun kesme hareketi."
+		},
+		"int_oblique": {
+			"does": "Gövdeyi yana büker ve aynı tarafa döndürür.",
+			"trained": "yan plank, odun kesme hareketi."
+		},
+		"transversus_abdominis": {
+			"does": "Karnı içeri çeker ve omurgayı destekler.",
+			"trained": "plank, karın vakumu."
+		},
+		"pyramidalis": {
+			"does": "Linea alba'yı gerer. Bazı insanlarda bulunmaz."
+		},
+		"quadratus_lumborum": {
+			"does": "Gövdeyi yana büker ve aynı taraftaki kalçayı kaldırır.",
+			"trained": "yan plank, tek elle yük taşıma."
+		},
+		"trapezius": {
+			"does": "Kürek kemiklerini kaldırır, indirir, geriye çeker ve döndürür.",
+			"trained": "shrug, kürek çekme, face pull."
+		},
+		"trap_upper": {
+			"does": "Omuzları silker ve başı geriye yatırmaya yardım eder.",
+			"trained": "shrug."
+		},
+		"trap_middle": {
+			"does": "Kürek kemiklerini birbirine yaklaştırır.",
+			"trained": "kürek çekme, face pull."
+		},
+		"trap_lower": {
+			"does": "Kürek kemiklerini aşağı çeker ve kol kalkarken onları döndürür.",
+			"trained": "Y kaldırma, barfiks."
+		},
+		"lat_dorsi": {
+			"does": "Kolu aşağı ve geriye, gövdeye doğru çeker ve içe döndürür.",
+			"trained": "barfiks, lat pulldown, kürek çekme."
+		},
+		"rhomboid_major": {
+			"does": "Kürek kemiğini omurgaya doğru çeker.",
+			"trained": "kürek çekme."
+		},
+		"rhomboid_minor": {
+			"does": "Kürek kemiğini omurgaya doğru çeker.",
+			"trained": "kürek çekme."
+		},
+		"levator_scapulae": {
+			"does": "Kürek kemiğini kaldırır ve boynu yana büker.",
+			"trained": "shrug."
+		},
+		"serratus_post_sup": {
+			"does": "Üst kaburgaları kaldırır; nefes almaya yardım eder."
+		},
+		"serratus_post_inf": {
+			"does": "Alt kaburgaları aşağı ve geriye çeker."
+		},
+		"splenius_capitis": {
+			"does": "Başı geriye yatırır ve aynı tarafa çevirir."
+		},
+		"splenius_cervicis": {
+			"does": "Boynu düzleştirir ve aynı tarafa çevirir."
+		},
+		"iliocostalis": {
+			"does": "Sırtı düzleştirir ve yana büker; erector spinae kasının dış sütunudur.",
+			"trained": "deadlift, sırt ekstansiyonu."
+		},
+		"longissimus": {
+			"does": "Sırtı ve boynu düzleştirir; erector spinae kasının orta sütunudur.",
+			"trained": "deadlift, sırt ekstansiyonu."
+		},
+		"spinalis": {
+			"does": "Omurgayı düzleştirir; erector spinae kasının iç sütunudur.",
+			"trained": "deadlift, sırt ekstansiyonu."
+		},
+		"semispinalis": {
+			"does": "Üst sırtı ve boynu düzleştirir ve onları karşı tarafa çevirir."
+		},
+		"semispinalis_cap": {
+			"does": "Başı geriye yatırır; ensede, splenius kaslarının altındaki kalın kastır."
+		},
+		"multifidus": {
+			"does": "Her omuru sabitler ve omurgayı düzleştirir; duruş için önemlidir."
+		},
+		"rotatores": {
+			"does": "Omurları sabitler ve döndürürler."
+		},
+		"interspinales": {
+			"does": "Omurgayı düzleştirmeye yardım ederler."
+		},
+		"intertransversarii": {
+			"does": "Omurgayı yana bükmeye yardım ederler."
+		},
+		"rcp_major": {
+			"does": "Başı geriye yatırır ve aynı tarafa çevirir."
+		},
+		"rcp_minor": {
+			"does": "Başı geriye yatırır."
+		},
+		"oc_superior": {
+			"does": "Başı geriye ve yana yatırır."
+		},
+		"oc_inferior": {
+			"does": "Birinci omuru (atlas) ikincisinin (aksis) üzerinde döndürerek başı aynı tarafa çevirir."
+		},
+		"levator_ani": {
+			"does": "Pelvis organlarını taşır ve idrar ile dışkıyı kontrol etmeye yardım eder.",
+			"trained": "Kegel egzersizleri."
+		},
+		"coccygeus": {
+			"does": "Pelvik tabanı destekler ve kuyruk sokumu kemiğini öne çeker."
+		},
+		"ext_anal_sphincter": {
+			"does": "Siz açmak isteyene kadar anüsü kapalı tutar."
+		},
+		"deltoid": {
+			"does": "Kolu öne, yana ve arkaya kaldırır.",
+			"trained": "omuz press, yana açış."
+		},
+		"delt_ant": {
+			"does": "Kolu öne kaldırır.",
+			"trained": "omuz press, öne kaldırış."
+		},
+		"delt_mid": {
+			"does": "Kolu yana kaldırır.",
+			"trained": "yana açış."
+		},
+		"delt_post": {
+			"does": "Kolu geriye çeker.",
+			"trained": "ters fly, face pull."
+		},
+		"supraspinatus": {
+			"does": "Kolu yana kaldırma hareketini başlatır ve omzu sabitler.",
+			"trained": "scaption kaldırışı."
+		},
+		"infraspinatus": {
+			"does": "Kolu dışa döndürür ve omzu sabitler.",
+			"trained": "dış rotasyon, face pull."
+		},
+		"teres_minor": {
+			"does": "Kolu dışa döndürür ve omzu sabitler.",
+			"trained": "dış rotasyon."
+		},
+		"subscapularis": {
+			"does": "Kolu içe döndürür ve omzu sabitler.",
+			"trained": "iç rotasyon."
+		},
+		"teres_major": {
+			"does": "Kolu aşağı ve geriye çeker ve içe döndürür.",
+			"trained": "kürek çekme, barfiks."
+		},
+		"biceps": {
+			"does": "Dirseği büker ve avucu yukarı çevirir.",
+			"trained": "curl, ters tutuş barfiks."
+		},
+		"biceps_long": {
+			"does": "Dirseği büker ve avucu yukarı çevirir. Tendonu omuz ekleminin içinden, üst kol kemiğinin tepesinin üzerinden geçer.",
+			"trained": "curl, ters tutuş barfiks."
+		},
+		"biceps_short": {
+			"does": "Dirseği büker ve avucu yukarı çevirir.",
+			"trained": "curl, ters tutuş barfiks."
+		},
+		"brachialis": {
+			"does": "Avuç hangi yöne bakarsa baksın dirseği büker.",
+			"trained": "hammer curl, ters tutuş curl."
+		},
+		"coracobrachialis": {
+			"does": "Kolu öne ve gövdeye doğru kaldırır."
+		},
+		"triceps": {
+			"does": "Dirseği düzleştirir.",
+			"trained": "pushdown, dips, dar tutuş bench press."
+		},
+		"triceps_long": {
+			"does": "Dirseği düzleştirir ve kolu geriye çeker; omuz eklemini geçen tek baştır.",
+			"trained": "baş üstü triceps ekstansiyonu."
+		},
+		"triceps_lat": {
+			"does": "Dirseği düzleştirir.",
+			"trained": "pushdown, dips."
+		},
+		"triceps_med": {
+			"does": "Dirseği düzleştirir.",
+			"trained": "pushdown, dips."
+		},
+		"pronator_teres": {
+			"does": "Avucu aşağı çevirir ve dirseği bükmeye yardım eder."
+		},
+		"fcr": {
+			"does": "Bileği büker ve başparmak tarafına doğru yatırır.",
+			"trained": "bilek curl'ü."
+		},
+		"palmaris_longus": {
+			"does": "Bileği büker. Yaklaşık 7 kişiden 1'inde bulunmaz."
+		},
+		"fcu": {
+			"does": "Bileği büker ve serçe parmak tarafına doğru yatırır.",
+			"trained": "bilek curl'ü."
+		},
+		"fds": {
+			"does": "Parmakları orta eklemlerinden büker.",
+			"trained": "çiftçi yürüyüşü, barda asılı durma."
+		},
+		"fdp": {
+			"does": "Parmak uçlarını büker; bunu yapan tek kastır.",
+			"trained": "çiftçi yürüyüşü, barda asılı durma."
+		},
+		"fpl": {
+			"does": "Başparmağın ucunu büker."
+		},
+		"pronator_quadratus": {
+			"does": "Avucu aşağı çevirir; bunu yapan başlıca kastır."
+		},
+		"brachioradialis": {
+			"does": "Dirseği büker; en güçlü olarak başparmak yukarı bakarken.",
+			"trained": "hammer curl."
+		},
+		"ecrl": {
+			"does": "Bileği geriye büker ve başparmak tarafına doğru yatırır.",
+			"trained": "ters bilek curl'ü."
+		},
+		"ecrb": {
+			"does": "Bileği geriye büker; tenisçi dirseğinde en sık etkilenen kastır."
+		},
+		"extensor_digitorum": {
+			"does": "Parmakları düzleştirir ve bileği geriye büker.",
+			"trained": "lastik bantla parmak açma, ters bilek curl'ü."
+		},
+		"edm": {
+			"does": "Serçe parmağı düzleştirir."
+		},
+		"ecu": {
+			"does": "Bileği geriye büker ve serçe parmak tarafına doğru yatırır.",
+			"trained": "ters bilek curl'ü."
+		},
+		"anconeus": {
+			"does": "Dirseği düzleştirmeye yardım eder ve onu sabitler."
+		},
+		"supinator": {
+			"does": "Avucu yukarı çevirir."
+		},
+		"apl": {
+			"does": "Başparmağı avuçtan uzaklaştırıp yana açar."
+		},
+		"epb": {
+			"does": "Başparmağı kökünden düzleştirir."
+		},
+		"epl": {
+			"does": "Başparmağın ucunu düzleştirir; başparmakla beğeni işareti yaparken olduğu gibi."
+		},
+		"extensor_indicis": {
+			"does": "Bir şeyi göstermek için işaret parmağını düzleştirir."
+		},
+		"apb": {
+			"does": "Başparmağı avuçtan uzaklaştırır."
+		},
+		"fpb": {
+			"does": "Başparmağı kökünden büker."
+		},
+		"opponens_pollicis": {
+			"does": "Başparmağı avucun önünden geçirerek parmak uçlarıyla buluşturur."
+		},
+		"adductor_pollicis": {
+			"does": "Başparmağı avuca doğru bastırır; çimdik tutuşunda olduğu gibi."
+		},
+		"adm_hand": {
+			"does": "Serçe parmağı diğerlerinden uzaklaştırır."
+		},
+		"fdm_hand": {
+			"does": "Serçe parmağı kökünden büker."
+		},
+		"odm_hand": {
+			"does": "Serçe parmağı başparmağa doğru getirerek avucu çukurlaştırır."
+		},
+		"lumbricals_hand": {
+			"does": "Parmakları düz tutarken parmak kökü eklemlerini bükerler; bir tepsi tutarken olduğu gibi."
+		},
+		"dorsal_interossei_hand": {
+			"does": "Parmakları birbirinden ayırırlar."
+		},
+		"palmar_interossei": {
+			"does": "Parmakları birbirine yaklaştırırlar. Üç tanedirler: işaret, yüzük ve serçe parmakları için; modelde yalnızca serçe parmağınki var, diğer ikisi ona bakılarak çizildi."
+		},
+		"glute_max": {
+			"does": "Kalçayı düzleştirir; ayağa kalkarken ya da tırmanırken olduğu gibi. Vücudun en büyük kasıdır.",
+			"trained": "squat, hip thrust, deadlift."
+		},
+		"glute_med": {
+			"does": "Uyluğu yana açar ve yürürken kalçaların aynı hizada kalmasını sağlar.",
+			"trained": "bantla yan yürüyüş, yan yatarak bacak kaldırma."
+		},
+		"glute_min": {
+			"does": "Uyluğu yana açar ve içe döndürür.",
+			"trained": "bantla yan yürüyüş."
+		},
+		"tfl": {
+			"does": "Uyluğu öne ve dışa kaldırır ve iliotibial bandı (IT bant) gerer."
+		},
+		"piriformis": {
+			"does": "Uyluğu dışa döndürür."
+		},
+		"sup_gemellus": {
+			"does": "Uyluğu dışa döndürmeye yardım eder."
+		},
+		"obturator_internus": {
+			"does": "Uyluğu dışa döndürür ve kalçayı sabitler."
+		},
+		"inf_gemellus": {
+			"does": "Uyluğu dışa döndürmeye yardım eder."
+		},
+		"quadratus_femoris": {
+			"does": "Uyluğu dışa döndürür."
+		},
+		"obturator_externus": {
+			"does": "Uyluğu dışa döndürür."
+		},
+		"iliacus": {
+			"does": "Uyluğu göğse doğru kaldırır.",
+			"trained": "asılı diz çekme."
+		},
+		"psoas_major": {
+			"does": "Uyluğu göğse doğru kaldırır ve gövdeyi öne bükmeye yardım eder.",
+			"trained": "asılı bacak kaldırma."
+		},
+		"rectus_femoris": {
+			"does": "Dizi düzleştirir ve uyluğu kaldırır; kalça eklemini geçen tek kuadriseps kasıdır.",
+			"trained": "squat, leg extension."
+		},
+		"vastus_lateralis": {
+			"does": "Dizi düzleştirir; kuadriseps kaslarının en büyüğüdür.",
+			"trained": "squat, leg press."
+		},
+		"vastus_medialis": {
+			"does": "Dizi düzleştirir; dizin iç yanının üstündeki damla biçimli kabarıklıktır.",
+			"trained": "squat, lunge."
+		},
+		"vastus_intermedius": {
+			"does": "Dizi düzleştirir; rectus femoris kasının altında yer alır.",
+			"trained": "squat, leg press."
+		},
+		"sartorius": {
+			"does": "Kalçayı ve dizi büker ve uyluğu dışa döndürür; bağdaş kurarken olduğu gibi. Vücudun en uzun kasıdır."
+		},
+		"gracilis": {
+			"does": "Uyluğu içe çeker ve dizi bükmeye yardım eder."
+		},
+		"pectineus": {
+			"does": "Uyluğu içe ve öne çeker."
+		},
+		"adductor_longus": {
+			"does": "Uyluğu içe çeker.",
+			"trained": "Kopenhag plank, adduktor makinesi."
+		},
+		"adductor_brevis": {
+			"does": "Uyluğu içe çeker.",
+			"trained": "adduktor makinesi."
+		},
+		"adductor_magnus": {
+			"does": "Uyluğu içe çeker ve kalçayı düzleştirmeye yardım eder.",
+			"trained": "squat, adduktor makinesi."
+		},
+		"biceps_femoris": {
+			"does": "Dizi büker ve kalçayı düzleştirir.",
+			"trained": "Romen deadlift, leg curl."
+		},
+		"biceps_femoris_long": {
+			"does": "Dizi büker ve kalçayı düzleştirir.",
+			"trained": "Romen deadlift, leg curl."
+		},
+		"biceps_femoris_short": {
+			"does": "Dizi büker; hamstring kaslarının kalça eklemini geçmeyen tek bölümüdür.",
+			"trained": "leg curl."
+		},
+		"semitendinosus": {
+			"does": "Dizi büker ve kalçayı düzleştirir.",
+			"trained": "Romen deadlift, leg curl."
+		},
+		"semimembranosus": {
+			"does": "Dizi büker ve kalçayı düzleştirir.",
+			"trained": "Romen deadlift, leg curl."
+		},
+		"tibialis_anterior": {
+			"does": "Ayağı inciğe doğru kaldırır ve tabanı içe yatırır.",
+			"trained": "tibialis kaldırma."
+		},
+		"edl": {
+			"does": "Dört küçük ayak parmağını ve ayağı kaldırır."
+		},
+		"ehl": {
+			"does": "Ayak başparmağını kaldırır."
+		},
+		"fibularis_tertius": {
+			"does": "Ayağı kaldırır ve tabanı dışa yatırır."
+		},
+		"fibularis_longus": {
+			"does": "Ayak ucunu aşağı doğru uzatır, tabanı dışa yatırır ve ayak kemerini destekler."
+		},
+		"fibularis_brevis": {
+			"does": "Ayak ucunu aşağı doğru uzatır ve tabanı dışa yatırır."
+		},
+		"gastrocnemius": {
+			"does": "Topuğu kaldırarak ayak ucunu aşağı doğru uzatır ve dizi bükmeye yardım eder.",
+			"trained": "ayakta topuk kaldırma, sıçrama."
+		},
+		"gastroc_med": {
+			"does": "Topuğu kaldırarak ayak ucunu aşağı doğru uzatır ve dizi bükmeye yardım eder.",
+			"trained": "ayakta topuk kaldırma."
+		},
+		"gastroc_lat": {
+			"does": "Topuğu kaldırarak ayak ucunu aşağı doğru uzatır ve dizi bükmeye yardım eder.",
+			"trained": "ayakta topuk kaldırma."
+		},
+		"soleus": {
+			"does": "Ayak ucunu aşağı doğru uzatır, en çok da diz bükülüyken; ayakta dururken sizi dengede tutar.",
+			"trained": "oturarak topuk kaldırma."
+		},
+		"plantaris": {
+			"does": "Baldır kaslarının ayak ucunu aşağı doğru uzatmasına yardım eder. Çok uzun bir tendonu olan küçük bir kastır; bazı insanlarda bulunmaz."
+		},
+		"popliteus": {
+			"does": "Düzleşmiş dizin kilidini açarak bükülebilmesini sağlar."
+		},
+		"tibialis_posterior": {
+			"does": "Ayak ucunu aşağı doğru uzatır, tabanı içe yatırır ve ayak kemerini destekler."
+		},
+		"fdl": {
+			"does": "Dört küçük ayak parmağını kıvırır."
+		},
+		"fhl": {
+			"does": "Ayak başparmağını kıvırır ve yürürken ayağın yerden itilmesine yardım eder."
+		},
+		"edb": {
+			"does": "2.–4. ayak parmaklarını kaldırır."
+		},
+		"ehb": {
+			"does": "Ayak başparmağını kökünden kaldırır."
+		},
+		"abductor_hallucis": {
+			"does": "Ayak başparmağını diğerlerinden uzaklaştırır ve ayak kemerini destekler."
+		},
+		"fdb": {
+			"does": "Dört küçük ayak parmağını orta eklemlerinden büker."
+		},
+		"adm_foot": {
+			"does": "Küçük ayak parmağını diğerlerinden uzaklaştırır."
+		},
+		"quadratus_plantae": {
+			"does": "Flexor digitorum longus kasının dört küçük ayak parmağını kıvırmasına yardım eder."
+		},
+		"lumbricals_foot": {
+			"does": "Uçlarını düz tutarken ayak parmaklarını kökünden bükerler. Dört tanedirler: ikinci ile beşinci ayak parmakları için; modelde yalnızca birincisi var, diğer üçü ona bakılarak çizildi."
+		},
+		"fhb": {
+			"does": "Ayak başparmağını kökünden büker."
+		},
+		"adductor_hallucis": {
+			"does": "Ayak başparmağını diğer parmaklara doğru çeker."
+		},
+		"fdm_foot": {
+			"does": "Küçük ayak parmağını kökünden büker."
+		},
+		"odm_foot": {
+			"does": "Beşinci metatars kemiğini aşağı ve içe çeker. Bazı insanlarda bulunmaz."
+		},
+		"dorsal_interossei_foot": {
+			"does": "Ayak parmaklarını birbirinden ayırırlar."
+		},
+		"plantar_interossei": {
+			"does": "Ayak parmaklarını birbirine yaklaştırırlar."
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "Bu, Aşil (kalkaneal) tendonu. Baldır kaslarını topuk kemiğine bağlar. Kas değil.",
+		"it_band": "Bu, iliotibial bant (IT bant): uyluğun dış yanı boyunca inen kalın bir fasya şeridi. Kas değil.",
+		"epicranial_aponeurosis": "Bu, epikraniyal aponevroz: kafatasının üstünü örten ve frontalis ile occipitalis kaslarını birleştiren tendon tabakası. Kas değil.",
+		"linea_alba": "Bu, linea alba: karnın ortasından aşağı inen tendon şeridi. Kas değil.",
+		"inguinal_ligament": "Bu, inguinal bağ: kalçanın önündeki kemik çıkıntıdan pubis kemiğine uzanır. Kas değil."
+	}
+}

@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "القلب والأوعية الدموية ثلاثية الأبعاد. اسحب للتدوير، ومرّر أو اقرص للتكبير، وانقر على وعاء لتحديده.",
+		"loading_name": "القلب والأوعية",
+		"sub": "تعلّم القلب وأوعيته",
+		"review_hint": "انقر على أي وعاء لترى اسمه.",
+		"voice_title": "الأوامر الصوتية (V)، بالإنجليزية فقط. قل منطقة، مثل “heart” أو “left arm” أو “head” أو “whole body”.",
+		"layer_2": "الشرايين",
+		"layer_3": "الصمامات",
+		"layer_1_title": "الشرايين والأوردة والقلب",
+		"layer_2_title": "إخفاء الأوردة: الشرايين وجدار القلب",
+		"layer_3_title": "إخفاء الأوعية وجدار القلب: الصمامات والعضلات الحليمية في الداخل",
+		"xray_title": "انظر عبر كل شيء وانقر على الوعاء تحته (X)",
+		"peel_title": "انقر على وعاء لإخفائه ورؤية ما يمر تحته. Shift مع النقر يفعل الشيء نفسه.",
+		"bones_title": "إظهار الهيكل العظمي والدماغ اللذين تمر بهما الأوعية أو إخفاؤهما (B)",
+		"view_hint_narrow": "التكبير يحرّك الكاميرا فقط؛ والأسئلة مستمرة. الأشعة السينية تتيح لمس وعاء عبر أي شيء أمامه. وضع التقشير يخفي الوعاء الذي تلمسه.",
+		"bones": "الأوعية",
+		"set_names": "الرئيسية 81",
+		"set_all": "الكل 250",
+		"set_hint_names": "الأجزاء الـ81 التي تدرّسها مقررات التشريح بأسمائها: الحجرات والصمامات، والأوعية الكبيرة، والشرايين والأوردة الرئيسية في الرأس والجذع والأطراف. أي فرع من الوعاء يُحتسب له.",
+		"set_hint_all": "كل وعاء وفرع وشرفة صمام في النموذج، 250 في المجموع، يُسأل عنها واحدًا واحدًا.",
+		"find_bone": "ابحث عن وعاء",
+		"search_ph": "مثلًا: aorta، jugular، femoral",
+		"what_all": "الانتقال إلى الـ250 كلها",
+		"what_names": "الانتقال إلى الـ81 الرئيسية",
+		"ctx_cns": "هذا: {name}. أجزاؤه في Brain Atlas.",
+		"ctx_organ": "هذا: {name}. ليس من الأوعية.",
+		"ctx_other": "هذا ليس من الأوعية.",
+		"thats_the_reveal": "هذا: {name}. انقر على القطعة المضيئة.",
+		"zoom_heart": "القلب",
+		"zoom_brain": "الدماغ",
+		"zoom_thigh": "الفخذ",
+		"zoom_face": "الوجه",
+		"one_hand": [
+			"الساعد واليد اليسرى",
+			"الساعد واليد اليمنى"
+		],
+		"voice_listening": "أستمع… قل “heart” أو “left arm” أو “head” أو “whole body” (بالإنجليزية)",
+		"study_meta": "{i} من {n} · ← → للتنقل، وانقر على أي وعاء، وEsc للإلغاء",
+		"peek_meta": "ليس في المجموعة الرئيسية: اضبط الأوعية على الكل 250 لتُسأل عنه · ← → للعودة إلى القائمة",
+		"no_bones": "لا أوعية في هذا الاختيار",
+		"reveal_eyebrow": "ها هي. انقر على القطعة المضيئة",
+		"hint_study": "تنقّل بين الأوعية بالأسهم أو انقر على أي وعاء لترى اسمه ومن أين يأتي وما يغذيه أو يصرّفه. Esc يلغي التحديد. بلا نقاط.",
+		"hint_practice": "جد كل وعاء. الأخطاء تعود بعد بضعة أسئلة حتى تصيبها. الأوعية الصغيرة رفيعة: يمكنك النقر بجانبها قليلًا وستصيبها. الصمامات داخل القلب: استخدم الأشعة السينية أو طبقة الصمامات.",
+		"hint_test": "كل وعاء مرة واحدة، مع احتساب الوقت، وبلا مساعدة. تُحفظ أفضل نتيجة لك في هذا المتصفح.",
+		"hints_hint_on": "الأسماء تقول ما يفعله الوعاء، مثل “Radial artery (نبض الرسغ)” و“Median cubital vein (وريد سحب الدم عند المرفق)”.",
+		"hints_hint_off": "الأسماء التشريحية وحدها، مثل “Radial artery” و“Median cubital vein”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> التكبير (مرة أخرى لليسار، ثم لليمين) · <kbd>Esc</kbd> إلغاء التحديد، ثم التصغير · <kbd>V</kbd> الأوامر الصوتية · <kbd>L</kbd> الطبقات · <kbd>H</kbd> التلميحات · <kbd>X</kbd> الأشعة السينية · <kbd>B</kbd> العظام · <kbd>C</kbd> عرض نظيف · <kbd>R</kbd> إعادة العرض",
+		"peel_on": "وضع التقشير مفعّل: النقر على وعاء يخفيه.",
+		"layer_toast": [
+			"الكل: الشرايين والأوردة والقلب",
+			"الشرايين والقلب: الأوردة مخفية",
+			"الصمامات: داخل القلب فقط"
+		],
+		"drains": "يصرّف:",
+		"receives": "يستقبل:",
+		"sends": "يضخ إلى:",
+		"between": "بين:"
+	},
+	"units": {
+		"ra": [
+			"Right atrium (يستقبل الدم الأزرق من الجسم)",
+			"Right atrium"
+		],
+		"rv": [
+			"Right ventricle (يضخ إلى الرئتين)",
+			"Right ventricle"
+		],
+		"la": [
+			"Left atrium (يستقبل الدم الأحمر من الرئتين)",
+			"Left atrium"
+		],
+		"lv": [
+			"Left ventricle (يضخ إلى الجسم كله؛ أسمك جدار)",
+			"Left ventricle"
+		],
+		"pap_ant_rv": [
+			"Anterior papillary muscle of the right ventricle",
+			"Anterior papillary muscle of right ventricle"
+		],
+		"pap_inf_rv": [
+			"Inferior papillary muscle of the right ventricle",
+			"Inferior papillary muscle of right ventricle"
+		],
+		"pap_sept_rv": [
+			"Septal papillary muscle of the right ventricle",
+			"Septal papillary muscle of right ventricle"
+		],
+		"pap_inf_lv": [
+			"Inferior papillary muscle of the left ventricle",
+			"Inferior papillary muscle of left ventricle"
+		],
+		"leaflet_lc": [
+			"Left coronary leaflet of the aortic valve",
+			"Left coronary leaflet"
+		],
+		"leaflet_rc": [
+			"Right coronary leaflet of the aortic valve",
+			"Right coronary leaflet"
+		],
+		"leaflet_nc": [
+			"Non-coronary leaflet of the aortic valve (الخلفية)",
+			"Non-coronary leaflet"
+		],
+		"pv_ant": [
+			"Anterior leaflet of the pulmonary valve",
+			"Anterior semilunar leaflet of pulmonary valve"
+		],
+		"pv_left": [
+			"Left leaflet of the pulmonary valve",
+			"Left semilunar leaflet of pulmonary valve"
+		],
+		"pv_right": [
+			"Right leaflet of the pulmonary valve",
+			"Right semilunar leaflet of pulmonary valve"
+		],
+		"tri_septal": [
+			"Septal leaflet of the tricuspid valve",
+			"Septal leaflet of tricuspid valve"
+		],
+		"tri_inf": [
+			"Inferior (posterior) leaflet of the tricuspid valve",
+			"Inferior leaflet of tricuspid valve"
+		],
+		"mitral_post": [
+			"Posterior leaflet of the mitral valve",
+			"Posterior leaflet of mitral valve"
+		],
+		"lca_main": [
+			"Left coronary artery (الجذع الرئيسي الأيسر)",
+			"Left coronary artery"
+		],
+		"lad": [
+			"Anterior interventricular artery (LAD، “صانع الأرامل”)",
+			"Anterior interventricular artery (LAD)"
+		],
+		"cx": [
+			"Circumflex artery (يلتف حول الجهة اليسرى للقلب)",
+			"Circumflex artery"
+		],
+		"rca": [
+			"Right coronary artery (الجهة اليمنى والسفلى؛ ناظمة القلب الطبيعية)",
+			"Right coronary artery"
+		],
+		"coronary_sinus": [
+			"Coronary sinus (يجمع الدم الوريدي للقلب نفسه في الأذين الأيمن)",
+			"Coronary sinus"
+		],
+		"great_cardiac_v": [
+			"Great cardiac vein (يجري مع LAD، ثم يلتف إلى الخلف)",
+			"Great cardiac vein"
+		],
+		"middle_cardiac_v": [
+			"Middle cardiac vein (الأخدود الخلفي بين البطينين)",
+			"Middle cardiac vein"
+		],
+		"inf_lv_v": [
+			"Inferior vein of the left ventricle (الوريد الخلفي)",
+			"Inferior vein of left ventricle"
+		],
+		"asc_aorta": [
+			"Ascending aorta (الجزء الأول؛ تخرج منه الشرايين التاجية)",
+			"Ascending aorta"
+		],
+		"aortic_arch": [
+			"Aortic arch (تخرج منه الفروع الثلاثة إلى الرأس والذراعين)",
+			"Aortic arch"
+		],
+		"pulmonary_trunk": [
+			"Pulmonary trunk (دم أزرق من البطين الأيمن؛ ينقسم يسارًا ويمينًا)",
+			"Pulmonary trunk"
+		],
+		"pulm_artery": [
+			"Pulmonary artery (واحد لكل رئة)",
+			"Pulmonary artery"
+		],
+		"lobar_pa": [
+			"Lobar arteries of the right lung (العلوي والأوسط والسفلي)",
+			"Lobar arteries of right lung"
+		],
+		"segmental_pa": [
+			"Segmental pulmonary arteries (واحد لكل قطعة رئوية)",
+			"Segmental pulmonary arteries"
+		],
+		"sup_pv": [
+			"Superior pulmonary vein"
+		],
+		"inf_pv": [
+			"Inferior pulmonary vein"
+		],
+		"segmental_pv": [
+			"Branches of the pulmonary veins (واحد لكل قطعة رئوية)",
+			"Segmental pulmonary veins"
+		],
+		"svc": [
+			"Superior vena cava (يعيد الدم من الرأس والذراعين)",
+			"Superior vena cava"
+		],
+		"ivc": [
+			"Inferior vena cava (يعيد الدم من تحت الحجاب الحاجز)",
+			"Inferior vena cava"
+		],
+		"common_carotid": [
+			"Common carotid artery (النبض في العنق)",
+			"Common carotid artery"
+		],
+		"ext_carotid": [
+			"External carotid artery (الوجه وفروة الرأس والفك)",
+			"External carotid artery"
+		],
+		"int_carotid": [
+			"Internal carotid artery (إلى الدماغ والعين؛ بلا فروع في العنق)",
+			"Internal carotid artery"
+		],
+		"vertebral_a": [
+			"Vertebral artery (يصعد عبر ثقوب في فقرات العنق إلى الدماغ)",
+			"Vertebral artery"
+		],
+		"asc_pharyngeal": [
+			"Ascending pharyngeal artery (الحلق؛ أرفع فروع الشريان السباتي)",
+			"Ascending pharyngeal artery"
+		],
+		"thyrocervical_trunk": [
+			"Thyrocervical trunk (جذع قصير من الشريان تحت الترقوي)",
+			"Thyrocervical trunk"
+		],
+		"inferior_thyroid": [
+			"Inferior thyroid artery (الغدة الدرقية والغدد جارات الدرقية)",
+			"Inferior thyroid artery"
+		],
+		"transverse_cervical": [
+			"Transverse cervical artery (عبر العنق إلى العضلة شبه المنحرفة)",
+			"Transverse cervical artery"
+		],
+		"costocervical": [
+			"Costocervical trunk (عضلات العنق العميقة وأعلى مسافتين بين الأضلاع)",
+			"Costocervical trunk"
+		],
+		"int_jugular": [
+			"Internal jugular vein (المصرف الرئيسي للدماغ، بجانب الشريان السباتي)",
+			"Internal jugular vein"
+		],
+		"ext_jugular": [
+			"External jugular vein (الذي تراه على جانب العنق)",
+			"External jugular vein"
+		],
+		"ant_jugular": [
+			"Anterior jugular vein (مقدمة العنق)",
+			"Anterior jugular vein"
+		],
+		"vertebral_v": [
+			"Vertebral vein (مع الشريان الفقري)",
+			"Vertebral vein"
+		],
+		"sup_thyroid_v": [
+			"Superior thyroid vein"
+		],
+		"lingual_v": [
+			"Lingual vein (اللسان)",
+			"Lingual vein"
+		],
+		"facial_a_trunk": [
+			"Facial artery (يُحسّ على الفك أمام العضلة الماضغة)",
+			"Facial artery"
+		],
+		"labial_a": [
+			"Labial arteries (الشفتان)",
+			"Labial arteries"
+		],
+		"angular_a": [
+			"Angular artery (نهاية الشريان الوجهي، قرب الأنف والعين)",
+			"Angular artery"
+		],
+		"submental_a": [
+			"Submental artery (تحت الذقن)",
+			"Submental artery"
+		],
+		"stemporal_trunk": [
+			"Superficial temporal artery (فوق الصدغ؛ يُحسّ أمام الأذن)",
+			"Superficial temporal artery"
+		],
+		"frontal_branch": [
+			"Frontal branch of the superficial temporal artery (الجبهة)",
+			"Frontal branch of superficial temporal artery"
+		],
+		"transverse_facial": [
+			"Transverse facial artery (عبر الخد، تحت عظم الوجنة)",
+			"Transverse facial artery"
+		],
+		"occipital_a": [
+			"Occipital artery (مؤخرة فروة الرأس)",
+			"Occipital artery"
+		],
+		"maxillary_trunk": [
+			"Maxillary artery (خلف مفصل الفك، إلى عمق الوجه)",
+			"Maxillary artery"
+		],
+		"inferior_alveolar": [
+			"Inferior alveolar artery (عبر الفك إلى الأسنان السفلية والذقن)",
+			"Inferior alveolar artery"
+		],
+		"deep_temporal": [
+			"Deep temporal arteries (العضلة الصدغية)",
+			"Deep temporal arteries"
+		],
+		"buccal_a": [
+			"Buccal artery (الخد)",
+			"Buccal artery"
+		],
+		"post_sup_alveolar": [
+			"Posterior superior alveolar artery (الأسنان الخلفية العلوية)",
+			"Posterior superior alveolar artery"
+		],
+		"infraorbital": [
+			"Infra-orbital artery (الخد والأسنان الأمامية العلوية)",
+			"Infra-orbital artery"
+		],
+		"palatine_a": [
+			"Palatine arteries (سقف الفم)",
+			"Palatine arteries"
+		],
+		"sphenopalatine": [
+			"Sphenopalatine artery (الأنف؛ شريان الرعاف)",
+			"Sphenopalatine artery"
+		],
+		"pterygoid_canal_a": [
+			"Artery of the pterygoid canal",
+			"Artery of pterygoid canal"
+		],
+		"middle_meningeal": [
+			"Middle meningeal artery (الأم الجافية؛ يتمزق في كسور الجمجمة عند الصدغ)",
+			"Middle meningeal artery"
+		],
+		"ophthalmic_trunk": [
+			"Ophthalmic artery (أول فرع من الشريان السباتي الباطن، إلى محجر العين)",
+			"Ophthalmic artery"
+		],
+		"central_retinal": [
+			"Central retinal artery (المصدر الوحيد لتروية الشبكية)",
+			"Central retinal artery"
+		],
+		"ciliary_a": [
+			"Ciliary arteries (جدار كرة العين)",
+			"Ciliary arteries"
+		],
+		"lacrimal_a": [
+			"Lacrimal artery (الغدة الدمعية)",
+			"Lacrimal artery"
+		],
+		"ethmoidal_a": [
+			"Ethmoidal arteries (سقف الأنف)",
+			"Ethmoidal arteries"
+		],
+		"supraorbital_a": [
+			"Supra-orbital artery (الجبهة، خارجًا فوق محجر العين)",
+			"Supra-orbital artery"
+		],
+		"supratrochlear_a": [
+			"Supratrochlear artery (الجبهة، قرب خط المنتصف)",
+			"Supratrochlear artery"
+		],
+		"facial_v_trunk": [
+			"Facial vein (يرافق الشريان الوجهي، بلا صمامات)",
+			"Facial vein"
+		],
+		"angular_v": [
+			"Angular vein (الزاوية الداخلية للعين؛ يتصل بالجيب الكهفي)",
+			"Angular vein"
+		],
+		"labial_v": [
+			"Labial veins (الشفتان)",
+			"Labial veins"
+		],
+		"submental_v": [
+			"Submental vein (تحت الذقن)",
+			"Submental vein"
+		],
+		"retromandibular_v": [
+			"Retromandibular vein (خلف الفك، داخل الغدة النكفية)",
+			"Retromandibular vein"
+		],
+		"stemporal_v": [
+			"Superficial temporal veins (الصدغ)",
+			"Superficial temporal veins"
+		],
+		"maxillary_v": [
+			"Maxillary veins (عمق الوجه)",
+			"Maxillary veins"
+		],
+		"occipital_v": [
+			"Occipital vein (مؤخرة فروة الرأس)",
+			"Occipital vein"
+		],
+		"post_auricular_v": [
+			"Posterior auricular vein (خلف الأذن)",
+			"Posterior auricular vein"
+		],
+		"ophthalmic_v": [
+			"Ophthalmic veins (من محجر العين إلى الجيب الكهفي)",
+			"Ophthalmic veins"
+		],
+		"basilar": [
+			"Basilar artery (الشريانان الفقريان متحدان، يجريان تحت الجسر)",
+			"Basilar artery"
+		],
+		"pontine_branches": [
+			"Pontine branches of the basilar artery (فروع دقيقة إلى الجسر)",
+			"Pontine branches of basilar artery"
+		],
+		"aca_trunk": [
+			"Anterior cerebral artery (إلى الأمام والأعلى بين نصفي الدماغ)",
+			"Anterior cerebral artery"
+		],
+		"pericallosal": [
+			"Pericallosal artery (على طول أعلى الجسم الثفني)",
+			"Pericallosal artery"
+		],
+		"callosomarginal": [
+			"Callosomarginal artery (السطح الداخلي للفص الجبهي)",
+			"Callosomarginal artery"
+		],
+		"orbitofrontal_a": [
+			"Orbitofrontal branches (الوجه السفلي للفص الجبهي)",
+			"Orbitofrontal branches of anterior cerebral artery"
+		],
+		"acom": [
+			"Anterior communicating artery (وصلة قصيرة بين الشريانين المخيين الأماميين؛ أشيع موضع لأم الدم)",
+			"Anterior communicating artery"
+		],
+		"mca_m1": [
+			"Middle cerebral artery, M1 segment (الجذع، حتى شق سيلفيوس)",
+			"Middle cerebral artery (M1)"
+		],
+		"mca_m2": [
+			"Middle cerebral artery, M2 segment (فروع الجزيرة، في عمق شق سيلفيوس)",
+			"Middle cerebral artery (M2)"
+		],
+		"mca_m3": [
+			"Middle cerebral artery, M3 segment (خارجًا من الشق إلى السطح)",
+			"Middle cerebral artery (M3)"
+		],
+		"mca_cortical": [
+			"Cortical branches of the middle cerebral artery (الجبهية والجدارية والصدغية)",
+			"Cortical branches of middle cerebral artery"
+		],
+		"striate": [
+			"Lenticulostriate arteries (فروع عميقة دقيقة؛ هي التي تنزف في ارتفاع ضغط الدم)",
+			"Lateral striate branches"
+		],
+		"pca_trunk": [
+			"Posterior cerebral artery (حول الدماغ المتوسط إلى مؤخرة الدماغ)",
+			"Posterior cerebral artery"
+		],
+		"pca_branches": [
+			"Occipital branches of the posterior cerebral artery (القشرة البصرية)",
+			"Occipital branches of posterior cerebral artery"
+		],
+		"pcom": [
+			"Posterior communicating artery (يصل جهاز الشريان السباتي بجهاز الشريان القاعدي)",
+			"Posterior communicating artery"
+		],
+		"sca": [
+			"Superior cerebellar artery (أعلى المخيخ)",
+			"Superior cerebellar artery"
+		],
+		"aica": [
+			"Anterior inferior cerebellar artery (AICA؛ الوجه السفلي الأمامي للمخيخ، والأذن الداخلية)",
+			"Anterior inferior cerebellar artery"
+		],
+		"pica": [
+			"Posterior inferior cerebellar artery (PICA؛ مؤخرة المخيخ وجانب البصلة)",
+			"Posterior inferior cerebellar artery"
+		],
+		"ant_spinal": [
+			"Anterior spinal artery (على طول مقدمة الحبل الشوكي)",
+			"Anterior spinal artery"
+		],
+		"sss": [
+			"Superior sagittal sinus (على طول أعلى الجمجمة، من الأمام إلى الخلف)",
+			"Superior sagittal sinus"
+		],
+		"iss": [
+			"Inferior sagittal sinus (الحافة السفلى للمنجل)",
+			"Inferior sagittal sinus"
+		],
+		"straight_sinus": [
+			"Straight sinus (يصل الجيب السهمي السفلي بمؤخرة الجمجمة)",
+			"Straight sinus"
+		],
+		"transverse_sinus": [
+			"Transverse sinus (بالعرض على طول مؤخرة الجمجمة)",
+			"Transverse sinus"
+		],
+		"sigmoid_sinus": [
+			"Sigmoid sinus (انحناءة على شكل S نزولًا إلى الوريد الوداجي الباطن)",
+			"Sigmoid sinus"
+		],
+		"cavernous_sinus": [
+			"Cavernous sinus (بجانب النخامية؛ يمر فيه الشريان السباتي وأعصاب العين)",
+			"Cavernous sinus"
+		],
+		"intercavernous": [
+			"Intercavernous sinuses (تصل الجيبين الكهفيين حول النخامية)",
+			"Intercavernous sinuses"
+		],
+		"petrosal_sinuses": [
+			"Petrosal sinuses (على طول الجزء الصخري من العظم الصدغي)",
+			"Petrosal sinuses"
+		],
+		"occipital_sinus": [
+			"Occipital sinus (صغير، في مؤخرة أرضية الجمجمة)",
+			"Occipital sinus"
+		],
+		"basilar_plexus": [
+			"Basilar venous plexus (شبكة على المنحدر)",
+			"Basilar venous plexus"
+		],
+		"brachiocephalic_trunk": [
+			"Brachiocephalic trunk (أول فرع من القوس؛ إلى الذراع اليمنى والجهة اليمنى من الرأس)",
+			"Brachiocephalic trunk"
+		],
+		"subclavian_a": [
+			"Subclavian artery (تحت الترقوة، في طريقه إلى الذراع)",
+			"Subclavian artery"
+		],
+		"thoracic_aorta": [
+			"Thoracic aorta (الأبهر النازل في الصدر، يسار العمود الفقري)",
+			"Thoracic aorta"
+		],
+		"post_intercostal_a": [
+			"Posterior intercostal arteries (من الأبهر، واحد تحت كل ضلع)",
+			"Posterior intercostal arteries"
+		],
+		"sup_phrenic_a": [
+			"Superior phrenic arteries (أعلى الحجاب الحاجز)",
+			"Superior phrenic arteries"
+		],
+		"int_thoracic_trunk": [
+			"Internal thoracic artery (ينزل على الوجه الداخلي لجدار الصدر بجانب القص)",
+			"Internal thoracic artery"
+		],
+		"sup_epigastric_a": [
+			"Superior epigastric artery (إلى غمد العضلة المستقيمة)",
+			"Superior epigastric artery"
+		],
+		"musculophrenic_a": [
+			"Musculophrenic artery (على طول حافة الأضلاع إلى الحجاب الحاجز)",
+			"Musculophrenic artery"
+		],
+		"brachiocephalic_v": [
+			"Brachiocephalic vein (الوداجي مع تحت الترقوي؛ يتحد الاثنان ليشكّلا الوريد الأجوف العلوي)",
+			"Brachiocephalic vein"
+		],
+		"subclavian_v": [
+			"Subclavian vein (دم الذراع، تحت الترقوة)",
+			"Subclavian vein"
+		],
+		"azygos_v": [
+			"Azygos vein (يصعد على الجهة اليمنى للعمود الفقري إلى الوريد الأجوف العلوي)",
+			"Azygos vein"
+		],
+		"hemiazygos_v": [
+			"Hemi-azygos vein (الجهة اليسرى، أسفل الصدر)",
+			"Hemi-azygos vein"
+		],
+		"acc_hemiazygos_v": [
+			"Accessory hemi-azygos vein (الجهة اليسرى، أعلى الصدر)",
+			"Accessory hemi-azygos vein"
+		],
+		"sup_intercostal_v": [
+			"Superior intercostal vein (المسافات العليا بين الأضلاع)",
+			"Superior intercostal vein"
+		],
+		"subcostal_v": [
+			"Subcostal vein (تحت آخر ضلع)",
+			"Subcostal vein"
+		],
+		"asc_lumbar_v": [
+			"Ascending lumbar vein (يصل الأوردة القطنية بجهاز الوريد الفرد)",
+			"Ascending lumbar vein"
+		],
+		"int_thoracic_v": [
+			"Internal thoracic veins (مع الشريان، إلى الوريد العضدي الرأسي)",
+			"Internal thoracic veins"
+		],
+		"sup_phrenic_v": [
+			"Right superior phrenic vein"
+		],
+		"abdominal_aorta": [
+			"Abdominal aorta (من الحجاب الحاجز حتى تفرعه عند L4)",
+			"Abdominal aorta"
+		],
+		"celiac_trunk": [
+			"Coeliac trunk (قصير وعريض؛ أول فرع مفرد، عند T12)",
+			"Coeliac trunk"
+		],
+		"left_gastric": [
+			"Left gastric artery (الانحناء الصغير للمعدة)",
+			"Left gastric artery"
+		],
+		"splenic_a": [
+			"Splenic artery (يتلوى على طول البنكرياس إلى الطحال)",
+			"Splenic artery"
+		],
+		"hepatic_a": [
+			"Common and proper hepatic arteries (الكبد)",
+			"Hepatic arteries"
+		],
+		"gastroduodenal": [
+			"Gastroduodenal artery (خلف الاثني عشر؛ تتآكل بالقرحات)",
+			"Gastroduodenal artery"
+		],
+		"sma_trunk": [
+			"Superior mesenteric artery (عند L1، ينتشر كالمروحة في المساريقا)",
+			"Superior mesenteric artery"
+		],
+		"ileocolic": [
+			"Ileocolic artery (الأعور والزائدة الدودية ونهاية اللفائفي)",
+			"Ileocolic artery"
+		],
+		"right_colic": [
+			"Right colic artery (القولون الصاعد)",
+			"Right colic artery"
+		],
+		"middle_colic": [
+			"Middle colic artery (القولون المستعرض)",
+			"Middle colic artery"
+		],
+		"inf_pancreaticoduodenal": [
+			"Inferior pancreaticoduodenal arteries (رأس البنكرياس والاثنا عشر)",
+			"Inferior pancreaticoduodenal arteries"
+		],
+		"ima_trunk": [
+			"Inferior mesenteric artery (عند L3، إلى القولون الأيسر)",
+			"Inferior mesenteric artery"
+		],
+		"left_colic": [
+			"Left colic artery (القولون النازل)",
+			"Left colic artery"
+		],
+		"sigmoid_a": [
+			"Sigmoid arteries (القولون السيني)",
+			"Sigmoid arteries"
+		],
+		"sup_rectal": [
+			"Superior rectal artery (نهاية IMA؛ المستقيم)",
+			"Superior rectal artery"
+		],
+		"marginal_a": [
+			"Marginal artery (شريان دروموند؛ يصل كل الشرايين القولونية على طول القولون)",
+			"Marginal artery"
+		],
+		"renal_a_trunk": [
+			"Renal artery (الأيمن يمر خلف الوريد الأجوف السفلي)",
+			"Renal artery"
+		],
+		"renal_divisions": [
+			"Anterior and posterior branches of the renal artery",
+			"Branches of renal artery"
+		],
+		"intrarenal_a": [
+			"Intrarenal arteries (القطعية وبين الفصوص، داخل الكلية)",
+			"Intrarenal arteries"
+		],
+		"gonadal_a": [
+			"Testicular artery (شريان الغدد التناسلية؛ طويل، يخرج من الأبهر نفسه)",
+			"Testicular artery"
+		],
+		"inf_suprarenal": [
+			"Inferior suprarenal artery (الغدة الكظرية، من الشريان الكلوي)",
+			"Inferior suprarenal artery"
+		],
+		"inf_phrenic_a": [
+			"Inferior phrenic artery (الوجه السفلي للحجاب الحاجز)",
+			"Inferior phrenic artery"
+		],
+		"lumbar_a": [
+			"Lumbar arteries (أربعة أزواج من خلف الأبهر)",
+			"Lumbar arteries"
+		],
+		"renal_v": [
+			"Renal vein (الأيسر طويل ويعبر تحت SMA)",
+			"Renal vein"
+		],
+		"intrarenal_v": [
+			"Intrarenal veins (داخل الكلية)",
+			"Intrarenal veins"
+		],
+		"hepatic_v": [
+			"Hepatic veins (من الكبد إلى الوريد الأجوف السفلي، تحت الحجاب الحاجز مباشرة)",
+			"Hepatic veins"
+		],
+		"gonadal_v": [
+			"Testicular vein (وريد الغدد التناسلية؛ الأيسر يصب في الوريد الكلوي)",
+			"Testicular vein"
+		],
+		"lumbar_v": [
+			"Lumbar veins (إلى الوريد الأجوف السفلي)",
+			"Lumbar veins"
+		],
+		"portal_v": [
+			"Hepatic portal vein (كل دم الأمعاء، إلى الكبد)",
+			"Hepatic portal vein"
+		],
+		"smv": [
+			"Superior mesenteric vein (الأمعاء الدقيقة والقولون الأيمن)",
+			"Superior mesenteric vein"
+		],
+		"splenic_v": [
+			"Splenic vein (خلف البنكرياس، يتحد مع SMV ليشكّل الوريد البابي)",
+			"Splenic vein"
+		],
+		"imv": [
+			"Inferior mesenteric vein (القولون الأيسر، إلى الوريد الطحالي)",
+			"Inferior mesenteric vein"
+		],
+		"portal_tribs": [
+			"Tributaries of the portal system (الأوردة القولونية والسينية والمعدية الثربية)",
+			"Portal tributaries"
+		],
+		"common_iliac_a": [
+			"Common iliac artery (فرعا نهاية الأبهر)",
+			"Common iliac artery"
+		],
+		"external_iliac_a": [
+			"External iliac artery (على طول حافة الحوض؛ يصبح الشريان الفخذي)",
+			"External iliac artery"
+		],
+		"int_iliac_trunk": [
+			"Internal iliac artery (إلى الحوض؛ قسمان أمامي وخلفي)",
+			"Internal iliac artery"
+		],
+		"sup_gluteal_a": [
+			"Superior gluteal artery (يخرج عبر الثلمة الوركية الكبرى إلى الإلية)",
+			"Superior gluteal artery"
+		],
+		"inf_gluteal_a": [
+			"Inferior gluteal artery (أسفل الإلية)",
+			"Inferior gluteal artery"
+		],
+		"obturator_a": [
+			"Obturator artery (عبر القناة السدادية إلى الفخذ الداخلية)",
+			"Obturator artery"
+		],
+		"int_pudendal_a": [
+			"Internal pudendal artery (العجان والأعضاء التناسلية)",
+			"Internal pudendal artery"
+		],
+		"iliolumbar_a": [
+			"Iliolumbar artery (يعود صعودًا إلى الحفرة الحرقفية وأسفل الظهر)",
+			"Iliolumbar artery"
+		],
+		"penile_a": [
+			"Arteries of the penis (الظهري والعميق)",
+			"Penile arteries"
+		],
+		"inf_epigastric_a": [
+			"Inferior epigastric artery (يصعد خلف العضلة المستقيمة؛ علامة الفتق)",
+			"Inferior epigastric artery"
+		],
+		"median_sacral": [
+			"Median sacral artery (“ذيل” الأبهر، على طول العجز)",
+			"Median sacral artery"
+		],
+		"common_iliac_v": [
+			"Common iliac vein (يتحد الاثنان عند L5 ليشكّلا الوريد الأجوف السفلي)",
+			"Common iliac vein"
+		],
+		"external_iliac_v": [
+			"External iliac vein (الوريد الفخذي، ممتدًا إلى الحوض)",
+			"External iliac vein"
+		],
+		"int_iliac_v_trunk": [
+			"Internal iliac vein (يصرّف الحوض)",
+			"Internal iliac vein"
+		],
+		"gluteal_v": [
+			"Gluteal veins (الإلية)",
+			"Gluteal veins"
+		],
+		"int_pudendal_v": [
+			"Internal pudendal vein (العجان)",
+			"Internal pudendal vein"
+		],
+		"lateral_sacral_v": [
+			"Lateral sacral veins (مقدمة العجز)",
+			"Lateral sacral veins"
+		],
+		"iliolumbar_v": [
+			"Iliolumbar vein"
+		],
+		"penile_v": [
+			"Dorsal veins of the penis (العميق والسطحي)",
+			"Dorsal veins of penis"
+		],
+		"inf_epigastric_v": [
+			"Inferior epigastric vein"
+		],
+		"axillary_trunk": [
+			"Axillary artery (الشريان تحت الترقوي باسمه الجديد بعد الضلع الأول، عبر الإبط)",
+			"Axillary artery"
+		],
+		"thoracoacromial": [
+			"Thoraco-acromial artery (جذع قصير إلى عضلات الصدر والكتف)",
+			"Thoraco-acromial artery"
+		],
+		"lateral_thoracic_a": [
+			"Lateral thoracic artery (على طول جانب الصدر؛ الثدي)",
+			"Lateral thoracic artery"
+		],
+		"subscapular_a": [
+			"Subscapular artery (مع فرعيه الكتفي المنعطف والصدري الظهري)",
+			"Subscapular artery"
+		],
+		"circumflex_humeral": [
+			"Circumflex humeral arteries (حول عنق العضد)",
+			"Circumflex humeral arteries"
+		],
+		"suprascapular_a": [
+			"Suprascapular artery (فوق الثلمة الكتفية إلى عضلات لوح الكتف)",
+			"Suprascapular artery"
+		],
+		"brachial_trunk": [
+			"Brachial artery (الجهة الداخلية للعضد، يُحسّ في ثنية المرفق)",
+			"Brachial artery"
+		],
+		"deep_brachial": [
+			"Deep brachial artery (profunda brachii؛ يلتف حول الخلف مع العصب الكعبري)",
+			"Deep brachial artery"
+		],
+		"collateral_a": [
+			"Collateral arteries of the elbow (الشبكة حول المفصل)",
+			"Collateral arteries of arm"
+		],
+		"cephalic_v": [
+			"Cephalic vein (الجهة الخارجية للذراع، يصعد في الأخدود إلى الكتف)",
+			"Cephalic vein"
+		],
+		"basilic_v": [
+			"Basilic vein (الجهة الداخلية للذراع؛ يصبح الوريد الإبطي)",
+			"Basilic vein"
+		],
+		"median_cubital": [
+			"Median cubital vein (وريد سحب الدم عند المرفق)",
+			"Median cubital vein"
+		],
+		"axillary_v": [
+			"Axillary vein (الإبط؛ يصبح الوريد تحت الترقوي)",
+			"Axillary vein"
+		],
+		"brachial_v": [
+			"Brachial veins (مزدوجة، على جانبي الشريان)",
+			"Brachial veins"
+		],
+		"circumflex_humeral_v": [
+			"Circumflex humeral veins"
+		],
+		"subscapular_v": [
+			"Subscapular vein (مع الفرع الكتفي المنعطف والفرع الصدري الظهري)",
+			"Subscapular vein"
+		],
+		"lateral_thoracic_v": [
+			"Lateral thoracic vein"
+		],
+		"suprascapular_v": [
+			"Suprascapular vein (فوق لوح الكتف)",
+			"Suprascapular vein"
+		],
+		"radial_trunk": [
+			"Radial artery (جهة الإبهام من الساعد؛ يُحسّ عند الرسغ)",
+			"Radial artery"
+		],
+		"palmar_carpal_r": [
+			"Palmar carpal branch of the radial artery",
+			"Palmar carpal branch of radial artery"
+		],
+		"dorsal_carpal_arch": [
+			"Dorsal carpal arch (شبكة على ظهر الرسغ)",
+			"Dorsal carpal anastomosis"
+		],
+		"deep_palmar_arch": [
+			"Deep palmar arch (غالبًا من الشريان الكعبري، تحت الأوتار)",
+			"Deep palmar arch"
+		],
+		"ulnar_trunk": [
+			"Ulnar artery (جهة الخنصر من الساعد)",
+			"Ulnar artery"
+		],
+		"ulnar_recurrent": [
+			"Ulnar recurrent arteries (تعود صعودًا إلى المرفق)",
+			"Ulnar recurrent artery"
+		],
+		"common_interosseous": [
+			"Common interosseous artery (قصير، من الشريان الزندي)",
+			"Common interosseous artery"
+		],
+		"post_interosseous": [
+			"Posterior interosseous artery (خلف الساعد)",
+			"Posterior interosseous artery"
+		],
+		"dorsal_carpal_u": [
+			"Dorsal carpal branch of the ulnar artery",
+			"Dorsal carpal branch of ulnar artery"
+		],
+		"superficial_palmar_arch": [
+			"Superficial palmar arch (غالبًا من الشريان الزندي، تحت راحة اليد مباشرة)",
+			"Superficial palmar arch"
+		],
+		"digital_a_hand": [
+			"Digital arteries of the hand (على طول جانبي كل إصبع)",
+			"Digital arteries of hand"
+		],
+		"forearm_deep_v": [
+			"Radial and ulnar veins (عميقة، مزدوجة، مع الشرايين)",
+			"Radial and ulnar veins"
+		],
+		"median_antebrachial_v": [
+			"Median antebrachial vein (منتصف مقدمة الساعد)",
+			"Median antebrachial vein"
+		],
+		"dorsal_venous_network": [
+			"Dorsal venous network of the hand (حيث يبدأ الوريدان الرأسي والقاعدي)",
+			"Dorsal venous network of hand"
+		],
+		"palmar_venous": [
+			"Palmar venous arches (مع الأقواس الشريانية)",
+			"Palmar venous arches"
+		],
+		"femoral_trunk": [
+			"Femoral artery (الشريان الحرقفي الظاهر باسمه الجديد تحت الرباط الأربي)",
+			"Femoral artery"
+		],
+		"deep_femoral": [
+			"Deep femoral artery (profunda femoris؛ معظم عضلات الفخذ)",
+			"Deep femoral artery"
+		],
+		"circumflex_femoral": [
+			"Circumflex femoral arteries (حول عنق الفخذ؛ الإنسي يغذي رأس الفخذ)",
+			"Circumflex femoral arteries"
+		],
+		"perforating_a": [
+			"Perforating arteries (عبر adductor magnus إلى عضلات الفخذ الخلفية)",
+			"Perforating arteries"
+		],
+		"superficial_femoral_br": [
+			"Superficial branches of the femoral artery (الشرسوفي والفرجي الظاهر)",
+			"Superficial branches of femoral artery"
+		],
+		"femoral_v": [
+			"Femoral vein (إنسيّ الشريان الفخذي في المغبن)",
+			"Femoral vein"
+		],
+		"deep_femoral_v": [
+			"Deep femoral vein (الوريد الفخذي العميق)",
+			"Deep femoral vein"
+		],
+		"great_saphenous": [
+			"Great saphenous vein (الجهة الداخلية للساق، من الكاحل إلى المغبن؛ أطول وريد، يُستخدم في الطعوم)",
+			"Great saphenous vein"
+		],
+		"circumflex_femoral_v": [
+			"Circumflex femoral veins"
+		],
+		"external_pudendal_v": [
+			"External pudendal veins (إلى الوريد الصافن الكبير)",
+			"External pudendal veins"
+		],
+		"superficial_epigastric_v": [
+			"Superficial epigastric vein (جلد أسفل البطن، إلى الوريد الصافن الكبير)",
+			"Superficial epigastric vein"
+		],
+		"perforating_v": [
+			"Perforating veins (تصل الأوردة السطحية بالعميقة)",
+			"Perforating veins"
+		],
+		"popliteal_a": [
+			"Popliteal artery (خلف الركبة؛ أعمق ما في الحفرة)",
+			"Popliteal artery"
+		],
+		"genicular_a": [
+			"Genicular arteries (الشبكة حول الركبة)",
+			"Genicular arteries"
+		],
+		"anterior_tibial": [
+			"Anterior tibial artery (عبر الغشاء بين العظمين، نزولًا في مقدمة الساق)",
+			"Anterior tibial artery"
+		],
+		"post_tibial_trunk": [
+			"Posterior tibial artery (ينزل في خلف الربلة، خلف الكعب الداخلي)",
+			"Posterior tibial artery"
+		],
+		"calcaneal_pt": [
+			"Calcaneal branches of the posterior tibial artery (العقب)",
+			"Calcaneal branches of posterior tibial artery"
+		],
+		"fibular_a": [
+			"Fibular artery (الشظوي؛ ينزل في الجهة الخارجية للربلة بجانب الشظية)",
+			"Fibular artery"
+		],
+		"dp_trunk": [
+			"Dorsalis pedis artery (الشريان الظنبوبي الأمامي ممتدًا فوق ظهر القدم)",
+			"Dorsalis pedis artery"
+		],
+		"lateral_tarsal": [
+			"Lateral tarsal artery (عبر ظهر القدم)",
+			"Lateral tarsal artery"
+		],
+		"arcuate_a": [
+			"Arcuate artery and dorsal metatarsal arteries (من ظهر القدم إلى الأصابع)",
+			"Arcuate and dorsal metatarsal arteries"
+		],
+		"deep_plantar_a": [
+			"Deep plantar artery (يغوص بين أول عظمين مشطيين ليكمل القوس الأخمصي)",
+			"Deep plantar artery"
+		],
+		"medial_plantar_a": [
+			"Medial plantar artery (الجهة الداخلية لباطن القدم)",
+			"Medial plantar artery"
+		],
+		"lateral_plantar_a": [
+			"Lateral plantar artery (الجهة الخارجية لباطن القدم، ثم ينحني عرضًا ليكون القوس الأخمصي)",
+			"Lateral plantar artery"
+		],
+		"plantar_arch": [
+			"Plantar arch and digital arteries (في عمق باطن القدم، حتى الأصابع)",
+			"Plantar arch and plantar digital arteries"
+		],
+		"popliteal_v": [
+			"Popliteal vein (خلف الركبة، بين الشريان والعصب)",
+			"Popliteal vein"
+		],
+		"small_saphenous": [
+			"Small saphenous vein (يصعد في خلف الربلة إلى الوريد المأبضي)",
+			"Small saphenous vein"
+		],
+		"deep_leg_v": [
+			"Deep veins of the leg (الظنبوبية والشظوية، مزدوجة مع الشرايين؛ حيث تبدأ الجلطات العميقة)",
+			"Deep veins of leg"
+		],
+		"genicular_v": [
+			"Genicular veins (حول الركبة)",
+			"Genicular veins"
+		],
+		"dorsal_venous_arch": [
+			"Dorsal venous arch of the foot (حيث يبدأ الوريدان الصافنان الكبير والصغير)",
+			"Dorsal venous arch of foot"
+		],
+		"plantar_v": [
+			"Plantar veins (مضخة باطن القدم، تنضغط مع كل خطوة)",
+			"Plantar veins"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Right atrium (يستقبل الدم الأزرق من الجسم)",
+			"Right atrium"
+		],
+		"rv": [
+			"Right ventricle (يضخ إلى الرئتين)",
+			"Right ventricle"
+		],
+		"la": [
+			"Left atrium (يستقبل الدم الأحمر من الرئتين)",
+			"Left atrium"
+		],
+		"lv": [
+			"Left ventricle (يضخ إلى الجسم كله؛ أسمك جدار)",
+			"Left ventricle"
+		],
+		"papillary": [
+			"Papillary muscles (تُبقي شُرُف الصمام مغلقة بحبالها)",
+			"Papillary muscles"
+		],
+		"aortic_valve": [
+			"Aortic valve (ثلاث شُرُف، من البطين الأيسر إلى الأبهر)",
+			"Aortic valve"
+		],
+		"pulmonary_valve": [
+			"Pulmonary valve (ثلاث شُرُف، من البطين الأيمن إلى الجذع الرئوي)",
+			"Pulmonary valve"
+		],
+		"tricuspid": [
+			"Tricuspid valve (الصمام الأذيني البطيني الأيمن)",
+			"Tricuspid valve"
+		],
+		"mitral": [
+			"Mitral valve (الصمام الأذيني البطيني الأيسر، ثنائي الشرف)",
+			"Mitral valve"
+		],
+		"lca": [
+			"Left coronary artery (معظم البطين الأيسر)",
+			"Left coronary artery"
+		],
+		"rca": [
+			"Right coronary artery (الجهة اليمنى والسفلى؛ ناظمة القلب الطبيعية)",
+			"Right coronary artery"
+		],
+		"coronary_sinus": [
+			"Coronary sinus (يجمع الدم الوريدي للقلب نفسه في الأذين الأيمن)",
+			"Coronary sinus"
+		],
+		"cardiac_veins": [
+			"Cardiac veins (الكبير والأوسط والسفلي)",
+			"Cardiac veins"
+		],
+		"asc_aorta": [
+			"Ascending aorta (الجزء الأول؛ تخرج منه الشرايين التاجية)",
+			"Ascending aorta"
+		],
+		"aortic_arch": [
+			"Aortic arch (تخرج منه الفروع الثلاثة إلى الرأس والذراعين)",
+			"Aortic arch"
+		],
+		"pulmonary_trunk": [
+			"Pulmonary trunk (دم أزرق من البطين الأيمن؛ ينقسم يسارًا ويمينًا)",
+			"Pulmonary trunk"
+		],
+		"pulmonary_arteries": [
+			"Pulmonary arteries (دم أزرق إلى الرئتين)",
+			"Pulmonary arteries"
+		],
+		"pulmonary_veins": [
+			"Pulmonary veins (أربعة، تعيد الدم الأحمر إلى الأذين الأيسر)",
+			"Pulmonary veins"
+		],
+		"svc": [
+			"Superior vena cava (يعيد الدم من الرأس والذراعين)",
+			"Superior vena cava"
+		],
+		"ivc": [
+			"Inferior vena cava (يعيد الدم من تحت الحجاب الحاجز)",
+			"Inferior vena cava"
+		],
+		"common_carotid": [
+			"Common carotid artery (النبض في العنق)",
+			"Common carotid artery"
+		],
+		"ext_carotid": [
+			"External carotid artery (الوجه وفروة الرأس والفك)",
+			"External carotid artery"
+		],
+		"int_carotid": [
+			"Internal carotid artery (إلى الدماغ والعين؛ بلا فروع في العنق)",
+			"Internal carotid artery"
+		],
+		"vertebral_a": [
+			"Vertebral artery (يصعد عبر ثقوب في فقرات العنق إلى الدماغ)",
+			"Vertebral artery"
+		],
+		"asc_pharyngeal": [
+			"Ascending pharyngeal artery (الحلق؛ أرفع فروع الشريان السباتي)",
+			"Ascending pharyngeal artery"
+		],
+		"thyrocervical": [
+			"Thyrocervical trunk and its branches",
+			"Thyrocervical trunk"
+		],
+		"costocervical": [
+			"Costocervical trunk (عضلات العنق العميقة وأعلى مسافتين بين الأضلاع)",
+			"Costocervical trunk"
+		],
+		"int_jugular": [
+			"Internal jugular vein (المصرف الرئيسي للدماغ، بجانب الشريان السباتي)",
+			"Internal jugular vein"
+		],
+		"ext_jugular": [
+			"External jugular vein (الذي تراه على جانب العنق)",
+			"External jugular vein"
+		],
+		"ant_jugular": [
+			"Anterior jugular vein (مقدمة العنق)",
+			"Anterior jugular vein"
+		],
+		"vertebral_v": [
+			"Vertebral vein (مع الشريان الفقري)",
+			"Vertebral vein"
+		],
+		"sup_thyroid_v": [
+			"Superior thyroid vein"
+		],
+		"lingual_v": [
+			"Lingual vein (اللسان)",
+			"Lingual vein"
+		],
+		"facial_a": [
+			"Facial artery (يلتف فوق الفك إلى زاوية العين)",
+			"Facial artery"
+		],
+		"sup_temporal": [
+			"Superficial temporal artery (النبض أمام الأذن)",
+			"Superficial temporal artery"
+		],
+		"occipital_a": [
+			"Occipital artery (مؤخرة فروة الرأس)",
+			"Occipital artery"
+		],
+		"maxillary": [
+			"Maxillary artery (عمق الوجه: الفك والأسنان والأنف والحنك)",
+			"Maxillary artery"
+		],
+		"middle_meningeal": [
+			"Middle meningeal artery (الأم الجافية؛ يتمزق في كسور الجمجمة عند الصدغ)",
+			"Middle meningeal artery"
+		],
+		"ophthalmic": [
+			"Ophthalmic artery (العين والجبهة)",
+			"Ophthalmic artery"
+		],
+		"facial_v": [
+			"Facial vein (يصرّف الوجه إلى الوريد الوداجي الباطن)",
+			"Facial vein"
+		],
+		"retromandibular_v": [
+			"Retromandibular vein (خلف الفك، داخل الغدة النكفية)",
+			"Retromandibular vein"
+		],
+		"stemporal_v": [
+			"Superficial temporal veins (الصدغ)",
+			"Superficial temporal veins"
+		],
+		"maxillary_v": [
+			"Maxillary veins (عمق الوجه)",
+			"Maxillary veins"
+		],
+		"occipital_v": [
+			"Occipital vein (مؤخرة فروة الرأس)",
+			"Occipital vein"
+		],
+		"post_auricular_v": [
+			"Posterior auricular vein (خلف الأذن)",
+			"Posterior auricular vein"
+		],
+		"ophthalmic_v": [
+			"Ophthalmic veins (من محجر العين إلى الجيب الكهفي)",
+			"Ophthalmic veins"
+		],
+		"basilar": [
+			"Basilar artery (الشريانان الفقريان متحدان، يجريان تحت الجسر)",
+			"Basilar artery"
+		],
+		"pontine_branches": [
+			"Pontine branches of the basilar artery (فروع دقيقة إلى الجسر)",
+			"Pontine branches of basilar artery"
+		],
+		"aca": [
+			"Anterior cerebral artery (الجهة الداخلية للفص الجبهي؛ الساقان)",
+			"Anterior cerebral artery"
+		],
+		"acom": [
+			"Anterior communicating artery (وصلة قصيرة بين الشريانين المخيين الأماميين؛ أشيع موضع لأم الدم)",
+			"Anterior communicating artery"
+		],
+		"mca": [
+			"Middle cerebral artery (السطح الخارجي للدماغ؛ الشريان الشائع في السكتة)",
+			"Middle cerebral artery"
+		],
+		"pca": [
+			"Posterior cerebral artery (الفص القذالي؛ الرؤية)",
+			"Posterior cerebral artery"
+		],
+		"pcom": [
+			"Posterior communicating artery (يصل جهاز الشريان السباتي بجهاز الشريان القاعدي)",
+			"Posterior communicating artery"
+		],
+		"cerebellar": [
+			"Cerebellar arteries (العلوي، والسفلي الأمامي، والسفلي الخلفي)",
+			"Cerebellar arteries"
+		],
+		"ant_spinal": [
+			"Anterior spinal artery (على طول مقدمة الحبل الشوكي)",
+			"Anterior spinal artery"
+		],
+		"dural_sinuses": [
+			"Dural venous sinuses (قنوات تصريف الدماغ)",
+			"Dural venous sinuses"
+		],
+		"brachiocephalic_trunk": [
+			"Brachiocephalic trunk (أول فرع من القوس؛ إلى الذراع اليمنى والجهة اليمنى من الرأس)",
+			"Brachiocephalic trunk"
+		],
+		"subclavian_a": [
+			"Subclavian artery (تحت الترقوة، في طريقه إلى الذراع)",
+			"Subclavian artery"
+		],
+		"thoracic_aorta": [
+			"Thoracic aorta (الأبهر النازل في الصدر، يسار العمود الفقري)",
+			"Thoracic aorta"
+		],
+		"post_intercostal_a": [
+			"Posterior intercostal arteries (من الأبهر، واحد تحت كل ضلع)",
+			"Posterior intercostal arteries"
+		],
+		"sup_phrenic_a": [
+			"Superior phrenic arteries (أعلى الحجاب الحاجز)",
+			"Superior phrenic arteries"
+		],
+		"internal_thoracic": [
+			"Internal thoracic artery (خلف عظم القص؛ شريان عمليات المجازة)",
+			"Internal thoracic artery"
+		],
+		"brachiocephalic_v": [
+			"Brachiocephalic vein (الوداجي مع تحت الترقوي؛ يتحد الاثنان ليشكّلا الوريد الأجوف العلوي)",
+			"Brachiocephalic vein"
+		],
+		"subclavian_v": [
+			"Subclavian vein (دم الذراع، تحت الترقوة)",
+			"Subclavian vein"
+		],
+		"azygos": [
+			"Azygos system (يصرّف جدار الصدر إلى الوريد الأجوف العلوي)",
+			"Azygos system"
+		],
+		"int_thoracic_v": [
+			"Internal thoracic veins (مع الشريان، إلى الوريد العضدي الرأسي)",
+			"Internal thoracic veins"
+		],
+		"sup_phrenic_v": [
+			"Right superior phrenic vein"
+		],
+		"abdominal_aorta": [
+			"Abdominal aorta (من الحجاب الحاجز حتى تفرعه عند L4)",
+			"Abdominal aorta"
+		],
+		"celiac": [
+			"Coeliac trunk (المعدة والكبد والطحال والبنكرياس)",
+			"Coeliac trunk"
+		],
+		"sma": [
+			"Superior mesenteric artery (الأمعاء الدقيقة والقولون الأيمن)",
+			"Superior mesenteric artery"
+		],
+		"ima": [
+			"Inferior mesenteric artery (القولون الأيسر والمستقيم)",
+			"Inferior mesenteric artery"
+		],
+		"renal_a": [
+			"Renal artery (واحد لكل كلية؛ يأخذ كل منهما خُمس نتاج القلب)",
+			"Renal artery"
+		],
+		"gonadal_a": [
+			"Testicular artery (شريان الغدد التناسلية؛ طويل، يخرج من الأبهر نفسه)",
+			"Testicular artery"
+		],
+		"inf_suprarenal": [
+			"Inferior suprarenal artery (الغدة الكظرية، من الشريان الكلوي)",
+			"Inferior suprarenal artery"
+		],
+		"inf_phrenic_a": [
+			"Inferior phrenic artery (الوجه السفلي للحجاب الحاجز)",
+			"Inferior phrenic artery"
+		],
+		"lumbar_a": [
+			"Lumbar arteries (أربعة أزواج من خلف الأبهر)",
+			"Lumbar arteries"
+		],
+		"renal_v": [
+			"Renal vein (الأيسر طويل ويعبر تحت SMA)",
+			"Renal vein"
+		],
+		"intrarenal_v": [
+			"Intrarenal veins (داخل الكلية)",
+			"Intrarenal veins"
+		],
+		"hepatic_v": [
+			"Hepatic veins (من الكبد إلى الوريد الأجوف السفلي، تحت الحجاب الحاجز مباشرة)",
+			"Hepatic veins"
+		],
+		"gonadal_v": [
+			"Testicular vein (وريد الغدد التناسلية؛ الأيسر يصب في الوريد الكلوي)",
+			"Testicular vein"
+		],
+		"lumbar_v": [
+			"Lumbar veins (إلى الوريد الأجوف السفلي)",
+			"Lumbar veins"
+		],
+		"portal": [
+			"Hepatic portal system (دم الأمعاء إلى الكبد)",
+			"Hepatic portal system"
+		],
+		"common_iliac_a": [
+			"Common iliac artery (فرعا نهاية الأبهر)",
+			"Common iliac artery"
+		],
+		"external_iliac_a": [
+			"External iliac artery (على طول حافة الحوض؛ يصبح الشريان الفخذي)",
+			"External iliac artery"
+		],
+		"internal_iliac": [
+			"Internal iliac artery (أعضاء الحوض والإلية)",
+			"Internal iliac artery"
+		],
+		"inf_epigastric_a": [
+			"Inferior epigastric artery (يصعد خلف العضلة المستقيمة؛ علامة الفتق)",
+			"Inferior epigastric artery"
+		],
+		"median_sacral": [
+			"Median sacral artery (“ذيل” الأبهر، على طول العجز)",
+			"Median sacral artery"
+		],
+		"common_iliac_v": [
+			"Common iliac vein (يتحد الاثنان عند L5 ليشكّلا الوريد الأجوف السفلي)",
+			"Common iliac vein"
+		],
+		"external_iliac_v": [
+			"External iliac vein (الوريد الفخذي، ممتدًا إلى الحوض)",
+			"External iliac vein"
+		],
+		"internal_iliac_v": [
+			"Internal iliac vein (وروافده)",
+			"Internal iliac vein"
+		],
+		"penile_v": [
+			"Dorsal veins of the penis (العميق والسطحي)",
+			"Dorsal veins of penis"
+		],
+		"inf_epigastric_v": [
+			"Inferior epigastric vein"
+		],
+		"axillary": [
+			"Axillary artery (عبر الإبط)",
+			"Axillary artery"
+		],
+		"brachial": [
+			"Brachial artery (شريان كُمّ ضغط الدم)",
+			"Brachial artery"
+		],
+		"cephalic_v": [
+			"Cephalic vein (الجهة الخارجية للذراع، يصعد في الأخدود إلى الكتف)",
+			"Cephalic vein"
+		],
+		"basilic_v": [
+			"Basilic vein (الجهة الداخلية للذراع؛ يصبح الوريد الإبطي)",
+			"Basilic vein"
+		],
+		"median_cubital": [
+			"Median cubital vein (وريد سحب الدم عند المرفق)",
+			"Median cubital vein"
+		],
+		"axillary_v": [
+			"Axillary vein (الإبط؛ يصبح الوريد تحت الترقوي)",
+			"Axillary vein"
+		],
+		"brachial_v": [
+			"Brachial veins (مزدوجة، على جانبي الشريان)",
+			"Brachial veins"
+		],
+		"circumflex_humeral_v": [
+			"Circumflex humeral veins"
+		],
+		"subscapular_v": [
+			"Subscapular vein (مع الفرع الكتفي المنعطف والفرع الصدري الظهري)",
+			"Subscapular vein"
+		],
+		"lateral_thoracic_v": [
+			"Lateral thoracic vein"
+		],
+		"suprascapular_v": [
+			"Suprascapular vein (فوق لوح الكتف)",
+			"Suprascapular vein"
+		],
+		"radial": [
+			"Radial artery (نبض الرسغ)",
+			"Radial artery"
+		],
+		"ulnar": [
+			"Ulnar artery (الجهة الداخلية للساعد؛ معظم راحة اليد)",
+			"Ulnar artery"
+		],
+		"digital_a_hand": [
+			"Digital arteries of the hand (على طول جانبي كل إصبع)",
+			"Digital arteries of hand"
+		],
+		"forearm_deep_v": [
+			"Radial and ulnar veins (عميقة، مزدوجة، مع الشرايين)",
+			"Radial and ulnar veins"
+		],
+		"median_antebrachial_v": [
+			"Median antebrachial vein (منتصف مقدمة الساعد)",
+			"Median antebrachial vein"
+		],
+		"dorsal_venous_network": [
+			"Dorsal venous network of the hand (حيث يبدأ الوريدان الرأسي والقاعدي)",
+			"Dorsal venous network of hand"
+		],
+		"palmar_venous": [
+			"Palmar venous arches (مع الأقواس الشريانية)",
+			"Palmar venous arches"
+		],
+		"femoral": [
+			"Femoral artery (نبض المغبن)",
+			"Femoral artery"
+		],
+		"femoral_v": [
+			"Femoral vein (إنسيّ الشريان الفخذي في المغبن)",
+			"Femoral vein"
+		],
+		"deep_femoral_v": [
+			"Deep femoral vein (الوريد الفخذي العميق)",
+			"Deep femoral vein"
+		],
+		"great_saphenous": [
+			"Great saphenous vein (الجهة الداخلية للساق، من الكاحل إلى المغبن؛ أطول وريد، يُستخدم في الطعوم)",
+			"Great saphenous vein"
+		],
+		"circumflex_femoral_v": [
+			"Circumflex femoral veins"
+		],
+		"external_pudendal_v": [
+			"External pudendal veins (إلى الوريد الصافن الكبير)",
+			"External pudendal veins"
+		],
+		"superficial_epigastric_v": [
+			"Superficial epigastric vein (جلد أسفل البطن، إلى الوريد الصافن الكبير)",
+			"Superficial epigastric vein"
+		],
+		"perforating_v": [
+			"Perforating veins (تصل الأوردة السطحية بالعميقة)",
+			"Perforating veins"
+		],
+		"popliteal_a": [
+			"Popliteal artery (خلف الركبة؛ أعمق ما في الحفرة)",
+			"Popliteal artery"
+		],
+		"genicular_a": [
+			"Genicular arteries (الشبكة حول الركبة)",
+			"Genicular arteries"
+		],
+		"anterior_tibial": [
+			"Anterior tibial artery (عبر الغشاء بين العظمين، نزولًا في مقدمة الساق)",
+			"Anterior tibial artery"
+		],
+		"post_tibial": [
+			"Posterior tibial artery (خلف الكاحل الداخلي)",
+			"Posterior tibial artery"
+		],
+		"fibular_a": [
+			"Fibular artery (الشظوي؛ ينزل في الجهة الخارجية للربلة بجانب الشظية)",
+			"Fibular artery"
+		],
+		"dorsalis_pedis": [
+			"Dorsalis pedis artery (النبض على ظهر القدم)",
+			"Dorsalis pedis artery"
+		],
+		"plantar": [
+			"Plantar arteries (باطن القدم: الأخمصي الإنسي والوحشي، والقوس الأخمصي)",
+			"Plantar arteries"
+		],
+		"popliteal_v": [
+			"Popliteal vein (خلف الركبة، بين الشريان والعصب)",
+			"Popliteal vein"
+		],
+		"small_saphenous": [
+			"Small saphenous vein (يصعد في خلف الربلة إلى الوريد المأبضي)",
+			"Small saphenous vein"
+		],
+		"deep_leg_v": [
+			"Deep veins of the leg (الظنبوبية والشظوية، مزدوجة مع الشرايين؛ حيث تبدأ الجلطات العميقة)",
+			"Deep veins of leg"
+		],
+		"genicular_v": [
+			"Genicular veins (حول الركبة)",
+			"Genicular veins"
+		],
+		"dorsal_venous_arch": [
+			"Dorsal venous arch of the foot (حيث يبدأ الوريدان الصافنان الكبير والصغير)",
+			"Dorsal venous arch of foot"
+		],
+		"plantar_v": [
+			"Plantar veins (مضخة باطن القدم، تنضغط مع كل خطوة)",
+			"Plantar veins"
+		]
+	},
+	"regions": {
+		"heart": "القلب",
+		"head": "الرأس والعنق",
+		"torso": "الجذع",
+		"arm": "الذراع",
+		"leg": "الساق"
+	},
+	"subs": {
+		"chambers": "حجرات القلب",
+		"valves": "الصمامات",
+		"coronary": "الأوعية التاجية",
+		"great": "الأوعية الكبيرة",
+		"neck": "العنق",
+		"face": "الوجه وفروة الرأس",
+		"brain": "الدماغ",
+		"chest": "الصدر",
+		"abdomen": "البطن",
+		"pelvis": "الحوض",
+		"shoulder": "الكتف والعضد",
+		"forearm": "الساعد واليد",
+		"thigh": "الورك والفخذ",
+		"lowerleg": "أسفل الساق والقدم"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "right parietal bone",
+		"b_parietal_bone_l": "left parietal bone",
+		"b_frontal_bone": "frontal bone",
+		"b_occipital_bone": "occipital bone",
+		"b_sphenoid_bone": "sphenoid bone",
+		"b_temporal_bone_r": "right temporal bone",
+		"b_ethmoid_bone": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"b_maxilla_r": "right maxilla",
+		"b_palatine_bone_r": "right palatine bone",
+		"b_zygomatic_bone_r": "right zygomatic bone",
+		"b_mandible": "mandible",
+		"b_hyoid_bone": "hyoid bone",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"b_atlas_c1": "atlas (C1)",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"b_vertebra_c4": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"b_vertebra_t8": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"b_vertebra_l3": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_first_rib_r": "right first rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_sixth_rib_r": "right sixth rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"b_manubrium_of_sternum": "manubrium of sternum",
+		"b_xiphoid_process": "xiphoid process",
+		"b_body_of_sternum": "body of sternum",
+		"b_clavicle_r": "right clavicle",
+		"b_humerus_r": "right humerus",
+		"b_patella_r": "right patella",
+		"b_talus_r": "right talus",
+		"b_calcaneus_r": "right calcaneus",
+		"b_navicular_bone_r": "right navicular bone",
+		"b_cuboid_bone_r": "right cuboid bone",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform bone",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform bone",
+		"b_first_metatarsal_bone_r": "right first metatarsal bone",
+		"b_fifth_metatarsal_bone_r": "right fifth metatarsal bone",
+		"b_second_metatarsal_bone_r": "right second metatarsal bone",
+		"b_third_metatarsal_bone_r": "right third metatarsal bone",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "right proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_r": "right first metacarpal bone",
+		"b_second_metacarpal_bone_r": "right second metacarpal bone",
+		"b_third_metacarpal_bone_r": "right third metacarpal bone",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal bone",
+		"b_capitate_bone_r": "right capitate bone",
+		"b_hamate_bone_r": "right hamate bone",
+		"b_lunate_bone_r": "right lunate bone",
+		"b_pisiform_bone_r": "right pisiform bone",
+		"b_scaphoid_bone_r": "right scaphoid bone",
+		"b_trapezium_bone_r": "right trapezium bone",
+		"b_trapezoid_bone_r": "right trapezoid bone",
+		"b_triquetrum_bone_r": "right triquetrum bone",
+		"b_axis_c2": "axis (C2)",
+		"b_scapula_r": "right scapula",
+		"b_radius_r": "right radius",
+		"b_ulna_r": "right ulna",
+		"b_femur_r": "right femur",
+		"b_hip_bone_r": "right hip bone",
+		"b_tibia_r": "right tibia",
+		"b_fibula_r": "right fibula",
+		"b_sacrum": "sacrum",
+		"b_temporal_bone_l": "left temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"b_maxilla_l": "left maxilla",
+		"b_palatine_bone_l": "left palatine bone",
+		"b_zygomatic_bone_l": "left zygomatic bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"b_fifth_rib_l": "left fifth rib",
+		"b_first_rib_l": "left first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_sixth_rib_l": "left sixth rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"b_clavicle_l": "left clavicle",
+		"b_humerus_l": "left humerus",
+		"b_patella_l": "left patella",
+		"b_talus_l": "left talus",
+		"b_calcaneus_l": "left calcaneus",
+		"b_navicular_bone_l": "left navicular bone",
+		"b_cuboid_bone_l": "left cuboid bone",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform bone",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform bone",
+		"b_first_metatarsal_bone_l": "left first metatarsal bone",
+		"b_fifth_metatarsal_bone_l": "left fifth metatarsal bone",
+		"b_second_metatarsal_bone_l": "left second metatarsal bone",
+		"b_third_metatarsal_bone_l": "left third metatarsal bone",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "left proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_l": "left first metacarpal bone",
+		"b_second_metacarpal_bone_l": "left second metacarpal bone",
+		"b_third_metacarpal_bone_l": "left third metacarpal bone",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal bone",
+		"b_capitate_bone_l": "left capitate bone",
+		"b_hamate_bone_l": "left hamate bone",
+		"b_lunate_bone_l": "left lunate bone",
+		"b_pisiform_bone_l": "left pisiform bone",
+		"b_scaphoid_bone_l": "left scaphoid bone",
+		"b_trapezium_bone_l": "left trapezium bone",
+		"b_trapezoid_bone_l": "left trapezoid bone",
+		"b_triquetrum_bone_l": "left triquetrum bone",
+		"b_scapula_l": "left scapula",
+		"b_radius_l": "left radius",
+		"b_ulna_l": "left ulna",
+		"b_femur_l": "left femur",
+		"b_hip_bone_l": "left hip bone",
+		"b_tibia_l": "left tibia",
+		"b_fibula_l": "left fibula",
+		"b_eighth_rib_l": "left eighth rib",
+		"brain": "brain",
+		"t_lower_canine_l": "left lower canine",
+		"t_lower_canine_r": "right lower canine",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_upper_canine_l": "left upper canine",
+		"t_upper_canine_r": "right upper canine",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_second_premolar_r": "right upper second premolar"
+	},
+	"notes": {
+		"ra": {
+			"receives": "الدم الفقير بالأكسجين من الجسم كله، عبر superior vena cava وinferior vena cava، ومن عضلة القلب نفسها، عبر coronary sinus.",
+			"sends": "عبر tricuspid valve إلى right ventricle. وفي جداره تقع sinoatrial node، ناظمة القلب.",
+			"injury": "الرجفان الأذيني: يرتجف الأذينان بدلًا من أن ينقبضا؛ وقد تتكوّن جلطات في left atrial appendage وتسبّب سكتات دماغية."
+		},
+		"rv": {
+			"receives": "الدم الفقير بالأكسجين من right atrium، عبر tricuspid valve.",
+			"sends": "عبر pulmonary valve إلى pulmonary trunk ومنه إلى الرئتين. جداره أرق من جدار left ventricle: فالرئتان دارة منخفضة الضغط.",
+			"injury": "يُصاب بالقصور تحت ضغط مرتفع في شرايين الرئتين (ارتفاع ضغط الدم الرئوي؛ والقلب الرئوي حين يكون سببه مرضًا في الرئة) أو بعد جلطة كبيرة في الرئتين: تبرز أوردة العنق وتتورّم الساقان."
+		},
+		"la": {
+			"receives": "الدم الغني بالأكسجين من الرئتين، عبر pulmonary veins الأربعة. ويشكّل معظم الوجه الخلفي للقلب.",
+			"sends": "عبر mitral valve إلى left ventricle.",
+			"injury": "يتضخّم حين يسرّب mitral valve الدم أو يضيق؛ وفي زائدته تتكوّن الجلطات في الرجفان الأذيني."
+		},
+		"lv": {
+			"receives": "الدم الغني بالأكسجين من left atrium، عبر mitral valve.",
+			"sends": "عبر aortic valve إلى aorta ومنه إلى الجسم كله. جداره أسمك من جدار right ventricle بنحو ثلاث مرات، وهو يشكّل قمة القلب، حيث تُحسّ النبضة.",
+			"injury": "تصيب النوبات القلبية جداره في الغالب. ومعظم قصور القلب هو قصور left ventricle: فهو إما يضخ بضعف (كسر قذفي منخفض) وإما يمتلئ امتلاءً ضعيفًا."
+		},
+		"papillary": {
+			"receives": "عضلات إصبعية الشكل ترتفع من جدران البطين، وتتصل بشُرف الصمام بحبال رفيعة هي chordae tendineae.",
+			"sends": "تنشدّ حين ينقبض البطين، فلا تنقلب الشُرف عائدةً إلى الأذين.",
+			"injury": "قد تتمزّق إحداها في الأيام التي تلي نوبة قلبية: فيسرّب الصمام الدم فجأة ويُصاب القلب بالقصور خلال ساعات."
+		},
+		"pap_ant_rv": {
+			"receives": "من الجدار الأمامي في right ventricle؛ وهي أكبر الثلاث.",
+			"sends": "حبال إلى anterior leaflet وinferior leaflet في tricuspid valve."
+		},
+		"pap_inf_rv": {
+			"receives": "من أرضية right ventricle.",
+			"sends": "حبال إلى inferior leaflet وseptal leaflet في tricuspid valve."
+		},
+		"pap_sept_rv": {
+			"receives": "عضلة صغيرة من الحاجز، قرب مخرج الدم إلى pulmonary trunk.",
+			"sends": "حبال إلى septal leaflet وanterior leaflet في tricuspid valve."
+		},
+		"pap_inf_lv": {
+			"receives": "إحدى العضلتين الحليميتين الكبيرتين في left ventricle (الأمامية ليست في هذا النموذج).",
+			"sends": "حبال إلى شرفتي mitral valve كلتيهما.",
+			"injury": "لها مصدر واحد للتروية الدموية، هو right coronary artery عند معظم الناس، ولذلك قد تمزّقها نوبة قلبية سفلية."
+		},
+		"aortic_valve": {
+			"between": "‏left ventricle وascending aorta.",
+			"supplies": "ثلاث شُرف هلالية (left coronary وright coronary وnon-coronary) تمتلئ وتنطبق بقوة حين يرتخي البطين: وهذا صوت القلب الثاني. وتنفتح coronary arteries فوق اثنتين منها مباشرة.",
+			"injury": "يضيق مع التقدم في العمر (تضيّق الصمام الأبهري): نفخة خشنة، وألم في الصدر، وضيق في التنفس، وإغماء؛ ويُستبدل جراحيًا أو عبر القسطرة (TAVI)."
+		},
+		"leaflet_lc": {
+			"between": "‏left ventricle وaorta؛ الشرفة اليسرى.",
+			"supplies": "جيبها (sinus) هو منشأ left coronary artery."
+		},
+		"leaflet_rc": {
+			"between": "‏left ventricle وaorta؛ الشرفة الأمامية.",
+			"supplies": "جيبها هو منشأ right coronary artery."
+		},
+		"leaflet_nc": {
+			"between": "‏left ventricle وaorta؛ الشرفة الخلفية، ولا يعلوها أي coronary artery.",
+			"supplies": "تستند إلى الحاجز بين الأذينين، قريبةً من atrioventricular node وatrioventricular bundle."
+		},
+		"pulmonary_valve": {
+			"between": "‏right ventricle وpulmonary trunk.",
+			"supplies": "ثلاث شُرف هلالية (anterior وleft وright). ينغلق بعد aortic valve بقليل، ويتأخر أكثر عند الشهيق، فينقسم صوت القلب الثاني إلى قسمين.",
+			"injury": "ضيّق منذ الولادة عند بعض الأطفال (تضيّق الصمام الرئوي)، منفردًا أو ضمن رباعية Fallot؛ ويُوسَّع غالبًا ببالون."
+		},
+		"tricuspid": {
+			"between": "‏right atrium وright ventricle.",
+			"supplies": "ثلاث شُرف (anterior وseptal وinferior؛ الأمامية ليست في هذا النموذج)، تمسكها حبال من العضلات الحليمية. ينغلق حين ينقبض البطين: وهذا جزء من صوت القلب الأول.",
+			"injury": "يسرّب الدم حين يتمدّد right ventricle (كما في ارتفاع ضغط الدم الرئوي)، وحين تستقر عدوى على الصمام (التهاب الشغاف) لدى من يحقنون المخدرات."
+		},
+		"tri_septal": {
+			"between": "‏right atrium وright ventricle؛ الشرفة المستندة إلى الحاجز.",
+			"supplies": "تمر حزمة التوصيل في القلب (bundle of His) قريبًا من موضع ارتكازها."
+		},
+		"tri_inf": {
+			"between": "‏right atrium وright ventricle؛ الشرفة السفلية الخلفية (inferior leaflet أو posterior leaflet).",
+			"supplies": "تمسكها أساسًا حبال من inferior papillary muscle."
+		},
+		"mitral": {
+			"between": "‏left atrium وleft ventricle.",
+			"supplies": "شرفتان، أمامية كبيرة وخلفية أصغر (الخلفية وحدها في هذا النموذج): إنه bicuspid valve، وشكله كتاج الأسقف. ينغلق مع صوت القلب الأول.",
+			"injury": "الهبوط (شرفة رخوة) شائع وغير ضار عادةً؛ والحمى الروماتيزمية تُندّبه فيضيق (تضيّق الصمام التاجي)؛ ويحدث التسرّب بعد النوبات القلبية وفي القلوب المتضخمة."
+		},
+		"mitral_post": {
+			"between": "‏left atrium وleft ventricle؛ الشرفة الخلفية الأصغر، مقسومة إلى ثلاثة فُصيصات.",
+			"supplies": "الشرفة الأكثر تعرضًا للهبوط."
+		},
+		"lca": {
+			"from": "‏aorta، من left coronary sinus فوق aortic valve مباشرة. وهو left main stem قصير ينقسم إلى anterior interventricular artery (left anterior descending، LAD) وcircumflex artery.",
+			"supplies": "مقدمة القلب وجهته اليسرى: معظم left ventricle، والثلثان الأماميان من الحاجز، وleft atrium، ومعظم bundle branches في جهاز التوصيل.",
+			"injury": "الانسداد في left main stem هو أخطر النوبات القلبية؛ وكثيرًا ما يُعالَج المرض هنا بجراحة المجازة."
+		},
+		"lca_main": {
+			"from": "‏left coronary sinus في aorta؛ طوله 1–2 سم، خلف pulmonary trunk.",
+			"supplies": "ينقسم إلى anterior interventricular artery (LAD) وcircumflex artery."
+		},
+		"lad": {
+			"from": "‏left main stem، نازلًا في الأخدود الأمامي بين البطينين حتى قمة القلب.",
+			"supplies": "الجدار الأمامي من left ventricle والثلثان الأماميان من الحاجز (septal branches)، بما في ذلك right bundle branch.",
+			"injury": "أكثر الشرايين انسدادًا في النوبات القلبية؛ والانسداد قرب بدايته هو “صانع الأرامل”. يموت الجدار الأمامي، وقد يتبعه إحصار القلب."
+		},
+		"cx": {
+			"from": "‏left main stem، ملتفًا حول الجهة اليسرى في الأخدود بين الأذين والبطين.",
+			"supplies": "جانب left ventricle ومؤخرته، وleft atrium. وعند نحو شخص من كل عشرة يعطي أيضًا posterior interventricular artery، فيغذي مؤخرة الحاجز وatrioventricular node (هيمنة يسرى)."
+		},
+		"rca": {
+			"from": "‏aorta، من right coronary sinus؛ ملتفًا حول الجهة اليمنى في الأخدود بين الأذين والبطين، ثم نازلًا في الأخدود الخلفي باسم posterior interventricular artery عند معظم الناس (هيمنة يمنى).",
+			"supplies": "‏right atrium وright ventricle، وعند معظم الناس الوجه السفلي من left ventricle، والثلث الخلفي من الحاجز، وsinoatrial node وatrioventricular node.",
+			"injury": "انسداده يسبب نوبة قلبية سفلية، غالبًا مع بطء في ضربات القلب وإحصار القلب، لأن العقدتين تفقدان ترويتهما الدموية."
+		},
+		"coronary_sinus": {
+			"from": "‏great cardiac vein، متسعًا في الأخدود الخلفي بين الأذين والبطين؛ ويصب في right atrium بجانب فتحة inferior vena cava.",
+			"drains": "معظم الدم الوريدي للقلب نفسه: great cardiac vein وmiddle cardiac vein وsmall cardiac vein وinferior vein of the left ventricle.",
+			"injury": "في العلاج بإعادة التزامن لقصور القلب، يُمرَّر عبره سلك تنظيم إلى وريد قلبي لتنظيم ضربات left ventricle من خارجه."
+		},
+		"cardiac_veins": {
+			"from": "أوردة على سطح القلب، تجري مع coronary arteries، وتصب في coronary sinus.",
+			"drains": "عضلة القلب نفسها.",
+			"injury": "في جراحة القلب، يمكن تمرير محلول شلّ القلب (محلول يوقف القلب ويحميه) بالاتجاه المعاكس عبر coronary sinus إلى هذه الأوردة."
+		},
+		"great_cardiac_v": {
+			"from": "يبدأ عند قمة القلب ويصعد بجانب anterior interventricular artery (LAD)، ثم يلتف حول الجهة اليسرى في الأخدود الأذيني البطيني ليصبح coronary sinus.",
+			"drains": "مقدمة البطينين كليهما والحاجز."
+		},
+		"middle_cardiac_v": {
+			"from": "صاعدًا في الأخدود الخلفي بين البطينين بجانب posterior interventricular artery، إلى coronary sinus.",
+			"drains": "مؤخرة البطينين كليهما."
+		},
+		"inf_lv_v": {
+			"from": "صاعدًا على الوجه الخلفي من left ventricle إلى coronary sinus.",
+			"drains": "الوجه السفلي من left ventricle."
+		},
+		"asc_aorta": {
+			"from": "‏left ventricle، عبر aortic valve؛ طوله نحو 5 سم، داخل pericardium، ويتجه إلى الأعلى واليمين خلف pulmonary trunk.",
+			"supplies": "‏coronary arteries الاثنان فقط، ويخرجان من اثنين من الانتفاخات الثلاثة عند جذره (aortic sinuses).",
+			"injury": "يتسع ليشكّل أم الدم في متلازمة Marfan ومع aortic valve ثنائي الشرف (bicuspid)؛ والتمزق في جداره (التسلّخ) حالة جراحية طارئة، مع ألم صدري مفاجئ ممزِّق."
+		},
+		"aortic_arch": {
+			"from": "‏ascending aorta، منحنيًا إلى الخلف واليسار فوق القصبة الرئيسية اليسرى وleft pulmonary artery، على يسار القصبة الهوائية؛ ويصبح thoracic aorta عند T4.",
+			"supplies": "ثلاثة فروع من أعلاه، بالترتيب: brachiocephalic trunk، وleft common carotid، وleft subclavian. ويشدّ ligamentum arteriosum (بقية ductus arteriosus الجنيني) وجهه السفلي إلى left pulmonary artery.",
+			"injury": "تضيّق برزخ الأبهر: تضيّق بعد left subclavian مباشرة؛ ارتفاع ضغط الدم في الذراعين، وضعف النبض في الساقين. والتباطؤ المفاجئ، كما في حادث سيارة، يمزّق aorta حيث ينتهي القوس، بجانب ligamentum arteriosum."
+		},
+		"pulmonary_trunk": {
+			"from": "‏right ventricle، عبر pulmonary valve؛ طوله نحو 5 سم، أمام ascending aorta، ثم ينقسم تحت القوس إلى right pulmonary artery وleft pulmonary artery.",
+			"supplies": "الدم الفقير بالأكسجين إلى الرئتين كلتيهما. وهو مع فروعه الشريان الوحيد عند البالغ الذي يحمل دمًا فقيرًا بالأكسجين.",
+			"injury": "جلطة كبيرة تستقر عند تفرّعه (صمّة سرجية) قد توقف الدورة الدموية؛ وارتفاع الضغط فيه هو ارتفاع ضغط الدم الرئوي."
+		},
+		"pulmonary_arteries": {
+			"from": "‏pulmonary trunk، واحد لكل رئة، يدخل عند سرّة الرئة بجانب القصبة الرئيسية وينقسم فصًا فصًا، ثم قطعةً قطعة.",
+			"supplies": "الشعيرات الدموية حول الحويصلات الهوائية، حيث يلتقط الدم الأكسجين؛ أما نسيج الرئة نفسه فتغذيه bronchial arteries. مرسومة بالأزرق، وهو اللون المعتاد للأوعية التي تحمل الدم الفقير بالأكسجين.",
+			"injury": "الانصمام الرئوي: جلطة من أحد أوردة الساق تنتقل صعودًا عبر الجانب الأيمن من القلب وتستقر في شريان فصّي أو قطعي، فتسبب ضيقًا مفاجئًا في التنفس وألمًا في الصدر وانخفاضًا في الأكسجين."
+		},
+		"pulm_artery": {
+			"from": "تفرّع pulmonary trunk؛ الأيمن أطول، ويمر خلف ascending aorta وsuperior vena cava.",
+			"supplies": "رئة كاملة لكل منهما."
+		},
+		"lobar_pa": {
+			"from": "‏right pulmonary artery، واحد لكل فص من فصوص الرئة اليمنى الثلاثة.",
+			"supplies": "الفص العلوي والأوسط والسفلي من الرئة اليمنى (أما lobar arteries الاثنان للرئة اليسرى فمرسومان مع segmental arteries لتلك الرئة)."
+		},
+		"segmental_pa": {
+			"from": "‏lobar arteries، واحد لكل قطعة قصبية رئوية، يجري مع قصبتها.",
+			"supplies": "القطع القصبية الرئوية: عشر في الرئة اليمنى، وثمانٍ إلى عشر في اليسرى."
+		},
+		"pulmonary_veins": {
+			"from": "اثنان من كل رئة (علوي وسفلي)، من سرّة الرئة مباشرة إلى الوجه الخلفي من left atrium.",
+			"drains": "الدم الغني بالأكسجين من الرئتين. وهي الأوردة الوحيدة عند البالغ التي تحمل دمًا غنيًا بالأكسجين، ولذلك رُسمت بالأحمر.",
+			"injury": "يبدأ الرجفان الأذيني عادةً من بؤر كهربائية شاردة حيث تدخل هذه الأوردة left atrium؛ والاجتثاث يعزلها بحلقة من النسيج الندبي."
+		},
+		"sup_pv": {
+			"from": "من الفص العلوي (ومن الفص الأوسط أيضًا في اليمين) إلى أعلى left atrium.",
+			"drains": "الفص العلوي من كل رئة، والفص الأوسط من الرئة اليمنى."
+		},
+		"inf_pv": {
+			"from": "من الفص السفلي إلى الجزء الخلفي السفلي من left atrium.",
+			"drains": "الفص السفلي من كل رئة."
+		},
+		"segmental_pv": {
+			"from": "بين القطع، لا مع القصبات، وتتحد لتصب في superior pulmonary vein وinferior pulmonary vein.",
+			"drains": "قطع كل رئة."
+		},
+		"svc": {
+			"from": "اتحاد brachiocephalic veins الاثنين خلف غضروف الضلع الأول الأيمن؛ ينزل 7 سم إلى أعلى right atrium. ويتقوّس azygos vein ليصب في مؤخرته.",
+			"drains": "كل ما فوق الحجاب الحاجز عدا القلب والرئتين: الرأس والعنق والذراعان وجدار الصدر.",
+			"injury": "سرطان الرئة الضاغط عليه يسبب تورّم الوجه والذراعين واصطباغها بلون أحمر أرجواني، مع بروز أوردة العنق (انسداد الوريد الأجوف العلوي). وتستقر أطراف القثاطر الوريدية المركزية عند طرفه السفلي."
+		},
+		"ivc": {
+			"from": "اتحاد common iliac veins الاثنين عند L5؛ يصعد على الجهة اليمنى من aorta، في أخدود على الوجه الخلفي للكبد، ويعبر الحجاب الحاجز عند T8 إلى أرضية right atrium.",
+			"drains": "كل ما تحت الحجاب الحاجز: الساقان والحوض والكليتان والغدد التناسلية والكبد (الذي يجلب دم الأمعاء عبر hepatic veins).",
+			"injury": "في أواخر الحمل، يضغط الرحم عليه حين تستلقي المرأة على ظهرها، فتشعر بأنها على وشك الإغماء. ويمكن وضع مرشّح فيه لالتقاط جلطات الساقين."
+		},
+		"common_carotid": {
+			"from": "الأيمن من brachiocephalic trunk، والأيسر من aortic arch مباشرة؛ يصعد في العنق بجانب القصبة الهوائية داخل carotid sheath مع internal jugular vein وvagus nerve.",
+			"supplies": "ينقسم عند مستوى أعلى thyroid cartilage (C4) إلى external carotid وinternal carotid؛ ولا فروع له. وفي موضع التفرّع يقع carotid sinus (مستشعر ضغط الدم) وcarotid body (مستشعر الأكسجين).",
+			"injury": "النبض الذي يُحسّ بجانب الحنجرة؛ والضغط على الجيب قد يبطئ القلب. واللويحة عند التفرّع قد ترسل جلطات إلى الدماغ."
+		},
+		"ext_carotid": {
+			"from": "‏common carotid عند C4، صاعدًا عبر الغدة النكفية إلى ما خلف عنق الفك.",
+			"supplies": "الوجه وفروة الرأس والفكان واللسان والحلق والغدة الدرقية، عبر ثمانية فروع: superior thyroid، وascending pharyngeal، وlingual، وfacial، وoccipital، وposterior auricular، وفرعاه الطرفيان maxillary وsuperficial temporal (superior thyroid artery وlingual artery وposterior auricular artery ليست في هذا النموذج).",
+			"injury": "تنزف فروعه بغزارة في جروح الوجه وفروة الرأس، لكن يمكن ربط الشريان: فيتولى الجانب الآخر المهمة."
+		},
+		"int_carotid": {
+			"from": "‏common carotid عند C4، صاعدًا مباشرة في العنق دون أن يتفرع، عبر carotid canal في temporal bone ثم cavernous sinus إلى داخل الجمجمة.",
+			"supplies": "الثلثان الأماميان من الدماغ (باسم anterior cerebral artery وmiddle cerebral artery) والعين (ophthalmic artery).",
+			"injury": "مصدر شائع للسكتات الدماغية: لويحة عند منشئه، أو تمزق في جداره (تسلّخ)، ترسل جلطات صعودًا إلى الدماغ. واستئصال باطنة الشريان السباتي يزيل اللويحة."
+		},
+		"vertebral_a": {
+			"from": "الجزء الأول من subclavian artery، صاعدًا عبر الثقوب في transverse processes من C6 إلى C1، ملتفًا حول مؤخرة atlas، ثم عبر foramen magnum.",
+			"supplies": "الحبل الشوكي (anterior spinal artery) والوجه السفلي من cerebellum (posterior inferior cerebellar artery). ثم يتحد الشريانان ليشكّلا basilar artery، الذي يغذي brainstem وcerebellum ومؤخرة الدماغ.",
+			"injury": "التواء مفاجئ للعنق، وأحيانًا تقويم العنق اليدوي، قد يمزق جداره (تسلّخ): فتحدث سكتة في brainstem أو cerebellum عند شخص شاب."
+		},
+		"asc_pharyngeal": {
+			"from": "الجهة الداخلية من external carotid، قرب بدايته؛ وهو أصغر فروعه.",
+			"supplies": "البلعوم، والحنك الرخو، والأذن الوسطى، وجزء من dura."
+		},
+		"thyrocervical": {
+			"from": "الجزء الأول من subclavian artery، جذع قصير غليظ عند الحافة الداخلية من scalenus anterior.",
+			"supplies": "الغدة الدرقية، وعضلات العنق، وعضلات لوح الكتف، عبر inferior thyroid artery وtransverse cervical artery وsuprascapular artery."
+		},
+		"thyrocervical_trunk": {
+			"from": "‏subclavian artery، بجانب vertebral artery.",
+			"supplies": "ينقسم فورًا إلى inferior thyroid artery وtransverse cervical artery وsuprascapular artery."
+		},
+		"inferior_thyroid": {
+			"from": "‏thyrocervical trunk، منحنيًا إلى الأعلى والداخل خلف carotid sheath.",
+			"supplies": "الجزء السفلي من الغدة الدرقية، والغدد جارات الدرقية، والحنجرة، والمريء.",
+			"injury": "يلتف recurrent laryngeal nerve بين فروعه: وهذا خطر في جراحة الغدة الدرقية."
+		},
+		"transverse_cervical": {
+			"from": "‏thyrocervical trunk، عرضًا عبر قاعدة العنق أمام scalene muscles وbrachial plexus.",
+			"supplies": "‏trapezius (الفرع السطحي) والعضلات الممتدة على الحافة الداخلية للوح الكتف (الفرع العميق)."
+		},
+		"costocervical": {
+			"from": "الوجه الخلفي من subclavian artery، متقوسًا إلى الخلف فوق قبة الرئة.",
+			"supplies": "عضلات العنق العميقة (deep cervical artery) وأول مسافتين بين الأضلاع (supreme intercostal artery)."
+		},
+		"int_jugular": {
+			"from": "‏sigmoid sinus، خارجًا من الجمجمة عبر jugular foramen؛ ينزل في العنق داخل carotid sheath، ويتحد مع subclavian vein خلف الطرف الداخلي للترقوة ليشكّلا brachiocephalic vein.",
+			"drains": "الدماغ، والوجه (عبر facial vein وretromandibular vein)، والعنق.",
+			"injury": "نبضه (النبض الوريدي الوداجي) يُظهر الضغط في الجانب الأيمن من القلب. وهو موضع معتاد للقثاطر الوريدية المركزية وقثاطر الغسيل الكلوي."
+		},
+		"ext_jugular": {
+			"from": "اتحاد retromandibular vein وposterior auricular vein خلف زاوية الفك؛ ينزل مائلًا فوق sternocleidomastoid إلى subclavian vein.",
+			"drains": "فروة الرأس وجانب الوجه.",
+			"injury": "الوريد الذي يبرز على العنق حين يجهد المرء أو يصرخ؛ ويتورّم في قصور القلب الأيمن."
+		},
+		"ant_jugular": {
+			"from": "أوردة صغيرة تحت الذقن، تنزل على جانبي خط منتصف العنق إلى external jugular vein أو subclavian vein.",
+			"drains": "مقدمة العنق."
+		},
+		"vertebral_v": {
+			"from": "ضفيرة حول vertebral artery في العنق، تنزل عبر transverse foramina إلى brachiocephalic vein.",
+			"drains": "عضلات العنق العميقة وspinal venous plexuses."
+		},
+		"sup_thyroid_v": {
+			"from": "أعلى الغدة الدرقية، إلى internal jugular vein.",
+			"drains": "الجزء العلوي من الغدة الدرقية والحنجرة."
+		},
+		"lingual_v": {
+			"from": "اللسان، إلى internal jugular vein.",
+			"drains": "اللسان وأرضية الفم."
+		},
+		"facial_a": {
+			"from": "‏external carotid، فوق lingual artery مباشرة؛ يلتف تحت الفك، ثم فوق حافته السفلى أمام masseter، ثم يتعرّج صعودًا مارًّا بالفم إلى الزاوية الداخلية للعين.",
+			"supplies": "اللوزة (tonsillar branch)، والغدة تحت الفك السفلي، والشفتان (labial arteries)، والأنف والزاوية الداخلية للعين (angular artery)، والذقن (submental artery).",
+			"injury": "يُحسّ نبضه على الحافة السفلى للفك، أمام masseter. وغزارة التروية الدموية للوجه تجعل جروحه تنزف بسهولة وتلتئم جيدًا."
+		},
+		"facial_a_trunk": {
+			"from": "‏external carotid، ملتفًا فوق الفك السفلي أمام masseter.",
+			"supplies": "الوجه، عبر فروعه labial وlateral nasal وangular."
+		},
+		"labial_a": {
+			"from": "‏facial artery عند زاويتي الفم، شريان إلى كل شفة.",
+			"supplies": "الشفتان؛ تلتقي شرايين الجانبين في خط المنتصف، ولذلك تنزف الشفة المجروحة من جانبي الجرح كليهما."
+		},
+		"angular_a": {
+			"from": "نهاية facial artery، صاعدًا بجانب الأنف.",
+			"supplies": "جانب الأنف والزاوية الداخلية للعين، حيث يتصل مع ophthalmic artery."
+		},
+		"submental_a": {
+			"from": "‏facial artery تحت الفك، متجهًا إلى الأمام على طول mylohyoid.",
+			"supplies": "أرضية الفم والذقن."
+		},
+		"sup_temporal": {
+			"from": "الفرع الطرفي الأصغر من external carotid، يخرج من أعلى الغدة النكفية أمام الأذن ويصعد فوق الصدغ.",
+			"supplies": "فروة الرأس في الصدغ والجبهة (frontal branch) وفوق الأذن (parietal branch)، وجانب الوجه (transverse facial artery)، والأذن.",
+			"injury": "يُحسّ نبضه أمام الأذن مباشرة. يلتهب ويؤلم عند اللمس في التهاب الشرايين ذي الخلايا العملاقة لدى كبار السن (صداع، وألم في الفك عند المضغ، وخطر العمى): وخزعة منه تؤكد التشخيص."
+		},
+		"stemporal_trunk": {
+			"from": "‏external carotid داخل الغدة النكفية، صاعدًا أمام الأذن.",
+			"supplies": "فروة الرأس في الصدغ."
+		},
+		"frontal_branch": {
+			"from": "‏superficial temporal artery فوق الأذن، متجهًا إلى الأمام فوق الجبهة.",
+			"supplies": "الجبهة ومقدمة فروة الرأس؛ وهو الشريان المتعرّج الذي يُرى غالبًا على الصدغ."
+		},
+		"transverse_facial": {
+			"from": "‏superficial temporal artery داخل الغدة النكفية، متجهًا إلى الأمام عبر الخد بين عظم الوجنة وقناة الغدة النكفية.",
+			"supplies": "الغدة النكفية وmasseter وجلد الخد."
+		},
+		"occipital_a": {
+			"from": "الوجه الخلفي من external carotid، على طول الحافة السفلى من digastric، في أخدود على الجمجمة في الجهة الداخلية من mastoid process، ثم صعودًا فوق مؤخرة الرأس.",
+			"supplies": "مؤخرة فروة الرأس، وsternocleidomastoid، وعضلات العنق العميقة."
+		},
+		"maxillary": {
+			"from": "الفرع الطرفي الأكبر من external carotid، خلف عنق الفك، متجهًا إلى الأمام عبر infratemporal fossa إلى pterygopalatine fossa خلف الفك العلوي.",
+			"supplies": "عمق الوجه: الأسنان السفلية والذقن (inferior alveolar)، وdura (middle meningeal)، وعضلات المضغ (فروع deep temporal وmasseteric وpterygoid)، والخد (buccal)، والأسنان العلوية (posterior superior alveolar وinfra-orbital)، والحنك (palatine)، والأنف (sphenopalatine).",
+			"injury": "فرعه sphenopalatine هو المصدر المعتاد للرعاف الشديد من مؤخرة الأنف؛ وفرعه middle meningeal يتمزق في كسور الجمجمة عند الصدغ."
+		},
+		"maxillary_trunk": {
+			"from": "‏external carotid خلف الفك، بين عنق الفك وsphenomandibular ligament.",
+			"supplies": "يجري عبر infratemporal fossa إلى pterygopalatine fossa، معطيًا في طريقه كل فروع عمق الوجه."
+		},
+		"inferior_alveolar": {
+			"from": "‏maxillary artery، نازلًا إلى mandibular foramen مع inferior alveolar nerve.",
+			"supplies": "الأسنان السفلية والفك، ويخرج عند الذقن باسم mental branch؛ وفرعه mylohyoid branch يغذي mylohyoid، عضلة أرضية الفم."
+		},
+		"deep_temporal": {
+			"from": "‏maxillary artery، صاعدًا على الجمجمة تحت temporalis.",
+			"supplies": "عضلة temporalis."
+		},
+		"buccal_a": {
+			"from": "‏maxillary artery، متجهًا إلى الأمام على buccinator.",
+			"supplies": "‏buccinator وجلد الخد وبطانته."
+		},
+		"post_sup_alveolar": {
+			"from": "‏maxillary artery، نازلًا على الوجه الخلفي من الفك العلوي.",
+			"supplies": "الأضراس والضواحك العلوية، ولثتها، وmaxillary sinus."
+		},
+		"infraorbital": {
+			"from": "‏maxillary artery، عبر أرضية محجر العين، ويخرج تحت العين.",
+			"supplies": "الأسنان الأمامية العلوية، والجفن السفلي، وجانب الأنف، والشفة العليا."
+		},
+		"palatine_a": {
+			"from": "‏maxillary artery داخل pterygopalatine fossa، نازلًا في palatine canal.",
+			"supplies": "الحنك الصلب (greater palatine artery) والحنك الرخو (lesser palatine arteries).",
+			"injury": "يجب تجنّب greater palatine artery عند أخذ نسيج من الحنك لطُعم اللثة."
+		},
+		"sphenopalatine": {
+			"from": "نهاية maxillary artery، عبر sphenopalatine foramen إلى مؤخرة الأنف.",
+			"supplies": "بطانة الأنف: الجدار الجانبي (posterior lateral nasal branches) والحاجز الأنفي (posterior septal branches).",
+			"injury": "معظم حالات الرعاف من مؤخرة الأنف مصدرها هذا الشريان؛ وحين لا يوقفه الضغط، يُربط الشريان أو يُسدّ عبر القسطرة (إصمام)."
+		},
+		"pterygoid_canal_a": {
+			"from": "‏maxillary artery داخل pterygopalatine fossa، متجهًا إلى الخلف عبر pterygoid canal.",
+			"supplies": "أعلى البلعوم، وauditory tube، وtympanic cavity."
+		},
+		"middle_meningeal": {
+			"from": "‏maxillary artery خلف الفك، صاعدًا عبر foramen spinosum إلى داخل الجمجمة؛ ويتفرع كالمروحة في أخاديد على الوجه الداخلي من temporal bone وparietal bone.",
+			"supplies": "‏dura وعظام الجمجمة؛ لا الدماغ نفسه.",
+			"injury": "ضربة على الصدغ (pterion) قد تمزقه: ورم دموي فوق الجافية، أي جلطة بين الجمجمة وdura قد تقتل بعد فترة صحو. حالة جراحية طارئة."
+		},
+		"ophthalmic": {
+			"from": "‏internal carotid لحظة خروجه من cavernous sinus، متجهًا إلى الأمام عبر optic canal تحت optic nerve إلى محجر العين.",
+			"supplies": "العين (central retinal artery وciliary arteries)، والغدة الدمعية، وعضلات العين، والجفون، وسقف الأنف (ethmoidal arteries)، والجبهة (supra-orbital artery وsupratrochlear artery).",
+			"injury": "جلطة فيه، أو في فرعه central retinal artery، تسبب فقدانًا مفاجئًا للبصر في عين واحدة (الغمش العابر حين يزول الفقدان، وانسداد شريان الشبكية حين لا يزول)."
+		},
+		"ophthalmic_trunk": {
+			"from": "‏internal carotid، عبر optic canal.",
+			"supplies": "كل ما في محجر العين، والجبهة."
+		},
+		"central_retinal": {
+			"from": "‏ophthalmic artery، يدخل optic nerve ويسير في مركزه حتى مؤخرة كرة العين.",
+			"supplies": "الطبقات الداخلية من الشبكية؛ وهو مصدر ترويتها الدموية الوحيد.",
+			"injury": "جلطة فيه تسبب عمى مفاجئًا غير مؤلم في عين واحدة. وفروعه هي الشرايين التي تُرى بمنظار العين."
+		},
+		"ciliary_a": {
+			"from": "‏ophthalmic artery، تخترق مؤخرة كرة العين حول optic nerve.",
+			"supplies": "‏choroid، والجزء الخارجي من الشبكية، وciliary body، والقزحية."
+		},
+		"lacrimal_a": {
+			"from": "‏ophthalmic artery، على طول الجدار الخارجي لمحجر العين.",
+			"supplies": "الغدة الدمعية، والجزء الخارجي من الجفون، والملتحمة."
+		},
+		"ethmoidal_a": {
+			"from": "‏ophthalmic artery، عبر anterior ethmoidal canal وposterior ethmoidal canal في الجدار الداخلي لمحجر العين.",
+			"supplies": "‏ethmoid air cells، وسقف الأنف وحاجزه، وdura في مقدمة الجمجمة.",
+			"injury": "يسهم anterior ethmoidal artery في تغذية مقدمة الحاجز الأنفي، حيث يبدأ معظم الرعاف العادي."
+		},
+		"supraorbital_a": {
+			"from": "‏ophthalmic artery، خارجًا عبر الثلمة في أعلى محجر العين.",
+			"supplies": "الجبهة ومقدمة فروة الرأس."
+		},
+		"supratrochlear_a": {
+			"from": "‏ophthalmic artery، خارجًا عند الزاوية العليا الداخلية لمحجر العين.",
+			"supplies": "وسط الجبهة."
+		},
+		"facial_v": {
+			"from": "يبدأ باسم angular vein عند الزاوية الداخلية للعين، وينزل خلف facial artery إلى الفك. وهناك يتحد مع القسم الأمامي من retromandibular vein (مشكّلًا common facial vein) وينتهي في internal jugular vein.",
+			"drains": "الوجه: الجفون والأنف والشفتان والخد والذقن.",
+			"injury": "يمكن أن يجري الدم فيه في الاتجاهين، وهو متصل مع cavernous sinus عبر angular vein وophthalmic veins، ولذلك قد تنتشر عدوى قرب الأنف (“مثلث الخطر”) إلى داخل الجمجمة."
+		},
+		"facial_v_trunk": {
+			"from": "‏angular vein، نازلًا على الوجه خلف facial artery، إلى internal jugular vein.",
+			"drains": "الوجه."
+		},
+		"angular_v": {
+			"from": "اتحاد supratrochlear vein وsupra-orbital vein عند الزاوية الداخلية للعين؛ ويصبح facial vein.",
+			"drains": "الجبهة والجفون؛ ويتصل مع superior ophthalmic vein ومن ثم مع cavernous sinus."
+		},
+		"labial_v": {
+			"from": "الشفتان، إلى facial vein.",
+			"drains": "الشفتان."
+		},
+		"submental_v": {
+			"from": "تحت الذقن، إلى facial vein.",
+			"drains": "الذقن وأرضية الفم."
+		},
+		"retromandibular_v": {
+			"from": "اتحاد superficial temporal vein وmaxillary vein داخل الغدة النكفية، نازلًا خلف الفك؛ ينقسم إلى قسم أمامي (إلى facial vein) وقسم خلفي (إلى external jugular).",
+			"drains": "الصدغ، وعمق الوجه، والغدة النكفية.",
+			"injury": "معلم في جراحة الغدة النكفية: تقع فروع facial nerve في مستوى أكثر سطحية منه مباشرة."
+		},
+		"stemporal_v": {
+			"from": "فروة الرأس في الصدغ، نازلًا أمام الأذن إلى retromandibular vein.",
+			"drains": "جانب فروة الرأس."
+		},
+		"maxillary_v": {
+			"from": "‏pterygoid venous plexus داخل infratemporal fossa، متجهًا إلى الخلف ليتحد مع superficial temporal vein داخل الغدة النكفية.",
+			"drains": "عمق الوجه، وعضلات المضغ، والأنف."
+		},
+		"occipital_v": {
+			"from": "مؤخرة فروة الرأس، نازلًا إلى أوردة العنق العميقة وvertebral vein.",
+			"drains": "مؤخرة فروة الرأس."
+		},
+		"post_auricular_v": {
+			"from": "خلف الأذن، نازلًا ليتحد مع retromandibular vein ويشكّلا external jugular.",
+			"drains": "فروة الرأس خلف الأذن."
+		},
+		"ophthalmic_v": {
+			"from": "محجر العين، متجهًا إلى الخلف عبر superior orbital fissure إلى cavernous sinus.",
+			"drains": "كرة العين، وعضلات العين، والجفون؛ والعلوي منها يتصل مع angular vein على الوجه.",
+			"injury": "الطريق الذي تصل عبره عدوى الوجه إلى cavernous sinus."
+		},
+		"basilar": {
+			"from": "اتحاد vertebral arteries الاثنين عند أسفل pons؛ يصعد في الأخدود الأوسط على مقدمة pons لينقسم إلى posterior cerebral arteries الاثنين.",
+			"supplies": "‏pons (pontine branches)، والأذن الداخلية ومقدمة cerebellum (anterior inferior cerebellar artery)، وأعلى cerebellum (superior cerebellar artery)، ومؤخرة الدماغ عبر posterior cerebral arteries.",
+			"injury": "جلطة تسدّه قد تسبب متلازمة المنحبس: يبقى المريض واعيًا لكنه عاجز عن تحريك أي شيء سوى عينيه."
+		},
+		"pontine_branches": {
+			"from": "جانبا basilar artery، فروع دقيقة كثيرة.",
+			"supplies": "‏pons.",
+			"injury": "انسداد أحدها يسبب سكتة الأوعية الصغيرة (سكتة جوبية)."
+		},
+		"aca": {
+			"from": "الفرع الطرفي الأصغر من internal carotid، يتجه إلى الأمام والداخل فوق optic nerve، ويتصل بنظيره عبر anterior communicating artery، ثم يصعد ويرجع إلى الخلف في خط المنتصف فوق corpus callosum.",
+			"supplies": "السطح الداخلي من frontal lobe وparietal lobe، بما في ذلك منطقة الساق في الشريطين الحركي والحسي.",
+			"injury": "السكتة هنا تُضعف الساق في الجهة المقابلة أكثر من الذراع، وقد تسبب اللامبالاة والسلس."
+		},
+		"aca_trunk": {
+			"from": "‏internal carotid، متجهًا إلى الأمام فوق optic nerve حتى خط المنتصف.",
+			"supplies": "مقدمة السطح الداخلي للدماغ."
+		},
+		"pericallosal": {
+			"from": "‏anterior cerebral artery، يجري إلى الخلف على طول أعلى corpus callosum.",
+			"supplies": "‏corpus callosum والسطح الداخلي من parietal lobe."
+		},
+		"callosomarginal": {
+			"from": "‏anterior cerebral artery، صاعدًا ومتجهًا إلى الخلف في cingulate sulcus.",
+			"supplies": "الجزء الداخلي من frontal lobe وparacentral lobule (منطقة الساق)."
+		},
+		"orbitofrontal_a": {
+			"from": "‏anterior cerebral artery قرب بدايته، متجهًا إلى الأمام تحت frontal lobe.",
+			"supplies": "السطح الحجاجي من frontal lobe."
+		},
+		"acom": {
+			"from": "وصلة قصيرة بين anterior cerebral arteries الاثنين، أمام optic chiasm؛ مقدمة circle of Willis.",
+			"supplies": "يتيح لأحد carotid arteries أن يغذي نصفي مقدمة الدماغ كليهما إذا انسدّ الآخر.",
+			"injury": "أشيع موضع لأم الدم الكيسية. وتمزّقها هو النزف تحت العنكبوتية النموذجي: صداع مفاجئ شديد، “الأسوأ على الإطلاق”."
+		},
+		"mca": {
+			"from": "الفرع الطرفي الأكبر من internal carotid، يتجه جانبيًا على طول sylvian fissure، ثم فوق insula، ثم إلى الخارج على جانب نصف الكرة المخية.",
+			"supplies": "معظم السطح الخارجي من frontal lobe وparietal lobe وtemporal lobe (مناطق الوجه والذراع والكلام والسمع)، وعبر فروعه العميقة (striate branches) يغذي internal capsule وbasal ganglia.",
+			"injury": "أشيع السكتات: ضعف وخدر في الوجه والذراع في الجهة المقابلة، مع فقدان اللغة (الحبسة) إن كانت في اليسار، أو إهمال جهة واحدة إن كانت في اليمين. ويمكن سحب الجلطات من جذعه M1 بالقسطرة (استئصال الخثرة)."
+		},
+		"mca_m1": {
+			"from": "‏internal carotid، جانبيًا حتى sylvian fissure؛ القطعة M1 (الوتدية).",
+			"supplies": "تخرج منه lenticulostriate arteries؛ والانسداد هنا يسبب أكبر سكتات middle cerebral artery."
+		},
+		"mca_m2": {
+			"from": "انقسام جذع M1 في sylvian fissure، وجريانه فوق insula؛ القطعة M2 (الجزيرية).",
+			"supplies": "‏insula."
+		},
+		"mca_m3": {
+			"from": "فروع M2 وهي تتجه إلى الخارج عبر شفتي sylvian fissure؛ القطعة M3 (الغطائية).",
+			"supplies": "‏opercula، أي أجزاء الفصوص التي تغطي insula."
+		},
+		"mca_cortical": {
+			"from": "قطع M3، منتشرةً فوق جانب نصف الكرة المخية (M4).",
+			"supplies": "قشرة frontal lobe (prefrontal وprecentral وcentral)، وparietal lobe (postcentral وposterior parietal وangular)، وtemporal lobe (anterior وmiddle وposterior temporal وtemporo-occipital)."
+		},
+		"striate": {
+			"from": "قطعة M1، صاعدةً مباشرة عبر anterior perforated substance.",
+			"supplies": "‏internal capsule وputamen وcaudate.",
+			"injury": "قد تنفجر في ارتفاع ضغط الدم (نزف دماغي عميق) أو تنسدّ في السكتات الجوبية (ضعف حركي صرف)."
+		},
+		"pca": {
+			"from": "نهاية basilar artery، حول midbrain فوق oculomotor nerve مباشرة، ثم إلى الخلف تحت temporal lobe حتى occipital lobe.",
+			"supplies": "‏occipital lobe (القشرة البصرية)، والوجه السفلي من temporal lobe، وthalamus، وmidbrain.",
+			"injury": "السكتة هنا تُعمي نصف المجال البصري في الجهة المقابلة (العمى الشقي المتماثل)، وأحيانًا دون أن يدرك المريض ذلك."
+		},
+		"pca_trunk": {
+			"from": "تفرّع basilar artery، حول midbrain.",
+			"supplies": "‏midbrain، وthalamus، والوجه السفلي من temporal lobe."
+		},
+		"pca_branches": {
+			"from": "‏posterior cerebral artery تحت occipital lobe.",
+			"supplies": "القشرة البصرية (calcarine branch من medial occipital artery) ومؤخرة parietal lobe."
+		},
+		"pcom": {
+			"from": "‏internal carotid، متجهًا إلى الخلف ليتصل مع posterior cerebral artery؛ جانبا circle of Willis.",
+			"supplies": "يصل الدوران الأمامي (السباتي) بالدوران الخلفي (القاعدي)؛ وله فروع صغيرة إلى thalamus وoptic tract.",
+			"injury": "أم الدم عليه قد تضغط على oculomotor nerve: جفن متدلٍّ، وحدقة متسعة، وعين منحرفة إلى الأسفل والخارج."
+		},
+		"cerebellar": {
+			"from": "ثلاثة أزواج: posterior inferior من vertebral arteries، وanterior inferior وsuperior من basilar.",
+			"supplies": "‏cerebellum، مع ما يجاور كلًّا منها من brainstem.",
+			"injury": "الانسداد يسبب دوارًا وقيئًا وخرقًا في الحركة في الجهة نفسها؛ وانسداد posterior inferior artery يسبب متلازمة النخاع المستطيل الجانبية (Wallenberg)."
+		},
+		"sca": {
+			"from": "أعلى basilar artery، تحت posterior cerebral مباشرة، متجهًا إلى الخلف حول midbrain.",
+			"supplies": "أعلى cerebellum وأعلى pons؛ وكثيرًا ما يكون الوعاء الذي يضغط على trigeminal nerve في ألم العصب ثلاثي التوائم."
+		},
+		"aica": {
+			"from": "الجزء السفلي من basilar artery، جانبيًا حول pons نحو internal acoustic meatus.",
+			"supplies": "الوجه السفلي الأمامي من cerebellum، وأسفل pons، والأذن الداخلية عبر labyrinthine artery.",
+			"injury": "السكتة فيه قد تسبب صممًا مفاجئًا مع الدوار."
+		},
+		"pica": {
+			"from": "‏vertebral artery قبيل اتحاده مع basilar، ملتفًا حول medulla.",
+			"supplies": "الوجه السفلي الخلفي من cerebellum وجانب medulla.",
+			"injury": "متلازمة النخاع المستطيل الجانبية (Wallenberg): دوار، وبحّة في الصوت، وصعوبة في البلع، ومتلازمة Horner، وفقدان الإحساس بالألم والحرارة في الوجه من الجهة نفسها وفي الجسم من الجهة المقابلة."
+		},
+		"ant_spinal": {
+			"from": "فرعان صغيران من vertebral arteries يتحدان في وعاء واحد، نازلًا على مقدمة الحبل الشوكي.",
+			"supplies": "الثلثان الأماميان من الحبل الشوكي على امتداده كله، وتعزّزه في الطريق segmental arteries.",
+			"injury": "متلازمة الشريان الشوكي الأمامي: شلل وفقدان الإحساس بالألم والحرارة تحت مستوى الإصابة، مع بقاء حسّ الوضعية سليمًا."
+		},
+		"dural_sinuses": {
+			"from": "قنوات بين طبقتي dura، بلا صمامات: superior sagittal sinus على طول الأعلى، وinferior sagittal sinus وstraight sinus في خط المنتصف، وtransverse sinus وsigmoid sinus حول المؤخرة، وcavernous sinuses بجانب الغدة النخامية. وتصب في internal jugular veins.",
+			"drains": "الدماغ (عبر cerebral veins)، والسحايا، وفروة الرأس عبر emissary veins؛ ويمتص superior sagittal sinus أيضًا السائل الدماغي الشوكي.",
+			"injury": "قد تتجلّط (خثار الجيوب الوريدية)، خصوصًا في فترة الحمل والولادة ومع حبوب منع الحمل: صداع، ونوبات تشنّج، وارتفاع الضغط داخل الجمجمة. وتنتشر العدوى إلى cavernous sinus من الوجه."
+		},
+		"sss": {
+			"from": "مقدمة الجمجمة، متجهًا إلى الخلف على طول الحافة العليا من falx حتى مؤخرة الجمجمة (confluence of sinuses)، حيث يتحول عادةً إلى right transverse sinus.",
+			"drains": "أعلى الدماغ والسائل الدماغي الشوكي (عبر arachnoid granulations).",
+			"injury": "الخثار هنا هو أشيع جلطات الجيوب الوريدية."
+		},
+		"iss": {
+			"from": "الحافة السفلية الحرة من falx، متجهًا إلى الخلف ليتحد مع great cerebral vein ويشكّلا straight sinus.",
+			"drains": "السطح الداخلي لنصفي الكرة المخية."
+		},
+		"straight_sinus": {
+			"from": "‏inferior sagittal sinus وgreat cerebral vein of Galen، متجهًا إلى الخلف على طول ملتقى falx وtentorium حتى confluence of sinuses.",
+			"drains": "عمق الدماغ: thalamus وbasal ganglia."
+		},
+		"transverse_sinus": {
+			"from": "‏confluence of sinuses في مؤخرة الجمجمة، جانبيًا في أخدود على occipital bone على طول حافة tentorium.",
+			"drains": "‏sagittal sinuses وstraight sinus، ومؤخرة الدماغ."
+		},
+		"sigmoid_sinus": {
+			"from": "‏transverse sinus، منحنيًا إلى الأسفل في أخدود على شكل S على الوجه الداخلي من mastoid part of the temporal bone حتى jugular foramen، حيث يصبح internal jugular vein.",
+			"drains": "كل الجيوب الأخرى في جهته.",
+			"injury": "قد تنتشر عدوى الأذن الوسطى عبر mastoid إليه (خثار الجيب السيني)."
+		},
+		"cavernous_sinus": {
+			"from": "على جانبي الغدة النخامية وجسم sphenoid، ويصرّف دمه إلى الخلف عبر petrosal sinuses. يمر عبره internal carotid وabducens nerve؛ وتقع الأعصاب III وIV وV1 وV2 في جداره.",
+			"drains": "محجر العين (ophthalmic veins)، والوجه (عبر angular vein)، والوجه السفلي للدماغ.",
+			"injury": "العدوى أو الجلطة هنا: عين متورمة جاحظة مع شلل عضلاتها. والتمزق في carotid داخله يسبب عينًا حمراء نابضة (ناسور سباتي كهفي)."
+		},
+		"intercavernous": {
+			"from": "عبر خط المنتصف أمام ساق الغدة النخامية وخلفها، يصل cavernous sinuses الاثنين في حلقة.",
+			"drains": "الغدة النخامية.",
+			"injury": "تعترض الطريق أثناء جراحة الغدة النخامية عبر الوتدي."
+		},
+		"petrosal_sinuses": {
+			"from": "مؤخرة cavernous sinus، على طول الحافة العليا (superior) والسفلى (inferior) من petrous temporal bone إلى transverse sinus وsigmoid sinus وjugular bulb.",
+			"drains": "‏cavernous sinus والأذن الداخلية.",
+			"injury": "تُؤخذ عينات من دم inferior petrosal sinuses للعثور على ورم في الغدة النخامية يرفع الكورتيزول فوق الحد بإنتاجه ACTH (داء Cushing)."
+		},
+		"occipital_sinus": {
+			"from": "مؤخرة foramen magnum، صاعدًا في falx cerebelli إلى confluence of sinuses.",
+			"drains": "مؤخرة cerebellum وvertebral venous plexus."
+		},
+		"basilar_plexus": {
+			"from": "شبكة على clivus (المنحدر خلف الغدة النخامية)، تصل inferior petrosal sinuses الاثنين.",
+			"drains": "‏cavernous sinuses، نزولًا إلى vertebral venous plexus."
+		},
+		"brachiocephalic_trunk": {
+			"from": "أول فروع aortic arch وأكبرها، يصعد إلى الأعلى واليمين خلف manubrium، وينقسم خلف right sternoclavicular joint.",
+			"supplies": "‏right subclavian artery (الذراع اليمنى) وright common carotid (الجهة اليمنى من الرأس والعنق). ولا نظير له في اليسار: إذ يخرج left carotid وleft subclavian من القوس مباشرة.",
+			"injury": "قد يتآكل بأنبوب فغر الرغامى: فيحدث نزف هائل في القصبة الهوائية."
+		},
+		"subclavian_a": {
+			"from": "الأيمن من brachiocephalic trunk، والأيسر من القوس مباشرة؛ يتقوّس فوق قبة الرئة والضلع الأول خلف scalenus anterior، ويصبح axillary artery عند الحافة الخارجية للضلع الأول.",
+			"supplies": "الذراع (باسم axillary artery)، والدماغ (vertebral artery)، وجدار الصدر (internal thoracic artery)، والغدة الدرقية والكتف (thyrocervical trunk)، وعمق العنق (costocervical trunk).",
+			"injury": "ينضغط بين الضلع الأول والترقوة في متلازمة مخرج الصدر. والتضيّق قرب بدايته قد يجعل الذراع تسحب الدم بالاتجاه المعاكس نزولًا في vertebral artery (متلازمة السرقة تحت الترقوية)."
+		},
+		"thoracic_aorta": {
+			"from": "القوس عند T4، نازلًا على يسار أجسام الفقرات خلف القلب والمريء، ويعبر الحجاب الحاجز عند T12.",
+			"supplies": "جدار الصدر (تسعة أزواج من posterior intercostal arteries، وsubcostal arteries)، والقصبات، والمريء، وpericardium، وأعلى الحجاب الحاجز (superior phrenic arteries).",
+			"injury": "قد يتمزق (تسلّخ) أو ينتفخ كالبالون (أم الدم)؛ والتسلّخ قد يقطع الفروع الذاهبة إلى الحبل الشوكي فيشلّ الساقين."
+		},
+		"post_intercostal_a": {
+			"from": "الوجه الخلفي من thoracic aorta، واحد لكل من المسافات التسع السفلى بين الأضلاع (أما الشريانان العلويان فمن costocervical trunk)؛ تجري في الأخدود تحت كل ضلع، والوريد فوقها والعصب تحتها.",
+			"supplies": "عضلات جدار الصدر وجلده، والأضلاع، والحبل الشوكي (spinal branches)، والثدي.",
+			"injury": "يُدخَل أنبوب تصريف الصدر فوق الضلع مباشرة لتفاديها. وتتضخم في تضيّق برزخ الأبهر، فتُحدث ثلمات في الأضلاع تظهر في صورة الأشعة السينية."
+		},
+		"sup_phrenic_a": {
+			"from": "الجزء السفلي من thoracic aorta، فروع صغيرة نازلة على الحجاب الحاجز.",
+			"supplies": "أعلى الحجاب الحاجز."
+		},
+		"internal_thoracic": {
+			"from": "‏subclavian artery، نازلًا خلف الغضاريف الضلعية على بعد عرض إصبع من حافة عظم القص، وينقسم عند المسافة السادسة بين الأضلاع إلى superior epigastric artery وmusculophrenic artery.",
+			"supplies": "جدار الصدر الأمامي (anterior intercostal branches)، والثدي، وpericardium، وأعلى جدار البطن (superior epigastric)، والحجاب الحاجز (musculophrenic).",
+			"injury": "الأيسر منهما هو الطُّعم المفضّل في مجازة الشرايين التاجية: يبقى متصلًا من أعلاه، ويُدار إلى الأسفل ويُخاط إلى anterior interventricular artery (LAD)، وكثيرًا ما يبقى مفتوحًا لعقود."
+		},
+		"int_thoracic_trunk": {
+			"from": "‏subclavian artery، نازلًا على الوجه الداخلي لمقدمة جدار الصدر.",
+			"supplies": "‏anterior intercostal branches إلى المسافات الأمامية بين الأضلاع والثدي."
+		},
+		"sup_epigastric_a": {
+			"from": "‏internal thoracic artery عند المسافة السادسة بين الأضلاع، نازلًا إلى rectus sheath.",
+			"supplies": "الجزء العلوي من rectus abdominis، ويلتقي مع inferior epigastric artery حول السرة."
+		},
+		"musculophrenic_a": {
+			"from": "‏internal thoracic artery، على طول الوجه الداخلي لحافة الأضلاع.",
+			"supplies": "المسافات السفلى بين الأضلاع والحجاب الحاجز."
+		},
+		"brachiocephalic_v": {
+			"from": "اتحاد internal jugular vein وsubclavian vein خلف sternoclavicular joint؛ الأيسر أطول، ويعبر خلف manubrium ليتحد مع الأيمن ويشكّلا superior vena cava.",
+			"drains": "جهة واحدة من الرأس والعنق والذراع لكل منهما، إضافةً إلى الغدة الدرقية (inferior thyroid veins)، وجدار الصدر (internal thoracic veins)، وvertebral veins.",
+			"injury": "قد ينضغط الأيسر بين عظم القص وaortic arch؛ وتمر القثاطر الوريدية المركزية عبر كليهما."
+		},
+		"subclavian_v": {
+			"from": "‏axillary vein باسمه الجديد عند الضلع الأول، أمام scalenus anterior (والشريان يجري خلفها)، ويتحد مع internal jugular ليشكّلا brachiocephalic vein.",
+			"drains": "الذراع، والكتف، وجدار الصدر؛ ويستقبل external jugular vein، وفي اليسار thoracic duct.",
+			"injury": "موضع تقليدي للقثاطر الوريدية المركزية (تحت الترقوة)؛ ويتجلّط بعد الاستعمال الشديد للذراع (Paget–Schroetter) أو حول سلك جهاز تنظيم ضربات القلب."
+		},
+		"azygos": {
+			"from": "في اليمين: azygos vein، من ascending lumbar veins وsubcostal veins صاعدًا على يمين العمود الفقري، متقوسًا فوق جذر الرئة اليمنى إلى superior vena cava. وفي اليسار: hemi-azygos vein (السفلي) وaccessory hemi-azygos vein (العلوي)، يعبران العمود الفقري ليتحدا مع azygos vein.",
+			"drains": "‏posterior intercostal veins في الجهتين، والمريء، والقصبات، وpericardium؛ وهو طريق التفافي بين inferior vena cava وsuperior vena cava.",
+			"injury": "إذا انسدّ inferior vena cava، حمل azygos system دم الجزء السفلي من الجسم إلى القلب. وتتضخم وصلاته مع أوردة المعدة عند أسفل المريء لتصبح دوالي في أمراض الكبد."
+		},
+		"azygos_v": {
+			"from": "‏right ascending lumbar vein وright subcostal vein، صاعدًا عبر الحجاب الحاجز بجانب aorta، ومتقوسًا ليصب في مؤخرة superior vena cava عند T4.",
+			"drains": "‏right posterior intercostal veins، وhemi-azygos veins، والمريء، والقصبات.",
+			"injury": "قوسه معلم في صور الأشعة السينية للصدر؛ ويتورّم حين ينسدّ superior vena cava أو inferior vena cava."
+		},
+		"hemiazygos_v": {
+			"from": "‏left ascending lumbar vein وleft subcostal vein، صاعدًا على يسار العمود الفقري، ويعبر خلف aorta عند T9 ليتحد مع azygos.",
+			"drains": "‏posterior intercostal veins السفلية في اليسار."
+		},
+		"acc_hemiazygos_v": {
+			"from": "‏intercostal veins العلوية في اليسار، نازلًا على يسار العمود الفقري، ويعبر إلى azygos عند T7–T8.",
+			"drains": "المسافات اليسرى بين الأضلاع من الرابعة إلى الثامنة."
+		},
+		"sup_intercostal_v": {
+			"from": "المسافات بين الأضلاع من الثانية إلى الرابعة؛ الأيمن إلى azygos، والأيسر فوق القوس إلى left brachiocephalic vein.",
+			"drains": "المسافات العليا بين الأضلاع."
+		},
+		"subcostal_v": {
+			"from": "المسافة تحت الضلع الثاني عشر، إلى azygos vein (يمينًا) أو hemi-azygos vein (يسارًا).",
+			"drains": "أدنى جزء من جدار الصدر."
+		},
+		"asc_lumbar_v": {
+			"from": "‏common iliac vein، صاعدًا على مقدمة transverse processes في الفقرات القطنية، ويصبح azygos vein (يمينًا) وhemi-azygos vein (يسارًا).",
+			"drains": "‏lumbar veins؛ وهو طريق التفافي طويل حين ينسدّ inferior vena cava."
+		},
+		"int_thoracic_v": {
+			"from": "مع internal thoracic artery، من musculophrenic veins وsuperior epigastric veins، صاعدًا إلى brachiocephalic vein.",
+			"drains": "مقدمة جدار الصدر، والثدي، وأعلى جدار البطن."
+		},
+		"sup_phrenic_v": {
+			"from": "أعلى الحجاب الحاجز، إلى azygos vein.",
+			"drains": "الحجاب الحاجز."
+		},
+		"abdominal_aorta": {
+			"from": "‏thoracic aorta، عبر الحجاب الحاجز عند T12، نازلًا على يسار خط المنتصف أمام العمود الفقري لينقسم عند L4 (مستوى السرة) إلى common iliac arteries الاثنين.",
+			"supplies": "ثلاثة فروع مفردة إلى القناة الهضمية (coeliac عند T12، وsuperior mesenteric عند L1، وinferior mesenteric عند L3)، وفروع مزدوجة إلى الغدتين الكظريتين والكليتين (L1–2) والغدد التناسلية، وإلى الحجاب الحاجز (inferior phrenic)، والجدار الخلفي (lumbar arteries)، وsacrum (median sacral).",
+			"injury": "ينتفخ مع التقدم في العمر ليشكّل أم الدم، تُحسّ ككتلة نابضة فوق السرة؛ وتمزّقها مميت عادةً، ولذلك تفحص بلدان كثيرة الرجال بدءًا من سن 65."
+		},
+		"celiac": {
+			"from": "مقدمة aorta تحت الحجاب الحاجز مباشرة (T12)، جذع طوله نحو 1 سم ينقسم فورًا إلى ثلاثة.",
+			"supplies": "المعي الأمامي (أسفل المريء، والمعدة، والنصف الأول من الاثني عشري، والكبد، والمرارة، والبنكرياس) والطحال، عبر left gastric artery وsplenic artery وcommon hepatic artery.",
+			"injury": "قد يضغطه median arcuate ligament في الحجاب الحاجز؛ وتنزف فروعه في القرحات الهضمية."
+		},
+		"celiac_trunk": {
+			"from": "‏aorta عند T12.",
+			"supplies": "ينقسم إلى left gastric artery وsplenic artery وcommon hepatic artery."
+		},
+		"left_gastric": {
+			"from": "‏coeliac trunk، صاعدًا إلى الوصل المعدي المريئي، ثم على طول الانحناء الصغير للمعدة.",
+			"supplies": "أسفل المريء والانحناء الصغير للمعدة، ويلتقي مع right gastric artery."
+		},
+		"splenic_a": {
+			"from": "‏coeliac trunk، متعرجًا إلى اليسار على طول أعلى البنكرياس حتى الطحال.",
+			"supplies": "الطحال، وجسم البنكرياس وذيله، والانحناء الكبير للمعدة (short gastric arteries وleft gastro-omental artery).",
+			"injury": "أكثر شرايين الجسم تعرجًا. وأم الدم فيه هي الأشيع بين أمهات الدم في شرايين القناة الهضمية، وقد تتمزق، خصوصًا في الحمل."
+		},
+		"hepatic_a": {
+			"from": "‏coeliac trunk، يتجه يمينًا على طول أعلى البنكرياس (common hepatic)، ثم يصعد في الحافة الحرة من الثرب الصغير (proper hepatic) مع القناة الصفراوية وportal vein، إلى الكبد.",
+			"supplies": "الكبد (ربع دمه لكن نحو نصف أكسجينه؛ ويأتي portal vein بالباقي)، والمرارة (cystic artery)، والمعدة (right gastric)، والاثنا عشري والبنكرياس (gastroduodenal).",
+			"injury": "يُضغط مع portal vein بملقط للسيطرة على نزف الكبد (مناورة Pringle)."
+		},
+		"gastroduodenal": {
+			"from": "‏common hepatic artery، نازلًا خلف الجزء الأول من الاثني عشري.",
+			"supplies": "الاثنا عشري ورأس البنكرياس (superior pancreaticoduodenal) والانحناء الكبير للمعدة (right gastro-omental).",
+			"injury": "قرحة الاثني عشري على الجدار الخلفي قد تتآكل حتى تبلغه: فيحدث نزف غزير جارف."
+		},
+		"sma": {
+			"from": "مقدمة aorta عند L1، تحت coeliac trunk مباشرة، نازلًا خلف البنكرياس وفوق الجزء الثالث من الاثني عشري إلى جذر المساريقا.",
+			"supplies": "المعي الأوسط: بقية الاثني عشري، والأمعاء الدقيقة كلها، والزائدة الدودية، والأعور، والقولون الصاعد، وثلثا القولون المستعرض.",
+			"injury": "جلطة فيه تقتل الأمعاء الدقيقة خلال ساعات (نقص التروية المساريقي: ألم شديد، مع قلة ما يُكتشف بالفحص). وقد يحصر أيضًا الاثني عشري أو left renal vein بينه وبين aorta."
+		},
+		"sma_trunk": {
+			"from": "‏aorta عند L1، منتشرًا كالمروحة في المساريقا.",
+			"supplies": "نحو 15 فرعًا إلى الصائم واللفائفي (ليست في هذا النموذج)، إضافةً إلى ileocolic artery وright colic artery وmiddle colic artery."
+		},
+		"ileocolic": {
+			"from": "أدنى الفروع اليمنى من superior mesenteric artery، نازلًا إلى الحفرة الحرقفية اليمنى.",
+			"supplies": "نهاية اللفائفي، والأعور، والزائدة الدودية (appendicular artery)، وبداية القولون الصاعد.",
+			"injury": "يُربط appendicular artery في استئصال الزائدة الدودية. وهو شريان انتهائي، ولذلك قد تفقد الزائدة المتورمة ترويتها الدموية فتموت وتنفجر."
+		},
+		"right_colic": {
+			"from": "الجهة اليمنى من superior mesenteric artery (وغالبًا من ileocolic)، عرضًا إلى القولون الصاعد.",
+			"supplies": "القولون الصاعد."
+		},
+		"middle_colic": {
+			"from": "مقدمة superior mesenteric artery تحت البنكرياس مباشرة، إلى مساريقا القولون المستعرض.",
+			"supplies": "القولون المستعرض؛ ويلتقي فرعه الأيسر مع left colic في marginal artery."
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "أول فروع superior mesenteric artery، يرجع صعودًا إلى رأس البنكرياس.",
+			"supplies": "رأس البنكرياس والجزء السفلي من الاثني عشري، ويتصل مع superior pancreaticoduodenal القادم من coeliac: وهذه هي الوصلة بين تروية المعي الأمامي وتروية المعي الأوسط."
+		},
+		"ima": {
+			"from": "مقدمة aorta عند L3، قبل تفرّعه ببضعة سنتيمترات، نازلًا ومتجهًا إلى اليسار خلف الصفاق.",
+			"supplies": "المعي الخلفي: الثلث الأخير من القولون المستعرض، والقولون النازل والسيني، وأعلى المستقيم، عبر left colic artery وsigmoid arteries وsuperior rectal artery.",
+			"injury": "القولون عند الثنية الطحالية، حيث تلتقي مناطق تروية superior mesenteric artery وinferior mesenteric artery، هو أول ما يتضرر حين ينخفض ضغط الدم (التهاب القولون الإقفاري)."
+		},
+		"ima_trunk": {
+			"from": "‏aorta عند L3.",
+			"supplies": "تخرج منه left colic artery وsigmoid arteries وsuperior rectal artery."
+		},
+		"left_colic": {
+			"from": "‏inferior mesenteric artery، صاعدًا ومتجهًا إلى اليسار؛ ينقسم إلى فرع صاعد إلى الثنية الطحالية وفرع نازل.",
+			"supplies": "القولون النازل والطرف الأيسر من القولون المستعرض."
+		},
+		"sigmoid_a": {
+			"from": "‏inferior mesenteric artery، من فرعين إلى أربعة فروع إلى مساريقا القولون السيني.",
+			"supplies": "القولون السيني."
+		},
+		"sup_rectal": {
+			"from": "امتداد inferior mesenteric artery، فوق left common iliac vessels إلى الحوض.",
+			"supplies": "أعلى المستقيم، ويلتقي مع middle rectal arteries وinferior rectal arteries؛ وفروعه تغذي الوسائد البواسيرية."
+		},
+		"marginal_a": {
+			"from": "سلسلة متصلة من الأقواس على طول الحافة الداخلية للقولون، تشكّلها colic arteries.",
+			"supplies": "القولون كله، ويصل بين superior mesenteric artery وinferior mesenteric artery بحيث يمكن لأحدهما أن يحل محل الآخر.",
+			"injury": "رقيق أو غائب عند الثنية الطحالية، وهي الجزء من القولون الأكثر عرضة للخطر حين ينخفض ضغط الدم."
+		},
+		"renal_a": {
+			"from": "جانبا aorta عند L1–2، تحت superior mesenteric artery مباشرة؛ الأيمن أطول ويمر خلف inferior vena cava. وينقسم كلٌّ منهما عند سرّة الكلية إلى فرعين أمامي وخلفي، ثم إلى segmental arteries.",
+			"supplies": "الكلية، والغدة الكظرية (inferior suprarenal artery)، والحالب. ويأخذان معًا خُمس نتاج القلب.",
+			"injury": "التضيّق (بسبب العصيدة، أو خلل التنسّج العضلي الليفي لدى الشابات) يسبب ارتفاع ضغط الدم وصغر الكلية."
+		},
+		"renal_a_trunk": {
+			"from": "‏aorta عند L1–2، خلف renal vein.",
+			"supplies": "ينقسم عند سرّة الكلية إلى فرعين أمامي وخلفي."
+		},
+		"renal_divisions": {
+			"from": "‏renal artery عند سرّة الكلية.",
+			"supplies": "يغذي الفرع الأمامي أربعًا من قطع الكلية الخمس، والفرع الخلفي القطعة الخلفية؛ وبينهما مستوى يكاد يخلو من الدم."
+		},
+		"intrarenal_a": {
+			"from": "الفرعان الأمامي والخلفي، في صورة segmental arteries ثم interlobar arteries بين الأهرامات الكلوية.",
+			"supplies": "يغذي كل segmental artery قطعة واحدة من الكلية، دون تداخل: وانسداد أحدها يقتل قطعته."
+		},
+		"gonadal_a": {
+			"from": "مقدمة aorta تحت renal arteries مباشرة؛ طويل ورفيع، ينزل على الجدار الخلفي فوق الحالب إلى deep inguinal ring ثم في الحبل المنوي إلى الخصية (وعند النساء يجري ovarian artery إلى المبيض في الحوض).",
+			"supplies": "الخصية والبربخ (والمبيض والأنبوب الرحمي عند النساء).",
+			"injury": "يُصرَّف لمف الخصية إلى العقد اللمفية بجانب aorta، على مسار هذا الشريان، ولذلك ينتشر ورم الخصية إلى هناك، لا إلى المغبن."
+		},
+		"inf_suprarenal": {
+			"from": "‏renal artery، صاعدًا إلى الغدة الكظرية.",
+			"supplies": "الغدة الكظرية (فوق الكلية)، مع superior suprarenal artery وmiddle suprarenal artery."
+		},
+		"inf_phrenic_a": {
+			"from": "‏aorta تحت الحجاب الحاجز مباشرة (أو coeliac trunk).",
+			"supplies": "الوجه السفلي للحجاب الحاجز، والغدة الكظرية (superior suprarenal artery)."
+		},
+		"lumbar_a": {
+			"from": "الوجه الخلفي من aorta، أربعة أزواج، تلتف حول جانبي الفقرات القطنية مثل intercostal arteries.",
+			"supplies": "عضلات الظهر، والحبل الشوكي وأغشيته، وجدار البطن.",
+			"injury": "قد تستمر في ملء كيس أم الدم بعد وضع طُعم دعامي (تسرّب داخلي من النوع II)."
+		},
+		"renal_v": {
+			"from": "سرّة كل كلية، أمام renal artery، إلى inferior vena cava عند L1–2. الأيسر أطول بثلاث مرات، ويعبر أمام aorta، بينه وبين superior mesenteric artery، ويستقبل left gonadal vein وleft suprarenal vein.",
+			"drains": "الكلية؛ وفي اليسار أيضًا الغدة التناسلية والغدة الكظرية.",
+			"injury": "قد ينضغط الأيسر بين aorta وsuperior mesenteric artery (متلازمة كسارة البندق)؛ وقد ينمو ورم الكلية على امتداده إلى inferior vena cava."
+		},
+		"intrarenal_v": {
+			"from": "بين الأهرامات الكلوية، وتتحد عند سرّة الكلية في renal vein.",
+			"drains": "الكلية."
+		},
+		"hepatic_v": {
+			"from": "ثلاثة أوردة كبيرة (أيمن وأوسط وأيسر) من أعلى الكبد، تصب رأسًا في inferior vena cava تحت الحجاب الحاجز مباشرة؛ ولا يقع أي جزء منها خارج الكبد.",
+			"drains": "الكبد: كل الدم الذي يجلبه portal vein وhepatic artery.",
+			"injury": "تنسدّ في متلازمة Budd–Chiari: كبد متورم مؤلم، وسائل في البطن."
+		},
+		"gonadal_v": {
+			"from": "الخصية، صاعدًا في الحبل المنوي باسم pampiniform plexus، ثم على طول الجدار الخلفي: الأيمن إلى inferior vena cava، والأيسر إلى left renal vein.",
+			"drains": "الخصية (وعند النساء يصرّف ovarian vein المبيض).",
+			"injury": "يصب الأيسر بزاوية قائمة في وريد ضغطه أعلى، ولذلك تقع معظم دوالي الخصية في اليسار."
+		},
+		"lumbar_v": {
+			"from": "الجدار الخلفي، أربعة أزواج، إلى مؤخرة inferior vena cava وascending lumbar veins.",
+			"drains": "عضلات الظهر وvertebral venous plexuses."
+		},
+		"portal": {
+			"from": "يتحد superior mesenteric vein وsplenic vein خلف عنق البنكرياس. ويصعد portal vein في الحافة الحرة من الثرب الصغير، خلف القناة الصفراوية وhepatic artery، وتنتهي فروعه في جيبانيات الكبد. وهو يصل بين شبكتين من الشعيرات (الأمعاء والكبد) ولا صمامات فيه.",
+			"drains": "القناة الهضمية كلها من أسفل المريء إلى أعلى المستقيم، إضافةً إلى الطحال والبنكرياس والمرارة: دم غني بالمغذيات يُنقل إلى الكبد لمعالجته.",
+			"injury": "يرفع تشمّع الكبد الضغط فيه (ارتفاع ضغط الدم البابي): فيسلك الدم طرقًا التفافية عبر دوالي في المريء (قد تنزف نزفًا مميتًا)، وحول السرة، وفي المستقيم، ويمتلئ البطن بالسائل (الاستسقاء)."
+		},
+		"portal_v": {
+			"from": "خلف عنق البنكرياس، صاعدًا 8 سم إلى باب الكبد، حيث ينقسم إلى فرعين أيمن وأيسر.",
+			"drains": "الأمعاء والطحال والبنكرياس، ويُوصل دمها إلى الكبد لمعالجته. مرسوم بالبنفسجي، وهو اللون المعتاد في رسم portal system.",
+			"injury": "تحويلة تُصنع عبر الكبد (TIPS) تصله بأحد hepatic veins لخفض الضغط البابي. وقد يتجلّط في تشمّع الكبد والتهاب البنكرياس."
+		},
+		"smv": {
+			"from": "الأمعاء الدقيقة والقولون الأيمن، صاعدًا في جذر المساريقا إلى يمين superior mesenteric artery، ويتحد مع splenic vein خلف البنكرياس.",
+			"drains": "الصائم، واللفائفي، والأعور، والزائدة الدودية، والقولون الصاعد والمستعرض، ورأس البنكرياس."
+		},
+		"splenic_v": {
+			"from": "الطحال، خلف البنكرياس (وهو أكثر استقامة من الشريان)، ليتحد مع superior mesenteric vein؛ ويستقبل عادةً inferior mesenteric vein.",
+			"drains": "الطحال، وجسم البنكرياس وذيله، والمعدة.",
+			"injury": "قد يجلّطه التهاب البنكرياس أو سرطان البنكرياس: فيتضخم الطحال وتظهر دوالي في المعدة وحدها."
+		},
+		"imv": {
+			"from": "أعلى المستقيم والقولون الأيسر، صاعدًا في اليسار خلف الصفاق إلى splenic vein (وأحيانًا superior mesenteric vein).",
+			"drains": "أعلى المستقيم، والقولون السيني والنازل."
+		},
+		"portal_tribs": {
+			"from": "مع الشرايين المرافقة: colic veins وsigmoid veins إلى mesenteric veins، وgastro-omental veins على طول الانحناء الكبير للمعدة إلى splenic vein وsuperior mesenteric vein.",
+			"drains": "القولون والمعدة."
+		},
+		"common_iliac_a": {
+			"from": "تفرّع aorta عند L4، نازلًا ومتجهًا إلى الخارج نحو 5 سم حتى حافة الحوض، حيث ينقسم أمام sacroiliac joint إلى external iliac artery وinternal iliac artery. ويعبر الحالب موضع التفرّع.",
+			"supplies": "لا شيء غير فرعيه الحرقفيين: الساق (external) والحوض (internal).",
+			"injury": "اللويحة هنا تسبب ألمًا في الإلية والفخذ عند المشي؛ ويمكن وضع دعامات فيه عبر المغبن."
+		},
+		"external_iliac_a": {
+			"from": "‏common iliac، على طول حافة الحوض فوق psoas ليمر تحت inguinal ligament، حيث يصبح femoral artery.",
+			"supplies": "الساق (باسم femoral artery)، إضافةً إلى inferior epigastric artery (جدار البطن) وdeep circumflex iliac artery (عظم الورك).",
+			"injury": "تضيّقه يسبب ألمًا في الفخذ عند المشي (العرج المتقطع) وضعفًا في نبض المغبن."
+		},
+		"internal_iliac": {
+			"from": "‏common iliac، نازلًا إلى الحوض أمام sacroiliac joint؛ ينقسم إلى قسم أمامي (الأعضاء والإلية والعجان) وقسم خلفي (الإلية والجدار الخلفي).",
+			"supplies": "المثانة، والمستقيم، والأعضاء التناسلية (الرحم والمهبل عند النساء)، والإلية (gluteal arteries)، والفخذ الداخلية (obturator)، والعجان (internal pudendal).",
+			"injury": "يُربط أو يُسدّ بلفائف معدنية لإيقاف نزف حوضي شديد، من كسر في الحوض أو بعد الولادة."
+		},
+		"int_iliac_trunk": {
+			"from": "‏common iliac عند حافة الحوض، 4 سم داخل الحوض.",
+			"supplies": "القسم الأمامي: أعضاء الحوض، وobturator، وinternal pudendal، وinferior gluteal. القسم الخلفي: iliolumbar، وlateral sacral، وsuperior gluteal."
+		},
+		"sup_gluteal_a": {
+			"from": "القسم الخلفي من internal iliac، خارجًا من الحوض عبر greater sciatic foramen فوق piriformis.",
+			"supplies": "‏gluteus medius وgluteus minimus، وtensor fasciae latae، ومفصل الورك.",
+			"injury": "يتمزق في كسور الحوض. وتُعطى الحقن في الجزء العلوي الخارجي من الإلية لتبقى بعيدة عنه وعن sciatic nerve."
+		},
+		"inf_gluteal_a": {
+			"from": "القسم الأمامي من internal iliac، خارجًا عبر greater sciatic foramen تحت piriformis مع sciatic nerve.",
+			"supplies": "‏gluteus maximus، ومؤخرة الورك، وأعلى hamstrings."
+		},
+		"obturator_a": {
+			"from": "القسم الأمامي من internal iliac، على طول الجدار الجانبي للحوض، ويخرج عبر obturator canal.",
+			"supplies": "العضلات المقرِّبة في الفخذ الداخلية، ورأس femur (عبر ligament of the head).",
+			"injury": "لدى ما يصل إلى ثلث الناس يخرج بدلًا من ذلك من inferior epigastric artery ويعبر عظم العانة (‎“corona mortis”‎)، وهذا خطر في جراحة الفتق وجراحة الحوض."
+		},
+		"int_pudendal_a": {
+			"from": "القسم الأمامي من internal iliac، خارجًا من الحوض تحت piriformis، ملتفًا حول ischial spine، وداخلًا إلى العجان عبر lesser sciatic foramen.",
+			"supplies": "العجان: القناة الشرجية، وعضلات العجان وجلده، والنسيج الناعظ في القضيب أو البظر."
+		},
+		"iliolumbar_a": {
+			"from": "القسم الخلفي من internal iliac، راجعًا صعودًا إلى خارج الحوض خلف psoas.",
+			"supplies": "‏iliacus والحفرة الحرقفية (iliac branch)، وpsoas وquadratus lumborum (lumbar branch)، والقناة الشوكية (spinal branch)."
+		},
+		"penile_a": {
+			"from": "‏internal pudendal artery في العجان: deep artery إلى وسط كل corpus cavernosum، وdorsal artery على طول أعلى القضيب.",
+			"supplies": "النسيج الناعظ (deep arteries، التي تتسع فيحدث الانتصاب) والجلد والحشفة (dorsal arteries).",
+			"injury": "أدوية ضعف الانتصاب تُرخي العضلات الملساء في هذه الشرايين؛ وتضيّق الشرايين سبب شائع لضعف الانتصاب."
+		},
+		"inf_epigastric_a": {
+			"from": "‏external iliac فوق inguinal ligament مباشرة، صاعدًا ومتجهًا إلى الداخل خلف rectus abdominis ليلتقي مع superior epigastric.",
+			"supplies": "الجزء السفلي من rectus abdominis وجدار البطن.",
+			"injury": "المعلم الذي يميّز أنواع الفتق الإربي: الفتق المباشر يبرز على جهته الداخلية (الإنسية)، وغير المباشر على جهته الخارجية (الوحشية). وقد يصيبه منفذ تنظير بطني موضوع في مكان خاطئ."
+		},
+		"median_sacral": {
+			"from": "الوجه الخلفي من aorta فوق تفرّعه مباشرة، نازلًا في خط المنتصف فوق sacrum.",
+			"supplies": "‏sacrum، وcoccyx، ومؤخرة المستقيم."
+		},
+		"common_iliac_v": {
+			"from": "اتحاد external iliac vein وinternal iliac vein أمام sacroiliac joint؛ ويتحد common iliac veins الاثنان عند L5، خلف right common iliac artery، ليشكّلا inferior vena cava.",
+			"drains": "الساق والحوض في جهة واحدة.",
+			"injury": "يضغط right common iliac artery الأيسرَ منهما على العمود الفقري (متلازمة May–Thurner)، وهذا أحد أسباب كون خثار الأوردة العميقة أشيع في الساق اليسرى."
+		},
+		"external_iliac_v": {
+			"from": "‏femoral vein باسمه الجديد تحت inguinal ligament، على طول حافة الحوض في الجهة الداخلية من الشريان.",
+			"drains": "الساق والجزء السفلي من جدار البطن (inferior epigastric vein)."
+		},
+		"internal_iliac_v": {
+			"from": "روافد من أعضاء الحوض والإلية والعجان تتحد خلف internal iliac artery في جذع قصير يتحد مع external iliac vein.",
+			"drains": "المثانة، والمستقيم، والبروستاتا أو الرحم والمهبل، والإلية (gluteal veins)، والعجان (internal pudendal vein). وتتصل ضفائره مع vertebral veins.",
+			"injury": "قد يصل سرطان البروستاتا إلى العمود الفقري عبر وصلاته الخالية من الصمامات مع vertebral veins."
+		},
+		"int_iliac_v_trunk": {
+			"from": "ضفائر الحوض، ويتحد مع external iliac عند حافة الحوض.",
+			"drains": "الحوض."
+		},
+		"gluteal_v": {
+			"from": "الإلية، راجعةً إلى الداخل عبر greater sciatic foramen مع gluteal arteries.",
+			"drains": "عضلات الإلية ومؤخرة الفخذ."
+		},
+		"int_pudendal_v": {
+			"from": "العجان، راجعًا على طول internal pudendal artery إلى الحوض.",
+			"drains": "القناة الشرجية، والعجان، والأوردة العميقة للقضيب أو البظر."
+		},
+		"lateral_sacral_v": {
+			"from": "مقدمة sacrum، مع lateral sacral arteries.",
+			"drains": "‏sacral canal وضفيرتها الوريدية."
+		},
+		"iliolumbar_v": {
+			"from": "الحفرة الحرقفية وأسفل الظهر، إلى common iliac vein.",
+			"drains": "‏iliacus وpsoas وquadratus lumborum."
+		},
+		"penile_v": {
+			"from": "على طول أعلى القضيب: deep dorsal vein تحت اللفافة العميقة إلى prostatic plexus، وsuperficial dorsal veins في الجلد إلى external pudendal veins.",
+			"drains": "النسيج الناعظ (الوريد العميق) والجلد (الأوردة السطحية).",
+			"injury": "‏deep dorsal vein هو ما تسدّه الحلقة الضاغطة للحفاظ على الانتصاب."
+		},
+		"inf_epigastric_v": {
+			"from": "مع inferior epigastric artery خلف rectus، إلى external iliac vein.",
+			"drains": "الجزء السفلي من جدار البطن."
+		},
+		"axillary": {
+			"from": "‏subclavian artery باسمه الجديد عند الحافة الخارجية للضلع الأول، عبر الإبط خلف pectoralis minor (الذي يقسمه إلى ثلاثة أجزاء)، حتى الحافة السفلى من teres major حيث يصبح brachial artery. وتلتف حوله حبال brachial plexus.",
+			"supplies": "منطقة الكتف: جدار الصدر والثدي (thoraco-acromial artery وlateral thoracic artery)، ولوح الكتف (subscapular artery)، ومفصل الكتف وdeltoid (circumflex humeral arteries).",
+			"injury": "يتمزق أو يتمطّط في خلع الكتف وكسور عنق humerus؛ وتتيح scapular anastomosis للدم أن يلتف حول الانسداد."
+		},
+		"axillary_trunk": {
+			"from": "‏subclavian عند الضلع الأول، نازلًا في الإبط حتى teres major.",
+			"supplies": "ستة فروع، ثم brachial artery."
+		},
+		"thoracoacromial": {
+			"from": "الجزء الثاني من axillary artery، يخترق clavipectoral fascia وينقسم فورًا إلى أربعة.",
+			"supplies": "‏pectoral muscles (pectoral branches)، وdeltoid، وacromion، والترقوة."
+		},
+		"lateral_thoracic_a": {
+			"from": "الجزء الثاني من axillary artery، نازلًا على جانب الصدر على طول pectoralis minor.",
+			"supplies": "‏serratus anterior، وpectoral muscles، وجانب الثدي."
+		},
+		"subscapular_a": {
+			"from": "الجزء الثالث من axillary artery، وهو أكبر فروعه، نازلًا على طول subscapularis.",
+			"supplies": "‏subscapularis، ومؤخرة لوح الكتف (circumflex scapular artery، عبر triangular space)، وlatissimus dorsi (thoracodorsal artery).",
+			"injury": "يغذي thoracodorsal artery شريحة latissimus dorsi المستخدمة في إعادة بناء الثدي."
+		},
+		"circumflex_humeral": {
+			"from": "الجزء الثالث من axillary artery، حول surgical neck في humerus؛ الخلفي أكبر ويجري مع axillary nerve.",
+			"supplies": "‏deltoid، ومفصل الكتف، ورأس humerus.",
+			"injury": "يتمزق مع axillary nerve في كسور surgical neck."
+		},
+		"suprascapular_a": {
+			"from": "‏thyrocervical trunk، متجهًا إلى الخلف عبر العنق فوق suprascapular ligament (والعصب يمر تحته) إلى مؤخرة لوح الكتف.",
+			"supplies": "‏supraspinatus وinfraspinatus ومفصل الكتف؛ وهو جزء من scapular anastomosis."
+		},
+		"brachial": {
+			"from": "‏axillary artery باسمه الجديد عند teres major، نازلًا في الجهة الداخلية من العضد مع median nerve، أمام المرفق تحت bicipital aponeurosis، وينقسم عند عنق radius إلى radial artery وulnar artery.",
+			"supplies": "العضد: triceps ومؤخرة العضد (deep brachial artery)، وbiceps وbrachialis، وhumerus والمرفق (collateral arteries).",
+			"injury": "يضغطه كُمّ قياس ضغط الدم؛ ويُحسّ نبضه في الجهة الداخلية من المرفق. ويتضرر في الكسور فوق اللقمتين عند الأطفال: يد باردة، وتقفّع Volkmann إذا فات اكتشافه."
+		},
+		"brachial_trunk": {
+			"from": "‏axillary artery، نازلًا في الجهة الداخلية من العضد حتى ثنية المرفق.",
+			"supplies": "العضد، ثم radial artery وulnar artery."
+		},
+		"deep_brachial": {
+			"from": "‏brachial artery قرب بدايته، ملتفًا حلزونيًا حول مؤخرة humerus في radial groove مع radial nerve.",
+			"supplies": "‏triceps ومؤخرة العضد؛ وينتهي باسم radial collateral artery وmiddle collateral artery عند المرفق."
+		},
+		"collateral_a": {
+			"from": "‏brachial artery وdeep brachial artery فوق المرفق، وتلتقي مع recurrent branches القادمة من الأسفل.",
+			"supplies": "مفصل المرفق، وطريق التفافي حوله، بحيث يحتفظ الساعد بترويته حين يكون المرفق مثنيًا."
+		},
+		"cephalic_v": {
+			"from": "الطرف الخارجي من dorsal venous network في اليد، صاعدًا في جهة الإبهام من الساعد، ثم الجهة الخارجية من العضد، ثم الأخدود بين deltoid وpectoralis major، ويغوص تحت الترقوة إلى axillary vein.",
+			"drains": "الجهة الخارجية من اليد والساعد والعضد.",
+			"injury": "يُستعمل للقنيات الوريدية في الساعد ولنواسير الغسيل الكلوي عند الرسغ؛ وdeltopectoral groove هو حيث تدخل أسلاك جهاز تنظيم ضربات القلب."
+		},
+		"basilic_v": {
+			"from": "الطرف الداخلي من dorsal venous network، صاعدًا في جهة الخنصر من الساعد والجهة الداخلية من العضد، ويخترق اللفافة العميقة في منتصف الطريق ليتحد مع brachial veins ويشكّلا axillary vein.",
+			"drains": "الجهة الداخلية من اليد والساعد والعضد.",
+			"injury": "الأكبر والأكثر استقامة بين الوريدين: يُستعمل لقثاطر PICC (القثاطر المركزية المُدخلة من وريد طرفي) ولنواسير العضد."
+		},
+		"median_cubital": {
+			"from": "وصلة قصيرة عبر مقدمة المرفق من cephalic vein إلى basilic vein، تستقر على bicipital aponeurosis.",
+			"drains": "يصل بين الجهازين السطحيين.",
+			"injury": "وريد تحاليل الدم والتبرع بالدم: كبير، وثابت، وbicipital aponeurosis تفصله عن brachial artery."
+		},
+		"axillary_v": {
+			"from": "اتحاد basilic vein وbrachial veins عند teres major، صاعدًا عبر الإبط في الجهة الداخلية من الشريان، ويصبح subclavian vein عند الضلع الأول.",
+			"drains": "الذراع كلها (ويستقبل cephalic vein قرب نهايته) وجانب الصدر.",
+			"injury": "يحدّد الحد الأعلى لاستئصال العقد اللمفية من الإبط في جراحة سرطان الثدي. وقد يتجلّط حول القثاطر وأسلاك جهاز تنظيم ضربات القلب."
+		},
+		"brachial_v": {
+			"from": "اتحاد radial veins وulnar veins عند المرفق، وريدان على جانبي brachial artery، إلى axillary vein.",
+			"drains": "الأجزاء العميقة من العضد."
+		},
+		"circumflex_humeral_v": {
+			"from": "حول عنق humerus مع الشرايين، إلى axillary vein.",
+			"drains": "الكتف."
+		},
+		"subscapular_v": {
+			"from": "مع subscapular artery وفروعه، إلى axillary vein.",
+			"drains": "مؤخرة لوح الكتف وlatissimus."
+		},
+		"lateral_thoracic_v": {
+			"from": "نازلًا على جانب الصدر، إلى axillary vein.",
+			"drains": "جانب الصدر والثدي."
+		},
+		"suprascapular_v": {
+			"from": "مع suprascapular artery، إلى external jugular vein أو subclavian vein.",
+			"drains": "مؤخرة لوح الكتف."
+		},
+		"radial": {
+			"from": "الفرع الطرفي الأصغر من brachial artery، نازلًا في جهة الإبهام من الساعد تحت brachioradialis، عبر الرسغ (حيث يُحسّ النبض)، ثم يلتف إلى الخلف تحت أوتار الإبهام عبر snuffbox، ويمر بين first metacarpal وsecond metacarpal إلى راحة اليد ليشكّل deep palmar arch.",
+			"supplies": "جهة الإبهام من الساعد، والرسغ (carpal branches)، وظهر اليد (dorsal carpal arch)، وعمق راحة اليد (deep palmar arch، مع palmar metacarpal arteries).",
+			"injury": "النبض المعتاد، يُحسّ عند الرسغ؛ والشريان المستعمل لغازات الدم وقسطرة القلب ونواسير الغسيل الكلوي. ويتحقق اختبار Allen من أن ulnar artery وحده يكفي لتروية اليد قبل استعمال radial."
+		},
+		"radial_trunk": {
+			"from": "‏brachial artery عند المرفق، نازلًا في جهة الإبهام من الساعد.",
+			"supplies": "جهة الإبهام من الساعد، ثم راحة اليد باسم deep palmar arch."
+		},
+		"palmar_carpal_r": {
+			"from": "‏radial artery عند الرسغ، عبر مقدمة عظام الرسغ.",
+			"supplies": "مفصل الرسغ، ويلتقي مع palmar carpal branch من ulnar."
+		},
+		"dorsal_carpal_arch": {
+			"from": "‏radial artery في snuffbox مع فروع من ulnar artery وinterosseous arteries، عبر ظهر الرسغ.",
+			"supplies": "ظهر الرسغ، وظهور الأصابع عبر dorsal metacarpal arteries."
+		},
+		"deep_palmar_arch": {
+			"from": "‏radial artery لدى دخوله راحة اليد، مع الفرع العميق من ulnar؛ أقرب إلى الرسغ من superficial palmar arch بعرض إصبع، على metacarpals تحت أوتار العضلات المثنية.",
+			"supplies": "‏palmar metacarpal arteries، التي تتصل مع common palmar digital arteries، والإبهام والسبابة (princeps pollicis وradialis indicis)."
+		},
+		"ulnar": {
+			"from": "الفرع الطرفي الأكبر من brachial artery، نازلًا في العمق في جهة الخنصر من الساعد مع ulnar nerve، عبر الرسغ بجانب pisiform (قناة Guyon)، إلى راحة اليد باسم superficial palmar arch.",
+			"supplies": "عمق الساعد (common interosseous artery)، والرسغ، ومعظم الأصابع (superficial palmar arch وcommon palmar digital arteries وproper palmar digital arteries).",
+			"injury": "يتضرر من استعمال قاعدة راحة اليد كمطرقة (متلازمة مطرقة ألية الخنصر): يتجلّط الشريان، ويصبح البنصر والخنصر باردين شاحبين مؤلمين."
+		},
+		"ulnar_trunk": {
+			"from": "‏brachial artery عند المرفق، نازلًا في الجهة الداخلية من الساعد.",
+			"supplies": "الساعد، ثم superficial palmar arch."
+		},
+		"ulnar_recurrent": {
+			"from": "‏ulnar artery تحت المرفق مباشرة، راجعًا صعودًا إلى الجهة الداخلية من المفصل.",
+			"supplies": "المرفق، ويلتقي مع ulnar collateral arteries."
+		},
+		"common_interosseous": {
+			"from": "‏ulnar artery تحت المرفق مباشرة، جذع قصير ينقسم إلى anterior interosseous artery وposterior interosseous artery.",
+			"supplies": "عمق الساعد على جانبي interosseous membrane."
+		},
+		"post_interosseous": {
+			"from": "‏common interosseous artery، متجهًا إلى الخلف فوق الحافة العليا من interosseous membrane؛ ويعود فرعه الراجع صعودًا إلى المرفق.",
+			"supplies": "العضلات الباسطة في الساعد."
+		},
+		"dorsal_carpal_u": {
+			"from": "‏ulnar artery عند الرسغ، ملتفًا إلى الخلف حتى dorsal carpal arch.",
+			"supplies": "ظهر الرسغ والخنصر."
+		},
+		"superficial_palmar_arch": {
+			"from": "‏ulnar artery في راحة اليد، ويكمله فرع من radial؛ تحت palmar fascia مباشرة، عند مستوى الثنية الجلدية للإبهام الممدود.",
+			"supplies": "ثلاثة common palmar digital arteries إلى الثنيات بين الأصابع، تنقسم إلى proper digital arteries على طول الأصابع.",
+			"injury": "ينقطع في جروح راحة اليد: والقوس المقطوع ينزف من طرفيه، لأنه يُغذّى من الجهتين."
+		},
+		"digital_a_hand": {
+			"from": "‏palmar arches (palmar digital arteries، واحد على كل جانب من كل إصبع) وdorsal carpal arch (dorsal metacarpal arteries وdorsal digital arteries).",
+			"supplies": "الأصابع: والراحية منها هي المصدر الرئيسي لترويتها، وتجري بجانب digital nerves.",
+			"injury": "يكفي أحد palmar digital arteries الاثنين لإبقاء الإصبع حيًّا، ولذلك يصل الجراحون الذين يعيدون زرع إصبع مبتور (إعادة الزرع) واحدًا منهما على الأقل."
+		},
+		"forearm_deep_v": {
+			"from": "أزواج من الأوردة (venae comitantes) ترافق radial artery وulnar artery، من palmar venous arches صعودًا إلى المرفق، حيث تتحد في brachial veins.",
+			"drains": "عمق الساعد واليد."
+		},
+		"median_antebrachial_v": {
+			"from": "‏palmar venous plexus، صاعدًا في منتصف مقدمة الساعد إلى basilic vein أو median cubital vein.",
+			"drains": "راحة اليد ومقدمة الساعد."
+		},
+		"dorsal_venous_network": {
+			"from": "اتحاد dorsal digital veins على ظهر اليد في شبكة تصبح cephalic vein في جهة الإبهام وbasilic vein في جهة الخنصر.",
+			"drains": "الأصابع وظهر اليد.",
+			"injury": "موضع شائع للقنية الوريدية: أوردتها سهلة الرؤية، لكنها تتحرك وتتكدّم بسهولة."
+		},
+		"palmar_venous": {
+			"from": "مع palmar arterial arches، من palmar digital veins، إلى radial veins وulnar veins.",
+			"drains": "راحة اليد والأصابع."
+		},
+		"femoral": {
+			"from": "‏external iliac artery باسمه الجديد لدى مروره تحت inguinal ligament، عند mid-inguinal point (في منتصف المسافة بين pubic symphysis والنقطة الأمامية من عظم الورك)؛ نازلًا في femoral triangle (العصب ثم الشريان ثم الوريد، من الخارج إلى الداخل) ثم adductor canal، وعبر adductor hiatus ليصبح popliteal artery.",
+			"supplies": "الفخذ: deep femoral artery (معظم عضلات الفخذ وfemur)، وcircumflex femoral arteries (الورك)، وفروع صغيرة إلى جلد المغبن وأسفل البطن.",
+			"injury": "نبض المغبن؛ والشريان الذي يُثقب لتصوير الأوعية وقسطرة القلب. وكثيرًا ما ينسدّ في adductor canal، خصوصًا لدى المدخنين: ألم في الربلة عند المشي (العرج المتقطع)."
+		},
+		"femoral_trunk": {
+			"from": "‏external iliac تحت inguinal ligament، نازلًا في الفخذ حتى adductor hiatus.",
+			"supplies": "‏deep femoral artery والفخذ؛ ثم popliteal artery."
+		},
+		"deep_femoral": {
+			"from": "الوجه الخلفي من femoral artery على بعد 4 سم تحت inguinal ligament، نازلًا خلفه بين pectineus وadductor longus.",
+			"supplies": "معظم الفخذ: العضلات المقرِّبة، وhamstrings (perforating arteries)، وfemur، إضافةً إلى circumflex femoral arteries.",
+			"injury": "يُبقي الساق حية حين ينسدّ femoral artery في موضع أدنى؛ وينزف بغزارة في كسور جسم femur."
+		},
+		"circumflex_femoral": {
+			"from": "‏deep femoral artery (وأحيانًا femoral)، حول عنق femur: الإنسي إلى الخلف بين pectineus وiliopsoas، والوحشي إلى الخارج تحت sartorius.",
+			"supplies": "مفصل الورك ورأس femur وعنقه (الإنسي في الغالب، عبر retinacular arteries الصاعدة على العنق)؛ والوحشي يغذي quadriceps والركبة (الفرع النازل).",
+			"injury": "الكسر المتبدّل في عنق femur يمزّق retinacular arteries، وقد يموت الرأس (النخر اللاوعائي)، ولذلك يُستبدل الرأس غالبًا لدى كبار السن بدلًا من تثبيته بالبراغي."
+		},
+		"perforating_a": {
+			"from": "‏deep femoral artery، ثلاثة أو أربعة فروع تخترق adductor magnus قريبًا من femur.",
+			"supplies": "‏hamstrings ومؤخرة الفخذ، وجسم femur."
+		},
+		"superficial_femoral_br": {
+			"from": "‏femoral artery تحت inguinal ligament مباشرة، فروع صغيرة صاعدة فوق الرباط ومتجهة إلى الداخل.",
+			"supplies": "جلد أسفل البطن (superficial epigastric) وجلد المغبن والأعضاء التناسلية (external pudendal arteries)."
+		},
+		"femoral_v": {
+			"from": "‏popliteal vein باسمه الجديد عند adductor hiatus، صاعدًا في adductor canal خلف الشريان، وعبر femoral triangle في جهته الداخلية، ويصبح external iliac vein تحت inguinal ligament. ويستقبل deep femoral vein وgreat saphenous vein.",
+			"drains": "الساق كلها.",
+			"injury": "خثار الأوردة العميقة الذي يبلغه هو الأكثر احتمالًا للانتقال إلى الرئتين. ويُستعمل للقثاطر الوريدية المركزية في الطوارئ، إلى الداخل مباشرة من نبض femoral artery."
+		},
+		"deep_femoral_v": {
+			"from": "‏perforating veins وcircumflex veins في الفخذ، إلى femoral vein تحت المغبن مباشرة.",
+			"drains": "عمق الفخذ."
+		},
+		"great_saphenous": {
+			"from": "الطرف الداخلي من dorsal venous arch في القدم، أمام الكعب الداخلي، صاعدًا في الجهة الداخلية من الساق على بعد عرض كفّ خلف الرضفة، ثم في الجهة الداخلية من الفخذ، عبر saphenous opening في اللفافة إلى femoral vein على بعد 4 سم تحت inguinal ligament.",
+			"drains": "جلد الجهة الداخلية من الساق والفخذ، وأسفل البطن، والأعضاء التناسلية (عبر روافده عند المغبن).",
+			"injury": "أطول وريد في الجسم، ويُؤخذ لطعوم مجازة القلب. وفشل صماماته يسبب الدوالي. وعند الكاحل يمكن فتحه للوصول الوريدي في الطوارئ؛ ويجري saphenous nerve بجانبه."
+		},
+		"circumflex_femoral_v": {
+			"from": "حول عنق femur مع الشرايين، إلى deep femoral vein أو femoral vein.",
+			"drains": "منطقة الورك."
+		},
+		"external_pudendal_v": {
+			"from": "الأعضاء التناسلية والمغبن، إلى great saphenous vein قرب نهايته.",
+			"drains": "جلد الأعضاء التناسلية وأسفل البطن."
+		},
+		"superficial_epigastric_v": {
+			"from": "الجزء السفلي من جدار البطن، إلى great saphenous vein عند saphenous opening.",
+			"drains": "جلد أسفل البطن؛ ويتصل مع أوردة الصدر، وعبر السرة مع portal system."
+		},
+		"perforating_v": {
+			"from": "أوردة قصيرة تمر عبر اللفافة العميقة من الأوردة السطحية (جهازا great saphenous وsmall saphenous) إلى الأوردة العميقة، ولها صمامات لا تسمح بالجريان إلا إلى الداخل.",
+			"drains": "الدم من الأوردة السطحية إلى الأوردة العميقة.",
+			"injury": "‏perforating veins المسرِّبة تدفع الدم إلى الخارج فتسبب الدوالي وقرحات الساق."
+		},
+		"popliteal_a": {
+			"from": "‏femoral artery باسمه الجديد عند adductor hiatus، نازلًا مباشرة في مؤخرة الركبة بوصفه أعمق ما في popliteal fossa (الشريان ثم الوريد ثم العصب، من العمق إلى السطح)، وينقسم عند الحافة السفلى من popliteus إلى anterior tibial artery وposterior tibial artery.",
+			"supplies": "مفصل الركبة (خمسة genicular arteries) وعضلات الربلة (sural arteries).",
+			"injury": "يصعب جسّ نبضه. وأم الدم هنا هي الأشيع في الأطراف، وقد تتجلّط فتقطع الدم عن أسفل الساق. ويتمزق في خلع الركبة."
+		},
+		"genicular_a": {
+			"from": "‏popliteal artery: زوجان علوي وسفلي (إنسي ووحشي) يلتفان حول الركبة، والأوسط يدخل المفصل؛ وتلتقي في شبكة فوق الرضفة (patellar anastomosis)، مع descending genicular artery من femoral.",
+			"supplies": "مفصل الركبة، وcruciate ligaments (middle genicular)، والرضفة؛ وطريق التفافي حول popliteal artery حين تكون الركبة مثنية."
+		},
+		"anterior_tibial": {
+			"from": "الفرع الطرفي الأصغر من popliteal artery، يتجه إلى الأمام عبر فجوة في أعلى interosseous membrane، وينزل على مقدمته بين tibialis anterior وextensor hallucis longus، عبر الكاحل ليصبح dorsalis pedis.",
+			"supplies": "مقدمة قصبة الساق (حجيرة العضلات الباسطة) والكاحل.",
+			"injury": "حجيرته (مقدمة قصبة الساق) هي الأكثر إصابة بمتلازمة الحجيرة بعد كسر قصبة الساق. والعلامة المبكرة ألم شديد يزداد عند مطّ أصابع القدم؛ ويبقى النبض محسوسًا عادةً."
+		},
+		"post_tibial": {
+			"from": "الفرع الطرفي الأكبر من popliteal artery، نازلًا في مؤخرة الربلة تحت soleus مع tibial nerve، ثم خلف الكعب الداخلي بين أوتار العضلات المثنية (والعصب خلفه مباشرة)، وينقسم تحت flexor retinaculum إلى medial plantar artery وlateral plantar artery.",
+			"supplies": "مؤخرة الربلة (والجهة الخارجية من الربلة عبر fibular artery)، والعقب (calcaneal branches)، وباطن القدم.",
+			"injury": "يُحسّ في منتصف المسافة بين الكعب الداخلي وAchilles tendon؛ وهو أحد نبضي القدم اللذين يُفحصان لدى مرضى السكري والمدخنين."
+		},
+		"post_tibial_trunk": {
+			"from": "‏popliteal artery تحت popliteus، نازلًا في الربلة حتى ما خلف الكعب الداخلي.",
+			"supplies": "الربلة، ثم plantar arteries."
+		},
+		"calcaneal_pt": {
+			"from": "‏posterior tibial artery فوق الكاحل مباشرة، متجهًا إلى الخلف حتى العقب.",
+			"supplies": "وسادة العقب وجلده.",
+			"injury": "حين يكون posterior tibial artery مريضًا، تلتئم قرحة العقب التئامًا سيئًا."
+		},
+		"fibular_a": {
+			"from": "‏posterior tibial artery تحت الركبة مباشرة، نازلًا في مؤخرة الربلة قريبًا من fibula تحت flexor hallucis longus، وينتهي في calcaneal branches تذهب إلى الجهة الخارجية من العقب.",
+			"supplies": "الجهة الخارجية من الربلة (العضلات الشظوية، عبر الحاجز)، وfibula، والجهة الخارجية من العقب؛ ويغذي فرعٌ ثاقب مقدمة الكاحل.",
+			"injury": "كثيرًا ما يكون آخر شريان يبقى مفتوحًا في ساق المصاب بالسكري؛ وتُرفع عليه شريحة fibula لإعادة بناء الفك."
+		},
+		"dorsalis_pedis": {
+			"from": "‏anterior tibial artery باسمه الجديد عند الكاحل، فوق ظهر القدم إلى الخارج مباشرة من وتر extensor hallucis longus، ثم بين first metatarsal وsecond metatarsal (deep plantar artery) ليكمل plantar arch.",
+			"supplies": "ظهر القدم (lateral tarsal artery وarcuate artery، وdorsal metatarsal arteries وdorsal digital arteries) وplantar arch.",
+			"injury": "نبض القدم الآخر، يُحسّ على ظهر القدم بجانب وتر إبهام القدم؛ ولدى بعض الأصحاء لا يمكن جسّه إطلاقًا."
+		},
+		"dp_trunk": {
+			"from": "‏anterior tibial عند الكاحل، فوق ظهر القدم.",
+			"supplies": "يعطي lateral tarsal artery وarcuate artery، ثم يغوص إلى باطن القدم."
+		},
+		"lateral_tarsal": {
+			"from": "‏dorsalis pedis قرب الكاحل، متجهًا إلى الخارج تحت العضلة الباسطة القصيرة لأصابع القدم.",
+			"supplies": "عظام رصغ القدم الخارجية، وextensor digitorum brevis."
+		},
+		"arcuate_a": {
+			"from": "‏dorsalis pedis عند قاعدة metatarsals، منحنيًا إلى الخارج فوقها؛ وتجري dorsal metatarsal arteries المتفرعة منه إلى الثنيات بين أصابع القدم وتنقسم إلى dorsal digital arteries.",
+			"supplies": "ظهر القدم وظهور أصابع القدم."
+		},
+		"deep_plantar_a": {
+			"from": "نهاية dorsalis pedis، نازلًا مباشرة بين first metatarsal وsecond metatarsal إلى باطن القدم.",
+			"supplies": "يكمل plantar arch بالاتصال مع lateral plantar artery، ويغذي إبهام القدم."
+		},
+		"plantar": {
+			"from": "انقسام posterior tibial artery تحت flexor retinaculum خلف الكعب الداخلي: medial plantar artery على طول الجهة الداخلية من باطن القدم، وlateral plantar artery عرضًا إلى الجهة الخارجية ثم منحنيًا راجعًا إلى الداخل باسم plantar arch، وينضم إليه deep plantar artery من ظهر القدم.",
+			"supplies": "باطن القدم وأصابعها: يعطي plantar arch فروع plantar metatarsal arteries التي تنقسم إلى digital arteries في أصابع القدم.",
+			"injury": "يتغذى باطن القدم من posterior tibial artery، ولذلك حين ينسدّ هذا الشريان (كما يحدث كثيرًا في السكري) تلتئم قرحات باطن القدم التئامًا ضعيفًا."
+		},
+		"medial_plantar_a": {
+			"from": "‏posterior tibial artery تحت flexor retinaculum، وهو الفرع الأصغر، على طول الجهة الداخلية من باطن القدم تحت abductor hallucis.",
+			"supplies": "الجهة الداخلية من باطن القدم وإبهام القدم."
+		},
+		"lateral_plantar_a": {
+			"from": "‏posterior tibial artery، وهو الفرع الأكبر، مائلًا عبر باطن القدم إلى قاعدة fifth metatarsal، ثم منحنيًا إلى الداخل باسم plantar arch.",
+			"supplies": "الجهة الخارجية من باطن القدم والأصابع الصغيرة؛ وplantar arch."
+		},
+		"plantar_arch": {
+			"from": "‏lateral plantar artery منحنيًا عبر قواعد metatarsals، ويكمله deep plantar artery؛ تجري أربعة plantar metatarsal arteries إلى الأمام، وتتصل مع نظيراتها الظهرية (perforating branches)، وتنقسم إلى common plantar digital arteries وproper plantar digital arteries.",
+			"supplies": "أصابع القدم ومقدمة باطن القدم."
+		},
+		"popliteal_v": {
+			"from": "اتحاد anterior tibial veins وposterior tibial veins عند الحافة السفلى من popliteus، صاعدًا عبر popliteal fossa بين الشريان (في العمق) وtibial nerve (في السطح)، ويصبح femoral vein عند adductor hiatus. ويستقبل small saphenous vein.",
+			"drains": "الساق كلها تحت الركبة.",
+			"injury": "أحد الأوردة العميقة التي تُفحص بالموجات فوق الصوتية بحثًا عن جلطة (خثار الأوردة العميقة)؛ وقد يضغط عليه كيس Baker."
+		},
+		"small_saphenous": {
+			"from": "الطرف الخارجي من dorsal venous arch، خلف الكعب الخارجي، صاعدًا في خط منتصف الربلة مع sural nerve، ويخترق اللفافة لينتهي في popliteal vein خلف الركبة.",
+			"drains": "جلد الجهة الخارجية من القدم ومؤخرة الربلة.",
+			"injury": "فشل صماماته يسبب الدوالي في مؤخرة الربلة؛ وsural nerve المجاور له معرّض للخطر حين يُنزع الوريد."
+		},
+		"deep_leg_v": {
+			"from": "أزواج من الأوردة ترافق anterior tibial artery وposterior tibial artery وfibular artery، من القدم صعودًا لتتحد في popliteal vein؛ ذات صمامات، وتعصرها مضخة عضلات الربلة فتفرغها مع كل خطوة.",
+			"drains": "عمق الربلة والقدم.",
+			"injury": "حيث يبدأ خثار الأوردة العميقة عادةً (في الربلة، بعد قلة الحركة، أو الجراحة، أو الرحلات الجوية الطويلة، أو مع حبوب منع الحمل)؛ والجلطات التي تمتد صعودًا إلى ما فوق الركبة قد تنتقل إلى الرئتين."
+		},
+		"genicular_v": {
+			"from": "حول الركبة مع genicular arteries، إلى popliteal vein.",
+			"drains": "مفصل الركبة."
+		},
+		"dorsal_venous_arch": {
+			"from": "اتحاد dorsal digital veins وmetatarsal veins لأصابع القدم في قوس فوق metatarsals على ظهر القدم؛ يصبح طرفه الداخلي great saphenous vein، وطرفه الخارجي small saphenous vein.",
+			"drains": "أصابع القدم وظهر القدم.",
+			"injury": "مرئي على ظهر القدم، ويُستعمل للقنيات الوريدية حين تتعذر أوردة الذراع."
+		},
+		"plantar_v": {
+			"from": "‏plantar digital veins وmetatarsal veins إلى قوس أخمصي عميق، ثم medial plantar veins وlateral plantar veins خلف الكعب الداخلي إلى posterior tibial veins.",
+			"drains": "باطن القدم.",
+			"injury": "‏plantar venous plexus مضخة: تنعصر مع كل خطوة فتدفع الدم صعودًا في الساق، وهذا أحد أسباب كون المشي يساعد على الوقاية من خثار الأوردة العميقة."
+		}
+	}
+}

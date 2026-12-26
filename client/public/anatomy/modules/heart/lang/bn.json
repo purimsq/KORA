@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "3D হৃৎপিণ্ড আর রক্তনালি। ঘোরাতে টানুন, জুম করতে স্ক্রল বা পিঞ্চ করুন, বেছে নিতে কোনো নালিতে ক্লিক করুন।",
+		"loading_name": "হৃৎপিণ্ড ও রক্তনালি",
+		"sub": "হৃৎপিণ্ড আর তার রক্তনালি শিখুন",
+		"review_hint": "নাম দেখতে যেকোনো নালিতে ক্লিক করুন।",
+		"voice_title": "ভয়েস কমান্ড (V), শুধু ইংরেজিতে। একটি অংশের নাম বলুন, যেমন “heart”, “left arm”, “head” বা “whole body”।",
+		"layer_2": "ধমনি",
+		"layer_3": "ভালভ",
+		"layer_1_title": "ধমনি, শিরা আর হৃৎপিণ্ড",
+		"layer_2_title": "শিরা লুকান: ধমনি আর হৃৎপিণ্ডের দেয়াল",
+		"layer_3_title": "নালি আর হৃৎপিণ্ডের দেয়াল লুকান: ভেতরের ভালভ আর papillary muscles",
+		"xray_title": "সবকিছুর ভেতর দিয়ে দেখুন আর নিচের নালিতে ক্লিক করুন (X)",
+		"peel_title": "কোনো নালি লুকিয়ে তার নিচে কী চলে গেছে দেখতে তাতে ক্লিক করুন। Shift-ক্লিকেও একই হয়।",
+		"bones_title": "যে কঙ্কাল আর মস্তিষ্কের ভেতর দিয়ে নালি যায় তা দেখান বা লুকান (B)",
+		"view_hint_narrow": "জুম শুধু ক্যামেরা সরায়; কুইজ চলতে থাকে। এক্স-রে দিয়ে সামনের যেকোনো কিছুর ভেতর দিয়ে নালিতে চাপ দিতে পারেন। লুকানোর মোড যে নালিতে চাপ দেন সেটি লুকায়।",
+		"bones": "নালি",
+		"set_names": "প্রধান 81",
+		"set_all": "সব 250",
+		"set_hint_names": "যে 81টি অংশ শারীরস্থানের কোর্সে নাম ধরে শেখানো হয়: প্রকোষ্ঠ আর ভালভ, বড় রক্তনালি, আর মাথা, ধড় আর হাত-পায়ের প্রধান ধমনি ও শিরা। নালির যেকোনো শাখা সেই নালি হিসেবে গোনা হয়।",
+		"set_hint_all": "মডেলের প্রতিটি নালি, শাখা আর ভালভের পাল্লা, মোট 250টি, একে একে জিজ্ঞাসা করা হয়।",
+		"find_bone": "নালি খুঁজুন",
+		"search_ph": "যেমন aorta, jugular, femoral",
+		"what_all": "সব 250-এ যাওয়া",
+		"what_names": "প্রধান 81-এ যাওয়া",
+		"ctx_cns": "এটি {name}। Brain Atlas-এ এর অংশগুলো আছে।",
+		"ctx_organ": "এটি {name}। এটি নালিগুলোর একটি নয়।",
+		"ctx_other": "এটি নালিগুলোর একটি নয়।",
+		"thats_the_reveal": "এটি {name}। জ্বলজ্বলে অংশে ক্লিক করুন।",
+		"zoom_heart": "হৃৎপিণ্ড",
+		"zoom_brain": "মস্তিষ্ক",
+		"zoom_thigh": "ঊরু",
+		"zoom_face": "মুখমণ্ডল",
+		"one_hand": [
+			"বাম হাতের নিচের অংশ ও হাত",
+			"ডান হাতের নিচের অংশ ও হাত"
+		],
+		"voice_listening": "শুনছি… বলুন “heart”, “left arm”, “head”, “whole body”",
+		"study_meta": "{n}-এর মধ্যে {i} · এগোতে ← →, যেকোনো নালিতে ক্লিক করুন, মুছতে Esc",
+		"peek_meta": "প্রধান সেটে নেই: এটি নিয়ে প্রশ্ন পেতে নালি সব 250-এ বদলান · তালিকায় ফিরতে ← →",
+		"no_bones": "এই বাছাইয়ে কোনো নালি নেই",
+		"reveal_eyebrow": "এই যে। জ্বলজ্বলে অংশে ক্লিক করুন",
+		"hint_study": "তীর দিয়ে প্রতিটি নালি পার হন, বা নাম, কোথা থেকে আসে আর কী সরবরাহ বা নিষ্কাশন করে দেখতে যেকোনোটিতে ক্লিক করুন। Esc বাছাই মুছে দেয়। কোনো স্কোর নেই।",
+		"hint_practice": "প্রতিটি নালি খুঁজুন। ভুলগুলো কয়েকটি প্রশ্ন পরে ফিরে আসে যতক্ষণ না ঠিক হয়। ছোট নালি সরু: একটু পাশে ক্লিক করলেও লাগবে। ভালভ হৃৎপিণ্ডের ভেতরে: এক্স-রে বা ভালভ স্তর ব্যবহার করুন।",
+		"hint_test": "প্রতিটি নালি একবার, সময় ধরে, সাহায্য ছাড়া। আপনার সেরা স্কোর এই ব্রাউজারে রাখা হয়।",
+		"hints_hint_on": "নাম বলে নালিটি কী করে, যেমন “Radial artery (কবজির নাড়ি)” আর “Median cubital vein (কনুইয়ে রক্ত পরীক্ষার শিরা)”।",
+		"hints_hint_off": "শুধু শারীরস্থানিক নাম, যেমন “Radial artery” আর “Median cubital vein”।",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> জুম (বামের জন্য আবার, তারপর ডান) · <kbd>Esc</kbd> বাছাই মুছুন, তারপর জুম আউট · <kbd>V</kbd> ভয়েস কমান্ড · <kbd>L</kbd> স্তর · <kbd>H</kbd> ইঙ্গিত · <kbd>X</kbd> এক্স-রে · <kbd>B</kbd> হাড় · <kbd>C</kbd> পরিষ্কার দৃশ্য · <kbd>R</kbd> দৃশ্য রিসেট",
+		"peel_on": "লুকানোর মোড চালু: নালিতে ক্লিক করলে সেটি লুকায়।",
+		"layer_toast": [
+			"সব: ধমনি, শিরা আর হৃৎপিণ্ড",
+			"ধমনি আর হৃৎপিণ্ড: শিরা লুকানো",
+			"ভালভ: শুধু হৃৎপিণ্ডের ভেতর"
+		],
+		"drains": "নিষ্কাশন করে:",
+		"receives": "গ্রহণ করে:",
+		"sends": "পাম্প করে:",
+		"between": "মাঝে:"
+	},
+	"units": {
+		"ra": [
+			"Right atrium (শরীর থেকে নীল (অশুদ্ধ) রক্ত নেয়)",
+			"Right atrium"
+		],
+		"rv": [
+			"Right ventricle (ফুসফুসে পাম্প করে)",
+			"Right ventricle"
+		],
+		"la": [
+			"Left atrium (ফুসফুস থেকে লাল (বিশুদ্ধ) রক্ত নেয়)",
+			"Left atrium"
+		],
+		"lv": [
+			"Left ventricle (পুরো শরীরে পাম্প করে; সবচেয়ে পুরু দেয়াল)",
+			"Left ventricle"
+		],
+		"pap_ant_rv": [
+			"Anterior papillary muscle of the right ventricle",
+			"Anterior papillary muscle of right ventricle"
+		],
+		"pap_inf_rv": [
+			"Inferior papillary muscle of the right ventricle",
+			"Inferior papillary muscle of right ventricle"
+		],
+		"pap_sept_rv": [
+			"Septal papillary muscle of the right ventricle",
+			"Septal papillary muscle of right ventricle"
+		],
+		"pap_inf_lv": [
+			"Inferior papillary muscle of the left ventricle",
+			"Inferior papillary muscle of left ventricle"
+		],
+		"leaflet_lc": [
+			"Left coronary leaflet of the aortic valve",
+			"Left coronary leaflet"
+		],
+		"leaflet_rc": [
+			"Right coronary leaflet of the aortic valve",
+			"Right coronary leaflet"
+		],
+		"leaflet_nc": [
+			"Non-coronary leaflet of the aortic valve (পেছনেরটি)",
+			"Non-coronary leaflet"
+		],
+		"pv_ant": [
+			"Anterior leaflet of the pulmonary valve",
+			"Anterior semilunar leaflet of pulmonary valve"
+		],
+		"pv_left": [
+			"Left leaflet of the pulmonary valve",
+			"Left semilunar leaflet of pulmonary valve"
+		],
+		"pv_right": [
+			"Right leaflet of the pulmonary valve",
+			"Right semilunar leaflet of pulmonary valve"
+		],
+		"tri_septal": [
+			"Septal leaflet of the tricuspid valve",
+			"Septal leaflet of tricuspid valve"
+		],
+		"tri_inf": [
+			"Inferior (posterior) leaflet of the tricuspid valve",
+			"Inferior leaflet of tricuspid valve"
+		],
+		"mitral_post": [
+			"Posterior leaflet of the mitral valve",
+			"Posterior leaflet of mitral valve"
+		],
+		"lca_main": [
+			"Left coronary artery (বাম প্রধান কাণ্ড)",
+			"Left coronary artery"
+		],
+		"lad": [
+			"Anterior interventricular artery (LAD, “widow-maker”)",
+			"Anterior interventricular artery (LAD)"
+		],
+		"cx": [
+			"Circumflex artery (হৃৎপিণ্ডের বাম দিক ঘিরে জড়ায়)",
+			"Circumflex artery"
+		],
+		"rca": [
+			"Right coronary artery (ডান দিক আর নিচের দিক; হৃৎপিণ্ডের pacemaker)",
+			"Right coronary artery"
+		],
+		"coronary_sinus": [
+			"Coronary sinus (হৃৎপিণ্ডের নিজের শিরার রক্ত ডান atrium-এ জমা করে)",
+			"Coronary sinus"
+		],
+		"great_cardiac_v": [
+			"Great cardiac vein (LAD-এর সঙ্গে চলে, তারপর ঘুরে পেছনে)",
+			"Great cardiac vein"
+		],
+		"middle_cardiac_v": [
+			"Middle cardiac vein (ventricles-এর মাঝের পেছনের খাঁজ)",
+			"Middle cardiac vein"
+		],
+		"inf_lv_v": [
+			"Inferior vein of the left ventricle (posterior vein)",
+			"Inferior vein of left ventricle"
+		],
+		"asc_aorta": [
+			"Ascending aorta (প্রথম অংশ; coronary arteries ছাড়ে)",
+			"Ascending aorta"
+		],
+		"aortic_arch": [
+			"Aortic arch (মাথা আর বাহুর দিকে তিনটি শাখা ছাড়ে)",
+			"Aortic arch"
+		],
+		"pulmonary_trunk": [
+			"Pulmonary trunk (ডান ventricle থেকে নীল রক্ত; বামে আর ডানে ভাগ হয়)",
+			"Pulmonary trunk"
+		],
+		"pulm_artery": [
+			"Pulmonary artery (প্রতিটি ফুসফুসে একটি)",
+			"Pulmonary artery"
+		],
+		"lobar_pa": [
+			"Lobar arteries of the right lung (superior, middle, inferior)",
+			"Lobar arteries of right lung"
+		],
+		"segmental_pa": [
+			"Segmental pulmonary arteries (ফুসফুসের প্রতিটি segment-এ একটি)",
+			"Segmental pulmonary arteries"
+		],
+		"sup_pv": [
+			"Superior pulmonary vein"
+		],
+		"inf_pv": [
+			"Inferior pulmonary vein"
+		],
+		"segmental_pv": [
+			"Branches of the pulmonary veins (ফুসফুসের প্রতিটি segment-এ একটি)",
+			"Segmental pulmonary veins"
+		],
+		"svc": [
+			"Superior vena cava (মাথা আর বাহু থেকে রক্ত ফেরায়)",
+			"Superior vena cava"
+		],
+		"ivc": [
+			"Inferior vena cava (diaphragm-এর নিচ থেকে রক্ত ফেরায়)",
+			"Inferior vena cava"
+		],
+		"common_carotid": [
+			"Common carotid artery (ঘাড়ের নাড়ি)",
+			"Common carotid artery"
+		],
+		"ext_carotid": [
+			"External carotid artery (মুখমণ্ডল, মাথার ত্বক, চোয়াল)",
+			"External carotid artery"
+		],
+		"int_carotid": [
+			"Internal carotid artery (মস্তিষ্ক আর চোখে; ঘাড়ে কোনো শাখা নেই)",
+			"Internal carotid artery"
+		],
+		"vertebral_a": [
+			"Vertebral artery (ঘাড়ের কশেরুকার ছিদ্র দিয়ে ওপরে মস্তিষ্কে)",
+			"Vertebral artery"
+		],
+		"asc_pharyngeal": [
+			"Ascending pharyngeal artery (গলা; carotid-এর সবচেয়ে সরু শাখা)",
+			"Ascending pharyngeal artery"
+		],
+		"thyrocervical_trunk": [
+			"Thyrocervical trunk (subclavian থেকে বেরোনো ছোট কাণ্ড)",
+			"Thyrocervical trunk"
+		],
+		"inferior_thyroid": [
+			"Inferior thyroid artery (thyroid আর parathyroids)",
+			"Inferior thyroid artery"
+		],
+		"transverse_cervical": [
+			"Transverse cervical artery (ঘাড়ের আড়াআড়ি trapezius-এ)",
+			"Transverse cervical artery"
+		],
+		"costocervical": [
+			"Costocervical trunk (ঘাড়ের গভীর পেশি আর ওপরের দুটি পাঁজরের ফাঁক)",
+			"Costocervical trunk"
+		],
+		"int_jugular": [
+			"Internal jugular vein (মস্তিষ্কের প্রধান নিষ্কাশন, carotid-এর পাশে)",
+			"Internal jugular vein"
+		],
+		"ext_jugular": [
+			"External jugular vein (যেটি ঘাড়ের পাশে দেখা যায়)",
+			"External jugular vein"
+		],
+		"ant_jugular": [
+			"Anterior jugular vein (ঘাড়ের সামনে)",
+			"Anterior jugular vein"
+		],
+		"vertebral_v": [
+			"Vertebral vein (vertebral artery-র সঙ্গে)",
+			"Vertebral vein"
+		],
+		"sup_thyroid_v": [
+			"Superior thyroid vein"
+		],
+		"lingual_v": [
+			"Lingual vein (জিভ)",
+			"Lingual vein"
+		],
+		"facial_a_trunk": [
+			"Facial artery (masseter-এর সামনে চোয়ালে অনুভব করা যায়)",
+			"Facial artery"
+		],
+		"labial_a": [
+			"Labial arteries (ঠোঁট)",
+			"Labial arteries"
+		],
+		"angular_a": [
+			"Angular artery (facial artery-র শেষ, নাক আর চোখের পাশে)",
+			"Angular artery"
+		],
+		"submental_a": [
+			"Submental artery (থুতনির নিচে)",
+			"Submental artery"
+		],
+		"stemporal_trunk": [
+			"Superficial temporal artery (রগের ওপর; কানের সামনে অনুভব করা যায়)",
+			"Superficial temporal artery"
+		],
+		"frontal_branch": [
+			"Frontal branch of the superficial temporal artery (কপাল)",
+			"Frontal branch of superficial temporal artery"
+		],
+		"transverse_facial": [
+			"Transverse facial artery (গালের আড়াআড়ি, গালের হাড়ের নিচে)",
+			"Transverse facial artery"
+		],
+		"occipital_a": [
+			"Occipital artery (মাথার ত্বকের পেছন)",
+			"Occipital artery"
+		],
+		"maxillary_trunk": [
+			"Maxillary artery (চোয়ালের সন্ধির পেছনে, মুখমণ্ডলের গভীরে)",
+			"Maxillary artery"
+		],
+		"inferior_alveolar": [
+			"Inferior alveolar artery (চোয়ালের ভেতর দিয়ে নিচের দাঁত আর থুতনিতে)",
+			"Inferior alveolar artery"
+		],
+		"deep_temporal": [
+			"Deep temporal arteries (temporalis পেশি)",
+			"Deep temporal arteries"
+		],
+		"buccal_a": [
+			"Buccal artery (গাল)",
+			"Buccal artery"
+		],
+		"post_sup_alveolar": [
+			"Posterior superior alveolar artery (ওপরের পেছনের দাঁত)",
+			"Posterior superior alveolar artery"
+		],
+		"infraorbital": [
+			"Infra-orbital artery (গাল আর ওপরের সামনের দাঁত)",
+			"Infra-orbital artery"
+		],
+		"palatine_a": [
+			"Palatine arteries (মুখের তালু)",
+			"Palatine arteries"
+		],
+		"sphenopalatine": [
+			"Sphenopalatine artery (নাক; নাক দিয়ে রক্ত পড়ার ধমনি)",
+			"Sphenopalatine artery"
+		],
+		"pterygoid_canal_a": [
+			"Artery of the pterygoid canal",
+			"Artery of pterygoid canal"
+		],
+		"middle_meningeal": [
+			"Middle meningeal artery (dura; কপালের পাশে খুলি ভাঙলে ছিঁড়ে যায়)",
+			"Middle meningeal artery"
+		],
+		"ophthalmic_trunk": [
+			"Ophthalmic artery (internal carotid-এর প্রথম শাখা, চোখের কোটরে)",
+			"Ophthalmic artery"
+		],
+		"central_retinal": [
+			"Central retinal artery (retina-র একমাত্র রক্ত সরবরাহ)",
+			"Central retinal artery"
+		],
+		"ciliary_a": [
+			"Ciliary arteries (চোখের গোলকের দেয়াল)",
+			"Ciliary arteries"
+		],
+		"lacrimal_a": [
+			"Lacrimal artery (অশ্রুগ্রন্থি)",
+			"Lacrimal artery"
+		],
+		"ethmoidal_a": [
+			"Ethmoidal arteries (নাকের ছাদ)",
+			"Ethmoidal arteries"
+		],
+		"supraorbital_a": [
+			"Supra-orbital artery (কপাল, চোখের কোটরের ওপর দিয়ে বাইরে)",
+			"Supra-orbital artery"
+		],
+		"supratrochlear_a": [
+			"Supratrochlear artery (কপাল, মাঝরেখার কাছে)",
+			"Supratrochlear artery"
+		],
+		"facial_v_trunk": [
+			"Facial vein (facial artery-র সঙ্গে চলে, কোনো ভালভ ছাড়া)",
+			"Facial vein"
+		],
+		"angular_v": [
+			"Angular vein (চোখের ভেতরের কোণ; cavernous sinus-এর সঙ্গে যুক্ত)",
+			"Angular vein"
+		],
+		"labial_v": [
+			"Labial veins (ঠোঁট)",
+			"Labial veins"
+		],
+		"submental_v": [
+			"Submental vein (থুতনির নিচে)",
+			"Submental vein"
+		],
+		"retromandibular_v": [
+			"Retromandibular vein (চোয়ালের পেছনে, parotid গ্রন্থির ভেতরে)",
+			"Retromandibular vein"
+		],
+		"stemporal_v": [
+			"Superficial temporal veins (রগ)",
+			"Superficial temporal veins"
+		],
+		"maxillary_v": [
+			"Maxillary veins (মুখমণ্ডলের গভীর অংশ)",
+			"Maxillary veins"
+		],
+		"occipital_v": [
+			"Occipital vein (মাথার ত্বকের পেছন)",
+			"Occipital vein"
+		],
+		"post_auricular_v": [
+			"Posterior auricular vein (কানের পেছনে)",
+			"Posterior auricular vein"
+		],
+		"ophthalmic_v": [
+			"Ophthalmic veins (চোখের কোটর থেকে cavernous sinus)",
+			"Ophthalmic veins"
+		],
+		"basilar": [
+			"Basilar artery (দুই vertebral মিলে, pons-এর নিচ দিয়ে চলে)",
+			"Basilar artery"
+		],
+		"pontine_branches": [
+			"Pontine branches of the basilar artery (pons-এ ঢোকা ছোট ডালপালা)",
+			"Pontine branches of basilar artery"
+		],
+		"aca_trunk": [
+			"Anterior cerebral artery (গোলার্ধের মাঝ দিয়ে সামনে আর ওপরে)",
+			"Anterior cerebral artery"
+		],
+		"pericallosal": [
+			"Pericallosal artery (corpus callosum-এর ওপর বরাবর)",
+			"Pericallosal artery"
+		],
+		"callosomarginal": [
+			"Callosomarginal artery (frontal lobe-এর ভেতরের পৃষ্ঠ)",
+			"Callosomarginal artery"
+		],
+		"orbitofrontal_a": [
+			"Orbitofrontal branches (frontal lobe-এর নিচের দিক)",
+			"Orbitofrontal branches of anterior cerebral artery"
+		],
+		"acom": [
+			"Anterior communicating artery (দুই anterior cerebral-এর মাঝে ছোট সংযোগ; aneurysm-এর সবচেয়ে সাধারণ জায়গা)",
+			"Anterior communicating artery"
+		],
+		"mca_m1": [
+			"Middle cerebral artery, M1 segment (কাণ্ড, sylvian fissure পর্যন্ত)",
+			"Middle cerebral artery (M1)"
+		],
+		"mca_m2": [
+			"Middle cerebral artery, M2 segment (insular শাখা, sylvian fissure-এর গভীরে)",
+			"Middle cerebral artery (M2)"
+		],
+		"mca_m3": [
+			"Middle cerebral artery, M3 segment (fissure থেকে বেরিয়ে পৃষ্ঠে)",
+			"Middle cerebral artery (M3)"
+		],
+		"mca_cortical": [
+			"Cortical branches of the middle cerebral artery (frontal, parietal আর temporal)",
+			"Cortical branches of middle cerebral artery"
+		],
+		"striate": [
+			"Lenticulostriate arteries (ছোট গভীর শাখা; উচ্চ রক্তচাপে এগুলো থেকেই রক্তক্ষরণ হয়)",
+			"Lateral striate branches"
+		],
+		"pca_trunk": [
+			"Posterior cerebral artery (midbrain ঘিরে মস্তিষ্কের পেছনে)",
+			"Posterior cerebral artery"
+		],
+		"pca_branches": [
+			"Occipital branches of the posterior cerebral artery (দৃষ্টির cortex)",
+			"Occipital branches of posterior cerebral artery"
+		],
+		"pcom": [
+			"Posterior communicating artery (carotid আর basilar তন্ত্রকে জোড়ে)",
+			"Posterior communicating artery"
+		],
+		"sca": [
+			"Superior cerebellar artery (cerebellum-এর ওপরের দিক)",
+			"Superior cerebellar artery"
+		],
+		"aica": [
+			"Anterior inferior cerebellar artery (AICA; cerebellum-এর সামনের নিচের দিক, অন্তঃকর্ণ)",
+			"Anterior inferior cerebellar artery"
+		],
+		"pica": [
+			"Posterior inferior cerebellar artery (PICA; cerebellum-এর পেছন আর medulla-র পাশ)",
+			"Posterior inferior cerebellar artery"
+		],
+		"ant_spinal": [
+			"Anterior spinal artery (সুষুম্নাকাণ্ডের সামনে দিয়ে নিচে)",
+			"Anterior spinal artery"
+		],
+		"sss": [
+			"Superior sagittal sinus (খুলির ওপর বরাবর, সামনে থেকে পেছনে)",
+			"Superior sagittal sinus"
+		],
+		"iss": [
+			"Inferior sagittal sinus (falx-এর নিচের কিনারা)",
+			"Inferior sagittal sinus"
+		],
+		"straight_sinus": [
+			"Straight sinus (inferior sagittal-কে খুলির পেছনের সঙ্গে জোড়ে)",
+			"Straight sinus"
+		],
+		"transverse_sinus": [
+			"Transverse sinus (খুলির পেছন বরাবর পাশের দিকে)",
+			"Transverse sinus"
+		],
+		"sigmoid_sinus": [
+			"Sigmoid sinus (S-বাঁক নিয়ে নিচে internal jugular vein-এ)",
+			"Sigmoid sinus"
+		],
+		"cavernous_sinus": [
+			"Cavernous sinus (pituitary-র পাশে; carotid আর চোখের স্নায়ু এর ভেতর দিয়ে যায়)",
+			"Cavernous sinus"
+		],
+		"intercavernous": [
+			"Intercavernous sinuses (pituitary ঘিরে দুই cavernous sinus-কে জোড়ে)",
+			"Intercavernous sinuses"
+		],
+		"petrosal_sinuses": [
+			"Petrosal sinuses (petrous হাড় বরাবর)",
+			"Petrosal sinuses"
+		],
+		"occipital_sinus": [
+			"Occipital sinus (ছোট, খুলির মেঝের পেছনে)",
+			"Occipital sinus"
+		],
+		"basilar_plexus": [
+			"Basilar venous plexus (clivus-এর ওপর জাল)",
+			"Basilar venous plexus"
+		],
+		"brachiocephalic_trunk": [
+			"Brachiocephalic trunk (arch-এর প্রথম শাখা; ডান বাহু আর মাথার ডান দিকে)",
+			"Brachiocephalic trunk"
+		],
+		"subclavian_a": [
+			"Subclavian artery (কণ্ঠার হাড়ের নিচে, বাহুর পথে)",
+			"Subclavian artery"
+		],
+		"thoracic_aorta": [
+			"Thoracic aorta (বুকে নামা aorta, মেরুদণ্ডের বামে)",
+			"Thoracic aorta"
+		],
+		"post_intercostal_a": [
+			"Posterior intercostal arteries (aorta থেকে, প্রতিটি পাঁজরের নিচে একটি)",
+			"Posterior intercostal arteries"
+		],
+		"sup_phrenic_a": [
+			"Superior phrenic arteries (diaphragm-এর ওপরের দিক)",
+			"Superior phrenic arteries"
+		],
+		"int_thoracic_trunk": [
+			"Internal thoracic artery (sternum-এর পাশে বুকের দেয়ালের ভেতর দিয়ে নিচে)",
+			"Internal thoracic artery"
+		],
+		"sup_epigastric_a": [
+			"Superior epigastric artery (rectus sheath-এ)",
+			"Superior epigastric artery"
+		],
+		"musculophrenic_a": [
+			"Musculophrenic artery (পাঁজরের কিনারা বরাবর diaphragm-এ)",
+			"Musculophrenic artery"
+		],
+		"brachiocephalic_v": [
+			"Brachiocephalic vein (jugular আর subclavian; দুটি মিলে SVC)",
+			"Brachiocephalic vein"
+		],
+		"subclavian_v": [
+			"Subclavian vein (বাহুর রক্ত, কণ্ঠার হাড়ের নিচে)",
+			"Subclavian vein"
+		],
+		"azygos_v": [
+			"Azygos vein (মেরুদণ্ডের ডান দিক দিয়ে ওপরে SVC-তে)",
+			"Azygos vein"
+		],
+		"hemiazygos_v": [
+			"Hemi-azygos vein (বাম দিক, বুকের নিচের অংশ)",
+			"Hemi-azygos vein"
+		],
+		"acc_hemiazygos_v": [
+			"Accessory hemi-azygos vein (বাম দিক, বুকের ওপরের অংশ)",
+			"Accessory hemi-azygos vein"
+		],
+		"sup_intercostal_v": [
+			"Superior intercostal vein (ওপরের পাঁজরের ফাঁক)",
+			"Superior intercostal vein"
+		],
+		"subcostal_v": [
+			"Subcostal vein (শেষ পাঁজরের নিচে)",
+			"Subcostal vein"
+		],
+		"asc_lumbar_v": [
+			"Ascending lumbar vein (lumbar veins-কে azygos তন্ত্রের সঙ্গে জোড়ে)",
+			"Ascending lumbar vein"
+		],
+		"int_thoracic_v": [
+			"Internal thoracic veins (ধমনির সঙ্গে, brachiocephalic-এ)",
+			"Internal thoracic veins"
+		],
+		"sup_phrenic_v": [
+			"Right superior phrenic vein"
+		],
+		"abdominal_aorta": [
+			"Abdominal aorta (diaphragm থেকে L4-এ তার বিভাজন পর্যন্ত)",
+			"Abdominal aorta"
+		],
+		"celiac_trunk": [
+			"Coeliac trunk (ছোট, চওড়া; প্রথম অযুগ্ম শাখা, T12-এ)",
+			"Coeliac trunk"
+		],
+		"left_gastric": [
+			"Left gastric artery (পাকস্থলীর lesser curve)",
+			"Left gastric artery"
+		],
+		"splenic_a": [
+			"Splenic artery (অগ্ন্যাশয় বরাবর ঘুরে প্লীহায়)",
+			"Splenic artery"
+		],
+		"hepatic_a": [
+			"Common and proper hepatic arteries (যকৃৎ)",
+			"Hepatic arteries"
+		],
+		"gastroduodenal": [
+			"Gastroduodenal artery (duodenum-এর পেছনে; আলসারে ক্ষয়ে যায়)",
+			"Gastroduodenal artery"
+		],
+		"sma_trunk": [
+			"Superior mesenteric artery (L1-এ, mesentery-তে পাখার মতো ছড়ায়)",
+			"Superior mesenteric artery"
+		],
+		"ileocolic": [
+			"Ileocolic artery (caecum, appendix, ileum-এর শেষ)",
+			"Ileocolic artery"
+		],
+		"right_colic": [
+			"Right colic artery (ascending colon)",
+			"Right colic artery"
+		],
+		"middle_colic": [
+			"Middle colic artery (transverse colon)",
+			"Middle colic artery"
+		],
+		"inf_pancreaticoduodenal": [
+			"Inferior pancreaticoduodenal arteries (অগ্ন্যাশয়ের মাথা আর duodenum)",
+			"Inferior pancreaticoduodenal arteries"
+		],
+		"ima_trunk": [
+			"Inferior mesenteric artery (L3-এ, বাম colon-এ)",
+			"Inferior mesenteric artery"
+		],
+		"left_colic": [
+			"Left colic artery (descending colon)",
+			"Left colic artery"
+		],
+		"sigmoid_a": [
+			"Sigmoid arteries (sigmoid colon)",
+			"Sigmoid arteries"
+		],
+		"sup_rectal": [
+			"Superior rectal artery (IMA-র শেষ; মলাশয়)",
+			"Superior rectal artery"
+		],
+		"marginal_a": [
+			"Marginal artery (of Drummond; colon বরাবর সব colic arteries-কে জোড়ে)",
+			"Marginal artery"
+		],
+		"renal_a_trunk": [
+			"Renal artery (ডানেরটি IVC-র পেছন দিয়ে যায়)",
+			"Renal artery"
+		],
+		"renal_divisions": [
+			"Anterior and posterior branches of the renal artery",
+			"Branches of renal artery"
+		],
+		"intrarenal_a": [
+			"Intrarenal arteries (segmental আর interlobar, বৃক্কের ভেতরে)",
+			"Intrarenal arteries"
+		],
+		"gonadal_a": [
+			"Testicular artery (gonadal artery; লম্বা, সরাসরি aorta থেকে)",
+			"Testicular artery"
+		],
+		"inf_suprarenal": [
+			"Inferior suprarenal artery (adrenal গ্রন্থি, renal artery থেকে)",
+			"Inferior suprarenal artery"
+		],
+		"inf_phrenic_a": [
+			"Inferior phrenic artery (diaphragm-এর নিচের দিক)",
+			"Inferior phrenic artery"
+		],
+		"lumbar_a": [
+			"Lumbar arteries (aorta-র পেছন থেকে চার জোড়া)",
+			"Lumbar arteries"
+		],
+		"renal_v": [
+			"Renal vein (বামেরটি লম্বা আর SMA-র নিচ দিয়ে পার হয়)",
+			"Renal vein"
+		],
+		"intrarenal_v": [
+			"Intrarenal veins (বৃক্কের ভেতরে)",
+			"Intrarenal veins"
+		],
+		"hepatic_v": [
+			"Hepatic veins (যকৃৎ থেকে IVC-তে, diaphragm-এর ঠিক নিচে)",
+			"Hepatic veins"
+		],
+		"gonadal_v": [
+			"Testicular vein (gonadal vein; বামেরটি renal vein-এ যায়)",
+			"Testicular vein"
+		],
+		"lumbar_v": [
+			"Lumbar veins (IVC-তে)",
+			"Lumbar veins"
+		],
+		"portal_v": [
+			"Hepatic portal vein (অন্ত্রের সব রক্ত, যকৃতে)",
+			"Hepatic portal vein"
+		],
+		"smv": [
+			"Superior mesenteric vein (ক্ষুদ্রান্ত্র আর ডান colon)",
+			"Superior mesenteric vein"
+		],
+		"splenic_v": [
+			"Splenic vein (অগ্ন্যাশয়ের পেছনে, SMV-র সঙ্গে মিলে portal vein)",
+			"Splenic vein"
+		],
+		"imv": [
+			"Inferior mesenteric vein (বাম colon, splenic vein-এ)",
+			"Inferior mesenteric vein"
+		],
+		"portal_tribs": [
+			"Tributaries of the portal system (colic, sigmoid আর gastro-omental veins)",
+			"Portal tributaries"
+		],
+		"common_iliac_a": [
+			"Common iliac artery (aorta-র শেষ দুটি শাখা)",
+			"Common iliac artery"
+		],
+		"external_iliac_a": [
+			"External iliac artery (শ্রোণির কিনারা বরাবর; পরে femoral হয়)",
+			"External iliac artery"
+		],
+		"int_iliac_trunk": [
+			"Internal iliac artery (শ্রোণিতে; anterior আর posterior divisions)",
+			"Internal iliac artery"
+		],
+		"sup_gluteal_a": [
+			"Superior gluteal artery (greater sciatic notch দিয়ে বেরিয়ে নিতম্বে)",
+			"Superior gluteal artery"
+		],
+		"inf_gluteal_a": [
+			"Inferior gluteal artery (নিতম্বের নিচের অংশ)",
+			"Inferior gluteal artery"
+		],
+		"obturator_a": [
+			"Obturator artery (obturator canal দিয়ে ঊরুর ভেতরের দিকে)",
+			"Obturator artery"
+		],
+		"int_pudendal_a": [
+			"Internal pudendal artery (perineum আর যৌনাঙ্গ)",
+			"Internal pudendal artery"
+		],
+		"iliolumbar_a": [
+			"Iliolumbar artery (ফিরে ওপরে iliac fossa আর কোমরে)",
+			"Iliolumbar artery"
+		],
+		"penile_a": [
+			"Arteries of the penis (dorsal আর deep)",
+			"Penile arteries"
+		],
+		"inf_epigastric_a": [
+			"Inferior epigastric artery (rectus-এর পেছন দিয়ে ওপরে; hernia-র চিহ্ন)",
+			"Inferior epigastric artery"
+		],
+		"median_sacral": [
+			"Median sacral artery (aorta-র লেজ, sacrum বরাবর নিচে)",
+			"Median sacral artery"
+		],
+		"common_iliac_v": [
+			"Common iliac vein (দুটি L5-এ মিলে IVC)",
+			"Common iliac vein"
+		],
+		"external_iliac_v": [
+			"External iliac vein (femoral vein, শ্রোণিতে চলতে থাকা)",
+			"External iliac vein"
+		],
+		"int_iliac_v_trunk": [
+			"Internal iliac vein (শ্রোণির নিষ্কাশন)",
+			"Internal iliac vein"
+		],
+		"gluteal_v": [
+			"Gluteal veins (নিতম্ব)",
+			"Gluteal veins"
+		],
+		"int_pudendal_v": [
+			"Internal pudendal vein (perineum)",
+			"Internal pudendal vein"
+		],
+		"lateral_sacral_v": [
+			"Lateral sacral veins (sacrum-এর সামনে)",
+			"Lateral sacral veins"
+		],
+		"iliolumbar_v": [
+			"Iliolumbar vein"
+		],
+		"penile_v": [
+			"Dorsal veins of the penis (গভীর আর অগভীর)",
+			"Dorsal veins of penis"
+		],
+		"inf_epigastric_v": [
+			"Inferior epigastric vein"
+		],
+		"axillary_trunk": [
+			"Axillary artery (প্রথম পাঁজরে subclavian-এর নতুন নাম, বগলের ভেতর দিয়ে)",
+			"Axillary artery"
+		],
+		"thoracoacromial": [
+			"Thoraco-acromial artery (বুক আর কাঁধের পেশিতে ছোট কাণ্ড)",
+			"Thoraco-acromial artery"
+		],
+		"lateral_thoracic_a": [
+			"Lateral thoracic artery (বুকের পাশ দিয়ে নিচে; স্তন)",
+			"Lateral thoracic artery"
+		],
+		"subscapular_a": [
+			"Subscapular artery (নিজের circumflex scapular আর thoracodorsal শাখাসহ)",
+			"Subscapular artery"
+		],
+		"circumflex_humeral": [
+			"Circumflex humeral arteries (humerus-এর গলার চারপাশে)",
+			"Circumflex humeral arteries"
+		],
+		"suprascapular_a": [
+			"Suprascapular artery (scapular notch-এর ওপর দিয়ে কাঁধের ফলকের পেশিতে)",
+			"Suprascapular artery"
+		],
+		"brachial_trunk": [
+			"Brachial artery (বাহুর ওপরের অংশের ভেতরের দিক, কনুইয়ের ভাঁজে অনুভব করা যায়)",
+			"Brachial artery"
+		],
+		"deep_brachial": [
+			"Deep brachial artery (profunda brachii; radial nerve-এর সঙ্গে পেছন ঘুরে প্যাঁচায়)",
+			"Deep brachial artery"
+		],
+		"collateral_a": [
+			"Collateral arteries of the elbow (সন্ধির চারপাশের জাল)",
+			"Collateral arteries of arm"
+		],
+		"cephalic_v": [
+			"Cephalic vein (বাহুর বাইরের দিক, খাঁজ বেয়ে কাঁধে)",
+			"Cephalic vein"
+		],
+		"basilic_v": [
+			"Basilic vein (বাহুর ভেতরের দিক; পরে axillary vein হয়)",
+			"Basilic vein"
+		],
+		"median_cubital": [
+			"Median cubital vein (কনুইয়ে রক্ত পরীক্ষার শিরা)",
+			"Median cubital vein"
+		],
+		"axillary_v": [
+			"Axillary vein (বগল; পরে subclavian হয়)",
+			"Axillary vein"
+		],
+		"brachial_v": [
+			"Brachial veins (জোড়ায়, ধমনির দুই পাশে)",
+			"Brachial veins"
+		],
+		"circumflex_humeral_v": [
+			"Circumflex humeral veins"
+		],
+		"subscapular_v": [
+			"Subscapular vein (circumflex scapular আর thoracodorsal-এর সঙ্গে)",
+			"Subscapular vein"
+		],
+		"lateral_thoracic_v": [
+			"Lateral thoracic vein"
+		],
+		"suprascapular_v": [
+			"Suprascapular vein (কাঁধের ফলকের ওপর দিয়ে)",
+			"Suprascapular vein"
+		],
+		"radial_trunk": [
+			"Radial artery (হাতের নিচের অংশের বুড়ো আঙুলের দিক; কবজিতে অনুভব করা যায়)",
+			"Radial artery"
+		],
+		"palmar_carpal_r": [
+			"Palmar carpal branch of the radial artery",
+			"Palmar carpal branch of radial artery"
+		],
+		"dorsal_carpal_arch": [
+			"Dorsal carpal arch (কবজির পিঠে জাল)",
+			"Dorsal carpal anastomosis"
+		],
+		"deep_palmar_arch": [
+			"Deep palmar arch (প্রধানত radial artery থেকে, টেন্ডনের নিচে)",
+			"Deep palmar arch"
+		],
+		"ulnar_trunk": [
+			"Ulnar artery (হাতের নিচের অংশের কড়ে আঙুলের দিক)",
+			"Ulnar artery"
+		],
+		"ulnar_recurrent": [
+			"Ulnar recurrent arteries (ফিরে ওপরে কনুইয়ে)",
+			"Ulnar recurrent artery"
+		],
+		"common_interosseous": [
+			"Common interosseous artery (ছোট, ulnar থেকে)",
+			"Common interosseous artery"
+		],
+		"post_interosseous": [
+			"Posterior interosseous artery (হাতের নিচের অংশের পেছন)",
+			"Posterior interosseous artery"
+		],
+		"dorsal_carpal_u": [
+			"Dorsal carpal branch of the ulnar artery",
+			"Dorsal carpal branch of ulnar artery"
+		],
+		"superficial_palmar_arch": [
+			"Superficial palmar arch (প্রধানত ulnar artery থেকে, তালুর ঠিক নিচে)",
+			"Superficial palmar arch"
+		],
+		"digital_a_hand": [
+			"Digital arteries of the hand (প্রতিটি আঙুলের দুই পাশ বরাবর)",
+			"Digital arteries of hand"
+		],
+		"forearm_deep_v": [
+			"Radial and ulnar veins (গভীর, জোড়ায়, ধমনির সঙ্গে)",
+			"Radial and ulnar veins"
+		],
+		"median_antebrachial_v": [
+			"Median antebrachial vein (হাতের নিচের অংশের সামনের মাঝখান)",
+			"Median antebrachial vein"
+		],
+		"dorsal_venous_network": [
+			"Dorsal venous network of the hand (যেখানে cephalic আর basilic veins শুরু হয়)",
+			"Dorsal venous network of hand"
+		],
+		"palmar_venous": [
+			"Palmar venous arches (ধমনির খিলানের সঙ্গে)",
+			"Palmar venous arches"
+		],
+		"femoral_trunk": [
+			"Femoral artery (inguinal ligament-এর নিচে external iliac-এর নতুন নাম)",
+			"Femoral artery"
+		],
+		"deep_femoral": [
+			"Deep femoral artery (profunda femoris; ঊরুর বেশিরভাগ পেশি)",
+			"Deep femoral artery"
+		],
+		"circumflex_femoral": [
+			"Circumflex femoral arteries (femur-এর গলার চারপাশে; ভেতরেরটি femur-এর মাথায় রক্ত দেয়)",
+			"Circumflex femoral arteries"
+		],
+		"perforating_a": [
+			"Perforating arteries (adductor magnus ভেদ করে hamstrings-এ)",
+			"Perforating arteries"
+		],
+		"superficial_femoral_br": [
+			"Superficial branches of the femoral artery (epigastric আর external pudendal)",
+			"Superficial branches of femoral artery"
+		],
+		"femoral_v": [
+			"Femoral vein (কুঁচকিতে femoral artery-র ভেতরের দিকে)",
+			"Femoral vein"
+		],
+		"deep_femoral_v": [
+			"Deep femoral vein (profunda femoris vein)",
+			"Deep femoral vein"
+		],
+		"great_saphenous": [
+			"Great saphenous vein (পায়ের ভেতরের দিক, গোড়ালি থেকে কুঁচকি; সবচেয়ে লম্বা শিরা, graft-এ ব্যবহৃত)",
+			"Great saphenous vein"
+		],
+		"circumflex_femoral_v": [
+			"Circumflex femoral veins"
+		],
+		"external_pudendal_v": [
+			"External pudendal veins (great saphenous-এ)",
+			"External pudendal veins"
+		],
+		"superficial_epigastric_v": [
+			"Superficial epigastric vein (পেটের নিচের চামড়া, great saphenous-এ)",
+			"Superficial epigastric vein"
+		],
+		"perforating_v": [
+			"Perforating veins (অগভীর শিরাকে গভীর শিরার সঙ্গে জোড়ে)",
+			"Perforating veins"
+		],
+		"popliteal_a": [
+			"Popliteal artery (হাঁটুর পেছনে; fossa-র সবচেয়ে গভীর জিনিস)",
+			"Popliteal artery"
+		],
+		"genicular_a": [
+			"Genicular arteries (হাঁটুর চারপাশের জাল)",
+			"Genicular arteries"
+		],
+		"anterior_tibial": [
+			"Anterior tibial artery (interosseous membrane ভেদ করে, নলার সামনে দিয়ে নিচে)",
+			"Anterior tibial artery"
+		],
+		"post_tibial_trunk": [
+			"Posterior tibial artery (পায়ের ডিমের পেছন দিয়ে নিচে, ভেতরের গোড়ালির হাড়ের পেছনে)",
+			"Posterior tibial artery"
+		],
+		"calcaneal_pt": [
+			"Calcaneal branches of the posterior tibial artery (গোড়ালি)",
+			"Calcaneal branches of posterior tibial artery"
+		],
+		"fibular_a": [
+			"Fibular artery (peroneal; fibula-র পাশে পায়ের ডিমের বাইরের দিক দিয়ে নিচে)",
+			"Fibular artery"
+		],
+		"dp_trunk": [
+			"Dorsalis pedis artery (পায়ের পাতার ওপর দিয়ে চলতে থাকা anterior tibial)",
+			"Dorsalis pedis artery"
+		],
+		"lateral_tarsal": [
+			"Lateral tarsal artery (পায়ের পাতার ওপর দিয়ে আড়াআড়ি)",
+			"Lateral tarsal artery"
+		],
+		"arcuate_a": [
+			"Arcuate artery and dorsal metatarsal arteries (পায়ের পাতার ওপর থেকে আঙুলে)",
+			"Arcuate and dorsal metatarsal arteries"
+		],
+		"deep_plantar_a": [
+			"Deep plantar artery (প্রথম দুটি metatarsal-এর মাঝ দিয়ে ডুব দিয়ে plantar arch পূর্ণ করে)",
+			"Deep plantar artery"
+		],
+		"medial_plantar_a": [
+			"Medial plantar artery (পায়ের তলার ভেতরের দিক)",
+			"Medial plantar artery"
+		],
+		"lateral_plantar_a": [
+			"Lateral plantar artery (পায়ের তলার বাইরের দিক, তারপর plantar arch হয়ে আড়াআড়ি বাঁকে)",
+			"Lateral plantar artery"
+		],
+		"plantar_arch": [
+			"Plantar arch and digital arteries (পায়ের তলার গভীরে, আঙুল পর্যন্ত)",
+			"Plantar arch and plantar digital arteries"
+		],
+		"popliteal_v": [
+			"Popliteal vein (হাঁটুর পেছনে, ধমনি আর স্নায়ুর মাঝে)",
+			"Popliteal vein"
+		],
+		"small_saphenous": [
+			"Small saphenous vein (পায়ের ডিমের পেছন দিয়ে ওপরে popliteal vein-এ)",
+			"Small saphenous vein"
+		],
+		"deep_leg_v": [
+			"Deep veins of the leg (tibial আর fibular, ধমনির সঙ্গে জোড়ায়; যেখানে DVT শুরু হয়)",
+			"Deep veins of leg"
+		],
+		"genicular_v": [
+			"Genicular veins (হাঁটুর চারপাশে)",
+			"Genicular veins"
+		],
+		"dorsal_venous_arch": [
+			"Dorsal venous arch of the foot (যেখানে great আর small saphenous veins শুরু হয়)",
+			"Dorsal venous arch of foot"
+		],
+		"plantar_v": [
+			"Plantar veins (পায়ের তলার পাম্প, প্রতি পদক্ষেপে চাপ পায়)",
+			"Plantar veins"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Right atrium (শরীর থেকে নীল (অশুদ্ধ) রক্ত নেয়)",
+			"Right atrium"
+		],
+		"rv": [
+			"Right ventricle (ফুসফুসে পাম্প করে)",
+			"Right ventricle"
+		],
+		"la": [
+			"Left atrium (ফুসফুস থেকে লাল (বিশুদ্ধ) রক্ত নেয়)",
+			"Left atrium"
+		],
+		"lv": [
+			"Left ventricle (পুরো শরীরে পাম্প করে; সবচেয়ে পুরু দেয়াল)",
+			"Left ventricle"
+		],
+		"papillary": [
+			"Papillary muscles (নিজেদের সুতো দিয়ে ভালভের পাল্লা বন্ধ রাখে)",
+			"Papillary muscles"
+		],
+		"aortic_valve": [
+			"Aortic valve (তিনটি পাল্লা, বাম ventricle থেকে aorta)",
+			"Aortic valve"
+		],
+		"pulmonary_valve": [
+			"Pulmonary valve (তিনটি পাল্লা, ডান ventricle থেকে pulmonary trunk)",
+			"Pulmonary valve"
+		],
+		"tricuspid": [
+			"Tricuspid valve (ডান atrioventricular ভালভ)",
+			"Tricuspid valve"
+		],
+		"mitral": [
+			"Mitral valve (বাম atrioventricular ভালভ, bicuspid)",
+			"Mitral valve"
+		],
+		"lca": [
+			"Left coronary artery (বাম ventricle-এর বেশিরভাগ)",
+			"Left coronary artery"
+		],
+		"rca": [
+			"Right coronary artery (ডান দিক আর নিচের দিক; হৃৎপিণ্ডের pacemaker)",
+			"Right coronary artery"
+		],
+		"coronary_sinus": [
+			"Coronary sinus (হৃৎপিণ্ডের নিজের শিরার রক্ত ডান atrium-এ জমা করে)",
+			"Coronary sinus"
+		],
+		"cardiac_veins": [
+			"Cardiac veins (great, middle আর inferior)",
+			"Cardiac veins"
+		],
+		"asc_aorta": [
+			"Ascending aorta (প্রথম অংশ; coronary arteries ছাড়ে)",
+			"Ascending aorta"
+		],
+		"aortic_arch": [
+			"Aortic arch (মাথা আর বাহুর দিকে তিনটি শাখা ছাড়ে)",
+			"Aortic arch"
+		],
+		"pulmonary_trunk": [
+			"Pulmonary trunk (ডান ventricle থেকে নীল রক্ত; বামে আর ডানে ভাগ হয়)",
+			"Pulmonary trunk"
+		],
+		"pulmonary_arteries": [
+			"Pulmonary arteries (ফুসফুসে নীল রক্ত)",
+			"Pulmonary arteries"
+		],
+		"pulmonary_veins": [
+			"Pulmonary veins (চারটি, লাল রক্ত বাম atrium-এ ফেরায়)",
+			"Pulmonary veins"
+		],
+		"svc": [
+			"Superior vena cava (মাথা আর বাহু থেকে রক্ত ফেরায়)",
+			"Superior vena cava"
+		],
+		"ivc": [
+			"Inferior vena cava (diaphragm-এর নিচ থেকে রক্ত ফেরায়)",
+			"Inferior vena cava"
+		],
+		"common_carotid": [
+			"Common carotid artery (ঘাড়ের নাড়ি)",
+			"Common carotid artery"
+		],
+		"ext_carotid": [
+			"External carotid artery (মুখমণ্ডল, মাথার ত্বক, চোয়াল)",
+			"External carotid artery"
+		],
+		"int_carotid": [
+			"Internal carotid artery (মস্তিষ্ক আর চোখে; ঘাড়ে কোনো শাখা নেই)",
+			"Internal carotid artery"
+		],
+		"vertebral_a": [
+			"Vertebral artery (ঘাড়ের কশেরুকার ছিদ্র দিয়ে ওপরে মস্তিষ্কে)",
+			"Vertebral artery"
+		],
+		"asc_pharyngeal": [
+			"Ascending pharyngeal artery (গলা; carotid-এর সবচেয়ে সরু শাখা)",
+			"Ascending pharyngeal artery"
+		],
+		"thyrocervical": [
+			"Thyrocervical trunk and its branches",
+			"Thyrocervical trunk"
+		],
+		"costocervical": [
+			"Costocervical trunk (ঘাড়ের গভীর পেশি আর ওপরের দুটি পাঁজরের ফাঁক)",
+			"Costocervical trunk"
+		],
+		"int_jugular": [
+			"Internal jugular vein (মস্তিষ্কের প্রধান নিষ্কাশন, carotid-এর পাশে)",
+			"Internal jugular vein"
+		],
+		"ext_jugular": [
+			"External jugular vein (যেটি ঘাড়ের পাশে দেখা যায়)",
+			"External jugular vein"
+		],
+		"ant_jugular": [
+			"Anterior jugular vein (ঘাড়ের সামনে)",
+			"Anterior jugular vein"
+		],
+		"vertebral_v": [
+			"Vertebral vein (vertebral artery-র সঙ্গে)",
+			"Vertebral vein"
+		],
+		"sup_thyroid_v": [
+			"Superior thyroid vein"
+		],
+		"lingual_v": [
+			"Lingual vein (জিভ)",
+			"Lingual vein"
+		],
+		"facial_a": [
+			"Facial artery (চোয়ালের ওপর দিয়ে ঘুরে চোখের কোণে)",
+			"Facial artery"
+		],
+		"sup_temporal": [
+			"Superficial temporal artery (কানের সামনের নাড়ি)",
+			"Superficial temporal artery"
+		],
+		"occipital_a": [
+			"Occipital artery (মাথার ত্বকের পেছন)",
+			"Occipital artery"
+		],
+		"maxillary": [
+			"Maxillary artery (মুখমণ্ডলের গভীর অংশ: চোয়াল, দাঁত, নাক, তালু)",
+			"Maxillary artery"
+		],
+		"middle_meningeal": [
+			"Middle meningeal artery (dura; কপালের পাশে খুলি ভাঙলে ছিঁড়ে যায়)",
+			"Middle meningeal artery"
+		],
+		"ophthalmic": [
+			"Ophthalmic artery (চোখ আর কপাল)",
+			"Ophthalmic artery"
+		],
+		"facial_v": [
+			"Facial vein (মুখমণ্ডলের রক্ত internal jugular-এ নেয়)",
+			"Facial vein"
+		],
+		"retromandibular_v": [
+			"Retromandibular vein (চোয়ালের পেছনে, parotid গ্রন্থির ভেতরে)",
+			"Retromandibular vein"
+		],
+		"stemporal_v": [
+			"Superficial temporal veins (রগ)",
+			"Superficial temporal veins"
+		],
+		"maxillary_v": [
+			"Maxillary veins (মুখমণ্ডলের গভীর অংশ)",
+			"Maxillary veins"
+		],
+		"occipital_v": [
+			"Occipital vein (মাথার ত্বকের পেছন)",
+			"Occipital vein"
+		],
+		"post_auricular_v": [
+			"Posterior auricular vein (কানের পেছনে)",
+			"Posterior auricular vein"
+		],
+		"ophthalmic_v": [
+			"Ophthalmic veins (চোখের কোটর থেকে cavernous sinus)",
+			"Ophthalmic veins"
+		],
+		"basilar": [
+			"Basilar artery (দুই vertebral মিলে, pons-এর নিচ দিয়ে চলে)",
+			"Basilar artery"
+		],
+		"pontine_branches": [
+			"Pontine branches of the basilar artery (pons-এ ঢোকা ছোট ডালপালা)",
+			"Pontine branches of basilar artery"
+		],
+		"aca": [
+			"Anterior cerebral artery (frontal lobe-এর ভেতরের দিক; পা)",
+			"Anterior cerebral artery"
+		],
+		"acom": [
+			"Anterior communicating artery (দুই anterior cerebral-এর মাঝে ছোট সংযোগ; aneurysm-এর সবচেয়ে সাধারণ জায়গা)",
+			"Anterior communicating artery"
+		],
+		"mca": [
+			"Middle cerebral artery (মস্তিষ্কের বাইরের পৃষ্ঠ; stroke-এর সাধারণ ধমনি)",
+			"Middle cerebral artery"
+		],
+		"pca": [
+			"Posterior cerebral artery (occipital lobe; দৃষ্টি)",
+			"Posterior cerebral artery"
+		],
+		"pcom": [
+			"Posterior communicating artery (carotid আর basilar তন্ত্রকে জোড়ে)",
+			"Posterior communicating artery"
+		],
+		"cerebellar": [
+			"Cerebellar arteries (superior, anterior inferior, posterior inferior)",
+			"Cerebellar arteries"
+		],
+		"ant_spinal": [
+			"Anterior spinal artery (সুষুম্নাকাণ্ডের সামনে দিয়ে নিচে)",
+			"Anterior spinal artery"
+		],
+		"dural_sinuses": [
+			"Dural venous sinuses (মস্তিষ্কের নিষ্কাশন নালি)",
+			"Dural venous sinuses"
+		],
+		"brachiocephalic_trunk": [
+			"Brachiocephalic trunk (arch-এর প্রথম শাখা; ডান বাহু আর মাথার ডান দিকে)",
+			"Brachiocephalic trunk"
+		],
+		"subclavian_a": [
+			"Subclavian artery (কণ্ঠার হাড়ের নিচে, বাহুর পথে)",
+			"Subclavian artery"
+		],
+		"thoracic_aorta": [
+			"Thoracic aorta (বুকে নামা aorta, মেরুদণ্ডের বামে)",
+			"Thoracic aorta"
+		],
+		"post_intercostal_a": [
+			"Posterior intercostal arteries (aorta থেকে, প্রতিটি পাঁজরের নিচে একটি)",
+			"Posterior intercostal arteries"
+		],
+		"sup_phrenic_a": [
+			"Superior phrenic arteries (diaphragm-এর ওপরের দিক)",
+			"Superior phrenic arteries"
+		],
+		"internal_thoracic": [
+			"Internal thoracic artery (বুকের হাড়ের পেছনে; bypass graft-এর ধমনি)",
+			"Internal thoracic artery"
+		],
+		"brachiocephalic_v": [
+			"Brachiocephalic vein (jugular আর subclavian; দুটি মিলে SVC)",
+			"Brachiocephalic vein"
+		],
+		"subclavian_v": [
+			"Subclavian vein (বাহুর রক্ত, কণ্ঠার হাড়ের নিচে)",
+			"Subclavian vein"
+		],
+		"azygos": [
+			"Azygos system (বুকের দেয়ালের রক্ত superior vena cava-য় নেয়)",
+			"Azygos system"
+		],
+		"int_thoracic_v": [
+			"Internal thoracic veins (ধমনির সঙ্গে, brachiocephalic-এ)",
+			"Internal thoracic veins"
+		],
+		"sup_phrenic_v": [
+			"Right superior phrenic vein"
+		],
+		"abdominal_aorta": [
+			"Abdominal aorta (diaphragm থেকে L4-এ তার বিভাজন পর্যন্ত)",
+			"Abdominal aorta"
+		],
+		"celiac": [
+			"Coeliac trunk (পাকস্থলী, যকৃৎ, প্লীহা, অগ্ন্যাশয়)",
+			"Coeliac trunk"
+		],
+		"sma": [
+			"Superior mesenteric artery (ক্ষুদ্রান্ত্র আর ডান colon)",
+			"Superior mesenteric artery"
+		],
+		"ima": [
+			"Inferior mesenteric artery (বাম colon আর মলাশয়)",
+			"Inferior mesenteric artery"
+		],
+		"renal_a": [
+			"Renal artery (প্রতি বৃক্কে একটি; প্রতিটিতে হৃৎপিণ্ডের রক্তের পাঁচ ভাগের এক ভাগ)",
+			"Renal artery"
+		],
+		"gonadal_a": [
+			"Testicular artery (gonadal artery; লম্বা, সরাসরি aorta থেকে)",
+			"Testicular artery"
+		],
+		"inf_suprarenal": [
+			"Inferior suprarenal artery (adrenal গ্রন্থি, renal artery থেকে)",
+			"Inferior suprarenal artery"
+		],
+		"inf_phrenic_a": [
+			"Inferior phrenic artery (diaphragm-এর নিচের দিক)",
+			"Inferior phrenic artery"
+		],
+		"lumbar_a": [
+			"Lumbar arteries (aorta-র পেছন থেকে চার জোড়া)",
+			"Lumbar arteries"
+		],
+		"renal_v": [
+			"Renal vein (বামেরটি লম্বা আর SMA-র নিচ দিয়ে পার হয়)",
+			"Renal vein"
+		],
+		"intrarenal_v": [
+			"Intrarenal veins (বৃক্কের ভেতরে)",
+			"Intrarenal veins"
+		],
+		"hepatic_v": [
+			"Hepatic veins (যকৃৎ থেকে IVC-তে, diaphragm-এর ঠিক নিচে)",
+			"Hepatic veins"
+		],
+		"gonadal_v": [
+			"Testicular vein (gonadal vein; বামেরটি renal vein-এ যায়)",
+			"Testicular vein"
+		],
+		"lumbar_v": [
+			"Lumbar veins (IVC-তে)",
+			"Lumbar veins"
+		],
+		"portal": [
+			"Hepatic portal system (অন্ত্রের রক্ত যকৃতে)",
+			"Hepatic portal system"
+		],
+		"common_iliac_a": [
+			"Common iliac artery (aorta-র শেষ দুটি শাখা)",
+			"Common iliac artery"
+		],
+		"external_iliac_a": [
+			"External iliac artery (শ্রোণির কিনারা বরাবর; পরে femoral হয়)",
+			"External iliac artery"
+		],
+		"internal_iliac": [
+			"Internal iliac artery (শ্রোণির অঙ্গ আর নিতম্ব)",
+			"Internal iliac artery"
+		],
+		"inf_epigastric_a": [
+			"Inferior epigastric artery (rectus-এর পেছন দিয়ে ওপরে; hernia-র চিহ্ন)",
+			"Inferior epigastric artery"
+		],
+		"median_sacral": [
+			"Median sacral artery (aorta-র লেজ, sacrum বরাবর নিচে)",
+			"Median sacral artery"
+		],
+		"common_iliac_v": [
+			"Common iliac vein (দুটি L5-এ মিলে IVC)",
+			"Common iliac vein"
+		],
+		"external_iliac_v": [
+			"External iliac vein (femoral vein, শ্রোণিতে চলতে থাকা)",
+			"External iliac vein"
+		],
+		"internal_iliac_v": [
+			"Internal iliac vein (আর তার উপনদী শিরা)",
+			"Internal iliac vein"
+		],
+		"penile_v": [
+			"Dorsal veins of the penis (গভীর আর অগভীর)",
+			"Dorsal veins of penis"
+		],
+		"inf_epigastric_v": [
+			"Inferior epigastric vein"
+		],
+		"axillary": [
+			"Axillary artery (বগলের ভেতর দিয়ে)",
+			"Axillary artery"
+		],
+		"brachial": [
+			"Brachial artery (রক্তচাপ মাপার কাফের ধমনি)",
+			"Brachial artery"
+		],
+		"cephalic_v": [
+			"Cephalic vein (বাহুর বাইরের দিক, খাঁজ বেয়ে কাঁধে)",
+			"Cephalic vein"
+		],
+		"basilic_v": [
+			"Basilic vein (বাহুর ভেতরের দিক; পরে axillary vein হয়)",
+			"Basilic vein"
+		],
+		"median_cubital": [
+			"Median cubital vein (কনুইয়ে রক্ত পরীক্ষার শিরা)",
+			"Median cubital vein"
+		],
+		"axillary_v": [
+			"Axillary vein (বগল; পরে subclavian হয়)",
+			"Axillary vein"
+		],
+		"brachial_v": [
+			"Brachial veins (জোড়ায়, ধমনির দুই পাশে)",
+			"Brachial veins"
+		],
+		"circumflex_humeral_v": [
+			"Circumflex humeral veins"
+		],
+		"subscapular_v": [
+			"Subscapular vein (circumflex scapular আর thoracodorsal-এর সঙ্গে)",
+			"Subscapular vein"
+		],
+		"lateral_thoracic_v": [
+			"Lateral thoracic vein"
+		],
+		"suprascapular_v": [
+			"Suprascapular vein (কাঁধের ফলকের ওপর দিয়ে)",
+			"Suprascapular vein"
+		],
+		"radial": [
+			"Radial artery (কবজির নাড়ি)",
+			"Radial artery"
+		],
+		"ulnar": [
+			"Ulnar artery (হাতের নিচের অংশের ভেতরের দিক; তালুর বেশিরভাগ)",
+			"Ulnar artery"
+		],
+		"digital_a_hand": [
+			"Digital arteries of the hand (প্রতিটি আঙুলের দুই পাশ বরাবর)",
+			"Digital arteries of hand"
+		],
+		"forearm_deep_v": [
+			"Radial and ulnar veins (গভীর, জোড়ায়, ধমনির সঙ্গে)",
+			"Radial and ulnar veins"
+		],
+		"median_antebrachial_v": [
+			"Median antebrachial vein (হাতের নিচের অংশের সামনের মাঝখান)",
+			"Median antebrachial vein"
+		],
+		"dorsal_venous_network": [
+			"Dorsal venous network of the hand (যেখানে cephalic আর basilic veins শুরু হয়)",
+			"Dorsal venous network of hand"
+		],
+		"palmar_venous": [
+			"Palmar venous arches (ধমনির খিলানের সঙ্গে)",
+			"Palmar venous arches"
+		],
+		"femoral": [
+			"Femoral artery (কুঁচকির নাড়ি)",
+			"Femoral artery"
+		],
+		"femoral_v": [
+			"Femoral vein (কুঁচকিতে femoral artery-র ভেতরের দিকে)",
+			"Femoral vein"
+		],
+		"deep_femoral_v": [
+			"Deep femoral vein (profunda femoris vein)",
+			"Deep femoral vein"
+		],
+		"great_saphenous": [
+			"Great saphenous vein (পায়ের ভেতরের দিক, গোড়ালি থেকে কুঁচকি; সবচেয়ে লম্বা শিরা, graft-এ ব্যবহৃত)",
+			"Great saphenous vein"
+		],
+		"circumflex_femoral_v": [
+			"Circumflex femoral veins"
+		],
+		"external_pudendal_v": [
+			"External pudendal veins (great saphenous-এ)",
+			"External pudendal veins"
+		],
+		"superficial_epigastric_v": [
+			"Superficial epigastric vein (পেটের নিচের চামড়া, great saphenous-এ)",
+			"Superficial epigastric vein"
+		],
+		"perforating_v": [
+			"Perforating veins (অগভীর শিরাকে গভীর শিরার সঙ্গে জোড়ে)",
+			"Perforating veins"
+		],
+		"popliteal_a": [
+			"Popliteal artery (হাঁটুর পেছনে; fossa-র সবচেয়ে গভীর জিনিস)",
+			"Popliteal artery"
+		],
+		"genicular_a": [
+			"Genicular arteries (হাঁটুর চারপাশের জাল)",
+			"Genicular arteries"
+		],
+		"anterior_tibial": [
+			"Anterior tibial artery (interosseous membrane ভেদ করে, নলার সামনে দিয়ে নিচে)",
+			"Anterior tibial artery"
+		],
+		"post_tibial": [
+			"Posterior tibial artery (ভেতরের গোড়ালির পেছনে)",
+			"Posterior tibial artery"
+		],
+		"fibular_a": [
+			"Fibular artery (peroneal; fibula-র পাশে পায়ের ডিমের বাইরের দিক দিয়ে নিচে)",
+			"Fibular artery"
+		],
+		"dorsalis_pedis": [
+			"Dorsalis pedis artery (পায়ের পাতার ওপরের নাড়ি)",
+			"Dorsalis pedis artery"
+		],
+		"plantar": [
+			"Plantar arteries (পায়ের তলা: medial আর lateral plantar, plantar arch)",
+			"Plantar arteries"
+		],
+		"popliteal_v": [
+			"Popliteal vein (হাঁটুর পেছনে, ধমনি আর স্নায়ুর মাঝে)",
+			"Popliteal vein"
+		],
+		"small_saphenous": [
+			"Small saphenous vein (পায়ের ডিমের পেছন দিয়ে ওপরে popliteal vein-এ)",
+			"Small saphenous vein"
+		],
+		"deep_leg_v": [
+			"Deep veins of the leg (tibial আর fibular, ধমনির সঙ্গে জোড়ায়; যেখানে DVT শুরু হয়)",
+			"Deep veins of leg"
+		],
+		"genicular_v": [
+			"Genicular veins (হাঁটুর চারপাশে)",
+			"Genicular veins"
+		],
+		"dorsal_venous_arch": [
+			"Dorsal venous arch of the foot (যেখানে great আর small saphenous veins শুরু হয়)",
+			"Dorsal venous arch of foot"
+		],
+		"plantar_v": [
+			"Plantar veins (পায়ের তলার পাম্প, প্রতি পদক্ষেপে চাপ পায়)",
+			"Plantar veins"
+		]
+	},
+	"regions": {
+		"heart": "হৃৎপিণ্ড",
+		"head": "মাথা ও ঘাড়",
+		"torso": "ধড়",
+		"arm": "বাহু",
+		"leg": "পা"
+	},
+	"subs": {
+		"chambers": "প্রকোষ্ঠ",
+		"valves": "ভালভ",
+		"coronary": "Coronary নালি",
+		"great": "বড় রক্তনালি",
+		"neck": "ঘাড়",
+		"face": "মুখমণ্ডল ও মাথার ত্বক",
+		"brain": "মস্তিষ্ক",
+		"chest": "বুক",
+		"abdomen": "পেট",
+		"pelvis": "শ্রোণি",
+		"shoulder": "কাঁধ ও বাহু",
+		"forearm": "হাতের নিচের অংশ ও হাত",
+		"thigh": "নিতম্ব ও ঊরু",
+		"lowerleg": "পায়ের নিচের অংশ ও পায়ের পাতা"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "right parietal bone",
+		"b_parietal_bone_l": "left parietal bone",
+		"b_frontal_bone": "frontal bone",
+		"b_occipital_bone": "occipital bone",
+		"b_sphenoid_bone": "sphenoid bone",
+		"b_temporal_bone_r": "right temporal bone",
+		"b_ethmoid_bone": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"b_maxilla_r": "right maxilla",
+		"b_palatine_bone_r": "right palatine bone",
+		"b_zygomatic_bone_r": "right zygomatic bone",
+		"b_mandible": "mandible",
+		"b_hyoid_bone": "hyoid bone",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"b_atlas_c1": "atlas (C1)",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"b_vertebra_c4": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"b_vertebra_t8": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"b_vertebra_l3": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_first_rib_r": "right first rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_sixth_rib_r": "right sixth rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"b_manubrium_of_sternum": "manubrium of sternum",
+		"b_xiphoid_process": "xiphoid process",
+		"b_body_of_sternum": "body of sternum",
+		"b_clavicle_r": "right clavicle",
+		"b_humerus_r": "right humerus",
+		"b_patella_r": "right patella",
+		"b_talus_r": "right talus",
+		"b_calcaneus_r": "right calcaneus",
+		"b_navicular_bone_r": "right navicular bone",
+		"b_cuboid_bone_r": "right cuboid bone",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform bone",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform bone",
+		"b_first_metatarsal_bone_r": "right first metatarsal bone",
+		"b_fifth_metatarsal_bone_r": "right fifth metatarsal bone",
+		"b_second_metatarsal_bone_r": "right second metatarsal bone",
+		"b_third_metatarsal_bone_r": "right third metatarsal bone",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "right proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_r": "right first metacarpal bone",
+		"b_second_metacarpal_bone_r": "right second metacarpal bone",
+		"b_third_metacarpal_bone_r": "right third metacarpal bone",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal bone",
+		"b_capitate_bone_r": "right capitate bone",
+		"b_hamate_bone_r": "right hamate bone",
+		"b_lunate_bone_r": "right lunate bone",
+		"b_pisiform_bone_r": "right pisiform bone",
+		"b_scaphoid_bone_r": "right scaphoid bone",
+		"b_trapezium_bone_r": "right trapezium bone",
+		"b_trapezoid_bone_r": "right trapezoid bone",
+		"b_triquetrum_bone_r": "right triquetrum bone",
+		"b_axis_c2": "axis (C2)",
+		"b_scapula_r": "right scapula",
+		"b_radius_r": "right radius",
+		"b_ulna_r": "right ulna",
+		"b_femur_r": "right femur",
+		"b_hip_bone_r": "right hip bone",
+		"b_tibia_r": "right tibia",
+		"b_fibula_r": "right fibula",
+		"b_sacrum": "sacrum",
+		"b_temporal_bone_l": "left temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"b_maxilla_l": "left maxilla",
+		"b_palatine_bone_l": "left palatine bone",
+		"b_zygomatic_bone_l": "left zygomatic bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"b_fifth_rib_l": "left fifth rib",
+		"b_first_rib_l": "left first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_sixth_rib_l": "left sixth rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"b_clavicle_l": "left clavicle",
+		"b_humerus_l": "left humerus",
+		"b_patella_l": "left patella",
+		"b_talus_l": "left talus",
+		"b_calcaneus_l": "left calcaneus",
+		"b_navicular_bone_l": "left navicular bone",
+		"b_cuboid_bone_l": "left cuboid bone",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform bone",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform bone",
+		"b_first_metatarsal_bone_l": "left first metatarsal bone",
+		"b_fifth_metatarsal_bone_l": "left fifth metatarsal bone",
+		"b_second_metatarsal_bone_l": "left second metatarsal bone",
+		"b_third_metatarsal_bone_l": "left third metatarsal bone",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "left proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_l": "left first metacarpal bone",
+		"b_second_metacarpal_bone_l": "left second metacarpal bone",
+		"b_third_metacarpal_bone_l": "left third metacarpal bone",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal bone",
+		"b_capitate_bone_l": "left capitate bone",
+		"b_hamate_bone_l": "left hamate bone",
+		"b_lunate_bone_l": "left lunate bone",
+		"b_pisiform_bone_l": "left pisiform bone",
+		"b_scaphoid_bone_l": "left scaphoid bone",
+		"b_trapezium_bone_l": "left trapezium bone",
+		"b_trapezoid_bone_l": "left trapezoid bone",
+		"b_triquetrum_bone_l": "left triquetrum bone",
+		"b_scapula_l": "left scapula",
+		"b_radius_l": "left radius",
+		"b_ulna_l": "left ulna",
+		"b_femur_l": "left femur",
+		"b_hip_bone_l": "left hip bone",
+		"b_tibia_l": "left tibia",
+		"b_fibula_l": "left fibula",
+		"b_eighth_rib_l": "left eighth rib",
+		"brain": "brain",
+		"t_lower_canine_l": "left lower canine",
+		"t_lower_canine_r": "right lower canine",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_upper_canine_l": "left upper canine",
+		"t_upper_canine_r": "right upper canine",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_second_premolar_r": "right upper second premolar"
+	},
+	"notes": {
+		"ra": {
+			"receives": "সারা শরীর থেকে অক্সিজেন-স্বল্প রক্ত, superior আর inferior venae cavae দিয়ে, আর হৃৎপিণ্ডের নিজের পেশি থেকে, coronary sinus দিয়ে।",
+			"sends": "tricuspid valve দিয়ে ডান ventricle-এ। এর দেয়ালে থাকে sinoatrial node, হৃৎপিণ্ডের pacemaker।",
+			"injury": "Atrial fibrillation: atria সংকুচিত হওয়ার বদলে কাঁপতে থাকে; left atrial appendage-এ রক্ত জমাট বেঁধে stroke ঘটাতে পারে।"
+		},
+		"rv": {
+			"receives": "ডান atrium থেকে অক্সিজেন-স্বল্প রক্ত, tricuspid valve দিয়ে।",
+			"sends": "pulmonary valve দিয়ে pulmonary trunk-এ, সেখান থেকে ফুসফুসে। এর দেয়াল বাম ventricle-এর দেয়ালের চেয়ে পাতলা: ফুসফুসের সংবহনপথে চাপ কম।",
+			"injury": "ফুসফুসের ধমনিতে চাপ বেশি হলে (pulmonary hypertension; ফুসফুসের রোগ থেকে হলে cor pulmonale) বা ফুসফুসে বড় একটি জমাট রক্ত আটকালে বিকল হয়: ঘাড়ের শিরা ফুলে ওঠে আর পা ফুলে যায়।"
+		},
+		"la": {
+			"receives": "ফুসফুস থেকে অক্সিজেন-সমৃদ্ধ রক্ত, চারটি pulmonary veins দিয়ে। হৃৎপিণ্ডের পেছনের দিকের বেশিরভাগ এটিই তৈরি করে।",
+			"sends": "mitral valve দিয়ে বাম ventricle-এ।",
+			"injury": "mitral valve লিক করলে বা সরু হয়ে গেলে বড় হয়ে যায়; atrial fibrillation-এ এর appendage-এই জমাট রক্ত তৈরি হয়।"
+		},
+		"lv": {
+			"receives": "বাম atrium থেকে অক্সিজেন-সমৃদ্ধ রক্ত, mitral valve দিয়ে।",
+			"sends": "aortic valve দিয়ে aorta-য়, তারপর সারা শরীরে। এর দেয়াল ডান ventricle-এর দেয়ালের প্রায় তিন গুণ পুরু, আর এটিই হৃৎপিণ্ডের apex তৈরি করে, যেখানে স্পন্দন অনুভব করা যায়।",
+			"injury": "heart attack-এ ক্ষতি হয় মূলত এর দেয়ালেরই। বেশিরভাগ heart failure আসলে বাম ventricle-এর বিকলতা: এটি দুর্বলভাবে পাম্প করে (কম ejection fraction) বা ঠিকমতো ভরে না।"
+		},
+		"papillary": {
+			"receives": "ventricle-এর দেয়াল থেকে উঠে আসা আঙুলের মতো পেশি, সরু সুতো, chordae tendineae, দিয়ে ভালভের পাল্লার সঙ্গে যুক্ত।",
+			"sends": "ventricle সংকুচিত হওয়ার সময় এগুলো টানটান হয়, তাই পাল্লাগুলো উল্টে atrium-এ ফিরে যায় না।",
+			"injury": "heart attack-এর পরের কয়েক দিনে একটি ছিঁড়ে যেতে পারে: ভালভ হঠাৎ লিক করতে শুরু করে আর কয়েক ঘণ্টার মধ্যে হৃৎপিণ্ড বিকল হয়।"
+		},
+		"pap_ant_rv": {
+			"receives": "ডান ventricle-এর সামনের দেয়াল থেকে; তিনটির মধ্যে সবচেয়ে বড়।",
+			"sends": "tricuspid valve-এর anterior আর inferior পাল্লায় সুতো।"
+		},
+		"pap_inf_rv": {
+			"receives": "ডান ventricle-এর মেঝে থেকে।",
+			"sends": "tricuspid valve-এর inferior আর septal পাল্লায় সুতো।"
+		},
+		"pap_sept_rv": {
+			"receives": "septum থেকে ওঠা একটি ছোট পেশি, pulmonary trunk-এ যাওয়ার বহির্গমন পথের কাছে।",
+			"sends": "tricuspid valve-এর septal আর anterior পাল্লায় সুতো।"
+		},
+		"pap_inf_lv": {
+			"receives": "বাম ventricle-এর দুটি বড় papillary muscle-এর একটি (anterior-টি এই মডেলে নেই)।",
+			"sends": "mitral valve-এর দুটি পাল্লাতেই সুতো।",
+			"injury": "এর রক্ত সরবরাহ একটিই, বেশিরভাগ মানুষের ক্ষেত্রে right coronary artery থেকে, তাই inferior heart attack-এ এটি ছিঁড়ে যেতে পারে।"
+		},
+		"aortic_valve": {
+			"between": "বাম ventricle আর ascending aorta।",
+			"supplies": "তিনটি অর্ধচন্দ্রাকার পাল্লা (left coronary, right coronary আর non-coronary), ventricle শিথিল হলে এগুলো রক্তে ভরে উঠে ঝট করে বন্ধ হয়: দ্বিতীয় হৃৎশব্দ। এদের দুটির ঠিক ওপরে coronary arteries-এর মুখ।",
+			"injury": "বয়সের সঙ্গে সরু হয়ে যায় (aortic stenosis): কর্কশ murmur, বুকে ব্যথা, শ্বাসকষ্ট, অজ্ঞান হয়ে যাওয়া; অস্ত্রোপচারে বা catheter দিয়ে (TAVI) বদলানো হয়।"
+		},
+		"leaflet_lc": {
+			"between": "বাম ventricle আর aorta; বাম পাল্লা।",
+			"supplies": "এর পকেট (sinus) থেকেই left coronary artery শুরু হয়।"
+		},
+		"leaflet_rc": {
+			"between": "বাম ventricle আর aorta; সামনের পাল্লা।",
+			"supplies": "এর পকেট থেকেই right coronary artery শুরু হয়।"
+		},
+		"leaflet_nc": {
+			"between": "বাম ventricle আর aorta; পেছনের পাল্লা, যার ওপরে কোনো coronary artery নেই।",
+			"supplies": "atrial septum-এর গায়ে থাকে, atrioventricular node আর bundle-এর কাছে।"
+		},
+		"pulmonary_valve": {
+			"between": "ডান ventricle আর pulmonary trunk।",
+			"supplies": "তিনটি অর্ধচন্দ্রাকার পাল্লা (anterior, left আর right)। এটি aortic valve-এর একটু পরে বন্ধ হয়, আর শ্বাস নেওয়ার সময় আরও পরে, তাই দ্বিতীয় হৃৎশব্দ দুই ভাগ হয়ে যায়।",
+			"injury": "কিছু শিশুর জন্ম থেকেই সরু (pulmonary stenosis), এককভাবে বা tetralogy of Fallot-এর অংশ হিসেবে; প্রায়ই বেলুন দিয়ে টেনে খোলা হয়।"
+		},
+		"tricuspid": {
+			"between": "ডান atrium আর ডান ventricle।",
+			"supplies": "তিনটি পাল্লা (anterior, septal আর inferior; anterior-টি এই মডেলে নেই), papillary muscles থেকে আসা সুতো দিয়ে ধরে রাখা। ventricle সংকুচিত হলে বন্ধ হয়: প্রথম হৃৎশব্দের অংশ।",
+			"injury": "ডান ventricle প্রসারিত হলে লিক করে (যেমন pulmonary hypertension-এ), আর যাঁরা ইনজেকশনে মাদক নেন তাঁদের ভালভে সংক্রমণ বসলেও (endocarditis)।"
+		},
+		"tri_septal": {
+			"between": "ডান atrium আর ventricle; septum-এর গায়ে থাকা পাল্লা।",
+			"supplies": "হৃৎপিণ্ডের পরিবহন bundle (bundle of His) এর সংযুক্তির কাছ দিয়ে যায়।"
+		},
+		"tri_inf": {
+			"between": "ডান atrium আর ventricle; নিচের, পেছনের পাল্লা (inferior বা posterior leaflet)।",
+			"supplies": "মূলত inferior papillary muscle-এর সুতো দিয়ে ধরে রাখা।"
+		},
+		"mitral": {
+			"between": "বাম atrium আর বাম ventricle।",
+			"supplies": "দুটি পাল্লা, একটি বড় anterior আর একটি ছোট posterior (এই মডেলে শুধু posterior-টি আছে): bicuspid valve, আকারে বিশপের mitre টুপির মতো। প্রথম হৃৎশব্দের সঙ্গে বন্ধ হয়।",
+			"injury": "Prolapse (ঢিলে পাল্লা) সাধারণ আর সাধারণত নিরীহ; বাতজ্বর ক্ষতচিহ্ন ফেলে একে সরু করে দেয় (mitral stenosis); heart attack-এর পরে আর বড় হয়ে যাওয়া হৃৎপিণ্ডে লিক দেখা দেয়।"
+		},
+		"mitral_post": {
+			"between": "বাম atrium আর ventricle; ছোট, পেছনের পাল্লা, তিনটি scallop-এ ভাগ করা।",
+			"supplies": "যে পাল্লাটি সবচেয়ে বেশি prolapse করে।"
+		},
+		"lca": {
+			"from": "aorta, aortic valve-এর ঠিক ওপরের left coronary sinus থেকে। একটি ছোট left main stem, যা anterior interventricular (left anterior descending, LAD) আর circumflex arteries-এ ভাগ হয়।",
+			"supplies": "হৃৎপিণ্ডের সামনে আর বাম দিক: বাম ventricle-এর বেশিরভাগ, septum-এর সামনের দুই-তৃতীয়াংশ, বাম atrium আর পরিবহন তন্ত্রের bundle branches-এর বেশিরভাগ।",
+			"injury": "left main stem-এ বাধাই সবচেয়ে বিপজ্জনক heart attack; এখানকার রোগের চিকিৎসা প্রায়ই bypass অস্ত্রোপচারে করা হয়।"
+		},
+		"lca_main": {
+			"from": "aorta-র left coronary sinus; 1–2 সেমি লম্বা, pulmonary trunk-এর পেছনে।",
+			"supplies": "anterior interventricular (LAD) আর circumflex arteries-এ ভাগ হয়।"
+		},
+		"lad": {
+			"from": "left main stem থেকে, ventricles-এর মাঝের সামনের খাঁজ বেয়ে নিচে apex পর্যন্ত।",
+			"supplies": "বাম ventricle-এর সামনের দেয়াল আর septum-এর সামনের দুই-তৃতীয়াংশ (septal branches), right bundle branch-সহ।",
+			"injury": "heart attack-এ সবচেয়ে বেশি এই ধমনিটিই বন্ধ হয়; এর শুরুর কাছে বাধাকে বলে “the widow-maker”। সামনের দেয়াল মরে যায়, আর heart block দেখা দিতে পারে।"
+		},
+		"cx": {
+			"from": "left main stem থেকে, atrium আর ventricle-এর মাঝের খাঁজে বাম দিক ঘুরে।",
+			"supplies": "বাম ventricle-এর পাশ আর পেছন, আর বাম atrium। প্রায় প্রতি দশজনে একজনের ক্ষেত্রে এটি posterior interventricular artery-ও দেয়, যা septum-এর পেছন আর atrioventricular node-কে রক্ত দেয় (left-dominant)।"
+		},
+		"rca": {
+			"from": "aorta, right coronary sinus থেকে; atrium আর ventricle-এর মাঝের খাঁজে ডান দিক ঘুরে, তারপর বেশিরভাগ মানুষের ক্ষেত্রে posterior interventricular artery হিসেবে পেছনের খাঁজ বেয়ে নিচে (right-dominant)।",
+			"supplies": "ডান atrium আর ventricle, আর বেশিরভাগ মানুষের ক্ষেত্রে বাম ventricle-এর নিচের দিক, septum-এর পেছনের এক-তৃতীয়াংশ, আর sinoatrial ও atrioventricular nodes।",
+			"injury": "বাধা হলে inferior heart attack হয়, প্রায়ই ধীর হৃৎস্পন্দন আর heart block-সহ, কারণ nodes রক্ত সরবরাহ হারায়।"
+		},
+		"coronary_sinus": {
+			"from": "great cardiac vein, atrium আর ventricle-এর মাঝের পেছনের খাঁজে চওড়া হয়ে; ডান atrium-এ inferior vena cava-র মুখের পাশে খোলে।",
+			"drains": "হৃৎপিণ্ডের নিজের শিরার রক্তের বেশিরভাগ: great, middle আর small cardiac veins আর inferior vein of the left ventricle।",
+			"injury": "heart failure-এর resynchronisation therapy-তে একটি pacing lead এর ভেতর দিয়ে একটি cardiac vein-এ ঢোকানো হয়, যাতে বাম ventricle-কে বাইরে থেকে pace করা যায়।"
+		},
+		"cardiac_veins": {
+			"from": "হৃৎপিণ্ডের পৃষ্ঠের শিরা, coronary arteries-এর সঙ্গে চলে, coronary sinus-এ যায়।",
+			"drains": "হৃৎপিণ্ডের নিজের পেশি।",
+			"injury": "হৃৎপিণ্ডের অস্ত্রোপচারে cardioplegia (যে দ্রবণ হৃৎপিণ্ডকে থামায় আর সুরক্ষা দেয়) coronary sinus দিয়ে উল্টো দিকে এই শিরাগুলোতে চালানো যায়।"
+		},
+		"great_cardiac_v": {
+			"from": "apex থেকে শুরু হয়ে anterior interventricular artery (LAD)-এর পাশ দিয়ে ওপরে ওঠে, তারপর atrioventricular groove-এ বাম দিক ঘুরে coronary sinus হয়ে যায়।",
+			"drains": "দুই ventricle-এর সামনের অংশ আর septum।"
+		},
+		"middle_cardiac_v": {
+			"from": "ventricles-এর মাঝের পেছনের খাঁজ বেয়ে posterior interventricular artery-র পাশ দিয়ে ওপরে, coronary sinus-এ।",
+			"drains": "দুই ventricle-এর পেছনের অংশ।"
+		},
+		"inf_lv_v": {
+			"from": "বাম ventricle-এর পেছন বেয়ে ওপরে coronary sinus-এ।",
+			"drains": "বাম ventricle-এর নিচের দিক।"
+		},
+		"asc_aorta": {
+			"from": "বাম ventricle থেকে, aortic valve দিয়ে; প্রায় 5 সেমি, pericardium-এর ভেতরে, pulmonary trunk-এর পেছনে ওপরে আর ডানে যায়।",
+			"supplies": "শুধু দুটি coronary artery, যেগুলো এর গোড়ার তিনটি স্ফীতির (aortic sinuses) দুটি থেকে বের হয়।",
+			"injury": "Marfan syndrome-এ আর দুই-পাল্লার (bicuspid) aortic valve থাকলে চওড়া হয়ে aneurysm হয়; এর দেয়ালে চিড় (dissection) জরুরি অস্ত্রোপচারের অবস্থা, হঠাৎ ছিঁড়ে যাওয়ার মতো বুকে ব্যথাসহ।"
+		},
+		"aortic_arch": {
+			"from": "ascending aorta, left main bronchus আর left pulmonary artery-র ওপর দিয়ে পেছনে আর বামে বেঁকে, trachea-র বামে; T4-এ thoracic aorta হয়ে যায়।",
+			"supplies": "এর ওপর থেকে তিনটি শাখা, ক্রমানুসারে: brachiocephalic trunk, left common carotid আর left subclavian। ligamentum arteriosum (ভ্রূণের ductus arteriosus-এর অবশেষ) এর নিচের দিককে left pulmonary artery-র সঙ্গে বেঁধে রাখে।",
+			"injury": "Coarctation: left subclavian-এর ঠিক পরে সরু হয়ে যাওয়া; বাহুতে উচ্চ রক্তচাপ, পায়ে দুর্বল নাড়ি। হঠাৎ গতি কমে গেলে, যেমন গাড়ি দুর্ঘটনায়, arch যেখানে শেষ হয় সেখানে, ligamentum arteriosum-এর পাশে, aorta ছিঁড়ে যায়।"
+		},
+		"pulmonary_trunk": {
+			"from": "ডান ventricle থেকে, pulmonary valve দিয়ে; প্রায় 5 সেমি, ascending aorta-র সামনে, তারপর arch-এর নিচে right আর left pulmonary arteries-এ ভাগ হয়।",
+			"supplies": "দুই ফুসফুসেই অক্সিজেন-স্বল্প রক্ত। এর শাখাগুলোসহ এটিই প্রাপ্তবয়স্কের দেহে একমাত্র ধমনি যা অক্সিজেন-স্বল্প রক্ত বহন করে।",
+			"injury": "এর বিভাজনস্থলে বড় একটি জমাট রক্ত আটকে গেলে (saddle embolus) রক্তসংবহন থেমে যেতে পারে; এতে চাপ বেড়ে গেলে তাকে বলে pulmonary hypertension।"
+		},
+		"pulmonary_arteries": {
+			"from": "pulmonary trunk থেকে, প্রতি ফুসফুসে একটি, main bronchus-এর পাশে hilum দিয়ে ঢোকে আর lobe অনুযায়ী, তারপর segment অনুযায়ী ভাগ হয়।",
+			"supplies": "alveoli ঘিরে থাকা capillaries, যেখানে রক্ত অক্সিজেন নেয়; ফুসফুসের নিজের কলাকে পুষ্টি দেয় bronchial arteries। নীল রঙে আঁকা, যা অক্সিজেন-স্বল্প রক্তের নালির প্রচলিত রং।",
+			"injury": "Pulmonary embolism: পায়ের শিরা থেকে একটি জমাট রক্ত হৃৎপিণ্ডের ডান দিক হয়ে ওপরে গিয়ে একটি lobar বা segmental artery-তে আটকে যায়, ফলে হঠাৎ শ্বাসকষ্ট, বুকে ব্যথা আর রক্তে অক্সিজেন কমে যাওয়া।"
+		},
+		"pulm_artery": {
+			"from": "pulmonary trunk-এর বিভাজন থেকে; ডানেরটি বেশি লম্বা, ascending aorta আর superior vena cava-র পেছন দিয়ে যায়।",
+			"supplies": "প্রতিটি একটি পুরো ফুসফুস।"
+		},
+		"lobar_pa": {
+			"from": "right pulmonary artery থেকে, ডান ফুসফুসের তিনটি lobe-এর প্রতিটিতে একটি।",
+			"supplies": "ডান ফুসফুসের superior, middle আর inferior lobes (বাম ফুসফুসের দুটি lobar artery তার segmental arteries-এর সঙ্গে আঁকা হয়েছে)।"
+		},
+		"segmental_pa": {
+			"from": "lobar arteries থেকে, প্রতিটি bronchopulmonary segment-এ একটি, তার bronchus-এর সঙ্গে চলে।",
+			"supplies": "bronchopulmonary segments: ডান ফুসফুসে দশটি, বামে আট থেকে দশটি।"
+		},
+		"pulmonary_veins": {
+			"from": "প্রতিটি ফুসফুস থেকে দুটি (একটি superior আর একটি inferior), ফুসফুসের hilum থেকে সোজা বাম atrium-এর পেছনে।",
+			"drains": "ফুসফুস থেকে অক্সিজেন-সমৃদ্ধ রক্ত। প্রাপ্তবয়স্কের দেহে এরাই একমাত্র শিরা যা অক্সিজেন-সমৃদ্ধ রক্ত বহন করে, তাই এগুলো লাল রঙে আঁকা।",
+			"injury": "Atrial fibrillation সাধারণত শুরু হয় এই শিরাগুলো যেখানে বাম atrium-এ ঢোকে সেখানকার বিক্ষিপ্ত বৈদ্যুতিক উৎস (foci) থেকে; ablation একটি ক্ষতচিহ্নের বলয় দিয়ে এগুলোকে বিচ্ছিন্ন করে।"
+		},
+		"sup_pv": {
+			"from": "upper lobe থেকে (আর ডান দিকে middle lobe থেকেও) বাম atrium-এর ওপরের অংশে।",
+			"drains": "প্রতিটি ফুসফুসের upper lobe, আর ডান ফুসফুসের middle lobe।"
+		},
+		"inf_pv": {
+			"from": "lower lobe থেকে বাম atrium-এর নিচের পেছনের অংশে।",
+			"drains": "প্রতিটি ফুসফুসের lower lobe।"
+		},
+		"segmental_pv": {
+			"from": "segments-এর মাঝ দিয়ে, bronchi-র সঙ্গে নয়, মিলে superior আর inferior pulmonary veins তৈরি করে।",
+			"drains": "প্রতিটি ফুসফুসের segments।"
+		},
+		"svc": {
+			"from": "দুটি brachiocephalic vein ডান প্রথম পাঁজরের cartilage-এর পেছনে মিলে; 7 সেমি নিচে নেমে ডান atrium-এর ওপরের অংশে। azygos vein বেঁকে এসে এর পেছনে ঢোকে।",
+			"drains": "হৃৎপিণ্ড আর ফুসফুস ছাড়া diaphragm-এর ওপরের সবকিছু: মাথা, ঘাড়, বাহু আর বুকের দেয়াল।",
+			"injury": "ফুসফুসের ক্যানসার এর ওপর চাপ দিলে মুখমণ্ডল আর বাহু ফুলে বেগুনি-লাল হয়ে যায়, ঘাড়ের শিরা ফুলে ওঠে (superior vena cava obstruction)। central line-এর ডগা এর নিচের প্রান্তে থাকে।"
+		},
+		"ivc": {
+			"from": "দুটি common iliac vein L5-এ মিলে; aorta-র ডান পাশ দিয়ে ওপরে, যকৃতের পেছনের একটি খাঁজে, তারপর T8-এ diaphragm পেরিয়ে ডান atrium-এর মেঝেতে।",
+			"drains": "diaphragm-এর নিচের সবকিছু: পা, শ্রোণি, বৃক্ক, জননগ্রন্থি, আর যকৃৎ (যা hepatic veins দিয়ে অন্ত্রের রক্ত নিয়ে আসে)।",
+			"injury": "গর্ভাবস্থার শেষ দিকে মহিলা চিত হয়ে শুলে জরায়ু এর ওপর চাপ দেয়, আর তাঁর অজ্ঞান হয়ে যাওয়ার মতো লাগে। পায়ের জমাট রক্ত আটকাতে এর ভেতরে একটি filter বসানো যায়।"
+		},
+		"common_carotid": {
+			"from": "ডানেরটি brachiocephalic trunk থেকে, বামেরটি সরাসরি aortic arch থেকে; trachea-র পাশ দিয়ে ঘাড় বেয়ে ওপরে, carotid sheath-এ internal jugular vein আর vagus nerve-এর সঙ্গে।",
+			"supplies": "thyroid cartilage-এর ওপরের কিনারায় (C4) external আর internal carotid-এ ভাগ হয়; নিজের কোনো শাখা নেই। বিভাজনস্থলে থাকে carotid sinus (রক্তচাপের সংবেদক) আর carotid body (অক্সিজেনের সংবেদক)।",
+			"injury": "স্বরযন্ত্রের পাশে যে নাড়ি অনুভব করা যায়; sinus-এ চাপ দিলে হৃৎস্পন্দন ধীর হতে পারে। বিভাজনস্থলের plaque থেকে জমাট রক্ত মস্তিষ্কে যেতে পারে।"
+		},
+		"ext_carotid": {
+			"from": "C4-এ common carotid থেকে, parotid গ্রন্থির ভেতর দিয়ে ওপরে চোয়ালের গলার পেছন পর্যন্ত।",
+			"supplies": "মুখমণ্ডল, মাথার ত্বক, চোয়াল, জিভ, গলা আর thyroid, আটটি শাখার মাধ্যমে: superior thyroid, ascending pharyngeal, lingual, facial, occipital, posterior auricular, আর এর দুটি প্রান্তিক শাখা, maxillary আর superficial temporal (superior thyroid, lingual আর posterior auricular arteries এই মডেলে নেই)।",
+			"injury": "মুখমণ্ডল আর মাথার ত্বকের ক্ষতে এর শাখাগুলো থেকে প্রচুর রক্তপাত হয়, কিন্তু ধমনিটি বেঁধে বন্ধ করে দেওয়া যায়: অন্য দিকেরটি কাজ চালিয়ে নেয়।"
+		},
+		"int_carotid": {
+			"from": "C4-এ common carotid থেকে, কোনো শাখা না দিয়ে সোজা ঘাড় বেয়ে ওপরে, temporal bone-এর carotid canal আর cavernous sinus দিয়ে খুলির ভেতরে।",
+			"supplies": "মস্তিষ্কের সামনের দুই-তৃতীয়াংশ (anterior আর middle cerebral arteries হিসেবে) আর চোখ (ophthalmic artery)।",
+			"injury": "stroke-এর একটি সাধারণ উৎস: এর উৎপত্তিস্থলের plaque, বা এর দেয়ালে চিড় (dissection), জমাট রক্ত ওপরে মস্তিষ্কে পাঠায়। Carotid endarterectomy-তে plaque সরিয়ে ফেলা হয়।"
+		},
+		"vertebral_a": {
+			"from": "subclavian artery-র প্রথম অংশ থেকে, C6 থেকে C1-এর transverse processes-এর ছিদ্র দিয়ে ওপরে, atlas-এর পেছন ঘুরে foramen magnum দিয়ে।",
+			"supplies": "সুষুম্নাকাণ্ড (anterior spinal artery) আর cerebellum-এর নিচের দিক (posterior inferior cerebellar artery)। তারপর দুটি মিলে basilar artery তৈরি করে, যা brainstem, cerebellum আর মস্তিষ্কের পেছনের অংশে রক্ত দেয়।",
+			"injury": "ঘাড়ে হঠাৎ মোচড়, কখনো কখনো ঘাড়ের manipulation, এর দেয়াল ছিঁড়ে দিতে পারে (dissection): তরুণ বয়সে brainstem বা cerebellum-এর stroke।"
+		},
+		"asc_pharyngeal": {
+			"from": "external carotid-এর ভেতরের দিক থেকে, এর শুরুর কাছে; সবচেয়ে ছোট শাখা।",
+			"supplies": "pharynx, নরম তালু, মধ্যকর্ণ আর dura-র একাংশ।"
+		},
+		"thyrocervical": {
+			"from": "subclavian artery-র প্রথম অংশ থেকে, scalenus anterior-এর ভেতরের কিনারায় একটি ছোট মোটা কাণ্ড।",
+			"supplies": "thyroid, ঘাড়ের পেশি আর কাঁধের ফলকের পেশি, inferior thyroid, transverse cervical আর suprascapular arteries-এর মাধ্যমে।"
+		},
+		"thyrocervical_trunk": {
+			"from": "subclavian artery থেকে, vertebral artery-র পাশে।",
+			"supplies": "সঙ্গে সঙ্গে inferior thyroid, transverse cervical আর suprascapular arteries-এ ভাগ হয়।"
+		},
+		"inferior_thyroid": {
+			"from": "thyrocervical trunk থেকে, carotid sheath-এর পেছনে ওপরে আর ভেতরের দিকে বেঁকে।",
+			"supplies": "thyroid-এর নিচের অংশ, parathyroids, larynx আর অন্ননালি।",
+			"injury": "recurrent laryngeal nerve এর শাখাগুলোর মাঝ দিয়ে পেঁচিয়ে যায়: thyroid অস্ত্রোপচারে একটি ঝুঁকি।"
+		},
+		"transverse_cervical": {
+			"from": "thyrocervical trunk থেকে, scalene muscles আর brachial plexus-এর সামনে দিয়ে ঘাড়ের গোড়া আড়াআড়ি পার হয়ে।",
+			"supplies": "trapezius (superficial branch) আর কাঁধের ফলকের ভেতরের কিনারা বরাবর পেশিগুলো (deep branch)।"
+		},
+		"costocervical": {
+			"from": "subclavian artery-র পেছন থেকে, ফুসফুসের গম্বুজের ওপর দিয়ে পেছনে বেঁকে।",
+			"supplies": "ঘাড়ের গভীর পেশি (deep cervical artery) আর প্রথম দুটি পাঁজরের ফাঁক (supreme intercostal artery)।"
+		},
+		"int_jugular": {
+			"from": "sigmoid sinus থেকে, jugular foramen দিয়ে খুলির বাইরে; carotid sheath-এ ঘাড় বেয়ে নিচে, কণ্ঠার হাড়ের ভেতরের প্রান্তের পেছনে subclavian vein-এর সঙ্গে মিলে brachiocephalic vein তৈরি করে।",
+			"drains": "মস্তিষ্ক, মুখমণ্ডল (facial আর retromandibular veins দিয়ে) আর ঘাড়।",
+			"injury": "এর স্পন্দন (jugular venous pulse) হৃৎপিণ্ডের ডান দিকের চাপ দেখায়। central line আর dialysis catheter বসানোর এটি একটি প্রচলিত জায়গা।"
+		},
+		"ext_jugular": {
+			"from": "চোয়ালের কোণের পেছনে retromandibular আর posterior auricular veins মিলে; sternocleidomastoid-এর ওপর দিয়ে কোনাকুনি নেমে subclavian vein-এ।",
+			"drains": "মাথার ত্বক আর মুখমণ্ডলের পাশ।",
+			"injury": "কেউ কোঁথ দিলে বা চিৎকার করলে ঘাড়ে যে শিরাটি ফুটে ওঠে; হৃৎপিণ্ডের ডান দিকের heart failure-এ এটি ফুলে থাকে।"
+		},
+		"ant_jugular": {
+			"from": "থুতনির নিচের ছোট শিরাগুলো থেকে, ঘাড়ের মাঝরেখার দুই পাশ দিয়ে নেমে external jugular বা subclavian vein-এ।",
+			"drains": "ঘাড়ের সামনের অংশ।"
+		},
+		"vertebral_v": {
+			"from": "ঘাড়ে vertebral artery ঘিরে থাকা একটি plexus থেকে, transverse foramina দিয়ে নেমে brachiocephalic vein-এ।",
+			"drains": "ঘাড়ের গভীর পেশি আর spinal venous plexuses।"
+		},
+		"sup_thyroid_v": {
+			"from": "thyroid-এর ওপরের অংশ থেকে internal jugular vein-এ।",
+			"drains": "thyroid-এর ওপরের অংশ আর larynx।"
+		},
+		"lingual_v": {
+			"from": "জিভ থেকে internal jugular vein-এ।",
+			"drains": "জিভ আর মুখের মেঝে।"
+		},
+		"facial_a": {
+			"from": "lingual artery-র ঠিক ওপরে external carotid থেকে; চোয়ালের নিচে একটি ফাঁস তৈরি করে, masseter-এর সামনে চোয়ালের নিচের কিনারার ওপর দিয়ে, তারপর মুখের পাশ দিয়ে পেঁচিয়ে ওপরে চোখের ভেতরের কোণে।",
+			"supplies": "tonsil (tonsillar branch), submandibular gland, ঠোঁট (labial arteries), নাক আর চোখের ভেতরের কোণ (angular artery), আর থুতনি (submental artery)।",
+			"injury": "masseter-এর সামনে চোয়ালের নিচের কিনারায় এর নাড়ি অনুভব করা যায়। মুখমণ্ডলে প্রচুর রক্ত সরবরাহের কারণে এখানকার ক্ষত থেকে অবাধে রক্ত পড়ে আর ভালোভাবে সেরে ওঠে।"
+		},
+		"facial_a_trunk": {
+			"from": "external carotid থেকে, masseter-এর সামনে নিচের চোয়ালের ওপর দিয়ে আংটার মতো বেঁকে।",
+			"supplies": "মুখমণ্ডল, এর labial, lateral nasal আর angular branches দিয়ে।"
+		},
+		"labial_a": {
+			"from": "মুখের কোণে facial artery থেকে, প্রতিটি ঠোঁটে একটি ধমনি।",
+			"supplies": "ঠোঁট; দুই দিকের ধমনি মাঝরেখায় মিলে যায়, তাই কাটা ঠোঁটে কাটার দুই পাশ থেকেই রক্ত পড়ে।"
+		},
+		"angular_a": {
+			"from": "facial artery-র শেষ প্রান্ত, নাকের পাশ দিয়ে ওপরে।",
+			"supplies": "নাকের পাশ আর চোখের ভেতরের কোণ, যেখানে এটি ophthalmic artery-র সঙ্গে যুক্ত হয়।"
+		},
+		"submental_a": {
+			"from": "চোয়ালের নিচে facial artery থেকে, mylohyoid বরাবর সামনে।",
+			"supplies": "মুখের মেঝে আর থুতনি।"
+		},
+		"sup_temporal": {
+			"from": "external carotid-এর ছোট প্রান্তিক শাখা, কানের সামনে parotid গ্রন্থির ওপরের দিক থেকে বেরিয়ে রগের ওপর দিয়ে ওপরে।",
+			"supplies": "রগ আর কপালের ত্বক (frontal branch) আর কানের ওপরের মাথার ত্বক (parietal branch), মুখমণ্ডলের পাশ (transverse facial artery) আর কান।",
+			"injury": "কানের ঠিক সামনে এর নাড়ি অনুভব করা যায়। বয়স্কদের giant-cell arteritis-এ এটি প্রদাহে ফুলে থাকে আর ছুঁলে ব্যথা করে (মাথাব্যথা, চিবানোর সময় চোয়ালে ব্যথা, অন্ধ হয়ে যাওয়ার ঝুঁকি): এর biopsy করে রোগনির্ণয় হয়।"
+		},
+		"stemporal_trunk": {
+			"from": "parotid-এর ভেতরে external carotid থেকে, কানের সামনে দিয়ে ওপরে।",
+			"supplies": "রগের ত্বক।"
+		},
+		"frontal_branch": {
+			"from": "কানের ওপরে superficial temporal artery থেকে, কপালের ওপর দিয়ে সামনে।",
+			"supplies": "কপাল আর মাথার ত্বকের সামনের অংশ; রগে প্রায়ই যে আঁকাবাঁকা ধমনিটি দেখা যায়।"
+		},
+		"transverse_facial": {
+			"from": "parotid-এর ভেতরে superficial temporal artery থেকে, গালের হাড় আর parotid duct-এর মাঝ দিয়ে গাল আড়াআড়ি পার হয়ে সামনে।",
+			"supplies": "parotid গ্রন্থি, masseter আর গালের ত্বক।"
+		},
+		"occipital_a": {
+			"from": "external carotid-এর পেছন থেকে, digastric-এর নিচের কিনারা বরাবর, mastoid process-এর ভেতরের দিকে খুলির একটি খাঁজে, তারপর মাথার পেছনের ওপর দিয়ে ওপরে।",
+			"supplies": "মাথার ত্বকের পেছন, sternocleidomastoid আর ঘাড়ের গভীর পেশি।"
+		},
+		"maxillary": {
+			"from": "external carotid-এর বড় প্রান্তিক শাখা, চোয়ালের গলার পেছনে, infratemporal fossa দিয়ে সামনে ওপরের চোয়ালের পেছনের pterygopalatine fossa পর্যন্ত।",
+			"supplies": "মুখমণ্ডলের গভীর অংশ: নিচের দাঁত আর থুতনি (inferior alveolar), dura (middle meningeal), চিবানোর পেশি (deep temporal, masseteric আর pterygoid branches), গাল (buccal), ওপরের দাঁত (posterior superior alveolar, infra-orbital), তালু (palatine) আর নাক (sphenopalatine)।",
+			"injury": "নাকের পেছন দিক থেকে তীব্র রক্তপাতের সাধারণ উৎস এর sphenopalatine শাখা; রগের কাছে খুলি ভাঙলে এর middle meningeal শাখা ছিঁড়ে যায়।"
+		},
+		"maxillary_trunk": {
+			"from": "চোয়ালের পেছনে external carotid থেকে, চোয়ালের গলা আর sphenomandibular ligament-এর মাঝে।",
+			"supplies": "infratemporal fossa দিয়ে pterygopalatine fossa-য় যায়, পথে মুখমণ্ডলের গভীর অংশের সব শাখা ছাড়ে।"
+		},
+		"inferior_alveolar": {
+			"from": "maxillary artery থেকে, inferior alveolar nerve-এর সঙ্গে নেমে mandibular foramen-এ।",
+			"supplies": "নিচের দাঁত আর চোয়াল, থুতনিতে mental branch হয়ে বেরিয়ে আসে; এর mylohyoid branch মুখের মেঝের পেশি mylohyoid-কে রক্ত দেয়।"
+		},
+		"deep_temporal": {
+			"from": "maxillary artery থেকে, temporalis-এর নিচে খুলির গা বেয়ে ওপরে।",
+			"supplies": "temporalis পেশি।"
+		},
+		"buccal_a": {
+			"from": "maxillary artery থেকে, সামনে buccinator-এর ওপরে।",
+			"supplies": "buccinator আর গালের ত্বক ও ভেতরের আবরণ।"
+		},
+		"post_sup_alveolar": {
+			"from": "maxillary artery থেকে, ওপরের চোয়ালের পেছন বেয়ে নিচে।",
+			"supplies": "ওপরের molar আর premolar দাঁত, তাদের মাড়ি আর maxillary sinus।"
+		},
+		"infraorbital": {
+			"from": "maxillary artery থেকে, চোখের কোটরের মেঝে দিয়ে গিয়ে চোখের নিচে বেরিয়ে আসে।",
+			"supplies": "ওপরের সামনের দাঁত, নিচের চোখের পাতা, নাকের পাশ আর ওপরের ঠোঁট।"
+		},
+		"palatine_a": {
+			"from": "pterygopalatine fossa-য় maxillary artery থেকে, palatine canal বেয়ে নিচে।",
+			"supplies": "শক্ত তালু (greater palatine artery) আর নরম তালু (lesser palatine arteries)।",
+			"injury": "মাড়ির graft-এর জন্য তালু থেকে কলা নেওয়ার সময় greater palatine artery এড়িয়ে চলতে হয়।"
+		},
+		"sphenopalatine": {
+			"from": "maxillary artery-র শেষ প্রান্ত, sphenopalatine foramen দিয়ে নাকের পেছনে।",
+			"supplies": "নাকের ভেতরের আবরণ: পাশের দেয়াল (posterior lateral nasal branches) আর septum (posterior septal branches)।",
+			"injury": "নাকের পেছন দিক থেকে রক্তপাতের বেশিরভাগ এটি থেকেই আসে; চাপ দিয়ে না থামলে ধমনিটি বেঁধে দেওয়া হয় বা catheter দিয়ে বন্ধ করা হয় (embolisation)।"
+		},
+		"pterygoid_canal_a": {
+			"from": "pterygopalatine fossa-য় maxillary artery থেকে, pterygoid canal দিয়ে পেছনে।",
+			"supplies": "pharynx-এর ওপরের অংশ, auditory tube আর tympanic cavity।"
+		},
+		"middle_meningeal": {
+			"from": "চোয়ালের পেছনে maxillary artery থেকে, foramen spinosum দিয়ে ওপরে খুলির ভেতরে; temporal আর parietal bones-এর ভেতরের দিকের খাঁজে পাখার মতো ছড়িয়ে পড়ে।",
+			"supplies": "dura আর খুলির হাড়; মস্তিষ্ককে নয়।",
+			"injury": "রগে (pterion) আঘাত লাগলে এটি ছিঁড়ে যেতে পারে: extradural haematoma, খুলি আর dura-র মাঝে জমাট রক্ত, যা কিছুক্ষণ স্বাভাবিক থাকার (lucid interval) পর মৃত্যু ঘটাতে পারে। জরুরি অস্ত্রোপচারের অবস্থা।"
+		},
+		"ophthalmic": {
+			"from": "cavernous sinus থেকে বের হওয়ার ঠিক মুখে internal carotid থেকে, optic nerve-এর নিচ দিয়ে optic canal পেরিয়ে সামনে চোখের কোটরে।",
+			"supplies": "চোখ (central retinal আর ciliary arteries), অশ্রুগ্রন্থি, চোখের পেশি, চোখের পাতা, নাকের ছাদ (ethmoidal arteries) আর কপাল (supra-orbital আর supratrochlear arteries)।",
+			"injury": "এতে, বা এর central retinal শাখায়, জমাট রক্ত আটকালে হঠাৎ এক চোখের দৃষ্টি চলে যায় (দৃষ্টি ফিরে এলে amaurosis fugax, না ফিরলে retinal artery occlusion)।"
+		},
+		"ophthalmic_trunk": {
+			"from": "internal carotid থেকে, optic canal দিয়ে।",
+			"supplies": "চোখের কোটরের সবকিছু, আর কপাল।"
+		},
+		"central_retinal": {
+			"from": "ophthalmic artery থেকে, optic nerve-এ ঢুকে তার কেন্দ্র বরাবর চোখের গোলকের পেছন পর্যন্ত।",
+			"supplies": "retina-র ভেতরের স্তরগুলো; এগুলোর একমাত্র রক্ত সরবরাহ।",
+			"injury": "এতে জমাট রক্ত আটকালে হঠাৎ, ব্যথা ছাড়াই এক চোখ অন্ধ হয়ে যায়। ophthalmoscope দিয়ে যে ধমনিগুলো দেখা যায় সেগুলো এরই শাখা।"
+		},
+		"ciliary_a": {
+			"from": "ophthalmic artery থেকে, optic nerve-এর চারপাশে চোখের গোলকের পেছন ভেদ করে।",
+			"supplies": "choroid, retina-র বাইরের অংশ, ciliary body আর iris।"
+		},
+		"lacrimal_a": {
+			"from": "ophthalmic artery থেকে, চোখের কোটরের বাইরের দেয়াল বরাবর।",
+			"supplies": "অশ্রুগ্রন্থি, চোখের পাতার বাইরের অংশ আর conjunctiva।"
+		},
+		"ethmoidal_a": {
+			"from": "ophthalmic artery থেকে, চোখের কোটরের ভেতরের দেয়ালের anterior আর posterior ethmoidal canals দিয়ে।",
+			"supplies": "ethmoid air cells, নাকের ছাদ আর septum, আর খুলির সামনের অংশের dura।",
+			"injury": "anterior ethmoidal artery septum-এর সামনের অংশে রক্ত জোগাতে সাহায্য করে, যেখান থেকে সাধারণ নাক দিয়ে রক্ত পড়ার বেশিরভাগই শুরু হয়।"
+		},
+		"supraorbital_a": {
+			"from": "ophthalmic artery থেকে, চোখের কোটরের ওপরের খাঁজ (notch) দিয়ে বেরিয়ে।",
+			"supplies": "কপাল আর মাথার ত্বকের সামনের অংশ।"
+		},
+		"supratrochlear_a": {
+			"from": "ophthalmic artery থেকে, চোখের কোটরের ভেতরের ওপরের কোণে বেরিয়ে।",
+			"supplies": "কপালের মাঝখান।"
+		},
+		"facial_v": {
+			"from": "চোখের ভেতরের কোণে angular vein হিসেবে শুরু হয়ে facial artery-র পেছন দিয়ে নেমে চোয়াল পর্যন্ত আসে। সেখানে retromandibular vein-এর anterior division-এর সঙ্গে মেলে (common facial vein হিসেবে) আর internal jugular vein-এ শেষ হয়।",
+			"drains": "মুখমণ্ডল: চোখের পাতা, নাক, ঠোঁট, গাল আর থুতনি।",
+			"injury": "এর ভেতরের রক্ত যেকোনো দিকে বইতে পারে, আর angular ও ophthalmic veins দিয়ে এটি cavernous sinus-এর সঙ্গে যুক্ত, তাই নাকের কাছের সংক্রমণ (“বিপজ্জনক ত্রিভুজ”) খুলির ভেতরে ছড়াতে পারে।"
+		},
+		"facial_v_trunk": {
+			"from": "angular vein থেকে, facial artery-র পেছন দিয়ে মুখমণ্ডল বেয়ে নেমে internal jugular vein-এ।",
+			"drains": "মুখমণ্ডল।"
+		},
+		"angular_v": {
+			"from": "চোখের ভেতরের কোণে supratrochlear আর supra-orbital veins মিলে; facial vein হয়ে যায়।",
+			"drains": "কপাল আর চোখের পাতা; এটি superior ophthalmic vein-এর সঙ্গে, আর তার মাধ্যমে cavernous sinus-এর সঙ্গে যুক্ত।"
+		},
+		"labial_v": {
+			"from": "ঠোঁট থেকে facial vein-এ।",
+			"drains": "ঠোঁট।"
+		},
+		"submental_v": {
+			"from": "থুতনির নিচ থেকে facial vein-এ।",
+			"drains": "থুতনি আর মুখের মেঝে।"
+		},
+		"retromandibular_v": {
+			"from": "parotid গ্রন্থির ভেতরে superficial temporal আর maxillary veins মিলে, চোয়ালের পেছন দিয়ে নিচে; একটি anterior division (facial vein-এ) আর একটি posterior division-এ (external jugular-এ) ভাগ হয়।",
+			"drains": "রগ, মুখমণ্ডলের গভীর অংশ আর parotid।",
+			"injury": "parotid অস্ত্রোপচারে একটি চিহ্ন: facial nerve-এর শাখাগুলো থাকে এর ঠিক অগভীর দিকে।"
+		},
+		"stemporal_v": {
+			"from": "রগের ত্বক থেকে, কানের সামনে দিয়ে নেমে retromandibular vein-এ।",
+			"drains": "মাথার ত্বকের পাশ।"
+		},
+		"maxillary_v": {
+			"from": "infratemporal fossa-র pterygoid venous plexus থেকে, পেছনে গিয়ে parotid-এর ভেতরে superficial temporal vein-এর সঙ্গে মেলে।",
+			"drains": "মুখমণ্ডলের গভীর অংশ, চিবানোর পেশি আর নাক।"
+		},
+		"occipital_v": {
+			"from": "মাথার ত্বকের পেছন থেকে, নেমে ঘাড়ের গভীর শিরা আর vertebral vein-এ।",
+			"drains": "মাথার ত্বকের পেছন।"
+		},
+		"post_auricular_v": {
+			"from": "কানের পেছন থেকে, নেমে retromandibular vein-এর সঙ্গে মিলে external jugular তৈরি করে।",
+			"drains": "কানের পেছনের মাথার ত্বক।"
+		},
+		"ophthalmic_v": {
+			"from": "চোখের কোটর থেকে, superior orbital fissure দিয়ে পেছনে cavernous sinus-এ।",
+			"drains": "চোখের গোলক, চোখের পেশি আর চোখের পাতা; superior-টি মুখমণ্ডলের angular vein-এর সঙ্গে যুক্ত।",
+			"injury": "যে পথে মুখমণ্ডলের সংক্রমণ cavernous sinus-এ পৌঁছায়।"
+		},
+		"basilar": {
+			"from": "pons-এর নিচের প্রান্তে দুটি vertebral artery মিলে; pons-এর সামনের মাঝরেখার খাঁজ বেয়ে ওপরে উঠে দুটি posterior cerebral artery-তে ভাগ হয়।",
+			"supplies": "pons (pontine branches), অন্তঃকর্ণ আর cerebellum-এর সামনের অংশ (anterior inferior cerebellar artery), cerebellum-এর ওপরের অংশ (superior cerebellar artery), আর posterior cerebral arteries-এর মাধ্যমে মস্তিষ্কের পেছনের অংশ।",
+			"injury": "জমাট রক্ত একে বন্ধ করে দিলে locked-in syndrome হতে পারে: রোগী সজাগ, কিন্তু চোখ ছাড়া আর কিছুই নাড়াতে পারেন না।"
+		},
+		"pontine_branches": {
+			"from": "basilar artery-র দুই পাশ থেকে, অনেক ছোট ছোট ডালপালা।",
+			"supplies": "pons।",
+			"injury": "একটিতে বাধা হলে small-vessel (lacunar) stroke হয়।"
+		},
+		"aca": {
+			"from": "internal carotid-এর ছোট প্রান্তিক শাখা, optic nerve-এর ওপর দিয়ে সামনে আর ভেতরের দিকে, anterior communicating artery দিয়ে তার জোড়ার সঙ্গে যুক্ত, তারপর মাঝরেখায় corpus callosum-এর ওপর দিয়ে ওপরে আর পেছনে।",
+			"supplies": "frontal আর parietal lobes-এর ভেতরের পৃষ্ঠ, motor আর sensory strip-এর পায়ের এলাকাসহ।",
+			"injury": "এখানে stroke হলে বিপরীত দিকের পা বাহুর চেয়ে বেশি দুর্বল হয়, আর উদাসীনতা ও মলমূত্র ধরে রাখতে না পারা (incontinence) দেখা দিতে পারে।"
+		},
+		"aca_trunk": {
+			"from": "internal carotid থেকে, optic nerve-এর ওপর দিয়ে সামনে মাঝরেখা পর্যন্ত।",
+			"supplies": "মস্তিষ্কের ভেতরের পৃষ্ঠের সামনের অংশ।"
+		},
+		"pericallosal": {
+			"from": "anterior cerebral artery থেকে, corpus callosum-এর ওপর বরাবর পেছনে।",
+			"supplies": "corpus callosum আর parietal lobe-এর ভেতরের পৃষ্ঠ।"
+		},
+		"callosomarginal": {
+			"from": "anterior cerebral artery থেকে, cingulate sulcus-এ ওপরে আর পেছনে।",
+			"supplies": "frontal lobe-এর ভেতরের অংশ আর paracentral lobule (পায়ের এলাকা)।"
+		},
+		"orbitofrontal_a": {
+			"from": "শুরুর কাছে anterior cerebral artery থেকে, frontal lobe-এর নিচ দিয়ে সামনে।",
+			"supplies": "frontal lobe-এর orbital পৃষ্ঠ।"
+		},
+		"acom": {
+			"from": "দুটি anterior cerebral artery-র মাঝে একটি ছোট সংযোগ, optic chiasm-এর সামনে; circle of Willis-এর সামনের অংশ।",
+			"supplies": "একটি carotid বন্ধ হলে অন্যটিকে মস্তিষ্কের সামনের দুই অর্ধেকেই রক্ত দিতে দেয়।",
+			"injury": "berry aneurysm-এর সবচেয়ে সাধারণ জায়গা। এটি ফেটে যাওয়াই ক্লাসিক subarachnoid haemorrhage: হঠাৎ, তীব্র, “জীবনের সবচেয়ে খারাপ” মাথাব্যথা।"
+		},
+		"mca": {
+			"from": "internal carotid-এর বড় প্রান্তিক শাখা, sylvian fissure বরাবর পাশের দিকে, তারপর insula-র ওপর দিয়ে বেরিয়ে hemisphere-এর পাশে।",
+			"supplies": "frontal, parietal আর temporal lobes-এর বাইরের পৃষ্ঠের বেশিরভাগ (মুখমণ্ডল, বাহু, কথা বলা আর শোনার এলাকা) আর এর গভীর striate branches দিয়ে internal capsule আর basal ganglia।",
+			"injury": "সবচেয়ে সাধারণ stroke: বিপরীত দিকের মুখমণ্ডল আর বাহু দুর্বল ও অসাড়, বাম দিকে হলে ভাষা হারানো (aphasia), ডান দিকে হলে শরীরের এক পাশকে উপেক্ষা (neglect)। এর M1 কাণ্ডের জমাট রক্ত catheter দিয়ে টেনে বের করা যায় (thrombectomy)।"
+		},
+		"mca_m1": {
+			"from": "internal carotid থেকে, পাশের দিকে sylvian fissure পর্যন্ত; M1 (sphenoidal) segment।",
+			"supplies": "lenticulostriate arteries ছাড়ে; এখানে বাধা হলে middle cerebral artery-র সবচেয়ে বড় stroke হয়।"
+		},
+		"mca_m2": {
+			"from": "M1 কাণ্ড sylvian fissure-এ ভাগ হয়ে insula-র ওপর দিয়ে চলে; M2 (insular) segment।",
+			"supplies": "insula।"
+		},
+		"mca_m3": {
+			"from": "M2 শাখাগুলো sylvian fissure-এর কিনারার মাঝ দিয়ে বাইরে বেঁকে; M3 (opercular) segment।",
+			"supplies": "opercula, lobes-এর যে অংশগুলো insula-কে ঢেকে রাখে।"
+		},
+		"mca_cortical": {
+			"from": "M3 segments থেকে, hemisphere-এর পাশ জুড়ে ছড়িয়ে (M4)।",
+			"supplies": "frontal (prefrontal, precentral, central), parietal (postcentral, posterior parietal, angular) আর temporal (anterior, middle, posterior temporal, temporo-occipital) cortex।"
+		},
+		"striate": {
+			"from": "M1 segment থেকে, anterior perforated substance দিয়ে সোজা ওপরে।",
+			"supplies": "internal capsule, putamen আর caudate।",
+			"injury": "উচ্চ রক্তচাপে এগুলো ফেটে যেতে পারে (মস্তিষ্কের গভীরে রক্তক্ষরণ) বা lacunar stroke-এ বন্ধ হয়ে যেতে পারে (শুধু motor দুর্বলতা)।"
+		},
+		"pca": {
+			"from": "basilar artery-র শেষ প্রান্ত থেকে, oculomotor nerve-এর ঠিক ওপরে midbrain ঘুরে, temporal lobe-এর নিচ দিয়ে পেছনে occipital lobe পর্যন্ত।",
+			"supplies": "occipital lobe (দৃষ্টির cortex), temporal lobe-এর নিচের দিক, thalamus আর midbrain।",
+			"injury": "এখানে stroke হলে বিপরীত দিকের দৃষ্টিক্ষেত্রের অর্ধেক অন্ধ হয়ে যায় (homonymous hemianopia), কখনো কখনো রোগী তা টেরও পান না।"
+		},
+		"pca_trunk": {
+			"from": "basilar artery-র বিভাজন থেকে, midbrain ঘুরে।",
+			"supplies": "midbrain, thalamus আর temporal lobe-এর নিচের দিক।"
+		},
+		"pca_branches": {
+			"from": "occipital lobe-এর নিচে posterior cerebral artery থেকে।",
+			"supplies": "দৃষ্টির cortex (medial occipital artery-র calcarine branch) আর parietal lobe-এর পেছনের অংশ।"
+		},
+		"pcom": {
+			"from": "internal carotid থেকে, পেছনে গিয়ে posterior cerebral artery-র সঙ্গে মেলে; circle of Willis-এর দুই পাশ।",
+			"supplies": "সামনের (carotid) আর পেছনের (basilar) সংবহনকে যুক্ত করে; thalamus আর optic tract-এ ছোট শাখা।",
+			"injury": "এর ওপর aneurysm হলে oculomotor nerve-এ চাপ পড়তে পারে: ঝুলে পড়া চোখের পাতা, বড় হয়ে যাওয়া চোখের মণি, আর নিচে ও বাইরের দিকে ঘোরা চোখ।"
+		},
+		"cerebellar": {
+			"from": "তিন জোড়া: posterior inferior আসে vertebral arteries থেকে, anterior inferior আর superior আসে basilar থেকে।",
+			"supplies": "cerebellum, প্রতিটির পাশাপাশি brainstem-ও।",
+			"injury": "বাধা হলে vertigo, বমি আর একই দিকে আনাড়িপনা দেখা দেয়; posterior inferior artery বন্ধ হলে lateral medullary (Wallenberg) syndrome হয়।"
+		},
+		"sca": {
+			"from": "basilar artery-র ওপরের অংশ থেকে, posterior cerebral-এর ঠিক নিচে, midbrain ঘুরে পেছনে।",
+			"supplies": "cerebellum-এর ওপরের অংশ আর pons-এর ওপরের অংশ; trigeminal neuralgia-য় প্রায়ই এই নালিটিই trigeminal nerve-এ চাপ দেয়।"
+		},
+		"aica": {
+			"from": "basilar artery-র নিচের অংশ থেকে, pons ঘুরে পাশের দিকে internal acoustic meatus-এর দিকে।",
+			"supplies": "cerebellum-এর সামনের নিচের দিক, pons-এর নিচের অংশ, আর labyrinthine artery দিয়ে অন্তঃকর্ণ।",
+			"injury": "এতে stroke হলে vertigo-র সঙ্গে হঠাৎ বধিরতা দেখা দিতে পারে।"
+		},
+		"pica": {
+			"from": "basilar-এর সঙ্গে মেলার ঠিক আগে vertebral artery থেকে, medulla ঘিরে পেঁচিয়ে।",
+			"supplies": "cerebellum-এর পেছনের নিচের দিক আর medulla-র পাশ।",
+			"injury": "Lateral medullary (Wallenberg) syndrome: vertigo, গলা ভেঙে যাওয়া, গিলতে কষ্ট, Horner’s syndrome, আর একই দিকের মুখমণ্ডলে ও শরীরের বিপরীত দিকে ব্যথা আর তাপমাত্রার অনুভূতি হারানো।"
+		},
+		"ant_spinal": {
+			"from": "vertebral arteries থেকে দুটি ছোট শাখা মিলে একটি নালি, সুষুম্নাকাণ্ডের সামনে দিয়ে নিচে।",
+			"supplies": "সুষুম্নাকাণ্ডের পুরো দৈর্ঘ্য জুড়ে তার সামনের দুই-তৃতীয়াংশ; পথে পথে segmental arteries থেকে বাড়তি রক্ত পায়।",
+			"injury": "Anterior spinal artery syndrome: আক্রান্ত স্তরের নিচে পক্ষাঘাত আর ব্যথা ও তাপমাত্রার অনুভূতি হারানো, কিন্তু অবস্থানের অনুভূতি (position sense) অক্ষত থাকে।"
+		},
+		"dural_sinuses": {
+			"from": "dura-র দুই স্তরের মাঝের নালি, কোনো ভালভ নেই: ওপর বরাবর superior sagittal sinus, মাঝরেখায় inferior sagittal আর straight sinuses, পেছন ঘুরে transverse আর sigmoid sinuses, আর pituitary-র পাশে cavernous sinuses। এগুলো internal jugular veins-এ খালি হয়।",
+			"drains": "মস্তিষ্ক (cerebral veins দিয়ে), meninges আর emissary veins দিয়ে মাথার ত্বক; superior sagittal sinus cerebrospinal fluid-ও শোষণ করে।",
+			"injury": "এতে রক্ত জমাট বাঁধতে পারে (venous sinus thrombosis), বিশেষ করে গর্ভাবস্থা ও প্রসবের সময়ের আশপাশে আর জন্মনিয়ন্ত্রণ বড়ি খেলে: মাথাব্যথা, খিঁচুনি, খুলির ভেতরে চাপ বেড়ে যাওয়া। মুখমণ্ডল থেকে সংক্রমণ cavernous sinus-এ ছড়ায়।"
+		},
+		"sss": {
+			"from": "খুলির সামনে থেকে, falx-এর ওপরের কিনারা বরাবর পেছনে খুলির পেছন পর্যন্ত (confluence of sinuses), সাধারণত বাঁক নিয়ে ডান transverse sinus হয়ে যায়।",
+			"drains": "মস্তিষ্কের ওপরের অংশ আর cerebrospinal fluid (arachnoid granulations দিয়ে)।",
+			"injury": "venous sinus-এর জমাট রক্তের মধ্যে এখানকার thrombosis-ই সবচেয়ে সাধারণ।"
+		},
+		"iss": {
+			"from": "falx-এর নিচের মুক্ত কিনারা, পেছনে গিয়ে great cerebral vein-এর সঙ্গে মিলে straight sinus তৈরি করে।",
+			"drains": "hemispheres-এর ভেতরের পৃষ্ঠ।"
+		},
+		"straight_sinus": {
+			"from": "inferior sagittal sinus আর great cerebral vein of Galen থেকে, falx আর tentorium-এর সংযোগরেখা বরাবর পেছনে confluence of sinuses পর্যন্ত।",
+			"drains": "মস্তিষ্কের গভীর অংশ: thalamus আর basal ganglia।"
+		},
+		"transverse_sinus": {
+			"from": "খুলির পেছনের confluence থেকে, tentorium-এর কিনারা বরাবর occipital bone-এর একটি খাঁজে পাশের দিকে।",
+			"drains": "sagittal আর straight sinuses, আর মস্তিষ্কের পেছনের অংশ।"
+		},
+		"sigmoid_sinus": {
+			"from": "transverse sinus থেকে, temporal bone-এর mastoid অংশের ভেতরের দিকে S-আকৃতির একটি খাঁজে বেঁকে নিচে jugular foramen পর্যন্ত, যেখানে এটি internal jugular vein হয়ে যায়।",
+			"drains": "নিজের দিকের অন্য সব sinus।",
+			"injury": "মধ্যকর্ণের সংক্রমণ mastoid দিয়ে এতে ছড়াতে পারে (sigmoid sinus thrombosis)।"
+		},
+		"cavernous_sinus": {
+			"from": "pituitary আর sphenoid body-র দুই পাশে, petrosal sinuses দিয়ে পেছনে খালি হয়। internal carotid আর abducens nerve এর ভেতর দিয়ে যায়; III, IV, V1 আর V2 nerves থাকে এর দেয়ালে।",
+			"drains": "চোখের কোটর (ophthalmic veins), মুখমণ্ডল (angular vein দিয়ে) আর মস্তিষ্কের নিচের দিক।",
+			"injury": "এখানে সংক্রমণ বা জমাট রক্ত: চোখ ফুলে ঠেলে বেরিয়ে আসে, চোখের পেশি অচল হয়ে যায়। এর ভেতরে carotid ছিঁড়ে গেলে চোখ লাল হয়ে দপদপ করে (carotid-cavernous fistula)।"
+		},
+		"intercavernous": {
+			"from": "pituitary stalk-এর সামনে আর পেছনে মাঝরেখা পার হয়ে, দুটি cavernous sinus-কে জুড়ে একটি বলয় তৈরি করে।",
+			"drains": "pituitary।",
+			"injury": "trans-sphenoidal pituitary অস্ত্রোপচারে পথে বাধা হয়ে থাকে।"
+		},
+		"petrosal_sinuses": {
+			"from": "cavernous sinus-এর পেছন থেকে, petrous temporal bone-এর ওপরের (superior) আর নিচের (inferior) কিনারা বরাবর transverse ও sigmoid sinuses আর jugular bulb পর্যন্ত।",
+			"drains": "cavernous sinus আর অন্তঃকর্ণ।",
+			"injury": "inferior petrosal sinuses থেকে রক্তের নমুনা নেওয়া হয় এমন একটি pituitary টিউমার খুঁজতে, যা ACTH তৈরি করে অতিরিক্ত cortisol বাড়ায় (Cushing’s disease)।"
+		},
+		"occipital_sinus": {
+			"from": "foramen magnum-এর পেছন থেকে, falx cerebelli বেয়ে ওপরে confluence of sinuses পর্যন্ত।",
+			"drains": "cerebellum-এর পেছন আর vertebral venous plexus।"
+		},
+		"basilar_plexus": {
+			"from": "clivus-এর (pituitary-র পেছনের ঢাল) ওপর একটি জাল, দুটি inferior petrosal sinus-কে যুক্ত করে।",
+			"drains": "cavernous sinuses, নিচে vertebral venous plexus পর্যন্ত।"
+		},
+		"brachiocephalic_trunk": {
+			"from": "aortic arch-এর প্রথম আর সবচেয়ে বড় শাখা, manubrium-এর পেছনে ওপরে আর ডানে, ডান sternoclavicular joint-এর পেছনে ভাগ হয়।",
+			"supplies": "right subclavian artery (ডান বাহু) আর right common carotid (মাথা আর ঘাড়ের ডান দিক)। বাম দিকে এমন কোনো কাণ্ড নেই: left carotid আর subclavian সরাসরি arch থেকে বের হয়।",
+			"injury": "tracheostomy টিউব ঘষে একে ক্ষয় করে দিতে পারে: শ্বাসনালিতে ব্যাপক রক্তক্ষরণ।"
+		},
+		"subclavian_a": {
+			"from": "ডানেরটি brachiocephalic trunk থেকে, বামেরটি সরাসরি arch থেকে; scalenus anterior-এর পেছনে ফুসফুসের গম্বুজ আর প্রথম পাঁজরের ওপর দিয়ে বেঁকে, প্রথম পাঁজরের বাইরের কিনারায় axillary artery হয়ে যায়।",
+			"supplies": "বাহু (axillary artery হিসেবে), মস্তিষ্ক (vertebral artery), বুকের দেয়াল (internal thoracic artery), thyroid আর কাঁধ (thyrocervical trunk) আর ঘাড়ের গভীর অংশ (costocervical trunk)।",
+			"injury": "thoracic outlet syndrome-এ প্রথম পাঁজর আর কণ্ঠার হাড়ের মাঝে চাপা পড়ে। এর শুরুর কাছে সরু হয়ে গেলে বাহু vertebral artery দিয়ে উল্টো দিকে রক্ত টেনে নিতে পারে (subclavian steal)।"
+		},
+		"thoracic_aorta": {
+			"from": "T4-এ arch থেকে, হৃৎপিণ্ড আর অন্ননালির পেছনে কশেরুকার দেহগুলোর বাম দিক দিয়ে নিচে, T12-এ diaphragm পেরিয়ে।",
+			"supplies": "বুকের দেয়াল (নয় জোড়া posterior intercostal arteries আর subcostal arteries), bronchi, অন্ননালি, pericardium আর diaphragm-এর ওপরের দিক (superior phrenic arteries)।",
+			"injury": "ছিঁড়ে যেতে পারে (dissection) বা বেলুনের মতো ফুলে উঠতে পারে (aneurysm); dissection সুষুম্নাকাণ্ডে যাওয়া শাখাগুলো বন্ধ করে দিয়ে পায়ে পক্ষাঘাত ঘটাতে পারে।"
+		},
+		"post_intercostal_a": {
+			"from": "thoracic aorta-র পেছন থেকে, নিচের নয়টি পাঁজরের ফাঁকের প্রতিটিতে একটি (ওপরের দুটি আসে costocervical trunk থেকে); প্রতিটি পাঁজরের নিচের খাঁজ বরাবর, ওপরে শিরা আর নিচে স্নায়ু নিয়ে।",
+			"supplies": "বুকের দেয়ালের পেশি আর ত্বক, পাঁজর, সুষুম্নাকাণ্ড (spinal branches) আর স্তন।",
+			"injury": "এগুলো এড়াতে chest drain পাঁজরের ঠিক ওপর দিয়ে ঢোকানো হয়। coarctation-এ এগুলো বড় হয়ে যায়, আর X-ray-তে পাঁজরে খাঁজ (notching) দেখা যায়।"
+		},
+		"sup_phrenic_a": {
+			"from": "thoracic aorta-র নিচের অংশ থেকে, ছোট ছোট ডালপালা নেমে diaphragm-এর ওপর।",
+			"supplies": "diaphragm-এর ওপরের দিক।"
+		},
+		"internal_thoracic": {
+			"from": "subclavian artery থেকে, sternum-এর কিনারা থেকে এক আঙুল দূরে costal cartilages-এর পেছন দিয়ে নিচে, ষষ্ঠ পাঁজরের ফাঁকে superior epigastric আর musculophrenic arteries-এ ভাগ হয়।",
+			"supplies": "বুকের সামনের দেয়াল (anterior intercostal branches), স্তন, pericardium, পেটের দেয়ালের ওপরের অংশ (superior epigastric) আর diaphragm (musculophrenic)।",
+			"injury": "বামেরটিই coronary bypass graft-এর জন্য সবচেয়ে পছন্দের: ওপরের প্রান্ত যুক্ত রেখেই একে নিচে ঘুরিয়ে এনে anterior interventricular (LAD) artery-র সঙ্গে সেলাই করা হয়, আর এটি প্রায়ই কয়েক দশক খোলা থাকে।"
+		},
+		"int_thoracic_trunk": {
+			"from": "subclavian artery থেকে, বুকের দেয়ালের সামনের অংশের ভেতর দিয়ে নিচে।",
+			"supplies": "সামনের পাঁজরের ফাঁক আর স্তনে anterior intercostal branches।"
+		},
+		"sup_epigastric_a": {
+			"from": "ষষ্ঠ পাঁজরের ফাঁকে internal thoracic artery থেকে, নেমে rectus sheath-এ।",
+			"supplies": "rectus abdominis-এর ওপরের অংশ, নাভির কাছে inferior epigastric artery-র সঙ্গে মেলে।"
+		},
+		"musculophrenic_a": {
+			"from": "internal thoracic artery থেকে, পাঁজরের কিনারার ভেতরের দিক বরাবর।",
+			"supplies": "নিচের পাঁজরের ফাঁক আর diaphragm।"
+		},
+		"brachiocephalic_v": {
+			"from": "sternoclavicular joint-এর পেছনে internal jugular আর subclavian veins মিলে; বামেরটি বেশি লম্বা, manubrium-এর পেছন দিয়ে পার হয়ে ডানেরটির সঙ্গে মিলে superior vena cava তৈরি করে।",
+			"drains": "প্রতিটি মাথা, ঘাড় আর বাহুর এক দিক, সঙ্গে thyroid (inferior thyroid veins), বুকের দেয়াল (internal thoracic veins) আর vertebral veins।",
+			"injury": "বামেরটি sternum আর aortic arch-এর মাঝে চাপা পড়তে পারে; central line দুটির মধ্য দিয়েই যায়।"
+		},
+		"subclavian_v": {
+			"from": "প্রথম পাঁজরে axillary vein-এর নতুন নাম, scalenus anterior-এর সামনে (ধমনি এর পেছন দিয়ে যায়), internal jugular-এর সঙ্গে মিলে brachiocephalic vein তৈরি করে।",
+			"drains": "বাহু, কাঁধ আর বুকের দেয়াল; এটি external jugular vein আর, বাম দিকে, thoracic duct গ্রহণ করে।",
+			"injury": "central line-এর একটি ক্লাসিক জায়গা (কণ্ঠার হাড়ের নিচে); বাহুর ভারী ব্যবহারের পরে (Paget–Schroetter) বা pacemaker lead-এর চারপাশে এতে রক্ত জমাট বাঁধে।"
+		},
+		"azygos": {
+			"from": "ডান দিক: azygos vein, ascending lumbar আর subcostal veins থেকে মেরুদণ্ডের ডান দিক দিয়ে ওপরে, ডান ফুসফুসের গোড়ার ওপর দিয়ে বেঁকে superior vena cava-য়। বাম দিক: hemi-azygos (নিচের) আর accessory hemi-azygos (ওপরের) veins, মেরুদণ্ড পার হয়ে azygos vein-এর সঙ্গে মেলে।",
+			"drains": "দুই দিকের posterior intercostal veins, অন্ননালি, bronchi আর pericardium; inferior আর superior venae cavae-র মাঝে একটি বিকল্প পথ (bypass)।",
+			"injury": "inferior vena cava বন্ধ হলে azygos system শরীরের নিচের অংশের রক্ত হৃৎপিণ্ডে নিয়ে যায়। অন্ননালির নিচের অংশে পাকস্থলীর শিরাগুলোর সঙ্গে এর সংযোগ যকৃতের রোগে ফুলে varices হয়।"
+		},
+		"azygos_v": {
+			"from": "ডান ascending lumbar আর subcostal veins থেকে, aorta-র পাশে diaphragm পেরিয়ে ওপরে, T4-এ বেঁকে superior vena cava-র পেছনে ঢোকে।",
+			"drains": "ডান posterior intercostal veins, hemi-azygos veins, অন্ননালি আর bronchi।",
+			"injury": "বুকের X-ray-তে এর arch একটি চিহ্ন; যেকোনো vena cava বন্ধ হলে এটি ফুলে যায়।"
+		},
+		"hemiazygos_v": {
+			"from": "বাম ascending lumbar আর subcostal veins থেকে, মেরুদণ্ডের বাম দিক দিয়ে ওপরে, T9-এ aorta-র পেছন দিয়ে পার হয়ে azygos-এর সঙ্গে মেলে।",
+			"drains": "বাম দিকের নিচের posterior intercostal veins।"
+		},
+		"acc_hemiazygos_v": {
+			"from": "বাম দিকের ওপরের intercostal veins থেকে, মেরুদণ্ডের বাম দিক দিয়ে নিচে, T7–T8-এ পার হয়ে azygos-এ।",
+			"drains": "বাম দিকের চতুর্থ থেকে অষ্টম intercostal spaces।"
+		},
+		"sup_intercostal_v": {
+			"from": "দ্বিতীয় থেকে চতুর্থ intercostal spaces থেকে; ডানেরটি azygos-এ, বামেরটি arch-এর ওপর দিয়ে left brachiocephalic vein-এ।",
+			"drains": "ওপরের পাঁজরের ফাঁক।"
+		},
+		"subcostal_v": {
+			"from": "দ্বাদশ পাঁজরের নিচের ফাঁক থেকে, azygos (ডান) বা hemi-azygos (বাম) vein-এ।",
+			"drains": "বুকের দেয়ালের সবচেয়ে নিচের অংশ।"
+		},
+		"asc_lumbar_v": {
+			"from": "common iliac vein থেকে, lumbar transverse processes-এর সামনে দিয়ে ওপরে, azygos (ডান) আর hemi-azygos (বাম) veins হয়ে যায়।",
+			"drains": "lumbar veins; inferior vena cava বন্ধ হলে একটি লম্বা বিকল্প পথ।"
+		},
+		"int_thoracic_v": {
+			"from": "internal thoracic artery-র সঙ্গে, musculophrenic আর superior epigastric veins থেকে ওপরে brachiocephalic vein-এ।",
+			"drains": "বুকের দেয়ালের সামনের অংশ, স্তন আর পেটের দেয়ালের ওপরের অংশ।"
+		},
+		"sup_phrenic_v": {
+			"from": "diaphragm-এর ওপরের দিক থেকে azygos vein-এ।",
+			"drains": "diaphragm।"
+		},
+		"abdominal_aorta": {
+			"from": "thoracic aorta থেকে, T12-এ diaphragm পেরিয়ে, মেরুদণ্ডের সামনে মাঝরেখার বাম দিক দিয়ে নিচে, L4-এ (নাভির স্তরে) দুটি common iliac artery-তে ভাগ হয়।",
+			"supplies": "অন্ত্রে তিনটি অযুগ্ম শাখা (T12-এ coeliac, L1-এ superior mesenteric, L3-এ inferior mesenteric), adrenals, বৃক্ক (L1–2) আর জননগ্রন্থিতে জোড়া শাখা, diaphragm (inferior phrenic), পেছনের দেয়াল (lumbar arteries) আর sacrum (median sacral)।",
+			"injury": "বয়সের সঙ্গে বেলুনের মতো ফুলে aneurysm হয়, নাভির ওপরে একটি দপদপে পিণ্ড হিসেবে অনুভব করা যায়; ফেটে গেলে সাধারণত মৃত্যু হয়, তাই অনেক দেশে 65 বছর বয়স থেকে পুরুষদের screening করা হয়।"
+		},
+		"celiac": {
+			"from": "diaphragm-এর ঠিক নিচে (T12) aorta-র সামনে থেকে, প্রায় 1 সেমি লম্বা একটি কাণ্ড, যা সঙ্গে সঙ্গে তিন ভাগ হয়।",
+			"supplies": "foregut (অন্ননালির নিচের অংশ, পাকস্থলী, duodenum-এর প্রথম অর্ধেক, যকৃৎ, পিত্তথলি আর অগ্ন্যাশয়) আর প্লীহা, left gastric, splenic আর common hepatic arteries দিয়ে।",
+			"injury": "diaphragm-এর median arcuate ligament একে চেপে ধরতে পারে; peptic আলসারে এর শাখাগুলো থেকে রক্তপাত হয়।"
+		},
+		"celiac_trunk": {
+			"from": "T12-এ aorta থেকে।",
+			"supplies": "left gastric, splenic আর common hepatic arteries-এ ভাগ হয়।"
+		},
+		"left_gastric": {
+			"from": "coeliac trunk থেকে, ওপরে gastro-oesophageal junction পর্যন্ত, তারপর পাকস্থলীর lesser curve বরাবর।",
+			"supplies": "অন্ননালির নিচের অংশ আর পাকস্থলীর lesser curve, right gastric artery-র সঙ্গে মেলে।"
+		},
+		"splenic_a": {
+			"from": "coeliac trunk থেকে, অগ্ন্যাশয়ের ওপরের কিনারা বরাবর এঁকেবেঁকে বামে প্লীহা পর্যন্ত।",
+			"supplies": "প্লীহা, অগ্ন্যাশয়ের দেহ আর লেজ, আর পাকস্থলীর greater curve (short gastric আর left gastro-omental arteries)।",
+			"injury": "শরীরের সবচেয়ে আঁকাবাঁকা ধমনি। অন্ত্রের ধমনিগুলোর মধ্যে এর aneurysm-ই সবচেয়ে সাধারণ, আর তা ফেটে যেতে পারে, বিশেষ করে গর্ভাবস্থায়।"
+		},
+		"hepatic_a": {
+			"from": "coeliac trunk থেকে, অগ্ন্যাশয়ের ওপরের কিনারা বরাবর ডানে (common hepatic), তারপর lesser omentum-এর মুক্ত কিনারায় bile duct আর portal vein-এর সঙ্গে ওপরে (proper hepatic), যকৃতে।",
+			"supplies": "যকৃৎ (এর রক্তের এক-চতুর্থাংশ কিন্তু অক্সিজেনের প্রায় অর্ধেক; বাকিটা আনে portal vein), পিত্তথলি (cystic artery), পাকস্থলী (right gastric) আর duodenum ও অগ্ন্যাশয় (gastroduodenal)।",
+			"injury": "যকৃতের রক্তপাত নিয়ন্ত্রণে portal vein-এর সঙ্গে একসঙ্গে clamp করা হয় (Pringle manoeuvre)।"
+		},
+		"gastroduodenal": {
+			"from": "common hepatic artery থেকে, duodenum-এর প্রথম অংশের পেছন দিয়ে নিচে।",
+			"supplies": "duodenum আর অগ্ন্যাশয়ের মাথা (superior pancreaticoduodenal) আর পাকস্থলীর greater curve (right gastro-omental)।",
+			"injury": "পেছনের দেয়ালের duodenal আলসার একে ক্ষয় করে দিতে পারে: প্রবল রক্তক্ষরণ।"
+		},
+		"sma": {
+			"from": "L1-এ aorta-র সামনে থেকে, coeliac trunk-এর ঠিক নিচে, অগ্ন্যাশয়ের পেছন দিয়ে নেমে duodenum-এর তৃতীয় অংশের ওপর দিয়ে mesentery-র গোড়ায়।",
+			"supplies": "midgut: duodenum-এর বাকি অংশ, পুরো ক্ষুদ্রান্ত্র, appendix, caecum, ascending colon আর transverse colon-এর দুই-তৃতীয়াংশ।",
+			"injury": "এতে জমাট রক্ত আটকালে কয়েক ঘণ্টার মধ্যে ক্ষুদ্রান্ত্র মরে যায় (mesenteric ischaemia: তীব্র ব্যথা, কিন্তু পরীক্ষায় তেমন কিছু পাওয়া যায় না)। এটি duodenum বা left renal vein-কেও aorta-র সঙ্গে চেপে ধরতে পারে।"
+		},
+		"sma_trunk": {
+			"from": "L1-এ aorta থেকে, mesentery-তে পাখার মতো ছড়িয়ে।",
+			"supplies": "প্রায় 15টি jejunal আর ileal শাখা (এই মডেলে নেই), সঙ্গে ileocolic, right colic আর middle colic arteries।"
+		},
+		"ileocolic": {
+			"from": "superior mesenteric artery-র সবচেয়ে নিচের ডান শাখা, নেমে right iliac fossa পর্যন্ত।",
+			"supplies": "ileum-এর শেষ অংশ, caecum, appendix (appendicular artery) আর ascending colon-এর শুরু।",
+			"injury": "appendicectomy-তে appendicular artery বেঁধে দেওয়া হয়। এটি একটি end artery, তাই ফুলে যাওয়া appendix রক্ত সরবরাহ হারিয়ে মরে গিয়ে ফেটে যেতে পারে।"
+		},
+		"right_colic": {
+			"from": "superior mesenteric artery-র ডান দিক থেকে (প্রায়ই ileocolic থেকে), আড়াআড়ি ascending colon-এ।",
+			"supplies": "ascending colon।"
+		},
+		"middle_colic": {
+			"from": "অগ্ন্যাশয়ের ঠিক নিচে superior mesenteric artery-র সামনে থেকে, transverse mesocolon-এ।",
+			"supplies": "transverse colon; এর বাম শাখা marginal artery-তে left colic-এর সঙ্গে মেলে।"
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "superior mesenteric artery-র প্রথম শাখা, পেছন দিয়ে ফিরে ওপরে অগ্ন্যাশয়ের মাথা পর্যন্ত।",
+			"supplies": "অগ্ন্যাশয়ের মাথা আর duodenum-এর নিচের অংশ; coeliac থেকে আসা superior pancreaticoduodenal-এর সঙ্গে মেলে: foregut আর midgut-এর রক্ত সরবরাহের মধ্যে সংযোগ।"
+		},
+		"ima": {
+			"from": "L3-এ aorta-র সামনে থেকে, এর বিভাজনস্থলের কয়েক সেন্টিমিটার ওপরে; peritoneum-এর পেছন দিয়ে নিচে আর বামে।",
+			"supplies": "hindgut: transverse colon-এর শেষ এক-তৃতীয়াংশ, descending আর sigmoid colon আর মলাশয়ের ওপরের অংশ, left colic, sigmoid আর superior rectal arteries দিয়ে।",
+			"injury": "splenic flexure-এ, যেখানে superior আর inferior mesenteric arteries-এর এলাকা এসে মেলে, রক্তচাপ পড়ে গেলে colon-এর এই অংশই সবার আগে ক্ষতিগ্রস্ত হয় (ischaemic colitis)।"
+		},
+		"ima_trunk": {
+			"from": "L3-এ aorta থেকে।",
+			"supplies": "এ থেকে left colic, sigmoid আর superior rectal arteries বের হয়।"
+		},
+		"left_colic": {
+			"from": "inferior mesenteric artery থেকে, ওপরে আর বামে; splenic flexure-এ যাওয়া একটি ascending branch আর একটি descending branch-এ ভাগ হয়।",
+			"supplies": "descending colon আর transverse colon-এর বাম প্রান্ত।"
+		},
+		"sigmoid_a": {
+			"from": "inferior mesenteric artery থেকে, দুই থেকে চারটি শাখা, sigmoid mesocolon-এ।",
+			"supplies": "sigmoid colon।"
+		},
+		"sup_rectal": {
+			"from": "inferior mesenteric artery-র ধারাবাহিক অংশ, বাম common iliac রক্তনালিগুলোর ওপর দিয়ে শ্রোণিতে।",
+			"supplies": "মলাশয়ের ওপরের অংশ, middle আর inferior rectal arteries-এর সঙ্গে মেলে; এর শাখাগুলো haemorrhoidal cushions-এ রক্ত জোগায়।"
+		},
+		"marginal_a": {
+			"from": "colon-এর ভেতরের কিনারা বরাবর একটানা খিলানের সারি, colic arteries দিয়ে তৈরি।",
+			"supplies": "পুরো colon; superior আর inferior mesenteric arteries-কে যুক্ত করে, যাতে একটির কাজ অন্যটি চালিয়ে নিতে পারে।",
+			"injury": "splenic flexure-এ সরু বা অনুপস্থিত; রক্তচাপ পড়ে গেলে colon-এর এই অংশই সবচেয়ে ঝুঁকিতে থাকে।"
+		},
+		"renal_a": {
+			"from": "L1–2-এ aorta-র দুই পাশ থেকে, superior mesenteric artery-র ঠিক নিচে; ডানেরটি বেশি লম্বা আর inferior vena cava-র পেছন দিয়ে যায়। প্রতিটি hilum-এ anterior আর posterior শাখায়, তারপর segmental arteries-এ ভাগ হয়।",
+			"supplies": "বৃক্ক, আর adrenal (inferior suprarenal artery) আর ureter। দুটি মিলে হৃৎপিণ্ড যত রক্ত পাম্প করে তার পাঁচ ভাগের এক ভাগ নেয়।",
+			"injury": "সরু হয়ে গেলে (atheroma, বা অল্পবয়সী মহিলাদের fibromuscular dysplasia) উচ্চ রক্তচাপ হয় আর বৃক্ক ছোট হয়ে যায়।"
+		},
+		"renal_a_trunk": {
+			"from": "L1–2-এ aorta থেকে, renal vein-এর পেছনে।",
+			"supplies": "hilum-এ anterior আর posterior শাখায় ভাগ হয়।"
+		},
+		"renal_divisions": {
+			"from": "hilum-এ renal artery থেকে।",
+			"supplies": "anterior শাখা বৃক্কের পাঁচটি segment-এর চারটিতে রক্ত দেয়, posterior শাখা পেছনেরটিতে; দুটির মাঝে প্রায় রক্তহীন একটি তল থাকে।"
+		},
+		"intrarenal_a": {
+			"from": "anterior আর posterior শাখা থেকে, প্রথমে segmental, তারপর pyramids-এর মাঝ দিয়ে interlobar arteries হিসেবে।",
+			"supplies": "প্রতিটি segmental artery বৃক্কের একটি segment-এ রক্ত দেয়, একটির এলাকা অন্যটির সঙ্গে মেলে না: একটি বন্ধ হলে তার segment মরে যায়।"
+		},
+		"gonadal_a": {
+			"from": "renal arteries-এর ঠিক নিচে aorta-র সামনে থেকে; লম্বা আর সরু, পেছনের দেয়াল বেয়ে ureter-এর ওপর দিয়ে নিচে deep inguinal ring পর্যন্ত, তারপর spermatic cord বেয়ে নিচে অণ্ডকোষে (মহিলাদের ক্ষেত্রে ovarian artery শ্রোণিতে ডিম্বাশয়ে যায়)।",
+			"supplies": "অণ্ডকোষ আর epididymis (মহিলাদের ক্ষেত্রে ডিম্বাশয় আর ডিম্বনালি)।",
+			"injury": "অণ্ডকোষের লসিকা এই ধমনির পথ ধরে aorta-র পাশের লসিকাগ্রন্থিতে যায়, তাই অণ্ডকোষের টিউমার কুঁচকিতে নয়, সেখানেই ছড়ায়।"
+		},
+		"inf_suprarenal": {
+			"from": "renal artery থেকে, ওপরে adrenal গ্রন্থিতে।",
+			"supplies": "adrenal (suprarenal) গ্রন্থি, superior আর middle suprarenal arteries-এর সঙ্গে মিলে।"
+		},
+		"inf_phrenic_a": {
+			"from": "diaphragm-এর ঠিক নিচে aorta থেকে (বা coeliac trunk থেকে)।",
+			"supplies": "diaphragm-এর নিচের দিক আর adrenal (superior suprarenal artery)।"
+		},
+		"lumbar_a": {
+			"from": "aorta-র পেছন থেকে, চার জোড়া, intercostals-এর মতো lumbar কশেরুকাগুলোর পাশ ঘুরে।",
+			"supplies": "পিঠের পেশি, সুষুম্নাকাণ্ড আর তার আবরণ, আর পেটের দেয়াল।",
+			"injury": "stent graft বসানোর পরেও aneurysm-এর থলিতে রক্ত ভরতে থাকতে পারে (type II endoleak)।"
+		},
+		"renal_v": {
+			"from": "প্রতিটি বৃক্কের hilum থেকে, renal artery-র সামনে দিয়ে, L1–2-এ inferior vena cava-য়। বামেরটি তিন গুণ লম্বা, aorta-র সামনে দিয়ে, aorta আর superior mesenteric artery-র মাঝ দিয়ে পার হয়, আর left gonadal ও left suprarenal veins গ্রহণ করে।",
+			"drains": "বৃক্ক; বাম দিকে জননগ্রন্থি আর adrenal-ও।",
+			"injury": "বামেরটি aorta আর superior mesenteric artery-র মাঝে চাপা পড়তে পারে (nutcracker syndrome); বৃক্কের টিউমার এর ভেতর দিয়ে বেড়ে inferior vena cava-য় পৌঁছাতে পারে।"
+		},
+		"intrarenal_v": {
+			"from": "বৃক্কের pyramids-এর মাঝ থেকে, hilum-এ মিলে renal vein তৈরি করে।",
+			"drains": "বৃক্ক।"
+		},
+		"hepatic_v": {
+			"from": "যকৃতের ওপরের অংশ থেকে তিনটি বড় শিরা (right, middle, left), diaphragm-এর ঠিক নিচে সরাসরি inferior vena cava-য়; এদের কোনো অংশই যকৃতের বাইরে থাকে না।",
+			"drains": "যকৃৎ: portal vein আর hepatic artery যত রক্ত আনে, তার সবটা।",
+			"injury": "Budd–Chiari syndrome-এ বন্ধ হয়ে যায়: যকৃৎ ফুলে ব্যথা করে আর পেটে তরল জমে।"
+		},
+		"gonadal_v": {
+			"from": "অণ্ডকোষ থেকে, pampiniform plexus হিসেবে spermatic cord বেয়ে ওপরে, তারপর পেছনের দেয়াল বরাবর: ডানেরটি inferior vena cava-য়, বামেরটি left renal vein-এ।",
+			"drains": "অণ্ডকোষ (মহিলাদের ক্ষেত্রে ovarian vein ডিম্বাশয়ের রক্ত নিয়ে যায়)।",
+			"injury": "বামেরটি সমকোণে বেশি চাপের একটি শিরায় খালি হয়, তাই বেশিরভাগ varicocele বাম দিকে হয়।"
+		},
+		"lumbar_v": {
+			"from": "পেছনের দেয়াল থেকে, চার জোড়া, inferior vena cava-র পেছনের দিকে আর ascending lumbar veins-এ।",
+			"drains": "পিঠের পেশি আর vertebral venous plexuses।"
+		},
+		"portal": {
+			"from": "অগ্ন্যাশয়ের গলার পেছনে superior mesenteric আর splenic veins মেলে। portal vein lesser omentum-এর মুক্ত কিনারায় bile duct আর hepatic artery-র পেছন দিয়ে ওপরে ওঠে, আর এর শাখাগুলো যকৃতের sinusoids-এ শেষ হয়। এটি দুটি capillary bed (অন্ত্র আর যকৃৎ) যুক্ত করে, আর এতে কোনো ভালভ নেই।",
+			"drains": "অন্ননালির নিচের অংশ থেকে মলাশয়ের ওপরের অংশ পর্যন্ত পুরো অন্ত্র, সঙ্গে প্লীহা, অগ্ন্যাশয় আর পিত্তথলি: পুষ্টিসমৃদ্ধ রক্ত প্রক্রিয়াকরণের জন্য যকৃতে যায়।",
+			"injury": "cirrhosis এতে চাপ বাড়ায় (portal hypertension): রক্ত বিকল্প পথে যায়, অন্ননালির varices দিয়ে (যা থেকে প্রাণঘাতী রক্তক্ষরণ হতে পারে), নাভির চারপাশ দিয়ে আর মলাশয়ে, আর পেটে তরল জমে (ascites)।"
+		},
+		"portal_v": {
+			"from": "অগ্ন্যাশয়ের গলার পেছন থেকে, 8 সেমি ওপরে porta hepatis পর্যন্ত, সেখানে ডান আর বাম শাখায় ভাগ হয়।",
+			"drains": "অন্ত্র, প্লীহা আর অগ্ন্যাশয়ের রক্ত প্রক্রিয়াকরণের জন্য যকৃতে পৌঁছে দেয়। বেগুনি রঙে আঁকা, portal system-এর প্রচলিত রং।",
+			"injury": "যকৃতের ভেতর দিয়ে তৈরি একটি shunt (TIPS) একে একটি hepatic vein-এর সঙ্গে যুক্ত করে portal চাপ কমায়। cirrhosis আর pancreatitis-এ এতে রক্ত জমাট বাঁধতে পারে।"
+		},
+		"smv": {
+			"from": "ক্ষুদ্রান্ত্র আর ডান colon থেকে, mesentery-র গোড়া বেয়ে superior mesenteric artery-র ডান দিক দিয়ে ওপরে, অগ্ন্যাশয়ের পেছনে splenic vein-এর সঙ্গে মেলে।",
+			"drains": "jejunum, ileum, caecum, appendix, ascending আর transverse colon, আর অগ্ন্যাশয়ের মাথা।"
+		},
+		"splenic_v": {
+			"from": "প্লীহা থেকে, অগ্ন্যাশয়ের পেছন দিয়ে (ধমনির চেয়ে সোজা), superior mesenteric vein-এর সঙ্গে মিলতে; সাধারণত এটি inferior mesenteric vein গ্রহণ করে।",
+			"drains": "প্লীহা, অগ্ন্যাশয়ের দেহ আর লেজ, আর পাকস্থলী।",
+			"injury": "pancreatitis বা অগ্ন্যাশয়ের ক্যান্সারে এতে রক্ত জমাট বাঁধতে পারে: প্লীহা বড় হয়ে যায় আর varices হয় শুধু পাকস্থলীতে।"
+		},
+		"imv": {
+			"from": "মলাশয়ের ওপরের অংশ আর বাম colon থেকে, বাম দিকে peritoneum-এর পেছন দিয়ে ওপরে splenic vein-এ (কখনো কখনো superior mesenteric vein-এ)।",
+			"drains": "মলাশয়ের ওপরের অংশ, sigmoid আর descending colon।"
+		},
+		"portal_tribs": {
+			"from": "সংশ্লিষ্ট ধমনিগুলোর সঙ্গে: colic আর sigmoid veins mesenteric veins-এ, gastro-omental veins পাকস্থলীর greater curve বরাবর splenic আর superior mesenteric veins-এ।",
+			"drains": "colon আর পাকস্থলী।"
+		},
+		"common_iliac_a": {
+			"from": "L4-এ aorta-র বিভাজনস্থল থেকে, প্রায় 5 সেমি নিচে আর বাইরের দিকে শ্রোণির কিনারা পর্যন্ত, sacroiliac joint-এর সামনে external আর internal iliac arteries-এ ভাগ হয়। ureter এই বিভাজনস্থলের ওপর দিয়ে পার হয়।",
+			"supplies": "দুটি iliac ছাড়া নিজের কোনো শাখা নেই: পা (external) আর শ্রোণি (internal)।",
+			"injury": "এখানে plaque জমলে হাঁটার সময় নিতম্ব আর ঊরুতে ব্যথা হয়; কুঁচকি দিয়ে এতে stent বসানো যায়।"
+		},
+		"external_iliac_a": {
+			"from": "common iliac থেকে, psoas-এর ওপর দিয়ে শ্রোণির কিনারা বরাবর গিয়ে inguinal ligament-এর নিচ দিয়ে পার হয়, যেখানে এটি femoral artery হয়ে যায়।",
+			"supplies": "পা (femoral artery হিসেবে), সঙ্গে inferior epigastric artery (পেটের দেয়াল) আর deep circumflex iliac artery (hip bone)।",
+			"injury": "সরু হয়ে গেলে হাঁটার সময় ঊরুতে ব্যথা (claudication) হয় আর কুঁচকির নাড়ি দুর্বল হয়।"
+		},
+		"internal_iliac": {
+			"from": "common iliac থেকে, sacroiliac joint-এর সামনে নেমে শ্রোণিতে; একটি anterior division (অঙ্গগুলো, নিতম্ব আর perineum) আর একটি posterior division-এ (নিতম্ব আর পেছনের দেয়াল) ভাগ হয়।",
+			"supplies": "মূত্রথলি, মলাশয় আর জননাঙ্গ (মহিলাদের জরায়ু আর যোনি), নিতম্ব (gluteal arteries), ঊরুর ভেতরের দিক (obturator) আর perineum (internal pudendal)।",
+			"injury": "ভাঙা শ্রোণি থেকে বা সন্তান প্রসবের পরে শ্রোণির প্রবল রক্তক্ষরণ থামাতে একে বেঁধে দেওয়া হয় বা coil দিয়ে বন্ধ করা হয়।"
+		},
+		"int_iliac_trunk": {
+			"from": "শ্রোণির কিনারায় common iliac থেকে, 4 সেমি শ্রোণির ভেতরে।",
+			"supplies": "anterior division: শ্রোণির অঙ্গ, obturator, internal pudendal আর inferior gluteal। posterior division: iliolumbar, lateral sacral আর superior gluteal।"
+		},
+		"sup_gluteal_a": {
+			"from": "internal iliac-এর posterior division থেকে, piriformis-এর ওপর দিয়ে greater sciatic foramen দিয়ে শ্রোণির বাইরে।",
+			"supplies": "gluteus medius আর minimus, tensor fasciae latae আর hip joint।",
+			"injury": "শ্রোণির হাড় ভাঙলে ছিঁড়ে যায়। একে আর sciatic nerve-কে এড়াতে নিতম্বের ওপরের বাইরের অংশে ইনজেকশন দেওয়া হয়।"
+		},
+		"inf_gluteal_a": {
+			"from": "internal iliac-এর anterior division থেকে, piriformis-এর নিচ দিয়ে sciatic nerve-এর সঙ্গে greater sciatic foramen দিয়ে বাইরে।",
+			"supplies": "gluteus maximus, hip joint-এর পেছনের দিক আর hamstrings-এর ওপরের অংশ।"
+		},
+		"obturator_a": {
+			"from": "internal iliac-এর anterior division থেকে, শ্রোণির পাশের দেয়াল বরাবর গিয়ে obturator canal দিয়ে বাইরে।",
+			"supplies": "ঊরুর ভেতরের দিকের adductor পেশি আর femur-এর মাথা (মাথার ligament-এর মাধ্যমে)।",
+			"injury": "এক-তৃতীয়াংশ পর্যন্ত মানুষের ক্ষেত্রে এটি এর বদলে inferior epigastric artery থেকে আসে আর pubic হাড়ের ওপর দিয়ে পার হয় (“corona mortis”), যা hernia আর শ্রোণির অস্ত্রোপচারে একটি বিপদ।"
+		},
+		"int_pudendal_a": {
+			"from": "internal iliac-এর anterior division থেকে, piriformis-এর নিচ দিয়ে শ্রোণির বাইরে, ischial spine ঘুরে lesser sciatic foramen দিয়ে perineum-এ।",
+			"supplies": "perineum: anal canal, perineum-এর পেশি আর ত্বক, আর পুরুষাঙ্গ বা ভগাঙ্কুরের erectile tissue।"
+		},
+		"iliolumbar_a": {
+			"from": "internal iliac-এর posterior division থেকে, psoas-এর পেছন দিয়ে ফিরে ওপরে শ্রোণির বাইরে।",
+			"supplies": "iliacus আর iliac fossa (iliac branch), psoas আর quadratus lumborum (lumbar branch) আর spinal canal (spinal branch)।"
+		},
+		"penile_a": {
+			"from": "perineum-এ internal pudendal artery থেকে: deep artery প্রতিটি corpus cavernosum-এর মাঝখানে, dorsal artery পুরুষাঙ্গের ওপরের দিক বরাবর।",
+			"supplies": "erectile tissue (deep arteries, যেগুলো প্রসারিত হয়ে লিঙ্গোত্থান ঘটায়) আর ত্বক ও glans (dorsal arteries)।",
+			"injury": "erectile dysfunction-এর ওষুধ এই ধমনিগুলোর মসৃণ পেশিকে শিথিল করে; ধমনি সরু হয়ে যাওয়া erectile dysfunction-এর একটি সাধারণ কারণ।"
+		},
+		"inf_epigastric_a": {
+			"from": "inguinal ligament-এর ঠিক ওপরে external iliac থেকে, rectus abdominis-এর পেছন দিয়ে ওপরে আর ভেতরের দিকে গিয়ে superior epigastric-এর সঙ্গে মেলে।",
+			"supplies": "rectus abdominis-এর নিচের অংশ আর পেটের দেয়াল।",
+			"injury": "যে চিহ্ন দিয়ে inguinal hernia আলাদা করা হয়: direct hernia ফুলে ওঠে এর ভেতরের (medial) দিকে, indirect hernia এর বাইরের (lateral) দিকে। laparoscopic port ভুল জায়গায় বসালে এতে আঘাত লাগতে পারে।"
+		},
+		"median_sacral": {
+			"from": "aorta-র বিভাজনস্থলের ঠিক ওপরে এর পেছন থেকে, মাঝরেখা বরাবর sacrum-এর ওপর দিয়ে নিচে।",
+			"supplies": "sacrum, coccyx আর মলাশয়ের পেছনের দিক।"
+		},
+		"common_iliac_v": {
+			"from": "sacroiliac joint-এর সামনে external আর internal iliac veins মিলে; দুটি common iliac vein L5-এ right common iliac artery-র পেছনে মিলে inferior vena cava তৈরি করে।",
+			"drains": "এক দিকের পা আর শ্রোণি।",
+			"injury": "বামেরটি right common iliac artery আর মেরুদণ্ডের মাঝে চাপা পড়ে (May–Thurner syndrome); বাম পায়ে deep vein thrombosis বেশি হওয়ার এটি একটি কারণ।"
+		},
+		"external_iliac_v": {
+			"from": "inguinal ligament-এর নিচে femoral vein-এর নতুন নাম, ধমনির ভেতরের দিকে শ্রোণির কিনারা বরাবর।",
+			"drains": "পা আর পেটের দেয়ালের নিচের অংশ (inferior epigastric vein)।"
+		},
+		"internal_iliac_v": {
+			"from": "শ্রোণির অঙ্গ, নিতম্ব আর perineum থেকে আসা উপনদী শিরাগুলো internal iliac artery-র পেছনে মিলে একটি ছোট কাণ্ড তৈরি করে, যা external iliac vein-এর সঙ্গে মেলে।",
+			"drains": "মূত্রথলি, মলাশয়, prostate বা জরায়ু আর যোনি, নিতম্ব (gluteal veins) আর perineum (internal pudendal vein)। এর plexuses vertebral veins-এর সঙ্গে যুক্ত।",
+			"injury": "vertebral veins-এর সঙ্গে এর ভালভহীন সংযোগ দিয়ে prostate-এর ক্যান্সার মেরুদণ্ডে পৌঁছাতে পারে।"
+		},
+		"int_iliac_v_trunk": {
+			"from": "শ্রোণির plexuses থেকে, শ্রোণির কিনারায় external iliac-এর সঙ্গে মেলে।",
+			"drains": "শ্রোণি।"
+		},
+		"gluteal_v": {
+			"from": "নিতম্ব থেকে, gluteal arteries-এর সঙ্গে greater sciatic foramen দিয়ে ফিরে ভেতরে।",
+			"drains": "gluteal পেশি আর ঊরুর পেছনের দিক।"
+		},
+		"int_pudendal_v": {
+			"from": "perineum থেকে, internal pudendal artery বরাবর ফিরে শ্রোণিতে।",
+			"drains": "anal canal, perineum আর পুরুষাঙ্গ বা ভগাঙ্কুরের গভীর শিরা।"
+		},
+		"lateral_sacral_v": {
+			"from": "sacrum-এর সামনে থেকে, lateral sacral arteries-এর সঙ্গে।",
+			"drains": "sacral canal আর এর venous plexus।"
+		},
+		"iliolumbar_v": {
+			"from": "iliac fossa আর কোমর থেকে, common iliac vein-এ।",
+			"drains": "iliacus, psoas আর quadratus lumborum।"
+		},
+		"penile_v": {
+			"from": "পুরুষাঙ্গের ওপরের দিক বরাবর: deep dorsal vein deep fascia-র নিচ দিয়ে prostatic plexus-এ, superficial dorsal veins ত্বকের ভেতর দিয়ে external pudendal veins-এ।",
+			"drains": "erectile tissue (গভীর) আর ত্বক (অগভীর)।",
+			"injury": "লিঙ্গোত্থান ধরে রাখতে constriction ring যে শিরাটি বন্ধ করে, সেটি হলো deep dorsal vein।"
+		},
+		"inf_epigastric_v": {
+			"from": "inferior epigastric artery-র সঙ্গে rectus-এর পেছন দিয়ে, external iliac vein-এ।",
+			"drains": "পেটের দেয়ালের নিচের অংশ।"
+		},
+		"axillary": {
+			"from": "প্রথম পাঁজরের বাইরের কিনারায় subclavian artery-র নতুন নাম, বগলের ভেতর দিয়ে pectoralis minor-এর পেছনে (যা একে তিন ভাগে ভাগ করে), teres major-এর নিচের কিনারা পর্যন্ত, যেখানে এটি brachial artery হয়ে যায়। brachial plexus-এর cords একে ঘিরে থাকে।",
+			"supplies": "কাঁধের অঞ্চল: বুকের দেয়াল আর স্তন (thoraco-acromial আর lateral thoracic arteries), কাঁধের ফলক (subscapular artery) আর কাঁধের সন্ধি ও deltoid (circumflex humeral arteries)।",
+			"injury": "কাঁধের স্থানচ্যুতি আর humerus-এর গলা ভাঙলে ছিঁড়ে যায় বা টান খায়; scapular anastomosis বাধার চারপাশ দিয়ে রক্ত বইতে দেয়।"
+		},
+		"axillary_trunk": {
+			"from": "প্রথম পাঁজরে subclavian থেকে, বগল বেয়ে নিচে teres major পর্যন্ত।",
+			"supplies": "ছয়টি শাখা, তারপর brachial artery।"
+		},
+		"thoracoacromial": {
+			"from": "axillary artery-র দ্বিতীয় অংশ থেকে, clavipectoral fascia ভেদ করে সঙ্গে সঙ্গে চার ভাগে ভাগ হয়।",
+			"supplies": "pectoral পেশি (pectoral branches), deltoid, acromion আর কণ্ঠার হাড়।"
+		},
+		"lateral_thoracic_a": {
+			"from": "axillary artery-র দ্বিতীয় অংশ থেকে, pectoralis minor বরাবর বুকের পাশ দিয়ে নিচে।",
+			"supplies": "serratus anterior, pectoral পেশিগুলো আর স্তনের পাশ।"
+		},
+		"subscapular_a": {
+			"from": "axillary artery-র তৃতীয় অংশ থেকে, সবচেয়ে বড় শাখা, subscapularis বরাবর নিচে।",
+			"supplies": "subscapularis, কাঁধের ফলকের পেছন (circumflex scapular artery, triangular space দিয়ে) আর latissimus dorsi (thoracodorsal artery)।",
+			"injury": "স্তন পুনর্গঠনে ব্যবহৃত latissimus dorsi flap-এ thoracodorsal artery রক্ত জোগায়।"
+		},
+		"circumflex_humeral": {
+			"from": "axillary artery-র তৃতীয় অংশ থেকে, humerus-এর surgical neck ঘিরে; posterior-টি বড় আর axillary nerve-এর সঙ্গে চলে।",
+			"supplies": "deltoid, কাঁধের সন্ধি আর humerus-এর মাথা।",
+			"injury": "surgical neck ভাঙলে axillary nerve-এর সঙ্গে ছিঁড়ে যায়।"
+		},
+		"suprascapular_a": {
+			"from": "thyrocervical trunk থেকে, ঘাড় পেরিয়ে পেছনে, suprascapular ligament-এর ওপর দিয়ে (স্নায়ুটি যায় এর নিচ দিয়ে) কাঁধের ফলকের পেছনে।",
+			"supplies": "supraspinatus, infraspinatus আর কাঁধের সন্ধি; scapular anastomosis-এর অংশ।"
+		},
+		"brachial": {
+			"from": "teres major-এ axillary artery-র নতুন নাম, median nerve-এর সঙ্গে বাহুর ভেতরের দিক দিয়ে নিচে, কনুইয়ের সামনে bicipital aponeurosis-এর নিচ দিয়ে, radius-এর গলায় radial আর ulnar arteries-এ ভাগ হয়।",
+			"supplies": "বাহু: triceps আর বাহুর পেছন (deep brachial artery), biceps আর brachialis, humerus আর কনুই (collateral arteries)।",
+			"injury": "রক্তচাপ মাপার কাফ একে চেপে ধরে; কনুইয়ের ভেতরের দিকে এর নাড়ি অনুভব করা যায়। শিশুদের supracondylar fracture-এ ক্ষতিগ্রস্ত হয়: হাত ঠান্ডা হয়ে যায়, আর ধরা না পড়লে Volkmann’s contracture হয়।"
+		},
+		"brachial_trunk": {
+			"from": "axillary artery থেকে, বাহুর ভেতরের দিক দিয়ে নিচে কনুইয়ের ভাঁজ পর্যন্ত।",
+			"supplies": "বাহু, তারপর radial আর ulnar arteries।"
+		},
+		"deep_brachial": {
+			"from": "শুরুর কাছে brachial artery থেকে, radial nerve-এর সঙ্গে radial groove-এ humerus-এর পেছন ঘুরে প্যাঁচিয়ে।",
+			"supplies": "triceps আর বাহুর পেছন; কনুইয়ে radial আর middle collateral arteries হিসেবে শেষ হয়।"
+		},
+		"collateral_a": {
+			"from": "কনুইয়ের ওপরে brachial আর deep brachial arteries থেকে, নিচ থেকে আসা recurrent branches-এর সঙ্গে মেলে।",
+			"supplies": "কনুইয়ের সন্ধি, আর এর চারপাশে একটি বিকল্প পথ, যাতে কনুই ভাঁজ থাকলেও হাতের নিচের অংশ রক্ত পায়।"
+		},
+		"cephalic_v": {
+			"from": "হাতের dorsal venous network-এর বাইরের প্রান্ত থেকে, হাতের নিচের অংশের বুড়ো আঙুলের দিক, বাহুর বাইরের দিক আর deltoid ও pectoralis major-এর মাঝের খাঁজ বেয়ে ওপরে, কণ্ঠার হাড়ের নিচে গভীরে ঢুকে axillary vein-এ।",
+			"drains": "হাত, হাতের নিচের অংশ আর বাহুর বাইরের দিক।",
+			"injury": "হাতের নিচের অংশে cannula বসাতে আর কবজিতে dialysis fistula তৈরিতে ব্যবহৃত হয়; deltopectoral groove দিয়েই pacemaker lead ঢোকানো হয়।"
+		},
+		"basilic_v": {
+			"from": "dorsal venous network-এর ভেতরের প্রান্ত থেকে, হাতের নিচের অংশের কড়ে আঙুলের দিক আর বাহুর ভেতরের দিক বেয়ে ওপরে, মাঝপথে deep fascia ভেদ করে brachial veins-এর সঙ্গে মিলে axillary vein তৈরি করে।",
+			"drains": "হাত, হাতের নিচের অংশ আর বাহুর ভেতরের দিক।",
+			"injury": "দুটির মধ্যে বড় আর সোজা শিরা: PICC line (peripherally inserted central catheter) আর বাহুর ওপরের অংশের fistula-র জন্য ব্যবহৃত হয়।"
+		},
+		"median_cubital": {
+			"from": "কনুইয়ের সামনে দিয়ে cephalic থেকে basilic vein পর্যন্ত একটি ছোট সংযোগ, bicipital aponeurosis-এর ওপর থাকে।",
+			"drains": "দুটি অগভীর শিরাব্যবস্থাকে যুক্ত করে।",
+			"injury": "রক্ত পরীক্ষা আর রক্তদানের শিরা: বড়, স্থির, আর aponeurosis একে brachial artery থেকে আলাদা রাখে।"
+		},
+		"axillary_v": {
+			"from": "teres major-এ basilic আর brachial veins মিলে, ধমনির ভেতরের দিকে বগলের ভেতর দিয়ে ওপরে, প্রথম পাঁজরে subclavian vein হয়ে যায়।",
+			"drains": "পুরো বাহু (শেষ প্রান্তের কাছে এটি cephalic vein গ্রহণ করে) আর বুকের পাশ।",
+			"injury": "স্তন ক্যান্সারের অস্ত্রোপচারে বগল থেকে লসিকাগ্রন্থি সরানোর ওপরের সীমা চিহ্নিত করে। catheter আর pacemaker lead-এর চারপাশে এতে রক্ত জমাট বাঁধতে পারে।"
+		},
+		"brachial_v": {
+			"from": "কনুইয়ে radial আর ulnar veins মিলে, brachial artery-র দুই পাশে দুটি শিরা, axillary vein-এ।",
+			"drains": "বাহুর গভীর অংশ।"
+		},
+		"circumflex_humeral_v": {
+			"from": "ধমনিগুলোর সঙ্গে humerus-এর গলা ঘিরে, axillary vein-এ।",
+			"drains": "কাঁধ।"
+		},
+		"subscapular_v": {
+			"from": "subscapular artery আর এর শাখাগুলোর সঙ্গে, axillary vein-এ।",
+			"drains": "কাঁধের ফলকের পেছন আর latissimus।"
+		},
+		"lateral_thoracic_v": {
+			"from": "বুকের পাশ বরাবর, axillary vein-এ।",
+			"drains": "বুকের পাশ আর স্তন।"
+		},
+		"suprascapular_v": {
+			"from": "suprascapular artery-র সঙ্গে, external jugular বা subclavian vein-এ।",
+			"drains": "কাঁধের ফলকের পেছন।"
+		},
+		"radial": {
+			"from": "brachial artery-র ছোট প্রান্তিক শাখা, brachioradialis-এর নিচ দিয়ে হাতের নিচের অংশের বুড়ো আঙুলের দিক বেয়ে নিচে, কবজির ওপর দিয়ে (যেখানে নাড়ি অনুভব করা যায়), বুড়ো আঙুলের টেন্ডনগুলোর নিচ দিয়ে snuffbox পেরিয়ে পেছন ঘুরে, প্রথম দুটি metacarpal-এর মাঝ দিয়ে তালুতে ঢুকে deep palmar arch তৈরি করে।",
+			"supplies": "হাতের নিচের অংশের বুড়ো আঙুলের দিক, কবজি (carpal branches), হাতের পিঠ (dorsal carpal arch) আর তালুর গভীর অংশ (deep palmar arch, palmar metacarpal arteries-সহ)।",
+			"injury": "সাধারণত যে নাড়ি দেখা হয়, কবজিতে অনুভব করা যায়; blood gas পরীক্ষা, হৃৎপিণ্ডের catheterisation আর dialysis fistula-র জন্য এই ধমনিই ব্যবহৃত হয়। radial ব্যবহারের আগে Allen’s test দিয়ে দেখা হয় শুধু ulnar artery একাই হাতে রক্ত জোগাতে পারে কিনা।"
+		},
+		"radial_trunk": {
+			"from": "কনুইয়ে brachial artery থেকে, হাতের নিচের অংশের বুড়ো আঙুলের দিক বেয়ে নিচে।",
+			"supplies": "হাতের নিচের অংশের বুড়ো আঙুলের দিক, তারপর deep palmar arch হিসেবে তালু।"
+		},
+		"palmar_carpal_r": {
+			"from": "কবজিতে radial artery থেকে, carpus-এর সামনে দিয়ে আড়াআড়ি।",
+			"supplies": "কবজির সন্ধি, ulnar-এর palmar carpal branch-এর সঙ্গে মেলে।"
+		},
+		"dorsal_carpal_arch": {
+			"from": "snuffbox-এ radial artery থেকে, ulnar আর interosseous arteries-এর শাখার সঙ্গে মিলে, কবজির পিঠ জুড়ে।",
+			"supplies": "কবজির পিঠ আর, dorsal metacarpal arteries দিয়ে, আঙুলের পিঠ।"
+		},
+		"deep_palmar_arch": {
+			"from": "তালুতে ঢোকা radial artery থেকে, ulnar-এর deep branch-এর সঙ্গে; superficial arch-এর চেয়ে এক আঙুল কবজির কাছে, flexor টেন্ডনগুলোর নিচে metacarpals-এর ওপর।",
+			"supplies": "palmar metacarpal arteries, যেগুলো common palmar digital arteries-এর সঙ্গে মেলে, আর বুড়ো আঙুল ও তর্জনী (princeps pollicis আর radialis indicis)।"
+		},
+		"ulnar": {
+			"from": "brachial artery-র বড় প্রান্তিক শাখা, ulnar nerve-এর সঙ্গে হাতের নিচের অংশের কড়ে আঙুলের দিক বেয়ে গভীরে নিচে, pisiform-এর পাশ দিয়ে কবজির ওপর দিয়ে (Guyon’s canal) তালুতে, superficial palmar arch হিসেবে।",
+			"supplies": "হাতের নিচের অংশের গভীর অংশ (common interosseous artery), কবজি আর বেশিরভাগ আঙুল (superficial palmar arch আর common ও proper palmar digital arteries)।",
+			"injury": "হাতের তালুর গোড়া হাতুড়ির মতো ব্যবহার করলে ক্ষতিগ্রস্ত হয় (hypothenar hammer syndrome): ধমনিতে রক্ত জমাট বাঁধে, আর অনামিকা ও কড়ে আঙুল ঠান্ডা, ফ্যাকাশে আর ব্যথাযুক্ত হয়ে যায়।"
+		},
+		"ulnar_trunk": {
+			"from": "কনুইয়ে brachial artery থেকে, হাতের নিচের অংশের ভেতরের দিক বেয়ে নিচে।",
+			"supplies": "হাতের নিচের অংশ, তারপর superficial palmar arch।"
+		},
+		"ulnar_recurrent": {
+			"from": "কনুইয়ের ঠিক নিচে ulnar artery থেকে, ফিরে ওপরে সন্ধির ভেতরের দিকে।",
+			"supplies": "কনুই, ulnar collateral arteries-এর সঙ্গে মেলে।"
+		},
+		"common_interosseous": {
+			"from": "কনুইয়ের ঠিক নিচে ulnar artery থেকে, একটি ছোট কাণ্ড, যা anterior আর posterior interosseous arteries-এ ভাগ হয়।",
+			"supplies": "interosseous membrane-এর দুই পাশে হাতের নিচের অংশের গভীর অংশ।"
+		},
+		"post_interosseous": {
+			"from": "common interosseous artery থেকে, interosseous membrane-এর ওপরের কিনারা দিয়ে পেছনে; এর recurrent branch ফিরে ওপরে কনুইয়ে যায়।",
+			"supplies": "হাতের নিচের অংশের extensor পেশি।"
+		},
+		"dorsal_carpal_u": {
+			"from": "কবজিতে ulnar artery থেকে, পেছন ঘুরে dorsal carpal arch-এ।",
+			"supplies": "কবজির পিঠ আর কড়ে আঙুল।"
+		},
+		"superficial_palmar_arch": {
+			"from": "তালুতে ulnar artery থেকে, radial-এর একটি শাখা দিয়ে পূর্ণ হয়; palmar fascia-র ঠিক নিচে, ছড়ানো বুড়ো আঙুলের গোড়ার চামড়ার ভাঁজের স্তরে।",
+			"supplies": "আঙুলের ফাঁকগুলোতে তিনটি common palmar digital artery, যেগুলো আঙুল বরাবর proper digital arteries-এ ভাগ হয়।",
+			"injury": "তালুর ক্ষতে কেটে যায়: কাটা arch দুই প্রান্ত থেকেই রক্ত ঝরায়, কারণ দুই দিক থেকেই এতে রক্ত আসে।"
+		},
+		"digital_a_hand": {
+			"from": "palmar arches (palmar digital arteries, প্রতিটি আঙুলের প্রতিটি পাশে একটি করে) আর dorsal carpal arch (dorsal metacarpal আর dorsal digital arteries) থেকে।",
+			"supplies": "আঙুল: palmar-গুলোই প্রধান সরবরাহ, digital nerves-এর পাশাপাশি চলে।",
+			"injury": "একটি আঙুল বাঁচিয়ে রাখতে এর দুটি palmar digital artery-র একটিই যথেষ্ট, তাই কেটে যাওয়া আঙুল আবার জোড়া দেওয়ার সময় (replantation) সার্জনরা অন্তত একটি জোড়া দেন।"
+		},
+		"forearm_deep_v": {
+			"from": "radial আর ulnar arteries-এর পাশাপাশি জোড়া শিরা (venae comitantes), palmar venous arches থেকে কনুই পর্যন্ত, যেখানে এগুলো মিলে brachial veins হয়।",
+			"drains": "হাতের নিচের অংশের গভীর অংশ আর হাত।"
+		},
+		"median_antebrachial_v": {
+			"from": "palmar venous plexus থেকে, হাতের নিচের অংশের সামনের মাঝখান বেয়ে ওপরে basilic বা median cubital vein-এ।",
+			"drains": "তালু আর হাতের নিচের অংশের সামনের দিক।"
+		},
+		"dorsal_venous_network": {
+			"from": "dorsal digital veins হাতের পিঠে মিলে একটি জাল তৈরি করে, যা বুড়ো আঙুলের দিকে cephalic vein আর কড়ে আঙুলের দিকে basilic vein হয়ে যায়।",
+			"drains": "আঙুল আর হাতের পিঠ।",
+			"injury": "cannula বসানোর একটি সাধারণ জায়গা: এর শিরাগুলো সহজে দেখা যায়, কিন্তু সরে যায় আর সহজেই কালশিটে পড়ে।"
+		},
+		"palmar_venous": {
+			"from": "palmar arterial arches-এর সঙ্গে, palmar digital veins থেকে, radial আর ulnar veins-এ।",
+			"drains": "তালু আর আঙুল।"
+		},
+		"femoral": {
+			"from": "inguinal ligament-এর নিচ দিয়ে যাওয়ার সময় external iliac artery-র নতুন নাম, mid-inguinal point-এ (pubic symphysis আর hip bone-এর সামনের বিন্দুর মাঝামাঝি); femoral triangle (বাইরে থেকে ভেতরে: স্নায়ু, ধমনি, শিরা) আর adductor canal বেয়ে নিচে, adductor hiatus দিয়ে গিয়ে popliteal artery হয়।",
+			"supplies": "ঊরু: deep femoral artery (ঊরুর বেশিরভাগ পেশি আর femur), circumflex femoral arteries (hip joint), আর কুঁচকির ত্বক ও তলপেটে ছোট ছোট শাখা।",
+			"injury": "কুঁচকির নাড়ি; angiogram আর হৃৎপিণ্ডের catheterisation-এর জন্য এই ধমনিতেই ছিদ্র করা হয়। প্রায়ই adductor canal-এ বন্ধ হয়ে যায়, বিশেষ করে ধূমপায়ীদের: হাঁটার সময় পায়ের ডিমে ব্যথা (claudication)।"
+		},
+		"femoral_trunk": {
+			"from": "inguinal ligament-এর নিচে external iliac থেকে, ঊরু বেয়ে নিচে adductor hiatus পর্যন্ত।",
+			"supplies": "deep femoral artery আর ঊরু; তারপর popliteal artery।"
+		},
+		"deep_femoral": {
+			"from": "ligament-এর 4 সেমি নিচে femoral artery-র পেছন থেকে, pectineus আর adductor longus-এর মাঝে এর পেছন দিয়ে নিচে।",
+			"supplies": "ঊরুর বেশিরভাগ অংশ: adductors, hamstrings (perforating arteries) আর femur, সঙ্গে circumflex femorals।",
+			"injury": "femoral artery আরও নিচে বন্ধ হলে পা বাঁচিয়ে রাখে; femur-এর shaft ভাঙলে এ থেকে প্রচুর রক্তক্ষরণ হয়।"
+		},
+		"circumflex_femoral": {
+			"from": "deep femoral artery থেকে (কখনো কখনো femoral থেকে), femur-এর গলা ঘিরে: medial-টি pectineus আর iliopsoas-এর মাঝ দিয়ে পেছনে, lateral-টি sartorius-এর নিচ দিয়ে বাইরের দিকে।",
+			"supplies": "hip joint আর femur-এর মাথা ও গলা (প্রধানত medial-টি, গলা বেয়ে ওঠা retinacular arteries দিয়ে); lateral-টি quadriceps আর হাঁটুতে রক্ত দেয় (descending branch)।",
+			"injury": "femur-এর গলা ভেঙে সরে গেলে (displaced fracture) retinacular arteries ছিঁড়ে যায়, আর মাথাটি মরে যেতে পারে (avascular necrosis), তাই বয়স্কদের ক্ষেত্রে প্রায়ই স্ক্রু দিয়ে জোড়া না দিয়ে মাথাটি প্রতিস্থাপন করা হয়।"
+		},
+		"perforating_a": {
+			"from": "deep femoral artery থেকে, তিন-চারটি শাখা, femur-এর কাছ ঘেঁষে adductor magnus ভেদ করে।",
+			"supplies": "hamstrings আর ঊরুর পেছন, আর femur-এর shaft।"
+		},
+		"superficial_femoral_br": {
+			"from": "inguinal ligament-এর ঠিক নিচে femoral artery থেকে, ছোট ছোট শাখা, ligament-এর ওপর দিয়ে ওপরে আর ভেতরের দিকে।",
+			"supplies": "তলপেটের ত্বক (superficial epigastric) আর কুঁচকি ও যৌনাঙ্গের ত্বক (external pudendal arteries)।"
+		},
+		"femoral_v": {
+			"from": "adductor hiatus-এ popliteal vein-এর নতুন নাম, ধমনির পেছনে adductor canal বেয়ে ওপরে আর femoral triangle-এর ভেতর দিয়ে ধমনির ভেতরের দিকে, inguinal ligament-এর নিচে external iliac vein হয়ে যায়। এটি deep femoral আর great saphenous veins গ্রহণ করে।",
+			"drains": "পুরো পা।",
+			"injury": "যে deep vein thrombosis এ পর্যন্ত পৌঁছায়, সেটিরই ফুসফুসে চলে যাওয়ার সম্ভাবনা সবচেয়ে বেশি। জরুরি অবস্থায় central line-এর জন্য ব্যবহৃত হয়, femoral নাড়ির ঠিক ভেতরের দিকে।"
+		},
+		"deep_femoral_v": {
+			"from": "ঊরুর perforating আর circumflex veins থেকে, কুঁচকির ঠিক নিচে femoral vein-এ।",
+			"drains": "ঊরুর গভীর অংশ।"
+		},
+		"great_saphenous": {
+			"from": "পায়ের পাতার dorsal venous arch-এর ভেতরের প্রান্ত থেকে, ভেতরের গোড়ালির হাড়ের সামনে দিয়ে, পায়ের নিচের অংশের ভেতরের দিক বেয়ে হাঁটুর বাটির এক তালু-চওড়া পেছন দিয়ে আর ঊরুর ভেতরের দিক বেয়ে ওপরে, fascia-র saphenous opening দিয়ে inguinal ligament-এর 4 সেমি নিচে femoral vein-এ।",
+			"drains": "পায়ের নিচের অংশ আর ঊরুর ভেতরের দিকের ত্বক, তলপেট আর যৌনাঙ্গ (কুঁচকিতে এর উপনদী শিরাগুলো দিয়ে)।",
+			"injury": "শরীরের সবচেয়ে লম্বা শিরা, হৃৎপিণ্ডের bypass graft-এর জন্য নেওয়া হয়। এর ভালভ বিকল হলে varicose veins হয়। গোড়ালির গাঁটে জরুরি প্রবেশপথের জন্য একে খোলা যায়; saphenous nerve এর পাশ দিয়ে চলে।"
+		},
+		"circumflex_femoral_v": {
+			"from": "ধমনিগুলোর সঙ্গে femur-এর গলা ঘিরে, deep femoral বা femoral vein-এ।",
+			"drains": "hip joint-এর চারপাশের অঞ্চল।"
+		},
+		"external_pudendal_v": {
+			"from": "যৌনাঙ্গ আর কুঁচকি থেকে, শেষ প্রান্তের কাছে great saphenous vein-এ।",
+			"drains": "যৌনাঙ্গ আর তলপেটের ত্বক।"
+		},
+		"superficial_epigastric_v": {
+			"from": "পেটের দেয়ালের নিচের অংশ থেকে, saphenous opening-এ great saphenous vein-এ।",
+			"drains": "তলপেটের ত্বক; বুকের শিরাগুলোর সঙ্গে, আর নাভি দিয়ে portal system-এর সঙ্গে যুক্ত।"
+		},
+		"perforating_v": {
+			"from": "অগভীর শিরা (great আর small saphenous systems) থেকে deep fascia ভেদ করে গভীর শিরায় যাওয়া ছোট শিরা, যাদের ভালভ শুধু ভেতরের দিকে রক্ত যেতে দেয়।",
+			"drains": "অগভীর শিরা থেকে গভীর শিরায় রক্ত।",
+			"injury": "ভালভ লিক করা perforators রক্ত বাইরের দিকে ঠেলে দেয় আর varicose veins ও পায়ের আলসার তৈরি করে।"
+		},
+		"popliteal_a": {
+			"from": "adductor hiatus-এ femoral artery-র নতুন নাম, হাঁটুর পেছন দিয়ে সোজা নিচে, popliteal fossa-র সবচেয়ে গভীর গঠন হিসেবে (গভীর থেকে অগভীর: ধমনি, শিরা, স্নায়ু), popliteus-এর নিচের কিনারায় anterior আর posterior tibial arteries-এ ভাগ হয়।",
+			"supplies": "হাঁটুর সন্ধি (পাঁচটি genicular artery) আর পায়ের ডিমের পেশি (sural arteries)।",
+			"injury": "এর নাড়ি অনুভব করা কঠিন। হাত-পায়ের ধমনির মধ্যে এখানকার aneurysm-ই সবচেয়ে সাধারণ, আর তাতে রক্ত জমাট বেঁধে পায়ের নিচের অংশের রক্ত সরবরাহ বন্ধ হয়ে যেতে পারে। হাঁটুর স্থানচ্যুতিতে ছিঁড়ে যায়।"
+		},
+		"genicular_a": {
+			"from": "popliteal artery থেকে: superior আর inferior জোড়া (medial আর lateral) হাঁটু ঘিরে পেঁচিয়ে, আর middle-টি সন্ধির ভেতরে; femoral থেকে আসা descending genicular artery-সহ এগুলো হাঁটুর বাটির ওপর একটি জালে মেলে (patellar anastomosis)।",
+			"supplies": "হাঁটুর সন্ধি, cruciate ligaments (middle genicular) আর হাঁটুর বাটি; হাঁটু ভাঁজ থাকলে popliteal artery-র চারপাশে একটি বিকল্প পথ।"
+		},
+		"anterior_tibial": {
+			"from": "popliteal artery-র ছোট প্রান্তিক শাখা, interosseous membrane-এর ওপরের দিকের একটি ফাঁক দিয়ে সামনে, এর সামনের দিক বেয়ে tibialis anterior আর extensor hallucis longus-এর মাঝ দিয়ে নিচে, গোড়ালির গাঁটের ওপর দিয়ে গিয়ে dorsalis pedis হয়।",
+			"supplies": "নলার সামনের দিক (extensor compartment) আর গোড়ালির গাঁট।",
+			"injury": "নলার হাড় ভাঙার পরে compartment syndrome সবচেয়ে বেশি হয় এর compartment-এ (নলার সামনের দিক)। প্রথম লক্ষণ তীব্র ব্যথা, যা পায়ের আঙুল টানলে বাড়ে; নাড়ি সাধারণত তখনও অনুভব করা যায়।"
+		},
+		"post_tibial": {
+			"from": "popliteal artery-র বড় প্রান্তিক শাখা, tibial nerve-এর সঙ্গে soleus-এর নিচ দিয়ে পায়ের ডিমের পেছন বেয়ে নিচে, flexor টেন্ডনগুলোর মাঝ দিয়ে ভেতরের গোড়ালির হাড়ের পেছনে (স্নায়ুটি এর ঠিক পেছনে), flexor retinaculum-এর নিচে medial আর lateral plantar arteries-এ ভাগ হয়।",
+			"supplies": "পায়ের ডিমের পেছন (আর fibular artery দিয়ে পায়ের ডিমের বাইরের দিক), গোড়ালি (calcaneal branches) আর পায়ের তলা।",
+			"injury": "ভেতরের গোড়ালির হাড় আর Achilles tendon-এর মাঝামাঝি অনুভব করা যায়; ডায়াবেটিস রোগী আর ধূমপায়ীদের পায়ের পাতার যে দুটি নাড়ি পরীক্ষা করা হয়, এটি তার একটি।"
+		},
+		"post_tibial_trunk": {
+			"from": "popliteus-এর নিচে popliteal artery থেকে, পায়ের ডিম বেয়ে নিচে ভেতরের গোড়ালির পেছন পর্যন্ত।",
+			"supplies": "পায়ের ডিম, তারপর plantar arteries।"
+		},
+		"calcaneal_pt": {
+			"from": "গোড়ালির গাঁটের ঠিক ওপরে posterior tibial artery থেকে, পেছনে গোড়ালিতে।",
+			"supplies": "গোড়ালির গদি আর গোড়ালির ত্বক।",
+			"injury": "posterior tibial artery রোগাক্রান্ত হলে গোড়ালির আলসার ঠিকমতো সারে না।"
+		},
+		"fibular_a": {
+			"from": "হাঁটুর ঠিক নিচে posterior tibial artery থেকে, flexor hallucis longus-এর নিচে fibula-র কাছ ঘেঁষে পায়ের ডিমের পেছন বেয়ে নিচে, গোড়ালির বাইরের দিকে calcaneal branches হিসেবে শেষ হয়।",
+			"supplies": "পায়ের ডিমের বাইরের দিক (fibular পেশি, septum ভেদ করে), fibula আর গোড়ালির বাইরের দিক; একটি perforating branch গোড়ালির গাঁটের সামনের দিকে রক্ত দেয়।",
+			"injury": "ডায়াবেটিস রোগীর পায়ে প্রায়ই এটিই শেষ খোলা ধমনি; চোয়াল পুনর্গঠনের fibula flap একে সঙ্গে নিয়েই তোলা হয়।"
+		},
+		"dorsalis_pedis": {
+			"from": "গোড়ালির গাঁটে anterior tibial artery-র নতুন নাম, extensor hallucis longus-এর টেন্ডনের ঠিক বাইরের দিক দিয়ে পায়ের পাতার ওপর দিয়ে, প্রথম দুটি metatarsal-এর মাঝ দিয়ে (deep plantar artery) গিয়ে plantar arch পূর্ণ করে।",
+			"supplies": "পায়ের পাতার ওপরের দিক (lateral tarsal আর arcuate arteries, dorsal metatarsal আর dorsal digital arteries) আর plantar arch।",
+			"injury": "পায়ের পাতার অন্য নাড়িটি, পায়ের পাতার ওপরে বুড়ো আঙুলের টেন্ডনের পাশে অনুভব করা যায়; কিছু সুস্থ মানুষের ক্ষেত্রে এটি একেবারেই অনুভব করা যায় না।"
+		},
+		"dp_trunk": {
+			"from": "গোড়ালির গাঁটে anterior tibial থেকে, পায়ের পাতার ওপর দিয়ে।",
+			"supplies": "এ থেকে lateral tarsal আর arcuate arteries বের হয়, তারপর এটি পায়ের তলায় ডুব দেয়।"
+		},
+		"lateral_tarsal": {
+			"from": "গোড়ালির গাঁটের কাছে dorsalis pedis থেকে, পায়ের আঙুলের ছোট extensor পেশির নিচ দিয়ে বাইরের দিকে।",
+			"supplies": "বাইরের দিকের tarsal হাড় আর extensor digitorum brevis।"
+		},
+		"arcuate_a": {
+			"from": "metatarsals-এর গোড়ায় dorsalis pedis থেকে, এগুলোর ওপর দিয়ে বাইরের দিকে বেঁকে; এর dorsal metatarsal arteries আঙুলের ফাঁক পর্যন্ত গিয়ে dorsal digital arteries-এ ভাগ হয়।",
+			"supplies": "পায়ের পাতার ওপরের দিক আর পায়ের আঙুলের পিঠ।"
+		},
+		"deep_plantar_a": {
+			"from": "dorsalis pedis-এর শেষ প্রান্ত, প্রথম আর দ্বিতীয় metatarsal-এর মাঝ দিয়ে সোজা নিচে পায়ের তলায়।",
+			"supplies": "lateral plantar artery-র সঙ্গে মিলে plantar arch পূর্ণ করে, আর পায়ের বুড়ো আঙুলে রক্ত দেয়।"
+		},
+		"plantar": {
+			"from": "ভেতরের গোড়ালির পেছনে flexor retinaculum-এর নিচে posterior tibial artery ভাগ হয়ে: medial plantar artery পায়ের তলার ভেতরের দিক বরাবর, lateral plantar artery আড়াআড়ি বাইরের দিকে, তারপর plantar arch হিসেবে আবার ভেতরের দিকে বেঁকে, যার সঙ্গে পায়ের পাতার ওপর থেকে আসা deep plantar artery মেলে।",
+			"supplies": "পায়ের তলা আর আঙুল: plantar arch থেকে plantar metatarsal arteries বের হয়, যেগুলো পায়ের আঙুলের digital arteries-এ ভাগ হয়।",
+			"injury": "পায়ের তলা রক্ত পায় posterior tibial artery থেকে, তাই এই ধমনি বন্ধ হলে (যেমন প্রায়ই ডায়াবেটিসে হয়) পায়ের তলার আলসার ঠিকমতো সারে না।"
+		},
+		"medial_plantar_a": {
+			"from": "flexor retinaculum-এর নিচে posterior tibial artery থেকে, ছোট শাখাটি, abductor hallucis-এর নিচ দিয়ে পায়ের তলার ভেতরের দিক বরাবর।",
+			"supplies": "পায়ের তলার ভেতরের দিক আর পায়ের বুড়ো আঙুল।"
+		},
+		"lateral_plantar_a": {
+			"from": "posterior tibial artery থেকে, বড় শাখাটি, পায়ের তলা পেরিয়ে তির্যকভাবে পঞ্চম metatarsal-এর গোড়া পর্যন্ত, তারপর plantar arch হিসেবে ভেতরের দিকে বাঁকে।",
+			"supplies": "পায়ের তলার বাইরের দিক আর ছোট আঙুলগুলো; plantar arch।"
+		},
+		"plantar_arch": {
+			"from": "lateral plantar artery metatarsals-এর গোড়া পেরিয়ে বাঁকে, deep plantar artery দিয়ে পূর্ণ হয়; চারটি plantar metatarsal artery সামনের দিকে যায়, dorsal-গুলোর সঙ্গে যুক্ত হয় (perforating branches) আর common ও proper plantar digital arteries-এ ভাগ হয়।",
+			"supplies": "পায়ের আঙুল আর পায়ের তলার সামনের অংশ।"
+		},
+		"popliteal_v": {
+			"from": "popliteus-এর নিচের কিনারায় anterior আর posterior tibial veins মিলে, ধমনি (গভীরে) আর tibial nerve-এর (অগভীরে) মাঝ দিয়ে fossa বেয়ে ওপরে, adductor hiatus-এ femoral vein হয়ে যায়। এটি small saphenous vein গ্রহণ করে।",
+			"drains": "হাঁটুর নিচের পুরো পা।",
+			"injury": "জমাট রক্ত (deep vein thrombosis) খুঁজতে ultrasound দিয়ে যে গভীর শিরাগুলো দেখা হয়, এটি তার একটি; Baker’s cyst এর ওপর চাপ দিতে পারে।"
+		},
+		"small_saphenous": {
+			"from": "dorsal venous arch-এর বাইরের প্রান্ত থেকে, বাইরের গোড়ালির হাড়ের পেছন দিয়ে, sural nerve-এর সঙ্গে পায়ের ডিমের মাঝরেখা বেয়ে ওপরে, fascia ভেদ করে হাঁটুর পেছনে popliteal vein-এ শেষ হয়।",
+			"drains": "পায়ের পাতার বাইরের দিক আর পায়ের ডিমের পেছনের ত্বক।",
+			"injury": "এর ভালভ বিকল হলে পায়ের ডিমের পেছনে varicose veins হয়; শিরাটি টেনে বের করার (stripping) সময় এর পাশের sural nerve ঝুঁকিতে থাকে।"
+		},
+		"deep_leg_v": {
+			"from": "anterior tibial, posterior tibial আর fibular arteries-এর পাশাপাশি জোড়া শিরা, পায়ের পাতা থেকে ওপরে উঠে মিলে popliteal vein-এ; এগুলোতে ভালভ আছে, আর প্রতি পদক্ষেপে পায়ের ডিমের পেশির পাম্প এগুলোকে চেপে খালি করে।",
+			"drains": "পায়ের ডিমের গভীর অংশ আর পায়ের পাতা।",
+			"injury": "deep vein thrombosis সাধারণত এখানেই শুরু হয় (পায়ের ডিমে, দীর্ঘক্ষণ নড়াচড়া না করলে, অস্ত্রোপচার বা দীর্ঘ বিমানযাত্রার পরে, বা জন্মনিয়ন্ত্রণ বড়ি খেলে); যে জমাট রক্ত বেড়ে হাঁটু পেরিয়ে ওপরে ওঠে, তা ফুসফুসে চলে যেতে পারে।"
+		},
+		"genicular_v": {
+			"from": "genicular arteries-এর সঙ্গে হাঁটু ঘিরে, popliteal vein-এ।",
+			"drains": "হাঁটুর সন্ধি।"
+		},
+		"dorsal_venous_arch": {
+			"from": "পায়ের আঙুলের dorsal digital আর metatarsal veins পায়ের পাতার ওপরে metatarsals-এর ওপর একটি খিলানে মেলে; এর ভেতরের প্রান্ত great saphenous vein হয়, বাইরের প্রান্ত small saphenous।",
+			"drains": "পায়ের আঙুল আর পায়ের পাতার ওপরের দিক।",
+			"injury": "পায়ের পাতার ওপরে দেখা যায়, আর বাহুর শিরা কাজে না এলে cannula বসাতে ব্যবহৃত হয়।"
+		},
+		"plantar_v": {
+			"from": "plantar digital আর metatarsal veins একটি deep plantar arch-এ মেলে, তারপর medial আর lateral plantar veins হয়ে ভেতরের গোড়ালির পেছন দিয়ে posterior tibial veins-এ।",
+			"drains": "পায়ের তলা।",
+			"injury": "plantar venous plexus একটি পাম্প: প্রতি পদক্ষেপে চাপ খেয়ে এটি পা বেয়ে রক্ত ওপরে ঠেলে দেয়; হাঁটা যে deep vein thrombosis প্রতিরোধে সাহায্য করে, তার এটি একটি কারণ।"
+		}
+	}
+}

@@ -1,0 +1,2366 @@
+{
+	"ui": {
+		"canvas_aria": "عضلات ثلاثية الأبعاد. اسحب للتدوير، ومرّر أو اقرص للتكبير، وانقر على عضلة لتحديدها.",
+		"loading_name": "العضلات",
+		"sub": "تعلّم كل عضلة في الجسم",
+		"review_hint": "انقر على أي عضلة لترى اسمها.",
+		"voice_title": "الأوامر الصوتية (V)، بالإنجليزية فقط. قل منطقة، مثل “left leg” أو “back” أو “glutes” أو “whole body”.",
+		"layer_2": "الوسطى",
+		"layer_3": "العميقة",
+		"layer_4": "الأعمق",
+		"layer_1_title": "كل العضلات (L)",
+		"layer_2_title": "إزالة العضلات الخارجية (L)",
+		"layer_3_title": "العضلات العميقة فقط (L)",
+		"layer_4_title": "أعمق العضلات فقط، تحت العميقة، مثل psoas ‏(L)",
+		"xray_title": "انظر عبر العضلات وانقر على التي تحتها (X)",
+		"peel_title": "انقر على عضلة لإخفائها ورؤية ما تحتها. Shift مع النقر يفعل الشيء نفسه.",
+		"bones_title": "إظهار الهيكل العظمي تحت العضلات أو إخفاؤه (B)",
+		"view_hint_narrow": "التكبير يحرّك الكاميرا فقط؛ والأسئلة مستمرة. الطبقات تزيل العضلات الخارجية. الأشعة السينية تتيح لمس العضلات التي تحتها. وضع التقشير يخفي العضلة التي تلمسها.",
+		"bones": "العضلات",
+		"set_names": "الرئيسية 112",
+		"set_all": "الكل 208",
+		"set_hint_names": "العضلات الـ112 التي يطلب منك مقرر التشريح التمهيدي معرفتها.",
+		"set_hint_all": "كل عضلة في النموذج، 208 في المجموع، مع السؤال عن رؤوس deltoid وtriceps وhamstrings وغيرها كلًّا على حدة.",
+		"find_bone": "ابحث عن عضلة",
+		"search_ph": "مثلًا: lats، soleus، rotator cuff",
+		"what_all": "الانتقال إلى الـ208 كلها",
+		"what_names": "الانتقال إلى الـ112 الرئيسية",
+		"ctx_tooth": "هذه سن، وليست عضلة.",
+		"ctx_cartilage": "هذا غضروف ضلعي يصل الضلع بعظم القص. ليس عضلة.",
+		"ctx_disc": "هذا قرص غضروفي بين الفقرات، وليس عضلة.",
+		"ctx_other": "هذه ليست من العضلات.",
+		"thats_the_reveal": "هذه: {name}. انقر على العضلة المضيئة.",
+		"show_hidden": {
+			"one": "إظهار عضلة مخفية واحدة",
+			"two": "إظهار عضلتين مخفيتين",
+			"few": "إظهار {n} عضلات مخفية",
+			"other": "إظهار العضلات المخفية ({n})"
+		},
+		"zoom_head": "الرأس",
+		"zoom_abs": "البطن",
+		"zoom_back": "الظهر",
+		"zoom_shoulders": "الأكتاف",
+		"zoom_glutes": "الأرداف",
+		"zoom_thighs": "الفخذان",
+		"zoom_calves": "الربلتان",
+		"zoom_face": "الوجه",
+		"one_thigh": [
+			"الفخذ اليسرى",
+			"الفخذ اليمنى"
+		],
+		"one_calf": [
+			"الربلة اليسرى",
+			"الربلة اليمنى"
+		],
+		"voice_listening": "أستمع… قل “left leg” أو “back” أو “glutes” أو “whole body” (بالإنجليزية)",
+		"study_meta": "{i} من {n} · ← → للتنقل، أو انقر على أي عضلة",
+		"no_bones": "لا عضلات في هذا الاختيار",
+		"reveal_eyebrow": "ها هي. انقر على العضلة المضيئة",
+		"hint_study": "تنقّل بين العضلات بالأسهم أو انقر على أي عضلة لترى اسمها وما تفعله. بلا نقاط.",
+		"hint_practice": "جد كل عضلة. الأخطاء تعود بعد بضعة أسئلة حتى تصيبها.",
+		"hint_test": "كل عضلة مرة واحدة، مع احتساب الوقت، وبلا مساعدة. تُحفظ أفضل نتيجة لك في هذا المتصفح.",
+		"hints_hint_on": "الأسماء تحمل أسماءها اليومية وأسماء صالة الرياضة، مثل “Latissimus dorsi (المجنص)” و“Gastrocnemius (السمانة)”.",
+		"hints_hint_off": "الأسماء التشريحية وحدها، مثل “Latissimus dorsi” و“Gastrocnemius”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> التكبير (مرة أخرى لليسار، ثم لليمين) · <kbd>Esc</kbd> إلغاء التحديد، ثم التصغير · <kbd>L</kbd> إزالة طبقة · <kbd>V</kbd> الأوامر الصوتية · <kbd>H</kbd> التلميحات · <kbd>X</kbd> الأشعة السينية · <kbd>B</kbd> العظام · <kbd>C</kbd> عرض نظيف · <kbd>R</kbd> إعادة العرض",
+		"peel_on": "وضع التقشير مفعّل: النقر على عضلة يخفيها.",
+		"layer_toast": [
+			"الطبقات: كل العضلات",
+			"الطبقات: أُزيلت العضلات الخارجية",
+			"الطبقات: العضلات العميقة فقط",
+			"الطبقات: أعمق العضلات فقط"
+		],
+		"trained": "تُدرَّب بـ:"
+	},
+	"units": {
+		"frontalis": [
+			"Frontalis (عضلة الجبهة)",
+			"Frontalis"
+		],
+		"occipitalis": [
+			"Occipitalis"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi (تغلق العين)",
+			"Orbicularis oculi"
+		],
+		"corrugator": [
+			"Corrugator supercilii (عضلة العبوس)",
+			"Corrugator supercilii"
+		],
+		"procerus": [
+			"Procerus"
+		],
+		"nasalis": [
+			"Nasalis"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi"
+		],
+		"lls": [
+			"Levator labii superioris"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor"
+		],
+		"zyg_major": [
+			"Zygomaticus major (عضلة الابتسام)",
+			"Zygomaticus major"
+		],
+		"lao": [
+			"Levator anguli oris"
+		],
+		"risorius": [
+			"Risorius"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris (عضلة الشفة)",
+			"Orbicularis oris"
+		],
+		"buccinator": [
+			"Buccinator (عضلة الخد)",
+			"Buccinator"
+		],
+		"dao": [
+			"Depressor anguli oris"
+		],
+		"dli": [
+			"Depressor labii inferioris"
+		],
+		"mentalis": [
+			"Mentalis (عضلة الذقن)",
+			"Mentalis"
+		],
+		"lps": [
+			"Levator palpebrae superioris (ترفع الجفن)",
+			"Levator palpebrae superioris"
+		],
+		"sup_rectus": [
+			"Superior rectus"
+		],
+		"inf_rectus": [
+			"Inferior rectus"
+		],
+		"med_rectus": [
+			"Medial rectus"
+		],
+		"lat_rectus": [
+			"Lateral rectus"
+		],
+		"sup_oblique": [
+			"Superior oblique"
+		],
+		"inf_oblique": [
+			"Inferior oblique"
+		],
+		"masseter": [
+			"Masseter (عضلة الفك)",
+			"Masseter"
+		],
+		"temporalis": [
+			"Temporalis"
+		],
+		"med_pterygoid": [
+			"Medial pterygoid"
+		],
+		"lat_pterygoid": [
+			"Lateral pterygoid"
+		],
+		"genioglossus": [
+			"Genioglossus (عضلة اللسان)",
+			"Genioglossus"
+		],
+		"hyoglossus": [
+			"Hyoglossus (عضلة اللسان)",
+			"Hyoglossus"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoid"
+		],
+		"digastric": [
+			"Digastric"
+		],
+		"mylohyoid": [
+			"Mylohyoid"
+		],
+		"stylohyoid": [
+			"Stylohyoid"
+		],
+		"geniohyoid": [
+			"Geniohyoid"
+		],
+		"sternohyoid": [
+			"Sternohyoid"
+		],
+		"omohyoid": [
+			"Omohyoid"
+		],
+		"sternothyroid": [
+			"Sternothyroid"
+		],
+		"thyrohyoid": [
+			"Thyrohyoid"
+		],
+		"scalene_ant": [
+			"Anterior scalene"
+		],
+		"scalene_mid": [
+			"Middle scalene"
+		],
+		"scalene_post": [
+			"Posterior scalene"
+		],
+		"longus_colli": [
+			"Longus colli"
+		],
+		"longus_capitis": [
+			"Longus capitis"
+		],
+		"rca": [
+			"Rectus capitis anterior"
+		],
+		"rcl": [
+			"Rectus capitis lateralis"
+		],
+		"sup_constrictor": [
+			"Superior pharyngeal constrictor"
+		],
+		"mid_constrictor": [
+			"Middle pharyngeal constrictor"
+		],
+		"inf_constrictor": [
+			"Inferior pharyngeal constrictor"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus"
+		],
+		"cricothyroid": [
+			"Cricothyroid"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoid"
+		],
+		"oblique_arytenoid": [
+			"Oblique arytenoid, aryepiglottic part"
+		],
+		"transverse_arytenoid": [
+			"Transverse arytenoid"
+		],
+		"lat_cricoarytenoid": [
+			"Lateral cricoarytenoid"
+		],
+		"post_cricoarytenoid": [
+			"Posterior cricoarytenoid"
+		],
+		"pec_major_clav": [
+			"Pectoralis major, clavicular head (أعلى الصدر)",
+			"Pectoralis major, clavicular head"
+		],
+		"pec_major_stern": [
+			"Pectoralis major, sternocostal head (الصدر)",
+			"Pectoralis major, sternocostal head"
+		],
+		"pec_minor": [
+			"Pectoralis minor"
+		],
+		"subclavius": [
+			"Subclavius"
+		],
+		"serratus_ant": [
+			"Serratus anterior (“عضلة الملاكم”)",
+			"Serratus anterior"
+		],
+		"ext_intercostals": [
+			"External intercostals"
+		],
+		"int_intercostals": [
+			"Internal intercostals"
+		],
+		"innermost_intercostals": [
+			"Innermost intercostals"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis"
+		],
+		"levatores_costarum": [
+			"Levatores costarum"
+		],
+		"diaphragm": [
+			"Diaphragm (عضلة التنفس)",
+			"Diaphragm"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis (عضلات البطن)",
+			"Rectus abdominis"
+		],
+		"ext_oblique": [
+			"External oblique (الجانبية)",
+			"External oblique"
+		],
+		"int_oblique": [
+			"Internal oblique (الجانبية)",
+			"Internal oblique"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis (عضلات الجذع العميقة)",
+			"Transversus abdominis"
+		],
+		"pyramidalis": [
+			"Pyramidalis"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum"
+		],
+		"trap_upper": [
+			"Upper trapezius (الترابيس العلوية)",
+			"Upper trapezius"
+		],
+		"trap_middle": [
+			"Middle trapezius (الترابيس الوسطى)",
+			"Middle trapezius"
+		],
+		"trap_lower": [
+			"Lower trapezius (الترابيس السفلية)",
+			"Lower trapezius"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi (المجنص)",
+			"Latissimus dorsi"
+		],
+		"rhomboid_major": [
+			"Rhomboid major (المعينية)",
+			"Rhomboid major"
+		],
+		"rhomboid_minor": [
+			"Rhomboid minor (المعينية)",
+			"Rhomboid minor"
+		],
+		"levator_scapulae": [
+			"Levator scapulae"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior"
+		],
+		"splenius_capitis": [
+			"Splenius capitis"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis"
+		],
+		"iliocostalis_lumb": [
+			"Iliocostalis lumborum (ناصبات الفقار)",
+			"Iliocostalis lumborum"
+		],
+		"iliocostalis_thor": [
+			"Iliocostalis thoracis (ناصبات الفقار)",
+			"Iliocostalis thoracis"
+		],
+		"iliocostalis_cerv": [
+			"Iliocostalis cervicis (ناصبات الفقار)",
+			"Iliocostalis cervicis"
+		],
+		"longissimus_thor": [
+			"Longissimus thoracis (ناصبات الفقار)",
+			"Longissimus thoracis"
+		],
+		"longissimus_cerv": [
+			"Longissimus cervicis (ناصبات الفقار)",
+			"Longissimus cervicis"
+		],
+		"longissimus_cap": [
+			"Longissimus capitis (ناصبات الفقار)",
+			"Longissimus capitis"
+		],
+		"spinalis_thor": [
+			"Spinalis thoracis (ناصبات الفقار)",
+			"Spinalis thoracis"
+		],
+		"spinalis_cerv": [
+			"Spinalis cervicis (ناصبات الفقار)",
+			"Spinalis cervicis"
+		],
+		"semispinalis_thor": [
+			"Semispinalis thoracis"
+		],
+		"semispinalis_cerv": [
+			"Semispinalis cervicis"
+		],
+		"semispinalis_cap": [
+			"Semispinalis capitis"
+		],
+		"multifidus": [
+			"Multifidus"
+		],
+		"rotatores": [
+			"Rotatores"
+		],
+		"interspinales": [
+			"Interspinales"
+		],
+		"intertransversarii": [
+			"Intertransversarii"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior"
+		],
+		"levator_ani": [
+			"Levator ani"
+		],
+		"coccygeus": [
+			"Coccygeus"
+		],
+		"ext_anal_sphincter": [
+			"External anal sphincter"
+		],
+		"delt_ant": [
+			"Anterior deltoid (الكتف الأمامية)",
+			"Anterior deltoid"
+		],
+		"delt_mid": [
+			"Middle deltoid (الكتف الجانبية)",
+			"Middle deltoid"
+		],
+		"delt_post": [
+			"Posterior deltoid (الكتف الخلفية)",
+			"Posterior deltoid"
+		],
+		"supraspinatus": [
+			"Supraspinatus (الكفة المدورة)",
+			"Supraspinatus"
+		],
+		"infraspinatus": [
+			"Infraspinatus (الكفة المدورة)",
+			"Infraspinatus"
+		],
+		"teres_minor": [
+			"Teres minor (الكفة المدورة)",
+			"Teres minor"
+		],
+		"subscapularis": [
+			"Subscapularis (الكفة المدورة)",
+			"Subscapularis"
+		],
+		"teres_major": [
+			"Teres major"
+		],
+		"biceps_long": [
+			"Biceps brachii, long head (البايسبس)",
+			"Biceps brachii, long head"
+		],
+		"biceps_short": [
+			"Biceps brachii, short head (البايسبس)",
+			"Biceps brachii, short head"
+		],
+		"brachialis": [
+			"Brachialis"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis"
+		],
+		"triceps_long": [
+			"Triceps brachii, long head (الترايسبس)",
+			"Triceps brachii, long head"
+		],
+		"triceps_lat": [
+			"Triceps brachii, lateral head (الترايسبس)",
+			"Triceps brachii, lateral head"
+		],
+		"triceps_med": [
+			"Triceps brachii, medial head (الترايسبس)",
+			"Triceps brachii, medial head"
+		],
+		"pronator_teres": [
+			"Pronator teres"
+		],
+		"fcr": [
+			"Flexor carpi radialis (قابضة الرسغ)",
+			"Flexor carpi radialis"
+		],
+		"palmaris_longus": [
+			"Palmaris longus"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris (قابضة الرسغ)",
+			"Flexor carpi ulnaris"
+		],
+		"fds": [
+			"Flexor digitorum superficialis (قابضة الأصابع)",
+			"Flexor digitorum superficialis"
+		],
+		"fdp": [
+			"Flexor digitorum profundus (قابضة الأصابع)",
+			"Flexor digitorum profundus"
+		],
+		"fpl": [
+			"Flexor pollicis longus"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus"
+		],
+		"brachioradialis": [
+			"Brachioradialis"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus (باسطة الرسغ)",
+			"Extensor carpi radialis longus"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis (باسطة الرسغ)",
+			"Extensor carpi radialis brevis"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum (باسطة الأصابع)",
+			"Extensor digitorum"
+		],
+		"edm": [
+			"Extensor digiti minimi"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris (باسطة الرسغ)",
+			"Extensor carpi ulnaris"
+		],
+		"anconeus": [
+			"Anconeus"
+		],
+		"supinator": [
+			"Supinator"
+		],
+		"apl": [
+			"Abductor pollicis longus"
+		],
+		"epb": [
+			"Extensor pollicis brevis"
+		],
+		"epl": [
+			"Extensor pollicis longus"
+		],
+		"extensor_indicis": [
+			"Extensor indicis"
+		],
+		"apb": [
+			"Abductor pollicis brevis (بارزة الإبهام)",
+			"Abductor pollicis brevis"
+		],
+		"fpb": [
+			"Flexor pollicis brevis (بارزة الإبهام)",
+			"Flexor pollicis brevis"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis (بارزة الإبهام)",
+			"Opponens pollicis"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis"
+		],
+		"adm_hand": [
+			"Abductor digiti minimi (hand) (بارزة الخنصر)",
+			"Abductor digiti minimi (hand)"
+		],
+		"fdm_hand": [
+			"Flexor digiti minimi brevis (hand) (بارزة الخنصر)",
+			"Flexor digiti minimi brevis (hand)"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi (بارزة الخنصر)",
+			"Opponens digiti minimi"
+		],
+		"lumbricals_hand": [
+			"Lumbricals (hand)"
+		],
+		"dorsal_interossei_hand": [
+			"Dorsal interossei (hand)"
+		],
+		"palmar_interossei": [
+			"Palmar interossei"
+		],
+		"glute_max": [
+			"Gluteus maximus (الأرداف)",
+			"Gluteus maximus"
+		],
+		"glute_med": [
+			"Gluteus medius (الأرداف)",
+			"Gluteus medius"
+		],
+		"glute_min": [
+			"Gluteus minimus (الأرداف)",
+			"Gluteus minimus"
+		],
+		"tfl": [
+			"Tensor fasciae latae"
+		],
+		"piriformis": [
+			"Piriformis"
+		],
+		"sup_gemellus": [
+			"Superior gemellus"
+		],
+		"obturator_internus": [
+			"Obturator internus"
+		],
+		"inf_gemellus": [
+			"Inferior gemellus"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris"
+		],
+		"obturator_externus": [
+			"Obturator externus"
+		],
+		"iliacus": [
+			"Iliacus (قابضة الورك)",
+			"Iliacus"
+		],
+		"psoas_major": [
+			"Psoas major (قابضة الورك)",
+			"Psoas major"
+		],
+		"rectus_femoris": [
+			"Rectus femoris (الفخذ الأمامية)",
+			"Rectus femoris"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis (الفخذ الأمامية)",
+			"Vastus lateralis"
+		],
+		"vastus_medialis": [
+			"Vastus medialis (الفخذ الأمامية)",
+			"Vastus medialis"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius (الفخذ الأمامية)",
+			"Vastus intermedius"
+		],
+		"sartorius": [
+			"Sartorius"
+		],
+		"gracilis": [
+			"Gracilis (الفخذ الداخلية)",
+			"Gracilis"
+		],
+		"pectineus": [
+			"Pectineus (الفخذ الداخلية)",
+			"Pectineus"
+		],
+		"adductor_longus": [
+			"Adductor longus (الفخذ الداخلية)",
+			"Adductor longus"
+		],
+		"adductor_brevis": [
+			"Adductor brevis (الفخذ الداخلية)",
+			"Adductor brevis"
+		],
+		"adductor_magnus": [
+			"Adductor magnus (الفخذ الداخلية)",
+			"Adductor magnus"
+		],
+		"biceps_femoris_long": [
+			"Biceps femoris, long head (الفخذ الخلفية)",
+			"Biceps femoris, long head"
+		],
+		"biceps_femoris_short": [
+			"Biceps femoris, short head (الفخذ الخلفية)",
+			"Biceps femoris, short head"
+		],
+		"semitendinosus": [
+			"Semitendinosus (الفخذ الخلفية)",
+			"Semitendinosus"
+		],
+		"semimembranosus": [
+			"Semimembranosus (الفخذ الخلفية)",
+			"Semimembranosus"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior (عضلة الساق الأمامية)",
+			"Tibialis anterior"
+		],
+		"edl": [
+			"Extensor digitorum longus"
+		],
+		"ehl": [
+			"Extensor hallucis longus"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius"
+		],
+		"fibularis_longus": [
+			"Fibularis longus (peroneus longus)",
+			"Fibularis longus"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis (peroneus brevis)",
+			"Fibularis brevis"
+		],
+		"gastroc_med": [
+			"Gastrocnemius, medial head (السمانة)",
+			"Gastrocnemius, medial head"
+		],
+		"gastroc_lat": [
+			"Gastrocnemius, lateral head (السمانة)",
+			"Gastrocnemius, lateral head"
+		],
+		"soleus": [
+			"Soleus (السمانة)",
+			"Soleus"
+		],
+		"plantaris": [
+			"Plantaris"
+		],
+		"popliteus": [
+			"Popliteus"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior"
+		],
+		"fdl": [
+			"Flexor digitorum longus"
+		],
+		"fhl": [
+			"Flexor hallucis longus"
+		],
+		"edb": [
+			"Extensor digitorum brevis"
+		],
+		"ehb": [
+			"Extensor hallucis brevis"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis"
+		],
+		"fdb": [
+			"Flexor digitorum brevis"
+		],
+		"adm_foot": [
+			"Abductor digiti minimi (foot)"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae"
+		],
+		"lumbricals_foot": [
+			"Lumbricals (foot)"
+		],
+		"fhb": [
+			"Flexor hallucis brevis"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis"
+		],
+		"fdm_foot": [
+			"Flexor digiti minimi brevis (foot)"
+		],
+		"odm_foot": [
+			"Opponens digiti minimi (foot)"
+		],
+		"dorsal_interossei_foot": [
+			"Dorsal interossei (foot)"
+		],
+		"plantar_interossei": [
+			"Plantar interossei"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"Frontalis (عضلة الجبهة)",
+			"Frontalis"
+		],
+		"occipitalis": [
+			"Occipitalis"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi (تغلق العين)",
+			"Orbicularis oculi"
+		],
+		"corrugator": [
+			"Corrugator supercilii (عضلة العبوس)",
+			"Corrugator supercilii"
+		],
+		"procerus": [
+			"Procerus"
+		],
+		"nasalis": [
+			"Nasalis"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi"
+		],
+		"lls": [
+			"Levator labii superioris"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor"
+		],
+		"zyg_major": [
+			"Zygomaticus major (عضلة الابتسام)",
+			"Zygomaticus major"
+		],
+		"lao": [
+			"Levator anguli oris"
+		],
+		"risorius": [
+			"Risorius"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris (عضلة الشفة)",
+			"Orbicularis oris"
+		],
+		"buccinator": [
+			"Buccinator (عضلة الخد)",
+			"Buccinator"
+		],
+		"dao": [
+			"Depressor anguli oris"
+		],
+		"dli": [
+			"Depressor labii inferioris"
+		],
+		"mentalis": [
+			"Mentalis (عضلة الذقن)",
+			"Mentalis"
+		],
+		"lps": [
+			"Levator palpebrae superioris (ترفع الجفن)",
+			"Levator palpebrae superioris"
+		],
+		"sup_rectus": [
+			"Superior rectus"
+		],
+		"inf_rectus": [
+			"Inferior rectus"
+		],
+		"med_rectus": [
+			"Medial rectus"
+		],
+		"lat_rectus": [
+			"Lateral rectus"
+		],
+		"sup_oblique": [
+			"Superior oblique"
+		],
+		"inf_oblique": [
+			"Inferior oblique"
+		],
+		"masseter": [
+			"Masseter (عضلة الفك)",
+			"Masseter"
+		],
+		"temporalis": [
+			"Temporalis"
+		],
+		"med_pterygoid": [
+			"Medial pterygoid"
+		],
+		"lat_pterygoid": [
+			"Lateral pterygoid"
+		],
+		"genioglossus": [
+			"Genioglossus (عضلة اللسان)",
+			"Genioglossus"
+		],
+		"hyoglossus": [
+			"Hyoglossus (عضلة اللسان)",
+			"Hyoglossus"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoid"
+		],
+		"digastric": [
+			"Digastric"
+		],
+		"mylohyoid": [
+			"Mylohyoid"
+		],
+		"stylohyoid": [
+			"Stylohyoid"
+		],
+		"geniohyoid": [
+			"Geniohyoid"
+		],
+		"sternohyoid": [
+			"Sternohyoid"
+		],
+		"omohyoid": [
+			"Omohyoid"
+		],
+		"sternothyroid": [
+			"Sternothyroid"
+		],
+		"thyrohyoid": [
+			"Thyrohyoid"
+		],
+		"scalene_ant": [
+			"Anterior scalene"
+		],
+		"scalene_mid": [
+			"Middle scalene"
+		],
+		"scalene_post": [
+			"Posterior scalene"
+		],
+		"longus_colli": [
+			"Longus colli"
+		],
+		"longus_capitis": [
+			"Longus capitis"
+		],
+		"rca": [
+			"Rectus capitis anterior"
+		],
+		"rcl": [
+			"Rectus capitis lateralis"
+		],
+		"sup_constrictor": [
+			"Superior pharyngeal constrictor"
+		],
+		"mid_constrictor": [
+			"Middle pharyngeal constrictor"
+		],
+		"inf_constrictor": [
+			"Inferior pharyngeal constrictor"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus"
+		],
+		"cricothyroid": [
+			"Cricothyroid"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoid"
+		],
+		"oblique_arytenoid": [
+			"Oblique arytenoid, aryepiglottic part"
+		],
+		"transverse_arytenoid": [
+			"Transverse arytenoid"
+		],
+		"lat_cricoarytenoid": [
+			"Lateral cricoarytenoid"
+		],
+		"post_cricoarytenoid": [
+			"Posterior cricoarytenoid"
+		],
+		"pec_major": [
+			"Pectoralis major (الصدر)",
+			"Pectoralis major"
+		],
+		"pec_minor": [
+			"Pectoralis minor"
+		],
+		"subclavius": [
+			"Subclavius"
+		],
+		"serratus_ant": [
+			"Serratus anterior (“عضلة الملاكم”)",
+			"Serratus anterior"
+		],
+		"ext_intercostals": [
+			"External intercostals"
+		],
+		"int_intercostals": [
+			"Internal intercostals"
+		],
+		"innermost_intercostals": [
+			"Innermost intercostals"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis"
+		],
+		"levatores_costarum": [
+			"Levatores costarum"
+		],
+		"diaphragm": [
+			"Diaphragm (عضلة التنفس)",
+			"Diaphragm"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis (عضلات البطن)",
+			"Rectus abdominis"
+		],
+		"ext_oblique": [
+			"External oblique (الجانبية)",
+			"External oblique"
+		],
+		"int_oblique": [
+			"Internal oblique (الجانبية)",
+			"Internal oblique"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis (عضلات الجذع العميقة)",
+			"Transversus abdominis"
+		],
+		"pyramidalis": [
+			"Pyramidalis"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum"
+		],
+		"trapezius": [
+			"Trapezius (الترابيس)",
+			"Trapezius"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi (المجنص)",
+			"Latissimus dorsi"
+		],
+		"rhomboid_major": [
+			"Rhomboid major (المعينية)",
+			"Rhomboid major"
+		],
+		"rhomboid_minor": [
+			"Rhomboid minor (المعينية)",
+			"Rhomboid minor"
+		],
+		"levator_scapulae": [
+			"Levator scapulae"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior"
+		],
+		"splenius_capitis": [
+			"Splenius capitis"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis"
+		],
+		"iliocostalis": [
+			"Iliocostalis (ناصبات الفقار)",
+			"Iliocostalis"
+		],
+		"longissimus": [
+			"Longissimus (ناصبات الفقار)",
+			"Longissimus"
+		],
+		"spinalis": [
+			"Spinalis (ناصبات الفقار)",
+			"Spinalis"
+		],
+		"semispinalis": [
+			"Semispinalis"
+		],
+		"multifidus": [
+			"Multifidus"
+		],
+		"rotatores": [
+			"Rotatores"
+		],
+		"interspinales": [
+			"Interspinales"
+		],
+		"intertransversarii": [
+			"Intertransversarii"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior"
+		],
+		"levator_ani": [
+			"Levator ani"
+		],
+		"coccygeus": [
+			"Coccygeus"
+		],
+		"ext_anal_sphincter": [
+			"External anal sphincter"
+		],
+		"deltoid": [
+			"Deltoid (الأكتاف)",
+			"Deltoid"
+		],
+		"supraspinatus": [
+			"Supraspinatus (الكفة المدورة)",
+			"Supraspinatus"
+		],
+		"infraspinatus": [
+			"Infraspinatus (الكفة المدورة)",
+			"Infraspinatus"
+		],
+		"teres_minor": [
+			"Teres minor (الكفة المدورة)",
+			"Teres minor"
+		],
+		"subscapularis": [
+			"Subscapularis (الكفة المدورة)",
+			"Subscapularis"
+		],
+		"teres_major": [
+			"Teres major"
+		],
+		"biceps": [
+			"Biceps brachii (البايسبس)",
+			"Biceps brachii"
+		],
+		"brachialis": [
+			"Brachialis"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis"
+		],
+		"triceps": [
+			"Triceps brachii (الترايسبس)",
+			"Triceps brachii"
+		],
+		"pronator_teres": [
+			"Pronator teres"
+		],
+		"fcr": [
+			"Flexor carpi radialis (قابضة الرسغ)",
+			"Flexor carpi radialis"
+		],
+		"palmaris_longus": [
+			"Palmaris longus"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris (قابضة الرسغ)",
+			"Flexor carpi ulnaris"
+		],
+		"fds": [
+			"Flexor digitorum superficialis (قابضة الأصابع)",
+			"Flexor digitorum superficialis"
+		],
+		"fdp": [
+			"Flexor digitorum profundus (قابضة الأصابع)",
+			"Flexor digitorum profundus"
+		],
+		"fpl": [
+			"Flexor pollicis longus"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus"
+		],
+		"brachioradialis": [
+			"Brachioradialis"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus (باسطة الرسغ)",
+			"Extensor carpi radialis longus"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis (باسطة الرسغ)",
+			"Extensor carpi radialis brevis"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum (باسطة الأصابع)",
+			"Extensor digitorum"
+		],
+		"edm": [
+			"Extensor digiti minimi"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris (باسطة الرسغ)",
+			"Extensor carpi ulnaris"
+		],
+		"anconeus": [
+			"Anconeus"
+		],
+		"supinator": [
+			"Supinator"
+		],
+		"apl": [
+			"Abductor pollicis longus"
+		],
+		"epb": [
+			"Extensor pollicis brevis"
+		],
+		"epl": [
+			"Extensor pollicis longus"
+		],
+		"extensor_indicis": [
+			"Extensor indicis"
+		],
+		"apb": [
+			"Abductor pollicis brevis (بارزة الإبهام)",
+			"Abductor pollicis brevis"
+		],
+		"fpb": [
+			"Flexor pollicis brevis (بارزة الإبهام)",
+			"Flexor pollicis brevis"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis (بارزة الإبهام)",
+			"Opponens pollicis"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis"
+		],
+		"adm_hand": [
+			"Abductor digiti minimi (hand) (بارزة الخنصر)",
+			"Abductor digiti minimi (hand)"
+		],
+		"fdm_hand": [
+			"Flexor digiti minimi brevis (hand) (بارزة الخنصر)",
+			"Flexor digiti minimi brevis (hand)"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi (بارزة الخنصر)",
+			"Opponens digiti minimi"
+		],
+		"lumbricals_hand": [
+			"Lumbricals (hand)"
+		],
+		"dorsal_interossei_hand": [
+			"Dorsal interossei (hand)"
+		],
+		"palmar_interossei": [
+			"Palmar interossei"
+		],
+		"glute_max": [
+			"Gluteus maximus (الأرداف)",
+			"Gluteus maximus"
+		],
+		"glute_med": [
+			"Gluteus medius (الأرداف)",
+			"Gluteus medius"
+		],
+		"glute_min": [
+			"Gluteus minimus (الأرداف)",
+			"Gluteus minimus"
+		],
+		"tfl": [
+			"Tensor fasciae latae"
+		],
+		"piriformis": [
+			"Piriformis"
+		],
+		"sup_gemellus": [
+			"Superior gemellus"
+		],
+		"obturator_internus": [
+			"Obturator internus"
+		],
+		"inf_gemellus": [
+			"Inferior gemellus"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris"
+		],
+		"obturator_externus": [
+			"Obturator externus"
+		],
+		"iliacus": [
+			"Iliacus (قابضة الورك)",
+			"Iliacus"
+		],
+		"psoas_major": [
+			"Psoas major (قابضة الورك)",
+			"Psoas major"
+		],
+		"rectus_femoris": [
+			"Rectus femoris (الفخذ الأمامية)",
+			"Rectus femoris"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis (الفخذ الأمامية)",
+			"Vastus lateralis"
+		],
+		"vastus_medialis": [
+			"Vastus medialis (الفخذ الأمامية)",
+			"Vastus medialis"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius (الفخذ الأمامية)",
+			"Vastus intermedius"
+		],
+		"sartorius": [
+			"Sartorius"
+		],
+		"gracilis": [
+			"Gracilis (الفخذ الداخلية)",
+			"Gracilis"
+		],
+		"pectineus": [
+			"Pectineus (الفخذ الداخلية)",
+			"Pectineus"
+		],
+		"adductor_longus": [
+			"Adductor longus (الفخذ الداخلية)",
+			"Adductor longus"
+		],
+		"adductor_brevis": [
+			"Adductor brevis (الفخذ الداخلية)",
+			"Adductor brevis"
+		],
+		"adductor_magnus": [
+			"Adductor magnus (الفخذ الداخلية)",
+			"Adductor magnus"
+		],
+		"biceps_femoris": [
+			"Biceps femoris (الفخذ الخلفية)",
+			"Biceps femoris"
+		],
+		"semitendinosus": [
+			"Semitendinosus (الفخذ الخلفية)",
+			"Semitendinosus"
+		],
+		"semimembranosus": [
+			"Semimembranosus (الفخذ الخلفية)",
+			"Semimembranosus"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior (عضلة الساق الأمامية)",
+			"Tibialis anterior"
+		],
+		"edl": [
+			"Extensor digitorum longus"
+		],
+		"ehl": [
+			"Extensor hallucis longus"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius"
+		],
+		"fibularis_longus": [
+			"Fibularis longus (peroneus longus)",
+			"Fibularis longus"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis (peroneus brevis)",
+			"Fibularis brevis"
+		],
+		"gastrocnemius": [
+			"Gastrocnemius (السمانة)",
+			"Gastrocnemius"
+		],
+		"soleus": [
+			"Soleus (السمانة)",
+			"Soleus"
+		],
+		"plantaris": [
+			"Plantaris"
+		],
+		"popliteus": [
+			"Popliteus"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior"
+		],
+		"fdl": [
+			"Flexor digitorum longus"
+		],
+		"fhl": [
+			"Flexor hallucis longus"
+		],
+		"edb": [
+			"Extensor digitorum brevis"
+		],
+		"ehb": [
+			"Extensor hallucis brevis"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis"
+		],
+		"fdb": [
+			"Flexor digitorum brevis"
+		],
+		"adm_foot": [
+			"Abductor digiti minimi (foot)"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae"
+		],
+		"lumbricals_foot": [
+			"Lumbricals (foot)"
+		],
+		"fhb": [
+			"Flexor hallucis brevis"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis"
+		],
+		"fdm_foot": [
+			"Flexor digiti minimi brevis (foot)"
+		],
+		"odm_foot": [
+			"Opponens digiti minimi (foot)"
+		],
+		"dorsal_interossei_foot": [
+			"Dorsal interossei (foot)"
+		],
+		"plantar_interossei": [
+			"Plantar interossei"
+		]
+	},
+	"regions": {
+		"head": "الرأس",
+		"neck": "العنق",
+		"torso": "الجذع",
+		"arm": "الذراع",
+		"leg": "الساق"
+	},
+	"subs": {
+		"face": "الوجه",
+		"eye": "العين",
+		"jaw": "الفك واللسان",
+		"neck": "العنق",
+		"throat": "الحلق",
+		"chest": "الصدر",
+		"abs": "البطن",
+		"back": "أعلى الظهر",
+		"deepback": "الظهر العميق",
+		"pelvicfloor": "قاع الحوض",
+		"shoulder": "الكتف",
+		"upperarm": "العضد",
+		"forearm": "الساعد",
+		"hand": "اليد",
+		"hip": "الورك والأرداف",
+		"thigh": "الفخذ",
+		"lowerleg": "أسفل الساق",
+		"foot": "القدم"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "Frontal bone",
+		"b_parietal_l": "Left parietal bone",
+		"b_parietal_r": "Right parietal bone",
+		"b_temporal_l": "Left temporal bone",
+		"b_temporal_r": "Right temporal bone",
+		"b_occipital": "Occipital bone",
+		"b_sphenoid": "Sphenoid bone",
+		"b_ethmoid": "Ethmoid bone",
+		"b_nasal_l": "Left nasal bone",
+		"b_nasal_r": "Right nasal bone",
+		"b_lacrimal_l": "Left lacrimal bone",
+		"b_lacrimal_r": "Right lacrimal bone",
+		"b_zygomatic_l": "Left zygomatic bone (cheekbone)",
+		"b_zygomatic_r": "Right zygomatic bone (cheekbone)",
+		"b_maxilla_l": "Left maxilla (upper jaw)",
+		"b_maxilla_r": "Right maxilla (upper jaw)",
+		"b_palatine_l": "Left palatine bone",
+		"b_palatine_r": "Right palatine bone",
+		"b_inf_concha_l": "Left inferior nasal concha",
+		"b_inf_concha_r": "Right inferior nasal concha",
+		"b_vomer": "Vomer",
+		"b_mandible": "Mandible (lower jaw)",
+		"b_hyoid": "Hyoid bone",
+		"b_malleus_l": "Left malleus (hammer)",
+		"b_malleus_r": "Right malleus (hammer)",
+		"b_incus_l": "Left incus (anvil)",
+		"b_incus_r": "Right incus (anvil)",
+		"b_stapes_l": "Left stapes (stirrup)",
+		"b_stapes_r": "Right stapes (stirrup)",
+		"b_c1": "Atlas (C1)",
+		"b_c2": "Axis (C2)",
+		"b_c3": "C3 vertebra",
+		"b_c4": "C4 vertebra",
+		"b_c5": "C5 vertebra",
+		"b_c6": "C6 vertebra",
+		"b_c7": "C7 vertebra",
+		"b_t1": "T1 vertebra",
+		"b_t2": "T2 vertebra",
+		"b_t3": "T3 vertebra",
+		"b_t4": "T4 vertebra",
+		"b_t5": "T5 vertebra",
+		"b_t6": "T6 vertebra",
+		"b_t7": "T7 vertebra",
+		"b_t8": "T8 vertebra",
+		"b_t9": "T9 vertebra",
+		"b_t10": "T10 vertebra",
+		"b_t11": "T11 vertebra",
+		"b_t12": "T12 vertebra",
+		"b_l1": "L1 vertebra",
+		"b_l2": "L2 vertebra",
+		"b_l3": "L3 vertebra",
+		"b_l4": "L4 vertebra",
+		"b_l5": "L5 vertebra",
+		"b_sternum": "Sternum (breastbone)",
+		"b_rib1_l": "Left 1st rib",
+		"b_rib1_r": "Right 1st rib",
+		"b_rib2_l": "Left 2nd rib",
+		"b_rib2_r": "Right 2nd rib",
+		"b_rib3_l": "Left 3rd rib",
+		"b_rib3_r": "Right 3rd rib",
+		"b_rib4_l": "Left 4th rib",
+		"b_rib4_r": "Right 4th rib",
+		"b_rib5_l": "Left 5th rib",
+		"b_rib5_r": "Right 5th rib",
+		"b_rib6_l": "Left 6th rib",
+		"b_rib6_r": "Right 6th rib",
+		"b_rib7_l": "Left 7th rib",
+		"b_rib7_r": "Right 7th rib",
+		"b_rib8_l": "Left 8th rib",
+		"b_rib8_r": "Right 8th rib",
+		"b_rib9_l": "Left 9th rib",
+		"b_rib9_r": "Right 9th rib",
+		"b_rib10_l": "Left 10th rib",
+		"b_rib10_r": "Right 10th rib",
+		"b_rib11_l": "Left 11th rib",
+		"b_rib11_r": "Right 11th rib",
+		"b_rib12_l": "Left 12th rib",
+		"b_rib12_r": "Right 12th rib",
+		"b_hip_l": "Left hip bone (coxal bone)",
+		"b_hip_r": "Right hip bone (coxal bone)",
+		"b_sacrum": "Sacrum",
+		"b_coccyx": "Coccyx (tailbone)",
+		"b_clavicle_l": "Left clavicle (collarbone)",
+		"b_clavicle_r": "Right clavicle (collarbone)",
+		"b_scapula_l": "Left scapula (shoulder blade)",
+		"b_scapula_r": "Right scapula (shoulder blade)",
+		"b_humerus_l": "Left humerus",
+		"b_humerus_r": "Right humerus",
+		"b_radius_l": "Left radius",
+		"b_radius_r": "Right radius",
+		"b_ulna_l": "Left ulna",
+		"b_ulna_r": "Right ulna",
+		"b_scaphoid_l": "Left scaphoid",
+		"b_scaphoid_r": "Right scaphoid",
+		"b_lunate_l": "Left lunate",
+		"b_lunate_r": "Right lunate",
+		"b_triquetrum_l": "Left triquetrum",
+		"b_triquetrum_r": "Right triquetrum",
+		"b_pisiform_l": "Left pisiform",
+		"b_pisiform_r": "Right pisiform",
+		"b_hamate_l": "Left hamate",
+		"b_hamate_r": "Right hamate",
+		"b_capitate_l": "Left capitate",
+		"b_capitate_r": "Right capitate",
+		"b_trapezoid_l": "Left trapezoid",
+		"b_trapezoid_r": "Right trapezoid",
+		"b_trapezium_l": "Left trapezium",
+		"b_trapezium_r": "Right trapezium",
+		"b_mc1_l": "Left 1st metacarpal (thumb)",
+		"b_mc1_r": "Right 1st metacarpal (thumb)",
+		"b_mc2_l": "Left 2nd metacarpal (index finger)",
+		"b_mc2_r": "Right 2nd metacarpal (index finger)",
+		"b_mc3_l": "Left 3rd metacarpal (middle finger)",
+		"b_mc3_r": "Right 3rd metacarpal (middle finger)",
+		"b_mc4_l": "Left 4th metacarpal (ring finger)",
+		"b_mc4_r": "Right 4th metacarpal (ring finger)",
+		"b_mc5_l": "Left 5th metacarpal (little finger)",
+		"b_mc5_r": "Right 5th metacarpal (little finger)",
+		"b_pph1_hand_l": "Left proximal phalanx — thumb",
+		"b_pph1_hand_r": "Right proximal phalanx — thumb",
+		"b_pph2_hand_l": "Left proximal phalanx — index finger",
+		"b_pph2_hand_r": "Right proximal phalanx — index finger",
+		"b_pph3_hand_l": "Left proximal phalanx — middle finger",
+		"b_pph3_hand_r": "Right proximal phalanx — middle finger",
+		"b_pph4_hand_l": "Left proximal phalanx — ring finger",
+		"b_pph4_hand_r": "Right proximal phalanx — ring finger",
+		"b_pph5_hand_l": "Left proximal phalanx — little finger",
+		"b_pph5_hand_r": "Right proximal phalanx — little finger",
+		"b_mph2_hand_l": "Left middle phalanx — index finger",
+		"b_mph2_hand_r": "Right middle phalanx — index finger",
+		"b_mph3_hand_l": "Left middle phalanx — middle finger",
+		"b_mph3_hand_r": "Right middle phalanx — middle finger",
+		"b_mph4_hand_l": "Left middle phalanx — ring finger",
+		"b_mph4_hand_r": "Right middle phalanx — ring finger",
+		"b_mph5_hand_l": "Left middle phalanx — little finger",
+		"b_mph5_hand_r": "Right middle phalanx — little finger",
+		"b_dph1_hand_l": "Left distal phalanx — thumb",
+		"b_dph1_hand_r": "Right distal phalanx — thumb",
+		"b_dph2_hand_l": "Left distal phalanx — index finger",
+		"b_dph2_hand_r": "Right distal phalanx — index finger",
+		"b_dph3_hand_l": "Left distal phalanx — middle finger",
+		"b_dph3_hand_r": "Right distal phalanx — middle finger",
+		"b_dph4_hand_l": "Left distal phalanx — ring finger",
+		"b_dph4_hand_r": "Right distal phalanx — ring finger",
+		"b_dph5_hand_l": "Left distal phalanx — little finger",
+		"b_dph5_hand_r": "Right distal phalanx — little finger",
+		"b_femur_l": "Left femur (thigh bone)",
+		"b_femur_r": "Right femur (thigh bone)",
+		"b_patella_l": "Left patella (kneecap)",
+		"b_patella_r": "Right patella (kneecap)",
+		"b_tibia_l": "Left tibia (shin bone)",
+		"b_tibia_r": "Right tibia (shin bone)",
+		"b_fibula_l": "Left fibula",
+		"b_fibula_r": "Right fibula",
+		"b_talus_l": "Left talus",
+		"b_talus_r": "Right talus",
+		"b_calcaneus_l": "Left calcaneus (heel bone)",
+		"b_calcaneus_r": "Right calcaneus (heel bone)",
+		"b_navicular_l": "Left navicular",
+		"b_navicular_r": "Right navicular",
+		"b_med_cuneiform_l": "Left medial cuneiform",
+		"b_med_cuneiform_r": "Right medial cuneiform",
+		"b_int_cuneiform_l": "Left intermediate cuneiform",
+		"b_int_cuneiform_r": "Right intermediate cuneiform",
+		"b_lat_cuneiform_l": "Left lateral cuneiform",
+		"b_lat_cuneiform_r": "Right lateral cuneiform",
+		"b_cuboid_l": "Left cuboid",
+		"b_cuboid_r": "Right cuboid",
+		"b_mt1_l": "Left 1st metatarsal (big toe)",
+		"b_mt1_r": "Right 1st metatarsal (big toe)",
+		"b_mt2_l": "Left 2nd metatarsal (2nd toe)",
+		"b_mt2_r": "Right 2nd metatarsal (2nd toe)",
+		"b_mt3_l": "Left 3rd metatarsal (3rd toe)",
+		"b_mt3_r": "Right 3rd metatarsal (3rd toe)",
+		"b_mt4_l": "Left 4th metatarsal (4th toe)",
+		"b_mt4_r": "Right 4th metatarsal (4th toe)",
+		"b_mt5_l": "Left 5th metatarsal (little toe)",
+		"b_mt5_r": "Right 5th metatarsal (little toe)",
+		"b_pph1_foot_l": "Left proximal phalanx — big toe",
+		"b_pph1_foot_r": "Right proximal phalanx — big toe",
+		"b_pph2_foot_l": "Left proximal phalanx — 2nd toe",
+		"b_pph2_foot_r": "Right proximal phalanx — 2nd toe",
+		"b_pph3_foot_l": "Left proximal phalanx — 3rd toe",
+		"b_pph3_foot_r": "Right proximal phalanx — 3rd toe",
+		"b_pph4_foot_l": "Left proximal phalanx — 4th toe",
+		"b_pph4_foot_r": "Right proximal phalanx — 4th toe",
+		"b_pph5_foot_l": "Left proximal phalanx — little toe",
+		"b_pph5_foot_r": "Right proximal phalanx — little toe",
+		"b_mph2_foot_l": "Left middle phalanx — 2nd toe",
+		"b_mph2_foot_r": "Right middle phalanx — 2nd toe",
+		"b_mph3_foot_l": "Left middle phalanx — 3rd toe",
+		"b_mph3_foot_r": "Right middle phalanx — 3rd toe",
+		"b_mph4_foot_l": "Left middle phalanx — 4th toe",
+		"b_mph4_foot_r": "Right middle phalanx — 4th toe",
+		"b_mph5_foot_l": "Left middle phalanx — little toe",
+		"b_mph5_foot_r": "Right middle phalanx — little toe",
+		"b_dph1_foot_l": "Left distal phalanx — big toe",
+		"b_dph1_foot_r": "Right distal phalanx — big toe",
+		"b_dph2_foot_l": "Left distal phalanx — 2nd toe",
+		"b_dph2_foot_r": "Right distal phalanx — 2nd toe",
+		"b_dph3_foot_l": "Left distal phalanx — 3rd toe",
+		"b_dph3_foot_r": "Right distal phalanx — 3rd toe",
+		"b_dph4_foot_l": "Left distal phalanx — 4th toe",
+		"b_dph4_foot_r": "Right distal phalanx — 4th toe",
+		"b_dph5_foot_l": "Left distal phalanx — little toe",
+		"b_dph5_foot_r": "Right distal phalanx — little toe"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "ترفع الحاجبين وتجعّد الجبهة، كما في الدهشة."
+		},
+		"occipitalis": {
+			"does": "تسحب فروة الرأس إلى الخلف، بالتعاون مع frontalis."
+		},
+		"temporoparietalis": {
+			"does": "تشدّ فروة الرأس؛ وهي صفيحة رقيقة فوق الأذن."
+		},
+		"orbicularis_oculi": {
+			"does": "تغلق الجفنين: برفق عند الرمش، وبقوة لإغماض العينين بإحكام."
+		},
+		"corrugator": {
+			"does": "تسحب الحاجبين إلى الأسفل وتقرّب أحدهما من الآخر، كما في العبوس."
+		},
+		"procerus": {
+			"does": "تسحب الطرفين الداخليين للحاجبين إلى الأسفل، فتجعّد جسر الأنف."
+		},
+		"nasalis": {
+			"does": "تضيّق فتحتَي الأنف وتوسّعهما."
+		},
+		"depressor_septi": {
+			"does": "تسحب طرف الأنف إلى الأسفل."
+		},
+		"llsan": {
+			"does": "ترفع الشفة العليا وتوسّع فتحة الأنف، كما في الزمجرة."
+		},
+		"lls": {
+			"does": "ترفع الشفة العليا."
+		},
+		"zyg_minor": {
+			"does": "ترفع الشفة العليا، فتظهر الأسنان العلوية."
+		},
+		"zyg_major": {
+			"does": "تسحب زاويتَي الفم إلى الأعلى وإلى الخارج؛ وهي عضلة الابتسام الرئيسية."
+		},
+		"lao": {
+			"does": "ترفع زاويتَي الفم."
+		},
+		"risorius": {
+			"does": "تسحب زاويتَي الفم إلى الجانبين، كما في التكشيرة."
+		},
+		"orbicularis_oris": {
+			"does": "تغلق الشفتين وتزمّهما، كما في القبلة."
+		},
+		"buccinator": {
+			"does": "تضغط الخدّين على الأسنان عند المضغ أو النفخ."
+		},
+		"dao": {
+			"does": "تسحب زاويتَي الفم إلى الأسفل، كما في الوجه الحزين."
+		},
+		"dli": {
+			"does": "تسحب الشفة السفلى إلى الأسفل."
+		},
+		"mentalis": {
+			"does": "ترفع الذقن وتجعّده وتدفع الشفة السفلى إلى الخارج، كما في مطّ الشفة امتعاضًا."
+		},
+		"lps": {
+			"does": "ترفع الجفن العلوي."
+		},
+		"sup_rectus": {
+			"does": "تدير العين إلى الأعلى (وإلى الداخل قليلًا)."
+		},
+		"inf_rectus": {
+			"does": "تدير العين إلى الأسفل (وإلى الداخل قليلًا)."
+		},
+		"med_rectus": {
+			"does": "تدير العين إلى الداخل، نحو الأنف."
+		},
+		"lat_rectus": {
+			"does": "تدير العين إلى الخارج، بعيدًا عن الأنف."
+		},
+		"sup_oblique": {
+			"does": "تدير العين إلى الأسفل وإلى الخارج. ويمرّ وترها عبر بكرة، هي trochlea."
+		},
+		"inf_oblique": {
+			"does": "تدير العين إلى الأعلى وإلى الخارج."
+		},
+		"masseter": {
+			"does": "تغلق الفك؛ وهي عضلة المضغ الرئيسية، وقوية جدًا بالنسبة إلى حجمها."
+		},
+		"temporalis": {
+			"does": "تغلق الفك وتسحبه إلى الخلف."
+		},
+		"med_pterygoid": {
+			"does": "تغلق الفك وتحرّكه من جانب إلى جانب عند المضغ."
+		},
+		"lat_pterygoid": {
+			"does": "تفتح الفك وتحرّكه إلى الأمام ومن جانب إلى جانب."
+		},
+		"genioglossus": {
+			"does": "تُخرج اللسان؛ وتشكّل معظم اللسان."
+		},
+		"hyoglossus": {
+			"does": "تسحب اللسان إلى الأسفل وإلى الخلف."
+		},
+		"platysma": {
+			"does": "تشدّ جلد العنق وتسحب زاويتَي الفم إلى الأسفل."
+		},
+		"scm": {
+			"does": "تدير الرأس نحو الجهة المقابلة؛ والعضلتان اليسرى واليمنى معًا تثنيان العنق إلى الأمام."
+		},
+		"digastric": {
+			"does": "تفتح الفك وترفع عظم hyoid عند البلع."
+		},
+		"mylohyoid": {
+			"does": "ترفع قاع الفم وعظم hyoid عند البلع."
+		},
+		"stylohyoid": {
+			"does": "تسحب عظم hyoid إلى الأعلى وإلى الخلف عند البلع."
+		},
+		"geniohyoid": {
+			"does": "تسحب عظم hyoid إلى الأمام وإلى الأعلى."
+		},
+		"sternohyoid": {
+			"does": "تسحب عظم hyoid إلى الأسفل بعد البلع."
+		},
+		"omohyoid": {
+			"does": "تسحب عظم hyoid إلى الأسفل. ولها بطنان يصل بينهما وتر."
+		},
+		"sternothyroid": {
+			"does": "تسحب larynx (الحنجرة، صندوق الصوت) إلى الأسفل."
+		},
+		"thyrohyoid": {
+			"does": "تسحب عظم hyoid إلى الأسفل، أو ترفع larynx."
+		},
+		"scalene_ant": {
+			"does": "تثني العنق إلى الجانب وترفع الضلع الأول عند التنفس بقوة."
+		},
+		"scalene_mid": {
+			"does": "تثني العنق إلى الجانب وترفع الضلع الأول."
+		},
+		"scalene_post": {
+			"does": "تثني العنق إلى الجانب وترفع الضلع الثاني."
+		},
+		"longus_colli": {
+			"does": "تثني العنق إلى الأمام."
+		},
+		"longus_capitis": {
+			"does": "تثني الرأس والعنق إلى الأمام."
+		},
+		"rca": {
+			"does": "تُحني الرأس إلى الأمام إيماءً."
+		},
+		"rcl": {
+			"does": "تُميل الرأس إلى الجانب."
+		},
+		"sup_constrictor": {
+			"does": "تعصر الطعام نزولًا في الحلق عند البلع؛ وهي العليا بين الثلاث."
+		},
+		"mid_constrictor": {
+			"does": "تعصر الطعام نزولًا في الحلق عند البلع؛ وهي الوسطى بين الثلاث."
+		},
+		"inf_constrictor": {
+			"does": "تعصر الطعام نزولًا في الحلق عند البلع؛ وهي السفلى بين الثلاث."
+		},
+		"stylopharyngeus": {
+			"does": "ترفع الحلق وتوسّعه عند البلع."
+		},
+		"palatopharyngeus": {
+			"does": "ترفع الحلق وتساعد على إغلاق ممرّ الأنف عند البلع."
+		},
+		"cricothyroid": {
+			"does": "تمطّ الحبلين الصوتيين لترفع طبقة الصوت."
+		},
+		"thyroarytenoid": {
+			"does": "تقصّر الحبلين الصوتيين وترخيهما، فتخفض طبقة الصوت."
+		},
+		"oblique_arytenoid": {
+			"does": "تضيّق مدخل larynx عند البلع، كي لا ينزل الطعام في القصبة الهوائية."
+		},
+		"transverse_arytenoid": {
+			"does": "تقرّب الحبلين الصوتيين أحدهما من الآخر."
+		},
+		"lat_cricoarytenoid": {
+			"does": "تقرّب الحبلين الصوتيين أحدهما من الآخر من أجل الكلام."
+		},
+		"post_cricoarytenoid": {
+			"does": "تباعد بين الحبلين الصوتيين لتفتح مجرى الهواء؛ وهي العضلة الوحيدة التي تفعل ذلك."
+		},
+		"pec_major": {
+			"does": "تجلب الذراع عبر الجسم وتديرها إلى الداخل.",
+			"trained": "ضغط البنش، تمارين الضغط، تمرين الفتح."
+		},
+		"pec_major_clav": {
+			"does": "ترفع الذراع إلى الأمام وعبر الجسم.",
+			"trained": "الضغط المائل، تمارين الضغط."
+		},
+		"pec_major_stern": {
+			"does": "تسحب الذراع إلى الأسفل وعبر الجسم.",
+			"trained": "ضغط البنش، تمرين المتوازي."
+		},
+		"pec_minor": {
+			"does": "تسحب لوح الكتف إلى الأمام وإلى الأسفل."
+		},
+		"subclavius": {
+			"does": "تثبّت عظم الترقوة، فتسحبه إلى الأسفل وإلى الداخل."
+		},
+		"serratus_ant": {
+			"does": "تسحب لوح الكتف إلى الأمام حول الأضلاع، وتساعد على رفع الذراع فوق الرأس.",
+			"trained": "تمارين الضغط، اللكمات."
+		},
+		"ext_intercostals": {
+			"does": "ترفع الأضلاع للشهيق."
+		},
+		"int_intercostals": {
+			"does": "تسحب الأضلاع إلى الأسفل للزفير بقوة."
+		},
+		"innermost_intercostals": {
+			"does": "تساعد internal intercostals على تحريك الأضلاع."
+		},
+		"transversus_thoracis": {
+			"does": "تسحب مقدمة الأضلاع إلى الأسفل، فتساعدك على الزفير."
+		},
+		"levatores_costarum": {
+			"does": "ترفع الأضلاع."
+		},
+		"diaphragm": {
+			"does": "تتسطّح لتسحب الهواء إلى الرئتين؛ وهي عضلة التنفس الرئيسية."
+		},
+		"rectus_abdominis": {
+			"does": "تثني الجذع إلى الأمام، كما في تمرين الجلوس من الاستلقاء.",
+			"trained": "تمارين الكرنش، رفع الساقين، البلانك."
+		},
+		"ext_oblique": {
+			"does": "تثني الجذع إلى الجانب وتلويه نحو الجهة المقابلة.",
+			"trained": "البلانك الجانبي، تمرين تقطيع الخشب."
+		},
+		"int_oblique": {
+			"does": "تثني الجذع إلى الجانب وتلويه نحو الجهة نفسها.",
+			"trained": "البلانك الجانبي، تمرين تقطيع الخشب."
+		},
+		"transversus_abdominis": {
+			"does": "تشدّ البطن إلى الداخل وتثبّت العمود الفقري.",
+			"trained": "البلانك، شفط البطن."
+		},
+		"pyramidalis": {
+			"does": "تشدّ linea alba. وهي غير موجودة عند بعض الناس."
+		},
+		"quadratus_lumborum": {
+			"does": "تثني الجذع إلى الجانب وترفع الورك في الجهة نفسها.",
+			"trained": "البلانك الجانبي، المشي بحمل حقيبة في يد واحدة."
+		},
+		"trapezius": {
+			"does": "ترفع لوحَي الكتفين وتخفضهما وتسحبهما إلى الخلف وتديرهما.",
+			"trained": "هزّ الكتفين، التجديف، سحب الحبل نحو الوجه."
+		},
+		"trap_upper": {
+			"does": "ترفع الكتفين (هزّ الكتفين) وتساعد على إمالة الرأس إلى الخلف.",
+			"trained": "هزّ الكتفين."
+		},
+		"trap_middle": {
+			"does": "تقرّب لوحَي الكتفين أحدهما من الآخر.",
+			"trained": "التجديف، سحب الحبل نحو الوجه."
+		},
+		"trap_lower": {
+			"does": "تسحب لوحَي الكتفين إلى الأسفل وتديرهما عند رفع الذراع.",
+			"trained": "رفع الذراعين على شكل Y، العقلة."
+		},
+		"lat_dorsi": {
+			"does": "تسحب الذراع إلى الأسفل وإلى الخلف نحو الجسم وتديرها إلى الداخل.",
+			"trained": "العقلة، السحب العلوي، التجديف."
+		},
+		"rhomboid_major": {
+			"does": "تسحب لوح الكتف نحو العمود الفقري.",
+			"trained": "التجديف."
+		},
+		"rhomboid_minor": {
+			"does": "تسحب لوح الكتف نحو العمود الفقري.",
+			"trained": "التجديف."
+		},
+		"levator_scapulae": {
+			"does": "ترفع لوح الكتف وتثني العنق إلى الجانب.",
+			"trained": "هزّ الكتفين."
+		},
+		"serratus_post_sup": {
+			"does": "ترفع الأضلاع العلوية، فتساعدك على الشهيق."
+		},
+		"serratus_post_inf": {
+			"does": "تسحب الأضلاع السفلية إلى الأسفل وإلى الخلف."
+		},
+		"splenius_capitis": {
+			"does": "تُميل الرأس إلى الخلف وتديره نحو الجهة نفسها."
+		},
+		"splenius_cervicis": {
+			"does": "تفرد العنق وتديره نحو الجهة نفسها."
+		},
+		"iliocostalis": {
+			"does": "تفرد الظهر وتثنيه إلى الجانب؛ وهي العمود الخارجي من erector spinae.",
+			"trained": "الرفعة الميتة، تمديد الظهر."
+		},
+		"longissimus": {
+			"does": "تفرد الظهر والعنق؛ وهي العمود الأوسط من erector spinae.",
+			"trained": "الرفعة الميتة، تمديد الظهر."
+		},
+		"spinalis": {
+			"does": "تفرد العمود الفقري؛ وهي العمود الداخلي من erector spinae.",
+			"trained": "الرفعة الميتة، تمديد الظهر."
+		},
+		"semispinalis": {
+			"does": "تفرد أعلى الظهر والعنق وتديرهما نحو الجهة المقابلة."
+		},
+		"semispinalis_cap": {
+			"does": "تُميل الرأس إلى الخلف؛ وهي العضلة السميكة في مؤخرة العنق، تحت splenius."
+		},
+		"multifidus": {
+			"does": "تثبّت كل فقرة وتفرد العمود الفقري؛ ولها أهمية في وضعية الجسم."
+		},
+		"rotatores": {
+			"does": "تثبّت الفقرات وتديرها."
+		},
+		"interspinales": {
+			"does": "تساعد على فرد العمود الفقري."
+		},
+		"intertransversarii": {
+			"does": "تساعد على ثني العمود الفقري إلى الجانب."
+		},
+		"rcp_major": {
+			"does": "تُميل الرأس إلى الخلف وتديره نحو الجهة نفسها."
+		},
+		"rcp_minor": {
+			"does": "تُميل الرأس إلى الخلف."
+		},
+		"oc_superior": {
+			"does": "تُميل الرأس إلى الخلف وإلى الجانب."
+		},
+		"oc_inferior": {
+			"does": "تدير الرأس نحو الجهة نفسها بتدوير الفقرة الأولى (atlas) على الثانية (axis)."
+		},
+		"levator_ani": {
+			"does": "تحمل أعضاء الحوض وتساعد على التحكم في البول والبراز.",
+			"trained": "تمارين كيجل."
+		},
+		"coccygeus": {
+			"does": "تسند قاع الحوض وتسحب عظم العصعص إلى الأمام."
+		},
+		"ext_anal_sphincter": {
+			"does": "تُبقي فتحة الشرج مغلقة إلى أن تختار فتحها."
+		},
+		"deltoid": {
+			"does": "ترفع الذراع إلى الأمام وإلى الجانب وإلى الخلف.",
+			"trained": "الضغط فوق الرأس، الرفرفة الجانبية."
+		},
+		"delt_ant": {
+			"does": "ترفع الذراع إلى الأمام.",
+			"trained": "الضغط فوق الرأس، الرفرفة الأمامية."
+		},
+		"delt_mid": {
+			"does": "ترفع الذراع إلى الجانب.",
+			"trained": "الرفرفة الجانبية."
+		},
+		"delt_post": {
+			"does": "تسحب الذراع إلى الخلف.",
+			"trained": "الفتح العكسي، سحب الحبل نحو الوجه."
+		},
+		"supraspinatus": {
+			"does": "تبدأ رفع الذراع إلى الجانب وتثبّت الكتف.",
+			"trained": "رفع الذراعين المائل (scaption)."
+		},
+		"infraspinatus": {
+			"does": "تدير الذراع إلى الخارج وتثبّت الكتف.",
+			"trained": "التدوير الخارجي، سحب الحبل نحو الوجه."
+		},
+		"teres_minor": {
+			"does": "تدير الذراع إلى الخارج وتثبّت الكتف.",
+			"trained": "التدوير الخارجي."
+		},
+		"subscapularis": {
+			"does": "تدير الذراع إلى الداخل وتثبّت الكتف.",
+			"trained": "التدوير الداخلي."
+		},
+		"teres_major": {
+			"does": "تسحب الذراع إلى الأسفل وإلى الخلف وتديرها إلى الداخل.",
+			"trained": "التجديف، العقلة."
+		},
+		"biceps": {
+			"does": "تثني المرفق وتدير راحة اليد إلى الأعلى.",
+			"trained": "ثني الذراعين، العقلة بقبضة سفلية."
+		},
+		"biceps_long": {
+			"does": "تثني المرفق وتدير راحة اليد إلى الأعلى. ويمرّ وترها داخل مفصل الكتف، فوق أعلى عظم العضد.",
+			"trained": "ثني الذراعين، العقلة بقبضة سفلية."
+		},
+		"biceps_short": {
+			"does": "تثني المرفق وتدير راحة اليد إلى الأعلى.",
+			"trained": "ثني الذراعين، العقلة بقبضة سفلية."
+		},
+		"brachialis": {
+			"does": "تثني المرفق، أيًّا كان اتجاه راحة اليد.",
+			"trained": "ثني الذراعين بقبضة المطرقة، ثني الذراعين بقبضة معكوسة."
+		},
+		"coracobrachialis": {
+			"does": "ترفع الذراع إلى الأمام ونحو الجسم."
+		},
+		"triceps": {
+			"does": "تفرد المرفق.",
+			"trained": "الدفع إلى الأسفل بالكابل، تمرين المتوازي، ضغط البنش بقبضة ضيقة."
+		},
+		"triceps_long": {
+			"does": "تفرد المرفق وتسحب الذراع إلى الخلف؛ وهي الرأس الوحيد الذي يعبر الكتف.",
+			"trained": "مدّ الذراعين فوق الرأس."
+		},
+		"triceps_lat": {
+			"does": "تفرد المرفق.",
+			"trained": "الدفع إلى الأسفل بالكابل، تمرين المتوازي."
+		},
+		"triceps_med": {
+			"does": "تفرد المرفق.",
+			"trained": "الدفع إلى الأسفل بالكابل، تمرين المتوازي."
+		},
+		"pronator_teres": {
+			"does": "تدير راحة اليد إلى الأسفل وتساعد على ثني المرفق."
+		},
+		"fcr": {
+			"does": "تثني الرسغ وتُميله نحو الإبهام.",
+			"trained": "ثني الرسغ."
+		},
+		"palmaris_longus": {
+			"does": "تثني الرسغ. وهي غير موجودة عند نحو 1 من كل 7 أشخاص."
+		},
+		"fcu": {
+			"does": "تثني الرسغ وتُميله نحو الخنصر.",
+			"trained": "ثني الرسغ."
+		},
+		"fds": {
+			"does": "تثني الأصابع عند مفاصلها الوسطى.",
+			"trained": "مشية المزارع، التعلّق على العقلة."
+		},
+		"fdp": {
+			"does": "تثني أطراف الأصابع؛ وهي العضلة الوحيدة التي تفعل ذلك.",
+			"trained": "مشية المزارع، التعلّق على العقلة."
+		},
+		"fpl": {
+			"does": "تثني طرف الإبهام."
+		},
+		"pronator_quadratus": {
+			"does": "تدير راحة اليد إلى الأسفل؛ وهي العضلة الرئيسية التي تفعل ذلك."
+		},
+		"brachioradialis": {
+			"does": "تثني المرفق، وتكون أقوى ما تكون والإبهام متّجه إلى الأعلى.",
+			"trained": "ثني الذراعين بقبضة المطرقة."
+		},
+		"ecrl": {
+			"does": "تثني الرسغ إلى الخلف وتُميله نحو الإبهام.",
+			"trained": "ثني الرسغ العكسي."
+		},
+		"ecrb": {
+			"does": "تثني الرسغ إلى الخلف؛ وهي العضلة التي تُصاب أكثر من غيرها في مرفق لاعب التنس."
+		},
+		"extensor_digitorum": {
+			"does": "تفرد الأصابع وتثني الرسغ إلى الخلف.",
+			"trained": "فتح الأصابع ضدّ شريط مطاطي، ثني الرسغ العكسي."
+		},
+		"edm": {
+			"does": "تفرد الخنصر."
+		},
+		"ecu": {
+			"does": "تثني الرسغ إلى الخلف وتُميله نحو الخنصر.",
+			"trained": "ثني الرسغ العكسي."
+		},
+		"anconeus": {
+			"does": "تساعد على فرد المرفق وتثبّته."
+		},
+		"supinator": {
+			"does": "تدير راحة اليد إلى الأعلى."
+		},
+		"apl": {
+			"does": "تُبعد الإبهام عن راحة اليد وإلى الجانب."
+		},
+		"epb": {
+			"does": "تفرد الإبهام عند قاعدته."
+		},
+		"epl": {
+			"does": "تفرد طرف الإبهام، كما في إشارة رفع الإبهام."
+		},
+		"extensor_indicis": {
+			"does": "تفرد السبابة، للإشارة."
+		},
+		"apb": {
+			"does": "تُبعد الإبهام عن راحة اليد."
+		},
+		"fpb": {
+			"does": "تثني الإبهام عند قاعدته."
+		},
+		"opponens_pollicis": {
+			"does": "تجلب الإبهام عبر راحة اليد ليلاقي أطراف الأصابع."
+		},
+		"adductor_pollicis": {
+			"does": "تسحب الإبهام نحو راحة اليد، كما في القبض بالقرص."
+		},
+		"adm_hand": {
+			"does": "تُبعد الخنصر عن بقية الأصابع."
+		},
+		"fdm_hand": {
+			"does": "تثني الخنصر عند قاعدته."
+		},
+		"odm_hand": {
+			"does": "تقعّر راحة اليد، فتقرّب الخنصر من الإبهام."
+		},
+		"lumbricals_hand": {
+			"does": "تثني مفاصل قواعد الأصابع مع إبقاء الأصابع مفرودة، كما عند حمل صينية."
+		},
+		"dorsal_interossei_hand": {
+			"does": "تباعد بين الأصابع."
+		},
+		"palmar_interossei": {
+			"does": "تقرّب الأصابع بعضها من بعض. وهي ثلاث، للسبابة والبنصر والخنصر؛ وليس في النموذج إلا عضلة الخنصر، والاثنتان الأخريان مرسومتان على مثالها."
+		},
+		"glute_max": {
+			"does": "تفرد الورك، كما عند النهوض واقفًا أو الصعود؛ وهي أكبر عضلة في الجسم.",
+			"trained": "القرفصاء، دفع الورك، الرفعة الميتة."
+		},
+		"glute_med": {
+			"does": "تُبعد الفخذ إلى الجانب وتُبقي الوركين في مستوى واحد أثناء المشي.",
+			"trained": "المشي الجانبي بشريط مطاطي، رفع الساق مستلقيًا على الجنب."
+		},
+		"glute_min": {
+			"does": "تُبعد الفخذ إلى الجانب وتديره إلى الداخل.",
+			"trained": "المشي الجانبي بشريط مطاطي."
+		},
+		"tfl": {
+			"does": "ترفع الفخذ إلى الأمام وإلى الخارج، وتشدّ iliotibial band (IT band)."
+		},
+		"piriformis": {
+			"does": "تدير الفخذ إلى الخارج."
+		},
+		"sup_gemellus": {
+			"does": "تساعد على تدوير الفخذ إلى الخارج."
+		},
+		"obturator_internus": {
+			"does": "تدير الفخذ إلى الخارج وتثبّت الورك."
+		},
+		"inf_gemellus": {
+			"does": "تساعد على تدوير الفخذ إلى الخارج."
+		},
+		"quadratus_femoris": {
+			"does": "تدير الفخذ إلى الخارج."
+		},
+		"obturator_externus": {
+			"does": "تدير الفخذ إلى الخارج."
+		},
+		"iliacus": {
+			"does": "ترفع الفخذ نحو الصدر.",
+			"trained": "رفع الركبتين معلّقًا."
+		},
+		"psoas_major": {
+			"does": "ترفع الفخذ نحو الصدر وتساعد على ثني الجذع إلى الأمام.",
+			"trained": "رفع الساقين معلّقًا."
+		},
+		"rectus_femoris": {
+			"does": "تفرد الركبة وترفع الفخذ؛ وهي الوحيدة من عضلات quadriceps التي تعبر الورك.",
+			"trained": "القرفصاء، مدّ الساقين على الجهاز."
+		},
+		"vastus_lateralis": {
+			"does": "تفرد الركبة؛ وهي أكبر عضلات quadriceps.",
+			"trained": "القرفصاء، ضغط الساقين."
+		},
+		"vastus_medialis": {
+			"does": "تفرد الركبة؛ وهي الانتفاخ الذي على شكل دمعة فوق الجهة الداخلية للركبة.",
+			"trained": "القرفصاء، الطعنات."
+		},
+		"vastus_intermedius": {
+			"does": "تفرد الركبة؛ وتقع تحت rectus femoris.",
+			"trained": "القرفصاء، ضغط الساقين."
+		},
+		"sartorius": {
+			"does": "تثني الورك والركبة وتدير الفخذ إلى الخارج، كما عند الجلوس متربّعًا؛ وهي أطول عضلة في الجسم."
+		},
+		"gracilis": {
+			"does": "تسحب الفخذ إلى الداخل وتساعد على ثني الركبة."
+		},
+		"pectineus": {
+			"does": "تسحب الفخذ إلى الداخل وإلى الأمام."
+		},
+		"adductor_longus": {
+			"does": "تسحب الفخذ إلى الداخل.",
+			"trained": "بلانك كوبنهاغن، جهاز ضمّ الفخذين."
+		},
+		"adductor_brevis": {
+			"does": "تسحب الفخذ إلى الداخل.",
+			"trained": "جهاز ضمّ الفخذين."
+		},
+		"adductor_magnus": {
+			"does": "تسحب الفخذ إلى الداخل وتساعد على فرد الورك.",
+			"trained": "القرفصاء، جهاز ضمّ الفخذين."
+		},
+		"biceps_femoris": {
+			"does": "تثني الركبة وتفرد الورك.",
+			"trained": "الرفعة الميتة الرومانية، ثني الساقين."
+		},
+		"biceps_femoris_long": {
+			"does": "تثني الركبة وتفرد الورك.",
+			"trained": "الرفعة الميتة الرومانية، ثني الساقين."
+		},
+		"biceps_femoris_short": {
+			"does": "تثني الركبة؛ وهي الجزء الوحيد من hamstrings الذي لا يعبر الورك.",
+			"trained": "ثني الساقين."
+		},
+		"semitendinosus": {
+			"does": "تثني الركبة وتفرد الورك.",
+			"trained": "الرفعة الميتة الرومانية، ثني الساقين."
+		},
+		"semimembranosus": {
+			"does": "تثني الركبة وتفرد الورك.",
+			"trained": "الرفعة الميتة الرومانية، ثني الساقين."
+		},
+		"tibialis_anterior": {
+			"does": "ترفع القدم نحو قصبة الساق وتُميل باطن القدم إلى الداخل.",
+			"trained": "رفع مقدّمة القدم."
+		},
+		"edl": {
+			"does": "ترفع أصابع القدم الأربعة الصغرى والقدم."
+		},
+		"ehl": {
+			"does": "ترفع إبهام القدم."
+		},
+		"fibularis_tertius": {
+			"does": "ترفع القدم وتُميل باطنها إلى الخارج."
+		},
+		"fibularis_longus": {
+			"does": "تمدّ القدم إلى الأسفل، وتُميل باطنها إلى الخارج، وتسند قوس القدم."
+		},
+		"fibularis_brevis": {
+			"does": "تمدّ القدم إلى الأسفل وتُميل باطنها إلى الخارج."
+		},
+		"gastrocnemius": {
+			"does": "تمدّ القدم إلى الأسفل فترفع الكعب، وتساعد على ثني الركبة.",
+			"trained": "رفع الكعبين وقوفًا، القفز."
+		},
+		"gastroc_med": {
+			"does": "تمدّ القدم إلى الأسفل فترفع الكعب، وتساعد على ثني الركبة.",
+			"trained": "رفع الكعبين وقوفًا."
+		},
+		"gastroc_lat": {
+			"does": "تمدّ القدم إلى الأسفل فترفع الكعب، وتساعد على ثني الركبة.",
+			"trained": "رفع الكعبين وقوفًا."
+		},
+		"soleus": {
+			"does": "تمدّ القدم إلى الأسفل، ولا سيّما والركبة مثنية، وتُبقيك ثابتًا عند الوقوف.",
+			"trained": "رفع الكعبين جلوسًا."
+		},
+		"plantaris": {
+			"does": "تساعد عضلات السمانة على مدّ القدم إلى الأسفل. عضلة صغيرة لها وتر طويل جدًا؛ وهي غير موجودة عند بعض الناس."
+		},
+		"popliteus": {
+			"does": "تفكّ قفل الركبة المفرودة كي تستطيع الانثناء."
+		},
+		"tibialis_posterior": {
+			"does": "تمدّ القدم إلى الأسفل، وتُميل باطنها إلى الداخل، وتسند قوس القدم."
+		},
+		"fdl": {
+			"does": "تثني أصابع القدم الأربعة الصغرى."
+		},
+		"fhl": {
+			"does": "تثني إبهام القدم وتساعد على الدفع عند المشي."
+		},
+		"edb": {
+			"does": "ترفع أصابع القدم من الإصبع 2 إلى الإصبع 4."
+		},
+		"ehb": {
+			"does": "ترفع إبهام القدم عند قاعدته."
+		},
+		"abductor_hallucis": {
+			"does": "تُبعد إبهام القدم عن بقية الأصابع وتسند قوس القدم."
+		},
+		"fdb": {
+			"does": "تثني أصابع القدم الأربعة الصغرى عند مفاصلها الوسطى."
+		},
+		"adm_foot": {
+			"does": "تُبعد خنصر القدم عن بقية الأصابع."
+		},
+		"quadratus_plantae": {
+			"does": "تساعد flexor digitorum longus على ثني أصابع القدم الأربعة الصغرى."
+		},
+		"lumbricals_foot": {
+			"does": "تثني أصابع القدم عند قواعدها مع إبقاء أطرافها مفرودة. وهي أربع، للأصابع من الثانية إلى الخامسة؛ وليس في النموذج إلا الأولى، والثلاث الأخرى مرسومة على مثالها."
+		},
+		"fhb": {
+			"does": "تثني إبهام القدم عند قاعدته."
+		},
+		"adductor_hallucis": {
+			"does": "تسحب إبهام القدم نحو بقية الأصابع."
+		},
+		"fdm_foot": {
+			"does": "تثني خنصر القدم عند قاعدته."
+		},
+		"odm_foot": {
+			"does": "تسحب عظم metatarsal الخامس إلى الأسفل وإلى الداخل. وهي غير موجودة عند بعض الناس."
+		},
+		"dorsal_interossei_foot": {
+			"does": "تباعد بين أصابع القدم."
+		},
+		"plantar_interossei": {
+			"does": "تقرّب أصابع القدم بعضها من بعض."
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "هذا هو Achilles (calcaneal) tendon. يصل عضلات السمانة بعظم الكعب. وليس عضلة.",
+		"it_band": "هذا هو iliotibial band (IT band)، شريط سميك من اللفافة يمتدّ على طول الجهة الخارجية للفخذ. وليس عضلة.",
+		"epicranial_aponeurosis": "هذه هي epicranial aponeurosis، صفيحة وترية فوق قمة الجمجمة تصل بين frontalis وoccipitalis. وليست عضلة.",
+		"linea_alba": "هذا هو linea alba، الشريط الوتري الممتد في منتصف البطن. وليس عضلة.",
+		"inguinal_ligament": "هذا هو inguinal ligament، الذي يمتدّ من النتوء العظمي في مقدمة الورك إلى عظم العانة. وليس عضلة."
+	}
+}

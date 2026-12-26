@@ -1,0 +1,1598 @@
+{
+	"ui": {
+		"canvas_aria": "Układ chłonny w 3D. Przeciągnij, aby obrócić, przewiń lub uszczypnij, aby przybliżyć, kliknij grupę węzłów, aby ją wybrać.",
+		"loading_name": "Układ chłonny",
+		"sub": "Poznaj węzły chłonne ciała",
+		"review_hint": "Kliknij dowolny węzeł lub narząd, aby zobaczyć jego nazwę.",
+		"voice_title": "Polecenia głosowe (V), tylko po angielsku. Powiedz obszar, np. „neck”, „left armpit”, „abdomen” lub „whole body”.",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "Wszystko",
+		"layer_2_title": "",
+		"xray_title": "Patrz przez wszystko i klikaj węzeł pod spodem (X)",
+		"peel_title": "Kliknij grupę węzłów, aby ją ukryć i zobaczyć, co leży pod nią. Shift+klik działa tak samo.",
+		"bones_btn": "Otoczenie",
+		"bones_title": "Pokaż lub ukryj szkielet, narządy i naczynia, wśród których leżą węzły (B)",
+		"view_hint_narrow": "Przybliżenie przesuwa tylko kamerę; quiz trwa dalej. Rentgen pozwala dotknąć węzła przez wszystko, co jest przed nim. Tryb ukrywania ukrywa dotknięty węzeł.",
+		"bones": "Chłonka",
+		"set_names": "Główne 37",
+		"set_all": "Wszystkie 109",
+		"set_hint_names": "37 części, których kursy anatomii uczą z nazwy: śledziona, grasica i migdałki, przewód piersiowy i zbiornik mleczu oraz grupy węzłów szyi, pachy, klatki piersiowej, brzucha, miednicy i pachwiny. Każdy członek grupy się do niej liczy.",
+		"set_hint_all": "Każda grupa węzłów, narząd i przewód w modelu, razem 109, pytane po kolei.",
+		"find_bone": "Znajdź grupę węzłów",
+		"search_ph": "np. pachowe, pachwinowe, śledziona",
+		"what_all": "Przejście do wszystkich 109",
+		"what_names": "Przejście do głównych 37",
+		"ctx_organ": "To jest: {name}, część otoczenia. Węzły obok to układ chłonny.",
+		"ctx_other": "To nie należy do układu chłonnego.",
+		"thats_the_reveal": "Kliknięto: {name}. Kliknij świecący element.",
+		"zoom_axilla": "Pacha",
+		"zoom_elbow": "Ręka i łokieć",
+		"zoom_groin": "Pachwina",
+		"zoom_knee": "Kolano i noga",
+		"zoom_face": "Głowa",
+		"zoom_organs": "Narządy i przewody",
+		"one_axilla": [
+			"Lewa pacha",
+			"Prawa pacha"
+		],
+		"one_elbow": [
+			"Lewa ręka i łokieć",
+			"Prawa ręka i łokieć"
+		],
+		"one_groin": [
+			"Lewa pachwina",
+			"Prawa pachwina"
+		],
+		"one_knee": [
+			"Lewe kolano i noga",
+			"Prawe kolano i noga"
+		],
+		"voice_listening": "Słucham… powiedz „neck”, „left armpit”, „abdomen”, „whole body”",
+		"study_meta": "{i} z {n} · ← → aby przejść dalej, kliknij węzeł, Esc aby wyczyścić",
+		"peek_meta": "Nie ma go w głównym zestawie: przełącz Chłonkę na Wszystkie 109, aby o niego pytać · ← → wróć do listy",
+		"no_bones": "Nic w tym wyborze",
+		"reveal_eyebrow": "Oto on. Kliknij świecący element",
+		"hint_study": "Przechodź przez grupy węzłów strzałkami lub kliknij dowolną, aby zobaczyć jej nazwę, co do niej spływa i dokąd płynie dalej chłonka. Esc czyści wybór. Bez punktów.",
+		"hint_practice": "Znajdź każdą grupę węzłów. Błędy wracają kilka pytań później, aż odpowiesz dobrze. Węzły są małe: kliknięcie tuż obok też trafia. Głębokie węzły leżą za otoczeniem: użyj rentgena lub ukryj otoczenie (B).",
+		"hint_test": "Każda grupa węzłów raz, na czas, bez pomocy. Najlepszy wynik zapisuje się w tej przeglądarce.",
+		"hints_hint_on": "Nazwy mówią, gdzie leżą węzły i co do nich spływa, np. „Węzeł chłonny szyjno-dwubrzuścowy (węzeł migdałkowy, pod kątem żuchwy)”.",
+		"hints_hint_off": "Tylko nazwy anatomiczne, np. „Węzeł chłonny szyjno-dwubrzuścowy” i „Węzły chłonne pachwinowe powierzchowne”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> przybliżenie (ponownie: lewa, potem prawa strona) · <kbd>Esc</kbd> wyczyść wybór, potem oddal · <kbd>V</kbd> polecenia głosowe · <kbd>H</kbd> podpowiedzi · <kbd>X</kbd> rentgen · <kbd>B</kbd> kości · <kbd>C</kbd> czysty widok · <kbd>R</kbd> resetuj widok",
+		"peel_on": "Tryb ukrywania włączony: kliknięcie grupy węzłów ją ukrywa.",
+		"layer_toast": [
+			"Wszystko",
+			"",
+			""
+		],
+		"receives": "Zbiera z:",
+		"to": "Odprowadza do:",
+		"role": "Rola:"
+	},
+	"units": {
+		"spleen": [
+			"Śledziona (filtr krwi, pod lewymi żebrami)",
+			"Śledziona"
+		],
+		"thymus": [
+			"Grasica (za mostkiem; tu dojrzewają limfocyty T, duża u dzieci)",
+			"Grasica"
+		],
+		"tonsil": [
+			"Migdałki podniebienne („migdałki”, w głębi gardła)",
+			"Migdałki podniebienne"
+		],
+		"cisterna": [
+			"Zbiornik mleczu (worek, w którym zbiera się chłonka z nóg i jelit)",
+			"Zbiornik mleczu"
+		],
+		"thoracic_duct": [
+			"Przewód piersiowy (główny przewód chłonny ciała, uchodzi do lewego kąta żylnego)",
+			"Przewód piersiowy"
+		],
+		"right_duct": [
+			"Przewód limfatyczny prawy (prawa strona głowy, ręki i klatki piersiowej, uchodzi do prawego kąta żylnego)",
+			"Przewód limfatyczny prawy"
+		],
+		"lumbar_trunk": [
+			"Pień lędźwiowy (od węzłów lędźwiowych do zbiornika mleczu)",
+			"Pień lędźwiowy"
+		],
+		"intestinal_trunk": [
+			"Pień jelitowy (mleczna, bogata w tłuszcz chłonka z jelit do zbiornika mleczu)",
+			"Pień jelitowy"
+		],
+		"occipital": [
+			"Węzły chłonne potyliczne (tył głowy, przy linii włosów)",
+			"Węzły chłonne potyliczne"
+		],
+		"mastoid": [
+			"Węzły chłonne sutkowe (za uchem, na wyrostku sutkowatym)",
+			"Węzły chłonne sutkowe"
+		],
+		"sup_parotid": [
+			"Węzły chłonne przyusznicze powierzchowne (na śliniance policzka, przed uchem)",
+			"Węzły chłonne przyusznicze powierzchowne"
+		],
+		"preauricular": [
+			"Węzły chłonne przeduszne (tuż przed uchem)",
+			"Węzły chłonne przeduszne"
+		],
+		"infraauricular": [
+			"Węzły chłonne podmałżowinowe (pod płatkiem ucha)",
+			"Węzły chłonne podmałżowinowe"
+		],
+		"intraparotid": [
+			"Węzły chłonne przyusznicze śródgruczołowe (wewnątrz ślinianki przyusznej)",
+			"Węzły chłonne przyusznicze śródgruczołowe"
+		],
+		"nasolabial": [
+			"Węzeł chłonny nosowo-wargowy (obok nosa)",
+			"Węzeł chłonny nosowo-wargowy"
+		],
+		"buccinator": [
+			"Węzeł chłonny policzkowy (w policzku, na mięśniu policzkowym)",
+			"Węzeł chłonny policzkowy"
+		],
+		"mandibular": [
+			"Węzeł chłonny żuchwowy (tam, gdzie tętnica twarzowa przechodzi przez żuchwę)",
+			"Węzeł chłonny żuchwowy"
+		],
+		"submental": [
+			"Węzły chłonne podbródkowe (pod brodą: warga dolna, broda i koniuszek języka)",
+			"Węzły chłonne podbródkowe"
+		],
+		"submandibular": [
+			"Węzły chłonne podżuchwowe (pod żuchwą: twarz, usta i zęby)",
+			"Węzły chłonne podżuchwowe"
+		],
+		"sup_ant_cervical": [
+			"Węzły chłonne szyjne przednie powierzchowne (wzdłuż żyły szyjnej przedniej, z przodu szyi)",
+			"Węzły chłonne szyjne przednie powierzchowne"
+		],
+		"sup_lat_cervical": [
+			"Węzły chłonne szyjne boczne powierzchowne (wzdłuż żyły szyjnej zewnętrznej)",
+			"Węzły chłonne szyjne boczne powierzchowne"
+		],
+		"pretracheal": [
+			"Węzły chłonne przedtchawicze (przed tchawicą)",
+			"Węzły chłonne przedtchawicze"
+		],
+		"thyroid_nodes": [
+			"Węzły chłonne tarczowe (na tarczycy)",
+			"Węzły chłonne tarczowe"
+		],
+		"paratracheal_c": [
+			"Węzły chłonne przytchawicze szyi (obok tchawicy, wzdłuż nerwu krtaniowego wstecznego)",
+			"Węzły chłonne przytchawicze szyjne"
+		],
+		"jugulodigastric": [
+			"Węzeł chłonny szyjno-dwubrzuścowy (węzeł migdałkowy, pod kątem żuchwy)",
+			"Węzeł chłonny szyjno-dwubrzuścowy"
+		],
+		"lat_sup_jugular": [
+			"Górne boczne węzły chłonne żyły szyjnej (górny łańcuch szyjny głęboki)",
+			"Górne boczne węzły chłonne żyły szyjnej"
+		],
+		"inf_deep_lat_cervical": [
+			"Węzły chłonne szyjne boczne głębokie dolne (dolny łańcuch głęboki, z węzłem szyjno-łopatkowo-gnykowym)",
+			"Węzły chłonne szyjne boczne głębokie dolne"
+		],
+		"ant_inf_jugular": [
+			"Przednie dolne węzły chłonne żyły szyjnej (dolny łańcuch głęboki, przed żyłą)",
+			"Przednie dolne węzły chłonne żyły szyjnej"
+		],
+		"supraclavicular": [
+			"Węzły chłonne nadobojczykowe (nad obojczykiem; lewy to węzeł Virchowa)",
+			"Węzły chłonne nadobojczykowe"
+		],
+		"retropharyngeal": [
+			"Węzły chłonne zagardłowe (za gardłem, przed kręgosłupem)",
+			"Węzły chłonne zagardłowe"
+		],
+		"parasternal": [
+			"Węzły chłonne przymostkowe (przy mostku, wzdłuż naczyń piersiowych wewnętrznych; przyśrodkowa część piersi)",
+			"Węzły chłonne przymostkowe"
+		],
+		"intercostal": [
+			"Węzły chłonne międzyżebrowe (w tylnej części każdej przestrzeni międzyżebrowej)",
+			"Węzły chłonne międzyżebrowe"
+		],
+		"prevertebral": [
+			"Węzły chłonne przedkręgowe (przed kręgosłupem piersiowym)",
+			"Węzły chłonne przedkręgowe"
+		],
+		"sup_diaphragmatic": [
+			"Węzły chłonne przeponowe górne (na górnej powierzchni przepony)",
+			"Węzły chłonne przeponowe górne"
+		],
+		"inf_diaphragmatic": [
+			"Węzły chłonne przeponowe dolne (pod przeponą, wzdłuż tętnic przeponowych)",
+			"Węzły chłonne przeponowe dolne"
+		],
+		"brachiocephalic_n": [
+			"Węzły chłonne ramienno-głowowe (przed dużymi żyłami nad sercem)",
+			"Węzły chłonne ramienno-głowowe"
+		],
+		"prepericardial": [
+			"Węzły chłonne przedosierdziowe (przed osierdziem, za mostkiem)",
+			"Węzły chłonne przedosierdziowe"
+		],
+		"lat_pericardial": [
+			"Węzły chłonne osierdziowe boczne (obok osierdzia, wzdłuż nerwu przeponowego)",
+			"Węzły chłonne osierdziowe boczne"
+		],
+		"paratracheal_t": [
+			"Węzły chłonne przytchawicze klatki piersiowej (po obu stronach tchawicy nad jej rozwidleniem)",
+			"Węzły chłonne przytchawicze piersiowe"
+		],
+		"juxtaoesophageal": [
+			"Węzły chłonne przyprzełykowe (wzdłuż przełyku)",
+			"Węzły chłonne przyprzełykowe"
+		],
+		"lig_arteriosum_n": [
+			"Węzeł chłonny więzadła tętniczego (pod łukiem aorty)",
+			"Węzeł chłonny więzadła tętniczego"
+		],
+		"azygos_arch_n": [
+			"Węzeł chłonny łuku żyły nieparzystej (tam, gdzie żyła nieparzysta łukiem uchodzi do żyły głównej)",
+			"Węzeł chłonny łuku żyły nieparzystej"
+		],
+		"sup_tracheobronchial": [
+			"Węzły chłonne tchawiczo-oskrzelowe górne (w kącie między tchawicą a każdym oskrzelem)",
+			"Węzły chłonne tchawiczo-oskrzelowe górne"
+		],
+		"inf_tracheobronchial": [
+			"Węzły chłonne tchawiczo-oskrzelowe dolne (węzły ostrogi, pod rozwidleniem tchawicy)",
+			"Węzły chłonne tchawiczo-oskrzelowe dolne"
+		],
+		"intrapulmonary": [
+			"Węzły chłonne wewnątrzpłucne (w płucach, wzdłuż oskrzeli; u dorosłych czarne od miejskiego pyłu)",
+			"Węzły chłonne wewnątrzpłucne"
+		],
+		"precaval": [
+			"Węzły chłonne przed żyłą główną (przed żyłą główną dolną)",
+			"Węzły chłonne przed żyłą główną"
+		],
+		"lat_caval": [
+			"Węzły chłonne boczne żyły głównej (na prawo od żyły głównej dolnej)",
+			"Węzły chłonne boczne żyły głównej"
+		],
+		"retrocaval": [
+			"Węzły chłonne za żyłą główną (za żyłą główną dolną)",
+			"Węzły chłonne za żyłą główną"
+		],
+		"intermediate_lumbar": [
+			"Węzły chłonne lędźwiowe pośrednie (między aortą a żyłą główną)",
+			"Węzły chłonne lędźwiowe pośrednie"
+		],
+		"preaortic": [
+			"Węzły chłonne przedaortalne (przed aortą, wokół jej gałęzi jelitowych)",
+			"Węzły chłonne przedaortalne"
+		],
+		"lat_aortic": [
+			"Węzły chłonne boczne aorty (na lewo od aorty; lewe jądro i lewa nerka)",
+			"Węzły chłonne boczne aorty"
+		],
+		"retroaortic": [
+			"Węzły chłonne zaaortalne (za aortą)",
+			"Węzły chłonne zaaortalne"
+		],
+		"inf_epigastric_n": [
+			"Węzły chłonne nadbrzuszne dolne (wzdłuż naczyń nabrzusznych dolnych w dolnej ścianie brzucha)",
+			"Węzły chłonne nadbrzuszne dolne"
+		],
+		"coeliac": [
+			"Węzły chłonne trzewne (wokół pnia trzewnego; ostatni filtr żołądka, wątroby, śledziony i trzustki)",
+			"Węzły chłonne trzewne"
+		],
+		"right_gastric_n": [
+			"Węzły chłonne żołądkowe prawe (wzdłuż krzywizny mniejszej żołądka)",
+			"Węzły chłonne żołądkowe prawe"
+		],
+		"right_gastroomental_n": [
+			"Węzły chłonne żołądkowo-sieciowe prawe (wzdłuż krzywizny większej żołądka)",
+			"Węzły chłonne żołądkowo-sieciowe prawe"
+		],
+		"pyloric": [
+			"Węzły chłonne odźwiernikowe (wokół ujścia żołądka: nadodźwiernikowe, pododźwiernikowe, zaodźwiernikowe)",
+			"Węzły chłonne odźwiernikowe"
+		],
+		"sup_pancreatic": [
+			"Węzły chłonne trzustkowe górne (wzdłuż górnego brzegu trzustki, z tętnicą śledzionową)",
+			"Węzły chłonne trzustkowe górne"
+		],
+		"inf_pancreatic": [
+			"Węzły chłonne trzustkowe dolne (wzdłuż dolnego brzegu trzustki)",
+			"Węzły chłonne trzustkowe dolne"
+		],
+		"sup_pancreaticoduodenal": [
+			"Węzły chłonne trzustkowo-dwunastnicze górne (między głową trzustki a dwunastnicą)",
+			"Węzły chłonne trzustkowo-dwunastnicze górne"
+		],
+		"splenic_n": [
+			"Węzły chłonne śledzionowe (we wnęce śledziony)",
+			"Węzły chłonne śledzionowe"
+		],
+		"cystic": [
+			"Węzeł chłonny pęcherzykowy (przy szyjce pęcherzyka; punkt orientacyjny chirurga, węzeł Lunda)",
+			"Węzeł chłonny pęcherzykowy"
+		],
+		"central_sma": [
+			"Węzły chłonne krezkowe górne środkowe (u nasady krezki, wokół początku tętnicy)",
+			"Węzły chłonne krezkowe górne środkowe"
+		],
+		"juxtaintestinal": [
+			"Węzły chłonne krezkowe przyjelitowe (rozsiane w krezce przy jelicie cienkim)",
+			"Węzły chłonne krezkowe przyjelitowe"
+		],
+		"ileocolic": [
+			"Węzły chłonne krętniczo-okrężnicze (wzdłuż tętnicy krętniczo-okrężniczej do kątnicy)",
+			"Węzły chłonne krętniczo-okrężnicze"
+		],
+		"precaecal": [
+			"Węzły chłonne przedkątnicze (przed kątnicą)",
+			"Węzły chłonne przedkątnicze"
+		],
+		"retrocaecal": [
+			"Węzły chłonne zakątnicze (za kątnicą)",
+			"Węzły chłonne zakątnicze"
+		],
+		"appendicular": [
+			"Węzły chłonne wyrostkowe (w krezce wyrostka robaczkowego)",
+			"Węzły chłonne wyrostkowe"
+		],
+		"right_colic_n": [
+			"Węzły chłonne okrężnicze prawe (wzdłuż tętnicy okrężniczej prawej, okrężnica wstępująca)",
+			"Węzły chłonne okrężnicze prawe"
+		],
+		"middle_colic_n": [
+			"Węzły chłonne okrężnicze środkowe (wzdłuż tętnicy okrężniczej środkowej, okrężnica poprzeczna)",
+			"Węzły chłonne okrężnicze środkowe"
+		],
+		"paracolic_sma": [
+			"Węzły chłonne przyokrężnicze (wzdłuż wewnętrznego brzegu prawej i poprzecznej części okrężnicy)",
+			"Węzły chłonne przyokrężnicze"
+		],
+		"left_colic_n": [
+			"Węzły chłonne okrężnicze lewe (wzdłuż tętnicy okrężniczej lewej, okrężnica zstępująca)",
+			"Węzły chłonne okrężnicze lewe"
+		],
+		"sigmoid_n": [
+			"Węzły chłonne esicze (w krezce esicy)",
+			"Węzły chłonne esicze"
+		],
+		"medial_common_iliac": [
+			"Węzły chłonne biodrowe wspólne przyśrodkowe (w kącie między obiema tętnicami biodrowymi wspólnymi)",
+			"Węzły chłonne biodrowe wspólne przyśrodkowe"
+		],
+		"lateral_common_iliac": [
+			"Węzły chłonne biodrowe wspólne boczne (na zewnątrz od tętnic biodrowych wspólnych, na mięśniu lędźwiowym)",
+			"Węzły chłonne biodrowe wspólne boczne"
+		],
+		"intermediate_common_iliac": [
+			"Węzły chłonne biodrowe wspólne pośrednie (za naczyniami biodrowymi wspólnymi)",
+			"Węzły chłonne biodrowe wspólne pośrednie"
+		],
+		"subaortic": [
+			"Węzły chłonne podaortalne (tuż pod rozwidleniem aorty, przy wzgórku)",
+			"Węzły chłonne podaortalne"
+		],
+		"median_sacral_n": [
+			"Węzły chłonne krzyżowe pośrodkowe (wzdłuż tętnicy krzyżowej pośrodkowej na przedniej stronie kości krzyżowej)",
+			"Węzły chłonne krzyżowe pośrodkowe"
+		],
+		"medial_external_iliac": [
+			"Węzły chłonne biodrowe zewnętrzne przyśrodkowe (przyśrodkowo od żyły biodrowej zewnętrznej)",
+			"Węzły chłonne biodrowe zewnętrzne przyśrodkowe"
+		],
+		"intermediate_external_iliac": [
+			"Węzły chłonne biodrowe zewnętrzne pośrednie (między tętnicą a żyłą biodrową zewnętrzną)",
+			"Węzły chłonne biodrowe zewnętrzne pośrednie"
+		],
+		"lacunar": [
+			"Węzły chłonne rozstępowe (tuż wewnątrz więzadła pachwinowego; przyśrodkowy to węzeł Cloqueta)",
+			"Węzły chłonne rozstępowe"
+		],
+		"obturator": [
+			"Węzły chłonne zasłonowe (wzdłuż nerwu zasłonowego na bocznej ścianie miednicy)",
+			"Węzły chłonne zasłonowe"
+		],
+		"sup_gluteal_n": [
+			"Węzły chłonne pośladkowe górne (przy tętnicy pośladkowej górnej, we wcięciu kulszowym większym)",
+			"Węzły chłonne pośladkowe górne"
+		],
+		"inf_gluteal_n": [
+			"Węzły chłonne pośladkowe dolne (przy tętnicy pośladkowej dolnej)",
+			"Węzły chłonne pośladkowe dolne"
+		],
+		"lat_sacral_n": [
+			"Węzły chłonne krzyżowe boczne (wzdłuż tętnic krzyżowych bocznych obok otworów krzyżowych)",
+			"Węzły chłonne krzyżowe boczne"
+		],
+		"prevesical": [
+			"Węzły chłonne przedpęcherzowe (przed pęcherzem)",
+			"Węzły chłonne przedpęcherzowe"
+		],
+		"postvesical": [
+			"Węzły chłonne zapęcherzowe (za pęcherzem)",
+			"Węzły chłonne zapęcherzowe"
+		],
+		"lat_vesical": [
+			"Węzły chłonne pęcherzowe boczne (obok pęcherza)",
+			"Węzły chłonne pęcherzowe boczne"
+		],
+		"pararectal": [
+			"Węzły chłonne przyodbytnicze (obok odbytnicy, w jej krezce)",
+			"Węzły chłonne przyodbytnicze"
+		],
+		"apical_axillary": [
+			"Węzły chłonne pachowe szczytowe (szczyt pachy; wszystko spływa przez nie)",
+			"Węzły chłonne pachowe szczytowe"
+		],
+		"central_axillary": [
+			"Węzły chłonne pachowe środkowe (w tłuszczu pachy; te, które można wyczuć)",
+			"Węzły chłonne pachowe środkowe"
+		],
+		"lateral_axillary": [
+			"Węzły chłonne pachowe boczne, ramienne (wzdłuż żyły pachowej; ręka)",
+			"Węzły chłonne pachowe boczne"
+		],
+		"anterior_axillary": [
+			"Węzły chłonne pachowe przednie, piersiowe (za mięśniem piersiowym większym; większość piersi)",
+			"Węzły chłonne pachowe przednie"
+		],
+		"posterior_axillary": [
+			"Węzły chłonne pachowe tylne, podłopatkowe (wzdłuż naczyń podłopatkowych; plecy)",
+			"Węzły chłonne pachowe tylne"
+		],
+		"interpectoral": [
+			"Węzły chłonne międzypiersiowe (węzły Rottera, między dwoma mięśniami piersiowymi)",
+			"Węzły chłonne międzypiersiowe"
+		],
+		"infraclavicular": [
+			"Węzły chłonne podobojczykowe (węzły naramienno-piersiowe, wzdłuż żyły odpromieniowej pod obojczykiem)",
+			"Węzły chłonne podobojczykowe"
+		],
+		"brachial": [
+			"Węzły chłonne ramienne (wzdłuż naczyń ramiennych w ramieniu)",
+			"Węzły chłonne ramienne"
+		],
+		"cubital_n": [
+			"Węzły chłonne łokciowe (głębokie, obok tętnicy ramiennej w łokciu)",
+			"Węzły chłonne łokciowe"
+		],
+		"supratrochlear": [
+			"Węzły chłonne nadbloczkowe (tuż nad przyśrodkową stroną łokcia, wzdłuż żyły odłokciowej; dłoń i przedramię)",
+			"Węzły chłonne nadbloczkowe"
+		],
+		"superomedial_inguinal": [
+			"Węzły chłonne pachwinowe powierzchowne górnoprzyśrodkowe (narządy płciowe, krocze i dolna ściana brzucha)",
+			"Węzły chłonne pachwinowe powierzchowne górnoprzyśrodkowe"
+		],
+		"superolateral_inguinal": [
+			"Węzły chłonne pachwinowe powierzchowne górnoboczne (pośladek i boczna część dolnej ściany brzucha)",
+			"Węzły chłonne pachwinowe powierzchowne górnoboczne"
+		],
+		"inferior_inguinal": [
+			"Węzły chłonne pachwinowe powierzchowne dolne (wzdłuż żyły odpiszczelowej; skóra całej nogi)",
+			"Węzły chłonne pachwinowe powierzchowne dolne"
+		],
+		"proximal_deep_inguinal": [
+			"Węzeł chłonny pachwinowy głęboki bliższy (najwyższy, w kanale udowym: węzeł Cloqueta)",
+			"Węzeł chłonny pachwinowy głęboki bliższy"
+		],
+		"intermediate_deep_inguinal": [
+			"Węzeł chłonny pachwinowy głęboki pośredni (obok żyły udowej)",
+			"Węzeł chłonny pachwinowy głęboki pośredni"
+		],
+		"sup_popliteal": [
+			"Węzły chłonne podkolanowe powierzchowne (tam, gdzie kończy się żyła odstrzałkowa; pięta i boczna krawędź stopy)",
+			"Węzły chłonne podkolanowe powierzchowne"
+		],
+		"deep_popliteal": [
+			"Węzły chłonne podkolanowe głębokie (wokół naczyń podkolanowych; głębokie części nogi)",
+			"Węzły chłonne podkolanowe głębokie"
+		],
+		"ant_tibial_n": [
+			"Węzeł chłonny piszczelowy przedni (na błonie międzykostnej, przy naczyniach piszczelowych przednich)",
+			"Węzeł chłonny piszczelowy przedni"
+		],
+		"post_tibial_n": [
+			"Węzeł chłonny piszczelowy tylny (wzdłuż naczyń piszczelowych tylnych w łydce)",
+			"Węzeł chłonny piszczelowy tylny"
+		],
+		"fibular_n": [
+			"Węzeł chłonny strzałkowy (wzdłuż naczyń strzałkowych)",
+			"Węzeł chłonny strzałkowy"
+		]
+	},
+	"groups": {
+		"spleen": [
+			"Śledziona (filtr krwi, pod lewymi żebrami)",
+			"Śledziona"
+		],
+		"thymus": [
+			"Grasica (za mostkiem; tu dojrzewają limfocyty T, duża u dzieci)",
+			"Grasica"
+		],
+		"tonsil": [
+			"Migdałki podniebienne („migdałki”, w głębi gardła)",
+			"Migdałki podniebienne"
+		],
+		"cisterna": [
+			"Zbiornik mleczu (worek, w którym zbiera się chłonka z nóg i jelit)",
+			"Zbiornik mleczu"
+		],
+		"thoracic_duct": [
+			"Przewód piersiowy (główny przewód chłonny ciała, uchodzi do lewego kąta żylnego)",
+			"Przewód piersiowy"
+		],
+		"right_duct": [
+			"Przewód limfatyczny prawy (prawa strona głowy, ręki i klatki piersiowej, uchodzi do prawego kąta żylnego)",
+			"Przewód limfatyczny prawy"
+		],
+		"lumbar_trunks": [
+			"Pnie lędźwiowe (chłonka z nóg, miednicy i nerek do zbiornika mleczu)",
+			"Pnie lędźwiowe"
+		],
+		"intestinal_trunk": [
+			"Pień jelitowy (mleczna, bogata w tłuszcz chłonka z jelit do zbiornika mleczu)",
+			"Pień jelitowy"
+		],
+		"occipital": [
+			"Węzły chłonne potyliczne (tył głowy, przy linii włosów)",
+			"Węzły chłonne potyliczne"
+		],
+		"mastoid": [
+			"Węzły chłonne sutkowe (za uchem, na wyrostku sutkowatym)",
+			"Węzły chłonne sutkowe"
+		],
+		"parotid": [
+			"Węzły chłonne przyusznicze (w śliniance policzka przed uchem i na niej)",
+			"Węzły chłonne przyusznicze"
+		],
+		"facial": [
+			"Węzły chłonne twarzowe (wzdłuż żyły twarzowej na policzku)",
+			"Węzły chłonne twarzowe"
+		],
+		"submental": [
+			"Węzły chłonne podbródkowe (pod brodą: warga dolna, broda i koniuszek języka)",
+			"Węzły chłonne podbródkowe"
+		],
+		"submandibular": [
+			"Węzły chłonne podżuchwowe (pod żuchwą: twarz, usta i zęby)",
+			"Węzły chłonne podżuchwowe"
+		],
+		"superficial_cervical": [
+			"Węzły chłonne szyjne powierzchowne (wzdłuż żyły szyjnej zewnętrznej i z przodu szyi)",
+			"Węzły chłonne szyjne powierzchowne"
+		],
+		"deep_ant_cervical": [
+			"Węzły chłonne szyjne przednie głębokie (wokół krtani, tarczycy i tchawicy)",
+			"Węzły chłonne szyjne przednie głębokie"
+		],
+		"deep_cervical": [
+			"Węzły chłonne szyjne głębokie (łańcuch wzdłuż żyły szyjnej wewnętrznej; główny odpływ szyi)",
+			"Węzły chłonne szyjne boczne głębokie"
+		],
+		"supraclavicular": [
+			"Węzły chłonne nadobojczykowe (nad obojczykiem; lewy to węzeł Virchowa)",
+			"Węzły chłonne nadobojczykowe"
+		],
+		"retropharyngeal": [
+			"Węzły chłonne zagardłowe (za gardłem, przed kręgosłupem)",
+			"Węzły chłonne zagardłowe"
+		],
+		"parasternal": [
+			"Węzły chłonne przymostkowe (przy mostku, wzdłuż naczyń piersiowych wewnętrznych; przyśrodkowa część piersi)",
+			"Węzły chłonne przymostkowe"
+		],
+		"intercostal": [
+			"Węzły chłonne międzyżebrowe (w tylnej części każdej przestrzeni międzyżebrowej)",
+			"Węzły chłonne międzyżebrowe"
+		],
+		"parietal_thoracic": [
+			"Węzły chłonne ściany klatki piersiowej (przymostkowe, międzyżebrowe, przedkręgowe, przeponowe)",
+			"Węzły chłonne ścienne klatki piersiowej"
+		],
+		"diaphragmatic": [
+			"Węzły chłonne przeponowe (na obu powierzchniach przepony)",
+			"Węzły chłonne przeponowe"
+		],
+		"mediastinal": [
+			"Węzły chłonne śródpiersiowe (wokół serca, dużych naczyń i przełyku)",
+			"Węzły chłonne śródpiersiowe"
+		],
+		"tracheobronchial": [
+			"Węzły chłonne tchawiczo-oskrzelowe (przy rozwidleniu tchawicy; węzły wnękowe)",
+			"Węzły chłonne tchawiczo-oskrzelowe"
+		],
+		"intrapulmonary": [
+			"Węzły chłonne wewnątrzpłucne (w płucach, wzdłuż oskrzeli; u dorosłych czarne od miejskiego pyłu)",
+			"Węzły chłonne wewnątrzpłucne"
+		],
+		"lumbar": [
+			"Węzły chłonne lędźwiowe (okołoaortalne: wzdłuż aorty i żyły głównej)",
+			"Węzły chłonne lędźwiowe"
+		],
+		"inf_epigastric_n": [
+			"Węzły chłonne nadbrzuszne dolne (wzdłuż naczyń nabrzusznych dolnych w dolnej ścianie brzucha)",
+			"Węzły chłonne nadbrzuszne dolne"
+		],
+		"coeliac": [
+			"Węzły chłonne trzewne (wokół pnia trzewnego; ostatni filtr żołądka, wątroby, śledziony i trzustki)",
+			"Węzły chłonne trzewne"
+		],
+		"gastric": [
+			"Węzły chłonne żołądkowe (wzdłuż krzywizn żołądka i odźwiernika)",
+			"Węzły chłonne żołądkowe"
+		],
+		"pancreatic": [
+			"Węzły chłonne trzustkowe (wzdłuż trzustki i pętli dwunastnicy)",
+			"Węzły chłonne trzustkowe"
+		],
+		"splenic_n": [
+			"Węzły chłonne śledzionowe (we wnęce śledziony)",
+			"Węzły chłonne śledzionowe"
+		],
+		"cystic": [
+			"Węzeł chłonny pęcherzykowy (przy szyjce pęcherzyka; punkt orientacyjny chirurga, węzeł Lunda)",
+			"Węzeł chłonny pęcherzykowy"
+		],
+		"sma_nodes": [
+			"Węzły chłonne krezkowe górne (jelito cienkie i prawa część okrężnicy)",
+			"Węzły chłonne krezkowe górne"
+		],
+		"ima_nodes": [
+			"Węzły chłonne krezkowe dolne (lewa część okrężnicy i esica)",
+			"Węzły chłonne krezkowe dolne"
+		],
+		"common_iliac": [
+			"Węzły chłonne biodrowe wspólne (tu łączy się chłonka z nogi i miednicy przed węzłami lędźwiowymi)",
+			"Węzły chłonne biodrowe wspólne"
+		],
+		"external_iliac": [
+			"Węzły chłonne biodrowe zewnętrzne (głęboka chłonka pachwinowa w drodze w górę)",
+			"Węzły chłonne biodrowe zewnętrzne"
+		],
+		"internal_iliac": [
+			"Węzły chłonne biodrowe wewnętrzne (narządy miednicy i pośladek)",
+			"Węzły chłonne biodrowe wewnętrzne"
+		],
+		"visceral_pelvic": [
+			"Węzły chłonne trzewne miednicy (obok pęcherza i odbytnicy)",
+			"Węzły chłonne trzewne miednicy"
+		],
+		"axillary": [
+			"Węzły chłonne pachowe (pacha: pięć grup, które drenują rękę, pierś i ścianę klatki piersiowej)",
+			"Węzły chłonne pachowe"
+		],
+		"interpectoral": [
+			"Węzły chłonne międzypiersiowe (węzły Rottera, między dwoma mięśniami piersiowymi)",
+			"Węzły chłonne międzypiersiowe"
+		],
+		"infraclavicular": [
+			"Węzły chłonne podobojczykowe (węzły naramienno-piersiowe, wzdłuż żyły odpromieniowej pod obojczykiem)",
+			"Węzły chłonne podobojczykowe"
+		],
+		"brachial": [
+			"Węzły chłonne ramienne (wzdłuż naczyń ramiennych w ramieniu)",
+			"Węzły chłonne ramienne"
+		],
+		"cubital": [
+			"Węzły chłonne łokciowe (nad przyśrodkową stroną łokcia)",
+			"Węzły chłonne łokciowe"
+		],
+		"superficial_inguinal": [
+			"Węzły chłonne pachwinowe powierzchowne (tuż pod skórą pachwiny)",
+			"Węzły chłonne pachwinowe powierzchowne"
+		],
+		"deep_inguinal": [
+			"Węzły chłonne pachwinowe głębokie (obok żyły udowej pod więzadłem pachwinowym)",
+			"Węzły chłonne pachwinowe głębokie"
+		],
+		"popliteal": [
+			"Węzły chłonne podkolanowe (za kolanem)",
+			"Węzły chłonne podkolanowe"
+		],
+		"leg_nodes": [
+			"Węzły chłonne podudzia (małe, niestałe węzły wzdłuż naczyń podudzia)",
+			"Węzły chłonne piszczelowe przednie, piszczelowe tylne i strzałkowe"
+		]
+	},
+	"regions": {
+		"organs": "Narządy i przewody",
+		"head": "Głowa i szyja",
+		"torso": "Tułów",
+		"arm": "Ręka",
+		"leg": "Noga"
+	},
+	"subs": {
+		"lymphoid": "Narządy limfatyczne",
+		"ducts": "Pnie i przewody",
+		"headnodes": "Głowa",
+		"neck": "Szyja",
+		"chest": "Klatka piersiowa",
+		"abdomen": "Brzuch",
+		"pelvis": "Miednica",
+		"axilla": "Pacha",
+		"armnodes": "Ręka i łokieć",
+		"groin": "Pachwina",
+		"legnodes": "Kolano i noga"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Kość ciemieniowa prawa",
+		"b_parietal_bone_l": "Kość ciemieniowa lewa",
+		"b_frontal_bone": "Kość czołowa",
+		"b_occipital_bone": "Kość potyliczna",
+		"b_sphenoid_bone": "Kość klinowa",
+		"b_temporal_bone_r": "Kość skroniowa prawa",
+		"b_ethmoid_bone": "Kość sitowa",
+		"b_inferior_nasal_concha_bone_r": "Małżowina nosowa dolna prawa",
+		"b_lacrimal_bone_r": "Kość łzowa prawa",
+		"b_nasal_bone_r": "Kość nosowa prawa",
+		"b_maxilla_r": "Szczęka prawa (górna szczęka)",
+		"b_palatine_bone_r": "Kość podniebienna prawa",
+		"b_zygomatic_bone_r": "Kość jarzmowa prawa (kość policzkowa)",
+		"b_mandible": "Żuchwa (dolna szczęka)",
+		"b_hyoid_bone": "Kość gnykowa",
+		"b_malleus_r": "Młoteczek prawy",
+		"b_incus_r": "Kowadełko prawe",
+		"b_stapes_r": "Strzemiączko prawe",
+		"b_atlas_c1": "Kręg szczytowy (C1, atlas)",
+		"b_vertebra_c6": "Kręg C6",
+		"b_vertebra_c3": "Kręg C3",
+		"b_vertebra_c5": "Kręg C5",
+		"b_vertebra_c7": "Kręg C7",
+		"b_vertebra_c4": "Kręg C4",
+		"b_vertebra_t2": "Kręg T2",
+		"b_vertebra_t3": "Kręg T3",
+		"b_vertebra_t4": "Kręg T4",
+		"b_vertebra_t5": "Kręg T5",
+		"b_vertebra_t6": "Kręg T6",
+		"b_vertebra_t7": "Kręg T7",
+		"b_vertebra_t9": "Kręg T9",
+		"b_vertebra_t10": "Kręg T10",
+		"b_vertebra_t11": "Kręg T11",
+		"b_vertebra_t12": "Kręg T12",
+		"b_vertebra_t8": "Kręg T8",
+		"b_vertebra_t1": "Kręg T1",
+		"b_vertebra_l1": "Kręg L1",
+		"b_vertebra_l2": "Kręg L2",
+		"b_vertebra_l4": "Kręg L4",
+		"b_vertebra_l5": "Kręg L5",
+		"b_vertebra_l3": "Kręg L3",
+		"b_coccyx": "Kość guziczna (kość ogonowa)",
+		"b_fifth_rib_r": "5. żebro prawe",
+		"b_first_rib_r": "1. żebro prawe",
+		"b_fourth_rib_r": "4. żebro prawe",
+		"b_second_rib_r": "2. żebro prawe",
+		"b_seventh_rib_r": "7. żebro prawe",
+		"b_sixth_rib_r": "6. żebro prawe",
+		"b_third_rib_r": "3. żebro prawe",
+		"b_eleventh_rib_r": "11. żebro prawe",
+		"b_twelfth_rib_r": "12. żebro prawe",
+		"b_eighth_rib_r": "8. żebro prawe",
+		"b_ninth_rib_r": "9. żebro prawe",
+		"b_tenth_rib_r": "10. żebro prawe",
+		"b_manubrium_of_sternum": "Rękojeść mostka",
+		"b_xiphoid_process": "Wyrostek mieczykowaty",
+		"b_body_of_sternum": "Trzon mostka",
+		"b_clavicle_r": "Obojczyk prawy",
+		"b_humerus_r": "Kość ramienna prawa",
+		"b_patella_r": "Rzepka prawa",
+		"b_talus_r": "Kość skokowa prawa",
+		"b_calcaneus_r": "Kość piętowa prawa",
+		"b_navicular_bone_r": "Kość łódkowata prawa",
+		"b_cuboid_bone_r": "Kość sześcienna prawa",
+		"b_intermediate_cuneiform_bone_r": "Kość klinowata pośrednia prawa",
+		"b_lateral_cuneiform_bone_r": "Kość klinowata boczna prawa",
+		"b_medial_cuneiform_bone_r": "Kość klinowata przyśrodkowa prawa",
+		"b_first_metatarsal_bone_r": "1. kość śródstopia prawa (paluch)",
+		"b_fifth_metatarsal_bone_r": "5. kość śródstopia prawa (mały palec stopy)",
+		"b_second_metatarsal_bone_r": "2. kość śródstopia prawa (2. palec stopy)",
+		"b_third_metatarsal_bone_r": "3. kość śródstopia prawa (3. palec stopy)",
+		"b_fourth_metatarsal_bone_r": "4. kość śródstopia prawa (4. palec stopy)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Paliczek dalszy prawy — mały palec stopy",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Paliczek dalszy prawy — paluch",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Paliczek dalszy prawy — 4. palec stopy",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Paliczek dalszy prawy — 2. palec stopy",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Paliczek dalszy prawy — 3. palec stopy",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Paliczek środkowy prawy — 2. palec stopy",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Paliczek środkowy prawy — 3. palec stopy",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Paliczek środkowy prawy — 4. palec stopy",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Paliczek środkowy prawy — mały palec stopy",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Paliczek bliższy prawy — paluch",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Paliczek bliższy prawy — 2. palec stopy",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Paliczek bliższy prawy — 3. palec stopy",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Paliczek bliższy prawy — 4. palec stopy",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Paliczek bliższy prawy — mały palec stopy",
+		"b_sesamoid_bones_of_foot_r": "Kości trzeszczkowe stopy prawej",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Paliczek dalszy prawy — kciuk",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Paliczek dalszy prawy — palec wskazujący",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Paliczek dalszy prawy — palec środkowy",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Paliczek dalszy prawy — palec serdeczny",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Paliczek dalszy prawy — mały palec",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Paliczek środkowy prawy — palec wskazujący",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Paliczek środkowy prawy — palec środkowy",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Paliczek środkowy prawy — palec serdeczny",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Paliczek środkowy prawy — mały palec",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Paliczek bliższy prawy — kciuk",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Paliczek bliższy prawy — palec wskazujący",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Paliczek bliższy prawy — palec środkowy",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Paliczek bliższy prawy — palec serdeczny",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Paliczek bliższy prawy — mały palec",
+		"b_first_metacarpal_bone_r": "1. kość śródręcza prawa (kciuk)",
+		"b_second_metacarpal_bone_r": "2. kość śródręcza prawa (palec wskazujący)",
+		"b_third_metacarpal_bone_r": "3. kość śródręcza prawa (palec środkowy)",
+		"b_fourth_metacarpal_bone_r": "4. kość śródręcza prawa (palec serdeczny)",
+		"b_fifth_metacarpal_bone_r": "5. kość śródręcza prawa (mały palec)",
+		"b_capitate_bone_r": "Kość główkowata prawa",
+		"b_hamate_bone_r": "Kość haczykowata prawa",
+		"b_lunate_bone_r": "Kość księżycowata prawa",
+		"b_pisiform_bone_r": "Kość grochowata prawa",
+		"b_scaphoid_bone_r": "Kość łódeczkowata prawa",
+		"b_trapezium_bone_r": "Kość czworoboczna większa prawa",
+		"b_trapezoid_bone_r": "Kość czworoboczna mniejsza prawa",
+		"b_triquetrum_bone_r": "Kość trójgraniasta prawa",
+		"b_axis_c2": "Kręg obrotowy (C2)",
+		"b_scapula_r": "Łopatka prawa",
+		"b_radius_r": "Kość promieniowa prawa",
+		"b_ulna_r": "Kość łokciowa prawa",
+		"b_femur_r": "Kość udowa prawa",
+		"b_hip_bone_r": "Kość miedniczna prawa",
+		"b_tibia_r": "Kość piszczelowa prawa (piszczel)",
+		"b_fibula_r": "Kość strzałkowa prawa",
+		"b_sacrum": "Kość krzyżowa",
+		"b_temporal_bone_l": "Kość skroniowa lewa",
+		"b_inferior_nasal_concha_bone_l": "Małżowina nosowa dolna lewa",
+		"b_lacrimal_bone_l": "Kość łzowa lewa",
+		"b_nasal_bone_l": "Kość nosowa lewa",
+		"b_vomer": "Lemiesz",
+		"b_maxilla_l": "Szczęka lewa (górna szczęka)",
+		"b_palatine_bone_l": "Kość podniebienna lewa",
+		"b_zygomatic_bone_l": "Kość jarzmowa lewa (kość policzkowa)",
+		"b_malleus_l": "Młoteczek lewy",
+		"b_incus_l": "Kowadełko lewe",
+		"b_stapes_l": "Strzemiączko lewe",
+		"b_fifth_rib_l": "5. żebro lewe",
+		"b_first_rib_l": "1. żebro lewe",
+		"b_fourth_rib_l": "4. żebro lewe",
+		"b_second_rib_l": "2. żebro lewe",
+		"b_seventh_rib_l": "7. żebro lewe",
+		"b_sixth_rib_l": "6. żebro lewe",
+		"b_third_rib_l": "3. żebro lewe",
+		"b_eleventh_rib_l": "11. żebro lewe",
+		"b_twelfth_rib_l": "12. żebro lewe",
+		"b_ninth_rib_l": "9. żebro lewe",
+		"b_tenth_rib_l": "10. żebro lewe",
+		"b_clavicle_l": "Obojczyk lewy",
+		"b_humerus_l": "Kość ramienna lewa",
+		"b_patella_l": "Rzepka lewa",
+		"b_talus_l": "Kość skokowa lewa",
+		"b_calcaneus_l": "Kość piętowa lewa",
+		"b_navicular_bone_l": "Kość łódkowata lewa",
+		"b_cuboid_bone_l": "Kość sześcienna lewa",
+		"b_intermediate_cuneiform_bone_l": "Kość klinowata pośrednia lewa",
+		"b_lateral_cuneiform_bone_l": "Kość klinowata boczna lewa",
+		"b_medial_cuneiform_bone_l": "Kość klinowata przyśrodkowa lewa",
+		"b_first_metatarsal_bone_l": "1. kość śródstopia lewa (paluch)",
+		"b_fifth_metatarsal_bone_l": "5. kość śródstopia lewa (mały palec stopy)",
+		"b_second_metatarsal_bone_l": "2. kość śródstopia lewa (2. palec stopy)",
+		"b_third_metatarsal_bone_l": "3. kość śródstopia lewa (3. palec stopy)",
+		"b_fourth_metatarsal_bone_l": "4. kość śródstopia lewa (4. palec stopy)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Paliczek dalszy lewy — mały palec stopy",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Paliczek dalszy lewy — paluch",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Paliczek dalszy lewy — 4. palec stopy",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Paliczek dalszy lewy — 2. palec stopy",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Paliczek dalszy lewy — 3. palec stopy",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Paliczek środkowy lewy — 2. palec stopy",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Paliczek środkowy lewy — 3. palec stopy",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Paliczek środkowy lewy — 4. palec stopy",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Paliczek środkowy lewy — mały palec stopy",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Paliczek bliższy lewy — paluch",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Paliczek bliższy lewy — 2. palec stopy",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Paliczek bliższy lewy — 3. palec stopy",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Paliczek bliższy lewy — 4. palec stopy",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Paliczek bliższy lewy — mały palec stopy",
+		"b_sesamoid_bones_of_foot_l": "Kości trzeszczkowe stopy lewej",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Paliczek dalszy lewy — kciuk",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Paliczek dalszy lewy — palec wskazujący",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Paliczek dalszy lewy — palec środkowy",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Paliczek dalszy lewy — palec serdeczny",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Paliczek dalszy lewy — mały palec",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Paliczek środkowy lewy — palec wskazujący",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Paliczek środkowy lewy — palec środkowy",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Paliczek środkowy lewy — palec serdeczny",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Paliczek środkowy lewy — mały palec",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Paliczek bliższy lewy — kciuk",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Paliczek bliższy lewy — palec wskazujący",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Paliczek bliższy lewy — palec środkowy",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Paliczek bliższy lewy — palec serdeczny",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Paliczek bliższy lewy — mały palec",
+		"b_first_metacarpal_bone_l": "1. kość śródręcza lewa (kciuk)",
+		"b_second_metacarpal_bone_l": "2. kość śródręcza lewa (palec wskazujący)",
+		"b_third_metacarpal_bone_l": "3. kość śródręcza lewa (palec środkowy)",
+		"b_fourth_metacarpal_bone_l": "4. kość śródręcza lewa (palec serdeczny)",
+		"b_fifth_metacarpal_bone_l": "5. kość śródręcza lewa (mały palec)",
+		"b_capitate_bone_l": "Kość główkowata lewa",
+		"b_hamate_bone_l": "Kość haczykowata lewa",
+		"b_lunate_bone_l": "Kość księżycowata lewa",
+		"b_pisiform_bone_l": "Kość grochowata lewa",
+		"b_scaphoid_bone_l": "Kość łódeczkowata lewa",
+		"b_trapezium_bone_l": "Kość czworoboczna większa lewa",
+		"b_trapezoid_bone_l": "Kość czworoboczna mniejsza lewa",
+		"b_triquetrum_bone_l": "Kość trójgraniasta lewa",
+		"b_scapula_l": "Łopatka lewa",
+		"b_radius_l": "Kość promieniowa lewa",
+		"b_ulna_l": "Kość łokciowa lewa",
+		"b_femur_l": "Kość udowa lewa",
+		"b_hip_bone_l": "Kość miedniczna lewa",
+		"b_tibia_l": "Kość piszczelowa lewa (piszczel)",
+		"b_fibula_l": "Kość strzałkowa lewa",
+		"b_eighth_rib_l": "8. żebro lewe",
+		"lung_r": "Płuco prawe",
+		"lung_l": "Płuco lewe",
+		"trachea": "Tchawica",
+		"oesophagus": "Przełyk",
+		"stomach": "Żołądek",
+		"duodenum": "Dwunastnica",
+		"jejunum": "Jelito cienkie",
+		"colon": "Okrężnica",
+		"liver": "Wątroba",
+		"gallbladder": "Pęcherzyk żółciowy",
+		"pancreas": "Trzustka",
+		"kidney_l": "Nerka lewa",
+		"kidney_r": "Nerka prawa",
+		"bladder": "Pęcherz moczowy",
+		"thyroid": "Tarczyca",
+		"parotid_gland_l": "Ślinianka przyuszna lewa",
+		"parotid_gland_r": "Ślinianka przyuszna prawa",
+		"submandibular_gland_l": "Ślinianka podżuchwowa lewa",
+		"submandibular_gland_r": "Ślinianka podżuchwowa prawa",
+		"aorta": "Aorta",
+		"vena_cava": "Żyła główna",
+		"brachiocephalic_v": "Żyła ramienno-głowowa",
+		"ijv_l": "Żyła szyjna wewnętrzna lewa",
+		"ijv_r": "Żyła szyjna wewnętrzna prawa",
+		"carotid": "Tętnica szyjna wspólna",
+		"subclavian_a": "Tętnica podobojczykowa",
+		"axillary_v_l": "Naczynia pachowe lewe",
+		"axillary_v_r": "Naczynia pachowe prawe",
+		"azygos": "Żyła nieparzysta",
+		"iliac_l": "Naczynia biodrowe lewe",
+		"iliac_r": "Naczynia biodrowe prawe",
+		"femoral_l": "Naczynia udowe lewe",
+		"femoral_r": "Naczynia udowe prawe",
+		"popliteal_l": "Tętnica podkolanowa lewa",
+		"popliteal_r": "Tętnica podkolanowa prawa",
+		"t_lower_canine_l": "Dolny lewy kieł",
+		"t_lower_canine_r": "Dolny prawy kieł",
+		"t_lower_first_molar_tooth_l": "Dolny lewy pierwszy trzonowiec",
+		"t_lower_first_molar_tooth_r": "Dolny prawy pierwszy trzonowiec",
+		"t_lower_first_premolar_l": "Dolny lewy pierwszy przedtrzonowiec",
+		"t_lower_first_premolar_r": "Dolny prawy pierwszy przedtrzonowiec",
+		"t_lower_lateral_incisor_l": "Dolny lewy siekacz boczny",
+		"t_lower_lateral_incisor_r": "Dolny prawy siekacz boczny",
+		"t_lower_medial_incisor_l": "Dolny lewy siekacz przyśrodkowy",
+		"t_lower_medial_incisor_r": "Dolny prawy siekacz przyśrodkowy",
+		"t_lower_second_molar_tooth_l": "Dolny lewy drugi trzonowiec",
+		"t_lower_second_molar_tooth_r": "Dolny prawy drugi trzonowiec",
+		"t_lower_second_premolar_l": "Dolny lewy drugi przedtrzonowiec",
+		"t_lower_second_premolar_r": "Dolny prawy drugi przedtrzonowiec",
+		"t_upper_canine_l": "Górny lewy kieł",
+		"t_upper_canine_r": "Górny prawy kieł",
+		"t_upper_first_molar_tooth_l": "Górny lewy pierwszy trzonowiec",
+		"t_upper_first_molar_tooth_r": "Górny prawy pierwszy trzonowiec",
+		"t_upper_first_premolar_l": "Górny lewy pierwszy przedtrzonowiec",
+		"t_upper_first_premolar_r": "Górny prawy pierwszy przedtrzonowiec",
+		"t_upper_lateral_incisor_l": "Górny lewy siekacz boczny",
+		"t_upper_lateral_incisor_r": "Górny prawy siekacz boczny",
+		"t_upper_medial_incisor_l": "Górny lewy siekacz przyśrodkowy",
+		"t_upper_medial_incisor_r": "Górny prawy siekacz przyśrodkowy",
+		"t_upper_second_molar_tooth_l": "Górny lewy drugi trzonowiec",
+		"t_upper_second_molar_tooth_r": "Górny prawy drugi trzonowiec",
+		"t_upper_second_premolar_l": "Górny lewy drugi przedtrzonowiec",
+		"t_upper_second_premolar_r": "Górny prawy drugi przedtrzonowiec"
+	},
+	"notes": {
+		"spleen": {
+			"role": "Największy narząd limfatyczny, wielkości pięści, pod lewymi żebrami od 9. do 11., za żołądkiem. Jej miazga czerwona filtruje krew, usuwając stare krwinki czerwone i bakterie; miazga biała uruchamia odpowiedź immunologiczną na drobnoustroje we krwi. Chłonka przez nią nie przepływa: śledziona nie ma dochodzących (doprowadzających) naczyń chłonnych.",
+			"injury": "Powiększa się w mononukleozie zakaźnej (gorączce gruczołowej), malarii, białaczce i nadciśnieniu wrotnym i staje się wtedy wyczuwalna pod lewymi żebrami. Krucha i silnie ukrwiona, jest narządem najczęściej rozrywanym w tępym urazie brzucha. Po jej usunięciu pozostaje na całe życie ryzyko piorunującego zakażenia bakteriami otoczkowymi (pneumokoki, meningokoki), dlatego podaje się szczepionki."
+		},
+		"thymus": {
+			"role": "Dwupłatowy gruczoł za górną częścią mostka, przed dużymi naczyniami. Niedojrzałe limfocyty ze szpiku kostnego dojrzewają tu w limfocyty T, a te, które atakowałyby własne tkanki organizmu, są usuwane. Największa w okresie pokwitania; potem zanika i przekształca się w tkankę tłuszczową.",
+			"injury": "W zespole DiGeorge’a nie ma jej lub jest mała (za mało limfocytów T). Grasiczaki (guzy grasicy) i przerost grasicy wiążą się z miastenią, którą usunięcie grasicy może złagodzić. U niemowląt może dawać prawidłowy cień „żagla” na zdjęciu rentgenowskim klatki piersiowej."
+		},
+		"tonsil": {
+			"role": "Dwa skupiska tkanki limfatycznej, po jednym z każdej strony tylnej części jamy ustnej, między łukami podniebiennymi. To największa część pierścienia chłonnego gardła Waldeyera, obok migdałka gardłowego (trzeciego migdała), migdałków trąbkowych i migdałka językowego. Pobierają próbki tego, co jest wdychane i połykane, i uruchamiają przeciw temu odpowiedź immunologiczną.",
+			"injury": "Zapalenie migdałków: ból gardła, gorączka i powiększony, tkliwy węzeł szyjno-dwubrzuścowy. Ropień okołomigdałkowy to ropa obok migdałka. Wycięcie migdałków (tonsillektomię) wykonuje się z powodu nawracających zakażeń lub bezdechu sennego; krwawienie po zabiegu pochodzi zwykle z gałęzi migdałkowej tętnicy twarzowej lub z żyły podniebiennej zewnętrznej."
+		},
+		"cisterna": {
+			"receives": "dwóch pni lędźwiowych (obie kończyny dolne, miednica, nerki oraz tylna i boczne ściany brzucha) i z pnia jelitowego (przewód pokarmowy, wątroba, śledziona i trzustka; po posiłku niesie on mlecz, czyli mleczną, bogatą w tłuszcz chłonkę).",
+			"to": "przewodu piersiowego, w który zbiornik przechodzi, zwężając się; przewód niesie jego chłonkę w górę przez rozwór aortowy przepony.",
+			"injury": "Przed kręgami L1–L2, na prawo od aorty i za odnogą prawą przepony; często jest to raczej splot naczyń niż jeden worek. Rozerwanie podczas operacji powoduje wyciek mleczu do jamy brzusznej (wodobrzusze chłonkowe). Narysowany tu według opisów z podręczników; model Z-Anatomy go nie zawiera."
+		},
+		"thoracic_duct": {
+			"receives": "zbiornika mleczu (wszystko poniżej przepony), następnie po drodze w górę z tylnych węzłów międzyżebrowych i lewego pnia oskrzelowo-śródpiersiowego, a na końcu z lewego pnia szyjnego i podobojczykowego: trzy czwarte chłonki ciała.",
+			"to": "lewego kąta żylnego, gdzie lewa żyła szyjna wewnętrzna i lewa żyła podobojczykowa łączą się, tworząc lewą żyłę ramienno-głowową.",
+			"injury": "Wznosi się między aortą a żyłą nieparzystą za przełykiem, przechodzi na lewą stronę mniej więcej na wysokości T5 i u nasady szyi zatacza łuk nad lewą tętnicą podobojczykową. Rozerwanie podczas operacji klatki piersiowej lub rana kłuta powoduje wyciek mleczu do jamy opłucnej (chłonkotok). Narysowany przebieg wyznaczają punkty orientacyjne z podręczników, odniesione do aorty, żyły nieparzystej i przełyku modelu."
+		},
+		"right_duct": {
+			"receives": "prawego pnia szyjnego, podobojczykowego i oskrzelowo-śródpiersiowego, czyli z prawej strony głowy i szyi, prawej kończyny górnej, prawej ściany klatki piersiowej i prawego płuca oraz z górnej powierzchni wątroby. To około jednej czwartej chłonki ciała.",
+			"to": "prawego kąta żylnego, gdzie łączą się prawa żyła szyjna wewnętrzna i prawa żyła podobojczykowa. Często trzy pnie uchodzą do żył oddzielnie, a przewód ma tylko około centymetra długości albo go nie ma.",
+			"injury": "Narysowany tu jako krótka rurka przy prawym kącie żylnym; model Z-Anatomy go nie zawiera."
+		},
+		"lumbar_trunks": {
+			"receives": "węzłów bocznych aorty i bocznych żyły głównej (lędźwiowych), czyli z kończyn dolnych, miednicy, nerek, nadnerczy, jąder lub jajników i głębokich warstw ściany brzucha; chłonka jest już przefiltrowana przez łańcuchy pachwinowe, biodrowe i lędźwiowe.",
+			"to": "zbiornika mleczu; lewy pień dochodzi do niego, przechodząc za aortą.",
+			"injury": "Narysowane tu od najniższych węzłów lędźwiowych do zbiornika mleczu; model Z-Anatomy nie ma naczyń chłonnych."
+		},
+		"intestinal_trunk": {
+			"receives": "węzłów przedaortalnych (trzewnych, krezkowych górnych i dolnych), czyli z żołądka, jelit, wątroby, śledziony i trzustki. Po tłustym posiłku jest biały od mleczu (tłuszczu wchłoniętego przez naczynia mleczne jelita cienkiego).",
+			"to": "zbiornika mleczu.",
+			"injury": "Zwykle jeden pień, czasem kilka. Narysowany tu od węzłów trzewnych do zbiornika mleczu; model Z-Anatomy nie ma naczyń chłonnych."
+		},
+		"occipital": {
+			"receives": "tylnej części owłosionej skóry głowy.",
+			"to": "łańcucha szyjnego głębokiego (jego górnej części, przez węzły dodatkowe).",
+			"injury": "Powiększają się przy zakażeniach owłosionej skóry głowy (wszawica, liszajec zakaźny) i w różyczce, w której są klasycznym objawem."
+		},
+		"mastoid": {
+			"receives": "owłosionej skóry głowy za uchem i nad nim, tylnej powierzchni małżowiny usznej i przewodu słuchowego zewnętrznego.",
+			"to": "łańcucha szyjnego głębokiego.",
+			"injury": "Nazywane też węzłami zausznymi; powiększone za uchem w różyczce i przy zakażeniach owłosionej skóry głowy."
+		},
+		"parotid": {
+			"receives": "czoła i skroni, powiek i spojówki, małżowiny usznej, nasady nosa i policzków; węzły głębokie także z przewodu słuchowego zewnętrznego, ucha środkowego i samej ślinianki przyusznej.",
+			"to": "łańcucha szyjnego głębokiego, głównie okolicy szyjno-dwubrzuścowej.",
+			"injury": "Powiększony węzeł przeduszny przy zaczerwienionym oku sugeruje wirusowe lub chlamydiowe zapalenie spojówek. Rak w węzłach przyusznych jest często przerzutem raka skóry owłosionej części głowy lub twarzy."
+		},
+		"sup_parotid": {
+			"receives": "czoła, skroni, powiek, małżowiny usznej i bocznej powierzchni nosa.",
+			"to": "głębokich węzłów przyusznych i łańcucha szyjnego głębokiego."
+		},
+		"preauricular": {
+			"receives": "powiek, spojówki, skroni i przedniej części małżowiny usznej.",
+			"to": "łańcucha szyjnego głębokiego."
+		},
+		"infraauricular": {
+			"receives": "płatka ucha, ślinianki przyusznej i policzka.",
+			"to": "łańcucha szyjnego głębokiego."
+		},
+		"intraparotid": {
+			"receives": "ślinianki przyusznej, przewodu słuchowego zewnętrznego, ucha środkowego i powiek.",
+			"to": "łańcucha szyjnego głębokiego."
+		},
+		"facial": {
+			"receives": "powiek, nosa, policzków, warg oraz błony śluzowej policzka i dziąseł.",
+			"to": "węzłów podżuchwowych.",
+			"injury": "Małe i niestałe węzły wzdłuż żyły twarzowej; węzły policzkowe i żuchwowe można wyczuć, gdy są w stanie zapalnym z powodu zakażenia zęba lub skóry."
+		},
+		"nasolabial": {
+			"receives": "bocznej powierzchni nosa i wargi górnej.",
+			"to": "węzłów podżuchwowych."
+		},
+		"buccinator": {
+			"receives": "policzka i błony śluzowej po jego wewnętrznej stronie.",
+			"to": "węzłów podżuchwowych."
+		},
+		"mandibular": {
+			"receives": "policzka, warg i dziąseł.",
+			"to": "węzłów podżuchwowych."
+		},
+		"submental": {
+			"receives": "brody, środkowej części wargi dolnej, koniuszka języka, dna jamy ustnej i dolnych siekaczy.",
+			"to": "węzłów podżuchwowych i węzła szyjno-łopatkowo-gnykowego z łańcucha szyjnego głębokiego.",
+			"injury": "Poziom IA szyi. Sprawdza się je w raku wargi i koniuszka języka; powiększają się przy zakażonych dolnych zębach przednich."
+		},
+		"submandibular": {
+			"receives": "twarzy przez węzły twarzowe, z nosa i zatok przynosowych, policzków, wargi górnej i bocznych części wargi dolnej, dziąseł i większości zębów, bocznych części przednich dwóch trzecich języka, dna jamy ustnej i samej ślinianki podżuchwowej.",
+			"to": "łańcucha szyjnego głębokiego (węzłów szyjno-dwubrzuścowego i szyjno-łopatkowo-gnykowego).",
+			"injury": "Poziom IB. Węzły, które najczęściej powiększają się przy zakażeniu zębopochodnym; twardy węzeł może być objawem raka jamy ustnej."
+		},
+		"superficial_cervical": {
+			"receives": "skóry szyi, płatka ucha i okolicy przyusznej.",
+			"to": "łańcucha szyjnego głębokiego.",
+			"injury": "Tuż pod skórą: przednie wzdłuż żyły szyjnej przedniej, boczne wzdłuż żyły szyjnej zewnętrznej na mięśniu mostkowo-obojczykowo-sutkowym, gdzie łatwo je wyczuć."
+		},
+		"sup_ant_cervical": {
+			"receives": "skóry przedniej części szyi.",
+			"to": "łańcucha szyjnego głębokiego i węzłów szyjnych przednich głębokich."
+		},
+		"sup_lat_cervical": {
+			"receives": "płatka ucha, okolicy przyusznej i skóry nad mięśniem mostkowo-obojczykowo-sutkowym.",
+			"to": "łańcucha szyjnego głębokiego."
+		},
+		"deep_ant_cervical": {
+			"receives": "krtani, tarczycy, tchawicy i górnej części przełyku.",
+			"to": "łańcucha szyjnego głębokiego; najniższe węzły także do węzłów śródpiersiowych.",
+			"injury": "Poziom VI, przedział centralny. Węzły przedtchawicze i przytchawicze (wzdłuż nerwu krtaniowego wstecznego) są pierwszym przystankiem raka tarczycy i często usuwa się je razem z tarczycą; powiększony węzeł delficki (przedkrtaniowy), na więzadle pierścienno-tarczowym, może być objawem raka tarczycy lub krtani."
+		},
+		"pretracheal": {
+			"receives": "tarczycy, krtani i tchawicy.",
+			"to": "łańcucha szyjnego głębokiego i węzłów śródpiersiowych."
+		},
+		"thyroid_nodes": {
+			"receives": "tarczycy.",
+			"to": "łańcucha szyjnego głębokiego."
+		},
+		"paratracheal_c": {
+			"receives": "tarczycy, tchawicy, krtani i przełyku.",
+			"to": "łańcucha szyjnego głębokiego i węzłów śródpiersiowych."
+		},
+		"deep_cervical": {
+			"receives": "wszystkich pozostałych węzłów głowy i szyi. Niektóre narządy odprowadzają chłonkę także bezpośrednio tutaj: migdałek, język, gardło i nos do grupy górnej; tarczyca, krtań, tchawica i tylna część owłosionej skóry głowy do grupy dolnej.",
+			"to": "pnia szyjnego, który po lewej uchodzi do przewodu piersiowego, a po prawej do przewodu limfatycznego prawego (lub bezpośrednio do kąta żylnego).",
+			"injury": "Poziomy II–IV, wzdłuż żyły szyjnej wewnętrznej pod mięśniem mostkowo-obojczykowo-sutkowym: łańcuch usuwany podczas limfadenektomii szyjnej. Węzeł szyjno-dwubrzuścowy (poziom II) powiększa się w zapaleniu migdałków i raku języka; węzeł szyjno-łopatkowo-gnykowy (poziom III/IV) w raku koniuszka języka."
+		},
+		"jugulodigastric": {
+			"receives": "migdałka podniebiennego, tylnej części języka i gardła, a także z węzłów podżuchwowych, które przekazują chłonkę z twarzy i jamy ustnej.",
+			"to": "pnia szyjnego, w dół łańcuchem szyjnym głębokim.",
+			"injury": "„Węzeł migdałkowy”, tuż poniżej kąta żuchwy, tam gdzie brzusiec tylny mięśnia dwubrzuścowego krzyżuje żyłę szyjną wewnętrzną: jeden z największych węzłów szyi i ten, który powiększa się przy bólu gardła."
+		},
+		"lat_sup_jugular": {
+			"receives": "węzłów przyusznych, potylicznych, sutkowych i zagardłowych; z nosa, gardła i ucha.",
+			"to": "dolnych węzłów szyjnych głębokich."
+		},
+		"inf_deep_lat_cervical": {
+			"receives": "górnych węzłów szyjnych głębokich, z krtani, tarczycy i tchawicy oraz, przez węzeł szyjno-łopatkowo-gnykowy, z języka.",
+			"to": "pnia szyjnego.",
+			"injury": "Do tej grupy należą węzły nadobojczykowe (przy mięśniach pochyłych). Węzeł szyjno-łopatkowo-gnykowy leży tam, gdzie mięsień łopatkowo-gnykowy krzyżuje żyłę szyjną wewnętrzną."
+		},
+		"ant_inf_jugular": {
+			"receives": "tarczycy, krtani i górnych węzłów szyjnych głębokich.",
+			"to": "pnia szyjnego."
+		},
+		"supraclavicular": {
+			"receives": "dolnej części łańcucha szyjnego głębokiego i z węzłów pachowych szczytowych. Węzły lewe leżą przy końcu przewodu piersiowego, więc może do nich docierać chłonka z brzucha i klatki piersiowej.",
+			"to": "pni szyjnych i podobojczykowych, a przez nie do kątów żylnych.",
+			"injury": "Poziomy IV i V. Powiększony lewy węzeł nadobojczykowy (węzeł Virchowa; objaw Troisiera) może być pierwszym objawem raka żołądka lub innego raka jamy brzusznej, przeniesionego w górę przewodem piersiowym; powiększony prawy wskazuje raczej na raka płuca lub przełyku."
+		},
+		"retropharyngeal": {
+			"receives": "części nosowej gardła, tylnej części jamy nosowej i zatok przynosowych, trąbki słuchowej i ucha środkowego, podniebienia miękkiego i górnej części gardła.",
+			"to": "górnej części łańcucha szyjnego głębokiego.",
+			"injury": "Między gardłem a blaszką przedkręgową powięzi szyjnej, przed kręgami C1–C3. U małych dzieci mogą po zakażeniu gardła utworzyć ropień (ropień zagardłowy: sztywność szyi, ślinienie się, uwypuklenie tylnej ściany gardła); z wiekiem zanikają, dlatego u dorosłych taki ropień zdarza się rzadko."
+		},
+		"parasternal": {
+			"receives": "przyśrodkowej części piersi, przedniej ściany klatki piersiowej i górnej części ściany brzucha, górnej powierzchni wątroby i przepony.",
+			"to": "pnia oskrzelowo-śródpiersiowego, a przez niego do przewodu piersiowego lub przewodu limfatycznego prawego.",
+			"injury": "Nazywane też węzłami piersiowymi wewnętrznymi: jeden lub dwa w każdej przestrzeni międzyżebrowej obok mostka, wzdłuż naczyń piersiowych wewnętrznych. Rak piersi z kwadrantów przyśrodkowych może dawać tu przerzuty, a tych węzłów nie da się wyczuć w badaniu."
+		},
+		"intercostal": {
+			"receives": "tylnej i bocznej części ściany klatki piersiowej oraz z opłucnej ściennej.",
+			"to": "przewodu piersiowego (po lewej) lub przewodu limfatycznego prawego (po prawej) – węzły górne; węzły dolne w dół, do zbiornika mleczu.",
+			"injury": "Przy głowach żeber, obok kręgów."
+		},
+		"parietal_thoracic": {
+			"receives": "ściany klatki piersiowej, przepony i opłucnej ściennej.",
+			"to": "pni oskrzelowo-śródpiersiowych i przewodu piersiowego."
+		},
+		"prevertebral": {
+			"receives": "kręgosłupa i tylnej ściany klatki piersiowej.",
+			"to": "przewodu piersiowego."
+		},
+		"diaphragmatic": {
+			"receives": "przepony, osierdzia, górnej powierzchni wątroby i dolnej części opłucnej.",
+			"to": "węzłów przymostkowych, śródpiersiowych i lędźwiowych.",
+			"injury": "Węzły górne leżą w trzech grupach na piersiowej powierzchni przepony; dolne pod nią, wzdłuż tętnic przeponowych dolnych."
+		},
+		"sup_diaphragmatic": {
+			"receives": "przepony, osierdzia i górnej powierzchni wątroby.",
+			"to": "węzłów przymostkowych i śródpiersiowych."
+		},
+		"inf_diaphragmatic": {
+			"receives": "dolnej powierzchni przepony i tylnej części wątroby.",
+			"to": "węzłów lędźwiowych (bocznych aorty)."
+		},
+		"mediastinal": {
+			"receives": "serca i osierdzia, grasicy, przełyku, tchawicy oraz z płuc przez węzły tchawiczo-oskrzelowe.",
+			"to": "pni oskrzelowo-śródpiersiowych, a przez nie po lewej do przewodu piersiowego, po prawej do przewodu limfatycznego prawego.",
+			"injury": "Węzły oceniane w TK klatki piersiowej przy określaniu stopnia zaawansowania (stacje 1–9 międzynarodowej mapy węzłów chłonnych w raku płuca). Powiększają się w raku płuca, chłoniakach, sarkoidozie i gruźlicy; mogą uciskać nerw krtaniowy wsteczny (chrypka) lub żyłę główną górną."
+		},
+		"brachiocephalic_n": {
+			"receives": "grasicy, tarczycy, osierdzia i przedniej części serca.",
+			"to": "pni oskrzelowo-śródpiersiowych."
+		},
+		"prepericardial": {
+			"receives": "przedniej części osierdzia oraz z przepony.",
+			"to": "węzłów ramienno-głowowych i przymostkowych."
+		},
+		"lat_pericardial": {
+			"receives": "bocznych części osierdzia oraz z przepony.",
+			"to": "węzłów ramienno-głowowych i tchawiczo-oskrzelowych."
+		},
+		"paratracheal_t": {
+			"receives": "węzłów tchawiczo-oskrzelowych, z tchawicy i przełyku.",
+			"to": "pni oskrzelowo-śródpiersiowych.",
+			"injury": "Stacje 2 i 4 mapy raka płuca; pobiera się z nich materiał igłą przez ścianę dróg oddechowych podczas bronchoskopii z ultrasonografią wewnątrzoskrzelową (EBUS)."
+		},
+		"juxtaoesophageal": {
+			"receives": "przełyku i tylnej części osierdzia.",
+			"to": "przewodu piersiowego i węzłów tchawiczo-oskrzelowych.",
+			"injury": "Rak przełyku szerzy się wzdłuż tego łańcucha w obu kierunkach: do szyi i do węzłów trzewnych."
+		},
+		"lig_arteriosum_n": {
+			"receives": "okolicy łuku aorty i lewego płuca.",
+			"to": "lewych węzłów przytchawiczych.",
+			"injury": "Stacja 5 (okno aortalno-płucne) mapy raka płuca; rak w tym miejscu może uszkodzić lewy nerw krtaniowy wsteczny, który zawija się pod łukiem aorty (chrypka)."
+		},
+		"azygos_arch_n": {
+			"receives": "prawego płuca i tchawicy.",
+			"to": "prawych węzłów przytchawiczych.",
+			"injury": "Prawy węzeł przytchawiczy (stacja 4R) przy łuku żyły nieparzystej; „węzeł żyły nieparzystej”, który po powiększeniu widać na zdjęciu rentgenowskim w prawym kącie tchawiczo-oskrzelowym."
+		},
+		"tracheobronchial": {
+			"receives": "płuc przez węzły wewnątrzpłucne i oskrzelowo-płucne (wnękowe), z oskrzeli, tchawicy, serca i przełyku.",
+			"to": "węzłów przytchawiczych i pni oskrzelowo-śródpiersiowych.",
+			"injury": "Węzły wnękowe i węzły ostrogi tchawicy widoczne na zdjęciu rentgenowskim i w TK klatki piersiowej: powiększone obustronnie w sarkoidozie i chłoniakach, jednostronnie w raku płuca i gruźlicy. U mieszkańców miast i palaczy czarne od pyłu węglowego."
+		},
+		"sup_tracheobronchial": {
+			"receives": "węzłów oskrzelowo-płucnych (wnękowych) i z oskrzeli.",
+			"to": "węzłów przytchawiczych.",
+			"injury": "Stacje 10 i 4 mapy raka płuca: w kącie między tchawicą a każdym oskrzelem głównym."
+		},
+		"inf_tracheobronchial": {
+			"receives": "obu płuc, dolnej części tchawicy, przełyku i serca.",
+			"to": "głównie prawych węzłów przytchawiczych, więc chłonka z dolnej części lewego płuca przechodzi na stronę prawą.",
+			"injury": "Węzły podostrogowe (stacja 7) pod rozwidleniem tchawicy, z których pobiera się materiał igłą podczas bronchoskopii; powiększone poszerzają kąt rozwidlenia na zdjęciu rentgenowskim."
+		},
+		"intrapulmonary": {
+			"receives": "tkanki płucnej i oskrzeli segmentowych.",
+			"to": "węzłów oskrzelowo-płucnych (wnękowych) przy korzeniu płuca, a następnie do węzłów tchawiczo-oskrzelowych.",
+			"injury": "Wzdłuż oskrzeli wewnątrz płuca (stacje 11–14). Trafia tu wdychany pył węglowy z miejskiego powietrza i dymu, dlatego na sekcji płuca dorosłych mają czarne węzły."
+		},
+		"lumbar": {
+			"receives": "węzłów biodrowych wspólnych (a więc z obu kończyn dolnych i miednicy), z nerek, nadnerczy, jąder lub jajników, jajowodów i dna macicy oraz z tylnej i bocznych ścian brzucha.",
+			"to": "prawego i lewego pnia lędźwiowego, a przez nie do zbiornika mleczu.",
+			"injury": "Węzły okołoaortalne i okołokawalne, oceniane w TK przy określaniu zaawansowania raka jądra, który daje przerzuty właśnie tutaj, a nie do pachwiny, bo jądro zstąpiło z okolicy lędźwiowej razem ze swoimi naczyniami. Trzy łańcuchy: prawy (żyły głównej), pośredni i lewy (aortalny)."
+		},
+		"precaval": {
+			"receives": "prawej strony miednicy, prawej nerki oraz prawego jądra lub jajnika.",
+			"to": "prawego pnia lędźwiowego."
+		},
+		"lat_caval": {
+			"receives": "prawych węzłów biodrowych wspólnych, prawej nerki, prawego nadnercza oraz prawego jądra lub jajnika.",
+			"to": "prawego pnia lędźwiowego."
+		},
+		"retrocaval": {
+			"receives": "prawej części tylnej ściany brzucha i z prawych węzłów biodrowych wspólnych.",
+			"to": "prawego pnia lędźwiowego."
+		},
+		"intermediate_lumbar": {
+			"receives": "obu stron chłonkę, która przechodzi między łańcuchem prawym (żyły głównej) a lewym (aortalnym).",
+			"to": "obu pni lędźwiowych.",
+			"injury": "Węzły „międzyaortalno-kawalne”, pierwszy przystanek raka prawego jądra."
+		},
+		"preaortic": {
+			"receives": "węzłów trzewnych, krezkowych górnych i dolnych, czyli z przewodu pokarmowego od żołądka do górnej części odbytnicy oraz z wątroby, śledziony i trzustki.",
+			"to": "pnia jelitowego."
+		},
+		"lat_aortic": {
+			"receives": "lewych węzłów biodrowych wspólnych, lewej nerki, lewego nadnercza oraz lewego jądra lub jajnika i z lewej części tylnej ściany brzucha.",
+			"to": "lewego pnia lędźwiowego.",
+			"injury": "Pierwszy przystanek raka lewego jądra, na wysokości lewej żyły nerkowej, do której uchodzi żyła jądrowa."
+		},
+		"retroaortic": {
+			"receives": "tylnej ściany brzucha.",
+			"to": "lewego pnia lędźwiowego."
+		},
+		"inf_epigastric_n": {
+			"receives": "dolnej części przedniej ściany brzucha wokół naczyń nabrzusznych dolnych.",
+			"to": "węzłów biodrowych zewnętrznych."
+		},
+		"coeliac": {
+			"receives": "żołądka (przez węzły żołądkowe), wątroby i pęcherzyka żółciowego (węzły wątrobowe), śledziony i trzustki (węzły śledzionowe i trzustkowe) oraz z pierwszej części dwunastnicy.",
+			"to": "pnia jelitowego, a przez niego do zbiornika mleczu.",
+			"injury": "Wokół pnia trzewnego na wysokości T12: ostatni filtr jelita przedniego, sprawdzany przy określaniu zaawansowania raka żołądka i trzustki. Ich chłonka dociera do przewodu piersiowego i dlatego rak żołądka może się pojawić w lewym węźle nadobojczykowym (Virchowa)."
+		},
+		"gastric": {
+			"receives": "żołądka – z krzywizny mniejszej do węzłów żołądkowych prawych i lewych, z krzywizny większej do węzłów żołądkowo-sieciowych, z odźwiernika do węzłów odźwiernikowych.",
+			"to": "węzłów trzewnych.",
+			"injury": "Rak żołądka daje przerzuty najpierw do nich. Chirurdzy numerują je jako „stacje” (system japoński) i usuwają razem z żołądkiem."
+		},
+		"right_gastric_n": {
+			"receives": "odźwiernikowej części krzywizny mniejszej.",
+			"to": "węzłów wątrobowych i trzewnych."
+		},
+		"right_gastroomental_n": {
+			"receives": "prawej połowy krzywizny większej i z sieci większej.",
+			"to": "węzłów odźwiernikowych i trzewnych."
+		},
+		"pyloric": {
+			"receives": "odźwiernika, pierwszej części dwunastnicy i głowy trzustki.",
+			"to": "węzłów wątrobowych i trzewnych."
+		},
+		"pancreatic": {
+			"receives": "trzustki oraz z dwunastnicy przez węzły trzustkowo-dwunastnicze.",
+			"to": "węzłów trzewnych i krezkowych górnych.",
+			"injury": "Gdy rak trzustki zostaje wykryty, często już do nich dotarł – to jeden z powodów, dla których tak trudno go wyleczyć."
+		},
+		"sup_pancreatic": {
+			"receives": "trzonu i ogona trzustki oraz górnej części żołądka.",
+			"to": "węzłów trzewnych."
+		},
+		"inf_pancreatic": {
+			"receives": "dolnej części trzustki i z dwunastnicy.",
+			"to": "węzłów krezkowych górnych."
+		},
+		"sup_pancreaticoduodenal": {
+			"receives": "głowy trzustki i dwunastnicy.",
+			"to": "węzłów wątrobowych i trzewnych."
+		},
+		"splenic_n": {
+			"receives": "śledziony, ogona trzustki i dna żołądka.",
+			"to": "węzłów trzewnych, wzdłuż tętnicy śledzionowej."
+		},
+		"cystic": {
+			"receives": "pęcherzyka żółciowego.",
+			"to": "węzłów wątrobowych i węzłów trzewnych.",
+			"injury": "Punkt orientacyjny w trójkącie Calota: tuż obok przebiega tętnica pęcherzykowa, dlatego chirurdzy szukają go podczas usuwania pęcherzyka żółciowego. Nazywany też węzłem Lunda lub Mascagniego."
+		},
+		"sma_nodes": {
+			"receives": "jelita czczego, jelita krętego, kątnicy, wyrostka robaczkowego, okrężnicy wstępującej i większej części okrężnicy poprzecznej, w trzech rzędach: węzły przyjelitowe przy jelicie, węzły pośrednie wzdłuż tętnic i węzły środkowe u początku tętnicy.",
+			"to": "węzłów trzewnych i przedaortalnych oraz pnia jelitowego.",
+			"injury": "W krezce leży około 100–200 węzłów. Krezkowe zapalenie węzłów chłonnych (powiększone węzły krętniczo-okrężnicze u dzieci po infekcji wirusowej) może przypominać zapalenie wyrostka robaczkowego. Zaawansowanie raka okrężnicy określa się według tego, ile z tych węzłów zawiera raka, dlatego w operacji onkologicznej usuwa się krezkę razem z jelitem."
+		},
+		"central_sma": {
+			"receives": "wszystkich pozostałych węzłów krezkowych górnych.",
+			"to": "węzłów przedaortalnych i pnia jelitowego."
+		},
+		"juxtaintestinal": {
+			"receives": "jelita czczego i krętego.",
+			"to": "węzłów pośrednich wzdłuż tętnic, a następnie do węzłów środkowych."
+		},
+		"ileocolic": {
+			"receives": "końcowego odcinka jelita krętego, kątnicy i wyrostka robaczkowego.",
+			"to": "węzłów krezkowych górnych środkowych.",
+			"injury": "Grupa, która powiększa się w krezkowym zapaleniu węzłów chłonnych i w chorobie Leśniowskiego-Crohna końcowego odcinka jelita krętego."
+		},
+		"precaecal": {
+			"receives": "kątnicy.",
+			"to": "węzłów krętniczo-okrężniczych."
+		},
+		"retrocaecal": {
+			"receives": "kątnicy i wyrostka robaczkowego położonego zakątniczo.",
+			"to": "węzłów krętniczo-okrężniczych."
+		},
+		"appendicular": {
+			"receives": "wyrostka robaczkowego.",
+			"to": "węzłów krętniczo-okrężniczych."
+		},
+		"right_colic_n": {
+			"receives": "okrężnicy wstępującej.",
+			"to": "węzłów krezkowych górnych środkowych."
+		},
+		"middle_colic_n": {
+			"receives": "okrężnicy poprzecznej.",
+			"to": "węzłów krezkowych górnych środkowych."
+		},
+		"paracolic_sma": {
+			"receives": "okrężnicy wstępującej i poprzecznej, wzdłuż ich wewnętrznego brzegu.",
+			"to": "węzłów okrężniczych prawych i środkowych."
+		},
+		"ima_nodes": {
+			"receives": "lewej trzeciej części okrężnicy poprzecznej, z okrężnicy zstępującej i esicy oraz z górnej części odbytnicy.",
+			"to": "węzłów przedaortalnych u początku tętnicy krezkowej dolnej, a następnie do pnia jelitowego.",
+			"injury": "Wzdłuż nich szerzy się rak lewej połowy okrężnicy i odbytnicy. Węzeł szczytowy, przy odejściu tętnicy, leży najwyżej; rak w tym węźle oznacza gorsze rokowanie."
+		},
+		"left_colic_n": {
+			"receives": "okrężnicy zstępującej i lewej części okrężnicy poprzecznej.",
+			"to": "węzłów krezkowych dolnych u początku tętnicy."
+		},
+		"sigmoid_n": {
+			"receives": "esicy.",
+			"to": "węzłów krezkowych dolnych u początku tętnicy."
+		},
+		"common_iliac": {
+			"receives": "węzłów biodrowych zewnętrznych i wewnętrznych, a więc z obu kończyn dolnych, narządów miednicy, krocza i dolnej części ściany brzucha.",
+			"to": "węzłów lędźwiowych (bocznych aorty i bocznych żyły głównej).",
+			"injury": "Ostatnia stacja miedniczna przed łańcuchem lędźwiowym (okołoaortalnym); często usuwane podczas operacji raka szyjki macicy, pęcherza moczowego lub gruczołu krokowego."
+		},
+		"medial_common_iliac": {
+			"receives": "węzłów biodrowych wewnętrznych i z narządów miednicy.",
+			"to": "węzłów lędźwiowych."
+		},
+		"lateral_common_iliac": {
+			"receives": "węzłów biodrowych zewnętrznych, a więc z kończyny dolnej i dolnej części ściany brzucha.",
+			"to": "węzłów lędźwiowych."
+		},
+		"intermediate_common_iliac": {
+			"receives": "węzłów biodrowych zewnętrznych i wewnętrznych.",
+			"to": "węzłów lędźwiowych."
+		},
+		"subaortic": {
+			"receives": "przyśrodkowych łańcuchów biodrowych wspólnych obu stron i z odbytnicy.",
+			"to": "węzłów lędźwiowych.",
+			"injury": "Węzły na wzgórku kości krzyżowej, poniżej rozwidlenia aorty."
+		},
+		"median_sacral_n": {
+			"receives": "tylnej ściany miednicy i z odbytnicy.",
+			"to": "węzłów podaortalnych i biodrowych wspólnych."
+		},
+		"external_iliac": {
+			"receives": "węzłów pachwinowych głębokich (a więc z całej kończyny dolnej), z dolnej części ściany brzucha, pęcherza moczowego, gruczołu krokowego albo szyjki macicy i górnej części pochwy oraz z żołędzi prącia lub łechtaczki.",
+			"to": "węzłów biodrowych wspólnych.",
+			"injury": "Trzy łańcuchy wzdłuż naczyń biodrowych zewnętrznych: przyśrodkowy, pośredni i boczny. Przerzuty dają do nich raki pęcherza moczowego, gruczołu krokowego i szyjki macicy; węzły zasłonowe należą do pierwszych, do których dociera rak gruczołu krokowego i pęcherza moczowego."
+		},
+		"medial_external_iliac": {
+			"receives": "węzłów pachwinowych głębokich, z pęcherza moczowego, gruczołu krokowego, szyjki macicy oraz z żołędzi prącia lub łechtaczki.",
+			"to": "węzłów biodrowych wspólnych."
+		},
+		"intermediate_external_iliac": {
+			"receives": "węzłów pachwinowych głębokich i z dolnej części ściany brzucha.",
+			"to": "węzłów biodrowych wspólnych."
+		},
+		"lacunar": {
+			"receives": "węzłów pachwinowych głębokich chłonkę, gdy przechodzi ona pod więzadłem pachwinowym.",
+			"to": "łańcuchów biodrowych zewnętrznych.",
+			"injury": "Przyśrodkowy węzeł rozstępowy, w kanale udowym, często uznaje się za węzeł Cloqueta (Rosenmüllera); powiększony można wziąć za przepuklinę udową."
+		},
+		"obturator": {
+			"receives": "pęcherza moczowego, gruczołu krokowego, szyjki macicy i górnej części pochwy.",
+			"to": "węzłów biodrowych zewnętrznych i wewnętrznych.",
+			"injury": "Wzdłuż nerwu zasłonowego na bocznej ścianie miednicy: obszar wartowniczy dla raka gruczołu krokowego i pęcherza moczowego, usuwany podczas limfadenektomii miednicznej."
+		},
+		"internal_iliac": {
+			"receives": "narządów miednicy (pęcherza moczowego, gruczołu krokowego lub macicy i pochwy, odbytnicy), z głębokiej części krocza, z pośladka przez węzły pośladkowe i z tylnej części uda.",
+			"to": "węzłów biodrowych wspólnych.",
+			"injury": "Wokół tętnicy biodrowej wewnętrznej i jej gałęzi. Przerzuty dają tu raki odbytnicy, szyjki macicy i gruczołu krokowego."
+		},
+		"sup_gluteal_n": {
+			"receives": "pośladka i tylnej okolicy biodra, wzdłuż naczyń pośladkowych górnych.",
+			"to": "węzłów biodrowych wewnętrznych i wspólnych."
+		},
+		"inf_gluteal_n": {
+			"receives": "dolnej części pośladka, tylnej części uda i głębokiej części krocza.",
+			"to": "węzłów biodrowych wewnętrznych."
+		},
+		"lat_sacral_n": {
+			"receives": "tylnej ściany miednicy, z odbytnicy oraz z gruczołu krokowego lub szyjki macicy.",
+			"to": "węzłów biodrowych wewnętrznych i wspólnych."
+		},
+		"visceral_pelvic": {
+			"receives": "pęcherza moczowego (węzły przypęcherzowe) i odbytnicy (węzły przyodbytnicze).",
+			"to": "węzłów biodrowych wewnętrznych i zewnętrznych.",
+			"injury": "Małe węzły w tkance tłuszczowej obok narządów, pierwsze, do których dociera rak pęcherza moczowego i odbytnicy."
+		},
+		"prevesical": {
+			"receives": "przedniej części pęcherza moczowego.",
+			"to": "węzłów biodrowych zewnętrznych."
+		},
+		"postvesical": {
+			"receives": "tylnej części pęcherza moczowego, pęcherzyków nasiennych i gruczołu krokowego.",
+			"to": "węzłów biodrowych wewnętrznych."
+		},
+		"lat_vesical": {
+			"receives": "bocznych części pęcherza moczowego.",
+			"to": "węzłów biodrowych zewnętrznych i wewnętrznych."
+		},
+		"pararectal": {
+			"receives": "odbytnicy i górnej części kanału odbytu.",
+			"to": "węzłów krezkowych dolnych (górna część odbytnicy) i biodrowych wewnętrznych (dolna część odbytnicy).",
+			"injury": "Leżą w mezorektum, dlatego w operacji raka odbytnicy usuwa się całe mezorektum razem z nimi (całkowite wycięcie mezorektum)."
+		},
+		"axillary": {
+			"receives": "kończyny górnej i ręki (grupa boczna), piersi i przedniej ściany klatki piersiowej (grupa przednia), grzbietu i barku (grupa tylna); grupy środkowa i szczytowa zbierają chłonkę z pozostałych trzech.",
+			"to": "pnia podobojczykowego, a przez niego po lewej do przewodu piersiowego, po prawej do przewodu limfatycznego prawego lub do kąta żylnego.",
+			"injury": "Dwadzieścia do trzydziestu węzłów w dole pachowym, badanych i pobieranych do biopsji w raku piersi. Chirurdzy dzielą je na trzy poziomy: I bocznie od mięśnia piersiowego mniejszego, II za nim, III (szczytowy) przyśrodkowo od niego. Ich usunięcie może pozostawić obrzęk kończyny górnej (obrzęk chłonny)."
+		},
+		"apical_axillary": {
+			"receives": "wszystkich pozostałych grup pachowych, z węzłów podobojczykowych i z górnej części piersi.",
+			"to": "pnia podobojczykowego.",
+			"injury": "Poziom III, przyśrodkowo od mięśnia piersiowego mniejszego, w szczycie dołu pachowego."
+		},
+		"central_axillary": {
+			"receives": "grup bocznej, przedniej i tylnej.",
+			"to": "węzłów szczytowych.",
+			"injury": "W tkance tłuszczowej dołu pachowego, przy ścianie klatki piersiowej: węzły najłatwiej wyczuwalne w badaniu; poziom II, gdy leżą za mięśniem piersiowym mniejszym."
+		},
+		"lateral_axillary": {
+			"receives": "prawie całej kończyny górnej (jej głębokie naczynia chłonne i strona żyły odłokciowej), z wyjątkiem pasa wzdłuż żyły odpromieniowej.",
+			"to": "węzłów środkowych i szczytowych.",
+			"injury": "Nazywane też grupą ramienną, za żyłą pachową; poziom I."
+		},
+		"anterior_axillary": {
+			"receives": "piersi (większość jej chłonki) oraz ze skóry i mięśni przedniej i bocznej części tułowia aż do pępka.",
+			"to": "węzłów środkowych i szczytowych.",
+			"injury": "Grupa piersiowa wzdłuż naczyń piersiowych bocznych, przy dolnym brzegu mięśnia piersiowego mniejszego: pierwsze (wartownicze) węzły w większości raków piersi; poziom I."
+		},
+		"posterior_axillary": {
+			"receives": "skóry i mięśni grzbietu aż do grzebienia biodrowego oraz z tylnej części barku.",
+			"to": "węzłów środkowych i szczytowych.",
+			"injury": "Grupa podłopatkowa wzdłuż naczyń podłopatkowych w tylnej części dołu pachowego; między tymi węzłami biegnie nerw piersiowo-grzbietowy, narażony na uszkodzenie przy ich usuwaniu."
+		},
+		"interpectoral": {
+			"receives": "piersi i mięśni piersiowych.",
+			"to": "węzłów pachowych szczytowych.",
+			"injury": "Węzły Rottera, między mięśniem piersiowym większym a mniejszym: od jednego do czterech małych węzłów, które można usunąć podczas operacji raka piersi."
+		},
+		"infraclavicular": {
+			"receives": "ręki i przedramienia po stronie kciuka, wzdłuż żyły odpromieniowej, oraz z górnej części piersi.",
+			"to": "węzłów pachowych szczytowych i pnia podobojczykowego.",
+			"injury": "Węzły naramienno-piersiowe, w bruździe między mięśniem naramiennym a piersiowym większym, gdzie żyła odpromieniowa wnika w głąb; droga od strony kciuka, która omija niżej położone węzły pachowe."
+		},
+		"brachial": {
+			"receives": "głębokich tkanek przedramienia i ramienia, wzdłuż naczyń ramiennych.",
+			"to": "węzłów pachowych bocznych."
+		},
+		"cubital": {
+			"receives": "ręki i przedramienia po stronie małego palca, wzdłuż żyły odłokciowej (węzły nadbloczkowe), oraz z głębokich tkanek przedramienia wzdłuż tętnicy ramiennej (węzły łokciowe).",
+			"to": "węzłów pachowych bocznych i środkowych.",
+			"injury": "Wyczuwalne nad nadkłykciem przyśrodkowym w zakażeniach ręki oraz w sarkoidozie, kile i chłoniakach („węzły nadbloczkowe”)."
+		},
+		"cubital_n": {
+			"receives": "głębokich tkanek przedramienia, wzdłuż naczyń ramiennych.",
+			"to": "węzłów pachowych bocznych."
+		},
+		"supratrochlear": {
+			"receives": "ręki i przedramienia po stronie małego palca, wzdłuż żyły odłokciowej.",
+			"to": "węzłów pachowych bocznych.",
+			"injury": "Węzły nadbloczkowe, kilka centymetrów nad nadkłykciem przyśrodkowym: powiększone w zakażeniach ręki i niektórych chorobach ogólnoustrojowych."
+		},
+		"superficial_inguinal": {
+			"receives": "skóry całej kończyny dolnej (z wyjątkiem pięty i bocznego brzegu stopy), z pośladka, dolnej części ściany brzucha poniżej pępka, krocza i odbytu, moszny lub sromu, prącia (bez żołędzi) i dolnej części pochwy; z części dna macicy, wzdłuż więzadła obłego.",
+			"to": "węzłów pachwinowych głębokich i biodrowych zewnętrznych.",
+			"injury": "Dziesięć do dwudziestu węzłów tuż pod skórą pachwiny: grupa pozioma poniżej więzadła pachwinowego i pionowa wzdłuż żyły odpiszczelowej. Powiększają się w zakażeniach kończyny dolnej, stopy i narządów płciowych oraz w rakach sromu, odbytu i prącia; twarde węzły mogą być przerzutem czerniaka kończyny dolnej."
+		},
+		"superomedial_inguinal": {
+			"receives": "zewnętrznych narządów płciowych, krocza, odbytu i dolnej części ściany brzucha.",
+			"to": "węzłów pachwinowych głębokich i biodrowych zewnętrznych."
+		},
+		"superolateral_inguinal": {
+			"receives": "pośladka i bocznej części dolnej ściany brzucha.",
+			"to": "węzłów pachwinowych głębokich i biodrowych zewnętrznych."
+		},
+		"inferior_inguinal": {
+			"receives": "skóry kończyny dolnej, wzdłuż żyły odpiszczelowej.",
+			"to": "węzłów pachwinowych głębokich."
+		},
+		"deep_inguinal": {
+			"receives": "węzłów pachwinowych powierzchownych, z głębokich tkanek kończyny dolnej wzdłuż naczyń udowych (z węzłów podkolanowych) oraz z żołędzi prącia lub łechtaczki.",
+			"to": "węzłów biodrowych zewnętrznych.",
+			"injury": "Od jednego do trzech węzłów po przyśrodkowej stronie żyły udowej. Najwyższy (węzeł Cloqueta) leży w kanale udowym; powiększony można wziąć za przepuklinę udową i odwrotnie."
+		},
+		"proximal_deep_inguinal": {
+			"receives": "pozostałych węzłów pachwinowych głębokich i z węzłów pachwinowych powierzchownych.",
+			"to": "węzłów biodrowych zewnętrznych.",
+			"injury": "Węzeł Cloqueta (Rosenmüllera), w kanale udowym tuż poniżej więzadła pachwinowego."
+		},
+		"intermediate_deep_inguinal": {
+			"receives": "węzłów podkolanowych (głębokie tkanki kończyny dolnej, wzdłuż żyły udowej) i z węzłów pachwinowych powierzchownych.",
+			"to": "węzła pachwinowego głębokiego bliższego i węzłów biodrowych zewnętrznych."
+		},
+		"popliteal": {
+			"receives": "pięty i bocznego brzegu stopy wzdłuż żyły odstrzałkowej (węzły powierzchowne), ze stawu kolanowego oraz z głębokich tkanek goleni wzdłuż naczyń piszczelowych (węzły głębokie).",
+			"to": "węzłów pachwinowych głębokich, wzdłuż naczyń udowych.",
+			"injury": "Około sześciu małych węzłów w tkance tłuszczowej za kolanem, rzadko wyczuwalnych. Zakażenie pięty lub bocznego brzegu stopy dociera do nich wcześniej niż do pachwiny."
+		},
+		"sup_popliteal": {
+			"receives": "pięty i bocznego brzegu stopy, wzdłuż żyły odstrzałkowej.",
+			"to": "węzłów podkolanowych głębokich."
+		},
+		"deep_popliteal": {
+			"receives": "głębokich tkanek goleni wzdłuż naczyń piszczelowych przednich i tylnych, ze stawu kolanowego i z węzłów podkolanowych powierzchownych.",
+			"to": "węzłów pachwinowych głębokich, wzdłuż żyły udowej."
+		},
+		"leg_nodes": {
+			"receives": "głębokich mięśni i kości goleni, wzdłuż naczyń piszczelowych przednich, piszczelowych tylnych i strzałkowych.",
+			"to": "węzłów podkolanowych głębokich.",
+			"injury": "Pojedyncze, małe, niestałe węzły."
+		},
+		"ant_tibial_n": {
+			"receives": "przedziału przedniego goleni.",
+			"to": "węzłów podkolanowych głębokich.",
+			"injury": "Na błonie międzykostnej, przy naczyniach piszczelowych przednich; często go nie ma."
+		},
+		"post_tibial_n": {
+			"receives": "tylnej części goleni.",
+			"to": "węzłów podkolanowych głębokich."
+		},
+		"fibular_n": {
+			"receives": "bocznej części goleni, wzdłuż naczyń strzałkowych.",
+			"to": "węzłów podkolanowych głębokich."
+		}
+	}
+}

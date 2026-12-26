@@ -1,0 +1,2551 @@
+{
+	"ui": {
+		"canvas_aria": "Leder i 3D. Dra för att vrida, scrolla eller nyp för att zooma, klicka på ett ligament för att välja det.",
+		"loading_name": "Leder",
+		"sub": "Lär dig ligamenten i varje led",
+		"review_hint": "Klicka på valfritt ligament för att se dess namn.",
+		"voice_title": "Röstkommandon (V), bara på engelska. Säg en led, till exempel ”left knee”, ”shoulder”, ”spine” eller ”whole body”.",
+		"layer_2": "Ligament",
+		"layer_3": "Djupt",
+		"layer_1_title": "Allt: ledkapslar (ljusa), membran (rosa) och ligament (lila; de djupa mörklila) (L)",
+		"layer_2_title": "Dölj ledkapslarna och membranen för att se ligamenten för sig (L)",
+		"layer_3_title": "Bara de djupa delarna: inne i lederna (korsband, menisker, labrum, ledskivor) eller under andra ligament (L)",
+		"xray_title": "Se genom ligament och ben och klicka på det som ligger under (X)",
+		"peel_title": "Klicka på ett ligament för att dölja det och se vad som ligger under. Skift-klick gör samma sak.",
+		"bones_title": "Visa eller dölj skelettet som ligamenten fäster vid (B)",
+		"view_hint_narrow": "Zoom flyttar bara kameran; förhöret fortsätter. Lagren döljer kapslarna, sedan allt utom de djupa delarna. Röntgen låter dig trycka på det som ligger under. Dölj-läge döljer ligamentet du trycker på. Ledkapslarna är ljusa, membranen rosa, ligamenten lila och de djupa mörklila.",
+		"bones": "Ligament",
+		"set_names": "Viktigaste 88",
+		"set_all": "Alla 188",
+		"set_hint_names": "De 88 ligament, ledkapslar, ledskivor och menisker som anatomikurser lär ut vid namn.",
+		"set_hint_all": "Varje del i modellen, 188 i allt, där delarna av iliofemorale-, delta- och andra ligament frågas var för sig.",
+		"find_bone": "Hitta ett ligament",
+		"search_ph": "t.ex. ACL, labrum, springligamentet",
+		"what_all": "Att byta till alla 188",
+		"what_names": "Att byta till de viktigaste 88",
+		"ctx_tooth": "Det där är en tand, inte ett ligament.",
+		"ctx_cartilage": "Det är {name}, ett brosk. Det är inte ett av ligamenten.",
+		"ctx_disc": "Det där är en broskskiva mellan kotor.",
+		"ctx_other": "Det där är inte ett av ligamenten.",
+		"thats_the_reveal": "Det är {name}. Klicka på det lysande ligamentet.",
+		"zoom_spine": "Bål",
+		"zoom_shoulder": "Axel",
+		"zoom_elbow": "Armbåge",
+		"zoom_hand": "Hand",
+		"zoom_hip": "Höft",
+		"zoom_knee": "Knä",
+		"zoom_foot": "Fotled och fot",
+		"zoom_jaw": "Käke",
+		"zoom_throat": "Strupe",
+		"zoom_wrist": "Handled",
+		"zoom_ankle": "Fotled",
+		"one_elbow": [
+			"Vänster armbåge",
+			"Höger armbåge"
+		],
+		"one_hand": [
+			"Vänster handled och hand",
+			"Höger handled och hand"
+		],
+		"one_hip": [
+			"Vänster höft",
+			"Höger höft"
+		],
+		"one_knee": [
+			"Vänster knä",
+			"Höger knä"
+		],
+		"one_foot": [
+			"Vänster fotled och fot",
+			"Höger fotled och fot"
+		],
+		"one_wrist": [
+			"Vänster handled",
+			"Höger handled"
+		],
+		"one_ankle": [
+			"Vänster fotled",
+			"Höger fotled"
+		],
+		"voice_listening": "Lyssnar… säg ”left knee”, ”shoulder”, ”spine”, ”whole body”",
+		"study_meta": "{i} av {n} · ← → för att bläddra, eller klicka på valfritt ligament",
+		"peek_meta": "Inte bland de viktigaste: sätt Ligament till Alla 188 för att få frågor om det · ← → tillbaka till listan",
+		"no_bones": "Inga ligament i det här urvalet",
+		"reveal_eyebrow": "Här är det. Klicka på det lysande ligamentet",
+		"hint_study": "Gå igenom ligamenten med pilarna eller klicka på ett för att se namnet, vad det förbinder och vad det gör. Ingen poäng.",
+		"hint_practice": "Hitta varje ligament. Missar kommer tillbaka några frågor senare tills du får dem rätt. Delar inne i en led (korsband, menisker, labrum) kräver röntgen, eller att benen döljs.",
+		"hint_test": "Varje ligament en gång, på tid, utan hjälp. Ditt bästa resultat sparas i den här webbläsaren.",
+		"hints_hint_on": "Namnen har med vardagsnamn och förkortningar, som ”Ligamentum cruciatum anterius (främre korsbandet, ACL)” och ”Ligamentum calcaneonaviculare plantare (springligamentet)”.",
+		"hints_hint_off": "Bara de anatomiska namnen, som ”Ligamentum cruciatum anterius” och ”Ligamentum calcaneonaviculare plantare”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zooma (igen för att byta sida) · <kbd>Esc</kbd> avmarkera, sedan zooma ut · <kbd>L</kbd> skala av ett lager · <kbd>V</kbd> röstkommandon · <kbd>H</kbd> ledtrådar · <kbd>X</kbd> röntgen · <kbd>B</kbd> ben · <kbd>C</kbd> ren vy · <kbd>R</kbd> återställ vy",
+		"peel_on": "Dölj-läge på: ett klick på ett ligament döljer det.",
+		"layer_toast": [
+			"Lager: allt",
+			"Lager: kapslar och membran dolda",
+			"Lager: bara djupa delar"
+		],
+		"joins": "Förbinder:",
+		"does": "Gör:",
+		"injury": "Skada:"
+	},
+	"units": {
+		"tmj_capsule": [
+			"Käkledens ledkapsel (TMJ-kapseln)",
+			"Käkledens ledkapsel"
+		],
+		"tmj_disc": [
+			"Käkledens ledskiva (TMJ-disken)",
+			"Käkledens ledskiva"
+		],
+		"lateral_tm": [
+			"Ligamentum laterale (käkledens yttre ligament)",
+			"Ligamentum laterale (käkleden)"
+		],
+		"sphenomandibular": [
+			"Ligamentum sphenomandibulare (käkens inre ligament)",
+			"Ligamentum sphenomandibulare"
+		],
+		"stylomandibular": [
+			"Ligamentum stylomandibulare (från processus styloideus till käkvinkeln)",
+			"Ligamentum stylomandibulare"
+		],
+		"pterygospinous": [
+			"Ligamentum pterygospinale"
+		],
+		"stylohyoid_lig": [
+			"Ligamentum stylohyoideum (från processus styloideus till tungbenet)",
+			"Ligamentum stylohyoideum"
+		],
+		"median_thyrohyoid": [
+			"Ligamentum thyrohyoideum medianum (membranets mitt)",
+			"Ligamentum thyrohyoideum medianum"
+		],
+		"lateral_thyrohyoid": [
+			"Ligamentum thyrohyoideum laterale (membranets kant)",
+			"Ligamentum thyrohyoideum laterale"
+		],
+		"median_cricothyroid": [
+			"Ligamentum cricothyroideum medianum (krikotyroidmembranet)",
+			"Ligamentum cricothyroideum medianum"
+		],
+		"quadrangular_membrane": [
+			"Membrana quadrangularis (inne i struphuvudet)",
+			"Membrana quadrangularis"
+		],
+		"cricopharyngeal_lig": [
+			"Ligamentum cricopharyngeum (bakom ringbrosket)",
+			"Ligamentum cricopharyngeum"
+		],
+		"all": [
+			"Ligamentum longitudinale anterius (ryggradens framsida)",
+			"Ligamentum longitudinale anterius"
+		],
+		"pll": [
+			"Ligamentum longitudinale posterius (inne i ryggmärgskanalen)",
+			"Ligamentum longitudinale posterius"
+		],
+		"ligamenta_flava": [
+			"Ligamenta flava (gula ligament)",
+			"Ligamenta flava"
+		],
+		"interspinous": [
+			"Ligamenta interspinalia (mellan taggutskotten)",
+			"Ligamenta interspinalia"
+		],
+		"supraspinous": [
+			"Ligamentum supraspinale (längs taggutskottens spetsar)",
+			"Ligamentum supraspinale"
+		],
+		"nuchal": [
+			"Ligamentum nuchae (nackbandet)",
+			"Ligamentum nuchae"
+		],
+		"iv_disc": [
+			"Mellankotskiva (disk)",
+			"Mellankotskiva"
+		],
+		"nucleus_pulposus": [
+			"Nucleus pulposus (diskens geléartade kärna)",
+			"Nucleus pulposus"
+		],
+		"sacrococcygeal": [
+			"Symphysis sacrococcygea (svanskotans led)",
+			"Symphysis sacrococcygea"
+		],
+		"intercornual": [
+			"Ligamentum intercornuale (från sakralhornet till coccygealhornet)",
+			"Ligamentum intercornuale"
+		],
+		"radiate_rib": [
+			"Ligamentum capitis costae radiatum",
+			"Ligamentum capitis costae radiatum"
+		],
+		"intraarticular_rib": [
+			"Ligamentum capitis costae intraarticulare",
+			"Ligamentum capitis costae intraarticulare"
+		],
+		"costotransverse": [
+			"Ligamenta costotransversaria (från revbenet till tvärutskottet)",
+			"Ligamenta costotransversaria"
+		],
+		"ext_intercostal_membrane": [
+			"Membrana intercostalis externa (främre delen av revbensmellanrummen)",
+			"Membrana intercostalis externa"
+		],
+		"int_intercostal_membrane": [
+			"Membrana intercostalis interna (bakre delen av revbensmellanrummen)",
+			"Membrana intercostalis interna"
+		],
+		"ant_si": [
+			"Ligamentum sacroiliacum anterius"
+		],
+		"post_si": [
+			"Ligamentum sacroiliacum posterius"
+		],
+		"interosseous_si": [
+			"Ligamentum sacroiliacum interosseum (djupt, det starkaste)",
+			"Ligamentum sacroiliacum interosseum"
+		],
+		"sacrotuberous": [
+			"Ligamentum sacrotuberale (från korsbenet till sittbensknölen)",
+			"Ligamentum sacrotuberale"
+		],
+		"sacrospinous": [
+			"Ligamentum sacrospinale (från korsbenet till spina ischiadica)",
+			"Ligamentum sacrospinale"
+		],
+		"iliolumbar": [
+			"Ligamentum iliolumbale (från L5 till höftbenet)",
+			"Ligamentum iliolumbale"
+		],
+		"interpubic_disc": [
+			"Discus interpubicus (symfysens brosk)",
+			"Discus interpubicus"
+		],
+		"superior_pubic": [
+			"Ligamentum pubicum superius"
+		],
+		"inferior_pubic": [
+			"Ligamentum pubicum inferius (ligamentum arcuatum pubis)",
+			"Ligamentum pubicum inferius"
+		],
+		"obturator_membrane": [
+			"Membrana obturatoria (täcker höftbenets fönster)",
+			"Membrana obturatoria"
+		],
+		"sc_capsule": [
+			"Sternoklavikularledens ledkapsel",
+			"Sternoklavikularledens ledkapsel"
+		],
+		"ant_sc": [
+			"Ligamentum sternoclaviculare anterius"
+		],
+		"post_sc": [
+			"Ligamentum sternoclaviculare posterius"
+		],
+		"interclavicular_lig": [
+			"Ligamentum interclaviculare (tvärs över bröstbenets översida)",
+			"Ligamentum interclaviculare"
+		],
+		"costoclavicular": [
+			"Ligamentum costoclaviculare (från första revbenet till nyckelbenet)",
+			"Ligamentum costoclaviculare"
+		],
+		"sc_disc": [
+			"Sternoklavikularledens ledskiva",
+			"Sternoklavikularledens ledskiva"
+		],
+		"ac_lig": [
+			"Ligamentum acromioclaviculare (AC-ligamentet)",
+			"Ligamentum acromioclaviculare"
+		],
+		"ac_capsule": [
+			"Akromioklavikularledens ledkapsel",
+			"Akromioklavikularledens ledkapsel"
+		],
+		"ac_disc": [
+			"Akromioklavikularledens ledskiva",
+			"Akromioklavikularledens ledskiva"
+		],
+		"conoid": [
+			"Ligamentum conoideum (inre, konformade delen)",
+			"Ligamentum conoideum"
+		],
+		"trapezoid": [
+			"Ligamentum trapezoideum (yttre, platta delen)",
+			"Ligamentum trapezoideum"
+		],
+		"coracoacromial": [
+			"Ligamentum coracoacromiale (taket över axelleden)",
+			"Ligamentum coracoacromiale"
+		],
+		"sup_transverse_scapular": [
+			"Ligamentum transversum scapulae superius (överbryggar incisura scapulae)",
+			"Ligamentum transversum scapulae superius"
+		],
+		"inf_transverse_scapular": [
+			"Ligamentum transversum scapulae inferius (spinoglenoidala ligamentet)",
+			"Ligamentum transversum scapulae inferius"
+		],
+		"gh_capsule": [
+			"Axelledens ledkapsel",
+			"Axelledens ledkapsel"
+		],
+		"sup_gh": [
+			"Ligamentum glenohumerale superius"
+		],
+		"mid_gh": [
+			"Ligamentum glenohumerale medium"
+		],
+		"inf_gh": [
+			"Ligamentum glenohumerale inferius"
+		],
+		"coracohumeral": [
+			"Ligamentum coracohumerale (från korakoidutskottet till överarmsbenets huvud)",
+			"Ligamentum coracohumerale"
+		],
+		"transverse_humeral": [
+			"Ligamentum transversum humeri (håller bicepssenan i sin fåra)",
+			"Ligamentum transversum humeri"
+		],
+		"glenoid_labrum": [
+			"Labrum glenoidale (axelpannans kant)",
+			"Labrum glenoidale"
+		],
+		"elbow_capsule": [
+			"Armbågsledens ledkapsel",
+			"Armbågsledens ledkapsel"
+		],
+		"ucl_elbow": [
+			"Ligamentum collaterale ulnare (armbågen, UCL, Tommy John-ligamentet)",
+			"Ligamentum collaterale ulnare (armbågen)"
+		],
+		"rcl_elbow": [
+			"Ligamentum collaterale radiale (armbågen, RCL)",
+			"Ligamentum collaterale radiale (armbågen)"
+		],
+		"annular": [
+			"Ligamentum anulare radii (ringen runt strålbenshuvudet)",
+			"Ligamentum anulare radii"
+		],
+		"quadrate": [
+			"Ligamentum quadratum (under ligamentum anulare)",
+			"Ligamentum quadratum"
+		],
+		"oblique_cord": [
+			"Chorda obliqua (från armbågsbenet till strålbenet, nedanför armbågen)",
+			"Chorda obliqua"
+		],
+		"iom_forearm": [
+			"Membrana interossea antebrachii (hinnan mellan strålben och armbågsben)",
+			"Membrana interossea antebrachii"
+		],
+		"druj_disc": [
+			"Handledens ledskiva (TFCC, triangulära fibrobrosket)",
+			"Distala radioulnarledens ledskiva"
+		],
+		"palmar_radioulnar": [
+			"Ligamentum radioulnare palmare"
+		],
+		"dorsal_radioulnar": [
+			"Ligamentum radioulnare dorsale"
+		],
+		"radiocarpal_capsule": [
+			"Handledens ledkapsel",
+			"Radiokarpalledens ledkapsel"
+		],
+		"radioscaphocapitate": [
+			"Ligamentum radioscaphocapitatum"
+		],
+		"radiocapitate": [
+			"Ligamentum radiocapitatum"
+		],
+		"dorsal_radiocarpal": [
+			"Ligamentum radiocarpale dorsale"
+		],
+		"rcl_wrist": [
+			"Ligamentum collaterale carpi radiale (tumsidan)",
+			"Ligamentum collaterale carpi radiale"
+		],
+		"ucl_wrist": [
+			"Ligamentum collaterale carpi ulnare (lillfingersidan)",
+			"Ligamentum collaterale carpi ulnare"
+		],
+		"ulnolunate": [
+			"Ligamentum ulnolunatum"
+		],
+		"ulnotriquetral": [
+			"Ligamentum ulnotriquetrum"
+		],
+		"ulnocapitate": [
+			"Ligamentum ulnocapitatum"
+		],
+		"ulnopisiform": [
+			"Ligamentum ulnopisiforme"
+		],
+		"dorsal_ulnocarpal": [
+			"Ligamentum ulnocarpale dorsale"
+		],
+		"radiate_carpal": [
+			"Ligamentum carpi radiatum (strålar ut från os capitatum)",
+			"Ligamentum carpi radiatum"
+		],
+		"dorsal_intercarpal_lig": [
+			"Ligamenta intercarpalia dorsalia"
+		],
+		"dorsal_scaphotriquetral": [
+			"Ligamentum scaphotriquetrum dorsale"
+		],
+		"palmar_capitohamate": [
+			"Ligamentum capitohamatum palmare"
+		],
+		"palmar_lunotriquetral": [
+			"Ligamentum lunotriquetrum palmare"
+		],
+		"palmar_scaphotriquetral": [
+			"Ligamentum scaphotriquetrum palmare"
+		],
+		"palmar_trapezoideocapitate": [
+			"Ligamentum trapezoideocapitatum palmare"
+		],
+		"pisotriquetral": [
+			"Ligamentum pisotriquetrum"
+		],
+		"scaphocapitate": [
+			"Ligamentum scaphocapitatum"
+		],
+		"stt_lig": [
+			"Ligamentum scaphotrapeziotrapezoideum (STT-ligamentet)",
+			"Ligamentum scaphotrapeziotrapezoideum"
+		],
+		"triquetrocapitate": [
+			"Ligamentum triquetrocapitatum"
+		],
+		"triquetrohamate": [
+			"Ligamentum triquetrohamatum"
+		],
+		"scapholunate": [
+			"Ligamentum scapholunatum interosseum (SL-ligamentet)",
+			"Ligamentum scapholunatum interosseum"
+		],
+		"lunotriquetral_io": [
+			"Ligamentum lunotriquetrum interosseum (LT-ligamentet)",
+			"Ligamentum lunotriquetrum interosseum"
+		],
+		"capitohamate_io": [
+			"Ligamentum capitohamatum interosseum"
+		],
+		"trapeziotrapezoidal_io": [
+			"Ligamentum trapeziotrapezoideum interosseum"
+		],
+		"trapezoideocapitate_io": [
+			"Ligamentum trapezoideocapitatum interosseum"
+		],
+		"pisohamate": [
+			"Ligamentum pisohamatum"
+		],
+		"pisometacarpal": [
+			"Ligamentum pisometacarpale"
+		],
+		"dorsal_cmc": [
+			"Ligamenta carpometacarpalia dorsalia"
+		],
+		"palmar_cmc": [
+			"Ligamenta carpometacarpalia palmaria"
+		],
+		"dorsal_metacarpal": [
+			"Ligamenta metacarpalia dorsalia"
+		],
+		"palmar_metacarpal": [
+			"Ligamenta metacarpalia palmaria"
+		],
+		"interosseous_metacarpal": [
+			"Ligamenta metacarpalia interossea"
+		],
+		"deep_transverse_metacarpal": [
+			"Ligamentum metacarpale transversum profundum (binder ihop knogarna)",
+			"Ligamentum metacarpale transversum profundum"
+		],
+		"mcp_capsules": [
+			"Knogledernas ledkapslar (MCP-lederna)",
+			"Metakarpofalangealledernas ledkapslar"
+		],
+		"collateral_mcp": [
+			"Knogledernas kollateralligament (MCP-lederna)",
+			"Metakarpofalangealledernas kollateralligament"
+		],
+		"pip_capsules_hand": [
+			"Fingrarnas mellanleders ledkapslar (PIP-lederna)",
+			"Proximala interfalangealledernas ledkapslar"
+		],
+		"dip_capsules_hand": [
+			"Fingertoppsledernas ledkapslar (DIP-lederna)",
+			"Distala interfalangealledernas ledkapslar"
+		],
+		"collateral_ip_hand": [
+			"Fingerledernas kollateralligament (IP-lederna)",
+			"Handens interfalangeala kollateralligament"
+		],
+		"palmar_ip_hand": [
+			"Fingerledernas palmara ligament (volarplattor)",
+			"Palmara interfalangealligament"
+		],
+		"hip_capsule": [
+			"Höftledens ledkapsel",
+			"Höftledens ledkapsel"
+		],
+		"iliofemoral_desc": [
+			"Nedåtgående delen av ligamentum iliofemorale (Y:ets inre skänkel)",
+			"Nedåtgående delen av ligamentum iliofemorale"
+		],
+		"iliofemoral_trans": [
+			"Tvärgående delen av ligamentum iliofemorale (Y:ets yttre skänkel)",
+			"Tvärgående delen av ligamentum iliofemorale"
+		],
+		"pubofemoral": [
+			"Ligamentum pubofemorale (från blygdbenet till lårbenet, under Y:et)",
+			"Ligamentum pubofemorale"
+		],
+		"ischiofemoral": [
+			"Ligamentum ischiofemorale (höftens baksida)",
+			"Ligamentum ischiofemorale"
+		],
+		"lig_head_femur": [
+			"Ligamentum capitis femoris (ligamentum teres)",
+			"Ligamentum capitis femoris"
+		],
+		"acetabular_labrum": [
+			"Labrum acetabuli (höftpannans kant)",
+			"Labrum acetabuli"
+		],
+		"transverse_acetabular": [
+			"Ligamentum transversum acetabuli (överbryggar pannans inskärning)",
+			"Ligamentum transversum acetabuli"
+		],
+		"frenula_capsulae": [
+			"Frenula capsulae (veck inne i höftkapseln)",
+			"Frenula capsulae"
+		],
+		"knee_capsule": [
+			"Knäledens ledkapsel",
+			"Knäledens ledkapsel"
+		],
+		"acl": [
+			"Ligamentum cruciatum anterius (främre korsbandet, ACL)",
+			"Ligamentum cruciatum anterius"
+		],
+		"pcl": [
+			"Ligamentum cruciatum posterius (bakre korsbandet, PCL)",
+			"Ligamentum cruciatum posterius"
+		],
+		"tcl_superficial": [
+			"Ytliga delen av ligamentum collaterale tibiale (MCL, det långa bandet)",
+			"Ytliga delen av ligamentum collaterale tibiale"
+		],
+		"tcl_deep": [
+			"Djupa delen av ligamentum collaterale tibiale (MCL, fäst vid menisken)",
+			"Djupa delen av ligamentum collaterale tibiale"
+		],
+		"fcl": [
+			"Ligamentum collaterale fibulare (laterala kollateralligamentet, LCL)",
+			"Ligamentum collaterale fibulare"
+		],
+		"medial_meniscus": [
+			"Mediala menisken (knäets inre brosk)",
+			"Mediala menisken"
+		],
+		"lateral_meniscus": [
+			"Laterala menisken (knäets yttre brosk)",
+			"Laterala menisken"
+		],
+		"transverse_knee": [
+			"Ligamentum transversum genus (förenar meniskerna framtill)",
+			"Ligamentum transversum genus"
+		],
+		"ant_meniscotibial_med": [
+			"Mediala meniskens främre meniskotibiala ligament"
+		],
+		"post_meniscotibial_med": [
+			"Mediala meniskens bakre meniskotibiala ligament"
+		],
+		"ant_meniscotibial_lat": [
+			"Laterala meniskens främre meniskotibiala ligament"
+		],
+		"post_meniscotibial_lat": [
+			"Laterala meniskens bakre meniskotibiala ligament"
+		],
+		"oblique_popliteal": [
+			"Ligamentum popliteum obliquum (knäets baksida, från semimembranosus)",
+			"Ligamentum popliteum obliquum"
+		],
+		"arcuate_popliteal": [
+			"Ligamentum popliteum arcuatum (välver sig över popliteus)",
+			"Ligamentum popliteum arcuatum"
+		],
+		"popliteofibular": [
+			"Ligamentum popliteofibulare"
+		],
+		"meniscopatellar": [
+			"Ligamentum meniscopatellare (från menisken till knäskålen)",
+			"Ligamentum meniscopatellare"
+		],
+		"infrapatellar_fat": [
+			"Infrapatellära fettkudden (Hoffas fettkudde)",
+			"Infrapatellära fettkudden"
+		],
+		"stf_capsule": [
+			"Övre tibiofibularledens ledkapsel",
+			"Övre tibiofibularledens ledkapsel"
+		],
+		"ant_fibular_head": [
+			"Ligamentum capitis fibulae anterius",
+			"Ligamentum capitis fibulae anterius"
+		],
+		"post_fibular_head": [
+			"Ligamentum capitis fibulae posterius",
+			"Ligamentum capitis fibulae posterius"
+		],
+		"iom_leg": [
+			"Membrana interossea cruris (hinnan mellan skenben och vadben)",
+			"Membrana interossea cruris"
+		],
+		"ant_tibiofibular": [
+			"Ligamentum tibiofibulare anterius (AITFL, ligamentet vid hög fotledsstukning)",
+			"Ligamentum tibiofibulare anterius"
+		],
+		"post_tibiofibular": [
+			"Ligamentum tibiofibulare posterius (PITFL)",
+			"Ligamentum tibiofibulare posterius"
+		],
+		"transverse_tibiofibular": [
+			"Ligamentum tibiofibulare transversum (djupt, bakom fotleden)",
+			"Ligamentum tibiofibulare transversum"
+		],
+		"atfl": [
+			"Ligamentum talofibulare anterius (ATFL, ligamentet vid vanlig fotledsstukning)",
+			"Ligamentum talofibulare anterius"
+		],
+		"cfl": [
+			"Ligamentum calcaneofibulare (CFL)",
+			"Ligamentum calcaneofibulare"
+		],
+		"ptfl": [
+			"Ligamentum talofibulare posterius (PTFL)",
+			"Ligamentum talofibulare posterius"
+		],
+		"tibionavicular": [
+			"Ligamentum tibionaviculare (deltaligamentets främre del)",
+			"Ligamentum tibionaviculare"
+		],
+		"tibiocalcaneal": [
+			"Ligamentum tibiocalcaneum (deltaligamentets mellersta del)",
+			"Ligamentum tibiocalcaneum"
+		],
+		"post_tibiotalar": [
+			"Ligamentum tibiotalare posterius (deltaligamentets bakre del)",
+			"Ligamentum tibiotalare posterius"
+		],
+		"talocalcaneal_io": [
+			"Ligamentum talocalcaneum interosseum (i sinus tarsi)",
+			"Ligamentum talocalcaneum interosseum"
+		],
+		"ant_talocalcaneal": [
+			"Ligamentum talocalcaneum anterius"
+		],
+		"lat_talocalcaneal": [
+			"Ligamentum talocalcaneum laterale"
+		],
+		"med_talocalcaneal": [
+			"Ligamentum talocalcaneum mediale"
+		],
+		"post_talocalcaneal": [
+			"Ligamentum talocalcaneum posterius"
+		],
+		"spring": [
+			"Ligamentum calcaneonaviculare plantare (springligamentet)",
+			"Ligamentum calcaneonaviculare plantare"
+		],
+		"long_plantar": [
+			"Ligamentum plantare longum (längs fotsulan)",
+			"Ligamentum plantare longum"
+		],
+		"short_plantar": [
+			"Ligamentum calcaneocuboideum plantare (korta plantara ligamentet)",
+			"Ligamentum calcaneocuboideum plantare"
+		],
+		"bifurcate_cn": [
+			"Calcaneonaviculara delen av ligamentum bifurcatum",
+			"Ligamentum calcaneonaviculare"
+		],
+		"bifurcate_cc": [
+			"Calcaneocuboida delen av ligamentum bifurcatum",
+			"Ligamentum calcaneocuboideum"
+		],
+		"dorsal_calcaneocuboid": [
+			"Ligamentum calcaneocuboideum dorsale"
+		],
+		"talonavicular": [
+			"Ligamentum talonaviculare (fotryggen)",
+			"Ligamentum talonaviculare"
+		],
+		"dorsal_cuboideonavicular": [
+			"Ligamentum cuboideonaviculare dorsale"
+		],
+		"plantar_cuboideonavicular": [
+			"Ligamentum cuboideonaviculare plantare"
+		],
+		"dorsal_cuneocuboid": [
+			"Ligamentum cuneocuboideum dorsale"
+		],
+		"plantar_cuneocuboid": [
+			"Ligamentum cuneocuboideum plantare"
+		],
+		"io_cuneocuboid": [
+			"Ligamentum cuneocuboideum interosseum"
+		],
+		"dorsal_cuneonavicular": [
+			"Ligamenta cuneonavicularia dorsalia"
+		],
+		"plantar_cuneonavicular": [
+			"Ligamenta cuneonavicularia plantaria"
+		],
+		"dorsal_intercuneiform": [
+			"Ligamenta intercuneiformia dorsalia"
+		],
+		"plantar_intercuneiform": [
+			"Ligamenta intercuneiformia plantaria"
+		],
+		"io_intercuneiform": [
+			"Ligamenta intercuneiformia interossea"
+		],
+		"dorsal_tmt": [
+			"Ligamenta tarsometatarsalia dorsalia"
+		],
+		"plantar_tmt": [
+			"Ligamenta tarsometatarsalia plantaria"
+		],
+		"lisfranc": [
+			"Ligamenta cuneometatarsalia interossea (Lisfrancligamentet och dess grannar)",
+			"Ligamenta cuneometatarsalia interossea"
+		],
+		"dorsal_metatarsal": [
+			"Ligamenta metatarsalia dorsalia"
+		],
+		"plantar_metatarsal": [
+			"Ligamenta metatarsalia plantaria"
+		],
+		"io_metatarsal": [
+			"Ligamenta metatarsalia interossea"
+		],
+		"deep_transverse_metatarsal": [
+			"Ligamentum metatarsale transversum profundum (binder ihop trampdynan)",
+			"Ligamentum metatarsale transversum profundum"
+		],
+		"intersesamoid": [
+			"Ligamentum intersesamoideum (mellan stortåns sesamben)",
+			"Ligamentum intersesamoideum"
+		],
+		"mtp_capsules": [
+			"Tåbasledernas ledkapslar (MTP-lederna)",
+			"Metatarsofalangealledernas ledkapslar"
+		],
+		"collateral_mtp": [
+			"Tåbasledernas kollateralligament (MTP-lederna)",
+			"Metatarsofalangealledernas kollateralligament"
+		],
+		"plantar_mtp": [
+			"Tåbasledernas plantara ligament (plantarplattor)",
+			"Metatarsofalangealledernas plantara ligament"
+		],
+		"ip_capsule_great_toe": [
+			"Stortåledens ledkapsel (IP-leden)",
+			"Stortåns interfalangealleds ledkapsel"
+		],
+		"pip_capsules_foot": [
+			"Tårnas mellanleders ledkapslar (PIP-lederna)",
+			"Fotens proximala interfalangealleders ledkapslar"
+		],
+		"dip_capsules_foot": [
+			"Tåspetsledernas ledkapslar (DIP-lederna)",
+			"Fotens distala interfalangealleders ledkapslar"
+		],
+		"collateral_ip_foot": [
+			"Tåledernas kollateralligament (IP-lederna)",
+			"Fotens interfalangeala kollateralligament"
+		],
+		"plantar_ip_foot": [
+			"Tåledernas plantara ligament (plantarplattor)",
+			"Fotens plantara interfalangealligament"
+		]
+	},
+	"groups": {
+		"tmj_capsule": [
+			"Käkledens ledkapsel (TMJ-kapseln)",
+			"Käkledens ledkapsel"
+		],
+		"tmj_disc": [
+			"Käkledens ledskiva (TMJ-disken)",
+			"Käkledens ledskiva"
+		],
+		"lateral_tm": [
+			"Ligamentum laterale (käkledens yttre ligament)",
+			"Ligamentum laterale (käkleden)"
+		],
+		"sphenomandibular": [
+			"Ligamentum sphenomandibulare (käkens inre ligament)",
+			"Ligamentum sphenomandibulare"
+		],
+		"stylomandibular": [
+			"Ligamentum stylomandibulare (från processus styloideus till käkvinkeln)",
+			"Ligamentum stylomandibulare"
+		],
+		"pterygospinous": [
+			"Ligamentum pterygospinale"
+		],
+		"stylohyoid_lig": [
+			"Ligamentum stylohyoideum (från processus styloideus till tungbenet)",
+			"Ligamentum stylohyoideum"
+		],
+		"thyrohyoid_membrane": [
+			"Membrana thyrohyoidea"
+		],
+		"median_cricothyroid": [
+			"Ligamentum cricothyroideum medianum (krikotyroidmembranet)",
+			"Ligamentum cricothyroideum medianum"
+		],
+		"quadrangular_membrane": [
+			"Membrana quadrangularis (inne i struphuvudet)",
+			"Membrana quadrangularis"
+		],
+		"cricopharyngeal_lig": [
+			"Ligamentum cricopharyngeum (bakom ringbrosket)",
+			"Ligamentum cricopharyngeum"
+		],
+		"all": [
+			"Ligamentum longitudinale anterius (ryggradens framsida)",
+			"Ligamentum longitudinale anterius"
+		],
+		"pll": [
+			"Ligamentum longitudinale posterius (inne i ryggmärgskanalen)",
+			"Ligamentum longitudinale posterius"
+		],
+		"ligamenta_flava": [
+			"Ligamenta flava (gula ligament)",
+			"Ligamenta flava"
+		],
+		"interspinous": [
+			"Ligamenta interspinalia (mellan taggutskotten)",
+			"Ligamenta interspinalia"
+		],
+		"supraspinous": [
+			"Ligamentum supraspinale (längs taggutskottens spetsar)",
+			"Ligamentum supraspinale"
+		],
+		"nuchal": [
+			"Ligamentum nuchae (nackbandet)",
+			"Ligamentum nuchae"
+		],
+		"iv_disc": [
+			"Mellankotskiva (disk)",
+			"Mellankotskiva"
+		],
+		"nucleus_pulposus": [
+			"Nucleus pulposus (diskens geléartade kärna)",
+			"Nucleus pulposus"
+		],
+		"sacrococcygeal": [
+			"Symphysis sacrococcygea (svanskotans led)",
+			"Symphysis sacrococcygea"
+		],
+		"intercornual": [
+			"Ligamentum intercornuale (från sakralhornet till coccygealhornet)",
+			"Ligamentum intercornuale"
+		],
+		"radiate_rib": [
+			"Ligamentum capitis costae radiatum",
+			"Ligamentum capitis costae radiatum"
+		],
+		"intraarticular_rib": [
+			"Ligamentum capitis costae intraarticulare",
+			"Ligamentum capitis costae intraarticulare"
+		],
+		"costotransverse": [
+			"Ligamenta costotransversaria (från revbenet till tvärutskottet)",
+			"Ligamenta costotransversaria"
+		],
+		"ext_intercostal_membrane": [
+			"Membrana intercostalis externa (främre delen av revbensmellanrummen)",
+			"Membrana intercostalis externa"
+		],
+		"int_intercostal_membrane": [
+			"Membrana intercostalis interna (bakre delen av revbensmellanrummen)",
+			"Membrana intercostalis interna"
+		],
+		"ant_si": [
+			"Ligamentum sacroiliacum anterius"
+		],
+		"post_si": [
+			"Ligamentum sacroiliacum posterius"
+		],
+		"interosseous_si": [
+			"Ligamentum sacroiliacum interosseum (djupt, det starkaste)",
+			"Ligamentum sacroiliacum interosseum"
+		],
+		"sacrotuberous": [
+			"Ligamentum sacrotuberale (från korsbenet till sittbensknölen)",
+			"Ligamentum sacrotuberale"
+		],
+		"sacrospinous": [
+			"Ligamentum sacrospinale (från korsbenet till spina ischiadica)",
+			"Ligamentum sacrospinale"
+		],
+		"iliolumbar": [
+			"Ligamentum iliolumbale (från L5 till höftbenet)",
+			"Ligamentum iliolumbale"
+		],
+		"pubic_symphysis": [
+			"Blygdbensfogen"
+		],
+		"obturator_membrane": [
+			"Membrana obturatoria (täcker höftbenets fönster)",
+			"Membrana obturatoria"
+		],
+		"sc_capsule": [
+			"Sternoklavikularledens ledkapsel",
+			"Sternoklavikularledens ledkapsel"
+		],
+		"ant_sc": [
+			"Ligamentum sternoclaviculare anterius"
+		],
+		"post_sc": [
+			"Ligamentum sternoclaviculare posterius"
+		],
+		"interclavicular": [
+			"Ligamentum interclaviculare"
+		],
+		"costoclavicular": [
+			"Ligamentum costoclaviculare (från första revbenet till nyckelbenet)",
+			"Ligamentum costoclaviculare"
+		],
+		"sc_disc": [
+			"Sternoklavikularledens ledskiva",
+			"Sternoklavikularledens ledskiva"
+		],
+		"ac_lig": [
+			"Ligamentum acromioclaviculare (AC-ligamentet)",
+			"Ligamentum acromioclaviculare"
+		],
+		"ac_capsule": [
+			"Akromioklavikularledens ledkapsel",
+			"Akromioklavikularledens ledkapsel"
+		],
+		"ac_disc": [
+			"Akromioklavikularledens ledskiva",
+			"Akromioklavikularledens ledskiva"
+		],
+		"coracoclavicular": [
+			"Ligamentum coracoclaviculare (conoideum + trapezoideum)",
+			"Ligamentum coracoclaviculare"
+		],
+		"coracoacromial": [
+			"Ligamentum coracoacromiale (taket över axelleden)",
+			"Ligamentum coracoacromiale"
+		],
+		"sup_transverse_scapular": [
+			"Ligamentum transversum scapulae superius (överbryggar incisura scapulae)",
+			"Ligamentum transversum scapulae superius"
+		],
+		"inf_transverse_scapular": [
+			"Ligamentum transversum scapulae inferius (spinoglenoidala ligamentet)",
+			"Ligamentum transversum scapulae inferius"
+		],
+		"gh_capsule": [
+			"Axelledens ledkapsel",
+			"Axelledens ledkapsel"
+		],
+		"glenohumeral_ligs": [
+			"Ligamenta glenohumeralia (axelkapselns framsida)",
+			"Ligamenta glenohumeralia"
+		],
+		"coracohumeral": [
+			"Ligamentum coracohumerale (från korakoidutskottet till överarmsbenets huvud)",
+			"Ligamentum coracohumerale"
+		],
+		"transverse_humeral": [
+			"Ligamentum transversum humeri (håller bicepssenan i sin fåra)",
+			"Ligamentum transversum humeri"
+		],
+		"glenoid_labrum": [
+			"Labrum glenoidale (axelpannans kant)",
+			"Labrum glenoidale"
+		],
+		"elbow_capsule": [
+			"Armbågsledens ledkapsel",
+			"Armbågsledens ledkapsel"
+		],
+		"ucl_elbow": [
+			"Ligamentum collaterale ulnare (armbågen, UCL, Tommy John-ligamentet)",
+			"Ligamentum collaterale ulnare (armbågen)"
+		],
+		"rcl_elbow": [
+			"Ligamentum collaterale radiale (armbågen, RCL)",
+			"Ligamentum collaterale radiale (armbågen)"
+		],
+		"annular": [
+			"Ligamentum anulare radii (ringen runt strålbenshuvudet)",
+			"Ligamentum anulare radii"
+		],
+		"quadrate": [
+			"Ligamentum quadratum (under ligamentum anulare)",
+			"Ligamentum quadratum"
+		],
+		"oblique_cord": [
+			"Chorda obliqua (från armbågsbenet till strålbenet, nedanför armbågen)",
+			"Chorda obliqua"
+		],
+		"iom_forearm": [
+			"Membrana interossea antebrachii (hinnan mellan strålben och armbågsben)",
+			"Membrana interossea antebrachii"
+		],
+		"druj_disc": [
+			"Handledens ledskiva (TFCC, triangulära fibrobrosket)",
+			"Distala radioulnarledens ledskiva"
+		],
+		"palmar_radioulnar": [
+			"Ligamentum radioulnare palmare"
+		],
+		"dorsal_radioulnar": [
+			"Ligamentum radioulnare dorsale"
+		],
+		"radiocarpal_capsule": [
+			"Handledens ledkapsel",
+			"Radiokarpalledens ledkapsel"
+		],
+		"palmar_radiocarpal": [
+			"Ligamentum radiocarpale palmare"
+		],
+		"dorsal_radiocarpal": [
+			"Ligamentum radiocarpale dorsale"
+		],
+		"rcl_wrist": [
+			"Ligamentum collaterale carpi radiale (tumsidan)",
+			"Ligamentum collaterale carpi radiale"
+		],
+		"ucl_wrist": [
+			"Ligamentum collaterale carpi ulnare (lillfingersidan)",
+			"Ligamentum collaterale carpi ulnare"
+		],
+		"palmar_ulnocarpal": [
+			"Ligamentum ulnocarpale palmare"
+		],
+		"dorsal_ulnocarpal": [
+			"Ligamentum ulnocarpale dorsale"
+		],
+		"radiate_carpal": [
+			"Ligamentum carpi radiatum (strålar ut från os capitatum)",
+			"Ligamentum carpi radiatum"
+		],
+		"dorsal_intercarpal": [
+			"Ligamenta intercarpalia dorsalia"
+		],
+		"palmar_intercarpal": [
+			"Ligamenta intercarpalia palmaria"
+		],
+		"interosseous_intercarpal": [
+			"Ligamenta intercarpalia interossea (mellan handlovsbenen)",
+			"Ligamenta intercarpalia interossea"
+		],
+		"pisiform_ligs": [
+			"Ligamentum pisohamatum och ligamentum pisometacarpale"
+		],
+		"cmc_ligs": [
+			"Ligamenta carpometacarpalia"
+		],
+		"intermetacarpal": [
+			"Ligamenta intermetacarpalia"
+		],
+		"deep_transverse_metacarpal": [
+			"Ligamentum metacarpale transversum profundum (binder ihop knogarna)",
+			"Ligamentum metacarpale transversum profundum"
+		],
+		"mcp_capsules": [
+			"Knogledernas ledkapslar (MCP-lederna)",
+			"Metakarpofalangealledernas ledkapslar"
+		],
+		"collateral_mcp": [
+			"Knogledernas kollateralligament (MCP-lederna)",
+			"Metakarpofalangealledernas kollateralligament"
+		],
+		"pip_capsules_hand": [
+			"Fingrarnas mellanleders ledkapslar (PIP-lederna)",
+			"Proximala interfalangealledernas ledkapslar"
+		],
+		"dip_capsules_hand": [
+			"Fingertoppsledernas ledkapslar (DIP-lederna)",
+			"Distala interfalangealledernas ledkapslar"
+		],
+		"collateral_ip_hand": [
+			"Fingerledernas kollateralligament (IP-lederna)",
+			"Handens interfalangeala kollateralligament"
+		],
+		"palmar_ip_hand": [
+			"Fingerledernas palmara ligament (volarplattor)",
+			"Palmara interfalangealligament"
+		],
+		"hip_capsule": [
+			"Höftledens ledkapsel",
+			"Höftledens ledkapsel"
+		],
+		"iliofemoral": [
+			"Ligamentum iliofemorale (Y-ligamentet)",
+			"Ligamentum iliofemorale"
+		],
+		"pubofemoral": [
+			"Ligamentum pubofemorale (från blygdbenet till lårbenet, under Y:et)",
+			"Ligamentum pubofemorale"
+		],
+		"ischiofemoral": [
+			"Ligamentum ischiofemorale (höftens baksida)",
+			"Ligamentum ischiofemorale"
+		],
+		"lig_head_femur": [
+			"Ligamentum capitis femoris (ligamentum teres)",
+			"Ligamentum capitis femoris"
+		],
+		"acetabular_labrum": [
+			"Labrum acetabuli (höftpannans kant)",
+			"Labrum acetabuli"
+		],
+		"transverse_acetabular": [
+			"Ligamentum transversum acetabuli (överbryggar pannans inskärning)",
+			"Ligamentum transversum acetabuli"
+		],
+		"frenula_capsulae": [
+			"Frenula capsulae (veck inne i höftkapseln)",
+			"Frenula capsulae"
+		],
+		"knee_capsule": [
+			"Knäledens ledkapsel",
+			"Knäledens ledkapsel"
+		],
+		"acl": [
+			"Ligamentum cruciatum anterius (främre korsbandet, ACL)",
+			"Ligamentum cruciatum anterius"
+		],
+		"pcl": [
+			"Ligamentum cruciatum posterius (bakre korsbandet, PCL)",
+			"Ligamentum cruciatum posterius"
+		],
+		"tibial_collateral": [
+			"Ligamentum collaterale tibiale (mediala kollateralligamentet, MCL)",
+			"Ligamentum collaterale tibiale"
+		],
+		"fcl": [
+			"Ligamentum collaterale fibulare (laterala kollateralligamentet, LCL)",
+			"Ligamentum collaterale fibulare"
+		],
+		"medial_meniscus": [
+			"Mediala menisken (knäets inre brosk)",
+			"Mediala menisken"
+		],
+		"lateral_meniscus": [
+			"Laterala menisken (knäets yttre brosk)",
+			"Laterala menisken"
+		],
+		"transverse_knee": [
+			"Ligamentum transversum genus (förenar meniskerna framtill)",
+			"Ligamentum transversum genus"
+		],
+		"meniscotibial": [
+			"Ligamenta meniscotibialia (koronarligamenten)",
+			"Ligamenta meniscotibialia"
+		],
+		"oblique_popliteal": [
+			"Ligamentum popliteum obliquum (knäets baksida, från semimembranosus)",
+			"Ligamentum popliteum obliquum"
+		],
+		"arcuate_popliteal": [
+			"Ligamentum popliteum arcuatum (välver sig över popliteus)",
+			"Ligamentum popliteum arcuatum"
+		],
+		"popliteofibular": [
+			"Ligamentum popliteofibulare"
+		],
+		"meniscopatellar": [
+			"Ligamentum meniscopatellare (från menisken till knäskålen)",
+			"Ligamentum meniscopatellare"
+		],
+		"infrapatellar_fat": [
+			"Infrapatellära fettkudden (Hoffas fettkudde)",
+			"Infrapatellära fettkudden"
+		],
+		"stf_capsule": [
+			"Övre tibiofibularledens ledkapsel",
+			"Övre tibiofibularledens ledkapsel"
+		],
+		"fibular_head_ligs": [
+			"Vadbenshuvudets ligament",
+			"Ligamenta capitis fibulae anterius et posterius"
+		],
+		"iom_leg": [
+			"Membrana interossea cruris (hinnan mellan skenben och vadben)",
+			"Membrana interossea cruris"
+		],
+		"ant_tibiofibular": [
+			"Ligamentum tibiofibulare anterius (AITFL, ligamentet vid hög fotledsstukning)",
+			"Ligamentum tibiofibulare anterius"
+		],
+		"post_tibiofibular": [
+			"Ligamentum tibiofibulare posterius (PITFL)",
+			"Ligamentum tibiofibulare posterius"
+		],
+		"transverse_tibiofibular": [
+			"Ligamentum tibiofibulare transversum (djupt, bakom fotleden)",
+			"Ligamentum tibiofibulare transversum"
+		],
+		"atfl": [
+			"Ligamentum talofibulare anterius (ATFL, ligamentet vid vanlig fotledsstukning)",
+			"Ligamentum talofibulare anterius"
+		],
+		"cfl": [
+			"Ligamentum calcaneofibulare (CFL)",
+			"Ligamentum calcaneofibulare"
+		],
+		"ptfl": [
+			"Ligamentum talofibulare posterius (PTFL)",
+			"Ligamentum talofibulare posterius"
+		],
+		"deltoid": [
+			"Ligamentum deltoideum (fotledens mediala ligament)",
+			"Ligamentum collaterale mediale (fotleden)"
+		],
+		"talocalcaneal_io": [
+			"Ligamentum talocalcaneum interosseum (i sinus tarsi)",
+			"Ligamentum talocalcaneum interosseum"
+		],
+		"talocalcaneal_ligs": [
+			"Ligamenta talocalcanea"
+		],
+		"spring": [
+			"Ligamentum calcaneonaviculare plantare (springligamentet)",
+			"Ligamentum calcaneonaviculare plantare"
+		],
+		"long_plantar": [
+			"Ligamentum plantare longum (längs fotsulan)",
+			"Ligamentum plantare longum"
+		],
+		"short_plantar": [
+			"Ligamentum calcaneocuboideum plantare (korta plantara ligamentet)",
+			"Ligamentum calcaneocuboideum plantare"
+		],
+		"bifurcate": [
+			"Ligamentum bifurcatum"
+		],
+		"dorsal_calcaneocuboid": [
+			"Ligamentum calcaneocuboideum dorsale"
+		],
+		"talonavicular": [
+			"Ligamentum talonaviculare (fotryggen)",
+			"Ligamentum talonaviculare"
+		],
+		"cuboideonavicular": [
+			"Ligamenta cuboideonavicularia"
+		],
+		"cuneocuboid": [
+			"Ligamenta cuneocuboidea"
+		],
+		"cuneonavicular": [
+			"Ligamenta cuneonavicularia"
+		],
+		"intercuneiform": [
+			"Ligamenta intercuneiformia"
+		],
+		"tmt_ligs": [
+			"Ligamenta tarsometatarsalia"
+		],
+		"lisfranc": [
+			"Ligamenta cuneometatarsalia interossea (Lisfrancligamentet och dess grannar)",
+			"Ligamenta cuneometatarsalia interossea"
+		],
+		"intermetatarsal": [
+			"Ligamenta intermetatarsalia"
+		],
+		"deep_transverse_metatarsal": [
+			"Ligamentum metatarsale transversum profundum (binder ihop trampdynan)",
+			"Ligamentum metatarsale transversum profundum"
+		],
+		"intersesamoid": [
+			"Ligamentum intersesamoideum (mellan stortåns sesamben)",
+			"Ligamentum intersesamoideum"
+		],
+		"mtp_capsules": [
+			"Tåbasledernas ledkapslar (MTP-lederna)",
+			"Metatarsofalangealledernas ledkapslar"
+		],
+		"collateral_mtp": [
+			"Tåbasledernas kollateralligament (MTP-lederna)",
+			"Metatarsofalangealledernas kollateralligament"
+		],
+		"plantar_mtp": [
+			"Tåbasledernas plantara ligament (plantarplattor)",
+			"Metatarsofalangealledernas plantara ligament"
+		],
+		"ip_capsule_great_toe": [
+			"Stortåledens ledkapsel (IP-leden)",
+			"Stortåns interfalangealleds ledkapsel"
+		],
+		"pip_capsules_foot": [
+			"Tårnas mellanleders ledkapslar (PIP-lederna)",
+			"Fotens proximala interfalangealleders ledkapslar"
+		],
+		"dip_capsules_foot": [
+			"Tåspetsledernas ledkapslar (DIP-lederna)",
+			"Fotens distala interfalangealleders ledkapslar"
+		],
+		"collateral_ip_foot": [
+			"Tåledernas kollateralligament (IP-lederna)",
+			"Fotens interfalangeala kollateralligament"
+		],
+		"plantar_ip_foot": [
+			"Tåledernas plantara ligament (plantarplattor)",
+			"Fotens plantara interfalangealligament"
+		]
+	},
+	"regions": {
+		"head": "Huvud och hals",
+		"torso": "Bål",
+		"arm": "Arm",
+		"leg": "Ben"
+	},
+	"subs": {
+		"jaw": "Käke",
+		"throat": "Strupe",
+		"spine": "Ryggrad",
+		"ribs": "Revben",
+		"pelvis": "Bäcken",
+		"shoulder": "Axel",
+		"elbow": "Armbåge",
+		"wrist": "Handled",
+		"hand": "Hand",
+		"hip": "Höft",
+		"knee": "Knä",
+		"ankle": "Fotled",
+		"foot": "Fot"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Höger hjässben",
+		"b_parietal_bone_l": "Vänster hjässben",
+		"b_frontal_bone": "Pannben",
+		"b_occipital_bone": "Nackben",
+		"b_sphenoid_bone": "Kilben",
+		"b_temporal_bone_r": "Höger tinningben",
+		"b_ethmoid_bone": "Silben",
+		"b_inferior_nasal_concha_bone_r": "Höger nedre näsmussla",
+		"b_lacrimal_bone_r": "Höger tårben",
+		"b_nasal_bone_r": "Höger näsben",
+		"b_maxilla_r": "Höger överkäksben",
+		"b_palatine_bone_r": "Höger gomben",
+		"b_zygomatic_bone_r": "Höger okben",
+		"b_mandible": "Underkäke",
+		"b_hyoid_bone": "Tungben",
+		"b_malleus_r": "Höger hammare",
+		"b_incus_r": "Höger städ",
+		"b_stapes_r": "Höger stigbygel",
+		"t_upper_medial_incisor_r": "Höger mittre framtand i överkäken",
+		"t_upper_lateral_incisor_r": "Höger lateral framtand i överkäken",
+		"t_upper_canine_r": "Höger hörntand i överkäken",
+		"t_lower_medial_incisor_r": "Höger mittre framtand i underkäken",
+		"t_lower_lateral_incisor_r": "Höger lateral framtand i underkäken",
+		"t_lower_canine_r": "Höger hörntand i underkäken",
+		"t_upper_first_premolar_r": "Höger första premolar i överkäken",
+		"t_upper_second_premolar_r": "Höger andra premolar i överkäken",
+		"t_upper_first_molar_tooth_r": "Höger första molar i överkäken",
+		"t_upper_second_molar_tooth_r": "Höger andra molar i överkäken",
+		"t_lower_first_premolar_r": "Höger första premolar i underkäken",
+		"t_lower_second_premolar_r": "Höger andra premolar i underkäken",
+		"t_lower_first_molar_tooth_r": "Höger första molar i underkäken",
+		"t_lower_second_molar_tooth_r": "Höger andra molar i underkäken",
+		"c_major_alar_cartilage_r": "Höger stort näsvingebrosk",
+		"c_lateral_process_of_nasal_septal_cartilage_r": "Höger sidoutskott av nässkiljeväggsbrosket",
+		"c_nasal_septal_cartilage": "Nässkiljeväggsbrosk",
+		"c_thyroid_cartilage": "Sköldbrosk",
+		"c_cricoid_cartilage": "Ringbrosk",
+		"c_arytenoid_cartilage_r": "Höger kannbrosk",
+		"c_corniculate_cartilage_r": "Höger cartilago corniculata",
+		"b_atlas_c1": "Atlas (C1)",
+		"b_vertebra_c6": "Halskota C6",
+		"b_vertebra_c3": "Halskota C3",
+		"b_vertebra_c5": "Halskota C5",
+		"b_vertebra_c7": "Halskota C7",
+		"b_vertebra_c4": "Halskota C4",
+		"b_vertebra_t2": "Bröstkota T2",
+		"b_vertebra_t3": "Bröstkota T3",
+		"b_vertebra_t4": "Bröstkota T4",
+		"b_vertebra_t5": "Bröstkota T5",
+		"b_vertebra_t6": "Bröstkota T6",
+		"b_vertebra_t7": "Bröstkota T7",
+		"b_vertebra_t9": "Bröstkota T9",
+		"b_vertebra_t10": "Bröstkota T10",
+		"b_vertebra_t11": "Bröstkota T11",
+		"b_vertebra_t12": "Bröstkota T12",
+		"b_vertebra_t8": "Bröstkota T8",
+		"b_vertebra_t1": "Bröstkota T1",
+		"b_vertebra_l1": "Ländkota L1",
+		"b_vertebra_l2": "Ländkota L2",
+		"b_vertebra_l4": "Ländkota L4",
+		"b_vertebra_l5": "Ländkota L5",
+		"b_vertebra_l3": "Ländkota L3",
+		"b_coccyx": "Svanskota",
+		"b_fifth_rib_r": "Höger revben 5",
+		"b_first_rib_r": "Höger revben 1",
+		"b_fourth_rib_r": "Höger revben 4",
+		"b_second_rib_r": "Höger revben 2",
+		"b_seventh_rib_r": "Höger revben 7",
+		"b_sixth_rib_r": "Höger revben 6",
+		"b_third_rib_r": "Höger revben 3",
+		"b_eleventh_rib_r": "Höger revben 11",
+		"b_twelfth_rib_r": "Höger revben 12",
+		"b_eighth_rib_r": "Höger revben 8",
+		"b_ninth_rib_r": "Höger revben 9",
+		"b_tenth_rib_r": "Höger revben 10",
+		"b_manubrium_of_sternum": "Bröstbenshandtaget",
+		"b_xiphoid_process": "Svärdsutskottet",
+		"b_body_of_sternum": "Bröstbenets kropp",
+		"c_costal_cartilage_of_first_rib_r": "Höger revbensbrosk 1",
+		"c_costal_cartilage_of_second_rib_r": "Höger revbensbrosk 2",
+		"c_costal_cartilage_of_third_rib_r": "Höger revbensbrosk 3",
+		"c_costal_cartilage_of_fourth_rib_r": "Höger revbensbrosk 4",
+		"c_costal_cartilage_of_fifth_rib_r": "Höger revbensbrosk 5",
+		"c_costal_cartilage_of_sixth_rib_r": "Höger revbensbrosk 6",
+		"c_costal_cartilage_of_seventh_rib_r": "Höger revbensbrosk 7",
+		"c_costal_cartilage_of_eighth_rib_r": "Höger revbensbrosk 8",
+		"c_costal_cartilage_of_tenth_rib_r": "Höger revbensbrosk 10",
+		"c_costal_cartilage_of_ninth_rib_r": "Höger revbensbrosk 9",
+		"b_clavicle_r": "Höger nyckelben",
+		"b_humerus_r": "Höger överarmsben",
+		"b_patella_r": "Höger knäskål",
+		"b_talus_r": "Höger språngben",
+		"b_calcaneus_r": "Höger hälben",
+		"b_navicular_bone_r": "Höger båtben (fot)",
+		"b_cuboid_bone_r": "Höger tärningsben",
+		"b_intermediate_cuneiform_bone_r": "Höger mellersta kilben",
+		"b_lateral_cuneiform_bone_r": "Höger yttre kilben",
+		"b_medial_cuneiform_bone_r": "Höger inre kilben",
+		"b_first_metatarsal_bone_r": "Höger mellanfotsben 1",
+		"b_fifth_metatarsal_bone_r": "Höger mellanfotsben 5",
+		"b_second_metatarsal_bone_r": "Höger mellanfotsben 2",
+		"b_third_metatarsal_bone_r": "Höger mellanfotsben 3",
+		"b_fourth_metatarsal_bone_r": "Höger mellanfotsben 4",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Höger distal falang i tå 5",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Höger distal falang i tå 1",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Höger distal falang i tå 4",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Höger distal falang i tå 2",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Höger distal falang i tå 3",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Höger mellersta falang i tå 2",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Höger mellersta falang i tå 3",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Höger mellersta falang i tå 4",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Höger mellersta falang i tå 5",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Höger proximal falang i tå 1",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Höger proximal falang i tå 2",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Höger proximal falang i tå 3",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Höger proximal falang i tå 4",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Höger proximal falang i tå 5",
+		"b_sesamoid_bones_of_foot_r": "Höger sesamben i foten",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Höger distal falang i finger 1",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Höger distal falang i finger 2",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Höger distal falang i finger 3",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Höger distal falang i finger 4",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Höger distal falang i finger 5",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Höger mellersta falang i finger 2",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Höger mellersta falang i finger 3",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Höger mellersta falang i finger 4",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Höger mellersta falang i finger 5",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Höger proximal falang i finger 1",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Höger proximal falang i finger 2",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Höger proximal falang i finger 3",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Höger proximal falang i finger 4",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Höger proximal falang i finger 5",
+		"b_first_metacarpal_bone_r": "Höger mellanhandsben 1",
+		"b_second_metacarpal_bone_r": "Höger mellanhandsben 2",
+		"b_third_metacarpal_bone_r": "Höger mellanhandsben 3",
+		"b_fourth_metacarpal_bone_r": "Höger mellanhandsben 4",
+		"b_fifth_metacarpal_bone_r": "Höger mellanhandsben 5",
+		"b_capitate_bone_r": "Höger huvudben",
+		"b_hamate_bone_r": "Höger hakben",
+		"b_lunate_bone_r": "Höger månben",
+		"b_pisiform_bone_r": "Höger ärtben",
+		"b_scaphoid_bone_r": "Höger båtben (hand)",
+		"b_trapezium_bone_r": "Höger stort mångkantsben",
+		"b_trapezoid_bone_r": "Höger litet mångkantsben",
+		"b_triquetrum_bone_r": "Höger trekantsben",
+		"b_axis_c2": "Axis (C2)",
+		"b_scapula_r": "Höger skulderblad",
+		"b_radius_r": "Höger strålben",
+		"b_ulna_r": "Höger armbågsben",
+		"b_femur_r": "Höger lårben",
+		"b_hip_bone_r": "Höger höftben",
+		"b_tibia_r": "Höger skenben",
+		"b_fibula_r": "Höger vadben",
+		"b_sacrum": "Korsben",
+		"b_temporal_bone_l": "Vänster tinningben",
+		"b_inferior_nasal_concha_bone_l": "Vänster nedre näsmussla",
+		"b_lacrimal_bone_l": "Vänster tårben",
+		"b_nasal_bone_l": "Vänster näsben",
+		"b_vomer": "Plogben",
+		"b_maxilla_l": "Vänster överkäksben",
+		"b_palatine_bone_l": "Vänster gomben",
+		"b_zygomatic_bone_l": "Vänster okben",
+		"b_malleus_l": "Vänster hammare",
+		"b_incus_l": "Vänster städ",
+		"b_stapes_l": "Vänster stigbygel",
+		"t_upper_medial_incisor_l": "Vänster mittre framtand i överkäken",
+		"t_upper_lateral_incisor_l": "Vänster lateral framtand i överkäken",
+		"t_upper_canine_l": "Vänster hörntand i överkäken",
+		"t_lower_medial_incisor_l": "Vänster mittre framtand i underkäken",
+		"t_lower_lateral_incisor_l": "Vänster lateral framtand i underkäken",
+		"t_lower_canine_l": "Vänster hörntand i underkäken",
+		"t_upper_first_premolar_l": "Vänster första premolar i överkäken",
+		"t_upper_second_premolar_l": "Vänster andra premolar i överkäken",
+		"t_upper_first_molar_tooth_l": "Vänster första molar i överkäken",
+		"t_upper_second_molar_tooth_l": "Vänster andra molar i överkäken",
+		"t_lower_first_premolar_l": "Vänster första premolar i underkäken",
+		"t_lower_second_premolar_l": "Vänster andra premolar i underkäken",
+		"t_lower_first_molar_tooth_l": "Vänster första molar i underkäken",
+		"t_lower_second_molar_tooth_l": "Vänster andra molar i underkäken",
+		"c_major_alar_cartilage_l": "Vänster stort näsvingebrosk",
+		"c_lateral_process_of_nasal_septal_cartilage_l": "Vänster sidoutskott av nässkiljeväggsbrosket",
+		"c_arytenoid_cartilage_l": "Vänster kannbrosk",
+		"c_corniculate_cartilage_l": "Vänster cartilago corniculata",
+		"b_fifth_rib_l": "Vänster revben 5",
+		"b_first_rib_l": "Vänster revben 1",
+		"b_fourth_rib_l": "Vänster revben 4",
+		"b_second_rib_l": "Vänster revben 2",
+		"b_seventh_rib_l": "Vänster revben 7",
+		"b_sixth_rib_l": "Vänster revben 6",
+		"b_third_rib_l": "Vänster revben 3",
+		"b_eleventh_rib_l": "Vänster revben 11",
+		"b_twelfth_rib_l": "Vänster revben 12",
+		"b_ninth_rib_l": "Vänster revben 9",
+		"b_tenth_rib_l": "Vänster revben 10",
+		"c_costal_cartilage_of_first_rib_l": "Vänster revbensbrosk 1",
+		"c_costal_cartilage_of_second_rib_l": "Vänster revbensbrosk 2",
+		"c_costal_cartilage_of_third_rib_l": "Vänster revbensbrosk 3",
+		"c_costal_cartilage_of_fourth_rib_l": "Vänster revbensbrosk 4",
+		"c_costal_cartilage_of_fifth_rib_l": "Vänster revbensbrosk 5",
+		"c_costal_cartilage_of_sixth_rib_l": "Vänster revbensbrosk 6",
+		"c_costal_cartilage_of_seventh_rib_l": "Vänster revbensbrosk 7",
+		"c_costal_cartilage_of_eighth_rib_l": "Vänster revbensbrosk 8",
+		"c_costal_cartilage_of_tenth_rib_l": "Vänster revbensbrosk 10",
+		"c_costal_cartilage_of_ninth_rib_l": "Vänster revbensbrosk 9",
+		"b_clavicle_l": "Vänster nyckelben",
+		"b_humerus_l": "Vänster överarmsben",
+		"b_patella_l": "Vänster knäskål",
+		"b_talus_l": "Vänster språngben",
+		"b_calcaneus_l": "Vänster hälben",
+		"b_navicular_bone_l": "Vänster båtben (fot)",
+		"b_cuboid_bone_l": "Vänster tärningsben",
+		"b_intermediate_cuneiform_bone_l": "Vänster mellersta kilben",
+		"b_lateral_cuneiform_bone_l": "Vänster yttre kilben",
+		"b_medial_cuneiform_bone_l": "Vänster inre kilben",
+		"b_first_metatarsal_bone_l": "Vänster mellanfotsben 1",
+		"b_fifth_metatarsal_bone_l": "Vänster mellanfotsben 5",
+		"b_second_metatarsal_bone_l": "Vänster mellanfotsben 2",
+		"b_third_metatarsal_bone_l": "Vänster mellanfotsben 3",
+		"b_fourth_metatarsal_bone_l": "Vänster mellanfotsben 4",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Vänster distal falang i tå 5",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Vänster distal falang i tå 1",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Vänster distal falang i tå 4",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Vänster distal falang i tå 2",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Vänster distal falang i tå 3",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Vänster mellersta falang i tå 2",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Vänster mellersta falang i tå 3",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Vänster mellersta falang i tå 4",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Vänster mellersta falang i tå 5",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Vänster proximal falang i tå 1",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Vänster proximal falang i tå 2",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Vänster proximal falang i tå 3",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Vänster proximal falang i tå 4",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Vänster proximal falang i tå 5",
+		"b_sesamoid_bones_of_foot_l": "Vänster sesamben i foten",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Vänster distal falang i finger 1",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Vänster distal falang i finger 2",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Vänster distal falang i finger 3",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Vänster distal falang i finger 4",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Vänster distal falang i finger 5",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Vänster mellersta falang i finger 2",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Vänster mellersta falang i finger 3",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Vänster mellersta falang i finger 4",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Vänster mellersta falang i finger 5",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Vänster proximal falang i finger 1",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Vänster proximal falang i finger 2",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Vänster proximal falang i finger 3",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Vänster proximal falang i finger 4",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Vänster proximal falang i finger 5",
+		"b_first_metacarpal_bone_l": "Vänster mellanhandsben 1",
+		"b_second_metacarpal_bone_l": "Vänster mellanhandsben 2",
+		"b_third_metacarpal_bone_l": "Vänster mellanhandsben 3",
+		"b_fourth_metacarpal_bone_l": "Vänster mellanhandsben 4",
+		"b_fifth_metacarpal_bone_l": "Vänster mellanhandsben 5",
+		"b_capitate_bone_l": "Vänster huvudben",
+		"b_hamate_bone_l": "Vänster hakben",
+		"b_lunate_bone_l": "Vänster månben",
+		"b_pisiform_bone_l": "Vänster ärtben",
+		"b_scaphoid_bone_l": "Vänster båtben (hand)",
+		"b_trapezium_bone_l": "Vänster stort mångkantsben",
+		"b_trapezoid_bone_l": "Vänster litet mångkantsben",
+		"b_triquetrum_bone_l": "Vänster trekantsben",
+		"b_scapula_l": "Vänster skulderblad",
+		"b_radius_l": "Vänster strålben",
+		"b_ulna_l": "Vänster armbågsben",
+		"b_femur_l": "Vänster lårben",
+		"b_hip_bone_l": "Vänster höftben",
+		"b_tibia_l": "Vänster skenben",
+		"b_fibula_l": "Vänster vadben",
+		"b_eighth_rib_l": "Vänster revben 8"
+	},
+	"notes": {
+		"tmj_capsule": {
+			"joins": "Tinningbenet med underkäkens hals.",
+			"does": "Omsluter käkleden och håller kvar ledvätskan som smörjer den."
+		},
+		"tmj_disc": {
+			"joins": "Sitter mellan underkäkens ledhuvud och tinningbenet.",
+			"does": "Låter käken fungera som gångjärn och glida framåt samtidigt; den följer med ledhuvudet när du gapar stort.",
+			"injury": "Glider fram ur sitt läge (diskförskjutning): klicket eller knäppet som vissa käkar ger ifrån sig när man gapar."
+		},
+		"lateral_tm": {
+			"joins": "Okbågen med underkäkens hals, på ledens utsida.",
+			"does": "Käkledens viktigaste ligament. Hindrar käken från att glida bakåt och gå ur led.",
+			"injury": "Sträcks vid slag mot käken eller när man gäspar för stort."
+		},
+		"sphenomandibular": {
+			"joins": "Spina ossis sphenoidalis med lingula mandibulae, på käkens insida.",
+			"does": "Ett löst band som begränsar hur långt underkäken kan röra sig nedåt.",
+			"injury": "Skadas sällan. Nerven till tänderna i underkäken löper mellan ligamentet och underkäken, där tandläkare sticker för att bedöva de tänderna."
+		},
+		"stylomandibular": {
+			"joins": "Processus styloideus med käkvinkeln.",
+			"does": "Ett förtjockat band av halsfascia som begränsar hur långt käken kan glida framåt.",
+			"injury": "Skadas sällan ensamt."
+		},
+		"pterygospinous": {
+			"joins": "Kilbenets lamina lateralis processus pterygoidei med dess spina ossis sphenoidalis.",
+			"does": "Ett litet band vid skallbasen; förbenas ibland och trycker då på grenar av n. mandibularis."
+		},
+		"stylohyoid_lig": {
+			"joins": "Spetsen av processus styloideus med tungbenets lilla horn.",
+			"does": "Hänger upp tungbenet i skallen, så att tungan och struphuvudet har något att hänga i.",
+			"injury": "Kan förbenas och ge halsont när man sväljer eller vrider på huvudet (Eagles syndrom)."
+		},
+		"thyrohyoid_membrane": {
+			"joins": "Sköldbroskets övre kant med tungbenet.",
+			"does": "Hänger upp struphuvudet i tungbenet och sluter glipan mellan dem; n. laryngeus superiors ramus internus och a. och v. laryngea superior går igenom det.",
+			"injury": "Skadas sällan. En luftsäck från struphuvudet kan buktas ut genom det, ut i halsen (extern laryngocele)."
+		},
+		"median_thyrohyoid": {
+			"joins": "Mitten av sköldbroskets övre kant med tungbenet.",
+			"does": "Den tjocka mittremsan av membrana thyrohyoidea."
+		},
+		"lateral_thyrohyoid": {
+			"joins": "Sköldbroskets övre horn med tungbenets stora horn.",
+			"does": "Den förtjockade bakre kanten av membrana thyrohyoidea."
+		},
+		"median_cricothyroid": {
+			"joins": "Ringbrosket med sköldbroskets nedre kant.",
+			"does": "Sluter den främre delen av glipan mellan de två brosken, nedanför stämbanden. Ligger precis under huden.",
+			"injury": "Stället man öppnar för en akut luftväg (koniotomi) när luftvägen ovanför är blockerad."
+		},
+		"quadrangular_membrane": {
+			"joins": "Struplocket med kannbrosket.",
+			"does": "En hinna inne i struphuvudet; dess fria nedre kant utgör kärnan i det falska stämbandet."
+		},
+		"cricopharyngeal_lig": {
+			"joins": "Cartilagines corniculatae, ovanpå kannbrosken, med ringbroskets baksida och svalgets vägg.",
+			"does": "Ett litet elastiskt band som fäster struphuvudets baksida vid svalget bakom."
+		},
+		"all": {
+			"joins": "Framsidan av varje kotkropp och mellankotskiva, från skallen till korsbenet.",
+			"does": "Hindrar ryggraden från att böjas för långt bakåt och hindrar mellankotskivorna från att bukta ut framåt.",
+			"injury": "Går sönder vid whiplash, när nacken kastas hårt bakåt."
+		},
+		"pll": {
+			"joins": "Baksidan av kotkropparna och mellankotskivorna, inne i ryggmärgskanalen.",
+			"does": "Hindrar ryggraden från att böjas för långt framåt. Smalt i ländryggen, så diskbråck uppstår oftast vid sidan av det.",
+			"injury": "Kan förtjockas eller förbenas och trycka på ryggmärgen."
+		},
+		"ligamenta_flava": {
+			"joins": "Intilliggande kotbågar (laminae), ett par per nivå, inne i ryggmärgskanalens bakre del.",
+			"does": "Elastiska gula band som hjälper till att räta upp ryggraden när du har böjt dig framåt och håller kanalens bakre vägg slät.",
+			"injury": "Kan förtjockas med åldern och klämma nerverna i ländryggen (spinal stenos)."
+		},
+		"interspinous": {
+			"joins": "Intilliggande taggutskott, ett mellan varje par.",
+			"does": "Begränsar framåtböjning och håller taggutskotten i linje.",
+			"injury": "Stukas eller går sönder när ryggen böjs kraftigt framåt, till exempel vid lyft."
+		},
+		"supraspinous": {
+			"joins": "Taggutskottens spetsar från C7 ner till korsbenet.",
+			"does": "En stark sträng längs ryggens mittlinje som begränsar framåtböjning.",
+			"injury": "Sträcks vid tunga lyft med rund rygg."
+		},
+		"nuchal": {
+			"joins": "Skallens protuberantia occipitalis externa med taggutskottet på C7.",
+			"does": "Fortsätter ligamentum supraspinale uppåt längs nacken: begränsar framåtböjning av nacken och ger nackmusklerna en mittlinje att dra i.",
+			"injury": "Sträcks vid whiplash; en källa till nacksmärta och huvudvärk."
+		},
+		"iv_disc": {
+			"joins": "Sitter mellan intilliggande kotkroppar, från C2 ner till korsbenet.",
+			"does": "En stötdämpare och distans: en seg ring kring en geléartad kärna. Mellankotskivorna låter ryggraden böjas och vridas och står för ungefär en fjärdedel av dess höjd.",
+			"injury": "Diskbråck: den geléartade kärnan tränger ut genom ringen och trycker på en nerv, oftast i ländryggen eller nacken."
+		},
+		"nucleus_pulposus": {
+			"joins": "Mitten av varje mellankotskiva.",
+			"does": "Den geléartade kärnan som fördelar belastningen över disken. Den torkar ut med åldern, vilket är en anledning till att man blir kortare."
+		},
+		"sacrococcygeal": {
+			"joins": "Korsbenet med svanskotan.",
+			"does": "En liten disk som låter svanskotan röra sig lite när du sätter dig eller föder barn."
+		},
+		"intercornual": {
+			"joins": "Korsbenets horn med svanskotans horn.",
+			"does": "Små band på baksidan av leden mellan korsbenet och svanskotan."
+		},
+		"radiate_rib": {
+			"joins": "Varje revbens huvud med kotkropparna och den mellankotskiva det ligger an mot.",
+			"does": "Strålar ut över ledens framsida och håller revbenshuvudet på plats.",
+			"injury": "Stukas vid en kraftig vridning eller hosta; en orsak till skarp smärta bredvid ryggraden."
+		},
+		"intraarticular_rib": {
+			"joins": "Revbenshuvudets kam med mellankotskivan.",
+			"does": "Delar revbenshuvudets led i två. Revben 1, 10, 11 och 12, som bara möter en kota, saknar det."
+		},
+		"costotransverse": {
+			"joins": "Varje revben med tvärutskottet på dess kota.",
+			"does": "Tre band på de flesta revben som håller revbenet mot tvärutskottet medan det svänger vid andning.",
+			"injury": "Stukas vid fall med vridning; en orsak till smärta vid djupa andetag."
+		},
+		"ext_intercostal_membrane": {
+			"joins": "Intilliggande revben, i främre delen av varje revbensmellanrum.",
+			"does": "Ersätter m. intercostalis externus som en tunn hinna nära bröstbenet."
+		},
+		"int_intercostal_membrane": {
+			"joins": "Intilliggande revben, i bakre delen av varje revbensmellanrum.",
+			"does": "Ersätter m. intercostalis internus som en tunn hinna nära ryggraden."
+		},
+		"ant_si": {
+			"joins": "Korsbenets framsida med tarmbenet.",
+			"does": "Det tunnaste av de sakroiliakala ligamenten: en förtjockning av ledkapselns framsida.",
+			"injury": "Stukas vid förlossning och vid fall på rumpan; smärta från SI-leden känns ofta lågt i ryggen."
+		},
+		"post_si": {
+			"joins": "Korsbenets baksida med tarmbenets baksida.",
+			"does": "Håller korsbenet bakifrån mot kroppsvikten som försöker tippa det framåt.",
+			"injury": "Sträcks under graviditet, vid fall och vid tunga lyft."
+		},
+		"interosseous_si": {
+			"joins": "Fyller utrymmet bakom SI-leden, mellan korsbenet och tarmbenet.",
+			"does": "Ett av kroppens starkaste ligament: hänger upp korsbenet, och därmed hela ryggraden, mellan de två höftbenen.",
+			"injury": "Går sällan sönder utom vid högenergetiska bäckenfrakturer."
+		},
+		"sacrotuberous": {
+			"joins": "Korsbenet och svanskotan med sittbensknölen.",
+			"does": "Hindrar korsbenets nedre del från att tippa bakåt. Tillsammans med ligamentum sacrospinale gör det om incisurae ischiadicae till öppningar (foramina) för nerver och kärl.",
+			"injury": "N. pudendus kan klämmas mellan det och ligamentum sacrospinale och ge smärta när man sitter."
+		},
+		"sacrospinous": {
+			"joins": "Korsbenet och svanskotan med spina ischiadica.",
+			"does": "Hindrar tillsammans med ligamentum sacrotuberale korsbenet från att tippa. N. pudendus böjer sig runt det.",
+			"injury": "Används som förankring vid bäckenbottenkirurgi; går sällan sönder."
+		},
+		"iliolumbar": {
+			"joins": "Tvärutskottet på L5 med höftbenskammen.",
+			"does": "Förankrar ryggradens nedre ände i bäckenet och hindrar L5 från att glida framåt.",
+			"injury": "Sträcks vid böjning och vridning; en möjlig källa till ländryggssmärta strax ovanför höftbenskammen."
+		},
+		"pubic_symphysis": {
+			"joins": "De två blygdbenen, framtill i bäckenet.",
+			"does": "En broskled som rör sig några millimeter så att bäckenet kan ta upp stötar och vidgas vid förlossning.",
+			"injury": "Blir lös och gör ont under graviditet (foglossning); inflammeras av överbelastning i idrotter med mycket sparkar och löpning (osteitis pubis)."
+		},
+		"interpubic_disc": {
+			"joins": "Sitter mellan de två blygdbenen.",
+			"does": "Blygdbensfogens dyna av trådbrosk."
+		},
+		"superior_pubic": {
+			"joins": "De två blygdbenen, längs blygdbensfogens överkant.",
+			"does": "Förstärker blygdbensfogens översida."
+		},
+		"inferior_pubic": {
+			"joins": "De två blygdbenens nedre kanter.",
+			"does": "En tjock båge under blygdbensfogen; bildar toppen av blygdbensbågen."
+		},
+		"obturator_membrane": {
+			"joins": "Kanten av foramen obturatum, den stora öppningen i höftbenet.",
+			"does": "Sluter öppningen men lämnar en liten kanal upptill för n. obturatorius och obturatorkärlen. Muskler fäster på båda sidor.",
+			"injury": "Skadas sällan; en tarmslynga kan glida in i kanalen (obturatorbråck)."
+		},
+		"sc_capsule": {
+			"joins": "Bröstbenet och första revbensbrosket med nyckelbenets inre ände.",
+			"does": "Omsluter den enda benleden mellan armen och bålen."
+		},
+		"ant_sc": {
+			"joins": "Bröstbenet med nyckelbenets inre ände, på framsidan.",
+			"does": "Förtjockar kapselns framsida; hindrar nyckelbenet från att glida framåt.",
+			"injury": "Stukas vid fall på axeln; går det sönder kan nyckelbenet luxera framåt, den vanligare och mindre farliga riktningen."
+		},
+		"post_sc": {
+			"joins": "Bröstbenet med nyckelbenets inre ände, på baksidan.",
+			"does": "Förtjockar kapselns baksida; hindrar nyckelbenet från att glida bakåt mot luftstrupen."
+		},
+		"interclavicular": {
+			"joins": "De båda nyckelbenens inre ändar, tvärs över bröstbenets överkant.",
+			"does": "Håller nyckelbenens inre ändar nere när axlarna sjunker under en belastning.",
+			"injury": "Sträcks när man bär tunga saker i händerna."
+		},
+		"costoclavicular": {
+			"joins": "Första revbenet och dess brosk med nyckelbenets undersida.",
+			"does": "Sternoklavikularledens viktigaste förankring: hindrar nyckelbenet från att lyfta från revbenet.",
+			"injury": "Stukas vid fall på utsträckt arm."
+		},
+		"sc_disc": {
+			"joins": "Delar sternoklavikularleden i två, mellan nyckelbenet och bröstbenet.",
+			"does": "Låter leden fungera som en kulled och hindrar nyckelbenet från att tryckas in mot bröstbenet."
+		},
+		"ac_lig": {
+			"joins": "Akromion med nyckelbenets yttre ände, ovanpå leden.",
+			"does": "Håller ihop akromioklavikularleden (AC-leden); hindrar nyckelbenet från att glida framåt och bakåt på akromion.",
+			"injury": "Det första ligamentet som går sönder vid en AC-ledsluxation (fall rakt på axelns spets)."
+		},
+		"ac_capsule": {
+			"joins": "Akromion med nyckelbenets yttre ände.",
+			"does": "Omsluter den lilla glidleden ovanpå axeln."
+		},
+		"ac_disc": {
+			"joins": "Sitter inne i AC-leden.",
+			"does": "En liten, ofta ofullständig dyna av trådbrosk."
+		},
+		"coracoclavicular": {
+			"joins": "Korakoidutskottet med nyckelbenets undersida.",
+			"does": "Nyckelbenets viktigaste förankring i skulderbladet: hänger upp skulderbladet och armen i nyckelbenet.",
+			"injury": "Går sönder vid en svår AC-ledsluxation: armen och skulderbladet sjunker, så att nyckelbenets ände sticker upp som ett synligt trappsteg."
+		},
+		"conoid": {
+			"joins": "Korakoidutskottet med nyckelbenets tuberculum conoideum.",
+			"does": "Den inre, konformade delen av ligamentum coracoclaviculare."
+		},
+		"trapezoid": {
+			"joins": "Korakoidutskottet med nyckelbenets linea trapezoidea.",
+			"does": "Den yttre, platta delen av ligamentum coracoclaviculare."
+		},
+		"coracoacromial": {
+			"joins": "Korakoidutskottet med akromion, båda på skulderbladet.",
+			"does": "Ett ligament mellan två delar av samma ben: bildar ett tak över axelleden som hindrar överarmsbenets huvud från att röra sig uppåt.",
+			"injury": "Rotatorkuffens senor kan skava mot det underifrån (impingement); skärs ibland av vid operation."
+		},
+		"sup_transverse_scapular": {
+			"joins": "Tvärs över incisura scapulae högst upp på skulderbladet.",
+			"does": "Gör om skåran till en tunnel: n. suprascapularis löper under det, dess artär över.",
+			"injury": "Kan klämma nerven och försvaga musklerna som lyfter armen åt sidan och vrider den utåt."
+		},
+		"inf_transverse_scapular": {
+			"joins": "Spina scapulae med ledpannans kant.",
+			"does": "Ett tunt band som n. suprascapularis passerar under på väg till m. infraspinatus."
+		},
+		"gh_capsule": {
+			"joins": "Axelpannans kant med överarmsbenets hals.",
+			"does": "Så slapp att axeln kan röra sig mer än någon annan led, vilket också är varför den oftast går ur led.",
+			"injury": "Förtjockas och krymper vid frusen skuldra (frozen shoulder); töjs eller går sönder vid luxationer."
+		},
+		"glenohumeral_ligs": {
+			"joins": "Axelpannans kant med överarmsbenets hals, på framsidan.",
+			"does": "Tre förtjockningar i kapselns framsida som stagar axeln mot att glida framåt.",
+			"injury": "Töjs eller går sönder vid en främre luxation."
+		},
+		"sup_gh": {
+			"joins": "Ledpannans överkant med överarmsbenets tuberculum minus.",
+			"does": "Hindrar överarmsbenets huvud från att glida nedåt ur pannan när armen hänger längs sidan."
+		},
+		"mid_gh": {
+			"joins": "Ledpannans framsida med tuberculum minus.",
+			"does": "Hindrar överarmsbenets huvud från att glida framåt när armen är delvis lyft åt sidan."
+		},
+		"inf_gh": {
+			"joins": "Ledpannans nedre främre del med överarmsbenets hals.",
+			"does": "Det starkaste av de tre: håller kvar överarmsbenets huvud när armen är lyft och utåtvriden, kastpositionen."
+		},
+		"coracohumeral": {
+			"joins": "Korakoidutskottet med överarmsbenets tuberculum majus.",
+			"does": "Förstärker kapselns översida och håller upp armen mot tyngdkraften när den hänger längs sidan.",
+			"injury": "Förtjockas vid frusen skuldra (frozen shoulder) och hindrar då armen från att vridas utåt."
+		},
+		"transverse_humeral": {
+			"joins": "Tuberculum majus med överarmsbenets tuberculum minus.",
+			"does": "Överbryggar sulcus intertubercularis och håller kvar långa bicepssenan i den.",
+			"injury": "Om det går sönder kan bicepssenan glida in i och ut ur sin fåra."
+		},
+		"glenoid_labrum": {
+			"joins": "Axelpannans kant.",
+			"does": "En läpp av trådbrosk som fördjupar den grunda axelpannan och förankrar bicepssenan och de glenohumerala ligamenten.",
+			"injury": "Går sönder vid luxationer (Bankartskada) och hos kastare (SLAP-skada)."
+		},
+		"elbow_capsule": {
+			"joins": "Överarmsbenets nedre ände med armbågsbenet och ligamentum anulare radii.",
+			"does": "Omsluter armbågens alla tre leder i en gemensam ledhåla."
+		},
+		"ucl_elbow": {
+			"joins": "Överarmsbenets epicondylus medialis med armbågsbenet.",
+			"does": "Håller ihop armbågens insida mot krafter som pressar underarmen utåt, till exempel vid kast.",
+			"injury": "Går sönder av upprepade kast; rekonstrueras med ett senstransplantat vid Tommy John-operation."
+		},
+		"rcl_elbow": {
+			"joins": "Överarmsbenets epicondylus lateralis med ligamentum anulare radii.",
+			"does": "Håller ihop armbågens utsida mot krafter som pressar underarmen inåt.",
+			"injury": "Går sönder vid armbågsluxationer; en orsak till en instabil armbåge som klickar eller hoppar."
+		},
+		"annular": {
+			"joins": "Främre med bakre kanten av armbågsbenets incisura radialis, som en ring runt strålbenshuvudet.",
+			"does": "Håller strålbenshuvudet mot armbågsbenet medan det roterar, så att du kan vrida handflatan uppåt och nedåt.",
+			"injury": "Hos små barn glider strålbenshuvudet delvis ur det när någon drar hårt i armen (pronatio dolorosa)."
+		},
+		"quadrate": {
+			"joins": "Strålbenets hals med armbågsbenet, under ligamentum anulare radii.",
+			"does": "Ett litet band som begränsar hur långt strålbenet kan rotera."
+		},
+		"oblique_cord": {
+			"joins": "Armbågsbenet, nedanför incisura radialis, med strålbenet strax nedanför tuberositas radii.",
+			"does": "Ett tunt band vars fibrer löper i motsatt riktning mot membrana interosseas; dess roll är liten."
+		},
+		"iom_forearm": {
+			"joins": "Strålbenets och armbågsbenets skaft längs hela deras längd.",
+			"does": "Binder ihop underarmens två ben och för vidare belastning från handen (via strålbenet) upp till armbågsbenet och armbågen.",
+			"injury": "Går sönder tillsammans med en fraktur på strålbenshuvudet vid ett hårt fall på handen, så att strålbenet kan glida upp mot armbågen (Essex-Lopresti-skada)."
+		},
+		"druj_disc": {
+			"joins": "Strålbenets kant med basen av armbågsbenets processus styloideus.",
+			"does": "En triangel av trådbrosk som dämpar handledens lillfingersida och håller ihop strålbenet och armbågsbenet när underarmen vrids.",
+			"injury": "Går sönder vid fall på handen eller vid kraftiga vridrörelser; en klassisk orsak till smärta på handledens lillfingersida."
+		},
+		"palmar_radioulnar": {
+			"joins": "Strålbenets och armbågsbenets främre kanter vid handleden.",
+			"does": "Stabiliserar den distala radioulnarleden, särskilt med handflatan uppåt."
+		},
+		"dorsal_radioulnar": {
+			"joins": "Strålbenets och armbågsbenets bakre kanter vid handleden.",
+			"does": "Stabiliserar den distala radioulnarleden, särskilt med handflatan nedåt."
+		},
+		"radiocarpal_capsule": {
+			"joins": "Strålbenets och armbågsbenets ändar med den första raden av handlovsben.",
+			"does": "Omsluter den huvudsakliga handleden."
+		},
+		"palmar_radiocarpal": {
+			"joins": "Strålbenets framsida med båtbenet, månbenet och huvudbenet.",
+			"does": "Tjocka band i kapselns handflatesida som spänns när handleden böjs bakåt, som i en armhävning.",
+			"injury": "Stukas vid fall på utsträckt hand."
+		},
+		"radioscaphocapitate": {
+			"joins": "Strålbenets processus styloideus med båtbenet och huvudbenet.",
+			"does": "Slyngan som båtbenet roterar över."
+		},
+		"radiocapitate": {
+			"joins": "Strålbenet med huvudbenet.",
+			"does": "Ett av banden i ligamentum radiocarpale palmare."
+		},
+		"dorsal_radiocarpal": {
+			"joins": "Strålbenets baksida med månbenet och trekantsbenet.",
+			"does": "Förtjockar kapselns baksida; spänns när handleden böjs framåt.",
+			"injury": "Stukas vid fall med handleden böjd framåt."
+		},
+		"rcl_wrist": {
+			"joins": "Strålbenets processus styloideus med båtbenet.",
+			"does": "Stagar handledens tumsida mot böjning åt lillfingersidan.",
+			"injury": "Stukas vid fall på handen; smärta här kan också vara en båtbensfraktur."
+		},
+		"ucl_wrist": {
+			"joins": "Armbågsbenets processus styloideus med trekantsbenet och ärtbenet.",
+			"does": "Stagar handledens lillfingersida mot böjning åt tumsidan.",
+			"injury": "Stukas vid fall och i racketsporter."
+		},
+		"palmar_ulnocarpal": {
+			"joins": "Armbågsbenet och det triangulära fibrobroskkomplexet (TFCC) med månbenet, trekantsbenet, huvudbenet och ärtbenet.",
+			"does": "Hänger upp handledens lillfingersida i armbågsbenet; en del av TFCC.",
+			"injury": "Går sönder tillsammans med TFCC vid fall med vridning."
+		},
+		"ulnolunate": {
+			"joins": "Armbågsbenet med månbenet.",
+			"does": "En del av ligamentum ulnocarpale palmare."
+		},
+		"ulnotriquetral": {
+			"joins": "Armbågsbenet med trekantsbenet.",
+			"does": "En del av ligamentum ulnocarpale palmare."
+		},
+		"ulnocapitate": {
+			"joins": "Armbågsbenet med huvudbenet.",
+			"does": "Det mest ytliga av banden i ligamentum ulnocarpale palmare."
+		},
+		"ulnopisiform": {
+			"joins": "Armbågsbenet med ärtbenet.",
+			"does": "Ett litet band i ligamentum ulnocarpale palmare."
+		},
+		"dorsal_ulnocarpal": {
+			"joins": "Armbågsbenets baksida med trekantsbenet.",
+			"does": "Stabiliserar baksidan av handledens lillfingersida."
+		},
+		"radiate_carpal": {
+			"joins": "Huvudbenets huvud med benen runt omkring.",
+			"does": "Strålar ut över handlovsbenens handflatesida."
+		},
+		"dorsal_intercarpal": {
+			"joins": "Handlovsbenens baksidor, tvärs över de två raderna.",
+			"does": "Håller ihop handlovsbenen bakifrån; ligamentum intercarpale dorsale löper från trekantsbenet över till båtbenet.",
+			"injury": "Stukas vid fall med handleden böjd framåt."
+		},
+		"dorsal_intercarpal_lig": {
+			"joins": "Trekantsbenet med månbenet, båtbenet och stora mångkantsbenet, tvärs över handledens baksida.",
+			"does": "Det viktigaste ligamentet tvärs över handlovsbenens baksida."
+		},
+		"dorsal_scaphotriquetral": {
+			"joins": "Båtbenet med trekantsbenet, tvärs över handledens baksida.",
+			"does": "Stagar den första raden av handlovsben bakifrån."
+		},
+		"palmar_intercarpal": {
+			"joins": "Handlovsbenens handflatesidor, tvärs över och mellan de två raderna.",
+			"does": "Ett nät av korta band som håller ihop handlovsbenen från handflatesidan.",
+			"injury": "Stukas vid fall på handen."
+		},
+		"palmar_capitohamate": {
+			"joins": "Huvudbenet med hakbenet, på handflatesidan.",
+			"does": "En del av det palmara interkarpala nätet."
+		},
+		"palmar_lunotriquetral": {
+			"joins": "Månbenet med trekantsbenet, på handflatesidan.",
+			"does": "En del av det palmara interkarpala nätet."
+		},
+		"palmar_scaphotriquetral": {
+			"joins": "Båtbenet med trekantsbenet, på handflatesidan.",
+			"does": "Stagar den första raden av handlovsben från handflatesidan."
+		},
+		"palmar_trapezoideocapitate": {
+			"joins": "Lilla mångkantsbenet med huvudbenet, på handflatesidan.",
+			"does": "En del av det palmara interkarpala nätet."
+		},
+		"pisotriquetral": {
+			"joins": "Ärtbenet med trekantsbenet.",
+			"does": "Håller fast ärtbenet mot trekantsbenet, där m. flexor carpi ulnaris drar i det."
+		},
+		"scaphocapitate": {
+			"joins": "Båtbenet med huvudbenet, på handflatesidan.",
+			"does": "En del av det palmara interkarpala nätet."
+		},
+		"stt_lig": {
+			"joins": "Båtbenet med stora och lilla mångkantsbenet.",
+			"does": "Stabiliserar båtbenets distala ände."
+		},
+		"triquetrocapitate": {
+			"joins": "Trekantsbenet med huvudbenet, på handflatesidan.",
+			"does": "En del av det palmara interkarpala nätet."
+		},
+		"triquetrohamate": {
+			"joins": "Trekantsbenet med hakbenet, på handflatesidan.",
+			"does": "En del av det palmara interkarpala nätet."
+		},
+		"interosseous_intercarpal": {
+			"joins": "Intilliggande handlovsben i samma rad, mellan deras mot varandra vända ytor.",
+			"does": "Korta, djupa ligament som binder ihop benen i handledens båda rader.",
+			"injury": "Ligamentum scapholunatum går sönder vid fall på handen; båtbenet och månbenet glider då isär."
+		},
+		"scapholunate": {
+			"joins": "Båtbenet med månbenet.",
+			"does": "Den viktigaste stabilisatorn för den första raden av handlovsben: får båtbenet och månbenet att röra sig tillsammans.",
+			"injury": "Går sönder vid fall på utsträckt hand; på röntgen kallas glipan som öppnar sig mellan de två benen Terry Thomas-tecknet."
+		},
+		"lunotriquetral_io": {
+			"joins": "Månbenet med trekantsbenet.",
+			"does": "Håller ihop lillfingeränden av den första raden."
+		},
+		"capitohamate_io": {
+			"joins": "Huvudbenet med hakbenet.",
+			"does": "Håller ihop den andra raden på lillfingersidan."
+		},
+		"trapeziotrapezoidal_io": {
+			"joins": "Stora mångkantsbenet med lilla mångkantsbenet.",
+			"does": "Håller ihop den andra raden på tumsidan."
+		},
+		"trapezoideocapitate_io": {
+			"joins": "Lilla mångkantsbenet med huvudbenet.",
+			"does": "Håller ihop mitten av den andra raden."
+		},
+		"pisiform_ligs": {
+			"joins": "Ärtbenet med hakbenet och med mellanhandsben 5.",
+			"does": "För vidare dragkraften från m. flexor carpi ulnaris förbi ärtbenet ut i handen."
+		},
+		"pisohamate": {
+			"joins": "Ärtbenet med hakbenets krok.",
+			"does": "Fortsätter senan från m. flexor carpi ulnaris ut i handen."
+		},
+		"pisometacarpal": {
+			"joins": "Ärtbenet med basen av mellanhandsben 5.",
+			"does": "Fortsätter senan från m. flexor carpi ulnaris ut i handen."
+		},
+		"cmc_ligs": {
+			"joins": "Den andra raden av handlovsben med mellanhandsbenens baser, fram och bak.",
+			"does": "Låser mellanhandsben 2 och 3 stadigt, handens stabila mitt. Mellanhandsben 4 och 5 rör sig lite för att kupa handflatan; tummens är slappast, så att tummen kan svänga över.",
+			"injury": "Skadas oftast vid tummens bas: stukningar och förslitning (tumbasartros)."
+		},
+		"dorsal_cmc": {
+			"joins": "Handlovsbenen med baksidan av mellanhandsbenens baser.",
+			"does": "Håller fast mellanhandsbenen vid handloven bakifrån."
+		},
+		"palmar_cmc": {
+			"joins": "Handlovsbenen med handflatesidan av mellanhandsbenens baser.",
+			"does": "Håller fast mellanhandsbenen vid handloven från handflatesidan."
+		},
+		"intermetacarpal": {
+			"joins": "Baserna av mellanhandsben 2 till 5 med varandra.",
+			"does": "Binder ihop mellanhandsbenens baser sida vid sida.",
+			"injury": "Går sönder vid krosskador och mellanhandsfrakturer."
+		},
+		"dorsal_metacarpal": {
+			"joins": "Baksidan av mellanhandsbenens baser.",
+			"does": "En del av ligamenta intermetacarpalia."
+		},
+		"palmar_metacarpal": {
+			"joins": "Handflatesidan av mellanhandsbenens baser.",
+			"does": "En del av ligamenta intermetacarpalia."
+		},
+		"interosseous_metacarpal": {
+			"joins": "Mellanhandsbenens baser, på de sidor som är vända mot varandra.",
+			"does": "Djupa band mellan mellanhandsbenens baser."
+		},
+		"deep_transverse_metacarpal": {
+			"joins": "Huvudena på mellanhandsben 2 till 5, tvärs över handflatan.",
+			"does": "Håller ihop knogarna så att fingrarna inte kan spreta isär vid handflatan.",
+			"injury": "Går sällan sönder. Det binder mellanhandsben 3 och 4 till benen på båda sidor, så att de förkortas mindre när de bryts."
+		},
+		"mcp_capsules": {
+			"joins": "Mellanhandsbenens huvuden med basen av fingrarnas första falanger.",
+			"does": "Omsluter knoglederna."
+		},
+		"collateral_mcp": {
+			"joins": "Sidorna av varje mellanhandsbens huvud med basen av fingrets första falang.",
+			"does": "Slappa när fingrarna är raka och spända när knogarna är böjda, vilket är varför en handskena håller knogarna böjda: ligamenten kan då inte förkortas.",
+			"injury": "Tummens ulnara kollateralligament går sönder när tummen tvingas bort från handen, till exempel av en skidstav (skidåkartumme eller gamekeeper’s thumb)."
+		},
+		"pip_capsules_hand": {
+			"joins": "Fingrarnas första falanger med de andra.",
+			"does": "Omsluter fingrarnas mellanleder."
+		},
+		"dip_capsules_hand": {
+			"joins": "Fingrarnas andra falanger med falangerna i fingertopparna.",
+			"does": "Omsluter fingertoppslederna."
+		},
+		"collateral_ip_hand": {
+			"joins": "Sidorna av varje fingerled.",
+			"does": "Gör fingerlederna till rena gångjärn: inget vickande i sidled.",
+			"injury": "Stukas när ett finger böjs åt sidan av en boll eller vid ett fall (stukat finger)."
+		},
+		"palmar_ip_hand": {
+			"joins": "Handflatesidan av varje fingerled.",
+			"does": "Tjocka plattor som hindrar fingerlederna från att böjas bakåt.",
+			"injury": "Går sönder när ett finger böjs hårt bakåt, ofta med en liten benflisa."
+		},
+		"hip_capsule": {
+			"joins": "Höftpannans kant med lårbenshalsen.",
+			"does": "En tjock hylsa, starkast framtill, som håller lårbenshuvudet i dess djupa ledpanna. Spiralformade fibrer spänns när du rätar upp dig.",
+			"injury": "Stramas åt och stelnar vid höftartros; går sönder vid luxationer."
+		},
+		"iliofemoral": {
+			"joins": "Tarmbenet, strax nedanför spina iliaca anterior inferior, med lårbenets linea intertrochanterica.",
+			"does": "Kroppens starkaste ligament: låter dig stå upprätt med liten muskelansträngning genom att låsa höften mot att böjas bakåt.",
+			"injury": "Går sällan sönder; i framåtspagat töjs det på det bakre benets sida."
+		},
+		"iliofemoral_desc": {
+			"joins": "Tarmbenet med den nedre änden av linea intertrochanterica.",
+			"does": "Y:ets inre, mer lodräta skänkel."
+		},
+		"iliofemoral_trans": {
+			"joins": "Tarmbenet med den övre änden av linea intertrochanterica.",
+			"does": "Y:ets yttre, mer vågräta skänkel."
+		},
+		"pubofemoral": {
+			"joins": "Höftpannekantens blygdbensdel med lårbenshalsens nedre del.",
+			"does": "Hindrar höften från att svänga för långt ut åt sidan eller för långt bakåt.",
+			"injury": "Töjs i sidospagat och vid mycket bred ställning."
+		},
+		"ischiofemoral": {
+			"joins": "Sittbenet, bakom ledpannan, med lårbenshalsen.",
+			"does": "Det enda ligamentet på höftens baksida: löper i spiral uppåt och begränsar bakåtböjning och inåtrotation.",
+			"injury": "Töjs vid höftluxationer, som oftast sker bakåt."
+		},
+		"lig_head_femur": {
+			"joins": "Höftpannans inskärning med gropen på lårbenshuvudet.",
+			"does": "Bidrar lite till höftens stabilitet, men för en liten artär till lårbenshuvudet.",
+			"injury": "Går sönder vid luxationer; en orsak till djup höftsmärta som upptäcks vid artroskopi."
+		},
+		"acetabular_labrum": {
+			"joins": "Höftpannans kant.",
+			"does": "En läpp av trådbrosk som fördjupar ledpannan, griper om lårbenshuvudet och tätar in ledvätskan.",
+			"injury": "Går sönder genom inklämning (femoroacetabulär impingement), idrotter med vridningar och en grund ledpanna (höftledsdysplasi): en orsak till ljumsksmärta och klickande."
+		},
+		"transverse_acetabular": {
+			"joins": "De två ändarna av höftpannans inskärning, längst ner.",
+			"does": "Fullbordar kanten där benet lämnar en lucka, och släpper in kärl i leden.",
+			"injury": "Skadas sällan."
+		},
+		"frenula_capsulae": {
+			"joins": "Veck i höftkapseln längs lårbenshalsen.",
+			"does": "För blodkärlen som försörjer lårbenshuvudet längs halsen."
+		},
+		"knee_capsule": {
+			"joins": "Lårbenets nedre ände med skenbenets övre ände och knäskålen.",
+			"does": "Omsluter kroppens största led. Framtill tar quadricepssenan, knäskålen och ligamentum patellae dess plats; på sidorna och baktill är den förtjockad.",
+			"injury": "Fylls med vätska efter många knäskador (ledutgjutning)."
+		},
+		"acl": {
+			"joins": "Baksidan av laterala femurkondylen med tibiaplatåns framsida.",
+			"does": "Hindrar skenbenet från att glida framåt under lårbenet och begränsar vridning.",
+			"injury": "Den mest kända knäskadan: går sönder vid vridning på en fot som står fast eller vid en hård landning, ofta med en smäll och ett svullet knä."
+		},
+		"pcl": {
+			"joins": "Mediala femurkondylen med tibiaplatåns baksida.",
+			"does": "Hindrar skenbenet från att glida bakåt under lårbenet. Starkare än främre korsbandet.",
+			"injury": "Går sönder när skenbenet slår i en instrumentbräda eller i marken med knät böjt."
+		},
+		"tibial_collateral": {
+			"joins": "Lårbenets epicondylus medialis med skenbenets övre insida.",
+			"does": "Stagar knäts insida mot krafter som pressar knät inåt (valgus). Dess djupa del är fäst vid mediala menisken.",
+			"injury": "Den vanligaste ligamentskadan i knät, oftast efter ett slag mot knäts utsida. Går ibland sönder tillsammans med främre korsbandet och en menisk."
+		},
+		"tcl_superficial": {
+			"joins": "Epicondylus medialis med skenbenet, en bra bit nedanför ledspringan.",
+			"does": "Det långa, starka bandet som oftast kallas MCL."
+		},
+		"tcl_deep": {
+			"joins": "Lårbenet och skenbenet med mediala menisken mellan dem.",
+			"does": "Korta fibrer som binder mediala menisken till båda benen."
+		},
+		"fcl": {
+			"joins": "Lårbenets epicondylus lateralis med vadbenshuvudet.",
+			"does": "En sträng på knäts utsida som står emot krafter som pressar knät utåt (varus). Inte fäst vid laterala menisken.",
+			"injury": "Går sönder efter ett slag mot knäts insida; mindre vanligt än en MCL-skada."
+		},
+		"medial_meniscus": {
+			"joins": "Sitter på tibiaplatåns inre halva, C-formad.",
+			"does": "Fördelar belastningen mellan lårbenet och skenbenet, fördjupar den grunda platån och dämpar stötar. Fäst vid MCL, så den rör sig mindre och kläms lättare.",
+			"injury": "Det knäbrosk som oftast går sönder: vid vridning på en fot som står fast, eller av förslitning med åldern. En lös flik kan låsa knät eller få det att haka upp sig."
+		},
+		"lateral_meniscus": {
+			"joins": "Sitter på tibiaplatåns yttre halva, nästan en hel ring.",
+			"does": "Fördelar belastningen och fördjupar platåns yttre halva; rörligare än den mediala, så den går sönder mer sällan.",
+			"injury": "Går sönder vid vridskador; en diskoid form (en hel skiva), som vissa har, går lättare sönder."
+		},
+		"transverse_knee": {
+			"joins": "De båda meniskernas framhorn.",
+			"does": "Förenar meniskerna framtill så att de rör sig tillsammans.",
+			"injury": "Skadas sällan ensamt."
+		},
+		"meniscotibial": {
+			"joins": "Meniskernas ytterkanter med skenbenets kant.",
+			"does": "Korta kapselfibrer som förankrar meniskerna i skenbenet och låter dem glida lite."
+		},
+		"ant_meniscotibial_med": {
+			"joins": "Mediala meniskens framsida med skenbenet.",
+			"does": "En del av mediala meniskens koronarligament."
+		},
+		"post_meniscotibial_med": {
+			"joins": "Mediala meniskens baksida med skenbenet.",
+			"does": "En del av mediala meniskens koronarligament."
+		},
+		"ant_meniscotibial_lat": {
+			"joins": "Laterala meniskens framsida med skenbenet.",
+			"does": "En del av laterala meniskens koronarligament."
+		},
+		"post_meniscotibial_lat": {
+			"joins": "Laterala meniskens baksida med skenbenet.",
+			"does": "En del av laterala meniskens koronarligament."
+		},
+		"oblique_popliteal": {
+			"joins": "Semimembranosussenan, baktill på knäts insida, med laterala femurkondylen.",
+			"does": "Förstärker kapselns baksida och hindrar knät från att böjas bakåt. A. poplitea ligger på det.",
+			"injury": "Töjs när knät tvingas böjas bakåt (hyperextension)."
+		},
+		"arcuate_popliteal": {
+			"joins": "Vadbenshuvudet, i en båge upp och över popliteussenan till kapselns baksida.",
+			"does": "Förstärker knäts bakre yttre hörn.",
+			"injury": "Går sönder vid skador på knäts bakre yttre (posterolaterala) hörn, ofta tillsammans med bakre korsbandet."
+		},
+		"popliteofibular": {
+			"joins": "Popliteussenan med vadbenshuvudet.",
+			"does": "En viktig stabilisator av knäts bakre yttre hörn."
+		},
+		"meniscopatellar": {
+			"joins": "Meniskernas kanter med knäskålens sidor.",
+			"does": "Tunna band som drar meniskerna framåt när knät sträcks."
+		},
+		"infrapatellar_fat": {
+			"joins": "Sitter bakom ligamentum patellae, innanför kapseln.",
+			"does": "En fettkudde som fyller utrymmet under knäskålen och ändrar form när knät rör sig."
+		},
+		"stf_capsule": {
+			"joins": "Vadbenshuvudet med skenbenets yttre kant.",
+			"does": "Omsluter den lilla leden mellan vadbenet och skenbenet nedanför knät."
+		},
+		"fibular_head_ligs": {
+			"joins": "Vadbenshuvudet med skenbenet, fram och bak.",
+			"does": "Håller vadbenet mot skenbenet vid knät, medan fotledens rörelser förskjuter vadbenet lite."
+		},
+		"ant_fibular_head": {
+			"joins": "Vadbenshuvudets framsida med skenbenet.",
+			"does": "Håller vadbenet mot skenbenet framifrån."
+		},
+		"post_fibular_head": {
+			"joins": "Vadbenshuvudets baksida med skenbenet.",
+			"does": "Håller vadbenet mot skenbenet bakifrån, under popliteussenan."
+		},
+		"iom_leg": {
+			"joins": "Skenbenets och vadbenets skaft längs hela deras längd.",
+			"does": "Binder ihop skenbenet och vadbenet och skiljer underbenets främre muskler från de bakre.",
+			"injury": "Går sönder vid höga fotledsstukningar och vid frakturer som tvingar isär benen."
+		},
+		"ant_tibiofibular": {
+			"joins": "Framsidan av skenbenets nedre ände med framsidan av vadbenets nedre ände.",
+			"does": "Håller ihop skenbenet och vadbenet strax ovanför fotleden så att språngbenet sitter tätt i sin ledgaffel (malleolgaffeln).",
+			"injury": "Den höga fotledsstukningen: går sönder när foten vrids utåt, som i amerikansk fotboll och skidåkning. Läker långsamt."
+		},
+		"post_tibiofibular": {
+			"joins": "Baksidan av skenbenets nedre ände med baksidan av vadbenets nedre ände.",
+			"does": "Det bakre ligamentet i den nedre förbindelsen mellan skenben och vadben (syndesmosen); starkare än det främre.",
+			"injury": "Går sönder vid höga fotledsstukningar och fotledsfrakturer."
+		},
+		"transverse_tibiofibular": {
+			"joins": "Skenbenets baksida med vadbenets baksida, nedanför ligamentum tibiofibulare posterius.",
+			"does": "Ett djupt band som bildar en del av malleolgaffelns bakre vägg."
+		},
+		"atfl": {
+			"joins": "Framsidan av laterala malleolen med språngbenets hals.",
+			"does": "Hindrar foten från att glida framåt och tippa inåt under underbenet. Det svagaste av fotledens laterala ligament.",
+			"injury": "Ligamentet i den klassiska vrickade fotleden: det första som går sönder när foten viker sig inåt med tårna pekande nedåt."
+		},
+		"cfl": {
+			"joins": "Spetsen av laterala malleolen med hälbenets utsida.",
+			"does": "Stagar fotleden och subtalarleden mot att foten tippar inåt.",
+			"injury": "Det andra ligamentet som går sönder vid en svår inversionsstukning, när foten tippar inåt."
+		},
+		"ptfl": {
+			"joins": "Baksidan av laterala malleolen med språngbenets baksida.",
+			"does": "Det starkaste av fotledens laterala ligament; begränsar att foten glider bakåt och vrids.",
+			"injury": "Går bara sönder vid svåra stukningar och luxationer."
+		},
+		"deltoid": {
+			"joins": "Mediala malleolen med språngbenet, hälbenet och båtbenet.",
+			"does": "En solfjäder av fyra band som stagar fotledens insida mot att foten tippar utåt. Mycket starkare än de laterala ligamenten.",
+			"injury": "Går sönder när foten tippar utåt (eversionsstukning), ofta tillsammans med en fraktur på vadbenet."
+		},
+		"tibionavicular": {
+			"joins": "Mediala malleolen med båtbenet.",
+			"does": "Deltaligamentets främre band; stöder också springligamentet."
+		},
+		"tibiocalcaneal": {
+			"joins": "Mediala malleolen med hälbenets sustentaculum tali.",
+			"does": "Deltaligamentets mellersta, lodräta band."
+		},
+		"post_tibiotalar": {
+			"joins": "Mediala malleolen med språngbenets baksida.",
+			"does": "Deltaligamentets djupa bakre band; den starkaste delen."
+		},
+		"talocalcaneal_io": {
+			"joins": "Språngbenet med hälbenet, i sinus tarsi mellan dem.",
+			"does": "Subtalarledens viktigaste förbindelse: håller språngbenet på hälbenet medan foten tippar inåt och utåt.",
+			"injury": "Sträcks vid fotledsstukningar; en orsak till långvarig smärta i sinus tarsi efter en vrickad fotled."
+		},
+		"talocalcaneal_ligs": {
+			"joins": "Språngbenet med hälbenet, runt subtalarledens kanter.",
+			"does": "Mindre band som förtjockar subtalarledens kapsel."
+		},
+		"ant_talocalcaneal": {
+			"joins": "Språngbenets hals med hälbenet, framtill.",
+			"does": "En del av subtalarledens kapsel."
+		},
+		"lat_talocalcaneal": {
+			"joins": "Språngbenets utsida med hälbenet.",
+			"does": "En del av subtalarledens kapsel; löper bredvid ligamentum calcaneofibulare."
+		},
+		"med_talocalcaneal": {
+			"joins": "Språngbenets insida med sustentaculum tali.",
+			"does": "En del av subtalarledens kapsel."
+		},
+		"post_talocalcaneal": {
+			"joins": "Språngbenets baksida med hälbenet.",
+			"does": "En del av subtalarledens kapsel."
+		},
+		"spring": {
+			"joins": "Hälbenets sustentaculum tali med båtbenet.",
+			"does": "En slynga under språngbenets huvud som håller upp fotens inre valv.",
+			"injury": "Töjs ut och sviktar vid förvärvad plattfot hos vuxna, så att valvet sjunker ihop."
+		},
+		"long_plantar": {
+			"joins": "Hälbenets undersida med tärningsbenet och baserna av mellanfotsben 2 till 4.",
+			"does": "Fotens längsta ligament: stagar det yttre valvet och gör om fåran under tärningsbenet till en tunnel för senan från m. fibularis longus.",
+			"injury": "Sträcks i hoppidrotter och vid plattfot."
+		},
+		"short_plantar": {
+			"joins": "Hälbenets undersida med tärningsbenet, djupare än ligamentum plantare longum.",
+			"does": "Stagar det yttre valvet vid kalkaneokuboidleden.",
+			"injury": "Sträcks tillsammans med ligamentum plantare longum."
+		},
+		"bifurcate": {
+			"joins": "Hälbenets ovansida, delad till båtbenet och tärningsbenet.",
+			"does": "Ett Y-format band ovanpå foten som håller fotrotens mellersta del mot hälen.",
+			"injury": "Går sönder vid inversionsstukningar; kan slita loss en benflisa från hälbenets framsida."
+		},
+		"bifurcate_cn": {
+			"joins": "Hälbenet med båtbenet.",
+			"does": "Den inre skänkeln av ligamentum bifurcatum."
+		},
+		"bifurcate_cc": {
+			"joins": "Hälbenet med tärningsbenet.",
+			"does": "Den yttre skänkeln av ligamentum bifurcatum."
+		},
+		"dorsal_calcaneocuboid": {
+			"joins": "Hälbenets ovansida med tärningsbenet.",
+			"does": "Förtjockar ovansidan av kalkaneokuboidleden."
+		},
+		"talonavicular": {
+			"joins": "Språngbenets hals med båtbenets ovansida.",
+			"does": "Förtjockar ovansidan av talonavikularleden."
+		},
+		"cuboideonavicular": {
+			"joins": "Tärningsbenet med båtbenet, ovan och under.",
+			"does": "Håller ihop de två fotrotsbenen tvärs över foten."
+		},
+		"dorsal_cuboideonavicular": {
+			"joins": "Tärningsbenet med båtbenet, ovanpå.",
+			"does": "En del av ligamenta cuboideonavicularia."
+		},
+		"plantar_cuboideonavicular": {
+			"joins": "Tärningsbenet med båtbenet, undertill.",
+			"does": "En del av ligamenta cuboideonavicularia."
+		},
+		"cuneocuboid": {
+			"joins": "Yttre kilbenet med tärningsbenet, ovanpå, undertill och emellan.",
+			"does": "Håller fast yttre kilbenet vid tärningsbenet."
+		},
+		"dorsal_cuneocuboid": {
+			"joins": "Yttre kilbenet med tärningsbenet, ovanpå.",
+			"does": "En del av ligamenta cuneocuboidea."
+		},
+		"plantar_cuneocuboid": {
+			"joins": "Yttre kilbenet med tärningsbenet, undertill.",
+			"does": "En del av ligamenta cuneocuboidea."
+		},
+		"io_cuneocuboid": {
+			"joins": "De mot varandra vända sidorna av yttre kilbenet och tärningsbenet.",
+			"does": "Den djupa förbindelsen mellan de två benen."
+		},
+		"cuneonavicular": {
+			"joins": "Båtbenet med de tre kilbenen, ovanpå och undertill.",
+			"does": "Håller fast kilbenen vid båtbenets framsida."
+		},
+		"dorsal_cuneonavicular": {
+			"joins": "Båtbenet med kilbenen, ovanpå.",
+			"does": "En del av ligamenta cuneonavicularia."
+		},
+		"plantar_cuneonavicular": {
+			"joins": "Båtbenet med kilbenen, undertill.",
+			"does": "En del av ligamenta cuneonavicularia."
+		},
+		"intercuneiform": {
+			"joins": "De tre kilbenen med varandra.",
+			"does": "Håller ihop de tre kilformade benen tvärs över fotvalvet."
+		},
+		"dorsal_intercuneiform": {
+			"joins": "Kilbenen med varandra, ovanpå.",
+			"does": "En del av ligamenta intercuneiformia."
+		},
+		"plantar_intercuneiform": {
+			"joins": "Kilbenen med varandra, undertill.",
+			"does": "En del av ligamenta intercuneiformia."
+		},
+		"io_intercuneiform": {
+			"joins": "Kilbenens mot varandra vända sidor.",
+			"does": "Djupa förbindelser mellan kilbenen."
+		},
+		"tmt_ligs": {
+			"joins": "Kilbenen och tärningsbenet med mellanfotsbenens baser, ovanpå och undertill.",
+			"does": "Håller fast mellanfotsbenen vid fotroten längs Lisfrancs ledlinje.",
+			"injury": "Stukas eller går sönder när foten kläms eller vrids med tårna i marken (Lisfrancskada)."
+		},
+		"dorsal_tmt": {
+			"joins": "Fotrotsbenen med mellanfotsbenens baser, ovanpå.",
+			"does": "En del av ligamenta tarsometatarsalia."
+		},
+		"plantar_tmt": {
+			"joins": "Fotrotsbenen med mellanfotsbenens baser, undertill.",
+			"does": "En del av ligamenta tarsometatarsalia."
+		},
+		"lisfranc": {
+			"joins": "Kilbenen med mellanfotsbenens baser, mellan benen.",
+			"does": "Lisfrancligamentet löper från inre kilbenet till basen av mellanfotsben 2. Inget ligament förbinder baserna av mellanfotsben 1 och 2, så det är den viktigaste förbindelsen i fotrotens mellersta del.",
+			"injury": "Lisfrancskadan: en vridning med tårna i marken, eller en krosskada. Lätt att missa på röntgen, och invalidiserande om den missas."
+		},
+		"intermetatarsal": {
+			"joins": "Baserna av mellanfotsben 2 till 5 med varandra.",
+			"does": "Binder ihop mellanfotsbenens baser."
+		},
+		"dorsal_metatarsal": {
+			"joins": "Ovansidan av mellanfotsbenens baser.",
+			"does": "En del av ligamenta intermetatarsalia."
+		},
+		"plantar_metatarsal": {
+			"joins": "Undersidan av mellanfotsbenens baser.",
+			"does": "En del av ligamenta intermetatarsalia."
+		},
+		"io_metatarsal": {
+			"joins": "Mellanfotsbenens baser, på de sidor som är vända mot varandra.",
+			"does": "Djupa förbindelser mellan mellanfotsbenens baser."
+		},
+		"deep_transverse_metatarsal": {
+			"joins": "Huvudena på alla fem mellanfotsbenen, tvärs över trampdynan.",
+			"does": "Håller ihop trampdynan så att mellanfotsbenens huvuden inte kan spreta isär.",
+			"injury": "Töjs ut vid tvärplattfot; en tånerv under det kan klämmas (Mortons neurom)."
+		},
+		"intersesamoid": {
+			"joins": "De två sesambenen under stortån.",
+			"does": "Håller ihop sesambenen i deras fåra under huvudet på mellanfotsben 1."
+		},
+		"mtp_capsules": {
+			"joins": "Mellanfotsbenens huvuden med basen av tårnas första falanger.",
+			"does": "Omsluter lederna vid tårnas bas."
+		},
+		"collateral_mtp": {
+			"joins": "Sidorna av varje mellanfotsbens huvud med basen av tåns första falang.",
+			"does": "Stabiliserar tåbaslederna mot rörelse i sidled.",
+			"injury": "Stortåns kan stukas tillsammans med plantarplattan när tån tvingas uppåt (turf toe)."
+		},
+		"plantar_mtp": {
+			"joins": "Undersidan av varje mellanfotsbens huvud med tåns bas.",
+			"does": "Tjocka plattor som hindrar tårna från att böjas för långt bakåt; stortåns håller sesambenen.",
+			"injury": "Stortåns går sönder vid turf toe; i de mindre tårna gör en bristning att tån glider ur linje."
+		},
+		"ip_capsule_great_toe": {
+			"joins": "Stortåns två ben.",
+			"does": "Omsluter stortåns enda led."
+		},
+		"pip_capsules_foot": {
+			"joins": "Tårnas första falanger med de andra.",
+			"does": "Omsluter tårnas mellanleder."
+		},
+		"dip_capsules_foot": {
+			"joins": "Tårnas andra falanger med falangerna i tåspetsarna.",
+			"does": "Omsluter tåspetslederna."
+		},
+		"collateral_ip_foot": {
+			"joins": "Sidorna av varje tåled.",
+			"does": "Gör tålederna till rena gångjärn."
+		},
+		"plantar_ip_foot": {
+			"joins": "Undersidan av varje tåled.",
+			"does": "Tjocka plattor som hindrar tårna från att böjas bakåt."
+		}
+	}
+}

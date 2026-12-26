@@ -1,0 +1,2363 @@
+{
+	"ui": {
+		"canvas_aria": "3D 肌肉。拖动旋转，滚动或双指缩放，点击肌肉即可选中。",
+		"loading_name": "肌肉",
+		"sub": "认识全身的每一块肌肉",
+		"review_hint": "点击任意肌肉查看名称。",
+		"voice_title": "语音命令（V），仅限英语。说出一个部位，例如“left leg”“back”“glutes”或“whole body”。",
+		"layer_2": "中层",
+		"layer_3": "深层",
+		"layer_4": "最深层",
+		"layer_1_title": "所有肌肉（L）",
+		"layer_2_title": "剥去外层肌肉（L）",
+		"layer_3_title": "只看深层肌肉（L）",
+		"layer_4_title": "只看深层之下最里面的肌肉，比如腰大肌（L）",
+		"xray_title": "透视肌肉，点击下面的肌肉（X）",
+		"peel_title": "点击肌肉将其隐藏，看看下面有什么。Shift 加点击也一样。",
+		"bones_title": "显示或隐藏肌肉下面的骨骼（B）",
+		"view_hint_narrow": "缩放只移动镜头，测验照常进行。图层会剥去外层肌肉。X 光让你点到下面的肌肉。隐藏模式会隐藏你点到的肌肉。",
+		"bones": "肌肉",
+		"set_names": "主要 112",
+		"set_all": "全部 208",
+		"set_hint_names": "解剖入门课要求掌握的 112 块肌肉。",
+		"set_hint_all": "模型中的每一块肌肉，共 208 块，三角肌、肱三头肌、腘绳肌等的各个头也分别提问。",
+		"find_bone": "查找肌肉",
+		"search_ph": "例如：背阔肌、比目鱼肌、肩袖",
+		"what_all": "切换到全部 208",
+		"what_names": "切换到主要 112",
+		"ctx_tooth": "这是牙齿，不是肌肉。",
+		"ctx_cartilage": "这是肋软骨，连接肋骨和胸骨。它不是肌肉。",
+		"ctx_disc": "这是椎骨之间的软骨盘，不是肌肉。",
+		"ctx_other": "这不是肌肉。",
+		"thats_the_reveal": "这是{name}。点击发光的肌肉。",
+		"show_hidden": {
+			"other": "显示 {n} 块隐藏的肌肉"
+		},
+		"zoom_head": "头部",
+		"zoom_abs": "腹部",
+		"zoom_back": "背部",
+		"zoom_shoulders": "肩部",
+		"zoom_glutes": "臀部",
+		"zoom_thighs": "大腿",
+		"zoom_calves": "小腿",
+		"zoom_face": "面部",
+		"one_thigh": [
+			"左大腿",
+			"右大腿"
+		],
+		"one_calf": [
+			"左小腿",
+			"右小腿"
+		],
+		"voice_listening": "正在聆听…… 说“left leg”“back”“glutes”“whole body”",
+		"study_meta": "第 {i} / {n} 块 · ← → 移动，或点击任意肌肉",
+		"no_bones": "此选择中没有肌肉",
+		"reveal_eyebrow": "在这里。点击发光的肌肉",
+		"hint_study": "用方向键逐一浏览肌肉，或点击任意肌肉查看名称和作用。不计分。",
+		"hint_practice": "找出每块肌肉。答错的会在几题后再次出现，直到答对为止。",
+		"hint_test": "每块肌肉一次，计时，无提示。你的最佳成绩保存在此浏览器中。",
+		"hints_hint_on": "名称附带俗称和健身房里的叫法，例如“背阔肌（大背）”和“腓肠肌（小腿肚）”。",
+		"hints_hint_off": "只有解剖学名称，例如“背阔肌”和“腓肠肌”。",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> 缩放（再按一次为左侧，然后右侧）· <kbd>Esc</kbd> 取消选择，然后缩小 · <kbd>L</kbd> 剥去一层 · <kbd>V</kbd> 语音命令 · <kbd>H</kbd> 提示 · <kbd>X</kbd> X 光 · <kbd>B</kbd> 骨骼 · <kbd>C</kbd> 简洁视图 · <kbd>R</kbd> 重置视图",
+		"peel_on": "隐藏模式已开启：点击肌肉会将其隐藏。",
+		"layer_toast": [
+			"图层：所有肌肉",
+			"图层：已剥去外层肌肉",
+			"图层：只有深层肌肉",
+			"图层：只有最深层肌肉"
+		],
+		"trained": "训练动作："
+	},
+	"units": {
+		"frontalis": [
+			"额肌（前额的肌肉）",
+			"额肌"
+		],
+		"occipitalis": [
+			"枕肌"
+		],
+		"temporoparietalis": [
+			"颞顶肌"
+		],
+		"orbicularis_oculi": [
+			"眼轮匝肌（闭眼的肌肉）",
+			"眼轮匝肌"
+		],
+		"corrugator": [
+			"皱眉肌（皱眉的肌肉）",
+			"皱眉肌"
+		],
+		"procerus": [
+			"降眉间肌"
+		],
+		"nasalis": [
+			"鼻肌"
+		],
+		"depressor_septi": [
+			"降鼻中隔肌"
+		],
+		"llsan": [
+			"提上唇鼻翼肌"
+		],
+		"lls": [
+			"提上唇肌"
+		],
+		"zyg_minor": [
+			"颧小肌"
+		],
+		"zyg_major": [
+			"颧大肌（微笑的肌肉）",
+			"颧大肌"
+		],
+		"lao": [
+			"提口角肌"
+		],
+		"risorius": [
+			"笑肌"
+		],
+		"orbicularis_oris": [
+			"口轮匝肌（嘴唇的肌肉）",
+			"口轮匝肌"
+		],
+		"buccinator": [
+			"颊肌（面颊的肌肉）",
+			"颊肌"
+		],
+		"dao": [
+			"降口角肌"
+		],
+		"dli": [
+			"降下唇肌"
+		],
+		"mentalis": [
+			"颏肌（下巴的肌肉）",
+			"颏肌"
+		],
+		"lps": [
+			"上睑提肌（抬眼皮的肌肉）",
+			"上睑提肌"
+		],
+		"sup_rectus": [
+			"上直肌"
+		],
+		"inf_rectus": [
+			"下直肌"
+		],
+		"med_rectus": [
+			"内直肌"
+		],
+		"lat_rectus": [
+			"外直肌"
+		],
+		"sup_oblique": [
+			"上斜肌"
+		],
+		"inf_oblique": [
+			"下斜肌"
+		],
+		"masseter": [
+			"咬肌（下颌的肌肉）",
+			"咬肌"
+		],
+		"temporalis": [
+			"颞肌"
+		],
+		"med_pterygoid": [
+			"翼内肌"
+		],
+		"lat_pterygoid": [
+			"翼外肌"
+		],
+		"genioglossus": [
+			"颏舌肌（舌头的肌肉）",
+			"颏舌肌"
+		],
+		"hyoglossus": [
+			"舌骨舌肌（舌头的肌肉）",
+			"舌骨舌肌"
+		],
+		"platysma": [
+			"颈阔肌"
+		],
+		"scm": [
+			"胸锁乳突肌"
+		],
+		"digastric": [
+			"二腹肌"
+		],
+		"mylohyoid": [
+			"下颌舌骨肌"
+		],
+		"stylohyoid": [
+			"茎突舌骨肌"
+		],
+		"geniohyoid": [
+			"颏舌骨肌"
+		],
+		"sternohyoid": [
+			"胸骨舌骨肌"
+		],
+		"omohyoid": [
+			"肩胛舌骨肌"
+		],
+		"sternothyroid": [
+			"胸骨甲状肌"
+		],
+		"thyrohyoid": [
+			"甲状舌骨肌"
+		],
+		"scalene_ant": [
+			"前斜角肌"
+		],
+		"scalene_mid": [
+			"中斜角肌"
+		],
+		"scalene_post": [
+			"后斜角肌"
+		],
+		"longus_colli": [
+			"颈长肌"
+		],
+		"longus_capitis": [
+			"头长肌"
+		],
+		"rca": [
+			"头前直肌"
+		],
+		"rcl": [
+			"头外侧直肌"
+		],
+		"sup_constrictor": [
+			"咽上缩肌"
+		],
+		"mid_constrictor": [
+			"咽中缩肌"
+		],
+		"inf_constrictor": [
+			"咽下缩肌"
+		],
+		"stylopharyngeus": [
+			"茎突咽肌"
+		],
+		"palatopharyngeus": [
+			"腭咽肌"
+		],
+		"cricothyroid": [
+			"环甲肌"
+		],
+		"thyroarytenoid": [
+			"甲杓肌"
+		],
+		"oblique_arytenoid": [
+			"杓斜肌杓会厌部"
+		],
+		"transverse_arytenoid": [
+			"杓横肌"
+		],
+		"lat_cricoarytenoid": [
+			"环杓侧肌"
+		],
+		"post_cricoarytenoid": [
+			"环杓后肌"
+		],
+		"pec_major_clav": [
+			"胸大肌锁骨部（上胸）",
+			"胸大肌锁骨部"
+		],
+		"pec_major_stern": [
+			"胸大肌胸肋部（胸肌）",
+			"胸大肌胸肋部"
+		],
+		"pec_minor": [
+			"胸小肌"
+		],
+		"subclavius": [
+			"锁骨下肌"
+		],
+		"serratus_ant": [
+			"前锯肌（拳击手肌）",
+			"前锯肌"
+		],
+		"ext_intercostals": [
+			"肋间外肌"
+		],
+		"int_intercostals": [
+			"肋间内肌"
+		],
+		"innermost_intercostals": [
+			"肋间最内肌"
+		],
+		"transversus_thoracis": [
+			"胸横肌"
+		],
+		"levatores_costarum": [
+			"肋提肌"
+		],
+		"diaphragm": [
+			"膈（呼吸肌，横膈膜）",
+			"膈"
+		],
+		"rectus_abdominis": [
+			"腹直肌（六块腹肌）",
+			"腹直肌"
+		],
+		"ext_oblique": [
+			"腹外斜肌（侧腹肌）",
+			"腹外斜肌"
+		],
+		"int_oblique": [
+			"腹内斜肌（侧腹肌）",
+			"腹内斜肌"
+		],
+		"transversus_abdominis": [
+			"腹横肌（深层核心）",
+			"腹横肌"
+		],
+		"pyramidalis": [
+			"锥状肌"
+		],
+		"quadratus_lumborum": [
+			"腰方肌"
+		],
+		"trap_upper": [
+			"斜方肌上部（上斜方）",
+			"斜方肌上部"
+		],
+		"trap_middle": [
+			"斜方肌中部（中斜方）",
+			"斜方肌中部"
+		],
+		"trap_lower": [
+			"斜方肌下部（下斜方）",
+			"斜方肌下部"
+		],
+		"lat_dorsi": [
+			"背阔肌（大背）",
+			"背阔肌"
+		],
+		"rhomboid_major": [
+			"大菱形肌（菱形肌）",
+			"大菱形肌"
+		],
+		"rhomboid_minor": [
+			"小菱形肌（菱形肌）",
+			"小菱形肌"
+		],
+		"levator_scapulae": [
+			"肩胛提肌"
+		],
+		"serratus_post_sup": [
+			"上后锯肌"
+		],
+		"serratus_post_inf": [
+			"下后锯肌"
+		],
+		"splenius_capitis": [
+			"头夹肌"
+		],
+		"splenius_cervicis": [
+			"颈夹肌"
+		],
+		"iliocostalis_lumb": [
+			"腰髂肋肌（竖脊肌）",
+			"腰髂肋肌"
+		],
+		"iliocostalis_thor": [
+			"胸髂肋肌（竖脊肌）",
+			"胸髂肋肌"
+		],
+		"iliocostalis_cerv": [
+			"颈髂肋肌（竖脊肌）",
+			"颈髂肋肌"
+		],
+		"longissimus_thor": [
+			"胸最长肌（竖脊肌）",
+			"胸最长肌"
+		],
+		"longissimus_cerv": [
+			"颈最长肌（竖脊肌）",
+			"颈最长肌"
+		],
+		"longissimus_cap": [
+			"头最长肌（竖脊肌）",
+			"头最长肌"
+		],
+		"spinalis_thor": [
+			"胸棘肌（竖脊肌）",
+			"胸棘肌"
+		],
+		"spinalis_cerv": [
+			"颈棘肌（竖脊肌）",
+			"颈棘肌"
+		],
+		"semispinalis_thor": [
+			"胸半棘肌"
+		],
+		"semispinalis_cerv": [
+			"颈半棘肌"
+		],
+		"semispinalis_cap": [
+			"头半棘肌"
+		],
+		"multifidus": [
+			"多裂肌"
+		],
+		"rotatores": [
+			"回旋肌"
+		],
+		"interspinales": [
+			"棘间肌"
+		],
+		"intertransversarii": [
+			"横突间肌"
+		],
+		"rcp_major": [
+			"头后大直肌"
+		],
+		"rcp_minor": [
+			"头后小直肌"
+		],
+		"oc_superior": [
+			"头上斜肌"
+		],
+		"oc_inferior": [
+			"头下斜肌"
+		],
+		"levator_ani": [
+			"肛提肌"
+		],
+		"coccygeus": [
+			"尾骨肌"
+		],
+		"ext_anal_sphincter": [
+			"肛门外括约肌"
+		],
+		"delt_ant": [
+			"三角肌前束（前三角）",
+			"三角肌前束"
+		],
+		"delt_mid": [
+			"三角肌中束（中三角）",
+			"三角肌中束"
+		],
+		"delt_post": [
+			"三角肌后束（后三角）",
+			"三角肌后束"
+		],
+		"supraspinatus": [
+			"冈上肌（肩袖）",
+			"冈上肌"
+		],
+		"infraspinatus": [
+			"冈下肌（肩袖）",
+			"冈下肌"
+		],
+		"teres_minor": [
+			"小圆肌（肩袖）",
+			"小圆肌"
+		],
+		"subscapularis": [
+			"肩胛下肌（肩袖）",
+			"肩胛下肌"
+		],
+		"teres_major": [
+			"大圆肌"
+		],
+		"biceps_long": [
+			"肱二头肌长头（二头肌）",
+			"肱二头肌长头"
+		],
+		"biceps_short": [
+			"肱二头肌短头（二头肌）",
+			"肱二头肌短头"
+		],
+		"brachialis": [
+			"肱肌"
+		],
+		"coracobrachialis": [
+			"喙肱肌"
+		],
+		"triceps_long": [
+			"肱三头肌长头（三头肌）",
+			"肱三头肌长头"
+		],
+		"triceps_lat": [
+			"肱三头肌外侧头（三头肌）",
+			"肱三头肌外侧头"
+		],
+		"triceps_med": [
+			"肱三头肌内侧头（三头肌）",
+			"肱三头肌内侧头"
+		],
+		"pronator_teres": [
+			"旋前圆肌"
+		],
+		"fcr": [
+			"桡侧腕屈肌（屈腕肌）",
+			"桡侧腕屈肌"
+		],
+		"palmaris_longus": [
+			"掌长肌"
+		],
+		"fcu": [
+			"尺侧腕屈肌（屈腕肌）",
+			"尺侧腕屈肌"
+		],
+		"fds": [
+			"指浅屈肌（屈指肌）",
+			"指浅屈肌"
+		],
+		"fdp": [
+			"指深屈肌（屈指肌）",
+			"指深屈肌"
+		],
+		"fpl": [
+			"拇长屈肌"
+		],
+		"pronator_quadratus": [
+			"旋前方肌"
+		],
+		"brachioradialis": [
+			"肱桡肌"
+		],
+		"ecrl": [
+			"桡侧腕长伸肌（伸腕肌）",
+			"桡侧腕长伸肌"
+		],
+		"ecrb": [
+			"桡侧腕短伸肌（伸腕肌）",
+			"桡侧腕短伸肌"
+		],
+		"extensor_digitorum": [
+			"指伸肌（伸指肌）",
+			"指伸肌"
+		],
+		"edm": [
+			"小指伸肌"
+		],
+		"ecu": [
+			"尺侧腕伸肌（伸腕肌）",
+			"尺侧腕伸肌"
+		],
+		"anconeus": [
+			"肘肌"
+		],
+		"supinator": [
+			"旋后肌"
+		],
+		"apl": [
+			"拇长展肌"
+		],
+		"epb": [
+			"拇短伸肌"
+		],
+		"epl": [
+			"拇长伸肌"
+		],
+		"extensor_indicis": [
+			"示指伸肌"
+		],
+		"apb": [
+			"拇短展肌（鱼际）",
+			"拇短展肌"
+		],
+		"fpb": [
+			"拇短屈肌（鱼际）",
+			"拇短屈肌"
+		],
+		"opponens_pollicis": [
+			"拇对掌肌（鱼际）",
+			"拇对掌肌"
+		],
+		"adductor_pollicis": [
+			"拇收肌"
+		],
+		"adm_hand": [
+			"小指展肌（小鱼际）",
+			"小指展肌"
+		],
+		"fdm_hand": [
+			"小指短屈肌（小鱼际）",
+			"小指短屈肌"
+		],
+		"odm_hand": [
+			"小指对掌肌（小鱼际）",
+			"小指对掌肌"
+		],
+		"lumbricals_hand": [
+			"蚓状肌（手）"
+		],
+		"dorsal_interossei_hand": [
+			"骨间背侧肌（手）"
+		],
+		"palmar_interossei": [
+			"骨间掌侧肌"
+		],
+		"glute_max": [
+			"臀大肌（臀肌）",
+			"臀大肌"
+		],
+		"glute_med": [
+			"臀中肌（臀肌）",
+			"臀中肌"
+		],
+		"glute_min": [
+			"臀小肌（臀肌）",
+			"臀小肌"
+		],
+		"tfl": [
+			"阔筋膜张肌"
+		],
+		"piriformis": [
+			"梨状肌"
+		],
+		"sup_gemellus": [
+			"上孖肌"
+		],
+		"obturator_internus": [
+			"闭孔内肌"
+		],
+		"inf_gemellus": [
+			"下孖肌"
+		],
+		"quadratus_femoris": [
+			"股方肌"
+		],
+		"obturator_externus": [
+			"闭孔外肌"
+		],
+		"iliacus": [
+			"髂肌（屈髋肌）",
+			"髂肌"
+		],
+		"psoas_major": [
+			"腰大肌（屈髋肌）",
+			"腰大肌"
+		],
+		"rectus_femoris": [
+			"股直肌（股四头肌）",
+			"股直肌"
+		],
+		"vastus_lateralis": [
+			"股外侧肌（股四头肌）",
+			"股外侧肌"
+		],
+		"vastus_medialis": [
+			"股内侧肌（股四头肌）",
+			"股内侧肌"
+		],
+		"vastus_intermedius": [
+			"股中间肌（股四头肌）",
+			"股中间肌"
+		],
+		"sartorius": [
+			"缝匠肌"
+		],
+		"gracilis": [
+			"股薄肌（大腿内侧）",
+			"股薄肌"
+		],
+		"pectineus": [
+			"耻骨肌（大腿内侧）",
+			"耻骨肌"
+		],
+		"adductor_longus": [
+			"长收肌（大腿内侧）",
+			"长收肌"
+		],
+		"adductor_brevis": [
+			"短收肌（大腿内侧）",
+			"短收肌"
+		],
+		"adductor_magnus": [
+			"大收肌（大腿内侧）",
+			"大收肌"
+		],
+		"biceps_femoris_long": [
+			"股二头肌长头（腘绳肌）",
+			"股二头肌长头"
+		],
+		"biceps_femoris_short": [
+			"股二头肌短头（腘绳肌）",
+			"股二头肌短头"
+		],
+		"semitendinosus": [
+			"半腱肌（腘绳肌）",
+			"半腱肌"
+		],
+		"semimembranosus": [
+			"半膜肌（腘绳肌）",
+			"半膜肌"
+		],
+		"tibialis_anterior": [
+			"胫骨前肌（小腿前侧的肌肉）",
+			"胫骨前肌"
+		],
+		"edl": [
+			"趾长伸肌"
+		],
+		"ehl": [
+			"踇长伸肌"
+		],
+		"fibularis_tertius": [
+			"第三腓骨肌"
+		],
+		"fibularis_longus": [
+			"腓骨长肌（使足外翻）",
+			"腓骨长肌"
+		],
+		"fibularis_brevis": [
+			"腓骨短肌（使足外翻）",
+			"腓骨短肌"
+		],
+		"gastroc_med": [
+			"腓肠肌内侧头（小腿肚）",
+			"腓肠肌内侧头"
+		],
+		"gastroc_lat": [
+			"腓肠肌外侧头（小腿肚）",
+			"腓肠肌外侧头"
+		],
+		"soleus": [
+			"比目鱼肌（小腿肚）",
+			"比目鱼肌"
+		],
+		"plantaris": [
+			"跖肌"
+		],
+		"popliteus": [
+			"腘肌"
+		],
+		"tibialis_posterior": [
+			"胫骨后肌"
+		],
+		"fdl": [
+			"趾长屈肌"
+		],
+		"fhl": [
+			"踇长屈肌"
+		],
+		"edb": [
+			"趾短伸肌"
+		],
+		"ehb": [
+			"踇短伸肌"
+		],
+		"abductor_hallucis": [
+			"踇展肌"
+		],
+		"fdb": [
+			"趾短屈肌"
+		],
+		"adm_foot": [
+			"小趾展肌"
+		],
+		"quadratus_plantae": [
+			"足底方肌"
+		],
+		"lumbricals_foot": [
+			"蚓状肌（足）"
+		],
+		"fhb": [
+			"踇短屈肌"
+		],
+		"adductor_hallucis": [
+			"踇收肌"
+		],
+		"fdm_foot": [
+			"小趾短屈肌"
+		],
+		"odm_foot": [
+			"小趾对跖肌"
+		],
+		"dorsal_interossei_foot": [
+			"骨间背侧肌（足）"
+		],
+		"plantar_interossei": [
+			"骨间足底肌"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"额肌（前额的肌肉）",
+			"额肌"
+		],
+		"occipitalis": [
+			"枕肌"
+		],
+		"temporoparietalis": [
+			"颞顶肌"
+		],
+		"orbicularis_oculi": [
+			"眼轮匝肌（闭眼的肌肉）",
+			"眼轮匝肌"
+		],
+		"corrugator": [
+			"皱眉肌（皱眉的肌肉）",
+			"皱眉肌"
+		],
+		"procerus": [
+			"降眉间肌"
+		],
+		"nasalis": [
+			"鼻肌"
+		],
+		"depressor_septi": [
+			"降鼻中隔肌"
+		],
+		"llsan": [
+			"提上唇鼻翼肌"
+		],
+		"lls": [
+			"提上唇肌"
+		],
+		"zyg_minor": [
+			"颧小肌"
+		],
+		"zyg_major": [
+			"颧大肌（微笑的肌肉）",
+			"颧大肌"
+		],
+		"lao": [
+			"提口角肌"
+		],
+		"risorius": [
+			"笑肌"
+		],
+		"orbicularis_oris": [
+			"口轮匝肌（嘴唇的肌肉）",
+			"口轮匝肌"
+		],
+		"buccinator": [
+			"颊肌（面颊的肌肉）",
+			"颊肌"
+		],
+		"dao": [
+			"降口角肌"
+		],
+		"dli": [
+			"降下唇肌"
+		],
+		"mentalis": [
+			"颏肌（下巴的肌肉）",
+			"颏肌"
+		],
+		"lps": [
+			"上睑提肌（抬眼皮的肌肉）",
+			"上睑提肌"
+		],
+		"sup_rectus": [
+			"上直肌"
+		],
+		"inf_rectus": [
+			"下直肌"
+		],
+		"med_rectus": [
+			"内直肌"
+		],
+		"lat_rectus": [
+			"外直肌"
+		],
+		"sup_oblique": [
+			"上斜肌"
+		],
+		"inf_oblique": [
+			"下斜肌"
+		],
+		"masseter": [
+			"咬肌（下颌的肌肉）",
+			"咬肌"
+		],
+		"temporalis": [
+			"颞肌"
+		],
+		"med_pterygoid": [
+			"翼内肌"
+		],
+		"lat_pterygoid": [
+			"翼外肌"
+		],
+		"genioglossus": [
+			"颏舌肌（舌头的肌肉）",
+			"颏舌肌"
+		],
+		"hyoglossus": [
+			"舌骨舌肌（舌头的肌肉）",
+			"舌骨舌肌"
+		],
+		"platysma": [
+			"颈阔肌"
+		],
+		"scm": [
+			"胸锁乳突肌"
+		],
+		"digastric": [
+			"二腹肌"
+		],
+		"mylohyoid": [
+			"下颌舌骨肌"
+		],
+		"stylohyoid": [
+			"茎突舌骨肌"
+		],
+		"geniohyoid": [
+			"颏舌骨肌"
+		],
+		"sternohyoid": [
+			"胸骨舌骨肌"
+		],
+		"omohyoid": [
+			"肩胛舌骨肌"
+		],
+		"sternothyroid": [
+			"胸骨甲状肌"
+		],
+		"thyrohyoid": [
+			"甲状舌骨肌"
+		],
+		"scalene_ant": [
+			"前斜角肌"
+		],
+		"scalene_mid": [
+			"中斜角肌"
+		],
+		"scalene_post": [
+			"后斜角肌"
+		],
+		"longus_colli": [
+			"颈长肌"
+		],
+		"longus_capitis": [
+			"头长肌"
+		],
+		"rca": [
+			"头前直肌"
+		],
+		"rcl": [
+			"头外侧直肌"
+		],
+		"sup_constrictor": [
+			"咽上缩肌"
+		],
+		"mid_constrictor": [
+			"咽中缩肌"
+		],
+		"inf_constrictor": [
+			"咽下缩肌"
+		],
+		"stylopharyngeus": [
+			"茎突咽肌"
+		],
+		"palatopharyngeus": [
+			"腭咽肌"
+		],
+		"cricothyroid": [
+			"环甲肌"
+		],
+		"thyroarytenoid": [
+			"甲杓肌"
+		],
+		"oblique_arytenoid": [
+			"杓斜肌杓会厌部"
+		],
+		"transverse_arytenoid": [
+			"杓横肌"
+		],
+		"lat_cricoarytenoid": [
+			"环杓侧肌"
+		],
+		"post_cricoarytenoid": [
+			"环杓后肌"
+		],
+		"pec_major": [
+			"胸大肌（胸肌）",
+			"胸大肌"
+		],
+		"pec_minor": [
+			"胸小肌"
+		],
+		"subclavius": [
+			"锁骨下肌"
+		],
+		"serratus_ant": [
+			"前锯肌（拳击手肌）",
+			"前锯肌"
+		],
+		"ext_intercostals": [
+			"肋间外肌"
+		],
+		"int_intercostals": [
+			"肋间内肌"
+		],
+		"innermost_intercostals": [
+			"肋间最内肌"
+		],
+		"transversus_thoracis": [
+			"胸横肌"
+		],
+		"levatores_costarum": [
+			"肋提肌"
+		],
+		"diaphragm": [
+			"膈（呼吸肌，横膈膜）",
+			"膈"
+		],
+		"rectus_abdominis": [
+			"腹直肌（六块腹肌）",
+			"腹直肌"
+		],
+		"ext_oblique": [
+			"腹外斜肌（侧腹肌）",
+			"腹外斜肌"
+		],
+		"int_oblique": [
+			"腹内斜肌（侧腹肌）",
+			"腹内斜肌"
+		],
+		"transversus_abdominis": [
+			"腹横肌（深层核心）",
+			"腹横肌"
+		],
+		"pyramidalis": [
+			"锥状肌"
+		],
+		"quadratus_lumborum": [
+			"腰方肌"
+		],
+		"trapezius": [
+			"斜方肌（肩颈肌）",
+			"斜方肌"
+		],
+		"lat_dorsi": [
+			"背阔肌（大背）",
+			"背阔肌"
+		],
+		"rhomboid_major": [
+			"大菱形肌（菱形肌）",
+			"大菱形肌"
+		],
+		"rhomboid_minor": [
+			"小菱形肌（菱形肌）",
+			"小菱形肌"
+		],
+		"levator_scapulae": [
+			"肩胛提肌"
+		],
+		"serratus_post_sup": [
+			"上后锯肌"
+		],
+		"serratus_post_inf": [
+			"下后锯肌"
+		],
+		"splenius_capitis": [
+			"头夹肌"
+		],
+		"splenius_cervicis": [
+			"颈夹肌"
+		],
+		"iliocostalis": [
+			"髂肋肌（竖脊肌）",
+			"髂肋肌"
+		],
+		"longissimus": [
+			"最长肌（竖脊肌）",
+			"最长肌"
+		],
+		"spinalis": [
+			"棘肌（竖脊肌）",
+			"棘肌"
+		],
+		"semispinalis": [
+			"半棘肌"
+		],
+		"multifidus": [
+			"多裂肌"
+		],
+		"rotatores": [
+			"回旋肌"
+		],
+		"interspinales": [
+			"棘间肌"
+		],
+		"intertransversarii": [
+			"横突间肌"
+		],
+		"rcp_major": [
+			"头后大直肌"
+		],
+		"rcp_minor": [
+			"头后小直肌"
+		],
+		"oc_superior": [
+			"头上斜肌"
+		],
+		"oc_inferior": [
+			"头下斜肌"
+		],
+		"levator_ani": [
+			"肛提肌"
+		],
+		"coccygeus": [
+			"尾骨肌"
+		],
+		"ext_anal_sphincter": [
+			"肛门外括约肌"
+		],
+		"deltoid": [
+			"三角肌（肩部肌肉）",
+			"三角肌"
+		],
+		"supraspinatus": [
+			"冈上肌（肩袖）",
+			"冈上肌"
+		],
+		"infraspinatus": [
+			"冈下肌（肩袖）",
+			"冈下肌"
+		],
+		"teres_minor": [
+			"小圆肌（肩袖）",
+			"小圆肌"
+		],
+		"subscapularis": [
+			"肩胛下肌（肩袖）",
+			"肩胛下肌"
+		],
+		"teres_major": [
+			"大圆肌"
+		],
+		"biceps": [
+			"肱二头肌（二头肌）",
+			"肱二头肌"
+		],
+		"brachialis": [
+			"肱肌"
+		],
+		"coracobrachialis": [
+			"喙肱肌"
+		],
+		"triceps": [
+			"肱三头肌（三头肌）",
+			"肱三头肌"
+		],
+		"pronator_teres": [
+			"旋前圆肌"
+		],
+		"fcr": [
+			"桡侧腕屈肌（屈腕肌）",
+			"桡侧腕屈肌"
+		],
+		"palmaris_longus": [
+			"掌长肌"
+		],
+		"fcu": [
+			"尺侧腕屈肌（屈腕肌）",
+			"尺侧腕屈肌"
+		],
+		"fds": [
+			"指浅屈肌（屈指肌）",
+			"指浅屈肌"
+		],
+		"fdp": [
+			"指深屈肌（屈指肌）",
+			"指深屈肌"
+		],
+		"fpl": [
+			"拇长屈肌"
+		],
+		"pronator_quadratus": [
+			"旋前方肌"
+		],
+		"brachioradialis": [
+			"肱桡肌"
+		],
+		"ecrl": [
+			"桡侧腕长伸肌（伸腕肌）",
+			"桡侧腕长伸肌"
+		],
+		"ecrb": [
+			"桡侧腕短伸肌（伸腕肌）",
+			"桡侧腕短伸肌"
+		],
+		"extensor_digitorum": [
+			"指伸肌（伸指肌）",
+			"指伸肌"
+		],
+		"edm": [
+			"小指伸肌"
+		],
+		"ecu": [
+			"尺侧腕伸肌（伸腕肌）",
+			"尺侧腕伸肌"
+		],
+		"anconeus": [
+			"肘肌"
+		],
+		"supinator": [
+			"旋后肌"
+		],
+		"apl": [
+			"拇长展肌"
+		],
+		"epb": [
+			"拇短伸肌"
+		],
+		"epl": [
+			"拇长伸肌"
+		],
+		"extensor_indicis": [
+			"示指伸肌"
+		],
+		"apb": [
+			"拇短展肌（鱼际）",
+			"拇短展肌"
+		],
+		"fpb": [
+			"拇短屈肌（鱼际）",
+			"拇短屈肌"
+		],
+		"opponens_pollicis": [
+			"拇对掌肌（鱼际）",
+			"拇对掌肌"
+		],
+		"adductor_pollicis": [
+			"拇收肌"
+		],
+		"adm_hand": [
+			"小指展肌（小鱼际）",
+			"小指展肌"
+		],
+		"fdm_hand": [
+			"小指短屈肌（小鱼际）",
+			"小指短屈肌"
+		],
+		"odm_hand": [
+			"小指对掌肌（小鱼际）",
+			"小指对掌肌"
+		],
+		"lumbricals_hand": [
+			"蚓状肌（手）"
+		],
+		"dorsal_interossei_hand": [
+			"骨间背侧肌（手）"
+		],
+		"palmar_interossei": [
+			"骨间掌侧肌"
+		],
+		"glute_max": [
+			"臀大肌（臀肌）",
+			"臀大肌"
+		],
+		"glute_med": [
+			"臀中肌（臀肌）",
+			"臀中肌"
+		],
+		"glute_min": [
+			"臀小肌（臀肌）",
+			"臀小肌"
+		],
+		"tfl": [
+			"阔筋膜张肌"
+		],
+		"piriformis": [
+			"梨状肌"
+		],
+		"sup_gemellus": [
+			"上孖肌"
+		],
+		"obturator_internus": [
+			"闭孔内肌"
+		],
+		"inf_gemellus": [
+			"下孖肌"
+		],
+		"quadratus_femoris": [
+			"股方肌"
+		],
+		"obturator_externus": [
+			"闭孔外肌"
+		],
+		"iliacus": [
+			"髂肌（屈髋肌）",
+			"髂肌"
+		],
+		"psoas_major": [
+			"腰大肌（屈髋肌）",
+			"腰大肌"
+		],
+		"rectus_femoris": [
+			"股直肌（股四头肌）",
+			"股直肌"
+		],
+		"vastus_lateralis": [
+			"股外侧肌（股四头肌）",
+			"股外侧肌"
+		],
+		"vastus_medialis": [
+			"股内侧肌（股四头肌）",
+			"股内侧肌"
+		],
+		"vastus_intermedius": [
+			"股中间肌（股四头肌）",
+			"股中间肌"
+		],
+		"sartorius": [
+			"缝匠肌"
+		],
+		"gracilis": [
+			"股薄肌（大腿内侧）",
+			"股薄肌"
+		],
+		"pectineus": [
+			"耻骨肌（大腿内侧）",
+			"耻骨肌"
+		],
+		"adductor_longus": [
+			"长收肌（大腿内侧）",
+			"长收肌"
+		],
+		"adductor_brevis": [
+			"短收肌（大腿内侧）",
+			"短收肌"
+		],
+		"adductor_magnus": [
+			"大收肌（大腿内侧）",
+			"大收肌"
+		],
+		"biceps_femoris": [
+			"股二头肌（腘绳肌）",
+			"股二头肌"
+		],
+		"semitendinosus": [
+			"半腱肌（腘绳肌）",
+			"半腱肌"
+		],
+		"semimembranosus": [
+			"半膜肌（腘绳肌）",
+			"半膜肌"
+		],
+		"tibialis_anterior": [
+			"胫骨前肌（小腿前侧的肌肉）",
+			"胫骨前肌"
+		],
+		"edl": [
+			"趾长伸肌"
+		],
+		"ehl": [
+			"踇长伸肌"
+		],
+		"fibularis_tertius": [
+			"第三腓骨肌"
+		],
+		"fibularis_longus": [
+			"腓骨长肌（使足外翻）",
+			"腓骨长肌"
+		],
+		"fibularis_brevis": [
+			"腓骨短肌（使足外翻）",
+			"腓骨短肌"
+		],
+		"gastrocnemius": [
+			"腓肠肌（小腿肚）",
+			"腓肠肌"
+		],
+		"soleus": [
+			"比目鱼肌（小腿肚）",
+			"比目鱼肌"
+		],
+		"plantaris": [
+			"跖肌"
+		],
+		"popliteus": [
+			"腘肌"
+		],
+		"tibialis_posterior": [
+			"胫骨后肌"
+		],
+		"fdl": [
+			"趾长屈肌"
+		],
+		"fhl": [
+			"踇长屈肌"
+		],
+		"edb": [
+			"趾短伸肌"
+		],
+		"ehb": [
+			"踇短伸肌"
+		],
+		"abductor_hallucis": [
+			"踇展肌"
+		],
+		"fdb": [
+			"趾短屈肌"
+		],
+		"adm_foot": [
+			"小趾展肌"
+		],
+		"quadratus_plantae": [
+			"足底方肌"
+		],
+		"lumbricals_foot": [
+			"蚓状肌（足）"
+		],
+		"fhb": [
+			"踇短屈肌"
+		],
+		"adductor_hallucis": [
+			"踇收肌"
+		],
+		"fdm_foot": [
+			"小趾短屈肌"
+		],
+		"odm_foot": [
+			"小趾对跖肌"
+		],
+		"dorsal_interossei_foot": [
+			"骨间背侧肌（足）"
+		],
+		"plantar_interossei": [
+			"骨间足底肌"
+		]
+	},
+	"regions": {
+		"head": "头部",
+		"neck": "颈部",
+		"torso": "躯干",
+		"arm": "手臂",
+		"leg": "腿"
+	},
+	"subs": {
+		"face": "面部",
+		"eye": "眼",
+		"jaw": "下颌",
+		"neck": "颈部",
+		"throat": "咽喉",
+		"chest": "胸部",
+		"abs": "腹部",
+		"back": "背部",
+		"deepback": "背部深层",
+		"pelvicfloor": "盆底",
+		"shoulder": "肩",
+		"upperarm": "上臂",
+		"forearm": "前臂",
+		"hand": "手",
+		"hip": "髋和臀",
+		"thigh": "大腿",
+		"lowerleg": "小腿",
+		"foot": "足"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "额骨",
+		"b_parietal_l": "左顶骨",
+		"b_parietal_r": "右顶骨",
+		"b_temporal_l": "左颞骨",
+		"b_temporal_r": "右颞骨",
+		"b_occipital": "枕骨",
+		"b_sphenoid": "蝶骨",
+		"b_ethmoid": "筛骨",
+		"b_nasal_l": "左鼻骨",
+		"b_nasal_r": "右鼻骨",
+		"b_lacrimal_l": "左泪骨",
+		"b_lacrimal_r": "右泪骨",
+		"b_zygomatic_l": "左颧骨",
+		"b_zygomatic_r": "右颧骨",
+		"b_maxilla_l": "左上颌骨",
+		"b_maxilla_r": "右上颌骨",
+		"b_palatine_l": "左腭骨",
+		"b_palatine_r": "右腭骨",
+		"b_inf_concha_l": "左下鼻甲",
+		"b_inf_concha_r": "右下鼻甲",
+		"b_vomer": "犁骨",
+		"b_mandible": "下颌骨",
+		"b_hyoid": "舌骨",
+		"b_malleus_l": "左锤骨",
+		"b_malleus_r": "右锤骨",
+		"b_incus_l": "左砧骨",
+		"b_incus_r": "右砧骨",
+		"b_stapes_l": "左镫骨",
+		"b_stapes_r": "右镫骨",
+		"b_c1": "寰椎（C1）",
+		"b_c2": "枢椎（C2）",
+		"b_c3": "第3颈椎",
+		"b_c4": "第4颈椎",
+		"b_c5": "第5颈椎",
+		"b_c6": "第6颈椎",
+		"b_c7": "第7颈椎",
+		"b_t1": "第1胸椎",
+		"b_t2": "第2胸椎",
+		"b_t3": "第3胸椎",
+		"b_t4": "第4胸椎",
+		"b_t5": "第5胸椎",
+		"b_t6": "第6胸椎",
+		"b_t7": "第7胸椎",
+		"b_t8": "第8胸椎",
+		"b_t9": "第9胸椎",
+		"b_t10": "第10胸椎",
+		"b_t11": "第11胸椎",
+		"b_t12": "第12胸椎",
+		"b_l1": "第1腰椎",
+		"b_l2": "第2腰椎",
+		"b_l3": "第3腰椎",
+		"b_l4": "第4腰椎",
+		"b_l5": "第5腰椎",
+		"b_sternum": "胸骨",
+		"b_rib1_l": "左第1肋",
+		"b_rib1_r": "右第1肋",
+		"b_rib2_l": "左第2肋",
+		"b_rib2_r": "右第2肋",
+		"b_rib3_l": "左第3肋",
+		"b_rib3_r": "右第3肋",
+		"b_rib4_l": "左第4肋",
+		"b_rib4_r": "右第4肋",
+		"b_rib5_l": "左第5肋",
+		"b_rib5_r": "右第5肋",
+		"b_rib6_l": "左第6肋",
+		"b_rib6_r": "右第6肋",
+		"b_rib7_l": "左第7肋",
+		"b_rib7_r": "右第7肋",
+		"b_rib8_l": "左第8肋",
+		"b_rib8_r": "右第8肋",
+		"b_rib9_l": "左第9肋",
+		"b_rib9_r": "右第9肋",
+		"b_rib10_l": "左第10肋",
+		"b_rib10_r": "右第10肋",
+		"b_rib11_l": "左第11肋",
+		"b_rib11_r": "右第11肋",
+		"b_rib12_l": "左第12肋",
+		"b_rib12_r": "右第12肋",
+		"b_hip_l": "左髋骨",
+		"b_hip_r": "右髋骨",
+		"b_sacrum": "骶骨",
+		"b_coccyx": "尾骨",
+		"b_clavicle_l": "左锁骨",
+		"b_clavicle_r": "右锁骨",
+		"b_scapula_l": "左肩胛骨",
+		"b_scapula_r": "右肩胛骨",
+		"b_humerus_l": "左肱骨",
+		"b_humerus_r": "右肱骨",
+		"b_radius_l": "左桡骨",
+		"b_radius_r": "右桡骨",
+		"b_ulna_l": "左尺骨",
+		"b_ulna_r": "右尺骨",
+		"b_scaphoid_l": "左手舟骨",
+		"b_scaphoid_r": "右手舟骨",
+		"b_lunate_l": "左月骨",
+		"b_lunate_r": "右月骨",
+		"b_triquetrum_l": "左三角骨",
+		"b_triquetrum_r": "右三角骨",
+		"b_pisiform_l": "左豌豆骨",
+		"b_pisiform_r": "右豌豆骨",
+		"b_hamate_l": "左钩骨",
+		"b_hamate_r": "右钩骨",
+		"b_capitate_l": "左头状骨",
+		"b_capitate_r": "右头状骨",
+		"b_trapezoid_l": "左小多角骨",
+		"b_trapezoid_r": "右小多角骨",
+		"b_trapezium_l": "左大多角骨",
+		"b_trapezium_r": "右大多角骨",
+		"b_mc1_l": "左第1掌骨",
+		"b_mc1_r": "右第1掌骨",
+		"b_mc2_l": "左第2掌骨",
+		"b_mc2_r": "右第2掌骨",
+		"b_mc3_l": "左第3掌骨",
+		"b_mc3_r": "右第3掌骨",
+		"b_mc4_l": "左第4掌骨",
+		"b_mc4_r": "右第4掌骨",
+		"b_mc5_l": "左第5掌骨",
+		"b_mc5_r": "右第5掌骨",
+		"b_pph1_hand_l": "左第1指近节指骨",
+		"b_pph1_hand_r": "右第1指近节指骨",
+		"b_pph2_hand_l": "左第2指近节指骨",
+		"b_pph2_hand_r": "右第2指近节指骨",
+		"b_pph3_hand_l": "左第3指近节指骨",
+		"b_pph3_hand_r": "右第3指近节指骨",
+		"b_pph4_hand_l": "左第4指近节指骨",
+		"b_pph4_hand_r": "右第4指近节指骨",
+		"b_pph5_hand_l": "左第5指近节指骨",
+		"b_pph5_hand_r": "右第5指近节指骨",
+		"b_mph2_hand_l": "左第2指中节指骨",
+		"b_mph2_hand_r": "右第2指中节指骨",
+		"b_mph3_hand_l": "左第3指中节指骨",
+		"b_mph3_hand_r": "右第3指中节指骨",
+		"b_mph4_hand_l": "左第4指中节指骨",
+		"b_mph4_hand_r": "右第4指中节指骨",
+		"b_mph5_hand_l": "左第5指中节指骨",
+		"b_mph5_hand_r": "右第5指中节指骨",
+		"b_dph1_hand_l": "左第1指远节指骨",
+		"b_dph1_hand_r": "右第1指远节指骨",
+		"b_dph2_hand_l": "左第2指远节指骨",
+		"b_dph2_hand_r": "右第2指远节指骨",
+		"b_dph3_hand_l": "左第3指远节指骨",
+		"b_dph3_hand_r": "右第3指远节指骨",
+		"b_dph4_hand_l": "左第4指远节指骨",
+		"b_dph4_hand_r": "右第4指远节指骨",
+		"b_dph5_hand_l": "左第5指远节指骨",
+		"b_dph5_hand_r": "右第5指远节指骨",
+		"b_femur_l": "左股骨",
+		"b_femur_r": "右股骨",
+		"b_patella_l": "左髌骨",
+		"b_patella_r": "右髌骨",
+		"b_tibia_l": "左胫骨",
+		"b_tibia_r": "右胫骨",
+		"b_fibula_l": "左腓骨",
+		"b_fibula_r": "右腓骨",
+		"b_talus_l": "左距骨",
+		"b_talus_r": "右距骨",
+		"b_calcaneus_l": "左跟骨",
+		"b_calcaneus_r": "右跟骨",
+		"b_navicular_l": "左足舟骨",
+		"b_navicular_r": "右足舟骨",
+		"b_med_cuneiform_l": "左内侧楔骨",
+		"b_med_cuneiform_r": "右内侧楔骨",
+		"b_int_cuneiform_l": "左中间楔骨",
+		"b_int_cuneiform_r": "右中间楔骨",
+		"b_lat_cuneiform_l": "左外侧楔骨",
+		"b_lat_cuneiform_r": "右外侧楔骨",
+		"b_cuboid_l": "左骰骨",
+		"b_cuboid_r": "右骰骨",
+		"b_mt1_l": "左第1跖骨",
+		"b_mt1_r": "右第1跖骨",
+		"b_mt2_l": "左第2跖骨",
+		"b_mt2_r": "右第2跖骨",
+		"b_mt3_l": "左第3跖骨",
+		"b_mt3_r": "右第3跖骨",
+		"b_mt4_l": "左第4跖骨",
+		"b_mt4_r": "右第4跖骨",
+		"b_mt5_l": "左第5跖骨",
+		"b_mt5_r": "右第5跖骨",
+		"b_pph1_foot_l": "左第1趾近节趾骨",
+		"b_pph1_foot_r": "右第1趾近节趾骨",
+		"b_pph2_foot_l": "左第2趾近节趾骨",
+		"b_pph2_foot_r": "右第2趾近节趾骨",
+		"b_pph3_foot_l": "左第3趾近节趾骨",
+		"b_pph3_foot_r": "右第3趾近节趾骨",
+		"b_pph4_foot_l": "左第4趾近节趾骨",
+		"b_pph4_foot_r": "右第4趾近节趾骨",
+		"b_pph5_foot_l": "左第5趾近节趾骨",
+		"b_pph5_foot_r": "右第5趾近节趾骨",
+		"b_mph2_foot_l": "左第2趾中节趾骨",
+		"b_mph2_foot_r": "右第2趾中节趾骨",
+		"b_mph3_foot_l": "左第3趾中节趾骨",
+		"b_mph3_foot_r": "右第3趾中节趾骨",
+		"b_mph4_foot_l": "左第4趾中节趾骨",
+		"b_mph4_foot_r": "右第4趾中节趾骨",
+		"b_mph5_foot_l": "左第5趾中节趾骨",
+		"b_mph5_foot_r": "右第5趾中节趾骨",
+		"b_dph1_foot_l": "左第1趾远节趾骨",
+		"b_dph1_foot_r": "右第1趾远节趾骨",
+		"b_dph2_foot_l": "左第2趾远节趾骨",
+		"b_dph2_foot_r": "右第2趾远节趾骨",
+		"b_dph3_foot_l": "左第3趾远节趾骨",
+		"b_dph3_foot_r": "右第3趾远节趾骨",
+		"b_dph4_foot_l": "左第4趾远节趾骨",
+		"b_dph4_foot_r": "右第4趾远节趾骨",
+		"b_dph5_foot_l": "左第5趾远节趾骨",
+		"b_dph5_foot_r": "右第5趾远节趾骨"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "上提眉毛，使前额起皱，如惊讶时。"
+		},
+		"occipitalis": {
+			"does": "向后牵拉头皮，与额肌协同工作。"
+		},
+		"temporoparietalis": {
+			"does": "绷紧头皮；位于耳上方的一层薄肌。"
+		},
+		"orbicularis_oculi": {
+			"does": "闭合眼睑：轻闭用于眨眼，用力收缩时把双眼紧紧闭上。"
+		},
+		"corrugator": {
+			"does": "把眉毛向下、向中间牵拉，如皱眉时。"
+		},
+		"procerus": {
+			"does": "向下牵拉眉毛内侧，使鼻梁起皱。"
+		},
+		"nasalis": {
+			"does": "缩小和张大鼻孔。"
+		},
+		"depressor_septi": {
+			"does": "向下牵拉鼻尖。"
+		},
+		"llsan": {
+			"does": "上提上唇并张大鼻孔，如龇牙咆哮时。"
+		},
+		"lls": {
+			"does": "上提上唇。"
+		},
+		"zyg_minor": {
+			"does": "上提上唇，露出上牙。"
+		},
+		"zyg_major": {
+			"does": "把口角向上、向外牵拉；最主要的微笑肌肉。"
+		},
+		"lao": {
+			"does": "上提口角。"
+		},
+		"risorius": {
+			"does": "把口角向两侧牵拉，如做鬼脸时。"
+		},
+		"orbicularis_oris": {
+			"does": "闭合嘴唇并使其噘起，如亲吻时。"
+		},
+		"buccinator": {
+			"does": "咀嚼或吹气时，使面颊紧贴牙齿。"
+		},
+		"dao": {
+			"does": "向下牵拉口角，如难过的表情。"
+		},
+		"dli": {
+			"does": "向下牵拉下唇。"
+		},
+		"mentalis": {
+			"does": "上提下巴并使其起皱，同时把下唇向前推出，如撅嘴时。"
+		},
+		"lps": {
+			"does": "上提上眼睑。"
+		},
+		"sup_rectus": {
+			"does": "使眼球向上转（并略向内）。"
+		},
+		"inf_rectus": {
+			"does": "使眼球向下转（并略向内）。"
+		},
+		"med_rectus": {
+			"does": "使眼球向内转，朝向鼻子。"
+		},
+		"lat_rectus": {
+			"does": "使眼球向外转，远离鼻子。"
+		},
+		"sup_oblique": {
+			"does": "使眼球向下、向外转。它的肌腱穿过一个滑轮，即滑车。"
+		},
+		"inf_oblique": {
+			"does": "使眼球向上、向外转。"
+		},
+		"masseter": {
+			"does": "闭合下颌；最主要的咀嚼肌，就其大小而言力量非常大。"
+		},
+		"temporalis": {
+			"does": "闭合下颌，并把下颌向后拉。"
+		},
+		"med_pterygoid": {
+			"does": "闭合下颌，并在咀嚼时使下颌左右移动。"
+		},
+		"lat_pterygoid": {
+			"does": "张开下颌，并使下颌向前和左右移动。"
+		},
+		"genioglossus": {
+			"does": "把舌伸出口外；舌的大部分由它构成。"
+		},
+		"hyoglossus": {
+			"does": "把舌向下、向后拉。"
+		},
+		"platysma": {
+			"does": "绷紧颈部皮肤，并向下牵拉口角。"
+		},
+		"scm": {
+			"does": "使头转向对侧；左右两侧同时收缩时使颈部前屈。"
+		},
+		"digastric": {
+			"does": "张开下颌，并在吞咽时上提舌骨。"
+		},
+		"mylohyoid": {
+			"does": "吞咽时上提口底和舌骨。"
+		},
+		"stylohyoid": {
+			"does": "吞咽时把舌骨向上、向后拉。"
+		},
+		"geniohyoid": {
+			"does": "把舌骨向前、向上拉。"
+		},
+		"sternohyoid": {
+			"does": "吞咽后把舌骨向下拉。"
+		},
+		"omohyoid": {
+			"does": "把舌骨向下拉。它有两个肌腹，由一段肌腱相连。"
+		},
+		"sternothyroid": {
+			"does": "把喉（喉头）向下拉。"
+		},
+		"thyrohyoid": {
+			"does": "把舌骨向下拉，或上提喉。"
+		},
+		"scalene_ant": {
+			"does": "使颈部向侧方屈曲，用力呼吸时上提第一肋。"
+		},
+		"scalene_mid": {
+			"does": "使颈部向侧方屈曲，并上提第一肋。"
+		},
+		"scalene_post": {
+			"does": "使颈部向侧方屈曲，并上提第二肋。"
+		},
+		"longus_colli": {
+			"does": "使颈部前屈。"
+		},
+		"longus_capitis": {
+			"does": "使头和颈部前屈。"
+		},
+		"rca": {
+			"does": "使头向前点。"
+		},
+		"rcl": {
+			"does": "使头向侧方倾斜。"
+		},
+		"sup_constrictor": {
+			"does": "吞咽时把食物挤压下咽；三块中位置最高的一块。"
+		},
+		"mid_constrictor": {
+			"does": "吞咽时把食物挤压下咽；三块中位于中间的一块。"
+		},
+		"inf_constrictor": {
+			"does": "吞咽时把食物挤压下咽；三块中位置最低的一块。"
+		},
+		"stylopharyngeus": {
+			"does": "吞咽时上提并扩大咽。"
+		},
+		"palatopharyngeus": {
+			"does": "吞咽时上提咽，并帮助封闭鼻腔通道。"
+		},
+		"cricothyroid": {
+			"does": "拉紧声带，提高音调。"
+		},
+		"thyroarytenoid": {
+			"does": "使声带缩短、松弛，降低音调。"
+		},
+		"oblique_arytenoid": {
+			"does": "吞咽时缩窄喉的入口，使食物不会进入气管。"
+		},
+		"transverse_arytenoid": {
+			"does": "使两侧声带靠拢。"
+		},
+		"lat_cricoarytenoid": {
+			"does": "使声带靠拢以便说话。"
+		},
+		"post_cricoarytenoid": {
+			"does": "把声带拉开，打开气道；唯一能做到这一点的肌肉。"
+		},
+		"pec_major": {
+			"does": "使手臂横过身体，并使其内旋。",
+			"trained": "卧推、俯卧撑、飞鸟。"
+		},
+		"pec_major_clav": {
+			"does": "使手臂向前抬起，并横过身体。",
+			"trained": "上斜卧推、俯卧撑。"
+		},
+		"pec_major_stern": {
+			"does": "把手臂向下拉，并横过身体。",
+			"trained": "卧推、双杠臂屈伸。"
+		},
+		"pec_minor": {
+			"does": "把肩胛骨向前、向下拉。"
+		},
+		"subclavius": {
+			"does": "稳定锁骨，把它向下、向内拉。"
+		},
+		"serratus_ant": {
+			"does": "沿着肋骨把肩胛骨向前拉，并帮助把手臂举过头顶。",
+			"trained": "俯卧撑、出拳。"
+		},
+		"ext_intercostals": {
+			"does": "上提肋骨以吸气。"
+		},
+		"int_intercostals": {
+			"does": "用力呼气时把肋骨向下拉。"
+		},
+		"innermost_intercostals": {
+			"does": "协助肋间内肌移动肋骨。"
+		},
+		"transversus_thoracis": {
+			"does": "向下牵拉肋骨前部，帮助你呼气。"
+		},
+		"levatores_costarum": {
+			"does": "上提肋骨。"
+		},
+		"diaphragm": {
+			"does": "变平，把空气吸入肺内；最主要的呼吸肌。"
+		},
+		"rectus_abdominis": {
+			"does": "使躯干前屈，如仰卧起坐时。",
+			"trained": "卷腹、举腿、平板支撑。"
+		},
+		"ext_oblique": {
+			"does": "使躯干向侧方屈曲，并向对侧旋转。",
+			"trained": "侧平板支撑、伐木式。"
+		},
+		"int_oblique": {
+			"does": "使躯干向侧方屈曲，并向同侧旋转。",
+			"trained": "侧平板支撑、伐木式。"
+		},
+		"transversus_abdominis": {
+			"does": "收紧腹部，稳定脊柱。",
+			"trained": "平板支撑、腹部真空。"
+		},
+		"pyramidalis": {
+			"does": "紧张腹白线。有些人没有这块肌肉。"
+		},
+		"quadratus_lumborum": {
+			"does": "使躯干向侧方屈曲，并上提同侧髋部。",
+			"trained": "侧平板支撑、单手提箱行走。"
+		},
+		"trapezius": {
+			"does": "上提、下降、后缩和旋转肩胛骨。",
+			"trained": "耸肩、划船、面拉。"
+		},
+		"trap_upper": {
+			"does": "耸肩，并帮助头向后仰。",
+			"trained": "耸肩。"
+		},
+		"trap_middle": {
+			"does": "使两侧肩胛骨向中间靠拢。",
+			"trained": "划船、面拉。"
+		},
+		"trap_lower": {
+			"does": "把肩胛骨向下拉，并在手臂上举时使其旋转。",
+			"trained": "Y 字上举、引体向上。"
+		},
+		"lat_dorsi": {
+			"does": "把手臂向下、向后拉向身体，并使其内旋。",
+			"trained": "引体向上、高位下拉、划船。"
+		},
+		"rhomboid_major": {
+			"does": "把肩胛骨拉向脊柱。",
+			"trained": "划船。"
+		},
+		"rhomboid_minor": {
+			"does": "把肩胛骨拉向脊柱。",
+			"trained": "划船。"
+		},
+		"levator_scapulae": {
+			"does": "上提肩胛骨，并使颈部向侧方屈曲。",
+			"trained": "耸肩。"
+		},
+		"serratus_post_sup": {
+			"does": "上提上部肋骨，帮助你吸气。"
+		},
+		"serratus_post_inf": {
+			"does": "把下部肋骨向下、向后拉。"
+		},
+		"splenius_capitis": {
+			"does": "使头向后仰，并转向同侧。"
+		},
+		"splenius_cervicis": {
+			"does": "伸直颈部，并使其转向同侧。"
+		},
+		"iliocostalis": {
+			"does": "伸直背部，并使其向侧方屈曲；竖脊肌的外侧柱。",
+			"trained": "硬拉、山羊挺身。"
+		},
+		"longissimus": {
+			"does": "伸直背部和颈部；竖脊肌的中间柱。",
+			"trained": "硬拉、山羊挺身。"
+		},
+		"spinalis": {
+			"does": "伸直脊柱；竖脊肌的内侧柱。",
+			"trained": "硬拉、山羊挺身。"
+		},
+		"semispinalis": {
+			"does": "伸直上背部和颈部，并使其转向对侧。"
+		},
+		"semispinalis_cap": {
+			"does": "使头向后仰；颈后部那块厚实的肌肉，位于夹肌下面。"
+		},
+		"multifidus": {
+			"does": "稳定每一节椎骨并伸直脊柱；对姿势很重要。"
+		},
+		"rotatores": {
+			"does": "稳定并旋转椎骨。"
+		},
+		"interspinales": {
+			"does": "协助伸直脊柱。"
+		},
+		"intertransversarii": {
+			"does": "协助脊柱向侧方屈曲。"
+		},
+		"rcp_major": {
+			"does": "使头向后仰，并转向同侧。"
+		},
+		"rcp_minor": {
+			"does": "使头向后仰。"
+		},
+		"oc_superior": {
+			"does": "使头向后仰并向侧方倾斜。"
+		},
+		"oc_inferior": {
+			"does": "通过让第一颈椎（寰椎）在第二颈椎（枢椎）上旋转，使头转向同侧。"
+		},
+		"levator_ani": {
+			"does": "托住盆腔器官，并帮助控制排尿和排便。",
+			"trained": "凯格尔运动。"
+		},
+		"coccygeus": {
+			"does": "支撑盆底，并把尾骨向前拉。"
+		},
+		"ext_anal_sphincter": {
+			"does": "使肛门保持关闭，直到你决定打开它。"
+		},
+		"deltoid": {
+			"does": "把手臂向前、向侧方和向后抬起。",
+			"trained": "过头推举、侧平举。"
+		},
+		"delt_ant": {
+			"does": "把手臂向前抬起。",
+			"trained": "过头推举、前平举。"
+		},
+		"delt_mid": {
+			"does": "把手臂向侧方抬起。",
+			"trained": "侧平举。"
+		},
+		"delt_post": {
+			"does": "把手臂向后拉。",
+			"trained": "反向飞鸟、面拉。"
+		},
+		"supraspinatus": {
+			"does": "启动手臂的侧方抬举，并稳定肩关节。",
+			"trained": "肩胛面上举。"
+		},
+		"infraspinatus": {
+			"does": "使手臂外旋，并稳定肩关节。",
+			"trained": "肩外旋练习、面拉。"
+		},
+		"teres_minor": {
+			"does": "使手臂外旋，并稳定肩关节。",
+			"trained": "肩外旋练习。"
+		},
+		"subscapularis": {
+			"does": "使手臂内旋，并稳定肩关节。",
+			"trained": "肩内旋练习。"
+		},
+		"teres_major": {
+			"does": "把手臂向下、向后拉，并使其内旋。",
+			"trained": "划船、引体向上。"
+		},
+		"biceps": {
+			"does": "屈肘，并使掌心转向上。",
+			"trained": "弯举、反手引体向上。"
+		},
+		"biceps_long": {
+			"does": "屈肘，并使掌心转向上。它的肌腱在肩关节内走行，越过肱骨的顶端。",
+			"trained": "弯举、反手引体向上。"
+		},
+		"biceps_short": {
+			"does": "屈肘，并使掌心转向上。",
+			"trained": "弯举、反手引体向上。"
+		},
+		"brachialis": {
+			"does": "屈肘，无论掌心朝向哪里。",
+			"trained": "锤式弯举、反握弯举。"
+		},
+		"coracobrachialis": {
+			"does": "把手臂向前抬起，并拉向身体。"
+		},
+		"triceps": {
+			"does": "伸肘。",
+			"trained": "三头肌下压、双杠臂屈伸、窄距卧推。"
+		},
+		"triceps_long": {
+			"does": "伸肘，并把手臂向后拉；唯一跨过肩关节的头。",
+			"trained": "过头臂屈伸。"
+		},
+		"triceps_lat": {
+			"does": "伸肘。",
+			"trained": "三头肌下压、双杠臂屈伸。"
+		},
+		"triceps_med": {
+			"does": "伸肘。",
+			"trained": "三头肌下压、双杠臂屈伸。"
+		},
+		"pronator_teres": {
+			"does": "使掌心转向下，并协助屈肘。"
+		},
+		"fcr": {
+			"does": "屈腕，并使手腕向拇指一侧偏斜。",
+			"trained": "腕弯举。"
+		},
+		"palmaris_longus": {
+			"does": "屈腕。大约每 7 人中有 1 人没有这块肌肉。"
+		},
+		"fcu": {
+			"does": "屈腕，并使手腕向小指一侧偏斜。",
+			"trained": "腕弯举。"
+		},
+		"fds": {
+			"does": "在手指的中间关节处屈指。",
+			"trained": "农夫行走、直臂悬垂。"
+		},
+		"fdp": {
+			"does": "屈曲指尖；唯一能做到这一点的肌肉。",
+			"trained": "农夫行走、直臂悬垂。"
+		},
+		"fpl": {
+			"does": "屈曲拇指尖。"
+		},
+		"pronator_quadratus": {
+			"does": "使掌心转向下；完成这一动作的主要肌肉。"
+		},
+		"brachioradialis": {
+			"does": "屈肘，在拇指朝上时力量最大。",
+			"trained": "锤式弯举。"
+		},
+		"ecrl": {
+			"does": "使手腕向后伸，并向拇指一侧偏斜。",
+			"trained": "反握腕弯举。"
+		},
+		"ecrb": {
+			"does": "使手腕向后伸；网球肘最常累及的肌肉。"
+		},
+		"extensor_digitorum": {
+			"does": "伸直手指，并使手腕向后伸。",
+			"trained": "橡皮筋手指伸展、反握腕弯举。"
+		},
+		"edm": {
+			"does": "伸直小指。"
+		},
+		"ecu": {
+			"does": "使手腕向后伸，并向小指一侧偏斜。",
+			"trained": "反握腕弯举。"
+		},
+		"anconeus": {
+			"does": "协助伸肘，并稳定肘关节。"
+		},
+		"supinator": {
+			"does": "使掌心转向上。"
+		},
+		"apl": {
+			"does": "使拇指离开手掌，向外侧移动。"
+		},
+		"epb": {
+			"does": "在拇指根部伸直拇指。"
+		},
+		"epl": {
+			"does": "伸直拇指尖，如竖起大拇指时。"
+		},
+		"extensor_indicis": {
+			"does": "伸直食指，用于指点。"
+		},
+		"apb": {
+			"does": "使拇指离开手掌。"
+		},
+		"fpb": {
+			"does": "在拇指根部屈曲拇指。"
+		},
+		"opponens_pollicis": {
+			"does": "使拇指横过手掌，与其他手指的指尖相碰。"
+		},
+		"adductor_pollicis": {
+			"does": "把拇指拉向手掌，如捏握时。"
+		},
+		"adm_hand": {
+			"does": "使小指离开其他手指张开。"
+		},
+		"fdm_hand": {
+			"does": "在小指根部屈曲小指。"
+		},
+		"odm_hand": {
+			"does": "使手掌呈杯状，把小指拉向拇指。"
+		},
+		"lumbricals_hand": {
+			"does": "在保持手指伸直的同时屈曲掌指关节，如托着托盘时。"
+		},
+		"dorsal_interossei_hand": {
+			"does": "使手指分开。"
+		},
+		"palmar_interossei": {
+			"does": "使手指并拢。共有三块，分别作用于食指、无名指和小指；模型中只有小指的那一块，另外两块是照着它画的。"
+		},
+		"glute_max": {
+			"does": "伸髋，如起身或攀爬时；人体最大的肌肉。",
+			"trained": "深蹲、臀推、硬拉。"
+		},
+		"glute_med": {
+			"does": "使大腿向外侧移动，并在你走路时让两侧髋部保持水平。",
+			"trained": "弹力带侧向行走、侧卧抬腿。"
+		},
+		"glute_min": {
+			"does": "使大腿向外侧移动，并使其内旋。",
+			"trained": "弹力带侧向行走。"
+		},
+		"tfl": {
+			"does": "把大腿向前、向外抬起，并绷紧髂胫束（ITB）。"
+		},
+		"piriformis": {
+			"does": "使大腿外旋。"
+		},
+		"sup_gemellus": {
+			"does": "协助大腿外旋。"
+		},
+		"obturator_internus": {
+			"does": "使大腿外旋，并稳定髋关节。"
+		},
+		"inf_gemellus": {
+			"does": "协助大腿外旋。"
+		},
+		"quadratus_femoris": {
+			"does": "使大腿外旋。"
+		},
+		"obturator_externus": {
+			"does": "使大腿外旋。"
+		},
+		"iliacus": {
+			"does": "把大腿抬向胸部。",
+			"trained": "悬垂举膝。"
+		},
+		"psoas_major": {
+			"does": "把大腿抬向胸部，并协助躯干前屈。",
+			"trained": "悬垂举腿。"
+		},
+		"rectus_femoris": {
+			"does": "伸膝并抬起大腿；股四头肌中唯一跨过髋关节的一块。",
+			"trained": "深蹲、腿屈伸。"
+		},
+		"vastus_lateralis": {
+			"does": "伸膝；股四头肌中最大的一块。",
+			"trained": "深蹲、腿举。"
+		},
+		"vastus_medialis": {
+			"does": "伸膝；膝盖内侧上方那块泪滴状的隆起。",
+			"trained": "深蹲、弓步蹲。"
+		},
+		"vastus_intermedius": {
+			"does": "伸膝；位于股直肌下面。",
+			"trained": "深蹲、腿举。"
+		},
+		"sartorius": {
+			"does": "屈髋、屈膝并使大腿外旋，如盘腿坐时；人体最长的肌肉。"
+		},
+		"gracilis": {
+			"does": "使大腿内收，并协助屈膝。"
+		},
+		"pectineus": {
+			"does": "使大腿向内、向前移动。"
+		},
+		"adductor_longus": {
+			"does": "使大腿内收。",
+			"trained": "哥本哈根平板支撑、内收肌训练器。"
+		},
+		"adductor_brevis": {
+			"does": "使大腿内收。",
+			"trained": "内收肌训练器。"
+		},
+		"adductor_magnus": {
+			"does": "使大腿内收，并协助伸髋。",
+			"trained": "深蹲、内收肌训练器。"
+		},
+		"biceps_femoris": {
+			"does": "屈膝并伸髋。",
+			"trained": "罗马尼亚硬拉、腿弯举。"
+		},
+		"biceps_femoris_long": {
+			"does": "屈膝并伸髋。",
+			"trained": "罗马尼亚硬拉、腿弯举。"
+		},
+		"biceps_femoris_short": {
+			"does": "屈膝；腘绳肌中唯一不跨过髋关节的部分。",
+			"trained": "腿弯举。"
+		},
+		"semitendinosus": {
+			"does": "屈膝并伸髋。",
+			"trained": "罗马尼亚硬拉、腿弯举。"
+		},
+		"semimembranosus": {
+			"does": "屈膝并伸髋。",
+			"trained": "罗马尼亚硬拉、腿弯举。"
+		},
+		"tibialis_anterior": {
+			"does": "把脚抬向小腿前面，并使足底向内翻。",
+			"trained": "勾脚尖训练（反向提踵）。"
+		},
+		"edl": {
+			"does": "抬起外侧四趾和足。"
+		},
+		"ehl": {
+			"does": "抬起大脚趾。"
+		},
+		"fibularis_tertius": {
+			"does": "抬起足，并使足底向外翻。"
+		},
+		"fibularis_longus": {
+			"does": "绷脚尖，使足底向外翻，并支撑足弓。"
+		},
+		"fibularis_brevis": {
+			"does": "绷脚尖，并使足底向外翻。"
+		},
+		"gastrocnemius": {
+			"does": "绷脚尖、抬起脚跟，并协助屈膝。",
+			"trained": "站姿提踵、跳跃。"
+		},
+		"gastroc_med": {
+			"does": "绷脚尖、抬起脚跟，并协助屈膝。",
+			"trained": "站姿提踵。"
+		},
+		"gastroc_lat": {
+			"does": "绷脚尖、抬起脚跟，并协助屈膝。",
+			"trained": "站姿提踵。"
+		},
+		"soleus": {
+			"does": "绷脚尖，屈膝时作用最强，并让你站立时保持稳定。",
+			"trained": "坐姿提踵。"
+		},
+		"plantaris": {
+			"does": "协助小腿肚的肌肉绷脚尖。一块小肌肉，肌腱却很长；有些人没有这块肌肉。"
+		},
+		"popliteus": {
+			"does": "为伸直的膝关节“解锁”，使它能够弯曲。"
+		},
+		"tibialis_posterior": {
+			"does": "绷脚尖，使足底向内翻，并支撑足弓。"
+		},
+		"fdl": {
+			"does": "屈曲外侧四趾。"
+		},
+		"fhl": {
+			"does": "屈曲大脚趾，并在走路时协助蹬地。"
+		},
+		"edb": {
+			"does": "抬起第 2 至第 4 趾。"
+		},
+		"ehb": {
+			"does": "在大脚趾根部抬起大脚趾。"
+		},
+		"abductor_hallucis": {
+			"does": "使大脚趾离开其他脚趾，并支撑足弓。"
+		},
+		"fdb": {
+			"does": "在外侧四趾的中间关节处屈趾。"
+		},
+		"adm_foot": {
+			"does": "使小趾离开其他脚趾。"
+		},
+		"quadratus_plantae": {
+			"does": "协助趾长屈肌屈曲外侧四趾。"
+		},
+		"lumbricals_foot": {
+			"does": "在保持趾尖伸直的同时，在脚趾根部屈趾。共有四块，分别通往第二至第五趾；模型中只有第一块，另外三块是照着它画的。"
+		},
+		"fhb": {
+			"does": "在大脚趾根部屈曲大脚趾。"
+		},
+		"adductor_hallucis": {
+			"does": "把大脚趾拉向其他脚趾。"
+		},
+		"fdm_foot": {
+			"does": "在小趾根部屈曲小趾。"
+		},
+		"odm_foot": {
+			"does": "把第五跖骨向下、向内拉。有些人没有这块肌肉。"
+		},
+		"dorsal_interossei_foot": {
+			"does": "使脚趾分开。"
+		},
+		"plantar_interossei": {
+			"does": "使脚趾并拢。"
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "这是跟腱（阿基里斯腱）。它把小腿肚的肌肉连接到跟骨上。它不是肌肉。",
+		"it_band": "这是髂胫束（ITB），沿大腿外侧向下走行的一条厚厚的筋膜带。它不是肌肉。",
+		"epicranial_aponeurosis": "这是帽状腱膜，覆盖在颅顶上的一层腱膜，连接额肌和枕肌。它不是肌肉。",
+		"linea_alba": "这是腹白线，沿腹部正中向下走行的一条腱性带。它不是肌肉。",
+		"inguinal_ligament": "这是腹股沟韧带，从髋部前面的骨性突起延伸到耻骨。它不是肌肉。"
+	}
+}

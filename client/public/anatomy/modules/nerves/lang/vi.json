@@ -1,0 +1,1739 @@
+{
+	"ui": {
+		"canvas_aria": "Thần kinh 3D. Kéo để xoay, cuộn hoặc chụm để thu phóng, bấm vào một dây thần kinh để chọn.",
+		"loading_name": "Thần kinh",
+		"sub": "Học mọi dây thần kinh trong cơ thể",
+		"review_hint": "Bấm vào dây thần kinh bất kỳ để xem tên.",
+		"voice_title": "Lệnh giọng nói (V), chỉ bằng tiếng Anh. Nói một vùng, ví dụ “left arm”, “head”, “spine” hoặc “whole body”.",
+		"layer_2": "Tất cả",
+		"layer_3": "Tất cả",
+		"layer_1_title": "",
+		"layer_2_title": "",
+		"xray_title": "Nhìn xuyên mọi thứ và bấm vào dây thần kinh bên dưới (X)",
+		"peel_title": "Bấm vào một dây thần kinh để ẩn nó và xem thứ chạy bên dưới. Shift-bấm cũng vậy.",
+		"bones_title": "Hiện hoặc ẩn bộ xương, não và các cơ quan mà thần kinh đi qua (B)",
+		"view_hint_narrow": "Thu phóng chỉ di chuyển camera; bài kiểm tra vẫn tiếp tục. X-quang cho bạn chạm vào dây thần kinh xuyên qua mọi thứ phía trước. Chế độ ẩn sẽ ẩn dây bạn chạm.",
+		"bones": "Thần kinh",
+		"set_names": "50 chính",
+		"set_all": "Tất cả 127",
+		"set_hint_names": "50 dây thần kinh mà các khóa giải phẫu dạy theo tên: 12 đôi thần kinh sọ, các đám rối và những dây thần kinh lớn của tay chân. Mọi nhánh của một dây đều tính cho dây đó.",
+		"set_hint_all": "Mọi dây thần kinh và nhánh trong mô hình, tổng cộng 127, hỏi từng cái một.",
+		"find_bone": "Tìm dây thần kinh",
+		"search_ph": "vd. lang thang, ngồi, giữa",
+		"what_all": "Chuyển sang tất cả 127",
+		"what_names": "Chuyển sang 50 chính",
+		"ctx_cns": "Đây là {name}. Các phần của nó có trong Brain Atlas.",
+		"ctx_organ": "Đây là {name}. Nó không phải dây thần kinh.",
+		"ctx_other": "Đây không phải là một dây thần kinh.",
+		"thats_the_reveal": "Đó là {name}. Bấm vào dây thần kinh đang sáng.",
+		"zoom_spine": "Cột sống",
+		"zoom_trunk": "Thân mình",
+		"zoom_plexus": "Đám rối",
+		"zoom_thigh": "Hông và đùi",
+		"zoom_face": "Mặt và hàm",
+		"one_plexus": [
+			"Đám rối trái",
+			"Đám rối phải"
+		],
+		"voice_listening": "Đang nghe… hãy nói “left arm”, “head”, “spine”, “whole body”",
+		"study_meta": "{i} / {n} · ← → để di chuyển, bấm vào dây thần kinh bất kỳ, Esc để bỏ chọn",
+		"peek_meta": "Không có trong bộ chính: chuyển Thần kinh sang Tất cả 127 để được hỏi · ← → về danh sách",
+		"no_bones": "Không có dây thần kinh nào trong lựa chọn này",
+		"reveal_eyebrow": "Nó đây. Bấm vào dây thần kinh đang sáng",
+		"hint_study": "Đi qua từng dây thần kinh bằng phím mũi tên hoặc bấm vào một dây để xem tên, nơi xuất phát và vùng chi phối. Esc bỏ chọn. Không tính điểm.",
+		"hint_practice": "Tìm từng dây thần kinh. Câu sai sẽ quay lại vài câu sau cho đến khi bạn làm đúng. Dây thần kinh mảnh: bấm lệch một chút vẫn trúng.",
+		"hint_test": "Mỗi dây thần kinh một lần, có tính giờ, không trợ giúp. Điểm cao nhất của bạn được lưu trong trình duyệt này.",
+		"hints_hint_on": "Tên kèm chức năng của dây thần kinh, như “Thần kinh trụ (thần kinh tê khi va khuỷu tay)” và “Thần kinh ròng rọc (IV, nhìn xuống và vào trong)”.",
+		"hints_hint_off": "Chỉ tên giải phẫu, như “Thần kinh trụ” và “Thần kinh ròng rọc (IV)”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> thu phóng (bấm lại để xem bên trái, rồi bên phải) · <kbd>Esc</kbd> bỏ chọn, rồi thu nhỏ · <kbd>V</kbd> lệnh giọng nói · <kbd>H</kbd> gợi ý · <kbd>X</kbd> X-quang · <kbd>B</kbd> xương · <kbd>C</kbd> chế độ gọn · <kbd>R</kbd> đặt lại góc nhìn",
+		"peel_on": "Chế độ ẩn đang bật: bấm vào dây thần kinh sẽ ẩn nó.",
+		"layer_toast": [
+			"",
+			"",
+			""
+		],
+		"injury": "Tổn thương:"
+	},
+	"units": {
+		"cn1": [
+			"Thần kinh khứu giác (I, ngửi)",
+			"Thần kinh khứu giác (I)"
+		],
+		"cn2": [
+			"Thần kinh thị giác (II, nhìn)",
+			"Thần kinh thị giác (II)"
+		],
+		"cn3": [
+			"Thần kinh vận nhãn (III, phần lớn cử động mắt)",
+			"Thần kinh vận nhãn (III)"
+		],
+		"cn4": [
+			"Thần kinh ròng rọc (IV, nhìn xuống và vào trong)",
+			"Thần kinh ròng rọc (IV)"
+		],
+		"cn5": [
+			"Thần kinh sinh ba (V, thân)",
+			"Thần kinh sinh ba (V)"
+		],
+		"cn5_sensory_root": [
+			"Rễ cảm giác thần kinh sinh ba",
+			"Rễ cảm giác thần kinh sinh ba"
+		],
+		"cn5_motor_root": [
+			"Rễ vận động thần kinh sinh ba",
+			"Rễ vận động thần kinh sinh ba"
+		],
+		"cn6": [
+			"Thần kinh vận nhãn ngoài (VI, nhìn ra ngoài)",
+			"Thần kinh vận nhãn ngoài (VI)"
+		],
+		"cn7": [
+			"Thần kinh mặt (VII, thân)",
+			"Thần kinh mặt (VII)"
+		],
+		"chorda_tympani": [
+			"Thừng nhĩ (nhánh vị giác của thần kinh mặt)",
+			"Thừng nhĩ"
+		],
+		"cn8": [
+			"Thần kinh tiền đình ốc tai (VIII, thân)",
+			"Thần kinh tiền đình ốc tai (VIII)"
+		],
+		"vestibular_n": [
+			"Thần kinh tiền đình (thăng bằng)",
+			"Thần kinh tiền đình"
+		],
+		"cochlear_n": [
+			"Thần kinh ốc tai (nghe)",
+			"Thần kinh ốc tai"
+		],
+		"cn9": [
+			"Thần kinh thiệt hầu (IX, họng và vị giác ở cuống lưỡi)",
+			"Thần kinh thiệt hầu (IX)"
+		],
+		"cn10": [
+			"Thần kinh lang thang (X, dây thần kinh lang thang đến tim và ruột)",
+			"Thần kinh lang thang (X)"
+		],
+		"cn11": [
+			"Thần kinh phụ (XI, nhún vai và quay đầu)",
+			"Thần kinh phụ (XI)"
+		],
+		"cn12": [
+			"Thần kinh hạ thiệt (XII, cử động lưỡi)",
+			"Thần kinh hạ thiệt (XII)"
+		],
+		"ophthalmic_n": [
+			"Thần kinh mắt (V1)",
+			"Thần kinh mắt"
+		],
+		"maxillary_n": [
+			"Thần kinh hàm trên (V2)",
+			"Thần kinh hàm trên"
+		],
+		"meningeal_maxillary": [
+			"Nhánh màng não của thần kinh hàm trên",
+			"Nhánh màng não của thần kinh hàm trên"
+		],
+		"mandibular_ant_div": [
+			"Thân trước thần kinh hàm dưới (đến các cơ nhai)",
+			"Thân trước thần kinh hàm dưới"
+		],
+		"mandibular_post_div": [
+			"Thân sau thần kinh hàm dưới (đến lưỡi, răng và cằm)",
+			"Thân sau thần kinh hàm dưới"
+		],
+		"buccal_n": [
+			"Thần kinh má (má)",
+			"Thần kinh má"
+		],
+		"lingual_n": [
+			"Thần kinh lưỡi (cảm giác ở lưỡi)",
+			"Thần kinh lưỡi"
+		],
+		"inferior_alveolar": [
+			"Thần kinh huyệt răng dưới (răng dưới, dây nha sĩ gây tê)",
+			"Thần kinh huyệt răng dưới"
+		],
+		"mental_n": [
+			"Thần kinh cằm (cằm và môi dưới)",
+			"Thần kinh cằm"
+		],
+		"n_mylohyoid": [
+			"Thần kinh cơ hàm móng (sàn miệng)",
+			"Thần kinh cơ hàm móng"
+		],
+		"anterior_root": [
+			"Rễ trước thần kinh sống (vận động, ra khỏi tủy)",
+			"Rễ trước thần kinh sống"
+		],
+		"posterior_root": [
+			"Rễ sau thần kinh sống (cảm giác, vào tủy)",
+			"Rễ sau thần kinh sống"
+		],
+		"cauda_equina": [
+			"Đuôi ngựa (bó rễ bên dưới tủy sống)",
+			"Đuôi ngựa"
+		],
+		"intercostal_nn": [
+			"Thần kinh gian sườn (giữa các xương sườn)",
+			"Thần kinh gian sườn"
+		],
+		"sympathetic_trunk": [
+			"Thân giao cảm"
+		],
+		"sympathetic_ganglia": [
+			"Hạch thân giao cảm (những hạt trên chuỗi)",
+			"Hạch thân giao cảm"
+		],
+		"sympathetic_nn": [
+			"Thần kinh giao cảm (nhánh tách từ thân)",
+			"Thần kinh giao cảm"
+		],
+		"iliohypogastric": [
+			"Thần kinh chậu hạ vị (thành bụng dưới)",
+			"Thần kinh chậu hạ vị"
+		],
+		"ilioinguinal": [
+			"Thần kinh chậu bẹn (vùng bẹn)",
+			"Thần kinh chậu bẹn"
+		],
+		"genitofemoral_n": [
+			"Thần kinh sinh dục đùi (thân)",
+			"Thần kinh sinh dục đùi"
+		],
+		"genital_br": [
+			"Nhánh sinh dục của thần kinh sinh dục đùi",
+			"Nhánh sinh dục của thần kinh sinh dục đùi"
+		],
+		"femoral_br_gf": [
+			"Nhánh đùi của thần kinh sinh dục đùi (da dưới nếp bẹn)",
+			"Nhánh đùi của thần kinh sinh dục đùi"
+		],
+		"pudendal": [
+			"Thần kinh thẹn (đáy chậu)",
+			"Thần kinh thẹn"
+		],
+		"bp_roots": [
+			"Rễ đám rối cánh tay (C5–T1)",
+			"Rễ đám rối cánh tay"
+		],
+		"bp_sup_trunk": [
+			"Thân trên đám rối cánh tay (C5–C6)",
+			"Thân trên đám rối cánh tay"
+		],
+		"bp_mid_trunk": [
+			"Thân giữa đám rối cánh tay (C7)",
+			"Thân giữa đám rối cánh tay"
+		],
+		"bp_inf_trunk": [
+			"Thân dưới đám rối cánh tay (C8–T1)",
+			"Thân dưới đám rối cánh tay"
+		],
+		"bp_sup_ant": [
+			"Ngành trước thân trên",
+			"Ngành trước thân trên"
+		],
+		"bp_sup_post": [
+			"Ngành sau thân trên",
+			"Ngành sau thân trên"
+		],
+		"bp_mid_ant": [
+			"Ngành trước thân giữa",
+			"Ngành trước thân giữa"
+		],
+		"bp_mid_post": [
+			"Ngành sau thân giữa",
+			"Ngành sau thân giữa"
+		],
+		"bp_inf_ant": [
+			"Ngành trước thân dưới",
+			"Ngành trước thân dưới"
+		],
+		"bp_inf_post": [
+			"Ngành sau thân dưới",
+			"Ngành sau thân dưới"
+		],
+		"posterior_cord": [
+			"Bó sau đám rối cánh tay (cho thần kinh quay và thần kinh nách)",
+			"Bó sau đám rối cánh tay"
+		],
+		"dorsal_scapular": [
+			"Thần kinh lưng vai (cơ trám)",
+			"Thần kinh lưng vai"
+		],
+		"long_thoracic": [
+			"Thần kinh ngực dài (cơ răng cưa trước, xương bả vai cánh chim)",
+			"Thần kinh ngực dài"
+		],
+		"suprascapular": [
+			"Thần kinh trên vai (cơ trên gai và dưới gai)",
+			"Thần kinh trên vai"
+		],
+		"subclavian_n": [
+			"Thần kinh cơ dưới đòn (cơ dưới đòn)",
+			"Thần kinh cơ dưới đòn"
+		],
+		"lateral_pectoral": [
+			"Thần kinh ngực ngoài (cơ ngực lớn)",
+			"Thần kinh ngực ngoài"
+		],
+		"medial_pectoral": [
+			"Thần kinh ngực trong (cơ ngực bé và cơ ngực lớn)",
+			"Thần kinh ngực trong"
+		],
+		"sup_subscapular": [
+			"Thần kinh dưới vai trên (cơ dưới vai)",
+			"Thần kinh dưới vai trên"
+		],
+		"inf_subscapular": [
+			"Thần kinh dưới vai dưới (cơ dưới vai và cơ tròn lớn)",
+			"Thần kinh dưới vai dưới"
+		],
+		"thoracodorsal": [
+			"Thần kinh ngực lưng (cơ lưng rộng)",
+			"Thần kinh ngực lưng"
+		],
+		"axillary_n": [
+			"Thần kinh nách (thân)",
+			"Thần kinh nách"
+		],
+		"axillary_muscular": [
+			"Nhánh cơ của thần kinh nách (cơ delta, cơ tròn bé)",
+			"Nhánh cơ của thần kinh nách"
+		],
+		"sup_lat_brachial_cut": [
+			"Thần kinh bì cánh tay ngoài trên (da trên cơ delta)",
+			"Thần kinh bì cánh tay ngoài trên"
+		],
+		"musculocutaneous_n": [
+			"Thần kinh cơ bì (thân)",
+			"Thần kinh cơ bì"
+		],
+		"lat_antebrachial_cut": [
+			"Thần kinh bì cẳng tay ngoài (da mặt ngoài cẳng tay)",
+			"Thần kinh bì cẳng tay ngoài"
+		],
+		"median_n": [
+			"Thần kinh giữa (thân)",
+			"Thần kinh giữa"
+		],
+		"ulnar_n": [
+			"Thần kinh trụ (thân)",
+			"Thần kinh trụ"
+		],
+		"radial_n": [
+			"Thần kinh quay (thân)",
+			"Thần kinh quay"
+		],
+		"radial_muscular": [
+			"Nhánh cơ của thần kinh quay (cơ tam đầu)",
+			"Nhánh cơ của thần kinh quay"
+		],
+		"inf_lat_brachial_cut": [
+			"Thần kinh bì cánh tay ngoài dưới (da mặt ngoài phần dưới cánh tay)",
+			"Thần kinh bì cánh tay ngoài dưới"
+		],
+		"post_antebrachial_cut": [
+			"Thần kinh bì cẳng tay sau (da mặt sau cẳng tay)",
+			"Thần kinh bì cẳng tay sau"
+		],
+		"medial_brachial_cut": [
+			"Thần kinh bì cánh tay trong (da mặt trong cánh tay)",
+			"Thần kinh bì cánh tay trong"
+		],
+		"med_antebrachial_cut_n": [
+			"Thần kinh bì cẳng tay trong (thân)",
+			"Thần kinh bì cẳng tay trong"
+		],
+		"med_antebrachial_ant": [
+			"Nhánh trước thần kinh bì cẳng tay trong",
+			"Nhánh trước thần kinh bì cẳng tay trong"
+		],
+		"med_antebrachial_post": [
+			"Nhánh sau thần kinh bì cẳng tay trong",
+			"Nhánh sau thần kinh bì cẳng tay trong"
+		],
+		"ant_interosseous": [
+			"Thần kinh gian cốt trước (các cơ gấp sâu cẳng tay)",
+			"Thần kinh gian cốt trước"
+		],
+		"median_muscular": [
+			"Nhánh cơ của thần kinh giữa (cơ gấp cẳng tay, cơ ngón cái)",
+			"Nhánh cơ của thần kinh giữa"
+		],
+		"palmar_br_median": [
+			"Nhánh gan tay của thần kinh giữa (da gan tay)",
+			"Nhánh gan tay của thần kinh giữa"
+		],
+		"common_palmar_median": [
+			"Nhánh gan ngón tay chung của thần kinh giữa",
+			"Nhánh gan ngón tay chung của thần kinh giữa"
+		],
+		"proper_palmar_median": [
+			"Nhánh gan ngón tay riêng của thần kinh giữa (từ ngón cái đến nửa ngón nhẫn)",
+			"Nhánh gan ngón tay riêng của thần kinh giữa"
+		],
+		"median_ulnar_comm": [
+			"Nhánh nối thần kinh giữa với thần kinh trụ",
+			"Nhánh nối thần kinh giữa với thần kinh trụ"
+		],
+		"ulnar_muscular": [
+			"Nhánh cơ của thần kinh trụ (cơ gấp cổ tay trụ)",
+			"Nhánh cơ của thần kinh trụ"
+		],
+		"palmar_br_ulnar": [
+			"Nhánh gan tay của thần kinh trụ",
+			"Nhánh gan tay của thần kinh trụ"
+		],
+		"dorsal_br_ulnar": [
+			"Nhánh mu tay của thần kinh trụ (mu bàn tay)",
+			"Nhánh mu tay của thần kinh trụ"
+		],
+		"dorsal_digital_ulnar": [
+			"Nhánh mu ngón tay của thần kinh trụ",
+			"Nhánh mu ngón tay của thần kinh trụ"
+		],
+		"superficial_br_ulnar": [
+			"Nhánh nông thần kinh trụ (da phía ngón út)",
+			"Nhánh nông thần kinh trụ"
+		],
+		"deep_br_ulnar": [
+			"Nhánh sâu thần kinh trụ (các cơ nhỏ của bàn tay)",
+			"Nhánh sâu thần kinh trụ"
+		],
+		"common_palmar_ulnar": [
+			"Nhánh gan ngón tay chung của thần kinh trụ",
+			"Nhánh gan ngón tay chung của thần kinh trụ"
+		],
+		"proper_palmar_ulnar": [
+			"Nhánh gan ngón tay riêng của thần kinh trụ (ngón út, nửa ngón nhẫn)",
+			"Nhánh gan ngón tay riêng của thần kinh trụ"
+		],
+		"deep_br_radial": [
+			"Nhánh sâu thần kinh quay (đi vào cơ ngửa)",
+			"Nhánh sâu thần kinh quay"
+		],
+		"post_interosseous": [
+			"Thần kinh gian cốt sau (các cơ duỗi cẳng tay)",
+			"Thần kinh gian cốt sau"
+		],
+		"superficial_br_radial": [
+			"Nhánh nông thần kinh quay (mu tay phía ngón cái)",
+			"Nhánh nông thần kinh quay"
+		],
+		"dorsal_digital_radial": [
+			"Nhánh mu ngón tay của thần kinh quay",
+			"Nhánh mu ngón tay của thần kinh quay"
+		],
+		"femoral_n": [
+			"Thần kinh đùi (thân)",
+			"Thần kinh đùi"
+		],
+		"ant_cut_femoral": [
+			"Nhánh bì trước của thần kinh đùi (da mặt trước đùi)",
+			"Nhánh bì trước của thần kinh đùi"
+		],
+		"lat_fem_cut": [
+			"Thần kinh bì đùi ngoài (da mặt ngoài đùi)",
+			"Thần kinh bì đùi ngoài"
+		],
+		"obturator_n": [
+			"Thần kinh bịt (thân)",
+			"Thần kinh bịt"
+		],
+		"obturator_ant": [
+			"Nhánh trước thần kinh bịt",
+			"Nhánh trước thần kinh bịt"
+		],
+		"obturator_post": [
+			"Nhánh sau thần kinh bịt",
+			"Nhánh sau thần kinh bịt"
+		],
+		"sciatic": [
+			"Thần kinh ngồi (dây thần kinh lớn chạy dọc mặt sau đùi)",
+			"Thần kinh ngồi"
+		],
+		"post_fem_cut_n": [
+			"Thần kinh bì đùi sau (thân)",
+			"Thần kinh bì đùi sau"
+		],
+		"post_fem_cut_ant_root": [
+			"Rễ trước thần kinh bì đùi sau",
+			"Rễ trước thần kinh bì đùi sau"
+		],
+		"post_fem_cut_post_root": [
+			"Rễ sau thần kinh bì đùi sau",
+			"Rễ sau thần kinh bì đùi sau"
+		],
+		"superior_gluteal": [
+			"Thần kinh mông trên (cơ mông nhỡ và mông bé, thần kinh làm xệ hông)",
+			"Thần kinh mông trên"
+		],
+		"n_piriformis": [
+			"Thần kinh cơ hình lê",
+			"Thần kinh cơ hình lê"
+		],
+		"n_quadratus_femoris": [
+			"Thần kinh cơ vuông đùi",
+			"Thần kinh cơ vuông đùi"
+		],
+		"saphenous_n": [
+			"Thần kinh hiển (thân)",
+			"Thần kinh hiển"
+		],
+		"infrapatellar_saph": [
+			"Nhánh dưới bánh chè của thần kinh hiển (da dưới xương bánh chè)",
+			"Nhánh dưới bánh chè của thần kinh hiển"
+		],
+		"medial_crural_cut": [
+			"Nhánh bì cẳng chân trong của thần kinh hiển (da mặt trong cẳng chân)",
+			"Nhánh bì cẳng chân trong của thần kinh hiển"
+		],
+		"tibial_n": [
+			"Thần kinh chày (thân)",
+			"Thần kinh chày"
+		],
+		"medial_sural_cut": [
+			"Thần kinh bì bắp chân trong (tách từ thần kinh chày, nhập vào thần kinh bắp chân)",
+			"Thần kinh bì bắp chân trong"
+		],
+		"common_fibular_n": [
+			"Thần kinh mác chung (thân, vòng quanh cổ xương mác)",
+			"Thần kinh mác chung"
+		],
+		"sural_comm": [
+			"Nhánh nối bắp chân của thần kinh mác chung",
+			"Nhánh nối bắp chân của thần kinh mác chung"
+		],
+		"sural_n": [
+			"Thần kinh bắp chân (thân)",
+			"Thần kinh bắp chân"
+		],
+		"superficial_fibular_n": [
+			"Thần kinh mác nông (thân)",
+			"Thần kinh mác nông"
+		],
+		"deep_fibular_n": [
+			"Thần kinh mác sâu (thân)",
+			"Thần kinh mác sâu"
+		],
+		"deep_fibular_muscular": [
+			"Nhánh cơ của thần kinh mác sâu (cơ chày trước, các cơ duỗi ngón chân)",
+			"Nhánh cơ của thần kinh mác sâu"
+		],
+		"medial_dorsal_cut_foot": [
+			"Thần kinh bì mu chân trong",
+			"Thần kinh bì mu chân trong"
+		],
+		"intermediate_dorsal_cut_foot": [
+			"Thần kinh bì mu chân giữa",
+			"Thần kinh bì mu chân giữa"
+		],
+		"dorsal_digital_sup_fib": [
+			"Nhánh mu ngón chân của thần kinh mác nông",
+			"Nhánh mu ngón chân của thần kinh mác nông"
+		],
+		"dorsal_digital_deep_fib": [
+			"Nhánh mu ngón chân của thần kinh mác sâu (màng da giữa ngón cái và ngón hai)",
+			"Nhánh mu ngón chân của thần kinh mác sâu"
+		],
+		"medial_plantar_n": [
+			"Thần kinh gan chân trong (thân)",
+			"Thần kinh gan chân trong"
+		],
+		"common_plantar_medial": [
+			"Nhánh gan ngón chân chung của thần kinh gan chân trong",
+			"Nhánh gan ngón chân chung của thần kinh gan chân trong"
+		],
+		"proper_plantar_medial": [
+			"Nhánh gan ngón chân riêng của thần kinh gan chân trong (từ ngón cái đến nửa ngón bốn)",
+			"Nhánh gan ngón chân riêng của thần kinh gan chân trong"
+		],
+		"lateral_plantar_n": [
+			"Thần kinh gan chân ngoài (thân)",
+			"Thần kinh gan chân ngoài"
+		],
+		"common_plantar_lateral": [
+			"Nhánh gan ngón chân chung của thần kinh gan chân ngoài",
+			"Nhánh gan ngón chân chung của thần kinh gan chân ngoài"
+		],
+		"proper_plantar_lateral": [
+			"Nhánh gan ngón chân riêng của thần kinh gan chân ngoài (ngón út, nửa ngón bốn)",
+			"Nhánh gan ngón chân riêng của thần kinh gan chân ngoài"
+		]
+	},
+	"groups": {
+		"cn1": [
+			"Thần kinh khứu giác (I, ngửi)",
+			"Thần kinh khứu giác (I)"
+		],
+		"cn2": [
+			"Thần kinh thị giác (II, nhìn)",
+			"Thần kinh thị giác (II)"
+		],
+		"cn3": [
+			"Thần kinh vận nhãn (III, phần lớn cử động mắt)",
+			"Thần kinh vận nhãn (III)"
+		],
+		"cn4": [
+			"Thần kinh ròng rọc (IV, nhìn xuống và vào trong)",
+			"Thần kinh ròng rọc (IV)"
+		],
+		"trigeminal": [
+			"Thần kinh sinh ba (V, cảm giác ở mặt, nhai)",
+			"Thần kinh sinh ba (V)"
+		],
+		"cn6": [
+			"Thần kinh vận nhãn ngoài (VI, nhìn ra ngoài)",
+			"Thần kinh vận nhãn ngoài (VI)"
+		],
+		"facial": [
+			"Thần kinh mặt (VII, cử động mặt, vị giác)",
+			"Thần kinh mặt (VII)"
+		],
+		"vestibulocochlear": [
+			"Thần kinh tiền đình ốc tai (VIII, nghe và thăng bằng)",
+			"Thần kinh tiền đình ốc tai (VIII)"
+		],
+		"cn9": [
+			"Thần kinh thiệt hầu (IX, họng và vị giác ở cuống lưỡi)",
+			"Thần kinh thiệt hầu (IX)"
+		],
+		"cn10": [
+			"Thần kinh lang thang (X, dây thần kinh lang thang đến tim và ruột)",
+			"Thần kinh lang thang (X)"
+		],
+		"cn11": [
+			"Thần kinh phụ (XI, nhún vai và quay đầu)",
+			"Thần kinh phụ (XI)"
+		],
+		"cn12": [
+			"Thần kinh hạ thiệt (XII, cử động lưỡi)",
+			"Thần kinh hạ thiệt (XII)"
+		],
+		"ophthalmic": [
+			"Thần kinh mắt (V1, trán và mắt)",
+			"Thần kinh mắt"
+		],
+		"maxillary": [
+			"Thần kinh hàm trên (V2, má và răng trên)",
+			"Thần kinh hàm trên"
+		],
+		"mandibular": [
+			"Thần kinh hàm dưới (V3, hàm, răng dưới, cơ nhai)",
+			"Thần kinh hàm dưới"
+		],
+		"spinal_roots": [
+			"Rễ thần kinh sống",
+			"Rễ thần kinh sống"
+		],
+		"cauda_equina": [
+			"Đuôi ngựa (bó rễ bên dưới tủy sống)",
+			"Đuôi ngựa"
+		],
+		"intercostal_nn": [
+			"Thần kinh gian sườn (giữa các xương sườn)",
+			"Thần kinh gian sườn"
+		],
+		"sympathetic": [
+			"Thân giao cảm (chuỗi chiến hay chạy)",
+			"Thân giao cảm"
+		],
+		"iliohypogastric": [
+			"Thần kinh chậu hạ vị (thành bụng dưới)",
+			"Thần kinh chậu hạ vị"
+		],
+		"ilioinguinal": [
+			"Thần kinh chậu bẹn (vùng bẹn)",
+			"Thần kinh chậu bẹn"
+		],
+		"genitofemoral": [
+			"Thần kinh sinh dục đùi"
+		],
+		"pudendal": [
+			"Thần kinh thẹn (đáy chậu)",
+			"Thần kinh thẹn"
+		],
+		"bp_roots": [
+			"Rễ đám rối cánh tay (C5–T1)",
+			"Rễ đám rối cánh tay"
+		],
+		"bp_trunks": [
+			"Thân đám rối cánh tay (trên, giữa, dưới)",
+			"Thân đám rối cánh tay"
+		],
+		"posterior_cord": [
+			"Bó sau đám rối cánh tay (cho thần kinh quay và thần kinh nách)",
+			"Bó sau đám rối cánh tay"
+		],
+		"dorsal_scapular": [
+			"Thần kinh lưng vai (cơ trám)",
+			"Thần kinh lưng vai"
+		],
+		"long_thoracic": [
+			"Thần kinh ngực dài (cơ răng cưa trước, xương bả vai cánh chim)",
+			"Thần kinh ngực dài"
+		],
+		"suprascapular": [
+			"Thần kinh trên vai (cơ trên gai và dưới gai)",
+			"Thần kinh trên vai"
+		],
+		"subclavian_n": [
+			"Thần kinh cơ dưới đòn (cơ dưới đòn)",
+			"Thần kinh cơ dưới đòn"
+		],
+		"pectoral_nn": [
+			"Thần kinh ngực (trong và ngoài)",
+			"Thần kinh ngực"
+		],
+		"subscapular_nn": [
+			"Thần kinh dưới vai và thần kinh ngực lưng",
+			"Thần kinh dưới vai"
+		],
+		"axillary": [
+			"Thần kinh nách (cơ delta và da vai)",
+			"Thần kinh nách"
+		],
+		"musculocutaneous": [
+			"Thần kinh cơ bì (thần kinh của cơ nhị đầu)",
+			"Thần kinh cơ bì"
+		],
+		"median": [
+			"Thần kinh giữa (thần kinh ống cổ tay)",
+			"Thần kinh giữa"
+		],
+		"ulnar": [
+			"Thần kinh trụ (thần kinh tê khi va khuỷu tay)",
+			"Thần kinh trụ"
+		],
+		"radial": [
+			"Thần kinh quay (thần kinh bàn tay rủ)",
+			"Thần kinh quay"
+		],
+		"medial_brachial_cut": [
+			"Thần kinh bì cánh tay trong (da mặt trong cánh tay)",
+			"Thần kinh bì cánh tay trong"
+		],
+		"med_antebrachial_cut": [
+			"Thần kinh bì cẳng tay trong (da mặt trong cẳng tay)",
+			"Thần kinh bì cẳng tay trong"
+		],
+		"femoral": [
+			"Thần kinh đùi (thần kinh cơ tứ đầu)",
+			"Thần kinh đùi"
+		],
+		"lat_fem_cut": [
+			"Thần kinh bì đùi ngoài (da mặt ngoài đùi)",
+			"Thần kinh bì đùi ngoài"
+		],
+		"obturator": [
+			"Thần kinh bịt (thần kinh mặt trong đùi)",
+			"Thần kinh bịt"
+		],
+		"sciatic": [
+			"Thần kinh ngồi (dây thần kinh lớn chạy dọc mặt sau đùi)",
+			"Thần kinh ngồi"
+		],
+		"post_fem_cut": [
+			"Thần kinh bì đùi sau (da mặt sau đùi)",
+			"Thần kinh bì đùi sau"
+		],
+		"superior_gluteal": [
+			"Thần kinh mông trên (cơ mông nhỡ và mông bé, thần kinh làm xệ hông)",
+			"Thần kinh mông trên"
+		],
+		"n_piriformis": [
+			"Thần kinh cơ hình lê",
+			"Thần kinh cơ hình lê"
+		],
+		"n_quadratus_femoris": [
+			"Thần kinh cơ vuông đùi",
+			"Thần kinh cơ vuông đùi"
+		],
+		"saphenous": [
+			"Thần kinh hiển (da mặt trong cẳng chân)",
+			"Thần kinh hiển"
+		],
+		"tibial": [
+			"Thần kinh chày (bắp chân và gan bàn chân)",
+			"Thần kinh chày"
+		],
+		"common_fibular": [
+			"Thần kinh mác chung (thần kinh bàn chân rủ)",
+			"Thần kinh mác chung"
+		],
+		"sural": [
+			"Thần kinh bắp chân (da mắt cá ngoài)",
+			"Thần kinh bắp chân"
+		],
+		"superficial_fibular": [
+			"Thần kinh mác nông (da mu bàn chân)",
+			"Thần kinh mác nông"
+		],
+		"deep_fibular": [
+			"Thần kinh mác sâu (nâng bàn chân)",
+			"Thần kinh mác sâu"
+		],
+		"medial_plantar": [
+			"Thần kinh gan chân trong (gan chân phía trong)",
+			"Thần kinh gan chân trong"
+		],
+		"lateral_plantar": [
+			"Thần kinh gan chân ngoài (gan chân phía ngoài)",
+			"Thần kinh gan chân ngoài"
+		]
+	},
+	"regions": {
+		"head": "Đầu và cổ",
+		"torso": "Thân mình",
+		"arm": "Tay",
+		"leg": "Chân"
+	},
+	"subs": {
+		"cranial": "Thần kinh sọ",
+		"face": "Mặt và hàm",
+		"spine": "Tủy sống và rễ",
+		"chest": "Ngực",
+		"pelvis": "Bụng và chậu",
+		"plexus": "Đám rối cánh tay",
+		"upperarm": "Vai và cánh tay",
+		"hand": "Cẳng tay và bàn tay",
+		"thigh": "Hông và đùi",
+		"lowerleg": "Cẳng chân",
+		"foot": "Bàn chân"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Xương đỉnh phải",
+		"b_parietal_bone_l": "Xương đỉnh trái",
+		"b_frontal_bone": "Xương trán",
+		"b_occipital_bone": "Xương chẩm",
+		"b_sphenoid_bone": "Xương bướm",
+		"b_temporal_bone_r": "Xương thái dương phải",
+		"b_ethmoid_bone": "Xương sàng",
+		"b_inferior_nasal_concha_bone_r": "Xương xoăn mũi dưới phải",
+		"b_lacrimal_bone_r": "Xương lệ phải",
+		"b_nasal_bone_r": "Xương mũi phải",
+		"b_maxilla_r": "Xương hàm trên phải",
+		"b_palatine_bone_r": "Xương khẩu cái phải",
+		"b_zygomatic_bone_r": "Xương gò má phải",
+		"b_mandible": "Xương hàm dưới",
+		"b_hyoid_bone": "Xương móng",
+		"b_malleus_r": "Xương búa phải",
+		"b_incus_r": "Xương đe phải",
+		"b_stapes_r": "Xương bàn đạp phải",
+		"b_atlas_c1": "Đốt đội (C1)",
+		"b_vertebra_c6": "Đốt sống C6",
+		"b_vertebra_c3": "Đốt sống C3",
+		"b_vertebra_c5": "Đốt sống C5",
+		"b_vertebra_c7": "Đốt sống C7",
+		"b_vertebra_c4": "Đốt sống C4",
+		"b_vertebra_t2": "Đốt sống T2",
+		"b_vertebra_t3": "Đốt sống T3",
+		"b_vertebra_t4": "Đốt sống T4",
+		"b_vertebra_t5": "Đốt sống T5",
+		"b_vertebra_t6": "Đốt sống T6",
+		"b_vertebra_t7": "Đốt sống T7",
+		"b_vertebra_t9": "Đốt sống T9",
+		"b_vertebra_t10": "Đốt sống T10",
+		"b_vertebra_t11": "Đốt sống T11",
+		"b_vertebra_t12": "Đốt sống T12",
+		"b_vertebra_t8": "Đốt sống T8",
+		"b_vertebra_t1": "Đốt sống T1",
+		"b_vertebra_l1": "Đốt sống L1",
+		"b_vertebra_l2": "Đốt sống L2",
+		"b_vertebra_l4": "Đốt sống L4",
+		"b_vertebra_l5": "Đốt sống L5",
+		"b_vertebra_l3": "Đốt sống L3",
+		"b_coccyx": "Xương cụt",
+		"b_fifth_rib_r": "Xương sườn 5 phải",
+		"b_first_rib_r": "Xương sườn 1 phải",
+		"b_fourth_rib_r": "Xương sườn 4 phải",
+		"b_second_rib_r": "Xương sườn 2 phải",
+		"b_seventh_rib_r": "Xương sườn 7 phải",
+		"b_sixth_rib_r": "Xương sườn 6 phải",
+		"b_third_rib_r": "Xương sườn 3 phải",
+		"b_eleventh_rib_r": "Xương sườn 11 phải",
+		"b_twelfth_rib_r": "Xương sườn 12 phải",
+		"b_eighth_rib_r": "Xương sườn 8 phải",
+		"b_ninth_rib_r": "Xương sườn 9 phải",
+		"b_tenth_rib_r": "Xương sườn 10 phải",
+		"b_manubrium_of_sternum": "Cán xương ức",
+		"b_xiphoid_process": "Mũi ức",
+		"b_body_of_sternum": "Thân xương ức",
+		"b_clavicle_r": "Xương đòn phải",
+		"b_humerus_r": "Xương cánh tay phải",
+		"b_patella_r": "Xương bánh chè phải",
+		"b_talus_r": "Xương sên phải",
+		"b_calcaneus_r": "Xương gót phải",
+		"b_navicular_bone_r": "Xương ghe phải",
+		"b_cuboid_bone_r": "Xương hộp phải",
+		"b_intermediate_cuneiform_bone_r": "Xương chêm giữa phải",
+		"b_lateral_cuneiform_bone_r": "Xương chêm ngoài phải",
+		"b_medial_cuneiform_bone_r": "Xương chêm trong phải",
+		"b_first_metatarsal_bone_r": "Xương đốt bàn chân 1 phải",
+		"b_fifth_metatarsal_bone_r": "Xương đốt bàn chân 5 phải",
+		"b_second_metatarsal_bone_r": "Xương đốt bàn chân 2 phải",
+		"b_third_metatarsal_bone_r": "Xương đốt bàn chân 3 phải",
+		"b_fourth_metatarsal_bone_r": "Xương đốt bàn chân 4 phải",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Đốt xa ngón chân 5 phải",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Đốt xa ngón chân 1 phải",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Đốt xa ngón chân 4 phải",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Đốt xa ngón chân 2 phải",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Đốt xa ngón chân 3 phải",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Đốt giữa ngón chân 2 phải",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Đốt giữa ngón chân 3 phải",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Đốt giữa ngón chân 4 phải",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Đốt giữa ngón chân 5 phải",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Đốt gần ngón chân 1 phải",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Đốt gần ngón chân 2 phải",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Đốt gần ngón chân 3 phải",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Đốt gần ngón chân 4 phải",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Đốt gần ngón chân 5 phải",
+		"b_sesamoid_bones_of_foot_r": "Xương vừng bàn chân phải",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Đốt xa ngón tay 1 phải",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Đốt xa ngón tay 2 phải",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Đốt xa ngón tay 3 phải",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Đốt xa ngón tay 4 phải",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Đốt xa ngón tay 5 phải",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Đốt giữa ngón tay 2 phải",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Đốt giữa ngón tay 3 phải",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Đốt giữa ngón tay 4 phải",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Đốt giữa ngón tay 5 phải",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Đốt gần ngón tay 1 phải",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Đốt gần ngón tay 2 phải",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Đốt gần ngón tay 3 phải",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Đốt gần ngón tay 4 phải",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Đốt gần ngón tay 5 phải",
+		"b_first_metacarpal_bone_r": "Xương đốt bàn tay 1 phải",
+		"b_second_metacarpal_bone_r": "Xương đốt bàn tay 2 phải",
+		"b_third_metacarpal_bone_r": "Xương đốt bàn tay 3 phải",
+		"b_fourth_metacarpal_bone_r": "Xương đốt bàn tay 4 phải",
+		"b_fifth_metacarpal_bone_r": "Xương đốt bàn tay 5 phải",
+		"b_capitate_bone_r": "Xương cả phải",
+		"b_hamate_bone_r": "Xương móc phải",
+		"b_lunate_bone_r": "Xương nguyệt phải",
+		"b_pisiform_bone_r": "Xương đậu phải",
+		"b_scaphoid_bone_r": "Xương thuyền phải",
+		"b_trapezium_bone_r": "Xương thang phải",
+		"b_trapezoid_bone_r": "Xương thê phải",
+		"b_triquetrum_bone_r": "Xương tháp phải",
+		"b_axis_c2": "Đốt trục (C2)",
+		"b_scapula_r": "Xương bả vai phải",
+		"b_radius_r": "Xương quay phải",
+		"b_ulna_r": "Xương trụ phải",
+		"b_femur_r": "Xương đùi phải",
+		"b_hip_bone_r": "Xương chậu phải",
+		"b_tibia_r": "Xương chày phải",
+		"b_fibula_r": "Xương mác phải",
+		"b_sacrum": "Xương cùng",
+		"b_temporal_bone_l": "Xương thái dương trái",
+		"b_inferior_nasal_concha_bone_l": "Xương xoăn mũi dưới trái",
+		"b_lacrimal_bone_l": "Xương lệ trái",
+		"b_nasal_bone_l": "Xương mũi trái",
+		"b_vomer": "Xương lá mía",
+		"b_maxilla_l": "Xương hàm trên trái",
+		"b_palatine_bone_l": "Xương khẩu cái trái",
+		"b_zygomatic_bone_l": "Xương gò má trái",
+		"b_malleus_l": "Xương búa trái",
+		"b_incus_l": "Xương đe trái",
+		"b_stapes_l": "Xương bàn đạp trái",
+		"b_fifth_rib_l": "Xương sườn 5 trái",
+		"b_first_rib_l": "Xương sườn 1 trái",
+		"b_fourth_rib_l": "Xương sườn 4 trái",
+		"b_second_rib_l": "Xương sườn 2 trái",
+		"b_seventh_rib_l": "Xương sườn 7 trái",
+		"b_sixth_rib_l": "Xương sườn 6 trái",
+		"b_third_rib_l": "Xương sườn 3 trái",
+		"b_eleventh_rib_l": "Xương sườn 11 trái",
+		"b_twelfth_rib_l": "Xương sườn 12 trái",
+		"b_ninth_rib_l": "Xương sườn 9 trái",
+		"b_tenth_rib_l": "Xương sườn 10 trái",
+		"b_clavicle_l": "Xương đòn trái",
+		"b_humerus_l": "Xương cánh tay trái",
+		"b_patella_l": "Xương bánh chè trái",
+		"b_talus_l": "Xương sên trái",
+		"b_calcaneus_l": "Xương gót trái",
+		"b_navicular_bone_l": "Xương ghe trái",
+		"b_cuboid_bone_l": "Xương hộp trái",
+		"b_intermediate_cuneiform_bone_l": "Xương chêm giữa trái",
+		"b_lateral_cuneiform_bone_l": "Xương chêm ngoài trái",
+		"b_medial_cuneiform_bone_l": "Xương chêm trong trái",
+		"b_first_metatarsal_bone_l": "Xương đốt bàn chân 1 trái",
+		"b_fifth_metatarsal_bone_l": "Xương đốt bàn chân 5 trái",
+		"b_second_metatarsal_bone_l": "Xương đốt bàn chân 2 trái",
+		"b_third_metatarsal_bone_l": "Xương đốt bàn chân 3 trái",
+		"b_fourth_metatarsal_bone_l": "Xương đốt bàn chân 4 trái",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Đốt xa ngón chân 5 trái",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Đốt xa ngón chân 1 trái",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Đốt xa ngón chân 4 trái",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Đốt xa ngón chân 2 trái",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Đốt xa ngón chân 3 trái",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Đốt giữa ngón chân 2 trái",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Đốt giữa ngón chân 3 trái",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Đốt giữa ngón chân 4 trái",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Đốt giữa ngón chân 5 trái",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Đốt gần ngón chân 1 trái",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Đốt gần ngón chân 2 trái",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Đốt gần ngón chân 3 trái",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Đốt gần ngón chân 4 trái",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Đốt gần ngón chân 5 trái",
+		"b_sesamoid_bones_of_foot_l": "Xương vừng bàn chân trái",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Đốt xa ngón tay 1 trái",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Đốt xa ngón tay 2 trái",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Đốt xa ngón tay 3 trái",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Đốt xa ngón tay 4 trái",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Đốt xa ngón tay 5 trái",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Đốt giữa ngón tay 2 trái",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Đốt giữa ngón tay 3 trái",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Đốt giữa ngón tay 4 trái",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Đốt giữa ngón tay 5 trái",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Đốt gần ngón tay 1 trái",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Đốt gần ngón tay 2 trái",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Đốt gần ngón tay 3 trái",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Đốt gần ngón tay 4 trái",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Đốt gần ngón tay 5 trái",
+		"b_first_metacarpal_bone_l": "Xương đốt bàn tay 1 trái",
+		"b_second_metacarpal_bone_l": "Xương đốt bàn tay 2 trái",
+		"b_third_metacarpal_bone_l": "Xương đốt bàn tay 3 trái",
+		"b_fourth_metacarpal_bone_l": "Xương đốt bàn tay 4 trái",
+		"b_fifth_metacarpal_bone_l": "Xương đốt bàn tay 5 trái",
+		"b_capitate_bone_l": "Xương cả trái",
+		"b_hamate_bone_l": "Xương móc trái",
+		"b_lunate_bone_l": "Xương nguyệt trái",
+		"b_pisiform_bone_l": "Xương đậu trái",
+		"b_scaphoid_bone_l": "Xương thuyền trái",
+		"b_trapezium_bone_l": "Xương thang trái",
+		"b_trapezoid_bone_l": "Xương thê trái",
+		"b_triquetrum_bone_l": "Xương tháp trái",
+		"b_scapula_l": "Xương bả vai trái",
+		"b_radius_l": "Xương quay trái",
+		"b_ulna_l": "Xương trụ trái",
+		"b_femur_l": "Xương đùi trái",
+		"b_hip_bone_l": "Xương chậu trái",
+		"b_tibia_l": "Xương chày trái",
+		"b_fibula_l": "Xương mác trái",
+		"b_eighth_rib_l": "Xương sườn 8 trái",
+		"spinal_dura": "Bao màng cứng quanh tủy sống",
+		"eyeball_l": "Nhãn cầu trái",
+		"eyeball_r": "Nhãn cầu phải",
+		"cornea_l": "Giác mạc trái",
+		"cornea_r": "Giác mạc phải",
+		"cochlea_l": "Ốc tai trái (tai trong)",
+		"cochlea_r": "Ốc tai phải (tai trong)",
+		"vestibule_l": "Tiền đình trái (tai trong)",
+		"vestibule_r": "Tiền đình phải (tai trong)",
+		"brain": "Não",
+		"t_lower_canine_l": "Răng nanh hàm dưới bên trái",
+		"t_lower_canine_r": "Răng nanh hàm dưới bên phải",
+		"t_lower_first_molar_tooth_l": "Răng hàm lớn thứ nhất hàm dưới bên trái",
+		"t_lower_first_molar_tooth_r": "Răng hàm lớn thứ nhất hàm dưới bên phải",
+		"t_lower_first_premolar_l": "Răng tiền hàm thứ nhất hàm dưới bên trái",
+		"t_lower_first_premolar_r": "Răng tiền hàm thứ nhất hàm dưới bên phải",
+		"t_lower_lateral_incisor_l": "Răng cửa bên hàm dưới bên trái",
+		"t_lower_lateral_incisor_r": "Răng cửa bên hàm dưới bên phải",
+		"t_lower_medial_incisor_l": "Răng cửa giữa hàm dưới bên trái",
+		"t_lower_medial_incisor_r": "Răng cửa giữa hàm dưới bên phải",
+		"t_lower_second_molar_tooth_l": "Răng hàm lớn thứ hai hàm dưới bên trái",
+		"t_lower_second_molar_tooth_r": "Răng hàm lớn thứ hai hàm dưới bên phải",
+		"t_lower_second_premolar_l": "Răng tiền hàm thứ hai hàm dưới bên trái",
+		"t_lower_second_premolar_r": "Răng tiền hàm thứ hai hàm dưới bên phải",
+		"t_upper_canine_l": "Răng nanh hàm trên bên trái",
+		"t_upper_canine_r": "Răng nanh hàm trên bên phải",
+		"t_upper_first_molar_tooth_l": "Răng hàm lớn thứ nhất hàm trên bên trái",
+		"t_upper_first_molar_tooth_r": "Răng hàm lớn thứ nhất hàm trên bên phải",
+		"t_upper_first_premolar_l": "Răng tiền hàm thứ nhất hàm trên bên trái",
+		"t_upper_first_premolar_r": "Răng tiền hàm thứ nhất hàm trên bên phải",
+		"t_upper_lateral_incisor_l": "Răng cửa bên hàm trên bên trái",
+		"t_upper_lateral_incisor_r": "Răng cửa bên hàm trên bên phải",
+		"t_upper_medial_incisor_l": "Răng cửa giữa hàm trên bên trái",
+		"t_upper_medial_incisor_r": "Răng cửa giữa hàm trên bên phải",
+		"t_upper_second_molar_tooth_l": "Răng hàm lớn thứ hai hàm trên bên trái",
+		"t_upper_second_molar_tooth_r": "Răng hàm lớn thứ hai hàm trên bên phải",
+		"t_upper_second_premolar_l": "Răng tiền hàm thứ hai hàm trên bên trái",
+		"t_upper_second_premolar_r": "Răng tiền hàm thứ hai hàm trên bên phải"
+	},
+	"notes": {
+		"cn1": {
+			"from": "Hành khứu, nằm dưới thùy trán; các sợi của nó đi qua các lỗ của mảnh sàng.",
+			"supplies": "Khứu giác: niêm mạc vòm mũi.",
+			"injury": "Bị đứt tại mảnh sàng trong các chấn thương đầu làm não bị dằn xóc: mất khứu giác."
+		},
+		"cn2": {
+			"from": "Võng mạc, đi ra sau qua ống thị giác đến giao thoa thị giác.",
+			"supplies": "Thị giác. Thực chất là một bó của não, được bọc trong màng não.",
+			"injury": "Đầu tận của nó ở mắt (đĩa thị) phù lên khi áp lực trong hộp sọ tăng (phù gai thị); tình trạng viêm (viêm thần kinh thị giác), thường liên quan đến bệnh đa xơ cứng, làm nhìn mờ."
+		},
+		"cn3": {
+			"from": "Não giữa, đi ra trước qua khe ổ mắt trên.",
+			"supplies": "Bốn trong sáu cơ vận động nhãn cầu (tất cả trừ cơ thẳng ngoài và cơ chéo trên), cơ nâng mi trên, và các cơ làm co đồng tử và điều tiết thể thủy tinh.",
+			"injury": "Liệt dây này gây sụp mi và mắt lệch xuống dưới và ra ngoài; nếu kèm đồng tử giãn thì gợi ý dây thần kinh đang bị chèn ép."
+		},
+		"cn4": {
+			"from": "Mặt sau não giữa: là dây thần kinh sọ duy nhất thoát ra từ phía sau, mảnh nhất, và có đoạn đi trong hộp sọ dài nhất.",
+			"supplies": "Một cơ: cơ chéo trên, cơ làm mắt nhìn xuống (mạnh nhất khi mắt đang nhìn vào trong về phía mũi) và xoay nhãn cầu vào trong.",
+			"injury": "Liệt dây này gây nhìn đôi khi nhìn xuống, như lúc đi xuống cầu thang; đầu nghiêng về phía đối diện với bên bị tổn thương."
+		},
+		"trigeminal": {
+			"from": "Mặt bên cầu não, bằng một rễ cảm giác lớn và một rễ vận động nhỏ; chia thành thần kinh mắt, thần kinh hàm trên và thần kinh hàm dưới.",
+			"supplies": "Cảm giác ở mặt, răng, niêm mạc miệng và mũi, và màng cứng; các cơ nhai.",
+			"injury": "Đau dây thần kinh sinh ba: những cơn đau như dao đâm ở mặt, khởi phát khi chạm vào hoặc khi nhai. Bệnh zona hay gặp nhất ở nhánh mắt."
+		},
+		"cn5": {
+			"from": "Mặt bên cầu não, chạy ra trước đến hạch sinh ba.",
+			"supplies": "Thân dây mang cả ba nhánh."
+		},
+		"cn5_sensory_root": {
+			"from": "Cầu não, đến hạch sinh ba.",
+			"supplies": "Rễ lớn: toàn bộ cảm giác của mặt đi vào qua đây."
+		},
+		"cn5_motor_root": {
+			"from": "Cầu não, đi bên dưới hạch vào thần kinh hàm dưới.",
+			"supplies": "Rễ nhỏ: các sợi vận động của các cơ nhai."
+		},
+		"cn6": {
+			"from": "Chỗ nối cầu não và hành não, với một đoạn dài đi trong hộp sọ.",
+			"supplies": "Một cơ: cơ thẳng ngoài, cơ làm mắt nhìn ra ngoài.",
+			"injury": "Thường là dây thần kinh đầu tiên mất chức năng khi áp lực trong hộp sọ tăng: mắt không thể nhìn ra ngoài, và người bệnh nhìn đôi."
+		},
+		"facial": {
+			"from": "Chỗ nối cầu não và hành não, qua ống tai trong và ống thần kinh mặt, ra khỏi lỗ trâm chũm.",
+			"supplies": "Mọi cơ biểu cảm của mặt; vị giác ở hai phần ba trước của lưỡi; nước mắt và nước bọt.",
+			"injury": "Liệt Bell: cả một bên mặt xệ xuống, kể cả trán, mắt không nhắm được, và vị giác có thể thay đổi."
+		},
+		"cn7": {
+			"from": "Thân não đến mặt, qua xương thái dương.",
+			"supplies": "Thân dây, trước khi tỏa ra qua tuyến mang tai đến mặt."
+		},
+		"chorda_tympani": {
+			"from": "Thần kinh mặt bên trong xương thái dương, bắt chéo qua mặt trong màng nhĩ để nhập vào thần kinh lưỡi.",
+			"supplies": "Vị giác ở hai phần ba trước của lưỡi và các tuyến nước bọt dưới hàm và dưới lưỡi."
+		},
+		"vestibulocochlear": {
+			"from": "Chỗ nối cầu não và hành não, đi vào ống tai trong bên cạnh thần kinh mặt.",
+			"supplies": "Thính giác (phần ốc tai) và thăng bằng (phần tiền đình).",
+			"injury": "Một u bao sợi thần kinh tiền đình (u dây thần kinh thính giác) trên dây này gây nghe kém và ù tai ở một bên; tình trạng viêm (viêm thần kinh tiền đình) gây chóng mặt quay cuồng."
+		},
+		"cn8": {
+			"from": "Thân não đến tai trong.",
+			"supplies": "Thân dây, trước khi tách ra đến ốc tai và các cơ quan thăng bằng."
+		},
+		"vestibular_n": {
+			"from": "Tiền đình và các ống bán khuyên.",
+			"supplies": "Thăng bằng: đâu là phía trên và đầu đang xoay theo hướng nào."
+		},
+		"cochlear_n": {
+			"from": "Ốc tai.",
+			"supplies": "Thính giác."
+		},
+		"cn9": {
+			"from": "Hành não, ra khỏi lỗ tĩnh mạch cảnh.",
+			"supplies": "Cảm giác và vị giác ở một phần ba sau của lưỡi, cảm giác ở họng (cho phản xạ nôn), tuyến mang tai, một cơ nuốt (cơ trâm hầu), và các thụ thể cảm nhận huyết áp ở động mạch cảnh.",
+			"injury": "Hiếm khi bị tổn thương riêng lẻ; dấu hiệu là mất phản xạ nôn ở bên đó."
+		},
+		"cn10": {
+			"from": "Hành não, ra khỏi lỗ tĩnh mạch cảnh, rồi đi xuống cổ vào ngực và bụng.",
+			"supplies": "Thanh quản và các cơ nuốt; chi phối phó giao cảm (nghỉ ngơi và tiêu hóa) cho tim, phổi và ruột, đến tận hai phần ba chiều dài của đại tràng ngang.",
+			"injury": "Nhánh thanh quản quặt ngược của nó có thể bị tổn thương trong phẫu thuật tuyến giáp và phẫu thuật lồng ngực: khàn tiếng."
+		},
+		"cn11": {
+			"from": "Phần trên tủy sống, đi lên qua lỗ lớn xương chẩm rồi ra khỏi lỗ tĩnh mạch cảnh.",
+			"supplies": "Hai cơ: cơ ức đòn chũm (quay đầu) và cơ thang (nhún vai).",
+			"injury": "Bị cắt trong phẫu thuật vùng cổ, chẳng hạn sinh thiết hạch bạch huyết ở bên cổ: vai sệ xuống và nhún vai yếu."
+		},
+		"cn12": {
+			"from": "Hành não, ra khỏi ống thần kinh hạ thiệt.",
+			"supplies": "Mọi cơ của lưỡi trừ một cơ (cơ khẩu cái lưỡi, do thần kinh lang thang chi phối).",
+			"injury": "Khi dây này bị liệt, lưỡi lệch về phía bên tổn thương lúc thè ra."
+		},
+		"ophthalmic": {
+			"from": "Hạch sinh ba, qua khe ổ mắt trên.",
+			"supplies": "Cảm giác ở trán, da đầu, mi trên, giác mạc, sống mũi và chóp mũi, và phần trước niêm mạc mũi.",
+			"injury": "Nhánh hay bị zona nhất; giác mạc mất cảm giác có thể dẫn đến loét."
+		},
+		"ophthalmic_n": {
+			"from": "Hạch sinh ba, đến ổ mắt.",
+			"supplies": "Nhánh thứ nhất và nhỏ nhất, chỉ có cảm giác."
+		},
+		"maxillary": {
+			"from": "Hạch sinh ba, qua lỗ tròn.",
+			"supplies": "Cảm giác ở má, mi dưới, môi trên, răng và lợi hàm trên, khẩu cái và phần lớn niêm mạc mũi.",
+			"injury": "Được nha sĩ gây tê khi làm răng hàm trên; bị tổn thương trong gãy xương gò má (tê má)."
+		},
+		"maxillary_n": {
+			"from": "Hạch sinh ba, đến hố chân bướm khẩu cái.",
+			"supplies": "Nhánh thứ hai, chỉ có cảm giác."
+		},
+		"meningeal_maxillary": {
+			"from": "Thần kinh hàm trên, bên trong hộp sọ, trước khi nó đi ra qua lỗ tròn.",
+			"supplies": "Cảm giác ở màng cứng của hố sọ giữa."
+		},
+		"mandibular": {
+			"from": "Hạch sinh ba, qua lỗ bầu dục; là nhánh duy nhất có sợi vận động.",
+			"supplies": "Cảm giác ở hàm, răng dưới, môi dưới, cằm, niêm mạc má và phần trước của lưỡi; các cơ nhai.",
+			"injury": "Nhánh huyệt răng dưới của nó là dây thần kinh mà nha sĩ gây tê khi làm răng dưới; môi dưới bị tê sau phẫu thuật răng khôn nghĩa là nhánh đó đã bị tổn thương."
+		},
+		"mandibular_ant_div": {
+			"from": "Thần kinh hàm dưới, ngay bên dưới lỗ bầu dục.",
+			"supplies": "Chủ yếu là vận động: cơ cắn, cơ thái dương và cơ chân bướm ngoài; thêm thần kinh má, cho cảm giác ở má."
+		},
+		"mandibular_post_div": {
+			"from": "Thần kinh hàm dưới, ngay bên dưới lỗ bầu dục.",
+			"supplies": "Chủ yếu là cảm giác: thần kinh lưỡi, thần kinh huyệt răng dưới và thần kinh tai thái dương."
+		},
+		"buccal_n": {
+			"from": "Thân trước của thần kinh hàm dưới.",
+			"supplies": "Cảm giác ở má, cả bên trong lẫn bên ngoài. Không nên nhầm với các nhánh má của thần kinh mặt, vốn làm cử động má."
+		},
+		"lingual_n": {
+			"from": "Thân sau của thần kinh hàm dưới, có thừng nhĩ nhập vào.",
+			"supplies": "Cảm giác ở hai phần ba trước của lưỡi và sàn miệng; mang các sợi vị giác của thần kinh mặt."
+		},
+		"inferior_alveolar": {
+			"from": "Thân sau của thần kinh hàm dưới, đi vào ống hàm dưới.",
+			"supplies": "Các răng dưới và lợi, rồi ra khỏi lỗ cằm thành thần kinh cằm.",
+			"injury": "Dây thần kinh được gây tê khi làm răng dưới; bị tổn thương khi nhổ răng khôn và khi gãy xương hàm (tê môi dưới và cằm)."
+		},
+		"mental_n": {
+			"from": "Thần kinh huyệt răng dưới, ra khỏi lỗ cằm.",
+			"supplies": "Cảm giác ở cằm và môi dưới."
+		},
+		"n_mylohyoid": {
+			"from": "Thần kinh huyệt răng dưới, trước khi nó đi vào xương hàm.",
+			"supplies": "Cơ hàm móng và bụng trước cơ hai bụng: sàn miệng."
+		},
+		"spinal_roots": {
+			"from": "Mỗi đoạn tủy sống, hai rễ mỗi bên: rễ trước (vận động) và rễ sau (cảm giác, có hạch), hợp lại thành một dây thần kinh sống tại lỗ gian đốt sống.",
+			"supplies": "Da và cơ của cổ, thân mình và tứ chi: 31 đôi dây thần kinh sống.",
+			"injury": "Thoát vị đĩa đệm (trượt đĩa đệm) chèn ép một rễ: đau và cảm giác châm chích lan dọc chi theo dải da của rễ đó (đau thần kinh tọa, với L5 hoặc S1)."
+		},
+		"anterior_root": {
+			"from": "Mặt trước tủy sống, mỗi đoạn một rễ.",
+			"supplies": "Mang các sợi vận động từ tủy ra đến các cơ."
+		},
+		"posterior_root": {
+			"from": "Mặt sau tủy sống, mỗi đoạn một rễ, phình to ở hạch rễ sau (hạch gai).",
+			"supplies": "Mang cảm giác vào tủy: xúc giác, đau, nhiệt độ, tư thế."
+		},
+		"cauda_equina": {
+			"from": "Đầu tận của tủy sống, vốn kết thúc ở khoảng ngang L1 ở người lớn; các rễ thắt lưng và cùng tiếp tục đi xuống đến chỗ thoát ra của chúng.",
+			"supplies": "Hai chân, bàng quang, ruột và đáy chậu.",
+			"injury": "Hội chứng đuôi ngựa: một khối thoát vị đĩa đệm lớn chèn ép bó rễ, gây tê vùng yên ngựa, yếu hai chân và mất kiểm soát tiểu tiện và đại tiện. Là một cấp cứu ngoại khoa."
+		},
+		"intercostal_nn": {
+			"from": "Ngành trước của các dây thần kinh sống ngực, từ T1 đến T11, mỗi dây ở một khoang gian sườn.",
+			"supplies": "Các cơ gian sườn cùng da và lớp lót của thành ngực; các dây phía dưới tiếp tục ra trước vào cơ và da của thành bụng.",
+			"injury": "Bị tổn thương trong gãy xương sườn và phẫu thuật lồng ngực; bệnh zona đi theo dải da của một dây vòng quanh ngực thành một dải mụn nước."
+		},
+		"sympathetic": {
+			"from": "Hai chuỗi nằm cạnh các thân đốt sống, từ nền sọ đến xương cụt. Chúng nhận sợi từ tủy ở đoạn T1–L2 và gửi các nhánh nối đến mọi dây thần kinh sống.",
+			"supplies": "Phản ứng chiến hay chạy: đồng tử, nhịp tim, mạch máu, tuyến mồ hôi, và ruột qua các thần kinh tạng.",
+			"injury": "Hội chứng Horner khi phần cổ bị tổn thương (u đỉnh phổi, chấn thương cổ): sụp mi, đồng tử nhỏ và mặt khô ở bên đó."
+		},
+		"sympathetic_trunk": {
+			"from": "Cạnh cột sống, từ nền sọ đến xương cụt.",
+			"supplies": "Chính chuỗi này, mang các sợi giao cảm lên xuống khắp cơ thể."
+		},
+		"sympathetic_ganglia": {
+			"from": "Dọc theo thân giao cảm, khoảng mỗi đoạn tủy một hạch (ở cổ hợp lại thành ba).",
+			"supplies": "Nơi phần lớn các sợi giao cảm từ tủy tiếp hợp với các tế bào thần kinh đi đến các cơ quan và da."
+		},
+		"sympathetic_nn": {
+			"from": "Các hạch ngực của thân giao cảm.",
+			"supplies": "Các thần kinh tạng và các nhánh nối: chi phối giao cảm cho ruột và các dây thần kinh sống."
+		},
+		"iliohypogastric": {
+			"from": "L1, phần trên cùng của đám rối thắt lưng, chạy vòng quanh mạn sườn giữa các cơ bụng.",
+			"supplies": "Các cơ bụng dưới và da phía trên bẹn và ở mặt ngoài hông.",
+			"injury": "Bị tổn thương trong mổ thoát vị và mổ ruột thừa: đau rát phía trên bẹn."
+		},
+		"ilioinguinal": {
+			"from": "L1, ngay dưới thần kinh chậu hạ vị, đi qua ống bẹn.",
+			"supplies": "Các cơ bụng dưới và da vùng bẹn, phần trên mặt trong đùi và phía trước cơ quan sinh dục.",
+			"injury": "Dây thần kinh hay bị tổn thương nhất trong mổ thoát vị bẹn: đau và tê vùng bẹn."
+		},
+		"genitofemoral": {
+			"from": "L1–L2, đi xuống mặt trước cơ thắt lưng lớn, chia thành một nhánh sinh dục và một nhánh đùi.",
+			"supplies": "Cơ bìu và da bìu hoặc môi âm hộ; da phần trên đùi bên dưới nếp bẹn.",
+			"injury": "Bị tổn thương trong phẫu thuật thoát vị và phẫu thuật vùng chậu: đau ở bẹn và phần trên đùi. Nhánh sinh dục của nó là phần vận động của phản xạ cơ bìu."
+		},
+		"genitofemoral_n": {
+			"from": "L1–L2, trên cơ thắt lưng lớn.",
+			"supplies": "Thân dây, trước khi chia nhánh."
+		},
+		"genital_br": {
+			"from": "Thần kinh sinh dục đùi, qua ống bẹn.",
+			"supplies": "Cơ bìu và da bìu hoặc môi lớn."
+		},
+		"femoral_br_gf": {
+			"from": "Thần kinh sinh dục đùi, đi dưới dây chằng bẹn cạnh động mạch đùi.",
+			"supplies": "Một vùng da ở phần trên cùng của mặt trước đùi."
+		},
+		"pudendal": {
+			"from": "S2–S4 của đám rối cùng, ra khỏi chậu hông qua lỗ ngồi lớn, vòng quanh gai ngồi rồi đi vào qua lỗ ngồi bé đến đáy chậu.",
+			"supplies": "Đáy chậu: các cơ thắt hậu môn và niệu đạo tự chủ (cơ thắt ngoài), sàn chậu, và cảm giác ở cơ quan sinh dục.",
+			"injury": "Bị chèn ép khi ngồi trên yên xe đạp hàng giờ liền (gây tê); được gây tê bằng phong bế thần kinh thẹn khi sinh con."
+		},
+		"bp_roots": {
+			"from": "Ngành trước của C5, C6, C7, C8 và T1, giữa các cơ bậc thang.",
+			"supplies": "Toàn bộ tay, qua các thân, các ngành và các bó.",
+			"injury": "Các rễ bị giật đứt khỏi tủy trong tai nạn xe máy và các ca sinh khó; tổn thương rễ trên (C5–C6) gây tư thế tay “bồi bàn xin tiền boa” (liệt Erb)."
+		},
+		"bp_trunks": {
+			"from": "Các rễ, ở cổ: C5 và C6 tạo thành thân trên, C7 tạo thân giữa, C8 và T1 tạo thân dưới.",
+			"supplies": "Mỗi thân chia thành một ngành trước và một ngành sau; các ngành trước đi đến mặt trước của tay, các ngành sau đến mặt sau.",
+			"injury": "Thân trên bị kéo giãn khi đầu và vai bị đẩy tách xa nhau; thân dưới bị chèn ép bởi xương sườn cổ hoặc u đỉnh phổi (các cơ bàn tay yếu và teo)."
+		},
+		"bp_sup_trunk": {
+			"from": "C5 và C6.",
+			"supplies": "Thần kinh trên vai và thần kinh cơ dưới đòn tách ra từ thân này; các ngành của nó góp vào bó ngoài và bó sau."
+		},
+		"bp_mid_trunk": {
+			"from": "Chỉ riêng C7.",
+			"supplies": "Các ngành của nó góp vào bó ngoài và bó sau."
+		},
+		"bp_inf_trunk": {
+			"from": "C8 và T1, uốn cong qua xương sườn 1.",
+			"supplies": "Các ngành của nó góp vào bó trong và bó sau: các cơ nhỏ của bàn tay nhận sợi thần kinh qua đây."
+		},
+		"bp_sup_ant": {
+			"from": "Thân trên.",
+			"supplies": "Hợp với ngành trước của thân giữa để tạo thành bó ngoài."
+		},
+		"bp_sup_post": {
+			"from": "Thân trên.",
+			"supplies": "Một trong ba ngành tạo nên bó sau."
+		},
+		"bp_mid_ant": {
+			"from": "Thân giữa.",
+			"supplies": "Hợp với ngành trước của thân trên để tạo thành bó ngoài."
+		},
+		"bp_mid_post": {
+			"from": "Thân giữa.",
+			"supplies": "Một trong ba ngành tạo nên bó sau."
+		},
+		"bp_inf_ant": {
+			"from": "Thân dưới.",
+			"supplies": "Đi tiếp thành bó trong."
+		},
+		"bp_inf_post": {
+			"from": "Thân dưới.",
+			"supplies": "Một trong ba ngành tạo nên bó sau."
+		},
+		"posterior_cord": {
+			"from": "Các ngành sau của cả ba thân, phía sau động mạch nách.",
+			"supplies": "Mặt sau của tay: thần kinh nách và thần kinh quay, cùng với các thần kinh dưới vai và thần kinh ngực lưng.",
+			"injury": "Bị chèn ép do nạng tì vào nách: cơ delta và cơ tam đầu yếu, và bàn tay rủ."
+		},
+		"dorsal_scapular": {
+			"from": "Rễ C5, xuyên qua cơ bậc thang giữa.",
+			"supplies": "Các cơ trám và cơ nâng vai, những cơ kéo xương bả vai vào trong và lên trên.",
+			"injury": "Có thể bị kẹt ở chỗ xuyên qua cơ bậc thang giữa: các cơ trám yếu khiến xương bả vai dịch xa khỏi cột sống."
+		},
+		"long_thoracic": {
+			"from": "Các rễ C5, C6 và C7, chạy xuống mặt bên ngực trên cơ răng cưa trước.",
+			"supplies": "Một cơ: cơ răng cưa trước, cơ giữ xương bả vai áp phẳng và xoay nó để nâng cánh tay lên.",
+			"injury": "Bị tổn thương trong phẫu thuật vú và do quai đeo nặng: xương bả vai nhô ra (xương bả vai cánh chim) khi tay đẩy về phía trước."
+		},
+		"suprascapular": {
+			"from": "Thân trên, qua khuyết vai bên dưới dây chằng của khuyết.",
+			"supplies": "Cơ trên gai và cơ dưới gai: khởi đầu động tác nâng cánh tay sang ngang, và xoay cánh tay ra ngoài.",
+			"injury": "Bị kẹt ở khuyết vai do dây chằng hoặc một nang, ở người chơi bóng chuyền và người hay ném: teo các cơ trên xương bả vai và yếu động tác xoay ngoài."
+		},
+		"subclavian_n": {
+			"from": "Thân trên.",
+			"supplies": "Cơ dưới đòn nằm dưới xương đòn, và đôi khi một nhánh đến thần kinh hoành."
+		},
+		"pectoral_nn": {
+			"from": "Thần kinh ngực ngoài từ bó ngoài, thần kinh ngực trong từ bó trong; chúng tạo một quai vòng quanh động mạch nách.",
+			"supplies": "Cơ ngực lớn (cả hai dây) và cơ ngực bé (dây trong).",
+			"injury": "Hiếm khi bị tổn thương; được xác định và bảo tồn trong phẫu thuật vú."
+		},
+		"lateral_pectoral": {
+			"from": "Bó ngoài (C5–C7).",
+			"supplies": "Phần đòn và phần ức trên của cơ ngực lớn."
+		},
+		"medial_pectoral": {
+			"from": "Bó trong (C8–T1).",
+			"supplies": "Cơ ngực bé và phần dưới cơ ngực lớn."
+		},
+		"subscapular_nn": {
+			"from": "Bó sau, trên cơ dưới vai.",
+			"supplies": "Cơ dưới vai và cơ tròn lớn (hai thần kinh dưới vai) và cơ lưng rộng (thần kinh ngực lưng): các cơ khép cánh tay và xoay nó vào trong.",
+			"injury": "Thần kinh ngực lưng có nguy cơ bị tổn thương trong phẫu thuật vùng nách: cơ lưng rộng yếu."
+		},
+		"sup_subscapular": {
+			"from": "Bó sau.",
+			"supplies": "Phần trên cơ dưới vai."
+		},
+		"inf_subscapular": {
+			"from": "Bó sau.",
+			"supplies": "Phần dưới cơ dưới vai và cơ tròn lớn."
+		},
+		"thoracodorsal": {
+			"from": "Bó sau, giữa hai thần kinh dưới vai.",
+			"supplies": "Cơ lưng rộng, cơ kéo lớn của lưng."
+		},
+		"axillary": {
+			"from": "Bó sau (C5–C6), đi ra sau qua lỗ tứ giác, vòng quanh cổ phẫu thuật xương cánh tay.",
+			"supplies": "Cơ delta và cơ tròn bé; da trên cơ delta.",
+			"injury": "Bị kéo giãn trong trật khớp vai và gãy cổ phẫu thuật xương cánh tay: cơ delta yếu và tê vùng da trên phần dưới cơ delta (vùng đeo phù hiệu trung đoàn)."
+		},
+		"axillary_n": {
+			"from": "Bó sau, vòng quanh cổ phẫu thuật xương cánh tay.",
+			"supplies": "Thân dây, trước khi tách ra đến cơ delta và da."
+		},
+		"axillary_muscular": {
+			"from": "Thần kinh nách phía sau xương cánh tay.",
+			"supplies": "Cơ delta và cơ tròn bé."
+		},
+		"sup_lat_brachial_cut": {
+			"from": "Thần kinh nách, vòng quanh bờ sau cơ delta.",
+			"supplies": "Da trên phần dưới cơ delta: vùng đeo phù hiệu trung đoàn."
+		},
+		"musculocutaneous": {
+			"from": "Bó ngoài (C5–C7), xuyên qua cơ quạ cánh tay.",
+			"supplies": "Mặt trước cánh tay: cơ nhị đầu, cơ cánh tay và cơ quạ cánh tay; sau đó là da mặt ngoài cẳng tay.",
+			"injury": "Hiếm khi bị tổn thương riêng lẻ; khi bị, cơ nhị đầu yếu kèm tê mặt ngoài cẳng tay."
+		},
+		"musculocutaneous_n": {
+			"from": "Bó ngoài, xuyên qua cơ quạ cánh tay rồi đi xuống giữa cơ nhị đầu và cơ cánh tay.",
+			"supplies": "Các cơ ở mặt trước cánh tay."
+		},
+		"lat_antebrachial_cut": {
+			"from": "Thần kinh cơ bì, ló ra cạnh gân cơ nhị đầu.",
+			"supplies": "Da mặt ngoài (phía ngón cái) của cẳng tay."
+		},
+		"median": {
+			"from": "Bó ngoài và bó trong (C6–T1), đi xuống mặt trong cánh tay cùng động mạch cánh tay, qua ống cổ tay.",
+			"supplies": "Phần lớn các cơ gấp và cơ sấp ở cẳng tay, khối cơ mô cái, và cảm giác ở mặt gan tay của ngón cái, ngón trỏ, ngón giữa và nửa ngón nhẫn.",
+			"injury": "Hội chứng ống cổ tay: tê bì châm chích các ngón tay về đêm và teo mô cái. Cũng bị tổn thương do vết cắt ở mặt trước cổ tay."
+		},
+		"median_n": {
+			"from": "Hai bó, hợp lại ở phía trước động mạch nách.",
+			"supplies": "Thân dây: không có nhánh nào ở cánh tay, rồi đi tiếp xuống cẳng tay."
+		},
+		"ant_interosseous": {
+			"from": "Thần kinh giữa ở dưới khuỷu, trên màng gian cốt.",
+			"supplies": "Cơ gấp ngón cái dài, nửa phía ngón trỏ và ngón giữa của cơ gấp các ngón sâu, và cơ sấp vuông: các cơ tạo dấu hiệu OK.",
+			"injury": "Liệt dây này làm đầu ngón cái và đầu ngón trỏ không gập được: chúng không thể tạo thành chữ O tròn, và cảm giác vẫn bình thường."
+		},
+		"median_muscular": {
+			"from": "Thần kinh giữa ở khuỷu và ở bàn tay.",
+			"supplies": "Cơ sấp tròn, phần lớn các cơ gấp cổ tay và gấp ngón tay, và nhánh quặt ngược đến các cơ ngón cái."
+		},
+		"palmar_br_median": {
+			"from": "Thần kinh giữa ngay trên cổ tay.",
+			"supplies": "Da lòng bàn tay ở gốc ngón cái; không bị ảnh hưởng trong hội chứng ống cổ tay vì nó chạy bên trên ống chứ không đi qua ống."
+		},
+		"common_palmar_median": {
+			"from": "Thần kinh giữa ở lòng bàn tay.",
+			"supplies": "Ba dây thần kinh tách thành các dây thần kinh ngón tay ở phía ngón cái."
+		},
+		"proper_palmar_median": {
+			"from": "Các nhánh gan ngón tay chung.",
+			"supplies": "Cảm giác ở mặt gan tay của ngón cái, ngón trỏ, ngón giữa và nửa ngón nhẫn, và các cơ giun của ngón trỏ và ngón giữa."
+		},
+		"median_ulnar_comm": {
+			"from": "Lòng bàn tay, giữa thần kinh giữa và thần kinh trụ.",
+			"supplies": "Một nhánh nối chia sẻ việc chi phối thần kinh cho ngón nhẫn; khác nhau tùy người."
+		},
+		"ulnar": {
+			"from": "Bó trong (C8–T1), đi sau mỏm trên lồi cầu trong ở khuỷu, xuống phía ngón út của cẳng tay.",
+			"supplies": "Cơ gấp cổ tay trụ và một nửa cơ gấp các ngón sâu, gần như tất cả các cơ nhỏ của bàn tay, và cảm giác ở ngón út và nửa ngón nhẫn.",
+			"injury": "Bị va đập ở khuỷu (chỗ va vào thấy tê buốt) và bị kẹt ở đó trong hội chứng đường hầm khuỷu. Liệt dây này làm yếu các cơ nhỏ của bàn tay và làm ngón nhẫn và ngón út co quắp (bàn tay vuốt)."
+		},
+		"ulnar_n": {
+			"from": "Bó trong, đi xuống mặt trong cánh tay và ra sau khuỷu.",
+			"supplies": "Thân dây, không có nhánh nào phía trên khuỷu."
+		},
+		"ulnar_muscular": {
+			"from": "Thần kinh trụ ngay dưới khuỷu.",
+			"supplies": "Cơ gấp cổ tay trụ và nửa phía trụ của cơ gấp các ngón sâu."
+		},
+		"palmar_br_ulnar": {
+			"from": "Thần kinh trụ ở phần dưới cẳng tay.",
+			"supplies": "Da lòng bàn tay ở phía ngón út."
+		},
+		"dorsal_br_ulnar": {
+			"from": "Thần kinh trụ phía trên cổ tay, vòng ra mu bàn tay.",
+			"supplies": "Da mu bàn tay ở phía ngón út."
+		},
+		"dorsal_digital_ulnar": {
+			"from": "Nhánh mu tay của thần kinh trụ.",
+			"supplies": "Mặt mu của ngón út và nửa ngón nhẫn."
+		},
+		"superficial_br_ulnar": {
+			"from": "Thần kinh trụ trong ống Guyon ở cổ tay.",
+			"supplies": "Cơ gan tay ngắn và da mặt gan tay của ngón út và nửa ngón nhẫn."
+		},
+		"deep_br_ulnar": {
+			"from": "Thần kinh trụ trong ống Guyon, đi sâu vào lòng bàn tay.",
+			"supplies": "Các cơ nhỏ của bàn tay: các cơ mô út, tất cả các cơ gian cốt, hai cơ giun và cơ khép ngón cái.",
+			"injury": "Bị ghi đông xe đạp chèn ép: các ngón tay yếu, vụng về nhưng cảm giác bình thường."
+		},
+		"common_palmar_ulnar": {
+			"from": "Nhánh nông thần kinh trụ.",
+			"supplies": "Tách thành các dây thần kinh ngón tay cho ngón nhẫn và ngón út."
+		},
+		"proper_palmar_ulnar": {
+			"from": "Nhánh gan ngón tay chung.",
+			"supplies": "Cảm giác ở ngón út và nửa phía trụ của ngón nhẫn."
+		},
+		"radial": {
+			"from": "Bó sau (C5–T1), xoắn quanh mặt sau xương cánh tay trong rãnh của nó, rồi đi ở phía trước mặt ngoài khuỷu.",
+			"supplies": "Mọi cơ ở mặt sau cánh tay và cẳng tay (cơ tam đầu, các cơ duỗi cổ tay và duỗi ngón tay); da mặt sau cánh tay và cẳng tay, và da phía ngón cái của mu bàn tay.",
+			"injury": "Bị tổn thương trong gãy thân xương cánh tay, nơi dây thần kinh nằm sát xương, hoặc bị chèn ép khi ngủ với cánh tay vắt qua lưng ghế (liệt đêm thứ Bảy): bàn tay rủ."
+		},
+		"radial_n": {
+			"from": "Bó sau, vòng quanh mặt sau xương cánh tay.",
+			"supplies": "Thân dây, đi xuống đến khuỷu, nơi nó chia nhánh."
+		},
+		"radial_muscular": {
+			"from": "Thần kinh quay ở cánh tay.",
+			"supplies": "Ba đầu của cơ tam đầu, cơ khuỷu, cơ cánh tay quay và cơ duỗi cổ tay quay dài."
+		},
+		"inf_lat_brachial_cut": {
+			"from": "Thần kinh quay trong rãnh xoắn.",
+			"supplies": "Da mặt ngoài cánh tay, bên dưới cơ delta."
+		},
+		"post_antebrachial_cut": {
+			"from": "Thần kinh quay trong rãnh xoắn.",
+			"supplies": "Da dọc mặt sau cẳng tay."
+		},
+		"deep_br_radial": {
+			"from": "Thần kinh quay ở khuỷu, đi vào cơ ngửa.",
+			"supplies": "Cơ ngửa và cơ duỗi cổ tay quay ngắn; đi tiếp thành thần kinh gian cốt sau."
+		},
+		"post_interosseous": {
+			"from": "Nhánh sâu thần kinh quay, ra khỏi cơ ngửa.",
+			"supplies": "Các cơ duỗi các ngón tay và ngón cái, cơ dạng ngón cái dài và cơ duỗi cổ tay trụ.",
+			"injury": "Bị kẹt trong cơ ngửa: các ngón tay rủ, nhưng cổ tay vẫn duỗi được và cảm giác bình thường."
+		},
+		"superficial_br_radial": {
+			"from": "Thần kinh quay ở khuỷu, đi xuống bên dưới cơ cánh tay quay.",
+			"supplies": "Chỉ có cảm giác: mu bàn tay ở phía ngón cái.",
+			"injury": "Bị chèn ép bởi dây đồng hồ chật và còng tay: tê ở mặt mu của kẽ ngón cái."
+		},
+		"dorsal_digital_radial": {
+			"from": "Nhánh nông thần kinh quay.",
+			"supplies": "Mặt mu của ngón cái, ngón trỏ, ngón giữa và nửa ngón nhẫn, không tới đầu ngón."
+		},
+		"med_antebrachial_cut": {
+			"from": "Bó trong (C8–T1), đi xuống mặt trong cánh tay cạnh tĩnh mạch nền.",
+			"supplies": "Da mặt trong cẳng tay, cả phía trước lẫn phía sau."
+		},
+		"medial_brachial_cut": {
+			"from": "Bó trong (C8–T1), nhánh nhỏ nhất của đám rối.",
+			"supplies": "Da mặt trong cánh tay, xuống đến khuỷu."
+		},
+		"med_antebrachial_cut_n": {
+			"from": "Bó trong.",
+			"supplies": "Thân dây, đi xuống mặt trong cánh tay đến khuỷu."
+		},
+		"med_antebrachial_ant": {
+			"from": "Thần kinh bì cẳng tay trong ở khuỷu.",
+			"supplies": "Da phía trước của mặt trong cẳng tay."
+		},
+		"med_antebrachial_post": {
+			"from": "Thần kinh bì cẳng tay trong ở khuỷu.",
+			"supplies": "Da phía sau của mặt trong cẳng tay."
+		},
+		"femoral": {
+			"from": "L2–L4 của đám rối thắt lưng, đi xuống giữa cơ thắt lưng lớn và cơ chậu rồi chui dưới dây chằng bẹn.",
+			"supplies": "Cơ tứ đầu đùi, cơ may, cơ lược và cơ chậu; cảm giác ở mặt trước đùi và, qua thần kinh hiển, mặt trong cẳng chân đến bàn chân.",
+			"injury": "Bị tổn thương trong phẫu thuật khớp hông và chảy máu vùng chậu: gối bị khuỵu và mất phản xạ gối."
+		},
+		"femoral_n": {
+			"from": "L2–L4, chui dưới dây chằng bẹn cạnh động mạch đùi.",
+			"supplies": "Thân dây, tỏa thành các nhánh ngay dưới bẹn."
+		},
+		"ant_cut_femoral": {
+			"from": "Thần kinh đùi bên dưới dây chằng bẹn.",
+			"supplies": "Da mặt trước và mặt trong đùi."
+		},
+		"lat_fem_cut": {
+			"from": "L2–L3, đi trên cơ chậu và chui dưới dây chằng bẹn gần đầu ngoài của dây chằng.",
+			"supplies": "Chỉ có cảm giác: da mặt ngoài đùi.",
+			"injury": "Đau dị cảm đùi (meralgia paresthetica): bị kẹt do dây lưng chật, mang thai hoặc tăng cân, gây một vùng nóng rát, tê bì ở mặt ngoài đùi."
+		},
+		"obturator": {
+			"from": "L2–L4 của đám rối thắt lưng, qua ống bịt vào mặt trong đùi.",
+			"supplies": "Các cơ khép và cơ thon; một vùng da ở mặt trong đùi.",
+			"injury": "Bị chèn ép bởi các khối u vùng chậu và khi sinh con: đau mặt trong đùi và kẹp hai gối vào nhau yếu."
+		},
+		"obturator_n": {
+			"from": "L2–L4, qua ống bịt.",
+			"supplies": "Thân dây, chia thành các nhánh ở phía trước và phía sau cơ khép ngắn."
+		},
+		"obturator_ant": {
+			"from": "Thần kinh bịt, phía trước cơ khép ngắn.",
+			"supplies": "Cơ khép dài, cơ khép ngắn, cơ thon, và da mặt trong đùi."
+		},
+		"obturator_post": {
+			"from": "Thần kinh bịt, phía sau cơ khép ngắn.",
+			"supplies": "Cơ bịt ngoài và cơ khép lớn (phần khép của cơ này)."
+		},
+		"sciatic": {
+			"from": "L4–S3 của đám rối cùng, ra khỏi lỗ ngồi lớn bên dưới cơ hình lê, đi xuống mặt sau đùi. Là dây thần kinh to nhất cơ thể.",
+			"supplies": "Nhóm cơ đùi sau và, qua thần kinh chày và thần kinh mác chung mà nó chia thành, mọi cơ bên dưới gối và phần lớn da ở đó.",
+			"injury": "Đau thần kinh tọa thường là do đĩa đệm chèn ép các rễ của dây này, chứ không phải do bản thân dây thần kinh; dây thần kinh bị tổn thương do trật khớp hông và tiêm mông sai vị trí."
+		},
+		"post_fem_cut": {
+			"from": "S1–S3 của đám rối cùng, đi xuống mặt sau đùi bên dưới mạc.",
+			"supplies": "Chỉ có cảm giác: da phần dưới mông, một phần đáy chậu, mặt sau đùi và mặt sau gối.",
+			"injury": "Hiếm khi bị tổn thương; bị kích thích khi ngồi lâu."
+		},
+		"post_fem_cut_n": {
+			"from": "S1–S3, qua lỗ ngồi lớn.",
+			"supplies": "Thân dây, đi xuống mặt sau đùi."
+		},
+		"post_fem_cut_ant_root": {
+			"from": "S2–S3.",
+			"supplies": "Một trong hai rễ hợp lại tạo thành dây thần kinh."
+		},
+		"post_fem_cut_post_root": {
+			"from": "S1–S2.",
+			"supplies": "Một trong hai rễ hợp lại tạo thành dây thần kinh."
+		},
+		"superior_gluteal": {
+			"from": "L4–S1, ra khỏi lỗ ngồi lớn phía trên cơ hình lê.",
+			"supplies": "Cơ mông nhỡ, cơ mông bé và cơ căng mạc đùi: các cơ giữ khung chậu nằm ngang khi bạn đứng một chân.",
+			"injury": "Bị tổn thương do thay khớp hông và tiêm mông: khung chậu sệ xuống ở bên đối diện mỗi khi bước lên chân bị tổn thương (dáng đi Trendelenburg)."
+		},
+		"n_piriformis": {
+			"from": "S1–S2, bên trong chậu hông.",
+			"supplies": "Cơ hình lê."
+		},
+		"n_quadratus_femoris": {
+			"from": "L4–S1, nằm sâu hơn thần kinh ngồi.",
+			"supplies": "Cơ vuông đùi và cơ sinh đôi dưới, và một nhánh nhỏ đến khớp hông."
+		},
+		"saphenous": {
+			"from": "Thần kinh đùi, đi xuống ống cơ khép, ló ra ở mặt trong gối và đi xuống mặt trong cẳng chân cùng tĩnh mạch hiển lớn.",
+			"supplies": "Chỉ có cảm giác: da mặt trong gối, cẳng chân, mắt cá và bờ trong bàn chân. Là nhánh dài nhất của thần kinh đùi.",
+			"injury": "Bị cắt trong phẫu thuật gối và phẫu thuật rút bỏ tĩnh mạch: tê mặt trong cẳng chân."
+		},
+		"saphenous_n": {
+			"from": "Thần kinh đùi, qua ống cơ khép.",
+			"supplies": "Thân dây, đi xuống mặt trong chân."
+		},
+		"infrapatellar_saph": {
+			"from": "Thần kinh hiển ở gối.",
+			"supplies": "Da bên dưới xương bánh chè.",
+			"injury": "Thường bị cắt trong phẫu thuật gối (nội soi khớp, thay khớp gối): một vùng tê bên dưới xương bánh chè."
+		},
+		"medial_crural_cut": {
+			"from": "Thần kinh hiển ở cẳng chân.",
+			"supplies": "Da mặt trong cẳng chân xuống đến mắt cá."
+		},
+		"tibial": {
+			"from": "Thần kinh ngồi, tách ra phía trên gối, đi thẳng xuống qua hố khoeo và ra sau mắt cá trong.",
+			"supplies": "Bắp chân (cơ bụng chân, cơ dép, các cơ gấp sâu) và, qua các thần kinh gan chân, gan bàn chân.",
+			"injury": "Bị kẹt phía sau mắt cá trong trong hội chứng ống cổ chân: nóng rát ở gan bàn chân."
+		},
+		"tibial_n": {
+			"from": "Thần kinh ngồi phía trên gối.",
+			"supplies": "Thân dây, đi qua mặt sau gối và bắp chân."
+		},
+		"medial_sural_cut": {
+			"from": "Thần kinh chày ở hố khoeo.",
+			"supplies": "Hợp với nhánh của thần kinh mác chung để tạo thành thần kinh bắp chân."
+		},
+		"common_fibular": {
+			"from": "Thần kinh ngồi phía trên gối, dọc theo bờ trong gân cơ nhị đầu đùi và vòng quanh cổ xương mác, nơi nó nằm trên xương ngay dưới da.",
+			"supplies": "Qua hai nhánh của nó: các cơ nâng bàn chân và xoay bàn chân ra ngoài, và da mặt ngoài cẳng chân và mu bàn chân.",
+			"injury": "Dây thần kinh ở chân hay bị tổn thương nhất: bị tổn thương ở cổ xương mác do va đập, bó bột chật hoặc ngồi bắt chéo chân. Bàn chân rủ, với dáng đi bước cao."
+		},
+		"common_fibular_n": {
+			"from": "Thần kinh ngồi, vòng quanh cổ xương mác.",
+			"supplies": "Thân dây, chia thành thần kinh mác nông và thần kinh mác sâu."
+		},
+		"sural_comm": {
+			"from": "Thần kinh mác chung ở hố khoeo.",
+			"supplies": "Hợp với thần kinh bì bắp chân trong để tạo thành thần kinh bắp chân."
+		},
+		"sural": {
+			"from": "Các nhánh của thần kinh chày và thần kinh mác chung, hợp lại ở bắp chân và chạy xuống phía sau mắt cá ngoài.",
+			"supplies": "Chỉ có cảm giác: mặt ngoài gót, mắt cá ngoài và bờ ngoài bàn chân.",
+			"injury": "Dây thần kinh mà phẫu thuật viên hay lấy làm mảnh ghép nhất; bị cắt trong phẫu thuật gân Achilles và phẫu thuật cổ chân (tê mặt ngoài bàn chân)."
+		},
+		"sural_n": {
+			"from": "Bắp chân, phía sau mắt cá ngoài.",
+			"supplies": "Da mặt ngoài bàn chân và mắt cá."
+		},
+		"superficial_fibular": {
+			"from": "Thần kinh mác chung ở cổ xương mác, đi xuống mặt ngoài cẳng chân giữa các cơ mác.",
+			"supplies": "Cơ mác dài và cơ mác ngắn (xoay bàn chân ra ngoài) và da phần dưới mặt ngoài cẳng chân và phần lớn mu bàn chân.",
+			"injury": "Bị kéo giãn trong bong gân cổ chân: tê mu bàn chân."
+		},
+		"superficial_fibular_n": {
+			"from": "Thần kinh mác chung, đi xuống khoang ngoài.",
+			"supplies": "Thân dây, xuyên qua mạc ở cẳng chân."
+		},
+		"deep_fibular": {
+			"from": "Thần kinh mác chung ở cổ xương mác, vòng vào mặt trước cẳng chân cùng động mạch chày trước.",
+			"supplies": "Cơ chày trước, các cơ duỗi ngón chân và cơ mác ba (nâng bàn chân và các ngón), và da ở màng da giữa ngón chân cái và ngón hai.",
+			"injury": "Bị tổn thương trong hội chứng khoang trước và bị chèn ép do giày ống chật: nâng bàn chân yếu và tê màng da giữa ngón chân cái và ngón hai."
+		},
+		"deep_fibular_n": {
+			"from": "Thần kinh mác chung, đi vào khoang trước.",
+			"supplies": "Thân dây, đi xuống mặt trước cẳng chân đến cổ chân."
+		},
+		"deep_fibular_muscular": {
+			"from": "Thần kinh mác sâu ở mặt trước cẳng chân.",
+			"supplies": "Cơ chày trước, cơ duỗi ngón chân cái dài, cơ duỗi các ngón chân dài, cơ mác ba và các cơ duỗi ngón chân ngắn."
+		},
+		"medial_dorsal_cut_foot": {
+			"from": "Thần kinh mác nông phía trên cổ chân.",
+			"supplies": "Da nửa trong mu bàn chân, mặt trong ngón chân cái, và các mặt đối diện của ngón hai và ngón ba."
+		},
+		"intermediate_dorsal_cut_foot": {
+			"from": "Thần kinh mác nông phía trên cổ chân.",
+			"supplies": "Da nửa ngoài mu bàn chân và các mặt đối diện của ngón ba, ngón bốn và ngón út."
+		},
+		"dorsal_digital_sup_fib": {
+			"from": "Hai thần kinh bì mu chân.",
+			"supplies": "Mu các ngón chân, trừ kẽ ngón thứ nhất và mặt ngoài ngón út."
+		},
+		"dorsal_digital_deep_fib": {
+			"from": "Thần kinh mác sâu ở mu bàn chân.",
+			"supplies": "Da ở màng da giữa ngón chân cái và ngón hai: vùng da dùng để kiểm tra thần kinh mác sâu."
+		},
+		"medial_plantar": {
+			"from": "Thần kinh chày phía sau mắt cá trong, bên dưới cơ dạng ngón chân cái. Nó là phiên bản ở bàn chân của thần kinh giữa.",
+			"supplies": "Cơ dạng ngón chân cái, cơ gấp các ngón chân ngắn, cơ gấp ngón chân cái ngắn và cơ giun thứ nhất; cảm giác ở nửa trong gan bàn chân và ba ngón rưỡi đầu tiên.",
+			"injury": "Bàn chân người chạy bộ: bị kẹt dưới vòm bàn chân, nóng rát ở nửa trong gan bàn chân."
+		},
+		"medial_plantar_n": {
+			"from": "Thần kinh chày trong ống cổ chân.",
+			"supplies": "Thân dây, đi ra trước dọc nửa trong gan bàn chân."
+		},
+		"common_plantar_medial": {
+			"from": "Thần kinh gan chân trong ở gan bàn chân.",
+			"supplies": "Ba dây thần kinh tách thành các dây thần kinh ngón chân ở phía ngón cái."
+		},
+		"proper_plantar_medial": {
+			"from": "Các nhánh gan ngón chân chung.",
+			"supplies": "Mặt dưới của ngón chân cái, ngón hai, ngón ba và nửa ngón bốn."
+		},
+		"lateral_plantar": {
+			"from": "Thần kinh chày phía sau mắt cá trong, bắt chéo gan bàn chân sang phía ngoài. Nó là phiên bản ở bàn chân của thần kinh trụ.",
+			"supplies": "Phần lớn các cơ nhỏ của bàn chân (các cơ gian cốt, ba cơ giun ngoài, cơ khép ngón chân cái, cơ vuông gan chân, các cơ ngón út); cảm giác ở nửa ngoài gan bàn chân và một ngón rưỡi cuối cùng.",
+			"injury": "Nhánh đầu tiên của nó bị kẹt dưới gót trong một số trường hợp đau gót (thần kinh Baxter)."
+		},
+		"lateral_plantar_n": {
+			"from": "Thần kinh chày trong ống cổ chân, đi ngang qua gan bàn chân.",
+			"supplies": "Thân dây, với nhánh sâu đến các cơ nhỏ."
+		},
+		"common_plantar_lateral": {
+			"from": "Nhánh nông của thần kinh gan chân ngoài.",
+			"supplies": "Tách thành các dây thần kinh ngón chân ở phía ngón út."
+		},
+		"proper_plantar_lateral": {
+			"from": "Nhánh gan ngón chân chung.",
+			"supplies": "Mặt dưới của ngón út và nửa ngoài ngón bốn."
+		}
+	}
+}

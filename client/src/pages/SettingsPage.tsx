@@ -1,42 +1,45 @@
 import { useState, useEffect } from "react";
 import { useLocation } from "wouter";
+import { ArrowLeft, Volume2, VolumeX, Trash2 } from "lucide-react";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { FontSelector } from "@/components/FontSelector";
-import { BackgroundDecorations } from "@/components/BackgroundDecorations";
 import { Button } from "@/components/ui/button";
-import { Card } from "@/components/ui/card";
+import { Switch } from "@/components/ui/switch";
 import { Separator } from "@/components/ui/separator";
-import { ArrowLeft } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 import { usePreferences, useUpdatePreferences } from "@/hooks/usePreferences";
+import { queryClient } from "@/lib/queryClient";
+import { ANATOMY_MODULES } from "@/anatomy/modules";
 
 export default function SettingsPage() {
   const [, setLocation] = useLocation();
   const { toast } = useToast();
   const { data, isLoading } = usePreferences();
   const updatePreferences = useUpdatePreferences();
-  
-  const [theme, setTheme] = useState<'default' | 'glass'>('default');
-  const [fontFamily, setFontFamily] = useState('sans');
+
+  const [theme, setTheme] = useState<"default" | "glass">("default");
+  const [fontFamily, setFontFamily] = useState("sans");
+  const [soundEnabled, setSoundEnabled] = useState(true);
+  const [resetting, setResetting] = useState(false);
 
   useEffect(() => {
     if (data?.preferences) {
-      setTheme(data.preferences.theme as 'default' | 'glass');
+      setTheme(data.preferences.theme as "default" | "glass");
       setFontFamily(data.preferences.fontFamily);
+      setSoundEnabled(data.preferences.soundEnabled !== 0);
     }
   }, [data]);
 
   const handleThemeToggle = (isGlass: boolean) => {
-    const newTheme = isGlass ? 'glass' : 'default';
+    const newTheme = isGlass ? "glass" : "default";
     setTheme(newTheme);
-    
     updatePreferences.mutate(
-      { theme: newTheme, fontFamily },
+      { theme: newTheme, fontFamily, soundEnabled: soundEnabled ? 1 : 0 },
       {
         onSuccess: () => {
           toast({
             title: "Theme Updated",
-            description: `Switched to ${isGlass ? 'glassmorphism' : 'default cream'} theme`,
+            description: `Switched to ${isGlass ? "Obsidian Dark" : "Clinical Light"} mode.`,
           });
         },
       }
@@ -45,119 +48,176 @@ export default function SettingsPage() {
 
   const handleFontChange = (font: string) => {
     setFontFamily(font);
-    
     updatePreferences.mutate(
-      { theme, fontFamily: font },
+      { theme, fontFamily: font, soundEnabled: soundEnabled ? 1 : 0 },
+      {
+        onSuccess: () => {
+          toast({ title: "Font Updated" });
+        },
+      }
+    );
+  };
+
+  const handleSoundToggle = (checked: boolean) => {
+    setSoundEnabled(checked);
+    try {
+      localStorage.setItem("kora.sound.on", JSON.stringify(checked));
+    } catch {
+      // ignore
+    }
+    updatePreferences.mutate(
+      { theme, fontFamily, soundEnabled: checked ? 1 : 0 },
       {
         onSuccess: () => {
           toast({
-            title: "Font Updated",
-            description: `Articles will now use ${font} font`,
+            title: checked ? "Audio Feedback On" : "Audio Feedback Muted",
           });
         },
       }
     );
   };
 
-  const getFontClass = () => {
-    const fontMap: Record<string, string> = {
-      sans: 'font-sans',
-      serif: 'font-serif',
-      display: 'font-display',
-      script: 'font-script',
-      body: 'font-body',
-      elegant: 'font-elegant',
-      reading: 'font-reading',
-    };
-    return fontMap[fontFamily] || 'font-sans';
+  const handleResetAllProgress = async () => {
+    setResetting(true);
+    try {
+      await Promise.all(
+        ANATOMY_MODULES.map((m) =>
+          fetch(`/api/progress/${encodeURIComponent(m.id)}`, { method: "DELETE" })
+        )
+      );
+      for (const m of ANATOMY_MODULES) {
+        try {
+          localStorage.removeItem(`kora.progress.${m.id}`);
+        } catch {
+          // ignore
+        }
+      }
+      await queryClient.invalidateQueries({ queryKey: ["/api/progress/summary"] });
+      toast({
+        title: "Study Progress Reset",
+        description: "All spaced-repetition memory and quiz scores have been cleared.",
+      });
+    } catch {
+      toast({
+        title: "Reset Failed",
+        description: "Unable to clear local database right now.",
+        variant: "destructive",
+      });
+    } finally {
+      setResetting(false);
+    }
   };
 
   if (isLoading) {
     return (
       <div className="min-h-screen flex items-center justify-center">
-        <div className="w-8 h-8 border-4 border-primary border-t-transparent rounded-full animate-spin" />
+        <div className="w-7 h-7 border-2 border-primary border-t-transparent rounded-full animate-spin" />
       </div>
     );
   }
 
   return (
-    <div className="min-h-screen relative">
-      <BackgroundDecorations />
+    <main className="min-h-[calc(100vh-3.5rem)] bg-background">
+      <div className="max-w-2xl mx-auto px-4 sm:px-6 py-8 sm:py-12 space-y-8">
+        <div>
+          <Button
+            variant="ghost"
+            size="sm"
+            onClick={() => setLocation("/")}
+            className="mb-3 -ml-2 gap-1.5 text-muted-foreground"
+            data-testid="button-back"
+          >
+            <ArrowLeft className="w-4 h-4" />
+            Back to Systems
+          </Button>
+          <h1 className="text-2xl font-bold tracking-tight text-foreground">
+            Preferences
+          </h1>
+          <p className="text-sm text-muted-foreground mt-1">
+            Appearance, study audio, local progress, and 3D model licenses.
+          </p>
+        </div>
 
-      <div className="relative z-10 container mx-auto px-4 py-12">
-        <div className="max-w-4xl mx-auto">
-          <div className="mb-8 animate-fade-in">
-            <Button
-              variant="ghost"
-              size="sm"
-              onClick={() => setLocation("/")}
-              className="mb-4 gap-2"
-              data-testid="button-back"
-            >
-              <ArrowLeft className="w-4 h-4" />
-              Back to Search
-            </Button>
-            <h1 className="text-4xl font-bold text-foreground mb-4">
-              Settings
-            </h1>
-            <p className="text-lg text-muted-foreground">
-              Customize your reading experience
+        <Separator />
+
+        <section className="space-y-4">
+          <h2 className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+            Appearance
+          </h2>
+          <ThemeToggle isGlass={theme === "glass"} onToggle={handleThemeToggle} />
+        </section>
+
+        <Separator />
+
+        <section className="space-y-4">
+          <h2 className="text-xs font-mono uppercase tracking-wider text-muted-foreground">
+            Typography
+          </h2>
+          <FontSelector selectedFont={fontFamily} onFontChange={handleFontChange} />
+        </section>
+
+        <Separator />
+
+        <section className="flex items-center justify-between gap-4">
+          <div className="space-y-0.5">
+            <div className="flex items-center gap-2 font-medium text-sm text-foreground">
+              {soundEnabled ? <Volume2 className="w-4 h-4 text-primary" /> : <VolumeX className="w-4 h-4 text-muted-foreground" />}
+              <span>Study Sound Effects</span>
+            </div>
+            <p className="text-xs text-muted-foreground">
+              Subtle chimes on correct answers, streaks, and completions.
             </p>
           </div>
+          <Switch checked={soundEnabled} onCheckedChange={handleSoundToggle} />
+        </section>
 
-          <div className="grid lg:grid-cols-2 gap-8">
-            <div className="space-y-6 animate-fade-in">
-              <Card className="p-6">
-                <h2 className="text-xl font-semibold mb-6">Appearance</h2>
-                
-                <ThemeToggle 
-                  isGlass={theme === 'glass'}
-                  onToggle={handleThemeToggle}
-                />
+        <Separator />
 
-                <Separator className="my-6" />
-
-                <FontSelector 
-                  selectedFont={fontFamily}
-                  onFontChange={handleFontChange}
-                />
-              </Card>
-            </div>
-
-            <div className="space-y-6 animate-fade-in" style={{ animationDelay: '0.1s' }}>
-              <Card className="p-6">
-                <h2 className="text-xl font-semibold mb-4">Preview</h2>
-                <p className="text-sm text-muted-foreground mb-6">
-                  This is how articles will appear with your selected settings
-                </p>
-
-                <div className={`p-6 rounded-lg border bg-card ${theme === 'glass' ? 'backdrop-blur-md bg-white/20 border-white/30' : ''}`}>
-                  <h3 className={`text-2xl font-bold mb-3 ${getFontClass()}`}>
-                    Understanding Diabetes
-                  </h3>
-                  <p className={`text-base leading-relaxed text-muted-foreground ${getFontClass()}`}>
-                    Diabetes is a chronic condition characterized by high blood sugar levels. 
-                    It is caused by either a lack of insulin production or insulin resistance, 
-                    and it can lead to serious health complications if not properly managed.
-                  </p>
-                  <p className={`text-base leading-relaxed text-muted-foreground mt-3 ${getFontClass()}`}>
-                    Type 1 diabetes is an autoimmune disorder, while Type 2 diabetes is the most common form. 
-                    Managing diabetes involves lifestyle changes and medication.
-                  </p>
-                </div>
-              </Card>
-
-              <Card className="p-6">
-                <h2 className="text-xl font-semibold mb-4">About KORA</h2>
-                <p className="text-sm text-muted-foreground">
-                  KORA is a medical article search and management system that allows you to discover, 
-                  download, and annotate scientific literature with powerful offline capabilities.
-                </p>
-              </Card>
-            </div>
+        <section className="flex items-center justify-between gap-4">
+          <div className="space-y-0.5">
+            <div className="font-medium text-sm text-foreground">Reset All Learning Data</div>
+            <p className="text-xs text-muted-foreground">
+              Clear FSRS spaced-repetition intervals and scores stored in local SQLite.
+            </p>
           </div>
-        </div>
+          <Button
+            variant="outline"
+            size="sm"
+            disabled={resetting}
+            onClick={handleResetAllProgress}
+            className="gap-1.5 text-destructive border-destructive/30 hover:bg-destructive/10"
+          >
+            <Trash2 className="w-3.5 h-3.5" />
+            {resetting ? "Clearing..." : "Reset All"}
+          </Button>
+        </section>
+
+        <Separator />
+
+        <section className="space-y-2 text-xs text-muted-foreground leading-relaxed pb-8">
+          <h2 className="text-xs font-mono uppercase tracking-wider text-foreground">
+            Open Licenses & 3D Model Credits
+          </h2>
+          <p>
+            Interactive 3D anatomical models originate from{" "}
+            <a href="https://github.com/Z-Anatomy/The-blend" target="_blank" rel="noreferrer" className="underline hover:text-foreground">
+              Z-Anatomy
+            </a>{" "}
+            based on{" "}
+            <a href="https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html" target="_blank" rel="noreferrer" className="underline hover:text-foreground">
+              BodyParts3D
+            </a>{" "}
+            © The Database Center for Life Science (CC BY-SA 4.0). Female pelvic organ models in Visceral Organs originate from the{" "}
+            <a href="https://humanatlas.io/3d-reference-library" target="_blank" rel="noreferrer" className="underline hover:text-foreground">
+              HuBMAP Human Reference Atlas 3D Reference Object Library
+            </a>{" "}
+            (CC BY 4.0).
+          </p>
+          <p>
+            Interactive 3D engine architecture adapted under MIT License (originally created by SampleSize_1), powered locally by Three.js (MIT) and ts-fsrs (MIT).
+          </p>
+        </section>
       </div>
-    </div>
+    </main>
   );
 }

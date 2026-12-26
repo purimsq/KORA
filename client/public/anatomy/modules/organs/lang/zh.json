@@ -1,0 +1,795 @@
+{
+	"ui": {
+		"canvas_aria": "3D 器官。拖动旋转，滚动或双指缩放，点击器官即可选中。",
+		"rail_aria": "器官系统",
+		"loading_name": "器官",
+		"sub": "认识人体的每一个器官",
+		"review_hint": "点击任意器官查看名称。",
+		"voice_title": "语音命令（V），仅限英语。说出一个部位，例如“head”“chest”“abdomen”“pelvis”或“whole body”。",
+		"body": "身体",
+		"body_m": "男性",
+		"body_f": "女性",
+		"body_m_title": "男性生殖器官和尿道（G）",
+		"body_f_title": "女性生殖器官（G）",
+		"layer_2": "深层",
+		"layer_1_title": "所有器官（L）",
+		"layer_2_title": "隐藏外层器官（肺、肝、胃、小肠、结肠），看看后面有什么（L）",
+		"xray_title": "透视器官，点击后面的器官（X）",
+		"peel_title": "点击器官把它隐藏，看看后面是什么。按住 Shift 点击也一样。",
+		"bones_title": "显示或隐藏器官周围的骨骼（B）",
+		"view_hint_narrow": "缩放只移动镜头，测验照常进行。深层会隐藏外层器官。X 光让你点到其他器官后面的器官。隐藏模式会隐藏你点的器官。",
+		"bones": "器官",
+		"set_names": "主要 {n} 个",
+		"set_all": "全部 {n} 个",
+		"set_hint_names": "解剖学入门课要求掌握的 {n} 个器官，分布在五个系统中。",
+		"set_hint_all": "模型中的每个部分，共 {n} 个：肺叶和肝叶，咽、垂体和阴茎的各部分，子宫颈等。",
+		"find_bone": "查找器官",
+		"search_ph": "例如：肝、气管、肾上腺",
+		"credit": "3D 模型：{za}，基于 {bp} © The Database Center for Life Science，{cc}；女性盆腔器官来自 {hra}，{ccby}。作者 @samplesize_1。",
+		"what_all": "切换到“全部”",
+		"what_names": "切换到“主要”",
+		"what_body": "切换到{body}身体",
+		"ctx_bone": "这是骨骼的一部分，不是器官。Bone Atlas 有全部 206 块骨头。",
+		"ctx_heart": "这是心脏。它不在这个图谱里；Heart Atlas 正在计划中。",
+		"ctx_muscle": "这是膈肌，位于胸腔和腹腔之间的呼吸肌。Muscle Atlas 里有它。",
+		"ctx_other": "这不是器官之一。",
+		"thats_the_reveal": "这就是{name}。点击发光的器官。",
+		"show_hidden": {
+			"other": "显示 {n} 个隐藏的器官"
+		},
+		"voice_listening": "正在听…请说“head”“chest”“abdomen”“pelvis”“whole body”",
+		"study_meta": "{i} / {n} · 按 ← → 移动，或点击任意器官",
+		"no_bones": "这个选择里没有器官",
+		"reveal_eyebrow": "在这里。点击发光的器官",
+		"whole_body": "所有系统",
+		"hint_study": "用方向键逐个查看器官，或点击任意器官查看名称和作用。不计分。",
+		"hint_practice": "找出每一个器官。答错的会在几题之后再次出现，直到答对为止。",
+		"hint_test": "每个器官考一次，计时，没有提示。你的最佳成绩会保存在这个浏览器中。",
+		"hints_hint_on": "名称附带日常叫法，例如“咽（喉咙）”和“睾丸（精巢）”。",
+		"hints_hint_off": "只有解剖学名称，例如“气管”和“子宫”。",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> 缩放（再按一次看左侧，再按看右侧）· <kbd>Esc</kbd> 取消选择，再按缩小 · <kbd>L</kbd> 深层器官 · <kbd>G</kbd> 男性 / 女性 · <kbd>V</kbd> 语音 · <kbd>H</kbd> 提示 · <kbd>X</kbd> X 光 · <kbd>B</kbd> 骨骼 · <kbd>C</kbd> 简洁视图 · <kbd>R</kbd> 重置视图",
+		"peel_on": "隐藏模式已开启：点击器官会把它隐藏。",
+		"layer_toast": [
+			"图层：所有器官",
+			"图层：只看深层器官"
+		],
+		"body_toast": [
+			"男性身体",
+			"女性身体"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"鼻腔"
+		],
+		"nasal_septum": [
+			"鼻中隔（两个鼻孔之间的隔板）",
+			"鼻中隔"
+		],
+		"conchae": [
+			"下鼻甲（鼻甲）",
+			"下鼻甲"
+		],
+		"frontal_sinus": [
+			"额窦"
+		],
+		"sphenoid_sinus": [
+			"蝶窦"
+		],
+		"ethmoid_cells": [
+			"筛窦（筛小房）",
+			"筛窦"
+		],
+		"nasopharynx": [
+			"鼻咽"
+		],
+		"oropharynx": [
+			"口咽"
+		],
+		"laryngopharynx": [
+			"喉咽（下咽）",
+			"喉咽"
+		],
+		"epiglottis": [
+			"会厌"
+		],
+		"thyroid_cartilage": [
+			"甲状软骨（喉结）",
+			"甲状软骨"
+		],
+		"cricoid_cartilage": [
+			"环状软骨"
+		],
+		"arytenoid_cartilages": [
+			"杓状软骨"
+		],
+		"trachea": [
+			"气管（呼吸的通道）",
+			"气管"
+		],
+		"main_bronchus_r": [
+			"右主支气管"
+		],
+		"main_bronchus_l": [
+			"左主支气管"
+		],
+		"lobar_bronchi": [
+			"肺叶支气管（二级支气管）",
+			"肺叶支气管"
+		],
+		"segmental_bronchi": [
+			"肺段支气管（三级支气管）",
+			"肺段支气管"
+		],
+		"lung_r_sup": [
+			"右肺上叶"
+		],
+		"lung_r_mid": [
+			"右肺中叶"
+		],
+		"lung_r_inf": [
+			"右肺下叶"
+		],
+		"lung_l_sup": [
+			"左肺上叶"
+		],
+		"lung_l_inf": [
+			"左肺下叶"
+		],
+		"tongue": [
+			"舌"
+		],
+		"soft_palate": [
+			"软腭"
+		],
+		"uvula": [
+			"腭垂"
+		],
+		"oesophagus": [
+			"食管（食道）",
+			"食管"
+		],
+		"stomach": [
+			"胃"
+		],
+		"duodenum": [
+			"十二指肠"
+		],
+		"jejunum": [
+			"空肠"
+		],
+		"ileum": [
+			"回肠"
+		],
+		"appendix": [
+			"阑尾（盲肠）",
+			"阑尾"
+		],
+		"ascending_colon": [
+			"升结肠（连同盲肠）",
+			"升结肠"
+		],
+		"transverse_colon": [
+			"横结肠"
+		],
+		"descending_colon": [
+			"降结肠"
+		],
+		"sigmoid_colon": [
+			"乙状结肠"
+		],
+		"rectum": [
+			"直肠"
+		],
+		"parotid": [
+			"腮腺"
+		],
+		"submandibular": [
+			"下颌下腺"
+		],
+		"sublingual": [
+			"舌下腺"
+		],
+		"liver_right": [
+			"肝右叶"
+		],
+		"liver_left": [
+			"肝左叶"
+		],
+		"liver_quadrate": [
+			"方叶"
+		],
+		"liver_caudate": [
+			"尾状叶"
+		],
+		"gallbladder": [
+			"胆囊"
+		],
+		"bile_duct": [
+			"胆管（胆总管）",
+			"胆管"
+		],
+		"pancreas": [
+			"胰"
+		],
+		"kidney_r": [
+			"右肾"
+		],
+		"renal_pelvis_r": [
+			"右肾盂"
+		],
+		"kidney_l": [
+			"左肾"
+		],
+		"renal_pelvis_l": [
+			"左肾盂"
+		],
+		"ureters": [
+			"输尿管"
+		],
+		"bladder": [
+			"膀胱"
+		],
+		"urethra": [
+			"尿道"
+		],
+		"testes": [
+			"睾丸（精巢）",
+			"睾丸"
+		],
+		"epididymis": [
+			"附睾"
+		],
+		"ductus_deferens": [
+			"输精管（精管）",
+			"输精管"
+		],
+		"seminal_vesicles": [
+			"精囊（精囊腺）",
+			"精囊"
+		],
+		"prostate": [
+			"前列腺"
+		],
+		"corpus_cavernosum": [
+			"阴茎海绵体"
+		],
+		"corpus_spongiosum": [
+			"尿道海绵体"
+		],
+		"glans": [
+			"阴茎头"
+		],
+		"ovaries": [
+			"卵巢"
+		],
+		"uterine_tubes": [
+			"输卵管（法洛皮欧管）",
+			"输卵管"
+		],
+		"uterus_body": [
+			"子宫体"
+		],
+		"cervix": [
+			"子宫颈（宫颈）",
+			"子宫颈"
+		],
+		"vagina": [
+			"阴道"
+		],
+		"hypothalamus": [
+			"下丘脑"
+		],
+		"adenohypophysis": [
+			"腺垂体（垂体前叶）",
+			"腺垂体"
+		],
+		"neurohypophysis": [
+			"神经垂体（垂体后叶）",
+			"神经垂体"
+		],
+		"pineal": [
+			"松果体"
+		],
+		"thyroid": [
+			"甲状腺"
+		],
+		"parathyroid_sup": [
+			"上甲状旁腺"
+		],
+		"parathyroid_inf": [
+			"下甲状旁腺"
+		],
+		"thymus": [
+			"胸腺"
+		],
+		"adrenals": [
+			"肾上腺（副肾）",
+			"肾上腺"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"鼻腔"
+		],
+		"nasal_septum": [
+			"鼻中隔（两个鼻孔之间的隔板）",
+			"鼻中隔"
+		],
+		"conchae": [
+			"下鼻甲（鼻甲）",
+			"下鼻甲"
+		],
+		"frontal_sinus": [
+			"额窦"
+		],
+		"sphenoid_sinus": [
+			"蝶窦"
+		],
+		"ethmoid_cells": [
+			"筛窦（筛小房）",
+			"筛窦"
+		],
+		"pharynx": [
+			"咽（喉咙）",
+			"咽"
+		],
+		"epiglottis": [
+			"会厌"
+		],
+		"thyroid_cartilage": [
+			"甲状软骨（喉结）",
+			"甲状软骨"
+		],
+		"cricoid_cartilage": [
+			"环状软骨"
+		],
+		"arytenoid_cartilages": [
+			"杓状软骨"
+		],
+		"trachea": [
+			"气管（呼吸的通道）",
+			"气管"
+		],
+		"bronchi": [
+			"支气管（支气管树）",
+			"支气管"
+		],
+		"lung_r": [
+			"右肺"
+		],
+		"lung_l": [
+			"左肺"
+		],
+		"tongue": [
+			"舌"
+		],
+		"soft_palate": [
+			"软腭"
+		],
+		"uvula": [
+			"腭垂"
+		],
+		"oesophagus": [
+			"食管（食道）",
+			"食管"
+		],
+		"stomach": [
+			"胃"
+		],
+		"duodenum": [
+			"十二指肠"
+		],
+		"jejunum": [
+			"空肠"
+		],
+		"ileum": [
+			"回肠"
+		],
+		"appendix": [
+			"阑尾（盲肠）",
+			"阑尾"
+		],
+		"ascending_colon": [
+			"升结肠（连同盲肠）",
+			"升结肠"
+		],
+		"transverse_colon": [
+			"横结肠"
+		],
+		"descending_colon": [
+			"降结肠"
+		],
+		"sigmoid_colon": [
+			"乙状结肠"
+		],
+		"rectum": [
+			"直肠"
+		],
+		"parotid": [
+			"腮腺"
+		],
+		"submandibular": [
+			"下颌下腺"
+		],
+		"sublingual": [
+			"舌下腺"
+		],
+		"liver": [
+			"肝"
+		],
+		"gallbladder": [
+			"胆囊"
+		],
+		"bile_duct": [
+			"胆管（胆总管）",
+			"胆管"
+		],
+		"pancreas": [
+			"胰"
+		],
+		"kidney_r": [
+			"右肾"
+		],
+		"kidney_l": [
+			"左肾"
+		],
+		"ureters": [
+			"输尿管"
+		],
+		"bladder": [
+			"膀胱"
+		],
+		"urethra": [
+			"尿道"
+		],
+		"testes": [
+			"睾丸（精巢）",
+			"睾丸"
+		],
+		"epididymis": [
+			"附睾"
+		],
+		"ductus_deferens": [
+			"输精管（精管）",
+			"输精管"
+		],
+		"seminal_vesicles": [
+			"精囊（精囊腺）",
+			"精囊"
+		],
+		"prostate": [
+			"前列腺"
+		],
+		"penis": [
+			"阴茎"
+		],
+		"ovaries": [
+			"卵巢"
+		],
+		"uterine_tubes": [
+			"输卵管（法洛皮欧管）",
+			"输卵管"
+		],
+		"uterus": [
+			"子宫（孕育胎儿的地方）",
+			"子宫"
+		],
+		"vagina": [
+			"阴道"
+		],
+		"hypothalamus": [
+			"下丘脑"
+		],
+		"pituitary": [
+			"垂体（脑垂体）",
+			"垂体"
+		],
+		"pineal": [
+			"松果体"
+		],
+		"thyroid": [
+			"甲状腺"
+		],
+		"parathyroids": [
+			"甲状旁腺"
+		],
+		"thymus": [
+			"胸腺"
+		],
+		"adrenals": [
+			"肾上腺（副肾）",
+			"肾上腺"
+		]
+	},
+	"regions": {
+		"respiratory": "呼吸系统",
+		"digestive": "消化系统",
+		"urinary": "泌尿系统",
+		"reproductive": "生殖系统",
+		"endocrine": "内分泌系统"
+	},
+	"subs": {
+		"nose": "鼻和鼻窦",
+		"pharynx": "咽",
+		"larynx": "喉",
+		"airways": "气管和支气管",
+		"lungs": "肺",
+		"mouth": "口腔",
+		"oesophagus": "咽和食管",
+		"stomach": "胃",
+		"small": "小肠",
+		"large": "大肠",
+		"accessory": "附属器官",
+		"kidneys": "肾",
+		"ureters": "输尿管",
+		"bladder": "膀胱和尿道",
+		"testes": "睾丸和输精管道",
+		"male_glands": "前列腺和精囊",
+		"penis": "阴茎",
+		"ovaries": "卵巢和输卵管",
+		"uterus": "子宫和阴道",
+		"brain_glands": "脑",
+		"neck_glands": "颈部和胸部",
+		"abdominal_glands": "腹部和盆腔"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "对吸入的空气进行加温、加湿和过滤，顶部有嗅觉感受器。"
+		},
+		"nasal_septum": {
+			"does": "把鼻腔分成左右两半；前部是软骨，再往后是骨。"
+		},
+		"conchae": {
+			"does": "卷曲的骨板，使吸入的空气形成涡流，从而更多地接触温暖湿润的黏膜。"
+		},
+		"frontal_sinus": {
+			"does": "额骨里的一个含气空腔，帮助减轻颅骨的重量；它向鼻腔引流。"
+		},
+		"sphenoid_sinus": {
+			"does": "位于鼻后方深处的一个含气空腔，紧挨在垂体下方；它向鼻腔引流。"
+		},
+		"ethmoid_cells": {
+			"does": "两眼之间由许多小含气空腔组成的蜂窝状结构，向鼻腔引流。"
+		},
+		"pharynx": {
+			"does": "一根肌性管道，把空气送往喉，把食物送往食管。"
+		},
+		"nasopharynx": {
+			"does": "咽的最上部，位于鼻的后方；只有空气通过。通往中耳的管道（咽鼓管）开口在这里。"
+		},
+		"oropharynx": {
+			"does": "咽的中部，位于口腔的后方；空气和食物都从这里通过。"
+		},
+		"laryngopharynx": {
+			"does": "咽的最下部，空气由此进入喉，食物由此进入食管。"
+		},
+		"epiglottis": {
+			"does": "一片叶状的软骨瓣，吞咽时盖住气道，让食物进入食管。"
+		},
+		"thyroid_cartilage": {
+			"does": "喉（喉头）最大的软骨；它保护声带，前面的隆起就是喉结。"
+		},
+		"cricoid_cartilage": {
+			"does": "喉底部的一圈软骨；气道中唯一完整的软骨环。"
+		},
+		"arytenoid_cartilages": {
+			"does": "位于环状软骨上的两块小锥体形软骨；声带附着在它们上面，它们转动时打开和关闭两条声带之间的缝隙。"
+		},
+		"trachea": {
+			"does": "把空气从喉送到支气管；C 形的软骨环使它保持张开。"
+		},
+		"bronchi": {
+			"does": "把空气送入肺内的分支气道：两条主支气管，然后是肺叶支气管和肺段支气管，一直分到细小的细支气管。"
+		},
+		"main_bronchus_r": {
+			"does": "把空气送到右肺。它比左主支气管更粗、更短、更陡直，所以吸入的异物更常卡在这里。"
+		},
+		"main_bronchus_l": {
+			"does": "把空气送到左肺。它比右主支气管更长、更细、更水平，从主动脉弓的下方经过。"
+		},
+		"lobar_bronchi": {
+			"does": "肺的每个叶都有一条支气管：右侧三条，左侧两条。"
+		},
+		"segmental_bronchi": {
+			"does": "每个支气管肺段都有一条支气管：右肺十条，左肺八到十条。"
+		},
+		"bile_duct": {
+			"does": "把胆汁从肝和胆囊送到十二指肠；在接近末端处通常与胰管汇合。"
+		},
+		"ductus_deferens": {
+			"does": "一根肌性管道，把精子从附睾向上送，经过腹股沟，再向下绕到膀胱后方，通到射精管。"
+		},
+		"lung_r": {
+			"does": "把氧气摄入血液，并排出二氧化碳（气体交换）。右肺有三个叶，比左肺大。"
+		},
+		"lung_l": {
+			"does": "把氧气摄入血液，并排出二氧化碳（气体交换）。左肺有两个叶，还有一个为心脏留出空间的切迹。"
+		},
+		"lung_r_sup": {
+			"does": "右肺最上面的叶。"
+		},
+		"lung_r_mid": {
+			"does": "小小的中叶，只在右侧有；左肺没有中叶。"
+		},
+		"lung_r_inf": {
+			"does": "右肺最低、最大的叶，坐落在膈上。"
+		},
+		"lung_l_sup": {
+			"does": "左肺最上面的叶；它舌状的下端（小舌）在心切迹下方弯曲。"
+		},
+		"lung_l_inf": {
+			"does": "左肺最低的叶，坐落在膈上。"
+		},
+		"tongue": {
+			"does": "移动食物以便咀嚼和吞咽，帮助形成语音，大部分味蕾都在舌上。"
+		},
+		"soft_palate": {
+			"does": "口腔顶部柔软的后部；吞咽时它上抬，封住鼻腔。"
+		},
+		"uvula": {
+			"does": "从软腭垂下的小叶状突起；吞咽时帮助封住鼻腔。"
+		},
+		"oesophagus": {
+			"does": "一根肌性管道，大约十秒钟就能把吞下的食物从咽挤压到胃。"
+		},
+		"stomach": {
+			"does": "一个有弹性的囊，用胃酸和酶搅拌食物，把一餐饭变成液态的食糜。"
+		},
+		"duodenum": {
+			"does": "小肠的第一部分，呈 C 形；胆汁和胰液在这里流入。"
+		},
+		"jejunum": {
+			"does": "小肠的中间部分，大部分营养物质在这里被吸收。"
+		},
+		"ileum": {
+			"does": "小肠最后也是最长的一部分；吸收维生素 B12 和胆盐，然后通入盲肠。"
+		},
+		"appendix": {
+			"does": "从盲肠伸出的一个手指大小的盲袋，富含免疫组织；它发炎就叫阑尾炎。"
+		},
+		"ascending_colon": {
+			"does": "把残渣从盲肠沿腹部右侧向上输送；盲肠是大肠的第一部分，小肠在这里通入大肠。"
+		},
+		"transverse_colon": {
+			"does": "在胃的下方从右向左横过腹部；从残渣中吸收水分和盐分。"
+		},
+		"descending_colon": {
+			"does": "沿腹部左侧向下走行，在粪便逐渐变硬的过程中储存粪便。"
+		},
+		"sigmoid_colon": {
+			"does": "结肠最后一段呈 S 形的弯曲，通向直肠。"
+		},
+		"rectum": {
+			"does": "储存粪便，直到排便；它被撑开时，你就会有便意。"
+		},
+		"parotid": {
+			"does": "最大的唾液腺，位于耳朵前方；分泌富含淀粉酶的稀薄唾液。"
+		},
+		"submandibular": {
+			"does": "位于下颌下方的唾液腺；安静时的唾液大部分由它们分泌。"
+		},
+		"sublingual": {
+			"does": "最小的大唾液腺，位于舌下；它们分泌的唾液大多是黏液。"
+		},
+		"liver": {
+			"does": "处理吸收来的营养物质，清除血液中的毒素，储存糖原，并生成胆汁。"
+		},
+		"liver_right": {
+			"does": "大的右叶；占肝的大部分体积。"
+		},
+		"liver_left": {
+			"does": "较小的左叶，向对侧延伸，覆盖在胃的上面。"
+		},
+		"liver_quadrate": {
+			"does": "肝底面上的一个方形小叶，紧挨着胆囊。"
+		},
+		"liver_caudate": {
+			"does": "肝后面的一个小叶，位于下腔静脉旁边。"
+		},
+		"gallbladder": {
+			"does": "储存并浓缩肝产生的胆汁，在吃了油腻的一餐后把胆汁排入十二指肠。"
+		},
+		"pancreas": {
+			"does": "为小肠分泌消化酶，并分泌调控血糖的胰岛素和胰高血糖素。"
+		},
+		"kidney_r": {
+			"does": "过滤血液生成尿液，调节水、盐和酸的平衡；还分泌调节血压和红细胞生成的激素。它位于肝的下方，比左肾稍低。"
+		},
+		"kidney_l": {
+			"does": "过滤血液生成尿液，调节水、盐和酸的平衡；还分泌调节血压和红细胞生成的激素。它靠近脾，比右肾稍高。"
+		},
+		"renal_pelvis_r": {
+			"does": "肾内的漏斗状结构，收集尿液并通入输尿管。"
+		},
+		"renal_pelvis_l": {
+			"does": "肾内的漏斗状结构，收集尿液并通入输尿管。"
+		},
+		"ureters": {
+			"does": "肌性管道，把尿液从两侧肾向下挤送到膀胱。"
+		},
+		"bladder": {
+			"does": "一个有弹性的肌性囊，储存尿液，约半升，直到你把它排空。"
+		},
+		"urethra": {
+			"does": "把尿液从膀胱排出体外；男性的尿道还输送精液。"
+		},
+		"testes": {
+			"does": "产生精子和睾酮这种激素。它们悬垂在阴囊中，以保持比体温略低的温度。"
+		},
+		"epididymis": {
+			"does": "每个睾丸后面的一根盘曲的管道，精子在这里成熟并储存。"
+		},
+		"seminal_vesicles": {
+			"does": "产生精液中的大部分液体，富含果糖，为精子提供能量。"
+		},
+		"prostate": {
+			"does": "膀胱下方一个核桃大小的腺体，向精液中加入乳白色的液体；尿道从中穿过。"
+		},
+		"penis": {
+			"does": "输送精液和尿液；勃起时，三个柱状的海绵组织充满血液。"
+		},
+		"corpus_cavernosum": {
+			"does": "沿阴茎上面走行的两条海绵状柱体，勃起时充满血液。"
+		},
+		"corpus_spongiosum": {
+			"does": "沿阴茎下面走行、包绕尿道的海绵状柱体；勃起时使尿道保持通畅。"
+		},
+		"glans": {
+			"does": "阴茎敏感的头部，是尿道海绵体膨大的末端。"
+		},
+		"ovaries": {
+			"does": "储存卵子，大约每月排出一个，并分泌雌激素和孕激素。"
+		},
+		"uterine_tubes": {
+			"does": "接住卵巢排出的卵子，把它送往子宫；受精通常发生在输卵管内。"
+		},
+		"uterus": {
+			"does": "受精卵着床、胎儿生长的地方；分娩时它的肌性壁会收缩。"
+		},
+		"uterus_body": {
+			"does": "子宫的主体部分，顶部是穹隆状的子宫底；每次月经时内膜都会脱落。"
+		},
+		"cervix": {
+			"does": "子宫狭窄的颈部，开口于阴道；分娩时它会扩张。"
+		},
+		"vagina": {
+			"does": "从子宫颈通到体外的肌性管道：既是产道，也是经血流出的通道。"
+		},
+		"hypothalamus": {
+			"does": "脑中调控激素、饥饿、口渴和体温的控制中心；它指挥垂体。"
+		},
+		"pituitary": {
+			"does": "位于脑下方的“主腺”；它的激素控制甲状腺、肾上腺、睾丸或卵巢、生长和体内的水平衡。"
+		},
+		"adenohypophysis": {
+			"does": "前叶：分泌生长激素、催乳素，以及控制甲状腺、肾上腺和睾丸或卵巢的激素。"
+		},
+		"neurohypophysis": {
+			"does": "后叶：释放催产素和抗利尿激素（血管升压素），两者都在下丘脑产生。"
+		},
+		"pineal": {
+			"does": "分泌褪黑素，帮助设定睡眠—觉醒周期；它位于脑的深处。"
+		},
+		"thyroid": {
+			"does": "位于气管前面的一个蝶形腺体；它的激素决定身体的代谢率。"
+		},
+		"parathyroids": {
+			"does": "通常是四个豌豆大小的腺体，位于甲状腺的后面；它们的激素升高血钙。"
+		},
+		"parathyroid_sup": {
+			"does": "上面的一对，位于甲状腺两叶的后面。"
+		},
+		"parathyroid_inf": {
+			"does": "下面的一对，靠近甲状腺两叶的下端。"
+		},
+		"thymus": {
+			"does": "免疫系统的 T 细胞在这里成熟，位于胸骨后方。儿童时期很大，青春期后逐渐缩小。"
+		},
+		"adrenals": {
+			"does": "分泌皮质醇、醛固酮和肾上腺素；每侧肾的上方各有一个。"
+		}
+	}
+}

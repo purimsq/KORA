@@ -1,371 +1,565 @@
 import { db } from './db';
 import { randomUUID } from 'crypto';
 import type {
-  Article, InsertArticle,
-  Download, InsertDownload,
-  Highlight, InsertHighlight,
-  Bookmark, InsertBookmark,
-  Thought, InsertThought,
-  Annotation, InsertAnnotation,
-  UserPreferences, InsertUserPreferences,
+  UserPreferences,
+  InsertUserPreferences,
+  ModuleProgressMap,
+  ModuleSummaryRecord,
+  AiChatMessageRecord,
+  AiCitation,
+  AiMemoryRecord,
+  AiModelAction,
+  AiQuizPayload,
+  AiSportsWidget,
+  TestResultDetailItem,
+  TestResultRecord,
 } from '@shared/schema';
 
-export interface IStorage {
-  // Articles
-  getArticle(id: string): Promise<Article | undefined>;
-  searchArticlesByTitle(query: string): Promise<Article[]>;
-  createArticle(article: InsertArticle): Promise<Article>;
-
-  // Downloads
-  getAllDownloads(): Promise<Download[]>;
-  getDownload(id: string): Promise<Download | undefined>;
-  searchDownloads(query: string): Promise<Download[]>;
-  createDownload(download: InsertDownload): Promise<Download>;
-  deleteDownload(id: string): Promise<void>;
-  downloadExists(title: string): Promise<boolean>;
-
-  // Highlights
-  getHighlightsByDownload(downloadId: string): Promise<Highlight[]>;
-  createHighlight(highlight: InsertHighlight): Promise<Highlight>;
-  deleteHighlight(id: string): Promise<void>;
-
-  // Bookmarks
-  getBookmarksByDownload(downloadId: string): Promise<Bookmark[]>;
-  createBookmark(bookmark: InsertBookmark): Promise<Bookmark>;
-  deleteBookmark(id: string): Promise<void>;
-
-  // Thoughts
-  getThoughtsByDownload(downloadId: string): Promise<Thought[]>;
-  createThought(thought: InsertThought): Promise<Thought>;
-  updateThought(id: string, text: string): Promise<void>;
-  deleteThought(id: string): Promise<void>;
-
-  // Annotations
-  getAnnotationsByDownload(downloadId: string): Promise<Annotation[]>;
-  createAnnotation(annotation: InsertAnnotation): Promise<Annotation>;
-  updateAnnotation(id: string, content: string): Promise<void>;
-  deleteAnnotation(id: string): Promise<void>;
-
-  // User Preferences
-  getUserPreferences(): Promise<UserPreferences | undefined>;
-  updateUserPreferences(prefs: InsertUserPreferences): Promise<UserPreferences>;
+export interface UpsertTestResultInput {
+  testKey: string;
+  source: '3d_test' | 'ai_quiz';
+  moduleId?: string | null;
+  moduleTitle?: string | null;
+  title: string;
+  mode: string;
+  score: number;
+  total: number;
+  percentage: number;
+  durationMs: number;
+  bestStreak: number;
+  summary: string;
+  details: TestResultDetailItem[];
 }
 
-export class SQLiteStorage implements IStorage {
-  // Articles
-  async getArticle(id: string): Promise<Article | undefined> {
-    const row = db.prepare('SELECT * FROM articles WHERE id = ?').get(id) as any;
-    if (!row) return undefined;
-    
+export interface IStorage {
+  getUserPreferences(userId: string): Promise<UserPreferences | undefined>;
+  updateUserPreferences(userId: string, prefs: Partial<InsertUserPreferences>): Promise<UserPreferences>;
+  getModuleProgress(userId: string, moduleId: string): Promise<ModuleProgressMap>;
+  setModuleProgressEntries(userId: string, moduleId: string, entries: Record<string, unknown>): Promise<void>;
+  deleteModuleProgress(userId: string, moduleId: string): Promise<void>;
+  getAllModuleSummaries(userId: string): Promise<Record<string, ModuleSummaryRecord>>;
+  getModuleNotes(userId: string, moduleId: string): Promise<Record<string, string>>;
+  saveStructureNote(userId: string, moduleId: string, unitKey: string, note: string): Promise<void>;
+  listAiMessages(userId: string, scopeKey: string, limit?: number): Promise<AiChatMessageRecord[]>;
+  getAiMessageById(userId: string, id: string): Promise<AiChatMessageRecord | undefined>;
+  saveAiMessage(userId: string, msg: Omit<AiChatMessageRecord, 'id' | 'createdAt'>): Promise<AiChatMessageRecord>;
+  updateAiMessageQuiz(userId: string, id: string, quiz: AiQuizPayload): Promise<AiChatMessageRecord | undefined>;
+  clearAiMessages(userId: string, scopeKey: string): Promise<void>;
+  listAiMemories(userId: string, limit?: number): Promise<AiMemoryRecord[]>;
+  upsertAiMemory(userId: string, category: string, fact: string): Promise<AiMemoryRecord>;
+  deleteAiMemory(userId: string, id: string): Promise<void>;
+  clearAiMemories(userId: string): Promise<void>;
+  listTestResults(userId: string, limit?: number): Promise<TestResultRecord[]>;
+  getTestResultByKey(userId: string, testKey: string): Promise<TestResultRecord | undefined>;
+  upsertTestResult(userId: string, input: UpsertTestResultInput): Promise<TestResultRecord>;
+  deleteTestResult(userId: string, id: string): Promise<void>;
+}
+
+function safeParseJson<T>(raw: string | null | undefined, fallback: T): T {
+  if (!raw) return fallback;
+  try {
+    return JSON.parse(raw) as T;
+  } catch {
+    return fallback;
+  }
+}
+
+function mapTestResultRow(r: any): TestResultRecord {
+  return {
+    id: r.id,
+    testKey: r.test_key,
+    source: r.source === 'ai_quiz' ? 'ai_quiz' : '3d_test',
+    moduleId: r.module_id ?? null,
+    moduleTitle: r.module_title ?? null,
+    title: r.title,
+    mode: r.mode,
+    score: Number(r.score || 0),
+    total: Number(r.total || 0),
+    percentage: Number(r.percentage || 0),
+    durationMs: Number(r.duration_ms || 0),
+    bestStreak: Number(r.best_streak || 0),
+    attempts: Number(r.attempts || 1),
+    summary: String(r.summary || ''),
+    details: safeParseJson<TestResultDetailItem[]>(r.details_json, []),
+    createdAt: Number(r.created_at),
+    updatedAt: Number(r.updated_at),
+  };
+}
+
+export class SqliteStorage implements IStorage {
+  async getUserPreferences(userId: string): Promise<UserPreferences | undefined> {
+    const row = db
+      .prepare('SELECT * FROM user_preferences WHERE id = ? LIMIT 1')
+      .get(userId) as any;
+
+    if (!row) {
+      return this.updateUserPreferences(userId, {
+        theme: 'default',
+        fontFamily: 'sans',
+        soundEnabled: 1,
+        preferredLanguage: 'en',
+      });
+    }
+
     return {
-      ...row,
-      authors: row.authors ? JSON.parse(row.authors) : null,
-      images: row.images ? JSON.parse(row.images) : [],
-      createdAt: new Date(row.created_at),
-    };
-  }
-
-  async searchArticlesByTitle(query: string): Promise<Article[]> {
-    const rows = db.prepare('SELECT * FROM articles WHERE title LIKE ? ORDER BY created_at DESC')
-      .all(`%${query}%`) as any[];
-    
-    return rows.map(row => ({
-      ...row,
-      authors: row.authors ? JSON.parse(row.authors) : null,
-      images: row.images ? JSON.parse(row.images) : [],
-      createdAt: new Date(row.created_at),
-    }));
-  }
-
-  async createArticle(article: InsertArticle): Promise<Article> {
-    const id = randomUUID();
-    const now = Date.now();
-    
-    db.prepare(`
-      INSERT INTO articles (id, title, content, abstract, authors, source, source_url, category, images, created_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-    `).run(
-      id,
-      article.title,
-      article.content,
-      article.abstract || null,
-      article.authors ? JSON.stringify(article.authors) : null,
-      article.source,
-      article.sourceUrl || null,
-      article.category || null,
-      article.images ? JSON.stringify(article.images) : '[]',
-      now
-    );
-
-    return this.getArticle(id) as Promise<Article>;
-  }
-
-  // Downloads
-  async getAllDownloads(): Promise<Download[]> {
-    const rows = db.prepare('SELECT * FROM downloads ORDER BY downloaded_at DESC').all() as any[];
-    
-    return rows.map(row => ({
-      ...row,
-      authors: row.authors ? JSON.parse(row.authors) : null,
-      images: row.images ? JSON.parse(row.images) : [],
-      downloadedAt: new Date(row.downloaded_at),
-    }));
-  }
-
-  async getDownload(id: string): Promise<Download | undefined> {
-    const row = db.prepare('SELECT * FROM downloads WHERE id = ?').get(id) as any;
-    if (!row) return undefined;
-    
-    return {
-      ...row,
-      authors: row.authors ? JSON.parse(row.authors) : null,
-      images: row.images ? JSON.parse(row.images) : [],
-      downloadedAt: new Date(row.downloaded_at),
-    };
-  }
-
-  async searchDownloads(query: string): Promise<Download[]> {
-    const rows = db.prepare('SELECT * FROM downloads WHERE title LIKE ? ORDER BY downloaded_at DESC')
-      .all(`%${query}%`) as any[];
-    
-    return rows.map(row => ({
-      ...row,
-      authors: row.authors ? JSON.parse(row.authors) : null,
-      images: row.images ? JSON.parse(row.images) : [],
-      downloadedAt: new Date(row.downloaded_at),
-    }));
-  }
-
-  async createDownload(download: InsertDownload): Promise<Download> {
-    const id = randomUUID();
-    const now = Date.now();
-    
-    db.prepare(`
-      INSERT INTO downloads (id, title, content, abstract, authors, source, source_url, category, thumbnail, images, downloaded_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
-    `).run(
-      id,
-      download.title,
-      download.content,
-      download.abstract || null,
-      download.authors ? JSON.stringify(download.authors) : null,
-      download.source,
-      download.sourceUrl || null,
-      download.category || null,
-      download.thumbnail || null,
-      download.images ? JSON.stringify(download.images) : '[]',
-      now
-    );
-
-    return this.getDownload(id) as Promise<Download>;
-  }
-
-  async deleteDownload(id: string): Promise<void> {
-    db.prepare('DELETE FROM downloads WHERE id = ?').run(id);
-  }
-
-  async downloadExists(title: string): Promise<boolean> {
-    const row = db.prepare('SELECT id FROM downloads WHERE title = ?').get(title);
-    return !!row;
-  }
-
-  // Highlights
-  async getHighlightsByDownload(downloadId: string): Promise<Highlight[]> {
-    const rows = db.prepare('SELECT * FROM highlights WHERE download_id = ? ORDER BY created_at')
-      .all(downloadId) as any[];
-    
-    return rows.map(row => ({
-      ...row,
-      downloadId: row.download_id,
-      startOffset: row.start_offset,
-      endOffset: row.end_offset,
-      createdAt: new Date(row.created_at),
-    }));
-  }
-
-  async createHighlight(highlight: InsertHighlight): Promise<Highlight> {
-    const id = randomUUID();
-    const now = Date.now();
-    
-    db.prepare(`
-      INSERT INTO highlights (id, download_id, text, color, start_offset, end_offset, created_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?)
-    `).run(id, highlight.downloadId, highlight.text, highlight.color, highlight.startOffset, highlight.endOffset, now);
-
-    const row = db.prepare('SELECT * FROM highlights WHERE id = ?').get(id) as any;
-    return {
-      ...row,
-      downloadId: row.download_id,
-      startOffset: row.start_offset,
-      endOffset: row.end_offset,
-      createdAt: new Date(row.created_at),
-    };
-  }
-
-  async deleteHighlight(id: string): Promise<void> {
-    db.prepare('DELETE FROM highlights WHERE id = ?').run(id);
-  }
-
-  // Bookmarks
-  async getBookmarksByDownload(downloadId: string): Promise<Bookmark[]> {
-    const rows = db.prepare('SELECT * FROM bookmarks WHERE download_id = ? ORDER BY created_at')
-      .all(downloadId) as any[];
-    
-    return rows.map(row => ({
-      ...row,
-      downloadId: row.download_id,
-      createdAt: new Date(row.created_at),
-    }));
-  }
-
-  async createBookmark(bookmark: InsertBookmark): Promise<Bookmark> {
-    const id = randomUUID();
-    const now = Date.now();
-    
-    db.prepare(`
-      INSERT INTO bookmarks (id, download_id, position, label, created_at)
-      VALUES (?, ?, ?, ?, ?)
-    `).run(id, bookmark.downloadId, bookmark.position, bookmark.label || null, now);
-
-    const row = db.prepare('SELECT * FROM bookmarks WHERE id = ?').get(id) as any;
-    return {
-      ...row,
-      downloadId: row.download_id,
-      createdAt: new Date(row.created_at),
-    };
-  }
-
-  async deleteBookmark(id: string): Promise<void> {
-    db.prepare('DELETE FROM bookmarks WHERE id = ?').run(id);
-  }
-
-  // Thoughts
-  async getThoughtsByDownload(downloadId: string): Promise<Thought[]> {
-    const rows = db.prepare('SELECT * FROM thoughts WHERE download_id = ? ORDER BY created_at')
-      .all(downloadId) as any[];
-    
-    return rows.map(row => ({
-      ...row,
-      downloadId: row.download_id,
-      highlightId: row.highlight_id,
-      highlightedText: row.highlighted_text,
-      createdAt: new Date(row.created_at),
-    }));
-  }
-
-  async createThought(thought: InsertThought): Promise<Thought> {
-    const id = randomUUID();
-    const now = Date.now();
-    
-    db.prepare(`
-      INSERT INTO thoughts (id, download_id, highlight_id, text, highlighted_text, position, created_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?)
-    `).run(
-      id,
-      thought.downloadId,
-      thought.highlightId || null,
-      thought.text,
-      thought.highlightedText,
-      thought.position,
-      now
-    );
-
-    const row = db.prepare('SELECT * FROM thoughts WHERE id = ?').get(id) as any;
-    return {
-      ...row,
-      downloadId: row.download_id,
-      highlightId: row.highlight_id,
-      highlightedText: row.highlighted_text,
-      createdAt: new Date(row.created_at),
-    };
-  }
-
-  async updateThought(id: string, text: string): Promise<void> {
-    db.prepare('UPDATE thoughts SET text = ? WHERE id = ?').run(text, id);
-  }
-
-  async deleteThought(id: string): Promise<void> {
-    db.prepare('DELETE FROM thoughts WHERE id = ?').run(id);
-  }
-
-  // Annotations
-  async getAnnotationsByDownload(downloadId: string): Promise<Annotation[]> {
-    const rows = db.prepare('SELECT * FROM annotations WHERE download_id = ? ORDER BY created_at')
-      .all(downloadId) as any[];
-    
-    return rows.map(row => ({
-      ...row,
-      downloadId: row.download_id,
-      createdAt: new Date(row.created_at),
-    }));
-  }
-
-  async createAnnotation(annotation: InsertAnnotation): Promise<Annotation> {
-    const id = randomUUID();
-    const now = Date.now();
-    
-    db.prepare(`
-      INSERT INTO annotations (id, download_id, type, text, content, color, position, created_at)
-      VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-    `).run(
-      id,
-      annotation.downloadId,
-      annotation.type,
-      annotation.text,
-      annotation.content || null,
-      annotation.color || null,
-      annotation.position,
-      now
-    );
-
-    const row = db.prepare('SELECT * FROM annotations WHERE id = ?').get(id) as any;
-    return {
-      ...row,
-      downloadId: row.download_id,
-      createdAt: new Date(row.created_at),
-    };
-  }
-
-  async updateAnnotation(id: string, content: string): Promise<void> {
-    db.prepare('UPDATE annotations SET content = ? WHERE id = ?').run(content, id);
-  }
-
-  async deleteAnnotation(id: string): Promise<void> {
-    db.prepare('DELETE FROM annotations WHERE id = ?').run(id);
-  }
-
-  // User Preferences
-  async getUserPreferences(): Promise<UserPreferences | undefined> {
-    const row = db.prepare('SELECT * FROM user_preferences LIMIT 1').get() as any;
-    if (!row) return undefined;
-    
-    return {
-      ...row,
+      id: row.id,
+      theme: row.theme,
       fontFamily: row.font_family,
+      soundEnabled: row.sound_enabled ?? 1,
+      preferredLanguage: row.preferred_language ?? 'en',
       updatedAt: new Date(row.updated_at),
     };
   }
 
-  async updateUserPreferences(prefs: InsertUserPreferences): Promise<UserPreferences> {
-    const existing = await this.getUserPreferences();
+  async updateUserPreferences(userId: string, prefs: Partial<InsertUserPreferences>): Promise<UserPreferences> {
+    const existing = db
+      .prepare('SELECT * FROM user_preferences WHERE id = ? LIMIT 1')
+      .get(userId) as any;
     const now = Date.now();
-    
+
     if (existing) {
-      db.prepare(`
-        UPDATE user_preferences
-        SET theme = ?, font_family = ?, updated_at = ?
-        WHERE id = ?
-      `).run(prefs.theme, prefs.fontFamily, now, existing.id);
-    } else {
-      const id = randomUUID();
-      db.prepare(`
-        INSERT INTO user_preferences (id, theme, font_family, updated_at)
-        VALUES (?, ?, ?, ?)
-      `).run(id, prefs.theme, prefs.fontFamily, now);
+      const theme = prefs.theme ?? existing.theme;
+      const fontFamily = prefs.fontFamily ?? existing.font_family;
+      const soundEnabled = prefs.soundEnabled ?? existing.sound_enabled ?? 1;
+      const preferredLanguage = prefs.preferredLanguage ?? existing.preferred_language ?? 'en';
+      db.prepare(
+        `UPDATE user_preferences
+         SET theme = ?, font_family = ?, sound_enabled = ?, preferred_language = ?, updated_at = ?
+         WHERE id = ?`
+      ).run(theme, fontFamily, soundEnabled, preferredLanguage, now, userId);
+
+      return {
+        id: userId,
+        theme,
+        fontFamily,
+        soundEnabled,
+        preferredLanguage,
+        updatedAt: new Date(now),
+      };
     }
 
-    return this.getUserPreferences() as Promise<UserPreferences>;
+    const theme = prefs.theme || 'default';
+    const fontFamily = prefs.fontFamily || 'sans';
+    const soundEnabled = prefs.soundEnabled ?? 1;
+    const preferredLanguage = prefs.preferredLanguage || 'en';
+    db.prepare(
+      `INSERT INTO user_preferences (id, theme, font_family, sound_enabled, preferred_language, updated_at)
+       VALUES (?, ?, ?, ?, ?, ?)`
+    ).run(userId, theme, fontFamily, soundEnabled, preferredLanguage, now);
+
+    return {
+      id: userId,
+      theme,
+      fontFamily,
+      soundEnabled,
+      preferredLanguage,
+      updatedAt: new Date(now),
+    };
+  }
+
+  async getModuleProgress(userId: string, moduleId: string): Promise<ModuleProgressMap> {
+    const rows = db
+      .prepare('SELECT storage_key, value FROM study_progress WHERE user_id = ? AND module_id = ?')
+      .all(userId, moduleId) as Array<{ storage_key: string; value: string }>;
+
+    const result: ModuleProgressMap = {};
+    for (const row of rows) {
+      result[row.storage_key] = safeParseJson(row.value, null);
+    }
+    return result;
+  }
+
+  async setModuleProgressEntries(userId: string, moduleId: string, entries: Record<string, unknown>): Promise<void> {
+    const now = Date.now();
+    const upsert = db.prepare(`
+      INSERT INTO study_progress (user_id, module_id, storage_key, value, updated_at)
+      VALUES (?, ?, ?, ?, ?)
+      ON CONFLICT(user_id, module_id, storage_key) DO UPDATE SET
+        value = excluded.value,
+        updated_at = excluded.updated_at
+    `);
+    const remove = db.prepare('DELETE FROM study_progress WHERE user_id = ? AND module_id = ? AND storage_key = ?');
+
+    const tx = db.transaction(() => {
+      for (const [key, val] of Object.entries(entries)) {
+        if (val === undefined) {
+          remove.run(userId, moduleId, key);
+        } else {
+          upsert.run(userId, moduleId, key, JSON.stringify(val), now);
+        }
+      }
+    });
+
+    tx();
+  }
+
+  async deleteModuleProgress(userId: string, moduleId: string): Promise<void> {
+    db.prepare('DELETE FROM study_progress WHERE user_id = ? AND module_id = ?').run(userId, moduleId);
+  }
+
+  async getAllModuleSummaries(userId: string): Promise<Record<string, ModuleSummaryRecord>> {
+    const rows = db
+      .prepare(
+        `SELECT module_id, storage_key, value, updated_at
+         FROM study_progress
+         WHERE user_id = ? AND storage_key IN ('stats', 'memory', 'best')`
+      )
+      .all(userId) as Array<{
+        module_id: string;
+        storage_key: string;
+        value: string;
+        updated_at: number;
+      }>;
+
+    const summaries: Record<string, ModuleSummaryRecord> = {};
+    for (const row of rows) {
+      let rec = summaries[row.module_id];
+      if (!rec) {
+        rec = {
+          moduleId: row.module_id,
+          stats: {},
+          memory: {},
+          best: {},
+          updatedAt: row.updated_at,
+        };
+        summaries[row.module_id] = rec;
+      }
+      if (row.updated_at > rec.updatedAt) rec.updatedAt = row.updated_at;
+      if (row.storage_key === 'stats') rec.stats = safeParseJson(row.value, {});
+      if (row.storage_key === 'memory') rec.memory = safeParseJson(row.value, {});
+      if (row.storage_key === 'best') rec.best = safeParseJson(row.value, {});
+    }
+    return summaries;
+  }
+
+  async getModuleNotes(userId: string, moduleId: string): Promise<Record<string, string>> {
+    const rows = db
+      .prepare('SELECT unit_key, note FROM study_notes WHERE user_id = ? AND module_id = ?')
+      .all(userId, moduleId) as Array<{ unit_key: string; note: string }>;
+
+    const out: Record<string, string> = {};
+    for (const r of rows) {
+      if (r.note.trim()) out[r.unit_key] = r.note;
+    }
+    return out;
+  }
+
+  async saveStructureNote(userId: string, moduleId: string, unitKey: string, note: string): Promise<void> {
+    const trimmed = note.trim();
+    if (!trimmed) {
+      db.prepare('DELETE FROM study_notes WHERE user_id = ? AND module_id = ? AND unit_key = ?').run(
+        userId,
+        moduleId,
+        unitKey
+      );
+      return;
+    }
+    db.prepare(`
+      INSERT INTO study_notes (user_id, module_id, unit_key, note, updated_at)
+      VALUES (?, ?, ?, ?, ?)
+      ON CONFLICT(user_id, module_id, unit_key) DO UPDATE SET
+        note = excluded.note,
+        updated_at = excluded.updated_at
+    `).run(userId, moduleId, unitKey, trimmed, Date.now());
+  }
+
+  async listAiMessages(userId: string, scopeKey: string, limit = 40): Promise<AiChatMessageRecord[]> {
+    const rows = db
+      .prepare(
+        `SELECT id, scope_key, role, content, actions_json, citations_json, quiz_json, widgets_json, created_at
+         FROM ai_messages
+         WHERE user_id = ? AND scope_key = ?
+         ORDER BY created_at DESC
+         LIMIT ?`
+      )
+      .all(userId, scopeKey, limit) as Array<{
+        id: string;
+        scope_key: string;
+        role: 'user' | 'assistant';
+        content: string;
+        actions_json: string;
+        citations_json: string;
+        quiz_json: string | null;
+        widgets_json: string | null;
+        created_at: number;
+      }>;
+
+    return rows
+      .reverse()
+      .map((r) => ({
+        id: r.id,
+        scopeKey: r.scope_key,
+        role: r.role,
+        content: r.content,
+        actions: safeParseJson<AiModelAction[]>(r.actions_json, []),
+        citations: safeParseJson<AiCitation[]>(r.citations_json, []),
+        quiz: safeParseJson<AiQuizPayload | null>(r.quiz_json, null),
+        sportsWidgets: safeParseJson<AiSportsWidget[]>(r.widgets_json || '[]', []),
+        createdAt: r.created_at,
+      }));
+  }
+
+  async getAiMessageById(userId: string, id: string): Promise<AiChatMessageRecord | undefined> {
+    const r = db
+      .prepare(
+        `SELECT id, scope_key, role, content, actions_json, citations_json, quiz_json, widgets_json, created_at
+         FROM ai_messages
+         WHERE user_id = ? AND id = ?
+         LIMIT 1`
+      )
+      .get(userId, id) as
+      | {
+          id: string;
+          scope_key: string;
+          role: 'user' | 'assistant';
+          content: string;
+          actions_json: string;
+          citations_json: string;
+          quiz_json: string | null;
+          widgets_json: string | null;
+          created_at: number;
+        }
+      | undefined;
+
+    if (!r) return undefined;
+    return {
+      id: r.id,
+      scopeKey: r.scope_key,
+      role: r.role,
+      content: r.content,
+      actions: safeParseJson<AiModelAction[]>(r.actions_json, []),
+      citations: safeParseJson<AiCitation[]>(r.citations_json, []),
+      quiz: safeParseJson<AiQuizPayload | null>(r.quiz_json, null),
+      sportsWidgets: safeParseJson<AiSportsWidget[]>(r.widgets_json || '[]', []),
+      createdAt: r.created_at,
+    };
+  }
+
+  async saveAiMessage(userId: string, msg: Omit<AiChatMessageRecord, 'id' | 'createdAt'>): Promise<AiChatMessageRecord> {
+    const id = randomUUID();
+    const createdAt = Date.now();
+    const citations = msg.citations || [];
+    const quiz = msg.quiz || null;
+    const sportsWidgets = msg.sportsWidgets || [];
+    db.prepare(
+      `INSERT INTO ai_messages (id, user_id, scope_key, role, content, actions_json, citations_json, quiz_json, widgets_json, created_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`
+    ).run(
+      id,
+      userId,
+      msg.scopeKey,
+      msg.role,
+      msg.content,
+      JSON.stringify(msg.actions || []),
+      JSON.stringify(citations),
+      quiz ? JSON.stringify(quiz) : null,
+      JSON.stringify(sportsWidgets),
+      createdAt
+    );
+
+    return {
+      id,
+      scopeKey: msg.scopeKey,
+      role: msg.role,
+      content: msg.content,
+      actions: msg.actions || [],
+      citations,
+      quiz,
+      sportsWidgets,
+      createdAt,
+    };
+  }
+
+  async updateAiMessageQuiz(userId: string, id: string, quiz: AiQuizPayload): Promise<AiChatMessageRecord | undefined> {
+    db.prepare(`UPDATE ai_messages SET quiz_json = ? WHERE user_id = ? AND id = ?`).run(
+      JSON.stringify(quiz),
+      userId,
+      id
+    );
+    return this.getAiMessageById(userId, id);
+  }
+
+  async clearAiMessages(userId: string, scopeKey: string): Promise<void> {
+    db.prepare('DELETE FROM ai_messages WHERE user_id = ? AND scope_key = ?').run(userId, scopeKey);
+  }
+
+  async listAiMemories(userId: string, limit = 25): Promise<AiMemoryRecord[]> {
+    const rows = db
+      .prepare(
+        `SELECT id, category, fact, updated_at
+         FROM ai_memory
+         WHERE user_id = ?
+         ORDER BY updated_at DESC
+         LIMIT ?`
+      )
+      .all(userId, limit) as Array<{
+        id: string;
+        category: string;
+        fact: string;
+        updated_at: number;
+      }>;
+
+    return rows.map((r) => ({
+      id: r.id,
+      category: r.category,
+      fact: r.fact,
+      updatedAt: r.updated_at,
+    }));
+  }
+
+  async upsertAiMemory(userId: string, category: string, fact: string): Promise<AiMemoryRecord> {
+    let cleanCategory = category.trim().toLowerCase().slice(0, 32) || 'profile';
+    if (['user_name', 'student_name', 'full_name', 'first_name'].includes(cleanCategory)) {
+      cleanCategory = 'name';
+    } else if (['preferred_name', 'nick', 'call_me', 'alias'].includes(cleanCategory)) {
+      cleanCategory = 'nickname';
+    }
+
+    const cleanFact = fact.trim().replace(/\s+/g, ' ').slice(0, 280);
+    const now = Date.now();
+    const SINGLETON_CATEGORIES = new Set(['name', 'nickname', 'year', 'level', 'program', 'school', 'exam']);
+
+    if (SINGLETON_CATEGORIES.has(cleanCategory)) {
+      const existingRows = db
+        .prepare('SELECT id FROM ai_memory WHERE user_id = ? AND LOWER(category) = ? ORDER BY updated_at DESC')
+        .all(userId, cleanCategory) as Array<{ id: string }>;
+
+      if (cleanCategory === 'name') {
+        db.prepare(
+          "DELETE FROM ai_memory WHERE user_id = ? AND LOWER(category) IN ('profile', 'identity') AND (LOWER(fact) LIKE 'name:%' OR LOWER(fact) LIKE 'student name%' OR LOWER(fact) LIKE 'user name%')"
+        ).run(userId);
+      } else if (cleanCategory === 'nickname') {
+        db.prepare(
+          "DELETE FROM ai_memory WHERE user_id = ? AND LOWER(category) IN ('profile', 'identity') AND (LOWER(fact) LIKE 'nickname:%' OR LOWER(fact) LIKE 'preferred nickname%' OR LOWER(fact) LIKE 'prefers to be called%')"
+        ).run(userId);
+      }
+
+      if (existingRows.length > 0) {
+        const keepId = existingRows[0].id;
+        db.prepare('UPDATE ai_memory SET category = ?, fact = ?, updated_at = ? WHERE user_id = ? AND id = ?').run(
+          cleanCategory,
+          cleanFact,
+          now,
+          userId,
+          keepId
+        );
+        if (existingRows.length > 1) {
+          for (const extra of existingRows.slice(1)) {
+            db.prepare('DELETE FROM ai_memory WHERE user_id = ? AND id = ?').run(userId, extra.id);
+          }
+        }
+        return { id: keepId, category: cleanCategory, fact: cleanFact, updatedAt: now };
+      }
+    }
+
+    const existing = db
+      .prepare('SELECT id, category, fact FROM ai_memory WHERE user_id = ? AND LOWER(fact) = LOWER(?) LIMIT 1')
+      .get(userId, cleanFact) as { id: string; category: string; fact: string } | undefined;
+
+    if (existing) {
+      db.prepare('UPDATE ai_memory SET category = ?, fact = ?, updated_at = ? WHERE user_id = ? AND id = ?').run(
+        cleanCategory,
+        cleanFact,
+        now,
+        userId,
+        existing.id
+      );
+      return { id: existing.id, category: cleanCategory, fact: cleanFact, updatedAt: now };
+    }
+
+    const id = randomUUID();
+    db.prepare('INSERT INTO ai_memory (id, user_id, category, fact, updated_at) VALUES (?, ?, ?, ?, ?)').run(
+      id,
+      userId,
+      cleanCategory,
+      cleanFact,
+      now
+    );
+    return { id, category: cleanCategory, fact: cleanFact, updatedAt: now };
+  }
+
+  async deleteAiMemory(userId: string, id: string): Promise<void> {
+    db.prepare('DELETE FROM ai_memory WHERE user_id = ? AND id = ?').run(userId, id);
+  }
+
+  async clearAiMemories(userId: string): Promise<void> {
+    db.prepare('DELETE FROM ai_memory WHERE user_id = ?').run(userId);
+  }
+
+  async listTestResults(userId: string, limit = 30): Promise<TestResultRecord[]> {
+    const rows = db
+      .prepare(
+        `SELECT * FROM test_results
+         WHERE user_id = ?
+         ORDER BY updated_at DESC
+         LIMIT ?`
+      )
+      .all(userId, limit) as any[];
+
+    return rows.map(mapTestResultRow);
+  }
+
+  async getTestResultByKey(userId: string, testKey: string): Promise<TestResultRecord | undefined> {
+    const row = db
+      .prepare('SELECT * FROM test_results WHERE user_id = ? AND test_key = ? LIMIT 1')
+      .get(userId, testKey) as any;
+    return row ? mapTestResultRow(row) : undefined;
+  }
+
+  async upsertTestResult(userId: string, input: UpsertTestResultInput): Promise<TestResultRecord> {
+    const now = Date.now();
+    const cleanKey = input.testKey.trim().toLowerCase().slice(0, 120);
+    const id = randomUUID();
+
+    db.prepare(`
+      INSERT INTO test_results (
+        id, user_id, test_key, source, module_id, module_title, title, mode,
+        score, total, percentage, duration_ms, best_streak, attempts, summary, details_json,
+        created_at, updated_at
+      )
+      VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1, ?, ?, ?, ?)
+      ON CONFLICT(user_id, test_key) DO UPDATE SET
+        source = excluded.source,
+        module_id = excluded.module_id,
+        module_title = excluded.module_title,
+        title = excluded.title,
+        mode = excluded.mode,
+        score = excluded.score,
+        total = excluded.total,
+        percentage = excluded.percentage,
+        duration_ms = excluded.duration_ms,
+        best_streak = excluded.best_streak,
+        attempts = test_results.attempts + 1,
+        summary = excluded.summary,
+        details_json = excluded.details_json,
+        updated_at = excluded.updated_at
+    `).run(
+      id,
+      userId,
+      cleanKey,
+      input.source,
+      input.moduleId ?? null,
+      input.moduleTitle ?? null,
+      input.title.slice(0, 140),
+      input.mode.slice(0, 64),
+      input.score,
+      input.total,
+      input.percentage,
+      Math.max(0, Math.round(input.durationMs || 0)),
+      Math.max(0, Math.round(input.bestStreak || 0)),
+      input.summary.slice(0, 400),
+      JSON.stringify((input.details || []).slice(0, 120)),
+      now,
+      now
+    );
+
+    const saved = await this.getTestResultByKey(userId, cleanKey);
+    return saved!;
+  }
+
+  async deleteTestResult(userId: string, id: string): Promise<void> {
+    db.prepare('DELETE FROM test_results WHERE user_id = ? AND id = ?').run(userId, id);
   }
 }
 
-export const storage = new SQLiteStorage();
+export const storage = new SqliteStorage();

@@ -1,0 +1,2551 @@
+{
+	"ui": {
+		"canvas_aria": "Khớp 3D. Kéo để xoay, cuộn hoặc chụm để thu phóng, bấm vào một dây chằng để chọn.",
+		"loading_name": "Khớp",
+		"sub": "Học dây chằng của mọi khớp",
+		"review_hint": "Bấm vào dây chằng bất kỳ để xem tên.",
+		"voice_title": "Lệnh giọng nói (V), chỉ bằng tiếng Anh. Nói một khớp, ví dụ “left knee”, “shoulder”, “spine” hoặc “whole body”.",
+		"layer_2": "Dây chằng",
+		"layer_3": "Sâu",
+		"layer_1_title": "Tất cả: bao khớp (nhạt), màng (hồng) và dây chằng (tím; dây chằng sâu tím đậm) (L)",
+		"layer_2_title": "Ẩn bao khớp và màng để chỉ xem dây chằng (L)",
+		"layer_3_title": "Chỉ các phần sâu: bên trong khớp (dây chằng chéo, sụn chêm, sụn viền, đĩa) hoặc dưới các dây chằng khác (L)",
+		"xray_title": "Nhìn xuyên dây chằng và xương rồi bấm vào thứ bên dưới (X)",
+		"peel_title": "Bấm vào một dây chằng để ẩn nó và xem thứ bên dưới. Shift-bấm cũng vậy.",
+		"bones_title": "Hiện hoặc ẩn bộ xương mà dây chằng bám vào (B)",
+		"view_hint_narrow": "Thu phóng chỉ di chuyển camera; bài kiểm tra vẫn tiếp tục. Các lớp lần lượt ẩn bao khớp, rồi mọi thứ trừ các phần sâu. X-quang cho bạn chạm vào thứ bên dưới. Chế độ ẩn sẽ ẩn dây chằng bạn chạm. Bao khớp màu nhạt, màng màu hồng, dây chằng màu tím và dây chằng sâu màu tím đậm.",
+		"bones": "Dây chằng",
+		"set_names": "88 chính",
+		"set_all": "Tất cả 188",
+		"set_hint_names": "88 dây chằng, bao khớp, đĩa và sụn chêm mà các khóa giải phẫu dạy theo tên.",
+		"set_hint_all": "Mọi phần trong mô hình, tổng cộng 188, với các phần của dây chằng chậu đùi, dây chằng delta và các dây chằng khác được hỏi riêng.",
+		"find_bone": "Tìm dây chằng",
+		"search_ph": "vd. ACL, sụn viền, dây chằng lò xo",
+		"what_all": "Chuyển sang tất cả 188",
+		"what_names": "Chuyển sang 88 chính",
+		"ctx_tooth": "Đây là răng, không phải dây chằng.",
+		"ctx_cartilage": "Đây là {name}, một sụn. Nó không phải dây chằng.",
+		"ctx_disc": "Đây là một đĩa sụn giữa các đốt sống.",
+		"ctx_other": "Đây không phải là một dây chằng.",
+		"thats_the_reveal": "Đó là {name}. Bấm vào dây chằng đang sáng.",
+		"zoom_spine": "Thân mình",
+		"zoom_shoulder": "Vai",
+		"zoom_elbow": "Khuỷu",
+		"zoom_hand": "Bàn tay",
+		"zoom_hip": "Hông",
+		"zoom_knee": "Gối",
+		"zoom_foot": "Bàn chân",
+		"zoom_jaw": "Hàm",
+		"zoom_throat": "Họng",
+		"zoom_wrist": "Cổ tay",
+		"zoom_ankle": "Cổ chân",
+		"one_elbow": [
+			"Khuỷu trái",
+			"Khuỷu phải"
+		],
+		"one_hand": [
+			"Cổ tay và bàn tay trái",
+			"Cổ tay và bàn tay phải"
+		],
+		"one_hip": [
+			"Hông trái",
+			"Hông phải"
+		],
+		"one_knee": [
+			"Gối trái",
+			"Gối phải"
+		],
+		"one_foot": [
+			"Cổ chân và bàn chân trái",
+			"Cổ chân và bàn chân phải"
+		],
+		"one_wrist": [
+			"Cổ tay trái",
+			"Cổ tay phải"
+		],
+		"one_ankle": [
+			"Cổ chân trái",
+			"Cổ chân phải"
+		],
+		"voice_listening": "Đang nghe… hãy nói “left knee”, “shoulder”, “spine”, “whole body”",
+		"study_meta": "{i} / {n} · ← → để di chuyển, hoặc bấm vào dây chằng bất kỳ",
+		"peek_meta": "Không có trong bộ chính: chuyển Dây chằng sang Tất cả 188 để được hỏi · ← → về danh sách",
+		"no_bones": "Không có dây chằng nào trong lựa chọn này",
+		"reveal_eyebrow": "Nó đây. Bấm vào dây chằng đang sáng",
+		"hint_study": "Đi qua từng dây chằng bằng phím mũi tên hoặc bấm vào một dây để xem tên, nó nối những gì và làm gì. Không tính điểm.",
+		"hint_practice": "Tìm từng dây chằng. Câu sai sẽ quay lại vài câu sau cho đến khi bạn làm đúng. Các phần bên trong khớp (dây chằng chéo, sụn chêm, sụn viền) cần X-quang, hoặc ẩn xương.",
+		"hint_test": "Mỗi dây chằng một lần, có tính giờ, không trợ giúp. Điểm cao nhất của bạn được lưu trong trình duyệt này.",
+		"hints_hint_on": "Tên kèm tên thường gọi và chữ viết tắt, như “Dây chằng chéo trước (ACL)” và “Dây chằng gót ghe gan chân (dây chằng lò xo)”.",
+		"hints_hint_off": "Chỉ tên giải phẫu, như “Dây chằng chéo trước” và “Dây chằng gót ghe gan chân”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> thu phóng (bấm lại để đổi bên) · <kbd>Esc</kbd> bỏ chọn, rồi thu nhỏ · <kbd>L</kbd> bóc một lớp · <kbd>V</kbd> lệnh giọng nói · <kbd>H</kbd> gợi ý · <kbd>X</kbd> X-quang · <kbd>B</kbd> xương · <kbd>C</kbd> chế độ gọn · <kbd>R</kbd> đặt lại góc nhìn",
+		"peel_on": "Chế độ ẩn đang bật: bấm vào dây chằng sẽ ẩn nó.",
+		"layer_toast": [
+			"Lớp: tất cả",
+			"Lớp: đã ẩn bao khớp và màng",
+			"Lớp: chỉ các phần sâu"
+		],
+		"joins": "Nối:",
+		"does": "Chức năng:",
+		"injury": "Chấn thương:"
+	},
+	"units": {
+		"tmj_capsule": [
+			"Bao khớp hàm (bao khớp TMJ)",
+			"Bao khớp thái dương hàm"
+		],
+		"tmj_disc": [
+			"Đĩa khớp hàm (đĩa TMJ)",
+			"Đĩa khớp thái dương hàm"
+		],
+		"lateral_tm": [
+			"Dây chằng thái dương hàm ngoài (dây chằng ngoài của hàm)",
+			"Dây chằng thái dương hàm ngoài"
+		],
+		"sphenomandibular": [
+			"Dây chằng bướm hàm (dây chằng trong của hàm)",
+			"Dây chằng bướm hàm"
+		],
+		"stylomandibular": [
+			"Dây chằng trâm hàm (từ mỏm trâm đến góc hàm)",
+			"Dây chằng trâm hàm"
+		],
+		"pterygospinous": [
+			"Dây chằng chân bướm gai"
+		],
+		"stylohyoid_lig": [
+			"Dây chằng trâm móng (từ mỏm trâm đến xương móng)",
+			"Dây chằng trâm móng"
+		],
+		"median_thyrohyoid": [
+			"Dây chằng giáp móng giữa (giữa màng)",
+			"Dây chằng giáp móng giữa"
+		],
+		"lateral_thyrohyoid": [
+			"Dây chằng giáp móng bên (bờ màng)",
+			"Dây chằng giáp móng bên"
+		],
+		"median_cricothyroid": [
+			"Dây chằng nhẫn giáp giữa (màng nhẫn giáp)",
+			"Dây chằng nhẫn giáp giữa"
+		],
+		"quadrangular_membrane": [
+			"Màng tứ giác (bên trong thanh quản)",
+			"Màng tứ giác"
+		],
+		"cricopharyngeal_lig": [
+			"Dây chằng nhẫn hầu (sau sụn nhẫn)",
+			"Dây chằng nhẫn hầu"
+		],
+		"all": [
+			"Dây chằng dọc trước (mặt trước cột sống)",
+			"Dây chằng dọc trước"
+		],
+		"pll": [
+			"Dây chằng dọc sau (trong ống sống)",
+			"Dây chằng dọc sau"
+		],
+		"ligamenta_flava": [
+			"Dây chằng vàng (dây chằng màu vàng)",
+			"Dây chằng vàng"
+		],
+		"interspinous": [
+			"Dây chằng gian gai (giữa các mỏm gai)",
+			"Dây chằng gian gai"
+		],
+		"supraspinous": [
+			"Dây chằng trên gai (dọc đỉnh các mỏm gai)",
+			"Dây chằng trên gai"
+		],
+		"nuchal": [
+			"Dây chằng gáy (sau cổ)",
+			"Dây chằng gáy"
+		],
+		"iv_disc": [
+			"Đĩa gian đốt sống (đĩa đệm)",
+			"Đĩa gian đốt sống"
+		],
+		"nucleus_pulposus": [
+			"Nhân nhầy (lõi như thạch của đĩa đệm)",
+			"Nhân nhầy"
+		],
+		"sacrococcygeal": [
+			"Khớp dính cùng cụt (khớp xương cụt)",
+			"Khớp dính cùng cụt"
+		],
+		"intercornual": [
+			"Dây chằng gian sừng (từ sừng cùng đến sừng cụt)",
+			"Dây chằng gian sừng"
+		],
+		"radiate_rib": [
+			"Dây chằng tia chỏm sườn",
+			"Dây chằng tia chỏm sườn"
+		],
+		"intraarticular_rib": [
+			"Dây chằng trong khớp chỏm sườn",
+			"Dây chằng trong khớp chỏm sườn"
+		],
+		"costotransverse": [
+			"Dây chằng sườn ngang (từ xương sườn đến mỏm ngang)",
+			"Dây chằng sườn ngang"
+		],
+		"ext_intercostal_membrane": [
+			"Màng gian sườn ngoài (phía trước các khoang gian sườn)",
+			"Màng gian sườn ngoài"
+		],
+		"int_intercostal_membrane": [
+			"Màng gian sườn trong (phía sau các khoang gian sườn)",
+			"Màng gian sườn trong"
+		],
+		"ant_si": [
+			"Dây chằng cùng chậu trước"
+		],
+		"post_si": [
+			"Dây chằng cùng chậu sau"
+		],
+		"interosseous_si": [
+			"Dây chằng cùng chậu gian cốt (sâu, mạnh nhất)",
+			"Dây chằng cùng chậu gian cốt"
+		],
+		"sacrotuberous": [
+			"Dây chằng cùng ụ ngồi (từ xương cùng đến ụ ngồi)",
+			"Dây chằng cùng ụ ngồi"
+		],
+		"sacrospinous": [
+			"Dây chằng cùng gai (từ xương cùng đến gai ngồi)",
+			"Dây chằng cùng gai"
+		],
+		"iliolumbar": [
+			"Dây chằng chậu thắt lưng (từ L5 đến xương chậu)",
+			"Dây chằng chậu thắt lưng"
+		],
+		"interpubic_disc": [
+			"Đĩa gian mu (sụn của khớp mu)",
+			"Đĩa gian mu"
+		],
+		"superior_pubic": [
+			"Dây chằng mu trên"
+		],
+		"inferior_pubic": [
+			"Dây chằng mu dưới (dây chằng cung mu)",
+			"Dây chằng mu dưới"
+		],
+		"obturator_membrane": [
+			"Màng bịt (che cửa sổ của xương chậu)",
+			"Màng bịt"
+		],
+		"sc_capsule": [
+			"Bao khớp ức đòn",
+			"Bao khớp ức đòn"
+		],
+		"ant_sc": [
+			"Dây chằng ức đòn trước"
+		],
+		"post_sc": [
+			"Dây chằng ức đòn sau"
+		],
+		"interclavicular_lig": [
+			"Dây chằng gian đòn (vắt ngang bờ trên xương ức)",
+			"Dây chằng gian đòn"
+		],
+		"costoclavicular": [
+			"Dây chằng sườn đòn (từ xương sườn 1 đến xương đòn)",
+			"Dây chằng sườn đòn"
+		],
+		"sc_disc": [
+			"Đĩa khớp ức đòn",
+			"Đĩa khớp ức đòn"
+		],
+		"ac_lig": [
+			"Dây chằng cùng đòn (dây chằng AC)",
+			"Dây chằng cùng đòn"
+		],
+		"ac_capsule": [
+			"Bao khớp cùng đòn",
+			"Bao khớp cùng đòn"
+		],
+		"ac_disc": [
+			"Đĩa khớp cùng đòn",
+			"Đĩa khớp cùng đòn"
+		],
+		"conoid": [
+			"Dây chằng nón (phần trong, hình nón)",
+			"Dây chằng nón"
+		],
+		"trapezoid": [
+			"Dây chằng thang (phần ngoài, dẹt)",
+			"Dây chằng thang"
+		],
+		"coracoacromial": [
+			"Dây chằng quạ cùng vai (mái che khớp vai)",
+			"Dây chằng quạ cùng vai"
+		],
+		"sup_transverse_scapular": [
+			"Dây chằng ngang vai trên (bắc qua khuyết vai)",
+			"Dây chằng ngang vai trên"
+		],
+		"inf_transverse_scapular": [
+			"Dây chằng ngang vai dưới (dây chằng gai ổ chảo)",
+			"Dây chằng ngang vai dưới"
+		],
+		"gh_capsule": [
+			"Bao khớp vai",
+			"Bao khớp vai"
+		],
+		"sup_gh": [
+			"Dây chằng ổ chảo cánh tay trên"
+		],
+		"mid_gh": [
+			"Dây chằng ổ chảo cánh tay giữa"
+		],
+		"inf_gh": [
+			"Dây chằng ổ chảo cánh tay dưới"
+		],
+		"coracohumeral": [
+			"Dây chằng quạ cánh tay (từ mỏm quạ đến chỏm xương cánh tay)",
+			"Dây chằng quạ cánh tay"
+		],
+		"transverse_humeral": [
+			"Dây chằng ngang cánh tay (giữ gân cơ nhị đầu trong rãnh)",
+			"Dây chằng ngang cánh tay"
+		],
+		"glenoid_labrum": [
+			"Sụn viền ổ chảo (vành ổ khớp vai)",
+			"Sụn viền ổ chảo"
+		],
+		"elbow_capsule": [
+			"Bao khớp khuỷu",
+			"Bao khớp khuỷu"
+		],
+		"ucl_elbow": [
+			"Dây chằng bên trụ khớp khuỷu (UCL, dây chằng Tommy John)",
+			"Dây chằng bên trụ khớp khuỷu"
+		],
+		"rcl_elbow": [
+			"Dây chằng bên quay khớp khuỷu (RCL)",
+			"Dây chằng bên quay khớp khuỷu"
+		],
+		"annular": [
+			"Dây chằng vòng quay (vòng quanh chỏm xương quay)",
+			"Dây chằng vòng quay"
+		],
+		"quadrate": [
+			"Dây chằng vuông (dưới dây chằng vòng)",
+			"Dây chằng vuông"
+		],
+		"oblique_cord": [
+			"Thừng chéo (từ xương trụ đến xương quay, dưới khuỷu)",
+			"Thừng chéo"
+		],
+		"iom_forearm": [
+			"Màng gian cốt cẳng tay (màng giữa xương quay và xương trụ)",
+			"Màng gian cốt cẳng tay"
+		],
+		"druj_disc": [
+			"Đĩa khớp cổ tay (TFCC, sụn sợi tam giác)",
+			"Đĩa khớp quay trụ dưới"
+		],
+		"palmar_radioulnar": [
+			"Dây chằng quay trụ gan tay"
+		],
+		"dorsal_radioulnar": [
+			"Dây chằng quay trụ mu tay"
+		],
+		"radiocarpal_capsule": [
+			"Bao khớp cổ tay",
+			"Bao khớp quay cổ tay"
+		],
+		"radioscaphocapitate": [
+			"Dây chằng quay thuyền cả"
+		],
+		"radiocapitate": [
+			"Dây chằng quay cả"
+		],
+		"dorsal_radiocarpal": [
+			"Dây chằng quay cổ tay mu tay"
+		],
+		"rcl_wrist": [
+			"Dây chằng bên quay khớp cổ tay (phía ngón cái)",
+			"Dây chằng bên quay khớp cổ tay"
+		],
+		"ucl_wrist": [
+			"Dây chằng bên trụ khớp cổ tay (phía ngón út)",
+			"Dây chằng bên trụ khớp cổ tay"
+		],
+		"ulnolunate": [
+			"Dây chằng trụ nguyệt"
+		],
+		"ulnotriquetral": [
+			"Dây chằng trụ tháp"
+		],
+		"ulnocapitate": [
+			"Dây chằng trụ cả"
+		],
+		"ulnopisiform": [
+			"Dây chằng trụ đậu"
+		],
+		"dorsal_ulnocarpal": [
+			"Dây chằng trụ cổ tay mu tay"
+		],
+		"radiate_carpal": [
+			"Dây chằng tia cổ tay (tỏa ra từ xương cả)",
+			"Dây chằng tia cổ tay"
+		],
+		"dorsal_intercarpal_lig": [
+			"Dây chằng gian cổ tay mu tay"
+		],
+		"dorsal_scaphotriquetral": [
+			"Dây chằng thuyền tháp mu tay"
+		],
+		"palmar_capitohamate": [
+			"Dây chằng cả móc gan tay"
+		],
+		"palmar_lunotriquetral": [
+			"Dây chằng nguyệt tháp gan tay"
+		],
+		"palmar_scaphotriquetral": [
+			"Dây chằng thuyền tháp gan tay"
+		],
+		"palmar_trapezoideocapitate": [
+			"Dây chằng thê cả gan tay"
+		],
+		"pisotriquetral": [
+			"Dây chằng đậu tháp"
+		],
+		"scaphocapitate": [
+			"Dây chằng thuyền cả"
+		],
+		"stt_lig": [
+			"Dây chằng thuyền thang thê (dây chằng STT)",
+			"Dây chằng thuyền thang thê"
+		],
+		"triquetrocapitate": [
+			"Dây chằng tháp cả"
+		],
+		"triquetrohamate": [
+			"Dây chằng tháp móc"
+		],
+		"scapholunate": [
+			"Dây chằng gian cốt thuyền nguyệt (dây chằng SL)",
+			"Dây chằng gian cốt thuyền nguyệt"
+		],
+		"lunotriquetral_io": [
+			"Dây chằng gian cốt nguyệt tháp (dây chằng LT)",
+			"Dây chằng gian cốt nguyệt tháp"
+		],
+		"capitohamate_io": [
+			"Dây chằng gian cốt cả móc"
+		],
+		"trapeziotrapezoidal_io": [
+			"Dây chằng gian cốt thang thê"
+		],
+		"trapezoideocapitate_io": [
+			"Dây chằng gian cốt thê cả"
+		],
+		"pisohamate": [
+			"Dây chằng đậu móc"
+		],
+		"pisometacarpal": [
+			"Dây chằng đậu đốt bàn"
+		],
+		"dorsal_cmc": [
+			"Dây chằng cổ tay đốt bàn mu tay"
+		],
+		"palmar_cmc": [
+			"Dây chằng cổ tay đốt bàn gan tay"
+		],
+		"dorsal_metacarpal": [
+			"Dây chằng đốt bàn tay mu tay"
+		],
+		"palmar_metacarpal": [
+			"Dây chằng đốt bàn tay gan tay"
+		],
+		"interosseous_metacarpal": [
+			"Dây chằng đốt bàn tay gian cốt"
+		],
+		"deep_transverse_metacarpal": [
+			"Dây chằng ngang sâu đốt bàn tay (buộc các khớp đốt ngón lại với nhau)",
+			"Dây chằng ngang sâu đốt bàn tay"
+		],
+		"mcp_capsules": [
+			"Bao khớp gốc ngón tay (khớp MCP)",
+			"Bao khớp đốt bàn ngón tay"
+		],
+		"collateral_mcp": [
+			"Dây chằng bên khớp gốc ngón tay (khớp MCP)",
+			"Dây chằng bên khớp đốt bàn ngón tay"
+		],
+		"pip_capsules_hand": [
+			"Bao khớp giữa ngón tay (khớp PIP)",
+			"Bao khớp gian đốt gần"
+		],
+		"dip_capsules_hand": [
+			"Bao khớp đầu ngón tay (khớp DIP)",
+			"Bao khớp gian đốt xa"
+		],
+		"collateral_ip_hand": [
+			"Dây chằng bên các khớp ngón tay (khớp IP)",
+			"Dây chằng bên khớp gian đốt bàn tay"
+		],
+		"palmar_ip_hand": [
+			"Dây chằng gan tay các khớp ngón tay (tấm gan tay)",
+			"Dây chằng gan tay khớp gian đốt"
+		],
+		"hip_capsule": [
+			"Bao khớp hông",
+			"Bao khớp hông"
+		],
+		"iliofemoral_desc": [
+			"Phần xuống của dây chằng chậu đùi (nhánh trong của chữ Y)",
+			"Phần xuống của dây chằng chậu đùi"
+		],
+		"iliofemoral_trans": [
+			"Phần ngang của dây chằng chậu đùi (nhánh ngoài của chữ Y)",
+			"Phần ngang của dây chằng chậu đùi"
+		],
+		"pubofemoral": [
+			"Dây chằng mu đùi (từ xương mu đến xương đùi, dưới chữ Y)",
+			"Dây chằng mu đùi"
+		],
+		"ischiofemoral": [
+			"Dây chằng ngồi đùi (mặt sau hông)",
+			"Dây chằng ngồi đùi"
+		],
+		"lig_head_femur": [
+			"Dây chằng chỏm đùi (dây chằng tròn)",
+			"Dây chằng chỏm đùi"
+		],
+		"acetabular_labrum": [
+			"Sụn viền ổ cối (vành ổ khớp hông)",
+			"Sụn viền ổ cối"
+		],
+		"transverse_acetabular": [
+			"Dây chằng ngang ổ cối (bắc qua khuyết ổ cối)",
+			"Dây chằng ngang ổ cối"
+		],
+		"frenula_capsulae": [
+			"Hãm bao khớp (nếp gấp trong bao khớp hông)",
+			"Hãm bao khớp"
+		],
+		"knee_capsule": [
+			"Bao khớp gối",
+			"Bao khớp gối"
+		],
+		"acl": [
+			"Dây chằng chéo trước (ACL)",
+			"Dây chằng chéo trước"
+		],
+		"pcl": [
+			"Dây chằng chéo sau (PCL)",
+			"Dây chằng chéo sau"
+		],
+		"tcl_superficial": [
+			"Phần nông của dây chằng bên chày (MCL, dải dài)",
+			"Phần nông của dây chằng bên chày"
+		],
+		"tcl_deep": [
+			"Phần sâu của dây chằng bên chày (MCL, bám vào sụn chêm)",
+			"Phần sâu của dây chằng bên chày"
+		],
+		"fcl": [
+			"Dây chằng bên mác (LCL)",
+			"Dây chằng bên mác"
+		],
+		"medial_meniscus": [
+			"Sụn chêm trong (sụn mặt trong gối)",
+			"Sụn chêm trong"
+		],
+		"lateral_meniscus": [
+			"Sụn chêm ngoài (sụn mặt ngoài gối)",
+			"Sụn chêm ngoài"
+		],
+		"transverse_knee": [
+			"Dây chằng ngang gối (nối hai sụn chêm ở phía trước)",
+			"Dây chằng ngang gối"
+		],
+		"ant_meniscotibial_med": [
+			"Dây chằng sụn chêm chày trước của sụn chêm trong"
+		],
+		"post_meniscotibial_med": [
+			"Dây chằng sụn chêm chày sau của sụn chêm trong"
+		],
+		"ant_meniscotibial_lat": [
+			"Dây chằng sụn chêm chày trước của sụn chêm ngoài"
+		],
+		"post_meniscotibial_lat": [
+			"Dây chằng sụn chêm chày sau của sụn chêm ngoài"
+		],
+		"oblique_popliteal": [
+			"Dây chằng khoeo chéo (sau gối, từ cơ bán màng)",
+			"Dây chằng khoeo chéo"
+		],
+		"arcuate_popliteal": [
+			"Dây chằng khoeo cung (vòng cung trên cơ khoeo)",
+			"Dây chằng khoeo cung"
+		],
+		"popliteofibular": [
+			"Dây chằng khoeo mác"
+		],
+		"meniscopatellar": [
+			"Dây chằng sụn chêm bánh chè (từ sụn chêm đến xương bánh chè)",
+			"Dây chằng sụn chêm bánh chè"
+		],
+		"infrapatellar_fat": [
+			"Thể mỡ dưới bánh chè (thể mỡ Hoffa)",
+			"Thể mỡ dưới bánh chè"
+		],
+		"stf_capsule": [
+			"Bao khớp chày mác trên",
+			"Bao khớp chày mác trên"
+		],
+		"ant_fibular_head": [
+			"Dây chằng chỏm mác trước",
+			"Dây chằng chỏm mác trước"
+		],
+		"post_fibular_head": [
+			"Dây chằng chỏm mác sau",
+			"Dây chằng chỏm mác sau"
+		],
+		"iom_leg": [
+			"Màng gian cốt cẳng chân (màng giữa xương chày và xương mác)",
+			"Màng gian cốt cẳng chân"
+		],
+		"ant_tibiofibular": [
+			"Dây chằng chày mác trước (AITFL, dây chằng bong gân cổ chân cao)",
+			"Dây chằng chày mác trước"
+		],
+		"post_tibiofibular": [
+			"Dây chằng chày mác sau (PITFL)",
+			"Dây chằng chày mác sau"
+		],
+		"transverse_tibiofibular": [
+			"Dây chằng chày mác ngang (sâu, sau cổ chân)",
+			"Dây chằng chày mác ngang"
+		],
+		"atfl": [
+			"Dây chằng sên mác trước (ATFL, dây chằng bong gân cổ chân thường gặp)",
+			"Dây chằng sên mác trước"
+		],
+		"cfl": [
+			"Dây chằng gót mác (CFL)",
+			"Dây chằng gót mác"
+		],
+		"ptfl": [
+			"Dây chằng sên mác sau (PTFL)",
+			"Dây chằng sên mác sau"
+		],
+		"tibionavicular": [
+			"Dây chằng chày ghe (phần trước của dây chằng delta)",
+			"Dây chằng chày ghe"
+		],
+		"tibiocalcaneal": [
+			"Dây chằng chày gót (phần giữa của dây chằng delta)",
+			"Dây chằng chày gót"
+		],
+		"post_tibiotalar": [
+			"Dây chằng chày sên sau (phần sau của dây chằng delta)",
+			"Dây chằng chày sên sau"
+		],
+		"talocalcaneal_io": [
+			"Dây chằng sên gót gian cốt (trong xoang tarsi)",
+			"Dây chằng sên gót gian cốt"
+		],
+		"ant_talocalcaneal": [
+			"Dây chằng sên gót trước"
+		],
+		"lat_talocalcaneal": [
+			"Dây chằng sên gót ngoài"
+		],
+		"med_talocalcaneal": [
+			"Dây chằng sên gót trong"
+		],
+		"post_talocalcaneal": [
+			"Dây chằng sên gót sau"
+		],
+		"spring": [
+			"Dây chằng gót ghe gan chân (dây chằng lò xo)",
+			"Dây chằng gót ghe gan chân"
+		],
+		"long_plantar": [
+			"Dây chằng gan chân dài (dọc lòng bàn chân)",
+			"Dây chằng gan chân dài"
+		],
+		"short_plantar": [
+			"Dây chằng gót hộp gan chân (dây chằng gan chân ngắn)",
+			"Dây chằng gót hộp gan chân"
+		],
+		"bifurcate_cn": [
+			"Phần gót ghe của dây chằng chẽ đôi",
+			"Dây chằng gót ghe"
+		],
+		"bifurcate_cc": [
+			"Phần gót hộp của dây chằng chẽ đôi",
+			"Dây chằng gót hộp"
+		],
+		"dorsal_calcaneocuboid": [
+			"Dây chằng gót hộp mu chân"
+		],
+		"talonavicular": [
+			"Dây chằng sên ghe (mu bàn chân)",
+			"Dây chằng sên ghe"
+		],
+		"dorsal_cuboideonavicular": [
+			"Dây chằng hộp ghe mu chân"
+		],
+		"plantar_cuboideonavicular": [
+			"Dây chằng hộp ghe gan chân"
+		],
+		"dorsal_cuneocuboid": [
+			"Dây chằng chêm hộp mu chân"
+		],
+		"plantar_cuneocuboid": [
+			"Dây chằng chêm hộp gan chân"
+		],
+		"io_cuneocuboid": [
+			"Dây chằng chêm hộp gian cốt"
+		],
+		"dorsal_cuneonavicular": [
+			"Dây chằng chêm ghe mu chân"
+		],
+		"plantar_cuneonavicular": [
+			"Dây chằng chêm ghe gan chân"
+		],
+		"dorsal_intercuneiform": [
+			"Dây chằng gian chêm mu chân"
+		],
+		"plantar_intercuneiform": [
+			"Dây chằng gian chêm gan chân"
+		],
+		"io_intercuneiform": [
+			"Dây chằng gian chêm gian cốt"
+		],
+		"dorsal_tmt": [
+			"Dây chằng cổ chân đốt bàn mu chân"
+		],
+		"plantar_tmt": [
+			"Dây chằng cổ chân đốt bàn gan chân"
+		],
+		"lisfranc": [
+			"Dây chằng chêm đốt bàn gian cốt (dây chằng Lisfranc và các dây chằng lân cận)",
+			"Dây chằng chêm đốt bàn gian cốt"
+		],
+		"dorsal_metatarsal": [
+			"Dây chằng đốt bàn chân mu chân"
+		],
+		"plantar_metatarsal": [
+			"Dây chằng đốt bàn chân gan chân"
+		],
+		"io_metatarsal": [
+			"Dây chằng đốt bàn chân gian cốt"
+		],
+		"deep_transverse_metatarsal": [
+			"Dây chằng ngang sâu đốt bàn chân (buộc phần đệm trước bàn chân lại với nhau)",
+			"Dây chằng ngang sâu đốt bàn chân"
+		],
+		"intersesamoid": [
+			"Dây chằng gian xương vừng (giữa các xương vừng ngón cái)",
+			"Dây chằng gian xương vừng"
+		],
+		"mtp_capsules": [
+			"Bao khớp gốc ngón chân (khớp MTP)",
+			"Bao khớp đốt bàn ngón chân"
+		],
+		"collateral_mtp": [
+			"Dây chằng bên khớp gốc ngón chân (khớp MTP)",
+			"Dây chằng bên khớp đốt bàn ngón chân"
+		],
+		"plantar_mtp": [
+			"Dây chằng gan chân khớp gốc ngón chân (tấm gan chân)",
+			"Dây chằng gan chân khớp đốt bàn ngón chân"
+		],
+		"ip_capsule_great_toe": [
+			"Bao khớp ngón chân cái (khớp IP)",
+			"Bao khớp gian đốt ngón chân cái"
+		],
+		"pip_capsules_foot": [
+			"Bao khớp giữa ngón chân (khớp PIP)",
+			"Bao khớp gian đốt gần bàn chân"
+		],
+		"dip_capsules_foot": [
+			"Bao khớp đầu ngón chân (khớp DIP)",
+			"Bao khớp gian đốt xa bàn chân"
+		],
+		"collateral_ip_foot": [
+			"Dây chằng bên các khớp ngón chân (khớp IP)",
+			"Dây chằng bên khớp gian đốt bàn chân"
+		],
+		"plantar_ip_foot": [
+			"Dây chằng gan chân các khớp ngón chân (tấm gan chân)",
+			"Dây chằng gan chân khớp gian đốt"
+		]
+	},
+	"groups": {
+		"tmj_capsule": [
+			"Bao khớp hàm (bao khớp TMJ)",
+			"Bao khớp thái dương hàm"
+		],
+		"tmj_disc": [
+			"Đĩa khớp hàm (đĩa TMJ)",
+			"Đĩa khớp thái dương hàm"
+		],
+		"lateral_tm": [
+			"Dây chằng thái dương hàm ngoài (dây chằng ngoài của hàm)",
+			"Dây chằng thái dương hàm ngoài"
+		],
+		"sphenomandibular": [
+			"Dây chằng bướm hàm (dây chằng trong của hàm)",
+			"Dây chằng bướm hàm"
+		],
+		"stylomandibular": [
+			"Dây chằng trâm hàm (từ mỏm trâm đến góc hàm)",
+			"Dây chằng trâm hàm"
+		],
+		"pterygospinous": [
+			"Dây chằng chân bướm gai"
+		],
+		"stylohyoid_lig": [
+			"Dây chằng trâm móng (từ mỏm trâm đến xương móng)",
+			"Dây chằng trâm móng"
+		],
+		"thyrohyoid_membrane": [
+			"Màng giáp móng"
+		],
+		"median_cricothyroid": [
+			"Dây chằng nhẫn giáp giữa (màng nhẫn giáp)",
+			"Dây chằng nhẫn giáp giữa"
+		],
+		"quadrangular_membrane": [
+			"Màng tứ giác (bên trong thanh quản)",
+			"Màng tứ giác"
+		],
+		"cricopharyngeal_lig": [
+			"Dây chằng nhẫn hầu (sau sụn nhẫn)",
+			"Dây chằng nhẫn hầu"
+		],
+		"all": [
+			"Dây chằng dọc trước (mặt trước cột sống)",
+			"Dây chằng dọc trước"
+		],
+		"pll": [
+			"Dây chằng dọc sau (trong ống sống)",
+			"Dây chằng dọc sau"
+		],
+		"ligamenta_flava": [
+			"Dây chằng vàng (dây chằng màu vàng)",
+			"Dây chằng vàng"
+		],
+		"interspinous": [
+			"Dây chằng gian gai (giữa các mỏm gai)",
+			"Dây chằng gian gai"
+		],
+		"supraspinous": [
+			"Dây chằng trên gai (dọc đỉnh các mỏm gai)",
+			"Dây chằng trên gai"
+		],
+		"nuchal": [
+			"Dây chằng gáy (sau cổ)",
+			"Dây chằng gáy"
+		],
+		"iv_disc": [
+			"Đĩa gian đốt sống (đĩa đệm)",
+			"Đĩa gian đốt sống"
+		],
+		"nucleus_pulposus": [
+			"Nhân nhầy (lõi như thạch của đĩa đệm)",
+			"Nhân nhầy"
+		],
+		"sacrococcygeal": [
+			"Khớp dính cùng cụt (khớp xương cụt)",
+			"Khớp dính cùng cụt"
+		],
+		"intercornual": [
+			"Dây chằng gian sừng (từ sừng cùng đến sừng cụt)",
+			"Dây chằng gian sừng"
+		],
+		"radiate_rib": [
+			"Dây chằng tia chỏm sườn",
+			"Dây chằng tia chỏm sườn"
+		],
+		"intraarticular_rib": [
+			"Dây chằng trong khớp chỏm sườn",
+			"Dây chằng trong khớp chỏm sườn"
+		],
+		"costotransverse": [
+			"Dây chằng sườn ngang (từ xương sườn đến mỏm ngang)",
+			"Dây chằng sườn ngang"
+		],
+		"ext_intercostal_membrane": [
+			"Màng gian sườn ngoài (phía trước các khoang gian sườn)",
+			"Màng gian sườn ngoài"
+		],
+		"int_intercostal_membrane": [
+			"Màng gian sườn trong (phía sau các khoang gian sườn)",
+			"Màng gian sườn trong"
+		],
+		"ant_si": [
+			"Dây chằng cùng chậu trước"
+		],
+		"post_si": [
+			"Dây chằng cùng chậu sau"
+		],
+		"interosseous_si": [
+			"Dây chằng cùng chậu gian cốt (sâu, mạnh nhất)",
+			"Dây chằng cùng chậu gian cốt"
+		],
+		"sacrotuberous": [
+			"Dây chằng cùng ụ ngồi (từ xương cùng đến ụ ngồi)",
+			"Dây chằng cùng ụ ngồi"
+		],
+		"sacrospinous": [
+			"Dây chằng cùng gai (từ xương cùng đến gai ngồi)",
+			"Dây chằng cùng gai"
+		],
+		"iliolumbar": [
+			"Dây chằng chậu thắt lưng (từ L5 đến xương chậu)",
+			"Dây chằng chậu thắt lưng"
+		],
+		"pubic_symphysis": [
+			"Khớp mu"
+		],
+		"obturator_membrane": [
+			"Màng bịt (che cửa sổ của xương chậu)",
+			"Màng bịt"
+		],
+		"sc_capsule": [
+			"Bao khớp ức đòn",
+			"Bao khớp ức đòn"
+		],
+		"ant_sc": [
+			"Dây chằng ức đòn trước"
+		],
+		"post_sc": [
+			"Dây chằng ức đòn sau"
+		],
+		"interclavicular": [
+			"Dây chằng gian đòn"
+		],
+		"costoclavicular": [
+			"Dây chằng sườn đòn (từ xương sườn 1 đến xương đòn)",
+			"Dây chằng sườn đòn"
+		],
+		"sc_disc": [
+			"Đĩa khớp ức đòn",
+			"Đĩa khớp ức đòn"
+		],
+		"ac_lig": [
+			"Dây chằng cùng đòn (dây chằng AC)",
+			"Dây chằng cùng đòn"
+		],
+		"ac_capsule": [
+			"Bao khớp cùng đòn",
+			"Bao khớp cùng đòn"
+		],
+		"ac_disc": [
+			"Đĩa khớp cùng đòn",
+			"Đĩa khớp cùng đòn"
+		],
+		"coracoclavicular": [
+			"Dây chằng quạ đòn (nón + thang)",
+			"Dây chằng quạ đòn"
+		],
+		"coracoacromial": [
+			"Dây chằng quạ cùng vai (mái che khớp vai)",
+			"Dây chằng quạ cùng vai"
+		],
+		"sup_transverse_scapular": [
+			"Dây chằng ngang vai trên (bắc qua khuyết vai)",
+			"Dây chằng ngang vai trên"
+		],
+		"inf_transverse_scapular": [
+			"Dây chằng ngang vai dưới (dây chằng gai ổ chảo)",
+			"Dây chằng ngang vai dưới"
+		],
+		"gh_capsule": [
+			"Bao khớp vai",
+			"Bao khớp vai"
+		],
+		"glenohumeral_ligs": [
+			"Dây chằng ổ chảo cánh tay (mặt trước bao khớp vai)",
+			"Dây chằng ổ chảo cánh tay"
+		],
+		"coracohumeral": [
+			"Dây chằng quạ cánh tay (từ mỏm quạ đến chỏm xương cánh tay)",
+			"Dây chằng quạ cánh tay"
+		],
+		"transverse_humeral": [
+			"Dây chằng ngang cánh tay (giữ gân cơ nhị đầu trong rãnh)",
+			"Dây chằng ngang cánh tay"
+		],
+		"glenoid_labrum": [
+			"Sụn viền ổ chảo (vành ổ khớp vai)",
+			"Sụn viền ổ chảo"
+		],
+		"elbow_capsule": [
+			"Bao khớp khuỷu",
+			"Bao khớp khuỷu"
+		],
+		"ucl_elbow": [
+			"Dây chằng bên trụ khớp khuỷu (UCL, dây chằng Tommy John)",
+			"Dây chằng bên trụ khớp khuỷu"
+		],
+		"rcl_elbow": [
+			"Dây chằng bên quay khớp khuỷu (RCL)",
+			"Dây chằng bên quay khớp khuỷu"
+		],
+		"annular": [
+			"Dây chằng vòng quay (vòng quanh chỏm xương quay)",
+			"Dây chằng vòng quay"
+		],
+		"quadrate": [
+			"Dây chằng vuông (dưới dây chằng vòng)",
+			"Dây chằng vuông"
+		],
+		"oblique_cord": [
+			"Thừng chéo (từ xương trụ đến xương quay, dưới khuỷu)",
+			"Thừng chéo"
+		],
+		"iom_forearm": [
+			"Màng gian cốt cẳng tay (màng giữa xương quay và xương trụ)",
+			"Màng gian cốt cẳng tay"
+		],
+		"druj_disc": [
+			"Đĩa khớp cổ tay (TFCC, sụn sợi tam giác)",
+			"Đĩa khớp quay trụ dưới"
+		],
+		"palmar_radioulnar": [
+			"Dây chằng quay trụ gan tay"
+		],
+		"dorsal_radioulnar": [
+			"Dây chằng quay trụ mu tay"
+		],
+		"radiocarpal_capsule": [
+			"Bao khớp cổ tay",
+			"Bao khớp quay cổ tay"
+		],
+		"palmar_radiocarpal": [
+			"Dây chằng quay cổ tay gan tay"
+		],
+		"dorsal_radiocarpal": [
+			"Dây chằng quay cổ tay mu tay"
+		],
+		"rcl_wrist": [
+			"Dây chằng bên quay khớp cổ tay (phía ngón cái)",
+			"Dây chằng bên quay khớp cổ tay"
+		],
+		"ucl_wrist": [
+			"Dây chằng bên trụ khớp cổ tay (phía ngón út)",
+			"Dây chằng bên trụ khớp cổ tay"
+		],
+		"palmar_ulnocarpal": [
+			"Dây chằng trụ cổ tay gan tay"
+		],
+		"dorsal_ulnocarpal": [
+			"Dây chằng trụ cổ tay mu tay"
+		],
+		"radiate_carpal": [
+			"Dây chằng tia cổ tay (tỏa ra từ xương cả)",
+			"Dây chằng tia cổ tay"
+		],
+		"dorsal_intercarpal": [
+			"Dây chằng gian cổ tay mu tay"
+		],
+		"palmar_intercarpal": [
+			"Dây chằng gian cổ tay gan tay"
+		],
+		"interosseous_intercarpal": [
+			"Dây chằng gian cổ tay gian cốt (giữa các xương cổ tay)",
+			"Dây chằng gian cổ tay gian cốt"
+		],
+		"pisiform_ligs": [
+			"Dây chằng đậu móc và đậu đốt bàn"
+		],
+		"cmc_ligs": [
+			"Dây chằng cổ tay đốt bàn"
+		],
+		"intermetacarpal": [
+			"Dây chằng gian đốt bàn tay"
+		],
+		"deep_transverse_metacarpal": [
+			"Dây chằng ngang sâu đốt bàn tay (buộc các khớp đốt ngón lại với nhau)",
+			"Dây chằng ngang sâu đốt bàn tay"
+		],
+		"mcp_capsules": [
+			"Bao khớp gốc ngón tay (khớp MCP)",
+			"Bao khớp đốt bàn ngón tay"
+		],
+		"collateral_mcp": [
+			"Dây chằng bên khớp gốc ngón tay (khớp MCP)",
+			"Dây chằng bên khớp đốt bàn ngón tay"
+		],
+		"pip_capsules_hand": [
+			"Bao khớp giữa ngón tay (khớp PIP)",
+			"Bao khớp gian đốt gần"
+		],
+		"dip_capsules_hand": [
+			"Bao khớp đầu ngón tay (khớp DIP)",
+			"Bao khớp gian đốt xa"
+		],
+		"collateral_ip_hand": [
+			"Dây chằng bên các khớp ngón tay (khớp IP)",
+			"Dây chằng bên khớp gian đốt bàn tay"
+		],
+		"palmar_ip_hand": [
+			"Dây chằng gan tay các khớp ngón tay (tấm gan tay)",
+			"Dây chằng gan tay khớp gian đốt"
+		],
+		"hip_capsule": [
+			"Bao khớp hông",
+			"Bao khớp hông"
+		],
+		"iliofemoral": [
+			"Dây chằng chậu đùi (dây chằng Y)",
+			"Dây chằng chậu đùi"
+		],
+		"pubofemoral": [
+			"Dây chằng mu đùi (từ xương mu đến xương đùi, dưới chữ Y)",
+			"Dây chằng mu đùi"
+		],
+		"ischiofemoral": [
+			"Dây chằng ngồi đùi (mặt sau hông)",
+			"Dây chằng ngồi đùi"
+		],
+		"lig_head_femur": [
+			"Dây chằng chỏm đùi (dây chằng tròn)",
+			"Dây chằng chỏm đùi"
+		],
+		"acetabular_labrum": [
+			"Sụn viền ổ cối (vành ổ khớp hông)",
+			"Sụn viền ổ cối"
+		],
+		"transverse_acetabular": [
+			"Dây chằng ngang ổ cối (bắc qua khuyết ổ cối)",
+			"Dây chằng ngang ổ cối"
+		],
+		"frenula_capsulae": [
+			"Hãm bao khớp (nếp gấp trong bao khớp hông)",
+			"Hãm bao khớp"
+		],
+		"knee_capsule": [
+			"Bao khớp gối",
+			"Bao khớp gối"
+		],
+		"acl": [
+			"Dây chằng chéo trước (ACL)",
+			"Dây chằng chéo trước"
+		],
+		"pcl": [
+			"Dây chằng chéo sau (PCL)",
+			"Dây chằng chéo sau"
+		],
+		"tibial_collateral": [
+			"Dây chằng bên chày (MCL)",
+			"Dây chằng bên chày"
+		],
+		"fcl": [
+			"Dây chằng bên mác (LCL)",
+			"Dây chằng bên mác"
+		],
+		"medial_meniscus": [
+			"Sụn chêm trong (sụn mặt trong gối)",
+			"Sụn chêm trong"
+		],
+		"lateral_meniscus": [
+			"Sụn chêm ngoài (sụn mặt ngoài gối)",
+			"Sụn chêm ngoài"
+		],
+		"transverse_knee": [
+			"Dây chằng ngang gối (nối hai sụn chêm ở phía trước)",
+			"Dây chằng ngang gối"
+		],
+		"meniscotibial": [
+			"Dây chằng sụn chêm chày (dây chằng vành)",
+			"Dây chằng sụn chêm chày"
+		],
+		"oblique_popliteal": [
+			"Dây chằng khoeo chéo (sau gối, từ cơ bán màng)",
+			"Dây chằng khoeo chéo"
+		],
+		"arcuate_popliteal": [
+			"Dây chằng khoeo cung (vòng cung trên cơ khoeo)",
+			"Dây chằng khoeo cung"
+		],
+		"popliteofibular": [
+			"Dây chằng khoeo mác"
+		],
+		"meniscopatellar": [
+			"Dây chằng sụn chêm bánh chè (từ sụn chêm đến xương bánh chè)",
+			"Dây chằng sụn chêm bánh chè"
+		],
+		"infrapatellar_fat": [
+			"Thể mỡ dưới bánh chè (thể mỡ Hoffa)",
+			"Thể mỡ dưới bánh chè"
+		],
+		"stf_capsule": [
+			"Bao khớp chày mác trên",
+			"Bao khớp chày mác trên"
+		],
+		"fibular_head_ligs": [
+			"Dây chằng chỏm mác",
+			"Dây chằng chỏm mác trước và sau"
+		],
+		"iom_leg": [
+			"Màng gian cốt cẳng chân (màng giữa xương chày và xương mác)",
+			"Màng gian cốt cẳng chân"
+		],
+		"ant_tibiofibular": [
+			"Dây chằng chày mác trước (AITFL, dây chằng bong gân cổ chân cao)",
+			"Dây chằng chày mác trước"
+		],
+		"post_tibiofibular": [
+			"Dây chằng chày mác sau (PITFL)",
+			"Dây chằng chày mác sau"
+		],
+		"transverse_tibiofibular": [
+			"Dây chằng chày mác ngang (sâu, sau cổ chân)",
+			"Dây chằng chày mác ngang"
+		],
+		"atfl": [
+			"Dây chằng sên mác trước (ATFL, dây chằng bong gân cổ chân thường gặp)",
+			"Dây chằng sên mác trước"
+		],
+		"cfl": [
+			"Dây chằng gót mác (CFL)",
+			"Dây chằng gót mác"
+		],
+		"ptfl": [
+			"Dây chằng sên mác sau (PTFL)",
+			"Dây chằng sên mác sau"
+		],
+		"deltoid": [
+			"Dây chằng delta (dây chằng mặt trong cổ chân)",
+			"Dây chằng bên trong cổ chân"
+		],
+		"talocalcaneal_io": [
+			"Dây chằng sên gót gian cốt (trong xoang tarsi)",
+			"Dây chằng sên gót gian cốt"
+		],
+		"talocalcaneal_ligs": [
+			"Dây chằng sên gót"
+		],
+		"spring": [
+			"Dây chằng gót ghe gan chân (dây chằng lò xo)",
+			"Dây chằng gót ghe gan chân"
+		],
+		"long_plantar": [
+			"Dây chằng gan chân dài (dọc lòng bàn chân)",
+			"Dây chằng gan chân dài"
+		],
+		"short_plantar": [
+			"Dây chằng gót hộp gan chân (dây chằng gan chân ngắn)",
+			"Dây chằng gót hộp gan chân"
+		],
+		"bifurcate": [
+			"Dây chằng chẽ đôi"
+		],
+		"dorsal_calcaneocuboid": [
+			"Dây chằng gót hộp mu chân"
+		],
+		"talonavicular": [
+			"Dây chằng sên ghe (mu bàn chân)",
+			"Dây chằng sên ghe"
+		],
+		"cuboideonavicular": [
+			"Dây chằng hộp ghe"
+		],
+		"cuneocuboid": [
+			"Dây chằng chêm hộp"
+		],
+		"cuneonavicular": [
+			"Dây chằng chêm ghe"
+		],
+		"intercuneiform": [
+			"Dây chằng gian chêm"
+		],
+		"tmt_ligs": [
+			"Dây chằng cổ chân đốt bàn"
+		],
+		"lisfranc": [
+			"Dây chằng chêm đốt bàn gian cốt (dây chằng Lisfranc và các dây chằng lân cận)",
+			"Dây chằng chêm đốt bàn gian cốt"
+		],
+		"intermetatarsal": [
+			"Dây chằng gian đốt bàn chân"
+		],
+		"deep_transverse_metatarsal": [
+			"Dây chằng ngang sâu đốt bàn chân (buộc phần đệm trước bàn chân lại với nhau)",
+			"Dây chằng ngang sâu đốt bàn chân"
+		],
+		"intersesamoid": [
+			"Dây chằng gian xương vừng (giữa các xương vừng ngón cái)",
+			"Dây chằng gian xương vừng"
+		],
+		"mtp_capsules": [
+			"Bao khớp gốc ngón chân (khớp MTP)",
+			"Bao khớp đốt bàn ngón chân"
+		],
+		"collateral_mtp": [
+			"Dây chằng bên khớp gốc ngón chân (khớp MTP)",
+			"Dây chằng bên khớp đốt bàn ngón chân"
+		],
+		"plantar_mtp": [
+			"Dây chằng gan chân khớp gốc ngón chân (tấm gan chân)",
+			"Dây chằng gan chân khớp đốt bàn ngón chân"
+		],
+		"ip_capsule_great_toe": [
+			"Bao khớp ngón chân cái (khớp IP)",
+			"Bao khớp gian đốt ngón chân cái"
+		],
+		"pip_capsules_foot": [
+			"Bao khớp giữa ngón chân (khớp PIP)",
+			"Bao khớp gian đốt gần bàn chân"
+		],
+		"dip_capsules_foot": [
+			"Bao khớp đầu ngón chân (khớp DIP)",
+			"Bao khớp gian đốt xa bàn chân"
+		],
+		"collateral_ip_foot": [
+			"Dây chằng bên các khớp ngón chân (khớp IP)",
+			"Dây chằng bên khớp gian đốt bàn chân"
+		],
+		"plantar_ip_foot": [
+			"Dây chằng gan chân các khớp ngón chân (tấm gan chân)",
+			"Dây chằng gan chân khớp gian đốt"
+		]
+	},
+	"regions": {
+		"head": "Đầu và cổ",
+		"torso": "Thân mình",
+		"arm": "Tay",
+		"leg": "Chân"
+	},
+	"subs": {
+		"jaw": "Hàm",
+		"throat": "Họng",
+		"spine": "Cột sống",
+		"ribs": "Xương sườn",
+		"pelvis": "Chậu hông",
+		"shoulder": "Vai",
+		"elbow": "Khuỷu",
+		"wrist": "Cổ tay",
+		"hand": "Bàn tay",
+		"hip": "Hông",
+		"knee": "Gối",
+		"ankle": "Cổ chân",
+		"foot": "Bàn chân"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Xương đỉnh phải",
+		"b_parietal_bone_l": "Xương đỉnh trái",
+		"b_frontal_bone": "Xương trán",
+		"b_occipital_bone": "Xương chẩm",
+		"b_sphenoid_bone": "Xương bướm",
+		"b_temporal_bone_r": "Xương thái dương phải",
+		"b_ethmoid_bone": "Xương sàng",
+		"b_inferior_nasal_concha_bone_r": "Xương xoăn mũi dưới phải",
+		"b_lacrimal_bone_r": "Xương lệ phải",
+		"b_nasal_bone_r": "Xương mũi phải",
+		"b_maxilla_r": "Xương hàm trên phải",
+		"b_palatine_bone_r": "Xương khẩu cái phải",
+		"b_zygomatic_bone_r": "Xương gò má phải",
+		"b_mandible": "Xương hàm dưới",
+		"b_hyoid_bone": "Xương móng",
+		"b_malleus_r": "Xương búa phải",
+		"b_incus_r": "Xương đe phải",
+		"b_stapes_r": "Xương bàn đạp phải",
+		"t_upper_medial_incisor_r": "Răng cửa giữa hàm trên bên phải",
+		"t_upper_lateral_incisor_r": "Răng cửa bên hàm trên bên phải",
+		"t_upper_canine_r": "Răng nanh hàm trên bên phải",
+		"t_lower_medial_incisor_r": "Răng cửa giữa hàm dưới bên phải",
+		"t_lower_lateral_incisor_r": "Răng cửa bên hàm dưới bên phải",
+		"t_lower_canine_r": "Răng nanh hàm dưới bên phải",
+		"t_upper_first_premolar_r": "Răng tiền hàm thứ nhất hàm trên bên phải",
+		"t_upper_second_premolar_r": "Răng tiền hàm thứ hai hàm trên bên phải",
+		"t_upper_first_molar_tooth_r": "Răng hàm lớn thứ nhất hàm trên bên phải",
+		"t_upper_second_molar_tooth_r": "Răng hàm lớn thứ hai hàm trên bên phải",
+		"t_lower_first_premolar_r": "Răng tiền hàm thứ nhất hàm dưới bên phải",
+		"t_lower_second_premolar_r": "Răng tiền hàm thứ hai hàm dưới bên phải",
+		"t_lower_first_molar_tooth_r": "Răng hàm lớn thứ nhất hàm dưới bên phải",
+		"t_lower_second_molar_tooth_r": "Răng hàm lớn thứ hai hàm dưới bên phải",
+		"c_major_alar_cartilage_r": "Sụn cánh mũi lớn phải",
+		"c_lateral_process_of_nasal_septal_cartilage_r": "Mỏm bên sụn vách mũi phải",
+		"c_nasal_septal_cartilage": "Sụn vách mũi",
+		"c_thyroid_cartilage": "Sụn giáp",
+		"c_cricoid_cartilage": "Sụn nhẫn",
+		"c_arytenoid_cartilage_r": "Sụn phễu phải",
+		"c_corniculate_cartilage_r": "Sụn sừng phải",
+		"b_atlas_c1": "Đốt đội (C1)",
+		"b_vertebra_c6": "Đốt sống C6",
+		"b_vertebra_c3": "Đốt sống C3",
+		"b_vertebra_c5": "Đốt sống C5",
+		"b_vertebra_c7": "Đốt sống C7",
+		"b_vertebra_c4": "Đốt sống C4",
+		"b_vertebra_t2": "Đốt sống T2",
+		"b_vertebra_t3": "Đốt sống T3",
+		"b_vertebra_t4": "Đốt sống T4",
+		"b_vertebra_t5": "Đốt sống T5",
+		"b_vertebra_t6": "Đốt sống T6",
+		"b_vertebra_t7": "Đốt sống T7",
+		"b_vertebra_t9": "Đốt sống T9",
+		"b_vertebra_t10": "Đốt sống T10",
+		"b_vertebra_t11": "Đốt sống T11",
+		"b_vertebra_t12": "Đốt sống T12",
+		"b_vertebra_t8": "Đốt sống T8",
+		"b_vertebra_t1": "Đốt sống T1",
+		"b_vertebra_l1": "Đốt sống L1",
+		"b_vertebra_l2": "Đốt sống L2",
+		"b_vertebra_l4": "Đốt sống L4",
+		"b_vertebra_l5": "Đốt sống L5",
+		"b_vertebra_l3": "Đốt sống L3",
+		"b_coccyx": "Xương cụt",
+		"b_fifth_rib_r": "Xương sườn 5 phải",
+		"b_first_rib_r": "Xương sườn 1 phải",
+		"b_fourth_rib_r": "Xương sườn 4 phải",
+		"b_second_rib_r": "Xương sườn 2 phải",
+		"b_seventh_rib_r": "Xương sườn 7 phải",
+		"b_sixth_rib_r": "Xương sườn 6 phải",
+		"b_third_rib_r": "Xương sườn 3 phải",
+		"b_eleventh_rib_r": "Xương sườn 11 phải",
+		"b_twelfth_rib_r": "Xương sườn 12 phải",
+		"b_eighth_rib_r": "Xương sườn 8 phải",
+		"b_ninth_rib_r": "Xương sườn 9 phải",
+		"b_tenth_rib_r": "Xương sườn 10 phải",
+		"b_manubrium_of_sternum": "Cán xương ức",
+		"b_xiphoid_process": "Mũi ức",
+		"b_body_of_sternum": "Thân xương ức",
+		"c_costal_cartilage_of_first_rib_r": "Sụn sườn 1 phải",
+		"c_costal_cartilage_of_second_rib_r": "Sụn sườn 2 phải",
+		"c_costal_cartilage_of_third_rib_r": "Sụn sườn 3 phải",
+		"c_costal_cartilage_of_fourth_rib_r": "Sụn sườn 4 phải",
+		"c_costal_cartilage_of_fifth_rib_r": "Sụn sườn 5 phải",
+		"c_costal_cartilage_of_sixth_rib_r": "Sụn sườn 6 phải",
+		"c_costal_cartilage_of_seventh_rib_r": "Sụn sườn 7 phải",
+		"c_costal_cartilage_of_eighth_rib_r": "Sụn sườn 8 phải",
+		"c_costal_cartilage_of_tenth_rib_r": "Sụn sườn 10 phải",
+		"c_costal_cartilage_of_ninth_rib_r": "Sụn sườn 9 phải",
+		"b_clavicle_r": "Xương đòn phải",
+		"b_humerus_r": "Xương cánh tay phải",
+		"b_patella_r": "Xương bánh chè phải",
+		"b_talus_r": "Xương sên phải",
+		"b_calcaneus_r": "Xương gót phải",
+		"b_navicular_bone_r": "Xương ghe phải",
+		"b_cuboid_bone_r": "Xương hộp phải",
+		"b_intermediate_cuneiform_bone_r": "Xương chêm giữa phải",
+		"b_lateral_cuneiform_bone_r": "Xương chêm ngoài phải",
+		"b_medial_cuneiform_bone_r": "Xương chêm trong phải",
+		"b_first_metatarsal_bone_r": "Xương đốt bàn chân 1 phải",
+		"b_fifth_metatarsal_bone_r": "Xương đốt bàn chân 5 phải",
+		"b_second_metatarsal_bone_r": "Xương đốt bàn chân 2 phải",
+		"b_third_metatarsal_bone_r": "Xương đốt bàn chân 3 phải",
+		"b_fourth_metatarsal_bone_r": "Xương đốt bàn chân 4 phải",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Đốt xa ngón chân 5 phải",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Đốt xa ngón chân 1 phải",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Đốt xa ngón chân 4 phải",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Đốt xa ngón chân 2 phải",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Đốt xa ngón chân 3 phải",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Đốt giữa ngón chân 2 phải",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Đốt giữa ngón chân 3 phải",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Đốt giữa ngón chân 4 phải",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Đốt giữa ngón chân 5 phải",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Đốt gần ngón chân 1 phải",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Đốt gần ngón chân 2 phải",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Đốt gần ngón chân 3 phải",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Đốt gần ngón chân 4 phải",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Đốt gần ngón chân 5 phải",
+		"b_sesamoid_bones_of_foot_r": "Xương vừng bàn chân phải",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Đốt xa ngón tay 1 phải",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Đốt xa ngón tay 2 phải",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Đốt xa ngón tay 3 phải",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Đốt xa ngón tay 4 phải",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Đốt xa ngón tay 5 phải",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Đốt giữa ngón tay 2 phải",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Đốt giữa ngón tay 3 phải",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Đốt giữa ngón tay 4 phải",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Đốt giữa ngón tay 5 phải",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Đốt gần ngón tay 1 phải",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Đốt gần ngón tay 2 phải",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Đốt gần ngón tay 3 phải",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Đốt gần ngón tay 4 phải",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Đốt gần ngón tay 5 phải",
+		"b_first_metacarpal_bone_r": "Xương đốt bàn tay 1 phải",
+		"b_second_metacarpal_bone_r": "Xương đốt bàn tay 2 phải",
+		"b_third_metacarpal_bone_r": "Xương đốt bàn tay 3 phải",
+		"b_fourth_metacarpal_bone_r": "Xương đốt bàn tay 4 phải",
+		"b_fifth_metacarpal_bone_r": "Xương đốt bàn tay 5 phải",
+		"b_capitate_bone_r": "Xương cả phải",
+		"b_hamate_bone_r": "Xương móc phải",
+		"b_lunate_bone_r": "Xương nguyệt phải",
+		"b_pisiform_bone_r": "Xương đậu phải",
+		"b_scaphoid_bone_r": "Xương thuyền phải",
+		"b_trapezium_bone_r": "Xương thang phải",
+		"b_trapezoid_bone_r": "Xương thê phải",
+		"b_triquetrum_bone_r": "Xương tháp phải",
+		"b_axis_c2": "Đốt trục (C2)",
+		"b_scapula_r": "Xương bả vai phải",
+		"b_radius_r": "Xương quay phải",
+		"b_ulna_r": "Xương trụ phải",
+		"b_femur_r": "Xương đùi phải",
+		"b_hip_bone_r": "Xương chậu phải",
+		"b_tibia_r": "Xương chày phải",
+		"b_fibula_r": "Xương mác phải",
+		"b_sacrum": "Xương cùng",
+		"b_temporal_bone_l": "Xương thái dương trái",
+		"b_inferior_nasal_concha_bone_l": "Xương xoăn mũi dưới trái",
+		"b_lacrimal_bone_l": "Xương lệ trái",
+		"b_nasal_bone_l": "Xương mũi trái",
+		"b_vomer": "Xương lá mía",
+		"b_maxilla_l": "Xương hàm trên trái",
+		"b_palatine_bone_l": "Xương khẩu cái trái",
+		"b_zygomatic_bone_l": "Xương gò má trái",
+		"b_malleus_l": "Xương búa trái",
+		"b_incus_l": "Xương đe trái",
+		"b_stapes_l": "Xương bàn đạp trái",
+		"t_upper_medial_incisor_l": "Răng cửa giữa hàm trên bên trái",
+		"t_upper_lateral_incisor_l": "Răng cửa bên hàm trên bên trái",
+		"t_upper_canine_l": "Răng nanh hàm trên bên trái",
+		"t_lower_medial_incisor_l": "Răng cửa giữa hàm dưới bên trái",
+		"t_lower_lateral_incisor_l": "Răng cửa bên hàm dưới bên trái",
+		"t_lower_canine_l": "Răng nanh hàm dưới bên trái",
+		"t_upper_first_premolar_l": "Răng tiền hàm thứ nhất hàm trên bên trái",
+		"t_upper_second_premolar_l": "Răng tiền hàm thứ hai hàm trên bên trái",
+		"t_upper_first_molar_tooth_l": "Răng hàm lớn thứ nhất hàm trên bên trái",
+		"t_upper_second_molar_tooth_l": "Răng hàm lớn thứ hai hàm trên bên trái",
+		"t_lower_first_premolar_l": "Răng tiền hàm thứ nhất hàm dưới bên trái",
+		"t_lower_second_premolar_l": "Răng tiền hàm thứ hai hàm dưới bên trái",
+		"t_lower_first_molar_tooth_l": "Răng hàm lớn thứ nhất hàm dưới bên trái",
+		"t_lower_second_molar_tooth_l": "Răng hàm lớn thứ hai hàm dưới bên trái",
+		"c_major_alar_cartilage_l": "Sụn cánh mũi lớn trái",
+		"c_lateral_process_of_nasal_septal_cartilage_l": "Mỏm bên sụn vách mũi trái",
+		"c_arytenoid_cartilage_l": "Sụn phễu trái",
+		"c_corniculate_cartilage_l": "Sụn sừng trái",
+		"b_fifth_rib_l": "Xương sườn 5 trái",
+		"b_first_rib_l": "Xương sườn 1 trái",
+		"b_fourth_rib_l": "Xương sườn 4 trái",
+		"b_second_rib_l": "Xương sườn 2 trái",
+		"b_seventh_rib_l": "Xương sườn 7 trái",
+		"b_sixth_rib_l": "Xương sườn 6 trái",
+		"b_third_rib_l": "Xương sườn 3 trái",
+		"b_eleventh_rib_l": "Xương sườn 11 trái",
+		"b_twelfth_rib_l": "Xương sườn 12 trái",
+		"b_ninth_rib_l": "Xương sườn 9 trái",
+		"b_tenth_rib_l": "Xương sườn 10 trái",
+		"c_costal_cartilage_of_first_rib_l": "Sụn sườn 1 trái",
+		"c_costal_cartilage_of_second_rib_l": "Sụn sườn 2 trái",
+		"c_costal_cartilage_of_third_rib_l": "Sụn sườn 3 trái",
+		"c_costal_cartilage_of_fourth_rib_l": "Sụn sườn 4 trái",
+		"c_costal_cartilage_of_fifth_rib_l": "Sụn sườn 5 trái",
+		"c_costal_cartilage_of_sixth_rib_l": "Sụn sườn 6 trái",
+		"c_costal_cartilage_of_seventh_rib_l": "Sụn sườn 7 trái",
+		"c_costal_cartilage_of_eighth_rib_l": "Sụn sườn 8 trái",
+		"c_costal_cartilage_of_tenth_rib_l": "Sụn sườn 10 trái",
+		"c_costal_cartilage_of_ninth_rib_l": "Sụn sườn 9 trái",
+		"b_clavicle_l": "Xương đòn trái",
+		"b_humerus_l": "Xương cánh tay trái",
+		"b_patella_l": "Xương bánh chè trái",
+		"b_talus_l": "Xương sên trái",
+		"b_calcaneus_l": "Xương gót trái",
+		"b_navicular_bone_l": "Xương ghe trái",
+		"b_cuboid_bone_l": "Xương hộp trái",
+		"b_intermediate_cuneiform_bone_l": "Xương chêm giữa trái",
+		"b_lateral_cuneiform_bone_l": "Xương chêm ngoài trái",
+		"b_medial_cuneiform_bone_l": "Xương chêm trong trái",
+		"b_first_metatarsal_bone_l": "Xương đốt bàn chân 1 trái",
+		"b_fifth_metatarsal_bone_l": "Xương đốt bàn chân 5 trái",
+		"b_second_metatarsal_bone_l": "Xương đốt bàn chân 2 trái",
+		"b_third_metatarsal_bone_l": "Xương đốt bàn chân 3 trái",
+		"b_fourth_metatarsal_bone_l": "Xương đốt bàn chân 4 trái",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Đốt xa ngón chân 5 trái",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Đốt xa ngón chân 1 trái",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Đốt xa ngón chân 4 trái",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Đốt xa ngón chân 2 trái",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Đốt xa ngón chân 3 trái",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Đốt giữa ngón chân 2 trái",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Đốt giữa ngón chân 3 trái",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Đốt giữa ngón chân 4 trái",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Đốt giữa ngón chân 5 trái",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Đốt gần ngón chân 1 trái",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Đốt gần ngón chân 2 trái",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Đốt gần ngón chân 3 trái",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Đốt gần ngón chân 4 trái",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Đốt gần ngón chân 5 trái",
+		"b_sesamoid_bones_of_foot_l": "Xương vừng bàn chân trái",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Đốt xa ngón tay 1 trái",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Đốt xa ngón tay 2 trái",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Đốt xa ngón tay 3 trái",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Đốt xa ngón tay 4 trái",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Đốt xa ngón tay 5 trái",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Đốt giữa ngón tay 2 trái",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Đốt giữa ngón tay 3 trái",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Đốt giữa ngón tay 4 trái",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Đốt giữa ngón tay 5 trái",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Đốt gần ngón tay 1 trái",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Đốt gần ngón tay 2 trái",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Đốt gần ngón tay 3 trái",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Đốt gần ngón tay 4 trái",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Đốt gần ngón tay 5 trái",
+		"b_first_metacarpal_bone_l": "Xương đốt bàn tay 1 trái",
+		"b_second_metacarpal_bone_l": "Xương đốt bàn tay 2 trái",
+		"b_third_metacarpal_bone_l": "Xương đốt bàn tay 3 trái",
+		"b_fourth_metacarpal_bone_l": "Xương đốt bàn tay 4 trái",
+		"b_fifth_metacarpal_bone_l": "Xương đốt bàn tay 5 trái",
+		"b_capitate_bone_l": "Xương cả trái",
+		"b_hamate_bone_l": "Xương móc trái",
+		"b_lunate_bone_l": "Xương nguyệt trái",
+		"b_pisiform_bone_l": "Xương đậu trái",
+		"b_scaphoid_bone_l": "Xương thuyền trái",
+		"b_trapezium_bone_l": "Xương thang trái",
+		"b_trapezoid_bone_l": "Xương thê trái",
+		"b_triquetrum_bone_l": "Xương tháp trái",
+		"b_scapula_l": "Xương bả vai trái",
+		"b_radius_l": "Xương quay trái",
+		"b_ulna_l": "Xương trụ trái",
+		"b_femur_l": "Xương đùi trái",
+		"b_hip_bone_l": "Xương chậu trái",
+		"b_tibia_l": "Xương chày trái",
+		"b_fibula_l": "Xương mác trái",
+		"b_eighth_rib_l": "Xương sườn 8 trái"
+	},
+	"notes": {
+		"tmj_capsule": {
+			"joins": "Xương thái dương với cổ xương hàm dưới.",
+			"does": "Bao quanh khớp hàm và chứa dịch bôi trơn của khớp."
+		},
+		"tmj_disc": {
+			"joins": "Nằm giữa lồi cầu xương hàm dưới và xương thái dương.",
+			"does": "Cho phép hàm vừa xoay như bản lề vừa trượt ra trước cùng một lúc; đĩa di chuyển theo lồi cầu khi bạn há miệng to.",
+			"injury": "Trượt ra trước khỏi vị trí (lệch đĩa khớp): đó là tiếng lách cách hoặc tiếng lục cục mà một số hàm phát ra khi há miệng."
+		},
+		"lateral_tm": {
+			"joins": "Cung gò má với cổ xương hàm dưới, ở mặt ngoài khớp.",
+			"does": "Dây chằng chính của khớp hàm. Ngăn hàm trượt ra sau và bị trật khớp.",
+			"injury": "Bị căng giãn do các cú đánh vào hàm hoặc do ngáp quá to."
+		},
+		"sphenomandibular": {
+			"joins": "Gai xương bướm với lưỡi hàm dưới, ở mặt trong hàm.",
+			"does": "Một dải lỏng giới hạn mức xương hàm dưới có thể hạ xuống.",
+			"injury": "Hiếm khi bị tổn thương. Dây thần kinh đi đến các răng dưới chạy giữa dây chằng này và xương hàm dưới, đúng chỗ nha sĩ tiêm thuốc để gây tê các răng đó."
+		},
+		"stylomandibular": {
+			"joins": "Mỏm trâm với góc xương hàm dưới.",
+			"does": "Một dải dày lên của mạc cổ, giới hạn mức hàm có thể trượt ra trước.",
+			"injury": "Hiếm khi bị tổn thương riêng lẻ."
+		},
+		"pterygospinous": {
+			"joins": "Mảnh ngoài mỏm chân bướm với gai xương bướm.",
+			"does": "Một dải nhỏ ở nền sọ; đôi khi hóa xương và chèn ép các nhánh của thần kinh hàm dưới."
+		},
+		"stylohyoid_lig": {
+			"joins": "Đỉnh mỏm trâm với sừng nhỏ xương móng.",
+			"does": "Treo xương móng vào hộp sọ, nhờ đó lưỡi và thanh quản có chỗ để treo vào.",
+			"injury": "Có thể hóa xương và gây đau họng khi nuốt hoặc khi quay đầu (hội chứng Eagle)."
+		},
+		"thyrohyoid_membrane": {
+			"joins": "Bờ trên sụn giáp với xương móng.",
+			"does": "Treo thanh quản vào xương móng và bịt kín khe giữa chúng; nhánh trong của thần kinh thanh quản trên và các mạch thanh quản trên xuyên qua màng này.",
+			"injury": "Hiếm khi bị tổn thương. Một túi khí từ thanh quản có thể phình ra qua màng này vào cổ (u nang hơi thanh quản thể ngoài)."
+		},
+		"median_thyrohyoid": {
+			"joins": "Điểm giữa bờ trên sụn giáp với xương móng.",
+			"does": "Dải dày ở giữa của màng giáp móng."
+		},
+		"lateral_thyrohyoid": {
+			"joins": "Sừng trên sụn giáp với sừng lớn xương móng.",
+			"does": "Bờ sau dày lên của màng giáp móng."
+		},
+		"median_cricothyroid": {
+			"joins": "Sụn nhẫn với bờ dưới sụn giáp.",
+			"does": "Đóng phần trước của khe giữa hai sụn, bên dưới dây thanh âm. Nó nằm ngay dưới da.",
+			"injury": "Vị trí được mở để tạo đường thở cấp cứu (mở màng nhẫn giáp) khi đường thở phía trên bị tắc."
+		},
+		"quadrangular_membrane": {
+			"joins": "Nắp thanh môn với sụn phễu.",
+			"does": "Một tấm màng bên trong thanh quản; bờ dưới tự do của nó là lõi của dây thanh giả."
+		},
+		"cricopharyngeal_lig": {
+			"joins": "Các sụn sừng, nằm trên đỉnh sụn phễu, với mặt sau sụn nhẫn và thành hầu.",
+			"does": "Một dải chun nhỏ buộc mặt sau thanh quản vào hầu nằm phía sau nó."
+		},
+		"all": {
+			"joins": "Mặt trước của mọi thân đốt sống và đĩa đệm, từ hộp sọ đến xương cùng.",
+			"does": "Ngăn cột sống ưỡn ra sau quá mức và giữ cho các đĩa đệm không phình ra trước.",
+			"injury": "Bị rách trong chấn thương kiểu roi quất (whiplash), khi cổ bị hất mạnh ra sau."
+		},
+		"pll": {
+			"joins": "Mặt sau các thân đốt sống và đĩa đệm, bên trong ống sống.",
+			"does": "Ngăn cột sống gập ra trước quá mức. Ở vùng thắt lưng dây chằng này hẹp, nên đĩa đệm thường thoát vị lệch sang một bên của nó.",
+			"injury": "Có thể dày lên hoặc hóa xương và chèn ép tủy sống."
+		},
+		"ligamenta_flava": {
+			"joins": "Các mảnh đốt sống kề nhau, mỗi tầng một đôi, ở mặt trong thành sau ống sống.",
+			"does": "Những dải chun màu vàng giúp duỗi thẳng cột sống sau khi bạn cúi ra trước và giữ cho thành sau của ống sống trơn nhẵn.",
+			"injury": "Có thể dày lên theo tuổi và chèn ép các dây thần kinh ở thắt lưng (hẹp ống sống)."
+		},
+		"interspinous": {
+			"joins": "Các mỏm gai kề nhau, mỗi dây nằm giữa một cặp.",
+			"does": "Giới hạn động tác cúi ra trước và giữ các mỏm gai thẳng hàng.",
+			"injury": "Bị bong gân hoặc rách khi lưng bị gập mạnh ra trước, như khi nâng vật nặng."
+		},
+		"supraspinous": {
+			"joins": "Đỉnh các mỏm gai từ C7 xuống đến xương cùng.",
+			"does": "Một thừng chắc chạy dọc giữa lưng, giới hạn động tác cúi ra trước.",
+			"injury": "Bị căng giãn khi nâng vật nặng mà lưng khom."
+		},
+		"nuchal": {
+			"joins": "Ụ chẩm ngoài của hộp sọ với mỏm gai C7.",
+			"does": "Nối tiếp dây chằng trên gai lên cổ: giới hạn động tác cúi cổ ra trước và tạo cho các cơ cổ một đường giữa để bám kéo.",
+			"injury": "Bị căng giãn trong chấn thương kiểu roi quất; là một nguồn gây đau cổ và đau đầu."
+		},
+		"iv_disc": {
+			"joins": "Nằm giữa các thân đốt sống kề nhau, từ C2 xuống đến xương cùng.",
+			"does": "Bộ phận giảm xóc và giữ khoảng cách: một vòng xơ dai bao quanh một lõi như thạch. Các đĩa đệm cho phép cột sống gập và xoay, và chiếm khoảng một phần tư chiều cao cột sống.",
+			"injury": "Thoát vị đĩa đệm (trượt đĩa đệm): lõi thạch đẩy xuyên qua vòng xơ và chèn ép một dây thần kinh, thường ở thắt lưng hoặc cổ."
+		},
+		"nucleus_pulposus": {
+			"joins": "Trung tâm của mỗi đĩa gian đốt sống.",
+			"does": "Lõi như thạch phân tán tải trọng ra khắp đĩa đệm. Nó mất nước dần theo tuổi, đó là một lý do khiến người ta thấp đi."
+		},
+		"sacrococcygeal": {
+			"joins": "Xương cùng với xương cụt.",
+			"does": "Một đĩa nhỏ cho phép xương cụt cử động một chút khi bạn ngồi xuống hoặc khi sinh con."
+		},
+		"intercornual": {
+			"joins": "Sừng cùng với sừng cụt.",
+			"does": "Những dải nhỏ ở mặt sau khớp cùng cụt."
+		},
+		"radiate_rib": {
+			"joins": "Chỏm mỗi xương sườn với các thân đốt sống và đĩa đệm mà nó tựa vào.",
+			"does": "Tỏa hình quạt trên mặt trước khớp để giữ chỏm sườn tại chỗ.",
+			"injury": "Bị bong gân khi vặn người mạnh hoặc ho mạnh; một nguyên nhân gây đau nhói cạnh cột sống."
+		},
+		"intraarticular_rib": {
+			"joins": "Mào chỏm sườn với đĩa gian đốt sống.",
+			"does": "Chia khớp chỏm sườn làm hai. Các xương sườn 1, 10, 11 và 12, vốn chỉ tiếp khớp với một đốt sống, không có dây chằng này."
+		},
+		"costotransverse": {
+			"joins": "Mỗi xương sườn với mỏm ngang của đốt sống tương ứng.",
+			"does": "Ở hầu hết các xương sườn là ba dải giữ xương sườn vào mỏm ngang trong khi xương sườn chuyển động lúc thở.",
+			"injury": "Bị bong gân khi ngã kèm vặn người; một nguyên nhân gây đau khi hít thở sâu."
+		},
+		"ext_intercostal_membrane": {
+			"joins": "Các xương sườn kề nhau, ở phía trước mỗi khoang gian sườn.",
+			"does": "Ở gần xương ức, thay cho cơ gian sườn ngoài dưới dạng một tấm màng mỏng."
+		},
+		"int_intercostal_membrane": {
+			"joins": "Các xương sườn kề nhau, ở phía sau mỗi khoang gian sườn.",
+			"does": "Ở gần cột sống, thay cho cơ gian sườn trong dưới dạng một tấm màng mỏng."
+		},
+		"ant_si": {
+			"joins": "Mặt trước xương cùng với xương cánh chậu.",
+			"does": "Mỏng nhất trong các dây chằng cùng chậu: một chỗ dày lên của bao khớp ở phía trước.",
+			"injury": "Bị bong gân khi sinh con và khi ngã đập mông; đau khớp cùng chậu thường được cảm thấy ở phần dưới của lưng."
+		},
+		"post_si": {
+			"joins": "Mặt sau xương cùng với mặt sau xương cánh chậu.",
+			"does": "Giữ xương cùng từ phía sau, chống lại trọng lượng cơ thể vốn có xu hướng làm nó nghiêng ra trước.",
+			"injury": "Bị căng giãn khi mang thai, khi ngã và khi nâng vật nặng."
+		},
+		"interosseous_si": {
+			"joins": "Lấp đầy khe phía sau khớp cùng chậu, giữa xương cùng và xương cánh chậu.",
+			"does": "Một trong những dây chằng chắc nhất cơ thể: treo xương cùng, và do đó cả cột sống, vào hai xương chậu.",
+			"injury": "Hiếm khi bị rách, trừ trong gãy khung chậu do chấn thương năng lượng cao."
+		},
+		"sacrotuberous": {
+			"joins": "Xương cùng và xương cụt với ụ ngồi (chỗ xương tì xuống khi ngồi).",
+			"does": "Ngăn phần dưới xương cùng nghiêng ra sau. Cùng với dây chằng cùng gai, nó biến các khuyết ngồi thành lỗ (lỗ ngồi) cho thần kinh và mạch máu đi qua.",
+			"injury": "Thần kinh thẹn có thể bị kẹt giữa dây chằng này và dây chằng cùng gai, gây đau khi ngồi."
+		},
+		"sacrospinous": {
+			"joins": "Xương cùng và xương cụt với gai ngồi.",
+			"does": "Cùng với dây chằng cùng ụ ngồi, ngăn xương cùng nghiêng. Thần kinh thẹn vòng quanh nó.",
+			"injury": "Được dùng làm điểm neo trong phẫu thuật sàn chậu; hiếm khi bị rách."
+		},
+		"iliolumbar": {
+			"joins": "Mỏm ngang L5 với mào chậu.",
+			"does": "Neo phần dưới cùng của cột sống vào khung chậu, ngăn L5 trượt ra trước.",
+			"injury": "Bị căng giãn khi cúi và vặn người; có thể là nguồn gây đau thắt lưng ngay phía trên mào chậu."
+		},
+		"pubic_symphysis": {
+			"joins": "Hai xương mu, ở phía trước khung chậu.",
+			"does": "Một khớp sụn cử động được vài milimét, để khung chậu có thể hấp thụ chấn động và giãn rộng khi sinh con.",
+			"injury": "Lỏng ra và gây đau khi mang thai (rối loạn chức năng khớp mu); bị viêm do dùng quá mức trong các môn thể thao có nhiều động tác đá và chạy (viêm xương mu)."
+		},
+		"interpubic_disc": {
+			"joins": "Nằm giữa hai xương mu.",
+			"does": "Tấm đệm sụn sợi của khớp mu."
+		},
+		"superior_pubic": {
+			"joins": "Hai xương mu, dọc bờ trên khớp mu.",
+			"does": "Gia cố phần trên của khớp mu."
+		},
+		"inferior_pubic": {
+			"joins": "Bờ dưới của hai xương mu.",
+			"does": "Một vòm dày bên dưới khớp mu; tạo nên đỉnh của cung mu."
+		},
+		"obturator_membrane": {
+			"joins": "Vành lỗ bịt, lỗ lớn trên xương chậu.",
+			"does": "Đóng kín lỗ này, chỉ chừa một ống nhỏ ở phía trên cho thần kinh và mạch máu bịt đi qua. Cơ bám vào cả hai mặt của màng.",
+			"injury": "Hiếm khi bị tổn thương; một quai ruột có thể chui qua ống này (thoát vị bịt)."
+		},
+		"sc_capsule": {
+			"joins": "Xương ức và sụn sườn 1 với đầu trong xương đòn.",
+			"does": "Bao quanh khớp xương duy nhất giữa tay và thân mình."
+		},
+		"ant_sc": {
+			"joins": "Xương ức với đầu trong xương đòn, ở phía trước.",
+			"does": "Làm dày mặt trước bao khớp; ngăn xương đòn trượt ra trước.",
+			"injury": "Bị bong gân khi ngã đập vai; nếu rách, xương đòn có thể trật ra trước, là hướng trật thường gặp hơn và ít nguy hiểm hơn."
+		},
+		"post_sc": {
+			"joins": "Xương ức với đầu trong xương đòn, ở phía sau.",
+			"does": "Làm dày mặt sau bao khớp; ngăn xương đòn trượt ra sau về phía khí quản."
+		},
+		"interclavicular": {
+			"joins": "Đầu trong của hai xương đòn, vắt ngang bờ trên xương ức.",
+			"does": "Giữ đầu trong của các xương đòn ở vị trí thấp khi vai trĩu xuống dưới sức nặng.",
+			"injury": "Bị căng giãn khi xách vật nặng bằng tay."
+		},
+		"costoclavicular": {
+			"joins": "Xương sườn 1 và sụn sườn của nó với mặt dưới xương đòn.",
+			"does": "Điểm neo chính của khớp ức đòn: ngăn xương đòn bị nhấc lên khỏi xương sườn.",
+			"injury": "Bị bong gân khi ngã chống tay duỗi thẳng."
+		},
+		"sc_disc": {
+			"joins": "Chia khớp ức đòn làm hai, giữa xương đòn và xương ức.",
+			"does": "Cho phép khớp hoạt động như một khớp chỏm cầu và ngăn xương đòn bị dồn ép vào xương ức."
+		},
+		"ac_lig": {
+			"joins": "Mỏm cùng vai với đầu ngoài xương đòn, ở phía trên khớp.",
+			"does": "Giữ khớp cùng đòn (khớp AC) liền khối; ngăn xương đòn trượt ra trước và ra sau trên mỏm cùng vai.",
+			"injury": "Dây chằng đầu tiên bị rách trong trật khớp cùng đòn (ngã đập đỉnh vai)."
+		},
+		"ac_capsule": {
+			"joins": "Mỏm cùng vai với đầu ngoài xương đòn.",
+			"does": "Bao quanh khớp trượt nhỏ ở đỉnh vai."
+		},
+		"ac_disc": {
+			"joins": "Nằm bên trong khớp cùng đòn.",
+			"does": "Một tấm đệm sụn sợi nhỏ, thường không hoàn chỉnh."
+		},
+		"coracoclavicular": {
+			"joins": "Mỏm quạ với mặt dưới xương đòn.",
+			"does": "Điểm neo chính giữa xương đòn và xương bả vai: treo xương bả vai và cánh tay vào xương đòn.",
+			"injury": "Bị rách trong trật khớp cùng đòn nặng: cánh tay và xương bả vai sa xuống, nên đầu xương đòn nhô lên thành một bậc nhìn thấy được."
+		},
+		"conoid": {
+			"joins": "Mỏm quạ với củ nón của xương đòn.",
+			"does": "Phần trong, hình nón, của dây chằng quạ đòn."
+		},
+		"trapezoid": {
+			"joins": "Mỏm quạ với đường thang của xương đòn.",
+			"does": "Phần ngoài, dẹt, của dây chằng quạ đòn."
+		},
+		"coracoacromial": {
+			"joins": "Mỏm quạ với mỏm cùng vai, cả hai đều thuộc xương bả vai.",
+			"does": "Một dây chằng nối hai phần của cùng một xương: tạo thành mái che trên khớp vai, ngăn chỏm xương cánh tay di chuyển lên trên.",
+			"injury": "Các gân chóp xoay có thể cọ vào nó từ bên dưới (hội chứng chèn ép); đôi khi được cắt trong phẫu thuật."
+		},
+		"sup_transverse_scapular": {
+			"joins": "Bắc ngang qua khuyết vai ở bờ trên xương bả vai.",
+			"does": "Biến khuyết vai thành một đường hầm: thần kinh trên vai chạy bên dưới nó, động mạch trên vai chạy bên trên.",
+			"injury": "Có thể chèn ép dây thần kinh, làm yếu các cơ nâng cánh tay sang ngang và xoay cánh tay ra ngoài."
+		},
+		"inf_transverse_scapular": {
+			"joins": "Gai vai với vành ổ chảo.",
+			"does": "Một dải mỏng mà thần kinh trên vai luồn bên dưới trên đường đến cơ dưới gai."
+		},
+		"gh_capsule": {
+			"joins": "Vành ổ chảo với cổ xương cánh tay.",
+			"does": "Đủ lỏng để vai cử động rộng hơn bất kỳ khớp nào khác, cũng vì thế mà vai là khớp bị trật thường gặp nhất.",
+			"injury": "Dày lên và co rút trong bệnh vai đông cứng; bị giãn hoặc rách khi trật khớp."
+		},
+		"glenohumeral_ligs": {
+			"joins": "Vành ổ chảo với cổ xương cánh tay, ở phía trước.",
+			"does": "Ba chỗ dày lên ở mặt trước bao khớp, giữ cho vai không bị trượt ra trước.",
+			"injury": "Bị giãn hoặc rách trong trật khớp vai ra trước."
+		},
+		"sup_gh": {
+			"joins": "Phần trên ổ chảo với củ bé xương cánh tay.",
+			"does": "Ngăn chỏm xương cánh tay trượt xuống khỏi ổ chảo khi cánh tay buông thõng bên người."
+		},
+		"mid_gh": {
+			"joins": "Mặt trước ổ chảo với củ bé.",
+			"does": "Ngăn chỏm xương cánh tay trượt ra trước khi cánh tay được nâng lên một phần sang ngang."
+		},
+		"inf_gh": {
+			"joins": "Phần dưới trước của ổ chảo với cổ xương cánh tay.",
+			"does": "Chắc nhất trong ba dây: giữ chỏm xương cánh tay trong ổ khi cánh tay giơ lên và xoay ra ngoài, tức tư thế ném."
+		},
+		"coracohumeral": {
+			"joins": "Mỏm quạ với củ lớn xương cánh tay.",
+			"does": "Gia cố phần trên bao khớp và giữ cánh tay chống lại trọng lực khi tay buông thõng bên người.",
+			"injury": "Dày lên trong bệnh vai đông cứng, khiến cánh tay không xoay ra ngoài được."
+		},
+		"transverse_humeral": {
+			"joins": "Củ lớn với củ bé xương cánh tay.",
+			"does": "Bắc qua rãnh gian củ để giữ gân đầu dài cơ nhị đầu nằm trong rãnh.",
+			"injury": "Nếu dây chằng này rách, gân cơ nhị đầu có thể trượt ra trượt vào rãnh của nó."
+		},
+		"glenoid_labrum": {
+			"joins": "Vành ổ chảo.",
+			"does": "Một gờ sụn sợi làm sâu thêm ổ chảo nông của vai và là chỗ neo cho gân cơ nhị đầu và các dây chằng ổ chảo cánh tay.",
+			"injury": "Bị rách khi trật khớp (rách Bankart) và ở người hay ném (rách SLAP)."
+		},
+		"elbow_capsule": {
+			"joins": "Đầu dưới xương cánh tay với xương trụ và dây chằng vòng.",
+			"does": "Bao cả ba khớp của khuỷu trong cùng một ổ khớp."
+		},
+		"ucl_elbow": {
+			"joins": "Mỏm trên lồi cầu trong xương cánh tay với xương trụ.",
+			"does": "Giữ mặt trong khuỷu liền khối, chống lại các lực đẩy cẳng tay ra ngoài, như khi ném.",
+			"injury": "Bị rách do ném lặp đi lặp lại; được tái tạo bằng mảnh ghép gân trong phẫu thuật Tommy John."
+		},
+		"rcl_elbow": {
+			"joins": "Mỏm trên lồi cầu ngoài xương cánh tay với dây chằng vòng.",
+			"does": "Giữ mặt ngoài khuỷu liền khối, chống lại các lực đẩy cẳng tay vào trong.",
+			"injury": "Bị rách khi trật khớp khuỷu; một nguyên nhân khiến khuỷu lỏng, kêu lách cách hoặc kêu lục cục."
+		},
+		"annular": {
+			"joins": "Bờ trước với bờ sau khuyết quay của xương trụ, thành một vòng quanh chỏm xương quay.",
+			"does": "Giữ chỏm xương quay áp vào xương trụ trong khi nó xoay, để bạn có thể lật lòng bàn tay lên và xuống.",
+			"injury": "Ở trẻ nhỏ, chỏm xương quay trượt ra một phần khỏi dây chằng này khi cánh tay bị kéo mạnh (bán trật chỏm xương quay, còn gọi là khuỷu tay kéo)."
+		},
+		"quadrate": {
+			"joins": "Cổ xương quay với xương trụ, bên dưới dây chằng vòng.",
+			"does": "Một dải nhỏ giới hạn mức xương quay có thể xoay."
+		},
+		"oblique_cord": {
+			"joins": "Xương trụ, bên dưới khuyết quay, với xương quay ngay dưới lồi củ quay.",
+			"does": "Một dải mỏng có các thớ chạy ngược chiều với thớ của màng gian cốt; vai trò của nó không đáng kể."
+		},
+		"iom_forearm": {
+			"joins": "Thân xương quay và xương trụ, dọc suốt chiều dài của chúng.",
+			"does": "Buộc hai xương cẳng tay với nhau và truyền tải trọng từ bàn tay (qua xương quay) lên xương trụ và khuỷu.",
+			"injury": "Bị rách cùng với gãy chỏm xương quay khi ngã chống tay mạnh, khiến xương quay trượt lên về phía khuỷu (tổn thương Essex-Lopresti)."
+		},
+		"druj_disc": {
+			"joins": "Bờ xương quay với nền mỏm trâm xương trụ.",
+			"does": "Một tấm sụn sợi hình tam giác làm đệm cho phía ngón út của cổ tay và giữ xương quay và xương trụ với nhau khi cẳng tay xoay.",
+			"injury": "Bị rách khi ngã chống tay hoặc khi vặn xoắn như vắt khăn; một nguyên nhân kinh điển gây đau ở phía ngón út của cổ tay."
+		},
+		"palmar_radioulnar": {
+			"joins": "Bờ trước của xương quay và xương trụ ở cổ tay.",
+			"does": "Làm vững khớp quay trụ dưới, nhất là khi lòng bàn tay ngửa lên."
+		},
+		"dorsal_radioulnar": {
+			"joins": "Bờ sau của xương quay và xương trụ ở cổ tay.",
+			"does": "Làm vững khớp quay trụ dưới, nhất là khi lòng bàn tay úp xuống."
+		},
+		"radiocarpal_capsule": {
+			"joins": "Đầu dưới xương quay và xương trụ với hàng xương cổ tay thứ nhất.",
+			"does": "Bao quanh khớp cổ tay chính."
+		},
+		"palmar_radiocarpal": {
+			"joins": "Mặt trước xương quay với xương thuyền, xương nguyệt và xương cả.",
+			"does": "Những dải dày ở phía gan tay của bao khớp, căng lên khi cổ tay ngửa ra sau, như khi chống đẩy.",
+			"injury": "Bị bong gân khi ngã chống tay duỗi thẳng."
+		},
+		"radioscaphocapitate": {
+			"joins": "Mỏm trâm xương quay với xương thuyền và xương cả.",
+			"does": "Dải võng mà xương thuyền xoay trên đó."
+		},
+		"radiocapitate": {
+			"joins": "Xương quay với xương cả.",
+			"does": "Một trong các dải quay cổ tay gan tay."
+		},
+		"dorsal_radiocarpal": {
+			"joins": "Mặt sau xương quay với xương nguyệt và xương tháp.",
+			"does": "Làm dày mặt sau bao khớp; căng lên khi cổ tay gập ra trước.",
+			"injury": "Bị bong gân khi ngã với cổ tay gập ra trước."
+		},
+		"rcl_wrist": {
+			"joins": "Mỏm trâm xương quay với xương thuyền.",
+			"does": "Đỡ phía ngón cái của cổ tay, chống lại động tác nghiêng về phía ngón út.",
+			"injury": "Bị bong gân khi ngã chống tay; đau ở vùng này cũng có thể là do gãy xương thuyền."
+		},
+		"ucl_wrist": {
+			"joins": "Mỏm trâm xương trụ với xương tháp và xương đậu.",
+			"does": "Đỡ phía ngón út của cổ tay, chống lại động tác nghiêng về phía ngón cái.",
+			"injury": "Bị bong gân khi ngã và trong các môn thể thao dùng vợt."
+		},
+		"palmar_ulnocarpal": {
+			"joins": "Xương trụ và phức hợp sụn sợi tam giác (TFCC) với xương nguyệt, xương tháp, xương cả và xương đậu.",
+			"does": "Treo phía ngón út của cổ tay vào xương trụ; là một phần của TFCC.",
+			"injury": "Bị rách cùng với TFCC khi ngã kèm vặn xoắn."
+		},
+		"ulnolunate": {
+			"joins": "Xương trụ với xương nguyệt.",
+			"does": "Một phần của dây chằng trụ cổ tay gan tay."
+		},
+		"ulnotriquetral": {
+			"joins": "Xương trụ với xương tháp.",
+			"does": "Một phần của dây chằng trụ cổ tay gan tay."
+		},
+		"ulnocapitate": {
+			"joins": "Xương trụ với xương cả.",
+			"does": "Nông nhất trong các dải trụ cổ tay gan tay."
+		},
+		"ulnopisiform": {
+			"joins": "Xương trụ với xương đậu.",
+			"does": "Một dải nhỏ của dây chằng trụ cổ tay gan tay."
+		},
+		"dorsal_ulnocarpal": {
+			"joins": "Mặt sau xương trụ với xương tháp.",
+			"does": "Làm vững mặt sau phía ngón út của cổ tay."
+		},
+		"radiate_carpal": {
+			"joins": "Chỏm xương cả với các xương xung quanh.",
+			"does": "Tỏa hình quạt ngang qua mặt gan tay của các xương cổ tay."
+		},
+		"dorsal_intercarpal": {
+			"joins": "Mặt sau các xương cổ tay, vắt ngang qua hai hàng.",
+			"does": "Giữ các xương cổ tay với nhau từ phía sau; dây chằng gian cổ tay mu tay chạy từ xương tháp vắt ngang sang xương thuyền.",
+			"injury": "Bị bong gân khi ngã với cổ tay gập ra trước."
+		},
+		"dorsal_intercarpal_lig": {
+			"joins": "Xương tháp với xương nguyệt, xương thuyền và xương thang, vắt ngang mặt sau cổ tay.",
+			"does": "Dây chằng chính vắt ngang mặt sau các xương cổ tay."
+		},
+		"dorsal_scaphotriquetral": {
+			"joins": "Xương thuyền với xương tháp, vắt ngang mặt sau cổ tay.",
+			"does": "Đỡ hàng xương cổ tay thứ nhất từ phía sau."
+		},
+		"palmar_intercarpal": {
+			"joins": "Mặt gan tay của các xương cổ tay, vắt ngang và nằm giữa hai hàng.",
+			"does": "Một mạng lưới các dải ngắn giữ các xương cổ tay với nhau từ phía gan tay.",
+			"injury": "Bị bong gân khi ngã chống tay."
+		},
+		"palmar_capitohamate": {
+			"joins": "Xương cả với xương móc, ở phía gan tay.",
+			"does": "Một phần của mạng lưới gian cổ tay gan tay."
+		},
+		"palmar_lunotriquetral": {
+			"joins": "Xương nguyệt với xương tháp, ở phía gan tay.",
+			"does": "Một phần của mạng lưới gian cổ tay gan tay."
+		},
+		"palmar_scaphotriquetral": {
+			"joins": "Xương thuyền với xương tháp, ở phía gan tay.",
+			"does": "Đỡ hàng xương cổ tay thứ nhất từ phía gan tay."
+		},
+		"palmar_trapezoideocapitate": {
+			"joins": "Xương thê với xương cả, ở phía gan tay.",
+			"does": "Một phần của mạng lưới gian cổ tay gan tay."
+		},
+		"pisotriquetral": {
+			"joins": "Xương đậu với xương tháp.",
+			"does": "Giữ xương đậu áp vào xương tháp, tại chỗ cơ gấp cổ tay trụ kéo vào nó."
+		},
+		"scaphocapitate": {
+			"joins": "Xương thuyền với xương cả, ở phía gan tay.",
+			"does": "Một phần của mạng lưới gian cổ tay gan tay."
+		},
+		"stt_lig": {
+			"joins": "Xương thuyền với xương thang và xương thê.",
+			"does": "Làm vững đầu xa của xương thuyền."
+		},
+		"triquetrocapitate": {
+			"joins": "Xương tháp với xương cả, ở phía gan tay.",
+			"does": "Một phần của mạng lưới gian cổ tay gan tay."
+		},
+		"triquetrohamate": {
+			"joins": "Xương tháp với xương móc, ở phía gan tay.",
+			"does": "Một phần của mạng lưới gian cổ tay gan tay."
+		},
+		"interosseous_intercarpal": {
+			"joins": "Các xương cổ tay kề nhau trong cùng một hàng, giữa các mặt đối diện của chúng.",
+			"does": "Những dây chằng ngắn, sâu buộc các xương trong mỗi hàng cổ tay lại với nhau.",
+			"injury": "Dây chằng thuyền nguyệt bị rách khi ngã chống tay; khi đó xương thuyền và xương nguyệt dần tách xa nhau."
+		},
+		"scapholunate": {
+			"joins": "Xương thuyền với xương nguyệt.",
+			"does": "Bộ phận làm vững chính của hàng xương cổ tay thứ nhất: giữ cho xương thuyền và xương nguyệt cử động cùng nhau.",
+			"injury": "Bị rách khi ngã chống tay duỗi thẳng; trên phim X-quang, khe hở mở ra giữa hai xương là dấu hiệu Terry Thomas."
+		},
+		"lunotriquetral_io": {
+			"joins": "Xương nguyệt với xương tháp.",
+			"does": "Giữ đầu phía ngón út của hàng thứ nhất liền khối."
+		},
+		"capitohamate_io": {
+			"joins": "Xương cả với xương móc.",
+			"does": "Giữ hàng thứ hai liền khối ở phía ngón út."
+		},
+		"trapeziotrapezoidal_io": {
+			"joins": "Xương thang với xương thê.",
+			"does": "Giữ hàng thứ hai liền khối ở phía ngón cái."
+		},
+		"trapezoideocapitate_io": {
+			"joins": "Xương thê với xương cả.",
+			"does": "Giữ phần giữa của hàng thứ hai liền khối."
+		},
+		"pisiform_ligs": {
+			"joins": "Xương đậu với xương móc và với xương đốt bàn tay 5.",
+			"does": "Truyền lực kéo của cơ gấp cổ tay trụ qua xương đậu vào bàn tay."
+		},
+		"pisohamate": {
+			"joins": "Xương đậu với móc của xương móc.",
+			"does": "Nối tiếp gân cơ gấp cổ tay trụ vào bàn tay."
+		},
+		"pisometacarpal": {
+			"joins": "Xương đậu với nền xương đốt bàn tay 5.",
+			"does": "Nối tiếp gân cơ gấp cổ tay trụ vào bàn tay."
+		},
+		"cmc_ligs": {
+			"joins": "Hàng xương cổ tay thứ hai với nền các xương đốt bàn tay, ở mặt trước và mặt sau.",
+			"does": "Cố định chắc các xương đốt bàn tay 2 và 3, phần trung tâm vững chắc của bàn tay. Xương đốt bàn tay 4 và 5 cử động được một chút để khum lòng bàn tay; các dây chằng của ngón cái lỏng nhất, để ngón cái có thể đưa ngang qua lòng bàn tay.",
+			"injury": "Hay bị tổn thương nhất ở nền ngón cái: bong gân, và hao mòn theo thời gian (thoái hóa khớp nền ngón cái)."
+		},
+		"dorsal_cmc": {
+			"joins": "Các xương cổ tay với mặt sau nền các xương đốt bàn tay.",
+			"does": "Giữ các xương đốt bàn tay vào cổ tay từ phía sau."
+		},
+		"palmar_cmc": {
+			"joins": "Các xương cổ tay với mặt gan tay của nền các xương đốt bàn tay.",
+			"does": "Giữ các xương đốt bàn tay vào cổ tay từ phía gan tay."
+		},
+		"intermetacarpal": {
+			"joins": "Nền các xương đốt bàn tay 2 đến 5 với nhau.",
+			"does": "Buộc nền các xương đốt bàn tay với nhau, xương nọ cạnh xương kia.",
+			"injury": "Bị rách trong chấn thương dập nát và gãy xương đốt bàn tay."
+		},
+		"dorsal_metacarpal": {
+			"joins": "Mặt sau nền các xương đốt bàn tay.",
+			"does": "Một phần của các dây chằng gian đốt bàn tay."
+		},
+		"palmar_metacarpal": {
+			"joins": "Mặt gan tay của nền các xương đốt bàn tay.",
+			"does": "Một phần của các dây chằng gian đốt bàn tay."
+		},
+		"interosseous_metacarpal": {
+			"joins": "Các mặt đối diện của nền các xương đốt bàn tay.",
+			"does": "Những dải sâu nằm giữa nền các xương đốt bàn tay."
+		},
+		"deep_transverse_metacarpal": {
+			"joins": "Chỏm các xương đốt bàn tay 2 đến 5, vắt ngang lòng bàn tay.",
+			"does": "Giữ các khớp gốc ngón tay sát nhau để các ngón không thể xòe rộng ra ở lòng bàn tay.",
+			"injury": "Hiếm khi bị rách. Nó buộc xương đốt bàn tay 3 và 4 vào các xương ở cả hai bên, nên khi gãy hai xương này ít bị ngắn lại hơn."
+		},
+		"mcp_capsules": {
+			"joins": "Chỏm các xương đốt bàn tay với nền đốt gần của các ngón tay.",
+			"does": "Bao quanh các khớp gốc ngón tay."
+		},
+		"collateral_mcp": {
+			"joins": "Hai bên chỏm mỗi xương đốt bàn tay với nền đốt gần của ngón tương ứng.",
+			"does": "Lỏng khi các ngón duỗi thẳng và căng khi các khớp gốc ngón gập, vì vậy nẹp bàn tay giữ các khớp gốc ngón ở tư thế gập: khi đó các dây chằng không thể co ngắn lại.",
+			"injury": "Dây chằng bên trụ của ngón cái bị rách khi ngón cái bị bẻ dạng ra xa bàn tay, như do gậy trượt tuyết (ngón cái của người trượt tuyết hay của người gác rừng)."
+		},
+		"pip_capsules_hand": {
+			"joins": "Đốt gần với đốt giữa của các ngón tay.",
+			"does": "Bao quanh các khớp giữa của ngón tay."
+		},
+		"dip_capsules_hand": {
+			"joins": "Đốt giữa với đốt xa của các ngón tay.",
+			"does": "Bao quanh các khớp đầu ngón tay."
+		},
+		"collateral_ip_hand": {
+			"joins": "Hai bên của mỗi khớp ngón tay.",
+			"does": "Biến các khớp ngón tay thành bản lề thuần túy: không lắc sang hai bên.",
+			"injury": "Bị bong gân khi một ngón tay bị bẻ nghiêng sang bên do bóng đập hoặc do ngã (chọc ngón tay)."
+		},
+		"palmar_ip_hand": {
+			"joins": "Mặt gan tay của mỗi khớp ngón tay.",
+			"does": "Những tấm dày ngăn các khớp ngón tay gập ngược ra sau.",
+			"injury": "Bị rách khi một ngón tay bị bẻ ngược mạnh ra sau, thường kèm một mảnh xương nhỏ bị bong ra."
+		},
+		"hip_capsule": {
+			"joins": "Vành ổ cối với cổ xương đùi.",
+			"does": "Một ống bọc dày, chắc nhất ở phía trước, giữ chỏm khớp trong ổ cối sâu. Các thớ xoắn ốc căng lên khi bạn đứng thẳng.",
+			"injury": "Co rút và cứng lại trong viêm khớp hông; bị rách khi trật khớp."
+		},
+		"iliofemoral": {
+			"joins": "Xương cánh chậu, ngay dưới gai chậu trước dưới, với đường gian mấu của xương đùi.",
+			"does": "Dây chằng chắc nhất cơ thể: cho phép bạn đứng thẳng mà cơ chỉ phải gắng sức ít, nhờ khóa khớp hông không cho duỗi ra sau.",
+			"injury": "Hiếm khi bị rách; tư thế xoạc dọc kéo giãn nó ở bên chân phía sau."
+		},
+		"iliofemoral_desc": {
+			"joins": "Xương cánh chậu với đầu dưới đường gian mấu.",
+			"does": "Nhánh trong, gần thẳng đứng hơn, của chữ Y."
+		},
+		"iliofemoral_trans": {
+			"joins": "Xương cánh chậu với đầu trên đường gian mấu.",
+			"does": "Nhánh ngoài, gần nằm ngang hơn, của chữ Y."
+		},
+		"pubofemoral": {
+			"joins": "Phần mu của vành ổ cối với phần dưới cổ xương đùi.",
+			"does": "Ngăn khớp hông dạng ra ngang quá xa hoặc duỗi ra sau quá xa.",
+			"injury": "Bị kéo giãn khi xoạc ngang và khi đứng dạng chân rất rộng."
+		},
+		"ischiofemoral": {
+			"joins": "Xương ngồi, phía sau ổ cối, với cổ xương đùi.",
+			"does": "Dây chằng duy nhất ở mặt sau khớp hông: xoắn ốc lên trên để giới hạn động tác duỗi ra sau và xoay vào trong.",
+			"injury": "Bị kéo giãn khi trật khớp hông, vốn thường trật ra sau."
+		},
+		"lig_head_femur": {
+			"joins": "Khuyết của ổ cối với hố trên chỏm xương đùi.",
+			"does": "Góp phần rất ít vào độ vững của khớp hông, nhưng mang một động mạch nhỏ đến chỏm xương đùi.",
+			"injury": "Bị rách khi trật khớp; một nguyên nhân gây đau sâu trong khớp hông được phát hiện khi nội soi khớp."
+		},
+		"acetabular_labrum": {
+			"joins": "Vành ổ cối.",
+			"does": "Một gờ sụn sợi làm sâu thêm ổ cối, ôm lấy chỏm xương đùi và giữ kín dịch khớp bên trong.",
+			"injury": "Bị rách do bị kẹp (hội chứng chạm đùi – ổ cối), do các môn thể thao có động tác vặn xoắn và do ổ cối nông (loạn sản khớp hông): một nguyên nhân gây đau háng và tiếng lách cách."
+		},
+		"transverse_acetabular": {
+			"joins": "Hai đầu của khuyết ổ cối, ở phía dưới.",
+			"does": "Hoàn chỉnh vành ổ cối ở chỗ xương để hở, và cho mạch máu đi vào khớp.",
+			"injury": "Hiếm khi bị tổn thương."
+		},
+		"frenula_capsulae": {
+			"joins": "Các nếp gấp của bao khớp hông dọc theo cổ xương đùi.",
+			"does": "Dẫn các mạch máu nuôi chỏm xương đùi chạy dọc theo cổ xương đùi."
+		},
+		"knee_capsule": {
+			"joins": "Đầu dưới xương đùi với đầu trên xương chày và xương bánh chè.",
+			"does": "Bao quanh khớp lớn nhất cơ thể. Ở phía trước, gân cơ tứ đầu đùi, xương bánh chè và dây chằng bánh chè thế chỗ cho bao khớp; ở hai bên và phía sau, bao khớp dày lên.",
+			"injury": "Chứa đầy dịch sau nhiều loại chấn thương gối (tràn dịch khớp)."
+		},
+		"acl": {
+			"joins": "Mặt sau lồi cầu ngoài xương đùi với phía trước mâm chày.",
+			"does": "Ngăn xương chày trượt ra trước bên dưới xương đùi và hạn chế động tác vặn xoắn.",
+			"injury": "Chấn thương gối nổi tiếng nhất: bị rách khi xoay người trên bàn chân đang trụ hoặc khi tiếp đất mạnh, thường kèm một tiếng “bụp” và gối sưng."
+		},
+		"pcl": {
+			"joins": "Lồi cầu trong xương đùi với phía sau mâm chày.",
+			"does": "Ngăn xương chày trượt ra sau bên dưới xương đùi. Chắc hơn ACL.",
+			"injury": "Bị rách khi ống chân đập vào táp-lô xe hoặc xuống đất trong lúc gối đang gập."
+		},
+		"tibial_collateral": {
+			"joins": "Mỏm trên lồi cầu trong xương đùi với phần trên mặt trong xương chày.",
+			"does": "Đỡ mặt trong gối, chống lại các lực đẩy gối vào trong (valgus). Phần sâu của nó dính vào sụn chêm trong.",
+			"injury": "Chấn thương dây chằng gối thường gặp nhất, thường do một cú va đập vào mặt ngoài gối. Đôi khi bị rách cùng với ACL và một sụn chêm."
+		},
+		"tcl_superficial": {
+			"joins": "Mỏm trên lồi cầu trong với xương chày, ở thấp hẳn bên dưới khe khớp.",
+			"does": "Dải dài, chắc, thường được gọi là MCL."
+		},
+		"tcl_deep": {
+			"joins": "Xương đùi và xương chày với sụn chêm trong nằm giữa chúng.",
+			"does": "Các thớ ngắn buộc sụn chêm trong vào cả hai xương."
+		},
+		"fcl": {
+			"joins": "Mỏm trên lồi cầu ngoài xương đùi với chỏm xương mác.",
+			"does": "Một thừng ở mặt ngoài gối, chống lại các lực đẩy gối ra ngoài (varus). Không dính vào sụn chêm ngoài.",
+			"injury": "Bị rách do một cú va đập vào mặt trong gối; ít gặp hơn rách MCL."
+		},
+		"medial_meniscus": {
+			"joins": "Nằm trên nửa trong của mâm chày, hình chữ C.",
+			"does": "Phân tán tải trọng giữa xương đùi và xương chày, làm sâu thêm mâm chày nông và hấp thụ chấn động. Dính vào MCL, nên nó ít di động hơn và dễ bị kẹt hơn.",
+			"injury": "Sụn gối bị rách thường gặp nhất: do xoay người trên bàn chân đang trụ, hoặc do hao mòn theo tuổi. Một vạt rách có thể làm gối bị kẹt cứng hoặc bị vướng."
+		},
+		"lateral_meniscus": {
+			"joins": "Nằm trên nửa ngoài của mâm chày, gần như một vòng tròn khép kín.",
+			"does": "Phân tán tải trọng và làm sâu thêm nửa ngoài mâm chày; di động hơn sụn chêm trong, nên ít bị rách hơn.",
+			"injury": "Bị rách trong các chấn thương do vặn xoắn; ở một số người, sụn chêm có dạng đĩa (đĩa đặc) và dễ rách hơn."
+		},
+		"transverse_knee": {
+			"joins": "Sừng trước của hai sụn chêm.",
+			"does": "Nối hai sụn chêm ở phía trước để chúng di chuyển cùng nhau.",
+			"injury": "Hiếm khi bị tổn thương riêng lẻ."
+		},
+		"meniscotibial": {
+			"joins": "Bờ ngoài của các sụn chêm với vành xương chày.",
+			"does": "Những thớ bao khớp ngắn neo các sụn chêm vào xương chày và cho phép chúng trượt một chút."
+		},
+		"ant_meniscotibial_med": {
+			"joins": "Phía trước sụn chêm trong với xương chày.",
+			"does": "Một phần của dây chằng vành của sụn chêm trong."
+		},
+		"post_meniscotibial_med": {
+			"joins": "Phía sau sụn chêm trong với xương chày.",
+			"does": "Một phần của dây chằng vành của sụn chêm trong."
+		},
+		"ant_meniscotibial_lat": {
+			"joins": "Phía trước sụn chêm ngoài với xương chày.",
+			"does": "Một phần của dây chằng vành của sụn chêm ngoài."
+		},
+		"post_meniscotibial_lat": {
+			"joins": "Phía sau sụn chêm ngoài với xương chày.",
+			"does": "Một phần của dây chằng vành của sụn chêm ngoài."
+		},
+		"oblique_popliteal": {
+			"joins": "Gân cơ bán màng, ở mặt sau phía trong gối, với lồi cầu ngoài xương đùi.",
+			"does": "Gia cố mặt sau bao khớp và ngăn gối gập ngược ra sau. Động mạch khoeo nằm trên nó.",
+			"injury": "Bị kéo giãn khi gối bị ép gập ngược ra sau (duỗi quá mức)."
+		},
+		"arcuate_popliteal": {
+			"joins": "Chỏm xương mác, uốn cong lên trên và vắt qua gân cơ khoeo đến mặt sau bao khớp.",
+			"does": "Gia cố góc sau ngoài của gối.",
+			"injury": "Bị rách trong các chấn thương góc sau ngoài của gối, thường kèm theo PCL."
+		},
+		"popliteofibular": {
+			"joins": "Gân cơ khoeo với chỏm xương mác.",
+			"does": "Một bộ phận làm vững then chốt của góc sau ngoài của gối."
+		},
+		"meniscopatellar": {
+			"joins": "Bờ các sụn chêm với hai bên xương bánh chè.",
+			"does": "Những dải mỏng kéo các sụn chêm ra trước khi gối duỗi thẳng."
+		},
+		"infrapatellar_fat": {
+			"joins": "Nằm sau dây chằng bánh chè, bên trong bao khớp.",
+			"does": "Một đệm mỡ lấp đầy khoảng trống bên dưới xương bánh chè và thay đổi hình dạng khi gối cử động."
+		},
+		"stf_capsule": {
+			"joins": "Chỏm xương mác với bờ ngoài xương chày.",
+			"does": "Bao quanh khớp nhỏ giữa xương mác và xương chày bên dưới gối."
+		},
+		"fibular_head_ligs": {
+			"joins": "Chỏm xương mác với xương chày, ở phía trước và phía sau.",
+			"does": "Giữ xương mác vào xương chày ở gối, trong khi cử động của cổ chân làm xương mác xê dịch một chút."
+		},
+		"ant_fibular_head": {
+			"joins": "Mặt trước chỏm xương mác với xương chày.",
+			"does": "Giữ xương mác vào xương chày từ phía trước."
+		},
+		"post_fibular_head": {
+			"joins": "Mặt sau chỏm xương mác với xương chày.",
+			"does": "Giữ xương mác vào xương chày từ phía sau, bên dưới gân cơ khoeo."
+		},
+		"iom_leg": {
+			"joins": "Thân xương chày và xương mác, dọc suốt chiều dài của chúng.",
+			"does": "Buộc xương chày và xương mác với nhau và ngăn cách các cơ ở phía trước cẳng chân với các cơ ở phía sau.",
+			"injury": "Bị rách trong bong gân cổ chân cao và trong các ca gãy xương làm hai xương bị đẩy tách ra."
+		},
+		"ant_tibiofibular": {
+			"joins": "Mặt trước đầu dưới xương chày với mặt trước đầu dưới xương mác.",
+			"does": "Giữ xương chày và xương mác với nhau ngay trên cổ chân để xương sên nằm khít trong ổ của nó (gọng chày mác).",
+			"injury": "Bong gân cổ chân cao: bị rách khi bàn chân bị vặn xoay ra ngoài, như trong bóng đá và trượt tuyết. Lâu lành."
+		},
+		"post_tibiofibular": {
+			"joins": "Mặt sau đầu dưới xương chày với mặt sau đầu dưới xương mác.",
+			"does": "Dây chằng phía sau của khớp chày mác dưới (khớp sợi chày mác); chắc hơn dây chằng phía trước.",
+			"injury": "Bị rách trong bong gân cổ chân cao và gãy xương vùng cổ chân."
+		},
+		"transverse_tibiofibular": {
+			"joins": "Mặt sau xương chày với mặt sau xương mác, bên dưới dây chằng chày mác sau.",
+			"does": "Một dải sâu tạo nên một phần thành sau của ổ khớp cổ chân."
+		},
+		"atfl": {
+			"joins": "Mặt trước mắt cá ngoài với cổ xương sên.",
+			"does": "Ngăn bàn chân trượt ra trước và lật vào trong bên dưới cẳng chân. Yếu nhất trong các dây chằng bên ngoài cổ chân.",
+			"injury": "Dây chằng của kiểu lật cổ chân kinh điển: dây chằng đầu tiên bị rách khi bàn chân lật vào trong lúc mũi chân đang chúc xuống."
+		},
+		"cfl": {
+			"joins": "Đỉnh mắt cá ngoài với mặt ngoài xương gót.",
+			"does": "Đỡ khớp cổ chân và khớp dưới sên, chống lại việc bàn chân lật vào trong.",
+			"injury": "Dây chằng thứ hai bị rách trong một ca bong gân lật trong nặng, khi bàn chân lật vào trong."
+		},
+		"ptfl": {
+			"joins": "Mặt sau mắt cá ngoài với mặt sau xương sên.",
+			"does": "Chắc nhất trong các dây chằng bên ngoài cổ chân; hạn chế bàn chân trượt ra sau và vặn xoắn.",
+			"injury": "Chỉ bị rách trong bong gân nặng và trật khớp."
+		},
+		"deltoid": {
+			"joins": "Mắt cá trong với xương sên, xương gót và xương ghe.",
+			"does": "Một hình quạt gồm bốn dải, đỡ mặt trong cổ chân chống lại việc bàn chân lật ra ngoài. Chắc hơn nhiều so với các dây chằng bên ngoài.",
+			"injury": "Bị rách khi bàn chân lật ra ngoài (bong gân lật ngoài), thường kèm gãy xương mác."
+		},
+		"tibionavicular": {
+			"joins": "Mắt cá trong với xương ghe.",
+			"does": "Dải trước của dây chằng delta; cũng nâng đỡ dây chằng lò xo."
+		},
+		"tibiocalcaneal": {
+			"joins": "Mắt cá trong với mỏm chân đế sên của xương gót.",
+			"does": "Dải giữa, thẳng đứng, của dây chằng delta."
+		},
+		"post_tibiotalar": {
+			"joins": "Mắt cá trong với mặt sau xương sên.",
+			"does": "Dải sau sâu của dây chằng delta; là phần chắc nhất."
+		},
+		"talocalcaneal_io": {
+			"joins": "Xương sên với xương gót, trong xoang tarsi nằm giữa hai xương.",
+			"does": "Mối buộc chính của khớp dưới sên: giữ xương sên trên xương gót trong khi bàn chân lật vào trong và ra ngoài.",
+			"injury": "Bị căng giãn trong bong gân cổ chân; một nguyên nhân gây đau kéo dài ở xoang tarsi sau khi bị lật cổ chân."
+		},
+		"talocalcaneal_ligs": {
+			"joins": "Xương sên với xương gót, quanh các bờ của khớp dưới sên.",
+			"does": "Những dải nhỏ hơn làm dày bao khớp dưới sên."
+		},
+		"ant_talocalcaneal": {
+			"joins": "Cổ xương sên với xương gót, ở phía trước.",
+			"does": "Một phần của bao khớp dưới sên."
+		},
+		"lat_talocalcaneal": {
+			"joins": "Mặt ngoài xương sên với xương gót.",
+			"does": "Một phần của bao khớp dưới sên; chạy cạnh dây chằng gót mác."
+		},
+		"med_talocalcaneal": {
+			"joins": "Mặt trong xương sên với mỏm chân đế sên.",
+			"does": "Một phần của bao khớp dưới sên."
+		},
+		"post_talocalcaneal": {
+			"joins": "Mặt sau xương sên với xương gót.",
+			"does": "Một phần của bao khớp dưới sên."
+		},
+		"spring": {
+			"joins": "Mỏm chân đế sên của xương gót với xương ghe.",
+			"does": "Một dải võng bên dưới chỏm xương sên, nâng đỡ vòm trong của bàn chân.",
+			"injury": "Bị giãn và mất chức năng trong bàn chân bẹt ở người lớn, làm vòm bàn chân sụp xuống."
+		},
+		"long_plantar": {
+			"joins": "Mặt dưới xương gót với xương hộp và nền các xương đốt bàn chân 2 đến 4.",
+			"does": "Dây chằng dài nhất ở bàn chân: đỡ vòm ngoài và biến rãnh dưới xương hộp thành một đường hầm cho gân cơ mác dài.",
+			"injury": "Bị căng giãn trong các môn thể thao có nhảy bật và ở người bàn chân bẹt."
+		},
+		"short_plantar": {
+			"joins": "Mặt dưới xương gót với xương hộp, nằm sâu hơn dây chằng gan chân dài.",
+			"does": "Đỡ vòm ngoài tại khớp gót hộp.",
+			"injury": "Bị căng giãn cùng với dây chằng gan chân dài."
+		},
+		"bifurcate": {
+			"joins": "Mặt trên xương gót, chẽ đôi đến xương ghe và xương hộp.",
+			"does": "Một dải hình chữ Y trên mu bàn chân, giữ phần giữa bàn chân vào gót.",
+			"injury": "Bị rách trong bong gân lật trong; có thể giật bong một mảnh xương ở phía trước xương gót."
+		},
+		"bifurcate_cn": {
+			"joins": "Xương gót với xương ghe.",
+			"does": "Nhánh trong của dây chằng chẽ đôi."
+		},
+		"bifurcate_cc": {
+			"joins": "Xương gót với xương hộp.",
+			"does": "Nhánh ngoài của dây chằng chẽ đôi."
+		},
+		"dorsal_calcaneocuboid": {
+			"joins": "Mặt trên xương gót với xương hộp.",
+			"does": "Làm dày mặt trên khớp gót hộp."
+		},
+		"talonavicular": {
+			"joins": "Cổ xương sên với mặt trên xương ghe.",
+			"does": "Làm dày mặt trên khớp sên ghe."
+		},
+		"cuboideonavicular": {
+			"joins": "Xương hộp với xương ghe, ở mặt trên và mặt dưới.",
+			"does": "Giữ hai xương giữa bàn chân này với nhau, vắt ngang bàn chân."
+		},
+		"dorsal_cuboideonavicular": {
+			"joins": "Xương hộp với xương ghe, ở mặt trên.",
+			"does": "Một phần của các dây chằng hộp ghe."
+		},
+		"plantar_cuboideonavicular": {
+			"joins": "Xương hộp với xương ghe, ở mặt dưới.",
+			"does": "Một phần của các dây chằng hộp ghe."
+		},
+		"cuneocuboid": {
+			"joins": "Xương chêm ngoài với xương hộp, ở mặt trên, mặt dưới và giữa hai xương.",
+			"does": "Giữ xương chêm ngoài vào xương hộp."
+		},
+		"dorsal_cuneocuboid": {
+			"joins": "Xương chêm ngoài với xương hộp, ở mặt trên.",
+			"does": "Một phần của các dây chằng chêm hộp."
+		},
+		"plantar_cuneocuboid": {
+			"joins": "Xương chêm ngoài với xương hộp, ở mặt dưới.",
+			"does": "Một phần của các dây chằng chêm hộp."
+		},
+		"io_cuneocuboid": {
+			"joins": "Các mặt đối diện của xương chêm ngoài và xương hộp.",
+			"does": "Mối buộc sâu giữa hai xương."
+		},
+		"cuneonavicular": {
+			"joins": "Xương ghe với ba xương chêm, ở mặt trên và mặt dưới.",
+			"does": "Giữ các xương chêm vào mặt trước xương ghe."
+		},
+		"dorsal_cuneonavicular": {
+			"joins": "Xương ghe với các xương chêm, ở mặt trên.",
+			"does": "Một phần của các dây chằng chêm ghe."
+		},
+		"plantar_cuneonavicular": {
+			"joins": "Xương ghe với các xương chêm, ở mặt dưới.",
+			"does": "Một phần của các dây chằng chêm ghe."
+		},
+		"intercuneiform": {
+			"joins": "Ba xương chêm với nhau.",
+			"does": "Giữ ba xương chêm hình nêm với nhau, vắt ngang vòm bàn chân."
+		},
+		"dorsal_intercuneiform": {
+			"joins": "Các xương chêm với nhau, ở mặt trên.",
+			"does": "Một phần của các dây chằng gian chêm."
+		},
+		"plantar_intercuneiform": {
+			"joins": "Các xương chêm với nhau, ở mặt dưới.",
+			"does": "Một phần của các dây chằng gian chêm."
+		},
+		"io_intercuneiform": {
+			"joins": "Các mặt đối diện của các xương chêm.",
+			"does": "Những mối buộc sâu giữa các xương chêm."
+		},
+		"tmt_ligs": {
+			"joins": "Các xương chêm và xương hộp với nền các xương đốt bàn chân, ở mặt trên và mặt dưới.",
+			"does": "Giữ các xương đốt bàn chân vào phần giữa bàn chân tại đường khớp Lisfranc.",
+			"injury": "Bị bong gân hoặc rách khi bàn chân bị đè dập hoặc bị vặn xoắn trong lúc các ngón đang tì xuống đất (tổn thương Lisfranc)."
+		},
+		"dorsal_tmt": {
+			"joins": "Các xương giữa bàn chân với nền các xương đốt bàn chân, ở mặt trên.",
+			"does": "Một phần của các dây chằng cổ chân đốt bàn."
+		},
+		"plantar_tmt": {
+			"joins": "Các xương giữa bàn chân với nền các xương đốt bàn chân, ở mặt dưới.",
+			"does": "Một phần của các dây chằng cổ chân đốt bàn."
+		},
+		"lisfranc": {
+			"joins": "Các xương chêm với nền các xương đốt bàn chân, nằm giữa các xương.",
+			"does": "Dây chằng Lisfranc chạy từ xương chêm trong đến nền xương đốt bàn chân 2. Không có dây chằng nào nối nền xương đốt bàn chân 1 và 2, nên đây là mối buộc chính của phần giữa bàn chân.",
+			"injury": "Tổn thương Lisfranc: một cú vặn xoắn trong lúc các ngón tì xuống đất, hoặc một chấn thương đè dập. Dễ bị bỏ sót trên phim X-quang, và gây tàn tật nếu bị bỏ sót."
+		},
+		"intermetatarsal": {
+			"joins": "Nền các xương đốt bàn chân 2 đến 5 với nhau.",
+			"does": "Buộc nền các xương đốt bàn chân với nhau."
+		},
+		"dorsal_metatarsal": {
+			"joins": "Mặt mu của nền các xương đốt bàn chân.",
+			"does": "Một phần của các dây chằng gian đốt bàn chân."
+		},
+		"plantar_metatarsal": {
+			"joins": "Mặt dưới của nền các xương đốt bàn chân.",
+			"does": "Một phần của các dây chằng gian đốt bàn chân."
+		},
+		"io_metatarsal": {
+			"joins": "Các mặt đối diện của nền các xương đốt bàn chân.",
+			"does": "Những mối buộc sâu giữa nền các xương đốt bàn chân."
+		},
+		"deep_transverse_metatarsal": {
+			"joins": "Chỏm của cả năm xương đốt bàn chân, vắt ngang phần đệm trước bàn chân.",
+			"does": "Giữ phần đệm trước bàn chân liền khối để các chỏm xương đốt bàn chân không thể xòe rộng ra.",
+			"injury": "Bị giãn trong bàn chân bè; một dây thần kinh ngón chân nằm bên dưới nó có thể bị chèn ép (u thần kinh Morton)."
+		},
+		"intersesamoid": {
+			"joins": "Hai xương vừng bên dưới ngón chân cái.",
+			"does": "Giữ hai xương vừng với nhau trong rãnh của chúng bên dưới chỏm xương đốt bàn chân 1."
+		},
+		"mtp_capsules": {
+			"joins": "Chỏm các xương đốt bàn chân với nền đốt gần của các ngón chân.",
+			"does": "Bao quanh các khớp gốc ngón chân."
+		},
+		"collateral_mtp": {
+			"joins": "Hai bên chỏm mỗi xương đốt bàn chân với nền đốt gần của ngón tương ứng.",
+			"does": "Làm vững các khớp gốc ngón chân, chống lại cử động sang bên.",
+			"injury": "Dây chằng này của ngón chân cái có thể bị bong gân cùng với tấm gan chân khi ngón bị bẻ ngửa lên (turf toe)."
+		},
+		"plantar_mtp": {
+			"joins": "Mặt dưới chỏm mỗi xương đốt bàn chân với nền ngón chân.",
+			"does": "Những tấm dày ngăn các ngón chân gập ngược ra sau quá mức; tấm của ngón chân cái chứa các xương vừng.",
+			"injury": "Tấm của ngón chân cái bị rách trong chấn thương turf toe; ở các ngón nhỏ hơn, vết rách khiến ngón dần lệch khỏi hàng."
+		},
+		"ip_capsule_great_toe": {
+			"joins": "Hai đốt của ngón chân cái.",
+			"does": "Bao quanh khớp duy nhất của ngón chân cái."
+		},
+		"pip_capsules_foot": {
+			"joins": "Đốt gần với đốt giữa của các ngón chân.",
+			"does": "Bao quanh các khớp giữa của ngón chân."
+		},
+		"dip_capsules_foot": {
+			"joins": "Đốt giữa với đốt xa của các ngón chân.",
+			"does": "Bao quanh các khớp đầu ngón chân."
+		},
+		"collateral_ip_foot": {
+			"joins": "Hai bên của mỗi khớp ngón chân.",
+			"does": "Biến các khớp ngón chân thành bản lề thuần túy."
+		},
+		"plantar_ip_foot": {
+			"joins": "Mặt dưới của mỗi khớp ngón chân.",
+			"does": "Những tấm dày ngăn các ngón chân gập ngược ra sau."
+		}
+	}
+}

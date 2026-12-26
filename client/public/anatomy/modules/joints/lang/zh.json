@@ -1,0 +1,2551 @@
+{
+	"ui": {
+		"canvas_aria": "3D 关节。拖动旋转，滚动或双指缩放，点击韧带即可选中。",
+		"loading_name": "关节",
+		"sub": "认识每个关节的韧带",
+		"review_hint": "点击任意韧带查看名称。",
+		"voice_title": "语音命令（V），仅限英语。说出一个关节，例如“left knee”“shoulder”“spine”或“whole body”。",
+		"layer_2": "韧带",
+		"layer_3": "深层",
+		"layer_1_title": "全部：关节囊（浅色）、膜（粉色）和韧带（紫色，深层的为深紫色）（L）",
+		"layer_2_title": "隐藏关节囊和膜，只看韧带（L）",
+		"layer_3_title": "只看深层部分：关节内（交叉韧带、半月板、关节唇、关节盘）或其他韧带下面的（L）",
+		"xray_title": "透视韧带和骨骼，点击下面的结构（X）",
+		"peel_title": "点击韧带将其隐藏，看看下面有什么。Shift 加点击也一样。",
+		"bones_title": "显示或隐藏韧带附着的骨骼（B）",
+		"view_hint_narrow": "缩放只移动镜头，测验照常进行。图层先隐藏关节囊，再隐藏深层以外的一切。X 光让你点到下面的结构。隐藏模式会隐藏你点到的韧带。关节囊为浅色，膜为粉色，韧带为紫色，深层韧带为深紫色。",
+		"bones": "韧带",
+		"set_names": "主要 88",
+		"set_all": "全部 188",
+		"set_hint_names": "解剖课按名称教授的 88 个韧带、关节囊、关节盘和半月板。",
+		"set_hint_all": "模型中的每个部分，共 188 个，髂股韧带、三角韧带等的各部分也分别提问。",
+		"find_bone": "查找韧带",
+		"search_ph": "例如：ACL、盂唇、弹簧韧带",
+		"what_all": "切换到全部 188",
+		"what_names": "切换到主要 88",
+		"ctx_tooth": "这是牙齿，不是韧带。",
+		"ctx_cartilage": "这是{name}，属于软骨，不是韧带。",
+		"ctx_disc": "这是椎骨之间的软骨盘。",
+		"ctx_other": "这不是韧带。",
+		"thats_the_reveal": "这是{name}。点击发光的韧带。",
+		"zoom_spine": "脊柱和肋骨",
+		"zoom_shoulder": "肩",
+		"zoom_elbow": "肘",
+		"zoom_hand": "腕和手",
+		"zoom_hip": "髋",
+		"zoom_knee": "膝",
+		"zoom_foot": "踝和足",
+		"zoom_jaw": "下颌",
+		"zoom_throat": "咽喉",
+		"zoom_wrist": "腕",
+		"zoom_ankle": "踝",
+		"one_elbow": [
+			"左肘",
+			"右肘"
+		],
+		"one_hand": [
+			"左腕和手",
+			"右腕和手"
+		],
+		"one_hip": [
+			"左髋",
+			"右髋"
+		],
+		"one_knee": [
+			"左膝",
+			"右膝"
+		],
+		"one_foot": [
+			"左踝和足",
+			"右踝和足"
+		],
+		"one_wrist": [
+			"左腕",
+			"右腕"
+		],
+		"one_ankle": [
+			"左踝",
+			"右踝"
+		],
+		"voice_listening": "正在聆听…… 说“left knee”“shoulder”“spine”“whole body”",
+		"study_meta": "第 {i} / {n} 个 · ← → 移动，或点击任意韧带",
+		"peek_meta": "不在主要组中：把“韧带”切换到全部 188 才会考到它 · ← → 返回列表",
+		"no_bones": "此选择中没有韧带",
+		"reveal_eyebrow": "在这里。点击发光的韧带",
+		"hint_study": "用方向键逐一浏览韧带，或点击任意韧带查看名称、连接的结构和作用。不计分。",
+		"hint_practice": "找出每条韧带。答错的会在几题后再次出现，直到答对为止。关节内的结构（交叉韧带、半月板、关节唇）需要 X 光，或隐藏骨骼。",
+		"hint_test": "每条韧带一次，计时，无提示。你的最佳成绩保存在此浏览器中。",
+		"hints_hint_on": "名称附带俗称和缩写，例如“前交叉韧带（ACL）”和“跟舟足底韧带（弹簧韧带）”。",
+		"hints_hint_off": "只有解剖学名称，例如“前交叉韧带”和“跟舟足底韧带”。",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> 缩放（再按一次换一侧）· <kbd>Esc</kbd> 取消选择，然后缩小 · <kbd>L</kbd> 剥去一层 · <kbd>V</kbd> 语音命令 · <kbd>H</kbd> 提示 · <kbd>X</kbd> X 光 · <kbd>B</kbd> 骨骼 · <kbd>C</kbd> 简洁视图 · <kbd>R</kbd> 重置视图",
+		"peel_on": "隐藏模式已开启：点击韧带会将其隐藏。",
+		"layer_toast": [
+			"图层：全部",
+			"图层：已隐藏关节囊和膜",
+			"图层：只有深层部分"
+		],
+		"joins": "连接：",
+		"does": "作用：",
+		"injury": "损伤："
+	},
+	"units": {
+		"tmj_capsule": [
+			"颞下颌关节囊（TMJ 关节囊）",
+			"颞下颌关节囊"
+		],
+		"tmj_disc": [
+			"颞下颌关节盘（TMJ 关节盘）",
+			"颞下颌关节盘"
+		],
+		"lateral_tm": [
+			"颞下颌关节外侧韧带（下颌外侧的韧带）",
+			"颞下颌关节外侧韧带"
+		],
+		"sphenomandibular": [
+			"蝶下颌韧带（下颌内侧的韧带）",
+			"蝶下颌韧带"
+		],
+		"stylomandibular": [
+			"茎突下颌韧带（茎突到下颌角）",
+			"茎突下颌韧带"
+		],
+		"pterygospinous": [
+			"翼棘韧带"
+		],
+		"stylohyoid_lig": [
+			"茎突舌骨韧带（茎突到舌骨）",
+			"茎突舌骨韧带"
+		],
+		"median_thyrohyoid": [
+			"甲状舌骨正中韧带（膜的中部）",
+			"甲状舌骨正中韧带"
+		],
+		"lateral_thyrohyoid": [
+			"甲状舌骨外侧韧带（膜的边缘）",
+			"甲状舌骨外侧韧带"
+		],
+		"median_cricothyroid": [
+			"环甲正中韧带（环甲膜）",
+			"环甲正中韧带"
+		],
+		"quadrangular_membrane": [
+			"方形膜（喉的内部）",
+			"方形膜"
+		],
+		"cricopharyngeal_lig": [
+			"环咽韧带（环状软骨后方）",
+			"环咽韧带"
+		],
+		"all": [
+			"前纵韧带（脊柱前面）",
+			"前纵韧带"
+		],
+		"pll": [
+			"后纵韧带（椎管内）",
+			"后纵韧带"
+		],
+		"ligamenta_flava": [
+			"黄韧带（黄色的韧带）",
+			"黄韧带"
+		],
+		"interspinous": [
+			"棘间韧带（棘突之间）",
+			"棘间韧带"
+		],
+		"supraspinous": [
+			"棘上韧带（沿棘突尖）",
+			"棘上韧带"
+		],
+		"nuchal": [
+			"项韧带（颈后部）",
+			"项韧带"
+		],
+		"iv_disc": [
+			"椎间盘（脊椎的盘）",
+			"椎间盘"
+		],
+		"nucleus_pulposus": [
+			"髓核（椎间盘中央的胶状核心）",
+			"髓核"
+		],
+		"sacrococcygeal": [
+			"骶尾联合（尾骨的关节）",
+			"骶尾联合"
+		],
+		"intercornual": [
+			"角间韧带（骶角到尾骨角）",
+			"角间韧带"
+		],
+		"radiate_rib": [
+			"肋头辐状韧带",
+			"肋头辐状韧带"
+		],
+		"intraarticular_rib": [
+			"肋头关节内韧带",
+			"肋头关节内韧带"
+		],
+		"costotransverse": [
+			"肋横突韧带（肋骨到横突）",
+			"肋横突韧带"
+		],
+		"ext_intercostal_membrane": [
+			"肋间外膜（肋间隙的前部）",
+			"肋间外膜"
+		],
+		"int_intercostal_membrane": [
+			"肋间内膜（肋间隙的后部）",
+			"肋间内膜"
+		],
+		"ant_si": [
+			"骶髂前韧带"
+		],
+		"post_si": [
+			"骶髂后韧带"
+		],
+		"interosseous_si": [
+			"骶髂骨间韧带（深层，最强）",
+			"骶髂骨间韧带"
+		],
+		"sacrotuberous": [
+			"骶结节韧带（骶骨到坐骨结节）",
+			"骶结节韧带"
+		],
+		"sacrospinous": [
+			"骶棘韧带（骶骨到坐骨棘）",
+			"骶棘韧带"
+		],
+		"iliolumbar": [
+			"髂腰韧带（L5 到髋骨）",
+			"髂腰韧带"
+		],
+		"interpubic_disc": [
+			"耻骨间盘（耻骨联合的软骨）",
+			"耻骨间盘"
+		],
+		"superior_pubic": [
+			"耻骨上韧带"
+		],
+		"inferior_pubic": [
+			"耻骨下韧带（耻骨弓状韧带）",
+			"耻骨下韧带"
+		],
+		"obturator_membrane": [
+			"闭孔膜（覆盖髋骨上的孔）",
+			"闭孔膜"
+		],
+		"sc_capsule": [
+			"胸锁关节囊",
+			"胸锁关节囊"
+		],
+		"ant_sc": [
+			"胸锁前韧带"
+		],
+		"post_sc": [
+			"胸锁后韧带"
+		],
+		"interclavicular_lig": [
+			"锁间韧带（横跨胸骨上缘）",
+			"锁间韧带"
+		],
+		"costoclavicular": [
+			"肋锁韧带（第一肋到锁骨）",
+			"肋锁韧带"
+		],
+		"sc_disc": [
+			"胸锁关节盘",
+			"胸锁关节盘"
+		],
+		"ac_lig": [
+			"肩锁韧带（AC 韧带）",
+			"肩锁韧带"
+		],
+		"ac_capsule": [
+			"肩锁关节囊",
+			"肩锁关节囊"
+		],
+		"ac_disc": [
+			"肩锁关节盘",
+			"肩锁关节盘"
+		],
+		"conoid": [
+			"锥状韧带（内侧的锥形部分）",
+			"锥状韧带"
+		],
+		"trapezoid": [
+			"斜方韧带（外侧的扁平部分）",
+			"斜方韧带"
+		],
+		"coracoacromial": [
+			"喙肩韧带（肩关节的顶）",
+			"喙肩韧带"
+		],
+		"sup_transverse_scapular": [
+			"肩胛上横韧带（横跨肩胛切迹）",
+			"肩胛上横韧带"
+		],
+		"inf_transverse_scapular": [
+			"肩胛下横韧带（冈盂韧带）",
+			"肩胛下横韧带"
+		],
+		"gh_capsule": [
+			"肩关节囊",
+			"肩关节囊"
+		],
+		"sup_gh": [
+			"盂肱上韧带"
+		],
+		"mid_gh": [
+			"盂肱中韧带"
+		],
+		"inf_gh": [
+			"盂肱下韧带"
+		],
+		"coracohumeral": [
+			"喙肱韧带（喙突到肱骨头）",
+			"喙肱韧带"
+		],
+		"transverse_humeral": [
+			"肱横韧带（把肱二头肌腱固定在沟内）",
+			"肱横韧带"
+		],
+		"glenoid_labrum": [
+			"盂唇（肩关节窝的边缘）",
+			"盂唇"
+		],
+		"elbow_capsule": [
+			"肘关节囊",
+			"肘关节囊"
+		],
+		"ucl_elbow": [
+			"肘关节尺侧副韧带（UCL，汤米·约翰韧带）",
+			"肘关节尺侧副韧带"
+		],
+		"rcl_elbow": [
+			"肘关节桡侧副韧带（RCL）",
+			"肘关节桡侧副韧带"
+		],
+		"annular": [
+			"桡骨环状韧带（环绕桡骨头的环）",
+			"桡骨环状韧带"
+		],
+		"quadrate": [
+			"方形韧带（在环状韧带下方）",
+			"方形韧带"
+		],
+		"oblique_cord": [
+			"斜索（肘下方，从尺骨到桡骨）",
+			"斜索"
+		],
+		"iom_forearm": [
+			"前臂骨间膜（桡骨与尺骨之间的膜）",
+			"前臂骨间膜"
+		],
+		"druj_disc": [
+			"腕关节盘（TFCC，三角纤维软骨）",
+			"桡尺远侧关节盘"
+		],
+		"palmar_radioulnar": [
+			"桡尺掌侧韧带"
+		],
+		"dorsal_radioulnar": [
+			"桡尺背侧韧带"
+		],
+		"radiocarpal_capsule": [
+			"腕关节囊",
+			"桡腕关节囊"
+		],
+		"radioscaphocapitate": [
+			"桡舟头韧带"
+		],
+		"radiocapitate": [
+			"桡头韧带"
+		],
+		"dorsal_radiocarpal": [
+			"桡腕背侧韧带"
+		],
+		"rcl_wrist": [
+			"腕桡侧副韧带（拇指侧）",
+			"腕桡侧副韧带"
+		],
+		"ucl_wrist": [
+			"腕尺侧副韧带（小指侧）",
+			"腕尺侧副韧带"
+		],
+		"ulnolunate": [
+			"尺月韧带"
+		],
+		"ulnotriquetral": [
+			"尺三角韧带"
+		],
+		"ulnocapitate": [
+			"尺头韧带"
+		],
+		"ulnopisiform": [
+			"尺豆韧带"
+		],
+		"dorsal_ulnocarpal": [
+			"尺腕背侧韧带"
+		],
+		"radiate_carpal": [
+			"腕辐状韧带（从头状骨呈扇形展开）",
+			"腕辐状韧带"
+		],
+		"dorsal_intercarpal_lig": [
+			"腕骨间背侧韧带"
+		],
+		"dorsal_scaphotriquetral": [
+			"舟三角背侧韧带"
+		],
+		"palmar_capitohamate": [
+			"头钩掌侧韧带"
+		],
+		"palmar_lunotriquetral": [
+			"月三角掌侧韧带"
+		],
+		"palmar_scaphotriquetral": [
+			"舟三角掌侧韧带"
+		],
+		"palmar_trapezoideocapitate": [
+			"小多角头掌侧韧带"
+		],
+		"pisotriquetral": [
+			"豆三角韧带"
+		],
+		"scaphocapitate": [
+			"舟头韧带"
+		],
+		"stt_lig": [
+			"舟大小多角韧带（STT 韧带）",
+			"舟大小多角韧带"
+		],
+		"triquetrocapitate": [
+			"三角头韧带"
+		],
+		"triquetrohamate": [
+			"三角钩韧带"
+		],
+		"scapholunate": [
+			"舟月骨间韧带（SL 韧带）",
+			"舟月骨间韧带"
+		],
+		"lunotriquetral_io": [
+			"月三角骨间韧带（LT 韧带）",
+			"月三角骨间韧带"
+		],
+		"capitohamate_io": [
+			"头钩骨间韧带"
+		],
+		"trapeziotrapezoidal_io": [
+			"大小多角骨间韧带"
+		],
+		"trapezoideocapitate_io": [
+			"小多角头骨间韧带"
+		],
+		"pisohamate": [
+			"豆钩韧带"
+		],
+		"pisometacarpal": [
+			"豆掌韧带"
+		],
+		"dorsal_cmc": [
+			"腕掌背侧韧带"
+		],
+		"palmar_cmc": [
+			"腕掌掌侧韧带"
+		],
+		"dorsal_metacarpal": [
+			"掌骨背侧韧带"
+		],
+		"palmar_metacarpal": [
+			"掌骨掌侧韧带"
+		],
+		"interosseous_metacarpal": [
+			"掌骨骨间韧带"
+		],
+		"deep_transverse_metacarpal": [
+			"掌骨深横韧带（把指根关节连在一起）",
+			"掌骨深横韧带"
+		],
+		"mcp_capsules": [
+			"指根关节的关节囊（MCP 关节）",
+			"掌指关节囊"
+		],
+		"collateral_mcp": [
+			"指根关节的侧副韧带（MCP 关节）",
+			"掌指关节侧副韧带"
+		],
+		"pip_capsules_hand": [
+			"手指中间关节的关节囊（PIP 关节）",
+			"近侧指间关节囊"
+		],
+		"dip_capsules_hand": [
+			"指尖关节的关节囊（DIP 关节）",
+			"远侧指间关节囊"
+		],
+		"collateral_ip_hand": [
+			"手指关节的侧副韧带（IP 关节）",
+			"手指间关节侧副韧带"
+		],
+		"palmar_ip_hand": [
+			"手指关节的掌侧韧带（掌板）",
+			"指间关节掌侧韧带"
+		],
+		"hip_capsule": [
+			"髋关节囊",
+			"髋关节囊"
+		],
+		"iliofemoral_desc": [
+			"髂股韧带降部（Y 的内侧支）",
+			"髂股韧带降部"
+		],
+		"iliofemoral_trans": [
+			"髂股韧带横部（Y 的外侧支）",
+			"髂股韧带横部"
+		],
+		"pubofemoral": [
+			"耻股韧带（耻骨到股骨，在 Y 下方）",
+			"耻股韧带"
+		],
+		"ischiofemoral": [
+			"坐股韧带（髋关节后方）",
+			"坐股韧带"
+		],
+		"lig_head_femur": [
+			"股骨头韧带（圆韧带）",
+			"股骨头韧带"
+		],
+		"acetabular_labrum": [
+			"髋臼唇（髋关节窝的边缘）",
+			"髋臼唇"
+		],
+		"transverse_acetabular": [
+			"髋臼横韧带（横跨髋臼切迹）",
+			"髋臼横韧带"
+		],
+		"frenula_capsulae": [
+			"关节囊系带（髋关节囊内的皱襞）",
+			"关节囊系带"
+		],
+		"knee_capsule": [
+			"膝关节囊",
+			"膝关节囊"
+		],
+		"acl": [
+			"前交叉韧带（ACL）",
+			"前交叉韧带"
+		],
+		"pcl": [
+			"后交叉韧带（PCL）",
+			"后交叉韧带"
+		],
+		"tcl_superficial": [
+			"胫侧副韧带浅部（MCL，长的条带）",
+			"胫侧副韧带浅部"
+		],
+		"tcl_deep": [
+			"胫侧副韧带深部（MCL，附着于半月板）",
+			"胫侧副韧带深部"
+		],
+		"fcl": [
+			"腓侧副韧带（LCL）",
+			"腓侧副韧带"
+		],
+		"medial_meniscus": [
+			"内侧半月板（膝内侧的软骨）",
+			"内侧半月板"
+		],
+		"lateral_meniscus": [
+			"外侧半月板（膝外侧的软骨）",
+			"外侧半月板"
+		],
+		"transverse_knee": [
+			"膝横韧带（在前方连接两个半月板）",
+			"膝横韧带"
+		],
+		"ant_meniscotibial_med": [
+			"内侧半月板前半月板胫骨韧带"
+		],
+		"post_meniscotibial_med": [
+			"内侧半月板后半月板胫骨韧带"
+		],
+		"ant_meniscotibial_lat": [
+			"外侧半月板前半月板胫骨韧带"
+		],
+		"post_meniscotibial_lat": [
+			"外侧半月板后半月板胫骨韧带"
+		],
+		"oblique_popliteal": [
+			"腘斜韧带（膝后方，来自半膜肌）",
+			"腘斜韧带"
+		],
+		"arcuate_popliteal": [
+			"腘弓状韧带（呈弓形跨过腘肌）",
+			"腘弓状韧带"
+		],
+		"popliteofibular": [
+			"腘腓韧带"
+		],
+		"meniscopatellar": [
+			"半月板髌韧带（半月板到髌骨）",
+			"半月板髌韧带"
+		],
+		"infrapatellar_fat": [
+			"髌下脂体（霍法脂肪垫）",
+			"髌下脂体"
+		],
+		"stf_capsule": [
+			"胫腓上关节囊",
+			"胫腓上关节囊"
+		],
+		"ant_fibular_head": [
+			"腓骨头前韧带",
+			"腓骨头前韧带"
+		],
+		"post_fibular_head": [
+			"腓骨头后韧带",
+			"腓骨头后韧带"
+		],
+		"iom_leg": [
+			"小腿骨间膜（胫骨与腓骨之间的膜）",
+			"小腿骨间膜"
+		],
+		"ant_tibiofibular": [
+			"胫腓前韧带（AITFL，高位踝扭伤的韧带）",
+			"胫腓前韧带"
+		],
+		"post_tibiofibular": [
+			"胫腓后韧带（PITFL）",
+			"胫腓后韧带"
+		],
+		"transverse_tibiofibular": [
+			"胫腓横韧带（深层，踝后方）",
+			"胫腓横韧带"
+		],
+		"atfl": [
+			"距腓前韧带（ATFL，最常见的踝扭伤韧带）",
+			"距腓前韧带"
+		],
+		"cfl": [
+			"跟腓韧带（CFL）",
+			"跟腓韧带"
+		],
+		"ptfl": [
+			"距腓后韧带（PTFL）",
+			"距腓后韧带"
+		],
+		"tibionavicular": [
+			"胫舟韧带（三角韧带的前部）",
+			"胫舟韧带"
+		],
+		"tibiocalcaneal": [
+			"胫跟韧带（三角韧带的中部）",
+			"胫跟韧带"
+		],
+		"post_tibiotalar": [
+			"胫距后韧带（三角韧带的后部）",
+			"胫距后韧带"
+		],
+		"talocalcaneal_io": [
+			"距跟骨间韧带（在跗骨窦内）",
+			"距跟骨间韧带"
+		],
+		"ant_talocalcaneal": [
+			"距跟前韧带"
+		],
+		"lat_talocalcaneal": [
+			"距跟外侧韧带"
+		],
+		"med_talocalcaneal": [
+			"距跟内侧韧带"
+		],
+		"post_talocalcaneal": [
+			"距跟后韧带"
+		],
+		"spring": [
+			"跟舟足底韧带（弹簧韧带）",
+			"跟舟足底韧带"
+		],
+		"long_plantar": [
+			"足底长韧带（沿足底）",
+			"足底长韧带"
+		],
+		"short_plantar": [
+			"跟骰足底韧带（足底短韧带）",
+			"跟骰足底韧带"
+		],
+		"bifurcate_cn": [
+			"分歧韧带的跟舟部",
+			"跟舟韧带"
+		],
+		"bifurcate_cc": [
+			"分歧韧带的跟骰部",
+			"跟骰韧带"
+		],
+		"dorsal_calcaneocuboid": [
+			"跟骰背侧韧带"
+		],
+		"talonavicular": [
+			"距舟韧带（足背）",
+			"距舟韧带"
+		],
+		"dorsal_cuboideonavicular": [
+			"骰舟背侧韧带"
+		],
+		"plantar_cuboideonavicular": [
+			"骰舟足底韧带"
+		],
+		"dorsal_cuneocuboid": [
+			"楔骰背侧韧带"
+		],
+		"plantar_cuneocuboid": [
+			"楔骰足底韧带"
+		],
+		"io_cuneocuboid": [
+			"楔骰骨间韧带"
+		],
+		"dorsal_cuneonavicular": [
+			"楔舟背侧韧带"
+		],
+		"plantar_cuneonavicular": [
+			"楔舟足底韧带"
+		],
+		"dorsal_intercuneiform": [
+			"楔间背侧韧带"
+		],
+		"plantar_intercuneiform": [
+			"楔间足底韧带"
+		],
+		"io_intercuneiform": [
+			"楔间骨间韧带"
+		],
+		"dorsal_tmt": [
+			"跗跖背侧韧带"
+		],
+		"plantar_tmt": [
+			"跗跖足底韧带"
+		],
+		"lisfranc": [
+			"楔跖骨间韧带（Lisfranc 韧带及其邻近韧带）",
+			"楔跖骨间韧带"
+		],
+		"dorsal_metatarsal": [
+			"跖骨背侧韧带"
+		],
+		"plantar_metatarsal": [
+			"跖骨足底韧带"
+		],
+		"io_metatarsal": [
+			"跖骨骨间韧带"
+		],
+		"deep_transverse_metatarsal": [
+			"跖骨深横韧带（把前脚掌连在一起）",
+			"跖骨深横韧带"
+		],
+		"intersesamoid": [
+			"籽骨间韧带（拇趾籽骨之间）",
+			"籽骨间韧带"
+		],
+		"mtp_capsules": [
+			"趾根关节的关节囊（MTP 关节）",
+			"跖趾关节囊"
+		],
+		"collateral_mtp": [
+			"趾根关节的侧副韧带（MTP 关节）",
+			"跖趾关节侧副韧带"
+		],
+		"plantar_mtp": [
+			"趾根关节的足底韧带（跖板）",
+			"跖趾关节足底韧带"
+		],
+		"ip_capsule_great_toe": [
+			"拇趾关节的关节囊（IP 关节）",
+			"拇趾趾间关节囊"
+		],
+		"pip_capsules_foot": [
+			"足趾中间关节的关节囊（PIP 关节）",
+			"足近侧趾间关节囊"
+		],
+		"dip_capsules_foot": [
+			"趾尖关节的关节囊（DIP 关节）",
+			"足远侧趾间关节囊"
+		],
+		"collateral_ip_foot": [
+			"足趾关节的侧副韧带（IP 关节）",
+			"足趾间关节侧副韧带"
+		],
+		"plantar_ip_foot": [
+			"足趾关节的足底韧带（跖板）",
+			"足趾间关节足底韧带"
+		]
+	},
+	"groups": {
+		"tmj_capsule": [
+			"颞下颌关节囊（TMJ 关节囊）",
+			"颞下颌关节囊"
+		],
+		"tmj_disc": [
+			"颞下颌关节盘（TMJ 关节盘）",
+			"颞下颌关节盘"
+		],
+		"lateral_tm": [
+			"颞下颌关节外侧韧带（下颌外侧的韧带）",
+			"颞下颌关节外侧韧带"
+		],
+		"sphenomandibular": [
+			"蝶下颌韧带（下颌内侧的韧带）",
+			"蝶下颌韧带"
+		],
+		"stylomandibular": [
+			"茎突下颌韧带（茎突到下颌角）",
+			"茎突下颌韧带"
+		],
+		"pterygospinous": [
+			"翼棘韧带"
+		],
+		"stylohyoid_lig": [
+			"茎突舌骨韧带（茎突到舌骨）",
+			"茎突舌骨韧带"
+		],
+		"thyrohyoid_membrane": [
+			"甲状舌骨膜"
+		],
+		"median_cricothyroid": [
+			"环甲正中韧带（环甲膜）",
+			"环甲正中韧带"
+		],
+		"quadrangular_membrane": [
+			"方形膜（喉的内部）",
+			"方形膜"
+		],
+		"cricopharyngeal_lig": [
+			"环咽韧带（环状软骨后方）",
+			"环咽韧带"
+		],
+		"all": [
+			"前纵韧带（脊柱前面）",
+			"前纵韧带"
+		],
+		"pll": [
+			"后纵韧带（椎管内）",
+			"后纵韧带"
+		],
+		"ligamenta_flava": [
+			"黄韧带（黄色的韧带）",
+			"黄韧带"
+		],
+		"interspinous": [
+			"棘间韧带（棘突之间）",
+			"棘间韧带"
+		],
+		"supraspinous": [
+			"棘上韧带（沿棘突尖）",
+			"棘上韧带"
+		],
+		"nuchal": [
+			"项韧带（颈后部）",
+			"项韧带"
+		],
+		"iv_disc": [
+			"椎间盘（脊椎的盘）",
+			"椎间盘"
+		],
+		"nucleus_pulposus": [
+			"髓核（椎间盘中央的胶状核心）",
+			"髓核"
+		],
+		"sacrococcygeal": [
+			"骶尾联合（尾骨的关节）",
+			"骶尾联合"
+		],
+		"intercornual": [
+			"角间韧带（骶角到尾骨角）",
+			"角间韧带"
+		],
+		"radiate_rib": [
+			"肋头辐状韧带",
+			"肋头辐状韧带"
+		],
+		"intraarticular_rib": [
+			"肋头关节内韧带",
+			"肋头关节内韧带"
+		],
+		"costotransverse": [
+			"肋横突韧带（肋骨到横突）",
+			"肋横突韧带"
+		],
+		"ext_intercostal_membrane": [
+			"肋间外膜（肋间隙的前部）",
+			"肋间外膜"
+		],
+		"int_intercostal_membrane": [
+			"肋间内膜（肋间隙的后部）",
+			"肋间内膜"
+		],
+		"ant_si": [
+			"骶髂前韧带"
+		],
+		"post_si": [
+			"骶髂后韧带"
+		],
+		"interosseous_si": [
+			"骶髂骨间韧带（深层，最强）",
+			"骶髂骨间韧带"
+		],
+		"sacrotuberous": [
+			"骶结节韧带（骶骨到坐骨结节）",
+			"骶结节韧带"
+		],
+		"sacrospinous": [
+			"骶棘韧带（骶骨到坐骨棘）",
+			"骶棘韧带"
+		],
+		"iliolumbar": [
+			"髂腰韧带（L5 到髋骨）",
+			"髂腰韧带"
+		],
+		"pubic_symphysis": [
+			"耻骨联合"
+		],
+		"obturator_membrane": [
+			"闭孔膜（覆盖髋骨上的孔）",
+			"闭孔膜"
+		],
+		"sc_capsule": [
+			"胸锁关节囊",
+			"胸锁关节囊"
+		],
+		"ant_sc": [
+			"胸锁前韧带"
+		],
+		"post_sc": [
+			"胸锁后韧带"
+		],
+		"interclavicular": [
+			"锁间韧带"
+		],
+		"costoclavicular": [
+			"肋锁韧带（第一肋到锁骨）",
+			"肋锁韧带"
+		],
+		"sc_disc": [
+			"胸锁关节盘",
+			"胸锁关节盘"
+		],
+		"ac_lig": [
+			"肩锁韧带（AC 韧带）",
+			"肩锁韧带"
+		],
+		"ac_capsule": [
+			"肩锁关节囊",
+			"肩锁关节囊"
+		],
+		"ac_disc": [
+			"肩锁关节盘",
+			"肩锁关节盘"
+		],
+		"coracoclavicular": [
+			"喙锁韧带（锥状韧带＋斜方韧带）",
+			"喙锁韧带"
+		],
+		"coracoacromial": [
+			"喙肩韧带（肩关节的顶）",
+			"喙肩韧带"
+		],
+		"sup_transverse_scapular": [
+			"肩胛上横韧带（横跨肩胛切迹）",
+			"肩胛上横韧带"
+		],
+		"inf_transverse_scapular": [
+			"肩胛下横韧带（冈盂韧带）",
+			"肩胛下横韧带"
+		],
+		"gh_capsule": [
+			"肩关节囊",
+			"肩关节囊"
+		],
+		"glenohumeral_ligs": [
+			"盂肱韧带（肩关节囊前部）",
+			"盂肱韧带"
+		],
+		"coracohumeral": [
+			"喙肱韧带（喙突到肱骨头）",
+			"喙肱韧带"
+		],
+		"transverse_humeral": [
+			"肱横韧带（把肱二头肌腱固定在沟内）",
+			"肱横韧带"
+		],
+		"glenoid_labrum": [
+			"盂唇（肩关节窝的边缘）",
+			"盂唇"
+		],
+		"elbow_capsule": [
+			"肘关节囊",
+			"肘关节囊"
+		],
+		"ucl_elbow": [
+			"肘关节尺侧副韧带（UCL，汤米·约翰韧带）",
+			"肘关节尺侧副韧带"
+		],
+		"rcl_elbow": [
+			"肘关节桡侧副韧带（RCL）",
+			"肘关节桡侧副韧带"
+		],
+		"annular": [
+			"桡骨环状韧带（环绕桡骨头的环）",
+			"桡骨环状韧带"
+		],
+		"quadrate": [
+			"方形韧带（在环状韧带下方）",
+			"方形韧带"
+		],
+		"oblique_cord": [
+			"斜索（肘下方，从尺骨到桡骨）",
+			"斜索"
+		],
+		"iom_forearm": [
+			"前臂骨间膜（桡骨与尺骨之间的膜）",
+			"前臂骨间膜"
+		],
+		"druj_disc": [
+			"腕关节盘（TFCC，三角纤维软骨）",
+			"桡尺远侧关节盘"
+		],
+		"palmar_radioulnar": [
+			"桡尺掌侧韧带"
+		],
+		"dorsal_radioulnar": [
+			"桡尺背侧韧带"
+		],
+		"radiocarpal_capsule": [
+			"腕关节囊",
+			"桡腕关节囊"
+		],
+		"palmar_radiocarpal": [
+			"桡腕掌侧韧带"
+		],
+		"dorsal_radiocarpal": [
+			"桡腕背侧韧带"
+		],
+		"rcl_wrist": [
+			"腕桡侧副韧带（拇指侧）",
+			"腕桡侧副韧带"
+		],
+		"ucl_wrist": [
+			"腕尺侧副韧带（小指侧）",
+			"腕尺侧副韧带"
+		],
+		"palmar_ulnocarpal": [
+			"尺腕掌侧韧带"
+		],
+		"dorsal_ulnocarpal": [
+			"尺腕背侧韧带"
+		],
+		"radiate_carpal": [
+			"腕辐状韧带（从头状骨呈扇形展开）",
+			"腕辐状韧带"
+		],
+		"dorsal_intercarpal": [
+			"腕骨间背侧韧带"
+		],
+		"palmar_intercarpal": [
+			"腕骨间掌侧韧带"
+		],
+		"interosseous_intercarpal": [
+			"腕骨间骨间韧带（腕骨之间）",
+			"腕骨间骨间韧带"
+		],
+		"pisiform_ligs": [
+			"豆钩韧带和豆掌韧带"
+		],
+		"cmc_ligs": [
+			"腕掌韧带"
+		],
+		"intermetacarpal": [
+			"掌骨间韧带"
+		],
+		"deep_transverse_metacarpal": [
+			"掌骨深横韧带（把指根关节连在一起）",
+			"掌骨深横韧带"
+		],
+		"mcp_capsules": [
+			"指根关节的关节囊（MCP 关节）",
+			"掌指关节囊"
+		],
+		"collateral_mcp": [
+			"指根关节的侧副韧带（MCP 关节）",
+			"掌指关节侧副韧带"
+		],
+		"pip_capsules_hand": [
+			"手指中间关节的关节囊（PIP 关节）",
+			"近侧指间关节囊"
+		],
+		"dip_capsules_hand": [
+			"指尖关节的关节囊（DIP 关节）",
+			"远侧指间关节囊"
+		],
+		"collateral_ip_hand": [
+			"手指关节的侧副韧带（IP 关节）",
+			"手指间关节侧副韧带"
+		],
+		"palmar_ip_hand": [
+			"手指关节的掌侧韧带（掌板）",
+			"指间关节掌侧韧带"
+		],
+		"hip_capsule": [
+			"髋关节囊",
+			"髋关节囊"
+		],
+		"iliofemoral": [
+			"髂股韧带（Y 韧带）",
+			"髂股韧带"
+		],
+		"pubofemoral": [
+			"耻股韧带（耻骨到股骨，在 Y 下方）",
+			"耻股韧带"
+		],
+		"ischiofemoral": [
+			"坐股韧带（髋关节后方）",
+			"坐股韧带"
+		],
+		"lig_head_femur": [
+			"股骨头韧带（圆韧带）",
+			"股骨头韧带"
+		],
+		"acetabular_labrum": [
+			"髋臼唇（髋关节窝的边缘）",
+			"髋臼唇"
+		],
+		"transverse_acetabular": [
+			"髋臼横韧带（横跨髋臼切迹）",
+			"髋臼横韧带"
+		],
+		"frenula_capsulae": [
+			"关节囊系带（髋关节囊内的皱襞）",
+			"关节囊系带"
+		],
+		"knee_capsule": [
+			"膝关节囊",
+			"膝关节囊"
+		],
+		"acl": [
+			"前交叉韧带（ACL）",
+			"前交叉韧带"
+		],
+		"pcl": [
+			"后交叉韧带（PCL）",
+			"后交叉韧带"
+		],
+		"tibial_collateral": [
+			"胫侧副韧带（MCL）",
+			"胫侧副韧带"
+		],
+		"fcl": [
+			"腓侧副韧带（LCL）",
+			"腓侧副韧带"
+		],
+		"medial_meniscus": [
+			"内侧半月板（膝内侧的软骨）",
+			"内侧半月板"
+		],
+		"lateral_meniscus": [
+			"外侧半月板（膝外侧的软骨）",
+			"外侧半月板"
+		],
+		"transverse_knee": [
+			"膝横韧带（在前方连接两个半月板）",
+			"膝横韧带"
+		],
+		"meniscotibial": [
+			"半月板胫骨韧带（冠状韧带）",
+			"半月板胫骨韧带"
+		],
+		"oblique_popliteal": [
+			"腘斜韧带（膝后方，来自半膜肌）",
+			"腘斜韧带"
+		],
+		"arcuate_popliteal": [
+			"腘弓状韧带（呈弓形跨过腘肌）",
+			"腘弓状韧带"
+		],
+		"popliteofibular": [
+			"腘腓韧带"
+		],
+		"meniscopatellar": [
+			"半月板髌韧带（半月板到髌骨）",
+			"半月板髌韧带"
+		],
+		"infrapatellar_fat": [
+			"髌下脂体（霍法脂肪垫）",
+			"髌下脂体"
+		],
+		"stf_capsule": [
+			"胫腓上关节囊",
+			"胫腓上关节囊"
+		],
+		"fibular_head_ligs": [
+			"腓骨头的韧带",
+			"腓骨头前、后韧带"
+		],
+		"iom_leg": [
+			"小腿骨间膜（胫骨与腓骨之间的膜）",
+			"小腿骨间膜"
+		],
+		"ant_tibiofibular": [
+			"胫腓前韧带（AITFL，高位踝扭伤的韧带）",
+			"胫腓前韧带"
+		],
+		"post_tibiofibular": [
+			"胫腓后韧带（PITFL）",
+			"胫腓后韧带"
+		],
+		"transverse_tibiofibular": [
+			"胫腓横韧带（深层，踝后方）",
+			"胫腓横韧带"
+		],
+		"atfl": [
+			"距腓前韧带（ATFL，最常见的踝扭伤韧带）",
+			"距腓前韧带"
+		],
+		"cfl": [
+			"跟腓韧带（CFL）",
+			"跟腓韧带"
+		],
+		"ptfl": [
+			"距腓后韧带（PTFL）",
+			"距腓后韧带"
+		],
+		"deltoid": [
+			"三角韧带（踝内侧的韧带）",
+			"踝关节内侧副韧带"
+		],
+		"talocalcaneal_io": [
+			"距跟骨间韧带（在跗骨窦内）",
+			"距跟骨间韧带"
+		],
+		"talocalcaneal_ligs": [
+			"距跟韧带"
+		],
+		"spring": [
+			"跟舟足底韧带（弹簧韧带）",
+			"跟舟足底韧带"
+		],
+		"long_plantar": [
+			"足底长韧带（沿足底）",
+			"足底长韧带"
+		],
+		"short_plantar": [
+			"跟骰足底韧带（足底短韧带）",
+			"跟骰足底韧带"
+		],
+		"bifurcate": [
+			"分歧韧带"
+		],
+		"dorsal_calcaneocuboid": [
+			"跟骰背侧韧带"
+		],
+		"talonavicular": [
+			"距舟韧带（足背）",
+			"距舟韧带"
+		],
+		"cuboideonavicular": [
+			"骰舟韧带"
+		],
+		"cuneocuboid": [
+			"楔骰韧带"
+		],
+		"cuneonavicular": [
+			"楔舟韧带"
+		],
+		"intercuneiform": [
+			"楔间韧带"
+		],
+		"tmt_ligs": [
+			"跗跖韧带"
+		],
+		"lisfranc": [
+			"楔跖骨间韧带（Lisfranc 韧带及其邻近韧带）",
+			"楔跖骨间韧带"
+		],
+		"intermetatarsal": [
+			"跖骨间韧带"
+		],
+		"deep_transverse_metatarsal": [
+			"跖骨深横韧带（把前脚掌连在一起）",
+			"跖骨深横韧带"
+		],
+		"intersesamoid": [
+			"籽骨间韧带（拇趾籽骨之间）",
+			"籽骨间韧带"
+		],
+		"mtp_capsules": [
+			"趾根关节的关节囊（MTP 关节）",
+			"跖趾关节囊"
+		],
+		"collateral_mtp": [
+			"趾根关节的侧副韧带（MTP 关节）",
+			"跖趾关节侧副韧带"
+		],
+		"plantar_mtp": [
+			"趾根关节的足底韧带（跖板）",
+			"跖趾关节足底韧带"
+		],
+		"ip_capsule_great_toe": [
+			"拇趾关节的关节囊（IP 关节）",
+			"拇趾趾间关节囊"
+		],
+		"pip_capsules_foot": [
+			"足趾中间关节的关节囊（PIP 关节）",
+			"足近侧趾间关节囊"
+		],
+		"dip_capsules_foot": [
+			"趾尖关节的关节囊（DIP 关节）",
+			"足远侧趾间关节囊"
+		],
+		"collateral_ip_foot": [
+			"足趾关节的侧副韧带（IP 关节）",
+			"足趾间关节侧副韧带"
+		],
+		"plantar_ip_foot": [
+			"足趾关节的足底韧带（跖板）",
+			"足趾间关节足底韧带"
+		]
+	},
+	"regions": {
+		"head": "头颈部",
+		"torso": "躯干",
+		"arm": "手臂",
+		"leg": "腿"
+	},
+	"subs": {
+		"jaw": "下颌",
+		"throat": "咽喉",
+		"spine": "脊柱",
+		"ribs": "肋骨",
+		"pelvis": "骨盆",
+		"shoulder": "肩",
+		"elbow": "肘",
+		"wrist": "腕",
+		"hand": "手",
+		"hip": "髋",
+		"knee": "膝",
+		"ankle": "踝",
+		"foot": "足"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "右顶骨",
+		"b_parietal_bone_l": "左顶骨",
+		"b_frontal_bone": "额骨",
+		"b_occipital_bone": "枕骨",
+		"b_sphenoid_bone": "蝶骨",
+		"b_temporal_bone_r": "右颞骨",
+		"b_ethmoid_bone": "筛骨",
+		"b_inferior_nasal_concha_bone_r": "右下鼻甲",
+		"b_lacrimal_bone_r": "右泪骨",
+		"b_nasal_bone_r": "右鼻骨",
+		"b_maxilla_r": "右上颌骨",
+		"b_palatine_bone_r": "右腭骨",
+		"b_zygomatic_bone_r": "右颧骨",
+		"b_mandible": "下颌骨",
+		"b_hyoid_bone": "舌骨",
+		"b_malleus_r": "右锤骨",
+		"b_incus_r": "右砧骨",
+		"b_stapes_r": "右镫骨",
+		"t_upper_medial_incisor_r": "上颌右侧中切牙",
+		"t_upper_lateral_incisor_r": "上颌右侧侧切牙",
+		"t_upper_canine_r": "上颌右侧尖牙",
+		"t_lower_medial_incisor_r": "下颌右侧中切牙",
+		"t_lower_lateral_incisor_r": "下颌右侧侧切牙",
+		"t_lower_canine_r": "下颌右侧尖牙",
+		"t_upper_first_premolar_r": "上颌右侧第一前磨牙",
+		"t_upper_second_premolar_r": "上颌右侧第二前磨牙",
+		"t_upper_first_molar_tooth_r": "上颌右侧第一磨牙",
+		"t_upper_second_molar_tooth_r": "上颌右侧第二磨牙",
+		"t_lower_first_premolar_r": "下颌右侧第一前磨牙",
+		"t_lower_second_premolar_r": "下颌右侧第二前磨牙",
+		"t_lower_first_molar_tooth_r": "下颌右侧第一磨牙",
+		"t_lower_second_molar_tooth_r": "下颌右侧第二磨牙",
+		"c_major_alar_cartilage_r": "右鼻翼大软骨",
+		"c_lateral_process_of_nasal_septal_cartilage_r": "右鼻中隔软骨外侧突",
+		"c_nasal_septal_cartilage": "鼻中隔软骨",
+		"c_thyroid_cartilage": "甲状软骨",
+		"c_cricoid_cartilage": "环状软骨",
+		"c_arytenoid_cartilage_r": "右杓状软骨",
+		"c_corniculate_cartilage_r": "右小角软骨",
+		"b_atlas_c1": "寰椎（C1）",
+		"b_vertebra_c6": "第6颈椎",
+		"b_vertebra_c3": "第3颈椎",
+		"b_vertebra_c5": "第5颈椎",
+		"b_vertebra_c7": "第7颈椎",
+		"b_vertebra_c4": "第4颈椎",
+		"b_vertebra_t2": "第2胸椎",
+		"b_vertebra_t3": "第3胸椎",
+		"b_vertebra_t4": "第4胸椎",
+		"b_vertebra_t5": "第5胸椎",
+		"b_vertebra_t6": "第6胸椎",
+		"b_vertebra_t7": "第7胸椎",
+		"b_vertebra_t9": "第9胸椎",
+		"b_vertebra_t10": "第10胸椎",
+		"b_vertebra_t11": "第11胸椎",
+		"b_vertebra_t12": "第12胸椎",
+		"b_vertebra_t8": "第8胸椎",
+		"b_vertebra_t1": "第1胸椎",
+		"b_vertebra_l1": "第1腰椎",
+		"b_vertebra_l2": "第2腰椎",
+		"b_vertebra_l4": "第4腰椎",
+		"b_vertebra_l5": "第5腰椎",
+		"b_vertebra_l3": "第3腰椎",
+		"b_coccyx": "尾骨",
+		"b_fifth_rib_r": "右第5肋",
+		"b_first_rib_r": "右第1肋",
+		"b_fourth_rib_r": "右第4肋",
+		"b_second_rib_r": "右第2肋",
+		"b_seventh_rib_r": "右第7肋",
+		"b_sixth_rib_r": "右第6肋",
+		"b_third_rib_r": "右第3肋",
+		"b_eleventh_rib_r": "右第11肋",
+		"b_twelfth_rib_r": "右第12肋",
+		"b_eighth_rib_r": "右第8肋",
+		"b_ninth_rib_r": "右第9肋",
+		"b_tenth_rib_r": "右第10肋",
+		"b_manubrium_of_sternum": "胸骨柄",
+		"b_xiphoid_process": "剑突",
+		"b_body_of_sternum": "胸骨体",
+		"c_costal_cartilage_of_first_rib_r": "右第1肋软骨",
+		"c_costal_cartilage_of_second_rib_r": "右第2肋软骨",
+		"c_costal_cartilage_of_third_rib_r": "右第3肋软骨",
+		"c_costal_cartilage_of_fourth_rib_r": "右第4肋软骨",
+		"c_costal_cartilage_of_fifth_rib_r": "右第5肋软骨",
+		"c_costal_cartilage_of_sixth_rib_r": "右第6肋软骨",
+		"c_costal_cartilage_of_seventh_rib_r": "右第7肋软骨",
+		"c_costal_cartilage_of_eighth_rib_r": "右第8肋软骨",
+		"c_costal_cartilage_of_tenth_rib_r": "右第10肋软骨",
+		"c_costal_cartilage_of_ninth_rib_r": "右第9肋软骨",
+		"b_clavicle_r": "右锁骨",
+		"b_humerus_r": "右肱骨",
+		"b_patella_r": "右髌骨",
+		"b_talus_r": "右距骨",
+		"b_calcaneus_r": "右跟骨",
+		"b_navicular_bone_r": "右足舟骨",
+		"b_cuboid_bone_r": "右骰骨",
+		"b_intermediate_cuneiform_bone_r": "右中间楔骨",
+		"b_lateral_cuneiform_bone_r": "右外侧楔骨",
+		"b_medial_cuneiform_bone_r": "右内侧楔骨",
+		"b_first_metatarsal_bone_r": "右第1跖骨",
+		"b_fifth_metatarsal_bone_r": "右第5跖骨",
+		"b_second_metatarsal_bone_r": "右第2跖骨",
+		"b_third_metatarsal_bone_r": "右第3跖骨",
+		"b_fourth_metatarsal_bone_r": "右第4跖骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "右第5趾远节趾骨",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "右第1趾远节趾骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "右第4趾远节趾骨",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "右第2趾远节趾骨",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "右第3趾远节趾骨",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "右第2趾中节趾骨",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "右第3趾中节趾骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "右第4趾中节趾骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "右第5趾中节趾骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "右第1趾近节趾骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "右第2趾近节趾骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "右第3趾近节趾骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "右第4趾近节趾骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "右第5趾近节趾骨",
+		"b_sesamoid_bones_of_foot_r": "右足籽骨",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "右第1指远节指骨",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "右第2指远节指骨",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "右第3指远节指骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "右第4指远节指骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "右第5指远节指骨",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "右第2指中节指骨",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "右第3指中节指骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "右第4指中节指骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "右第5指中节指骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "右第1指近节指骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "右第2指近节指骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "右第3指近节指骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "右第4指近节指骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "右第5指近节指骨",
+		"b_first_metacarpal_bone_r": "右第1掌骨",
+		"b_second_metacarpal_bone_r": "右第2掌骨",
+		"b_third_metacarpal_bone_r": "右第3掌骨",
+		"b_fourth_metacarpal_bone_r": "右第4掌骨",
+		"b_fifth_metacarpal_bone_r": "右第5掌骨",
+		"b_capitate_bone_r": "右头状骨",
+		"b_hamate_bone_r": "右钩骨",
+		"b_lunate_bone_r": "右月骨",
+		"b_pisiform_bone_r": "右豌豆骨",
+		"b_scaphoid_bone_r": "右手舟骨",
+		"b_trapezium_bone_r": "右大多角骨",
+		"b_trapezoid_bone_r": "右小多角骨",
+		"b_triquetrum_bone_r": "右三角骨",
+		"b_axis_c2": "枢椎（C2）",
+		"b_scapula_r": "右肩胛骨",
+		"b_radius_r": "右桡骨",
+		"b_ulna_r": "右尺骨",
+		"b_femur_r": "右股骨",
+		"b_hip_bone_r": "右髋骨",
+		"b_tibia_r": "右胫骨",
+		"b_fibula_r": "右腓骨",
+		"b_sacrum": "骶骨",
+		"b_temporal_bone_l": "左颞骨",
+		"b_inferior_nasal_concha_bone_l": "左下鼻甲",
+		"b_lacrimal_bone_l": "左泪骨",
+		"b_nasal_bone_l": "左鼻骨",
+		"b_vomer": "犁骨",
+		"b_maxilla_l": "左上颌骨",
+		"b_palatine_bone_l": "左腭骨",
+		"b_zygomatic_bone_l": "左颧骨",
+		"b_malleus_l": "左锤骨",
+		"b_incus_l": "左砧骨",
+		"b_stapes_l": "左镫骨",
+		"t_upper_medial_incisor_l": "上颌左侧中切牙",
+		"t_upper_lateral_incisor_l": "上颌左侧侧切牙",
+		"t_upper_canine_l": "上颌左侧尖牙",
+		"t_lower_medial_incisor_l": "下颌左侧中切牙",
+		"t_lower_lateral_incisor_l": "下颌左侧侧切牙",
+		"t_lower_canine_l": "下颌左侧尖牙",
+		"t_upper_first_premolar_l": "上颌左侧第一前磨牙",
+		"t_upper_second_premolar_l": "上颌左侧第二前磨牙",
+		"t_upper_first_molar_tooth_l": "上颌左侧第一磨牙",
+		"t_upper_second_molar_tooth_l": "上颌左侧第二磨牙",
+		"t_lower_first_premolar_l": "下颌左侧第一前磨牙",
+		"t_lower_second_premolar_l": "下颌左侧第二前磨牙",
+		"t_lower_first_molar_tooth_l": "下颌左侧第一磨牙",
+		"t_lower_second_molar_tooth_l": "下颌左侧第二磨牙",
+		"c_major_alar_cartilage_l": "左鼻翼大软骨",
+		"c_lateral_process_of_nasal_septal_cartilage_l": "左鼻中隔软骨外侧突",
+		"c_arytenoid_cartilage_l": "左杓状软骨",
+		"c_corniculate_cartilage_l": "左小角软骨",
+		"b_fifth_rib_l": "左第5肋",
+		"b_first_rib_l": "左第1肋",
+		"b_fourth_rib_l": "左第4肋",
+		"b_second_rib_l": "左第2肋",
+		"b_seventh_rib_l": "左第7肋",
+		"b_sixth_rib_l": "左第6肋",
+		"b_third_rib_l": "左第3肋",
+		"b_eleventh_rib_l": "左第11肋",
+		"b_twelfth_rib_l": "左第12肋",
+		"b_ninth_rib_l": "左第9肋",
+		"b_tenth_rib_l": "左第10肋",
+		"c_costal_cartilage_of_first_rib_l": "左第1肋软骨",
+		"c_costal_cartilage_of_second_rib_l": "左第2肋软骨",
+		"c_costal_cartilage_of_third_rib_l": "左第3肋软骨",
+		"c_costal_cartilage_of_fourth_rib_l": "左第4肋软骨",
+		"c_costal_cartilage_of_fifth_rib_l": "左第5肋软骨",
+		"c_costal_cartilage_of_sixth_rib_l": "左第6肋软骨",
+		"c_costal_cartilage_of_seventh_rib_l": "左第7肋软骨",
+		"c_costal_cartilage_of_eighth_rib_l": "左第8肋软骨",
+		"c_costal_cartilage_of_tenth_rib_l": "左第10肋软骨",
+		"c_costal_cartilage_of_ninth_rib_l": "左第9肋软骨",
+		"b_clavicle_l": "左锁骨",
+		"b_humerus_l": "左肱骨",
+		"b_patella_l": "左髌骨",
+		"b_talus_l": "左距骨",
+		"b_calcaneus_l": "左跟骨",
+		"b_navicular_bone_l": "左足舟骨",
+		"b_cuboid_bone_l": "左骰骨",
+		"b_intermediate_cuneiform_bone_l": "左中间楔骨",
+		"b_lateral_cuneiform_bone_l": "左外侧楔骨",
+		"b_medial_cuneiform_bone_l": "左内侧楔骨",
+		"b_first_metatarsal_bone_l": "左第1跖骨",
+		"b_fifth_metatarsal_bone_l": "左第5跖骨",
+		"b_second_metatarsal_bone_l": "左第2跖骨",
+		"b_third_metatarsal_bone_l": "左第3跖骨",
+		"b_fourth_metatarsal_bone_l": "左第4跖骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "左第5趾远节趾骨",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "左第1趾远节趾骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "左第4趾远节趾骨",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "左第2趾远节趾骨",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "左第3趾远节趾骨",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "左第2趾中节趾骨",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "左第3趾中节趾骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "左第4趾中节趾骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "左第5趾中节趾骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "左第1趾近节趾骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "左第2趾近节趾骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "左第3趾近节趾骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "左第4趾近节趾骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "左第5趾近节趾骨",
+		"b_sesamoid_bones_of_foot_l": "左足籽骨",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "左第1指远节指骨",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "左第2指远节指骨",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "左第3指远节指骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "左第4指远节指骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "左第5指远节指骨",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "左第2指中节指骨",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "左第3指中节指骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "左第4指中节指骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "左第5指中节指骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "左第1指近节指骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "左第2指近节指骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "左第3指近节指骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "左第4指近节指骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "左第5指近节指骨",
+		"b_first_metacarpal_bone_l": "左第1掌骨",
+		"b_second_metacarpal_bone_l": "左第2掌骨",
+		"b_third_metacarpal_bone_l": "左第3掌骨",
+		"b_fourth_metacarpal_bone_l": "左第4掌骨",
+		"b_fifth_metacarpal_bone_l": "左第5掌骨",
+		"b_capitate_bone_l": "左头状骨",
+		"b_hamate_bone_l": "左钩骨",
+		"b_lunate_bone_l": "左月骨",
+		"b_pisiform_bone_l": "左豌豆骨",
+		"b_scaphoid_bone_l": "左手舟骨",
+		"b_trapezium_bone_l": "左大多角骨",
+		"b_trapezoid_bone_l": "左小多角骨",
+		"b_triquetrum_bone_l": "左三角骨",
+		"b_scapula_l": "左肩胛骨",
+		"b_radius_l": "左桡骨",
+		"b_ulna_l": "左尺骨",
+		"b_femur_l": "左股骨",
+		"b_hip_bone_l": "左髋骨",
+		"b_tibia_l": "左胫骨",
+		"b_fibula_l": "左腓骨",
+		"b_eighth_rib_l": "左第8肋"
+	},
+	"notes": {
+		"tmj_capsule": {
+			"joins": "颞骨至下颌颈。",
+			"does": "包裹颞下颌关节，并容纳其润滑液。"
+		},
+		"tmj_disc": {
+			"joins": "位于下颌髁突与颞骨之间。",
+			"does": "使下颌能同时做铰链式转动和向前滑动；张大嘴时，它随髁突一起移动。",
+			"injury": "向前滑出原位（关节盘移位）：有些人张口时下颌发出的咔嗒声或弹响就来自于此。"
+		},
+		"lateral_tm": {
+			"joins": "颧弓至下颌颈，位于关节外侧。",
+			"does": "颞下颌关节的主要韧带。防止下颌向后滑动而脱位。",
+			"injury": "下颌受到击打或打哈欠张口过大时拉伤。"
+		},
+		"sphenomandibular": {
+			"joins": "蝶骨棘至下颌小舌，位于下颌内侧。",
+			"does": "一条松弛的纤维带，限制下颌骨向下移动的幅度。",
+			"injury": "很少受伤。通往下牙的神经从它与下颌骨之间穿过，牙医就在这里注射，使这些牙齿麻木。"
+		},
+		"stylomandibular": {
+			"joins": "茎突至下颌角。",
+			"does": "由颈部筋膜增厚形成的纤维带，限制下颌向前滑动的幅度。",
+			"injury": "很少单独受伤。"
+		},
+		"pterygospinous": {
+			"joins": "蝶骨翼突外侧板至蝶骨棘。",
+			"does": "颅底的一条小韧带；有时会骨化，压迫下颌神经的分支。"
+		},
+		"stylohyoid_lig": {
+			"joins": "茎突尖至舌骨小角。",
+			"does": "把舌骨悬吊在颅骨上，使舌和喉有了悬挂的依托。",
+			"injury": "可能骨化，引起吞咽或转头时咽喉疼痛（茎突综合征，又称 Eagle 综合征）。"
+		},
+		"thyrohyoid_membrane": {
+			"joins": "甲状软骨上缘至舌骨。",
+			"does": "把喉悬挂在舌骨下，并封闭两者之间的间隙；喉上神经内支和喉上血管穿过此膜。",
+			"injury": "很少受伤。来自喉部的气囊可经此膜向外膨出至颈部（外型喉气囊肿）。"
+		},
+		"median_thyrohyoid": {
+			"joins": "甲状软骨上缘的中部至舌骨。",
+			"does": "甲状舌骨膜中央较厚的条带。"
+		},
+		"lateral_thyrohyoid": {
+			"joins": "甲状软骨上角至舌骨大角。",
+			"does": "甲状舌骨膜增厚的后缘。"
+		},
+		"median_cricothyroid": {
+			"joins": "环状软骨至甲状软骨下缘。",
+			"does": "封闭两块软骨之间间隙的前部，位于声带下方。它就在皮肤下面。",
+			"injury": "上方气道阻塞时，急救开放气道（环甲膜切开术）就从这里切开。"
+		},
+		"quadrangular_membrane": {
+			"joins": "会厌至杓状软骨。",
+			"does": "喉内的一层膜；其游离的下缘是假声带（前庭襞）的核心。"
+		},
+		"cricopharyngeal_lig": {
+			"joins": "小角软骨（位于杓状软骨顶端）至环状软骨后部和咽壁。",
+			"does": "一条小的弹性纤维带，把喉的后部与其后方的咽连在一起。"
+		},
+		"all": {
+			"joins": "每个椎体和椎间盘的前面，从颅骨一直到骶骨。",
+			"does": "防止脊柱过度向后弯曲，并阻止椎间盘向前膨出。",
+			"injury": "在挥鞭伤中、颈部被猛力甩向后方时撕裂。"
+		},
+		"pll": {
+			"joins": "椎体和椎间盘的后面，位于椎管内。",
+			"does": "防止脊柱过度向前弯曲。它在下背部较窄，因此椎间盘通常从它的一侧突出。",
+			"injury": "可能增厚或骨化，压迫脊髓。"
+		},
+		"ligamenta_flava": {
+			"joins": "相邻的椎弓板，每个节段一对，位于椎管后壁的内面。",
+			"does": "富有弹性的黄色韧带，帮助向前弯腰后重新伸直脊柱，并使椎管后壁保持平滑。",
+			"injury": "可随年龄增长而增厚，压迫下背部的神经（椎管狭窄）。"
+		},
+		"interspinous": {
+			"joins": "相邻的棘突，每两个棘突之间一条。",
+			"does": "限制向前弯曲，并使棘突保持对齐。",
+			"injury": "背部被猛力向前弯曲时（例如搬重物）扭伤或撕裂。"
+		},
+		"supraspinous": {
+			"joins": "从 C7 到骶骨的各棘突尖端。",
+			"does": "沿背部正中下行的一条坚韧索带，限制向前弯曲。",
+			"injury": "弓着背搬重物时拉伤。"
+		},
+		"nuchal": {
+			"joins": "颅骨的枕外隆凸至 C7 棘突。",
+			"does": "棘上韧带在颈部向上的延续：限制颈部向前弯曲，并为颈部肌肉提供一条可供牵拉的中线。",
+			"injury": "在挥鞭伤中拉伤；是颈痛和头痛的来源之一。"
+		},
+		"iv_disc": {
+			"joins": "位于相邻椎体之间，从 C2 一直到骶骨。",
+			"does": "起减震和间隔作用：坚韧的纤维环包绕着胶冻状的核心。椎间盘使脊柱能够弯曲和扭转，约占脊柱高度的四分之一。",
+			"injury": "椎间盘突出：胶冻状的核心穿破纤维环，压迫神经，通常发生在下背部或颈部。"
+		},
+		"nucleus_pulposus": {
+			"joins": "每个椎间盘的中央。",
+			"does": "胶冻状的核心，把负荷分散到整个椎间盘。它随年龄增长而逐渐失水变干，这是人会变矮的原因之一。"
+		},
+		"sacrococcygeal": {
+			"joins": "骶骨至尾骨。",
+			"does": "一个小的椎间盘样结构，使尾骨在坐下或分娩时能稍微活动。"
+		},
+		"intercornual": {
+			"joins": "骶角至尾骨角。",
+			"does": "骶尾关节后方的小韧带。"
+		},
+		"radiate_rib": {
+			"joins": "每根肋骨的肋头至椎体及其所倚靠的椎间盘。",
+			"does": "呈扇形铺展在关节前面，把肋头固定在原位。",
+			"injury": "在猛烈扭转或咳嗽时扭伤；是脊柱旁锐痛的原因之一。"
+		},
+		"intraarticular_rib": {
+			"joins": "肋头嵴至椎间盘。",
+			"does": "把肋头关节分成两半。第1、10、11和12肋只与一个椎骨相接，没有这条韧带。"
+		},
+		"costotransverse": {
+			"joins": "每根肋骨至其所属椎骨的横突。",
+			"does": "大多数肋骨各有三条，在呼吸时肋骨摆动的同时把它固定在横突上。",
+			"injury": "扭转着摔倒时扭伤；是深呼吸时疼痛的原因之一。"
+		},
+		"ext_intercostal_membrane": {
+			"joins": "相邻肋骨之间，位于每个肋间隙的前部。",
+			"does": "在胸骨附近，以一层薄膜取代肋间外肌。"
+		},
+		"int_intercostal_membrane": {
+			"joins": "相邻肋骨之间，位于每个肋间隙的后部。",
+			"does": "在脊柱附近，以一层薄膜取代肋间内肌。"
+		},
+		"ant_si": {
+			"joins": "骶骨前面至髂骨。",
+			"does": "骶髂韧带中最薄的一条：是关节囊前部的增厚。",
+			"injury": "在分娩和臀部着地摔倒时扭伤；骶髂部的疼痛常感觉在下背部的低处。"
+		},
+		"post_si": {
+			"joins": "骶骨后面至髂骨后部。",
+			"does": "从后方固定骶骨，对抗体重使其向前倾倒的力量。",
+			"injury": "在妊娠、摔倒和搬重物时拉伤。"
+		},
+		"interosseous_si": {
+			"joins": "填充骶髂关节后方、骶骨与髂骨之间的空隙。",
+			"does": "人体最强韧的韧带之一：把骶骨，也就是整个脊柱，悬吊在两侧髋骨上。",
+			"injury": "除高能量骨盆骨折外，很少撕裂。"
+		},
+		"sacrotuberous": {
+			"joins": "骶骨和尾骨至坐骨结节（坐着时承重的骨突）。",
+			"does": "防止骶骨下部向后翘起。它与骶棘韧带一起，把坐骨切迹围成供神经和血管通过的孔（坐骨大孔和坐骨小孔）。",
+			"injury": "阴部神经可能被卡在它与骶棘韧带之间，引起坐着时疼痛。"
+		},
+		"sacrospinous": {
+			"joins": "骶骨和尾骨至坐骨棘。",
+			"does": "与骶结节韧带一起防止骶骨翘起。阴部神经绕它而过。",
+			"injury": "在盆底手术中用作固定点；很少撕裂。"
+		},
+		"iliolumbar": {
+			"joins": "L5 横突至髂嵴。",
+			"does": "把脊柱底部固定在骨盆上，防止 L5 向前滑移。",
+			"injury": "弯腰和扭转时拉伤；可能是髂嵴稍上方下背痛的来源。"
+		},
+		"pubic_symphysis": {
+			"joins": "两侧耻骨，位于骨盆前方。",
+			"does": "一个软骨关节，可活动几毫米，使骨盆能够吸收冲击，并在分娩时增宽。",
+			"injury": "妊娠期间会松弛并疼痛（耻骨联合功能障碍）；在需要踢球和奔跑的运动中因过度使用而发炎（耻骨炎）。"
+		},
+		"interpubic_disc": {
+			"joins": "位于两侧耻骨之间。",
+			"does": "耻骨联合的纤维软骨垫。"
+		},
+		"superior_pubic": {
+			"joins": "两侧耻骨，沿耻骨联合的上缘。",
+			"does": "加固耻骨联合的上部。"
+		},
+		"inferior_pubic": {
+			"joins": "两侧耻骨的下缘。",
+			"does": "耻骨联合下方的一道厚弓；构成耻骨弓的顶部。"
+		},
+		"obturator_membrane": {
+			"joins": "闭孔（髋骨上的大孔）的边缘。",
+			"does": "封闭闭孔，只在顶部留下一条小管，供闭孔神经和血管通过。两面都有肌肉附着。",
+			"injury": "很少受伤；一段肠袢可能经这条小管滑出（闭孔疝）。"
+		},
+		"sc_capsule": {
+			"joins": "胸骨和第1肋软骨至锁骨内侧端。",
+			"does": "包裹上肢与躯干之间唯一的骨性关节。"
+		},
+		"ant_sc": {
+			"joins": "胸骨至锁骨内侧端，位于前方。",
+			"does": "增厚关节囊的前部；防止锁骨向前滑动。",
+			"injury": "肩部着地摔倒时扭伤；撕裂后锁骨可向前脱位，这是较常见、危险性也较小的方向。"
+		},
+		"post_sc": {
+			"joins": "胸骨至锁骨内侧端，位于后方。",
+			"does": "增厚关节囊的后部；防止锁骨向后滑向气管。"
+		},
+		"interclavicular": {
+			"joins": "两侧锁骨的内侧端，横跨胸骨上缘。",
+			"does": "肩膀因负重而下垂时，把锁骨内侧端向下拉住。",
+			"injury": "双手提重物时拉伤。"
+		},
+		"costoclavicular": {
+			"joins": "第1肋及其肋软骨至锁骨下面。",
+			"does": "胸锁关节的主要固定结构：防止锁骨从肋骨上抬离。",
+			"injury": "摔倒时手臂伸直撑地而扭伤。"
+		},
+		"sc_disc": {
+			"joins": "位于锁骨与胸骨之间，把胸锁关节分成两半。",
+			"does": "使该关节能像球窝关节一样活动，并防止锁骨被撞向胸骨。"
+		},
+		"ac_lig": {
+			"joins": "肩峰至锁骨外侧端，位于关节上方。",
+			"does": "把肩锁（AC）关节连在一起；防止锁骨在肩峰上前后滑动。",
+			"injury": "肩锁关节分离（肩部尖端着地摔倒）时最先撕裂的韧带。"
+		},
+		"ac_capsule": {
+			"joins": "肩峰至锁骨外侧端。",
+			"does": "包裹肩部顶端的这个小滑动关节。"
+		},
+		"ac_disc": {
+			"joins": "位于肩锁关节内。",
+			"does": "一块小的纤维软骨垫，常不完整。"
+		},
+		"coracoclavicular": {
+			"joins": "喙突至锁骨下面。",
+			"does": "把锁骨与肩胛骨连在一起的主要结构：把肩胛骨和上肢悬吊在锁骨上。",
+			"injury": "在严重的肩锁关节分离中撕裂：上肢和肩胛骨下坠，锁骨末端因此向上翘起，形成肉眼可见的台阶。"
+		},
+		"conoid": {
+			"joins": "喙突至锁骨的锥状结节。",
+			"does": "喙锁韧带内侧呈锥形的部分。"
+		},
+		"trapezoid": {
+			"joins": "喙突至锁骨的斜方线。",
+			"does": "喙锁韧带外侧扁平的部分。"
+		},
+		"coracoacromial": {
+			"joins": "喙突至肩峰，二者都属于肩胛骨。",
+			"does": "连接同一块骨两个部分的韧带：在肩关节上方形成顶盖，阻止肱骨头向上移动。",
+			"injury": "肩袖肌腱可能从下方与它摩擦（撞击）；有时在手术中被切断。"
+		},
+		"sup_transverse_scapular": {
+			"joins": "横跨肩胛骨上缘的肩胛上切迹。",
+			"does": "把切迹变成隧道：肩胛上神经从它下方通过，肩胛上动脉从它上方通过。",
+			"injury": "可能卡压该神经，使将手臂向侧方抬起和向外旋转的肌肉无力。"
+		},
+		"inf_transverse_scapular": {
+			"joins": "肩胛冈至关节盂缘。",
+			"does": "一条细薄的韧带，肩胛上神经从它下方穿过，前往冈下肌。"
+		},
+		"gh_capsule": {
+			"joins": "关节盂的边缘至肱骨颈。",
+			"does": "松弛的程度使肩关节的活动范围大于其他任何关节，这也是肩关节最常脱位的原因。",
+			"injury": "在冻结肩中增厚并挛缩；脱位时被拉伸或撕裂。"
+		},
+		"glenohumeral_ligs": {
+			"joins": "关节盂的边缘至肱骨颈，位于前方。",
+			"does": "关节囊前部的三处增厚，支撑肩关节，防止其向前滑脱。",
+			"injury": "在前脱位中被拉伸或撕裂。"
+		},
+		"sup_gh": {
+			"joins": "关节盂上部至肱骨小结节。",
+			"does": "手臂垂在体侧时，防止肱骨头向下滑出关节盂。"
+		},
+		"mid_gh": {
+			"joins": "关节盂前部至小结节。",
+			"does": "手臂向侧方抬起到一半时，防止肱骨头向前滑动。"
+		},
+		"inf_gh": {
+			"joins": "关节盂前下部至肱骨颈。",
+			"does": "三条中最强韧的一条：手臂抬起并向外旋转时（即投掷姿势），把肱骨头固定在关节盂内。"
+		},
+		"coracohumeral": {
+			"joins": "喙突至肱骨大结节。",
+			"does": "加固关节囊的顶部，手臂垂在体侧时对抗重力把它托住。",
+			"injury": "在冻结肩中增厚，使手臂无法向外旋转。"
+		},
+		"transverse_humeral": {
+			"joins": "肱骨大结节至小结节。",
+			"does": "横跨结节间沟，把肱二头肌长头腱固定在沟内。",
+			"injury": "若它撕裂，肱二头肌腱可能在沟内滑进滑出。"
+		},
+		"glenoid_labrum": {
+			"joins": "关节盂的边缘。",
+			"does": "纤维软骨构成的唇缘，加深较浅的肩关节盂，并为肱二头肌腱和盂肱韧带提供附着。",
+			"injury": "在脱位时撕裂（Bankart 损伤），也见于投掷运动员（SLAP 损伤）。"
+		},
+		"elbow_capsule": {
+			"joins": "肱骨下端至尺骨和环状韧带。",
+			"does": "把肘部的三个关节包裹在同一个关节腔内。"
+		},
+		"ucl_elbow": {
+			"joins": "肱骨内上髁至尺骨。",
+			"does": "维持肘内侧的稳定，对抗把前臂推向外侧的力量，例如投掷时。",
+			"injury": "因反复投掷而撕裂；在汤米·约翰手术中用肌腱移植物重建。"
+		},
+		"rcl_elbow": {
+			"joins": "肱骨外上髁至环状韧带。",
+			"does": "维持肘外侧的稳定，对抗把前臂推向内侧的力量。",
+			"injury": "在肘关节脱位时撕裂；是肘关节松动、出现咔嗒或咯噔响声的原因之一。"
+		},
+		"annular": {
+			"joins": "尺骨桡切迹的前缘至后缘，形成一个环绕桡骨头的环。",
+			"does": "桡骨头旋转时，把它固定在尺骨上，使手掌能够向上和向下翻转。",
+			"injury": "幼儿的手臂被猛力牵拉时，桡骨头会部分滑出此韧带（牵拉肘，俗称“保姆肘”）。"
+		},
+		"quadrate": {
+			"joins": "桡骨颈至尺骨，位于环状韧带下方。",
+			"does": "一条小韧带，限制桡骨旋转的幅度。"
+		},
+		"oblique_cord": {
+			"joins": "尺骨（桡切迹下方）至桡骨（桡骨粗隆稍下方）。",
+			"does": "一条细带，纤维走向与骨间膜的纤维相反；作用不大。"
+		},
+		"iom_forearm": {
+			"joins": "桡骨与尺骨的骨干，贯穿全长。",
+			"does": "把两根前臂骨连在一起，并将来自手部的负荷（经桡骨）向上传至尺骨和肘部。",
+			"injury": "手部着地重摔时，与桡骨头骨折同时撕裂，使桡骨向上朝肘部滑移（Essex-Lopresti 损伤）。"
+		},
+		"druj_disc": {
+			"joins": "桡骨边缘至尺骨茎突基部。",
+			"does": "一块三角形的纤维软骨，为腕部的小指一侧提供缓冲，并在前臂旋转时把桡骨和尺骨维系在一起。",
+			"injury": "手部着地摔倒或拧绞式扭转时撕裂；是腕部小指一侧疼痛的典型原因。"
+		},
+		"palmar_radioulnar": {
+			"joins": "腕部桡骨和尺骨的前缘。",
+			"does": "稳定桡尺远侧关节，掌心向上时尤其如此。"
+		},
+		"dorsal_radioulnar": {
+			"joins": "腕部桡骨和尺骨的后缘。",
+			"does": "稳定桡尺远侧关节，掌心向下时尤其如此。"
+		},
+		"radiocarpal_capsule": {
+			"joins": "桡骨和尺骨的末端至近侧列腕骨。",
+			"does": "包裹主要的腕关节。"
+		},
+		"palmar_radiocarpal": {
+			"joins": "桡骨前面至手舟骨、月骨和头状骨。",
+			"does": "关节囊掌侧的粗厚韧带，在腕部向后弯（背伸）时绷紧，例如做俯卧撑时。",
+			"injury": "摔倒时手伸直撑地而扭伤。"
+		},
+		"radioscaphocapitate": {
+			"joins": "桡骨茎突至手舟骨和头状骨。",
+			"does": "手舟骨在其上转动的吊索。"
+		},
+		"radiocapitate": {
+			"joins": "桡骨至头状骨。",
+			"does": "桡腕掌侧韧带中的一束。"
+		},
+		"dorsal_radiocarpal": {
+			"joins": "桡骨后面至月骨和三角骨。",
+			"does": "增厚关节囊的后部；腕部向前弯（掌屈）时绷紧。",
+			"injury": "腕部向前弯着摔倒时扭伤。"
+		},
+		"rcl_wrist": {
+			"joins": "桡骨茎突至手舟骨。",
+			"does": "支撑腕部的拇指一侧，对抗向小指一侧弯曲。",
+			"injury": "手部着地摔倒时扭伤；这里的疼痛也可能是手舟骨骨折。"
+		},
+		"ucl_wrist": {
+			"joins": "尺骨茎突至三角骨和豌豆骨。",
+			"does": "支撑腕部的小指一侧，对抗向拇指一侧弯曲。",
+			"injury": "在摔倒和球拍类运动中扭伤。"
+		},
+		"palmar_ulnocarpal": {
+			"joins": "尺骨和三角纤维软骨复合体（TFCC）至月骨、三角骨、头状骨和豌豆骨。",
+			"does": "把腕部的小指一侧悬吊在尺骨上；是 TFCC 的一部分。",
+			"injury": "扭转着摔倒时与 TFCC 一同撕裂。"
+		},
+		"ulnolunate": {
+			"joins": "尺骨至月骨。",
+			"does": "尺腕掌侧韧带的一部分。"
+		},
+		"ulnotriquetral": {
+			"joins": "尺骨至三角骨。",
+			"does": "尺腕掌侧韧带的一部分。"
+		},
+		"ulnocapitate": {
+			"joins": "尺骨至头状骨。",
+			"does": "尺腕掌侧韧带中最浅的一束。"
+		},
+		"ulnopisiform": {
+			"joins": "尺骨至豌豆骨。",
+			"does": "尺腕掌侧韧带中的一小束。"
+		},
+		"dorsal_ulnocarpal": {
+			"joins": "尺骨后面至三角骨。",
+			"does": "稳定腕部小指一侧的背面。"
+		},
+		"radiate_carpal": {
+			"joins": "头状骨头至其周围的骨。",
+			"does": "在腕骨的掌侧呈扇形展开。"
+		},
+		"dorsal_intercarpal": {
+			"joins": "腕骨的背面，横跨两排腕骨。",
+			"does": "从背侧把腕骨连在一起；腕骨间背侧韧带从三角骨横跨至手舟骨。",
+			"injury": "腕部向前弯着摔倒时扭伤。"
+		},
+		"dorsal_intercarpal_lig": {
+			"joins": "三角骨至月骨、手舟骨和大多角骨，横跨腕背。",
+			"does": "横跨腕骨背面的主要韧带。"
+		},
+		"dorsal_scaphotriquetral": {
+			"joins": "手舟骨至三角骨，横跨腕背。",
+			"does": "从背侧支撑近侧列腕骨。"
+		},
+		"palmar_intercarpal": {
+			"joins": "腕骨的掌侧面，横跨每一排并连接两排之间。",
+			"does": "由短韧带组成的网，从掌侧把腕骨连在一起。",
+			"injury": "手部着地摔倒时扭伤。"
+		},
+		"palmar_capitohamate": {
+			"joins": "头状骨至钩骨，掌侧。",
+			"does": "腕骨间掌侧韧带网的一部分。"
+		},
+		"palmar_lunotriquetral": {
+			"joins": "月骨至三角骨，掌侧。",
+			"does": "腕骨间掌侧韧带网的一部分。"
+		},
+		"palmar_scaphotriquetral": {
+			"joins": "手舟骨至三角骨，掌侧。",
+			"does": "从掌侧支撑近侧列腕骨。"
+		},
+		"palmar_trapezoideocapitate": {
+			"joins": "小多角骨至头状骨，掌侧。",
+			"does": "腕骨间掌侧韧带网的一部分。"
+		},
+		"pisotriquetral": {
+			"joins": "豌豆骨至三角骨。",
+			"does": "把豌豆骨固定在三角骨上，尺侧腕屈肌就在这里牵拉豌豆骨。"
+		},
+		"scaphocapitate": {
+			"joins": "手舟骨至头状骨，掌侧。",
+			"does": "腕骨间掌侧韧带网的一部分。"
+		},
+		"stt_lig": {
+			"joins": "手舟骨至大多角骨和小多角骨。",
+			"does": "稳定手舟骨的远端。"
+		},
+		"triquetrocapitate": {
+			"joins": "三角骨至头状骨，掌侧。",
+			"does": "腕骨间掌侧韧带网的一部分。"
+		},
+		"triquetrohamate": {
+			"joins": "三角骨至钩骨，掌侧。",
+			"does": "腕骨间掌侧韧带网的一部分。"
+		},
+		"interosseous_intercarpal": {
+			"joins": "同一排中相邻的腕骨，位于其相对面之间。",
+			"does": "短而深的韧带，把每一排腕骨各自连在一起。",
+			"injury": "手部着地摔倒时舟月韧带撕裂，手舟骨与月骨随后逐渐分离。"
+		},
+		"scapholunate": {
+			"joins": "手舟骨至月骨。",
+			"does": "近侧列腕骨的主要稳定结构：使手舟骨与月骨同步活动。",
+			"injury": "摔倒时手伸直撑地而撕裂；在 X 线片上，两骨之间出现的间隙称为 Terry Thomas 征。"
+		},
+		"lunotriquetral_io": {
+			"joins": "月骨至三角骨。",
+			"does": "把近侧列腕骨的小指一端连在一起。"
+		},
+		"capitohamate_io": {
+			"joins": "头状骨至钩骨。",
+			"does": "在小指一侧把远侧列腕骨连在一起。"
+		},
+		"trapeziotrapezoidal_io": {
+			"joins": "大多角骨至小多角骨。",
+			"does": "在拇指一侧把远侧列腕骨连在一起。"
+		},
+		"trapezoideocapitate_io": {
+			"joins": "小多角骨至头状骨。",
+			"does": "把远侧列腕骨的中部连在一起。"
+		},
+		"pisiform_ligs": {
+			"joins": "豌豆骨至钩骨和第5掌骨。",
+			"does": "把尺侧腕屈肌的拉力越过豌豆骨传到手部。"
+		},
+		"pisohamate": {
+			"joins": "豌豆骨至钩骨钩。",
+			"does": "尺侧腕屈肌腱向手部的延续。"
+		},
+		"pisometacarpal": {
+			"joins": "豌豆骨至第5掌骨底。",
+			"does": "尺侧腕屈肌腱向手部的延续。"
+		},
+		"cmc_ligs": {
+			"joins": "远侧列腕骨至各掌骨底，前后两面。",
+			"does": "把第2、3掌骨牢牢固定，它们是手部稳定的中心。第4、5掌骨可稍微活动，使手掌能拢成杯状；拇指的韧带最松，因此拇指能横向摆过手掌。",
+			"injury": "最常在拇指根部受伤：扭伤，以及磨损退变（拇指基底关节炎）。"
+		},
+		"dorsal_cmc": {
+			"joins": "腕骨至掌骨底的背面。",
+			"does": "从背侧把掌骨固定在腕部。"
+		},
+		"palmar_cmc": {
+			"joins": "腕骨至掌骨底的掌侧面。",
+			"does": "从掌侧把掌骨固定在腕部。"
+		},
+		"intermetacarpal": {
+			"joins": "第2至第5掌骨底彼此之间。",
+			"does": "把并排的掌骨底连在一起。",
+			"injury": "在挤压伤和掌骨骨折中撕裂。"
+		},
+		"dorsal_metacarpal": {
+			"joins": "掌骨底的背面。",
+			"does": "掌骨间韧带的一部分。"
+		},
+		"palmar_metacarpal": {
+			"joins": "掌骨底的掌侧面。",
+			"does": "掌骨间韧带的一部分。"
+		},
+		"interosseous_metacarpal": {
+			"joins": "掌骨底的相对面。",
+			"does": "掌骨底之间的深层韧带。"
+		},
+		"deep_transverse_metacarpal": {
+			"joins": "第2至第5掌骨头，横跨手掌。",
+			"does": "把指根关节连在一起，使手指无法在手掌处向两边张开。",
+			"injury": "很少撕裂。它把第3、4掌骨与两侧的骨连在一起，因此这两根掌骨骨折时短缩较少。"
+		},
+		"mcp_capsules": {
+			"joins": "掌骨头至近节指骨底。",
+			"does": "包裹指根关节。"
+		},
+		"collateral_mcp": {
+			"joins": "每个掌骨头的两侧至该手指近节指骨底。",
+			"does": "手指伸直时松弛，指根关节屈曲时绷紧，所以手部夹板会把指根关节固定在屈曲位：这样韧带就无法缩短。",
+			"injury": "拇指被强行扳离手掌时（例如被滑雪杖扳开），拇指的尺侧副韧带会撕裂（滑雪者拇指或猎场看守人拇指）。"
+		},
+		"pip_capsules_hand": {
+			"joins": "近节指骨至中节指骨。",
+			"does": "包裹手指的中间关节。"
+		},
+		"dip_capsules_hand": {
+			"joins": "中节指骨至远节指骨。",
+			"does": "包裹指尖关节。"
+		},
+		"collateral_ip_hand": {
+			"joins": "每个手指关节的两侧。",
+			"does": "使手指关节成为纯粹的铰链关节：不会左右晃动。",
+			"injury": "手指被球或因摔倒而向侧方扳弯时扭伤（手指戳伤）。"
+		},
+		"palmar_ip_hand": {
+			"joins": "每个手指关节的掌侧。",
+			"does": "粗厚的板状结构，防止手指关节向后弯曲。",
+			"injury": "手指被猛力向后扳时撕裂，常带下一小片骨。"
+		},
+		"hip_capsule": {
+			"joins": "髋臼边缘至股骨颈。",
+			"does": "一个厚实的套筒，前部最强，把股骨头固定在深深的髋臼内。站直时，螺旋形的纤维会收紧。",
+			"injury": "髋关节炎时变紧、变僵硬；脱位时撕裂。"
+		},
+		"iliofemoral": {
+			"joins": "髂骨（髂前下棘稍下方）至股骨转子间线。",
+			"does": "人体最强韧的韧带：通过锁住髋关节、使其不能向后伸展，让人只用很少的肌肉力量就能站直。",
+			"injury": "很少撕裂；做竖叉时，后腿一侧的这条韧带被拉伸。"
+		},
+		"iliofemoral_desc": {
+			"joins": "髂骨至转子间线下端。",
+			"does": "Y 形的内侧支，走向较为垂直。"
+		},
+		"iliofemoral_trans": {
+			"joins": "髂骨至转子间线上端。",
+			"does": "Y 形的外侧支，走向较为水平。"
+		},
+		"pubofemoral": {
+			"joins": "髋臼缘的耻骨部分至股骨颈下部。",
+			"does": "防止髋关节向侧方或向后摆动过度。",
+			"injury": "做横叉或两脚站得很开时被拉伸。"
+		},
+		"ischiofemoral": {
+			"joins": "坐骨（髋臼后方）至股骨颈。",
+			"does": "髋关节后方唯一的韧带：螺旋向上走行，限制向后伸展和向内旋转。",
+			"injury": "在髋关节脱位中被拉伸，髋关节脱位通常向后。"
+		},
+		"lig_head_femur": {
+			"joins": "髋臼切迹至股骨头上的小凹。",
+			"does": "对髋关节的稳定作用不大，但有一条小动脉经它到达股骨头。",
+			"injury": "在脱位时撕裂；是关节镜检查中发现的髋部深处疼痛的原因之一。"
+		},
+		"acetabular_labrum": {
+			"joins": "髋臼的边缘。",
+			"does": "纤维软骨构成的唇缘，加深髋臼，包紧股骨头，并把关节液封闭在关节内。",
+			"injury": "因夹挤（股骨髋臼撞击症）、需要扭转的运动和髋臼过浅（髋关节发育不良）而撕裂：是腹股沟疼痛和弹响的原因之一。"
+		},
+		"transverse_acetabular": {
+			"joins": "髋臼切迹的两端，位于髋臼底部。",
+			"does": "在骨质缺口处补全髋臼的边缘，并让血管进入关节。",
+			"injury": "很少受伤。"
+		},
+		"frenula_capsulae": {
+			"joins": "沿股骨颈分布的髋关节囊皱襞。",
+			"does": "沿股骨颈运送营养股骨头的血管。"
+		},
+		"knee_capsule": {
+			"joins": "股骨下端至胫骨上端和髌骨。",
+			"does": "包裹人体最大的关节。在前方，由股四头肌腱、髌骨和髌韧带取代关节囊；在两侧和后方，关节囊有所增厚。",
+			"injury": "许多膝关节损伤后会充满液体（关节积液）。"
+		},
+		"acl": {
+			"joins": "股骨外侧髁的后部至胫骨平台的前部。",
+			"does": "防止胫骨在股骨下方向前滑动，并限制扭转。",
+			"injury": "最广为人知的膝关节损伤：脚踩实地面时扭转或重重落地时撕裂，常伴有“啪”的一声和膝关节肿胀。"
+		},
+		"pcl": {
+			"joins": "股骨内侧髁至胫骨平台的后部。",
+			"does": "防止胫骨在股骨下方向后滑动。比 ACL 更强韧。",
+			"injury": "屈膝时小腿前面撞上仪表板或地面而撕裂。"
+		},
+		"tibial_collateral": {
+			"joins": "股骨内上髁至胫骨上端内侧。",
+			"does": "支撑膝关节内侧，对抗把膝关节向内推的力量（外翻）。它的深部附着于内侧半月板。",
+			"injury": "最常见的膝关节韧带损伤，通常由膝关节外侧受到撞击所致。有时与 ACL 和半月板一同撕裂。"
+		},
+		"tcl_superficial": {
+			"joins": "股骨内上髁至胫骨，止点远在关节线下方。",
+			"does": "一条长而强韧的韧带，通常所说的 MCL 就是它。"
+		},
+		"tcl_deep": {
+			"joins": "股骨和胫骨至两者之间的内侧半月板。",
+			"does": "短的纤维，把内侧半月板与上下两块骨连在一起。"
+		},
+		"fcl": {
+			"joins": "股骨外上髁至腓骨头。",
+			"does": "膝关节外侧的一条索状韧带，对抗把膝关节向外推的力量（内翻）。不附着于外侧半月板。",
+			"injury": "膝关节内侧受到撞击时撕裂；比 MCL 撕裂少见。"
+		},
+		"medial_meniscus": {
+			"joins": "位于胫骨平台的内侧半，呈 C 形。",
+			"does": "在股骨和胫骨之间分散负荷，加深较浅的胫骨平台，并吸收冲击。它附着于 MCL，因此活动度较小，更容易被卡住。",
+			"injury": "最常撕裂的膝关节软骨：脚踩实地面时扭转，或随年龄增长而磨损。撕裂的瓣片可使膝关节交锁或卡住。"
+		},
+		"lateral_meniscus": {
+			"joins": "位于胫骨平台的外侧半，几乎是一个完整的环。",
+			"does": "分散负荷，并加深平台的外侧半；比内侧半月板活动度大，因此较少撕裂。",
+			"injury": "在扭转伤中撕裂；有些人的外侧半月板呈盘状（完整的圆盘），更容易撕裂。"
+		},
+		"transverse_knee": {
+			"joins": "两个半月板的前角。",
+			"does": "在前方连接两个半月板，使它们一起移动。",
+			"injury": "很少单独受伤。"
+		},
+		"meniscotibial": {
+			"joins": "半月板的外缘至胫骨的边缘。",
+			"does": "短的关节囊纤维，把半月板固定在胫骨上，并允许它们稍微滑动。"
+		},
+		"ant_meniscotibial_med": {
+			"joins": "内侧半月板前部至胫骨。",
+			"does": "内侧半月板冠状韧带的一部分。"
+		},
+		"post_meniscotibial_med": {
+			"joins": "内侧半月板后部至胫骨。",
+			"does": "内侧半月板冠状韧带的一部分。"
+		},
+		"ant_meniscotibial_lat": {
+			"joins": "外侧半月板前部至胫骨。",
+			"does": "外侧半月板冠状韧带的一部分。"
+		},
+		"post_meniscotibial_lat": {
+			"joins": "外侧半月板后部至胫骨。",
+			"does": "外侧半月板冠状韧带的一部分。"
+		},
+		"oblique_popliteal": {
+			"joins": "半膜肌腱（位于膝关节内侧后方）至股骨外侧髁。",
+			"does": "加强关节囊的后部，防止膝关节向后弯曲。腘动脉就贴在它上面。",
+			"injury": "膝关节被强迫向后弯曲（过伸）时被拉伸。"
+		},
+		"arcuate_popliteal": {
+			"joins": "腓骨头，向上呈弓形越过腘肌腱，至关节囊后部。",
+			"does": "加强膝关节的后外侧角。",
+			"injury": "在膝关节后外侧角的损伤中撕裂，常与 PCL 一同受伤。"
+		},
+		"popliteofibular": {
+			"joins": "腘肌腱至腓骨头。",
+			"does": "膝关节后外侧角的关键稳定结构。"
+		},
+		"meniscopatellar": {
+			"joins": "半月板的边缘至髌骨两侧。",
+			"does": "细薄的韧带，在膝关节伸直时把半月板向前拉。"
+		},
+		"infrapatellar_fat": {
+			"joins": "位于髌韧带后方、关节囊内。",
+			"does": "一块脂肪垫，填充髌骨下方的空间，并随膝关节活动而改变形状。"
+		},
+		"stf_capsule": {
+			"joins": "腓骨头至胫骨的外侧缘。",
+			"does": "包裹膝下方腓骨与胫骨之间的小关节。"
+		},
+		"fibular_head_ligs": {
+			"joins": "腓骨头至胫骨，前后各一。",
+			"does": "在膝部把腓骨固定在胫骨上，同时允许踝关节活动时腓骨稍微移动。"
+		},
+		"ant_fibular_head": {
+			"joins": "腓骨头前面至胫骨。",
+			"does": "从前方把腓骨固定在胫骨上。"
+		},
+		"post_fibular_head": {
+			"joins": "腓骨头后面至胫骨。",
+			"does": "从后方把腓骨固定在胫骨上，位于腘肌腱下方。"
+		},
+		"iom_leg": {
+			"joins": "胫骨与腓骨的骨干，贯穿全长。",
+			"does": "把胫骨和腓骨连在一起，并把小腿前部的肌肉与后部的肌肉分隔开。",
+			"injury": "在高位踝扭伤和迫使两骨分开的骨折中撕裂。"
+		},
+		"ant_tibiofibular": {
+			"joins": "胫骨下端前面至腓骨下端前面。",
+			"does": "在踝关节稍上方把胫骨和腓骨固定在一起，使距骨紧紧卡在其凹槽（踝穴）内。",
+			"injury": "即高位踝扭伤：足部向外扭转时撕裂，例如在美式橄榄球和滑雪运动中。愈合缓慢。"
+		},
+		"post_tibiofibular": {
+			"joins": "胫骨下端后面至腓骨下端后面。",
+			"does": "下胫腓关节（胫腓联合）的后方韧带；比前方的那条更强韧。",
+			"injury": "在高位踝扭伤和踝关节骨折中撕裂。"
+		},
+		"transverse_tibiofibular": {
+			"joins": "胫骨后面至腓骨后面，位于胫腓后韧带下方。",
+			"does": "一条深层韧带，构成踝穴后壁的一部分。"
+		},
+		"atfl": {
+			"joins": "外踝前面至距骨颈。",
+			"does": "防止足部在小腿下方向前滑动和向内翻转。是踝关节外侧韧带中最弱的一条。",
+			"injury": "典型崴脚时受伤的韧带：脚尖朝下、足部向内翻时，它最先撕裂。"
+		},
+		"cfl": {
+			"joins": "外踝尖至跟骨外侧面。",
+			"does": "支撑踝关节和距下关节，对抗足部向内翻转。",
+			"injury": "严重的内翻扭伤（足部向内翻转）中第二条撕裂的韧带。"
+		},
+		"ptfl": {
+			"joins": "外踝后面至距骨后部。",
+			"does": "踝关节外侧韧带中最强韧的一条；限制足部向后滑动和扭转。",
+			"injury": "只在严重扭伤和脱位时撕裂。"
+		},
+		"deltoid": {
+			"joins": "内踝至距骨、跟骨和足舟骨。",
+			"does": "由四束组成的扇形韧带，支撑踝关节内侧，对抗足部向外翻转。比外侧韧带强韧得多。",
+			"injury": "足部向外翻转时撕裂（外翻扭伤），常伴有腓骨骨折。"
+		},
+		"tibionavicular": {
+			"joins": "内踝至足舟骨。",
+			"does": "三角韧带的前束；也支撑跟舟足底韧带（弹簧韧带）。"
+		},
+		"tibiocalcaneal": {
+			"joins": "内踝至跟骨的载距突。",
+			"does": "三角韧带中间垂直走行的一束。"
+		},
+		"post_tibiotalar": {
+			"joins": "内踝至距骨后部。",
+			"does": "三角韧带深层的后束；是最强韧的部分。"
+		},
+		"talocalcaneal_io": {
+			"joins": "距骨至跟骨，位于两者之间的跗骨窦内。",
+			"does": "距下关节的主要连接：足部向内、向外翻转时，把距骨固定在跟骨上。",
+			"injury": "在踝关节扭伤中拉伤；是崴脚后跗骨窦持续疼痛的原因之一。"
+		},
+		"talocalcaneal_ligs": {
+			"joins": "距骨至跟骨，环绕距下关节的边缘。",
+			"does": "较小的韧带，增厚距下关节囊。"
+		},
+		"ant_talocalcaneal": {
+			"joins": "距骨颈至跟骨，位于前方。",
+			"does": "距下关节囊的一部分。"
+		},
+		"lat_talocalcaneal": {
+			"joins": "距骨外侧面至跟骨。",
+			"does": "距下关节囊的一部分；与跟腓韧带并行。"
+		},
+		"med_talocalcaneal": {
+			"joins": "距骨内侧面至载距突。",
+			"does": "距下关节囊的一部分。"
+		},
+		"post_talocalcaneal": {
+			"joins": "距骨后部至跟骨。",
+			"does": "距下关节囊的一部分。"
+		},
+		"spring": {
+			"joins": "跟骨的载距突至足舟骨。",
+			"does": "位于距骨头下方的吊索，托起足的内侧足弓。",
+			"injury": "在成人扁平足中被拉长并失去作用，使足弓塌陷。"
+		},
+		"long_plantar": {
+			"joins": "跟骨下面至骰骨及第2至第4跖骨底。",
+			"does": "足部最长的韧带：支撑外侧足弓，并把骰骨下方的沟变成供腓骨长肌腱通过的隧道。",
+			"injury": "在跳跃类运动和扁平足中拉伤。"
+		},
+		"short_plantar": {
+			"joins": "跟骨下面至骰骨，位于足底长韧带的深面。",
+			"does": "在跟骰关节处支撑外侧足弓。",
+			"injury": "与足底长韧带一同拉伤。"
+		},
+		"bifurcate": {
+			"joins": "跟骨上面，分叉至足舟骨和骰骨。",
+			"does": "足背上的 Y 形韧带，把中足固定在足跟上。",
+			"injury": "在内翻扭伤中撕裂；可从跟骨前端撕下一小片骨。"
+		},
+		"bifurcate_cn": {
+			"joins": "跟骨至足舟骨。",
+			"does": "分歧韧带的内侧支。"
+		},
+		"bifurcate_cc": {
+			"joins": "跟骨至骰骨。",
+			"does": "分歧韧带的外侧支。"
+		},
+		"dorsal_calcaneocuboid": {
+			"joins": "跟骨上面至骰骨。",
+			"does": "增厚跟骰关节的上部。"
+		},
+		"talonavicular": {
+			"joins": "距骨颈至足舟骨上面。",
+			"does": "增厚距舟关节的上部。"
+		},
+		"cuboideonavicular": {
+			"joins": "骰骨至足舟骨，上面和下面。",
+			"does": "横跨足部，把这两块中足骨连在一起。"
+		},
+		"dorsal_cuboideonavicular": {
+			"joins": "骰骨至足舟骨，位于上面。",
+			"does": "骰舟韧带的一部分。"
+		},
+		"plantar_cuboideonavicular": {
+			"joins": "骰骨至足舟骨，位于下面。",
+			"does": "骰舟韧带的一部分。"
+		},
+		"cuneocuboid": {
+			"joins": "外侧楔骨至骰骨，上面、下面和两骨之间。",
+			"does": "把外侧楔骨固定在骰骨上。"
+		},
+		"dorsal_cuneocuboid": {
+			"joins": "外侧楔骨至骰骨，位于上面。",
+			"does": "楔骰韧带的一部分。"
+		},
+		"plantar_cuneocuboid": {
+			"joins": "外侧楔骨至骰骨，位于下面。",
+			"does": "楔骰韧带的一部分。"
+		},
+		"io_cuneocuboid": {
+			"joins": "外侧楔骨与骰骨的相对面。",
+			"does": "两骨之间的深层连接。"
+		},
+		"cuneonavicular": {
+			"joins": "足舟骨至三块楔骨，上面和下面。",
+			"does": "把楔骨固定在足舟骨的前面。"
+		},
+		"dorsal_cuneonavicular": {
+			"joins": "足舟骨至楔骨，位于上面。",
+			"does": "楔舟韧带的一部分。"
+		},
+		"plantar_cuneonavicular": {
+			"joins": "足舟骨至楔骨，位于下面。",
+			"does": "楔舟韧带的一部分。"
+		},
+		"intercuneiform": {
+			"joins": "三块楔骨彼此之间。",
+			"does": "横跨足弓，把三块楔形的楔骨连在一起。"
+		},
+		"dorsal_intercuneiform": {
+			"joins": "楔骨彼此之间，位于上面。",
+			"does": "楔间韧带的一部分。"
+		},
+		"plantar_intercuneiform": {
+			"joins": "楔骨彼此之间，位于下面。",
+			"does": "楔间韧带的一部分。"
+		},
+		"io_intercuneiform": {
+			"joins": "楔骨的相对面。",
+			"does": "楔骨之间的深层连接。"
+		},
+		"tmt_ligs": {
+			"joins": "楔骨和骰骨至各跖骨底，上面和下面。",
+			"does": "在 Lisfranc 关节线处把跖骨固定在中足上。",
+			"injury": "足部被挤压，或脚趾着地时扭转，导致扭伤或撕裂（Lisfranc 损伤）。"
+		},
+		"dorsal_tmt": {
+			"joins": "中足骨至跖骨底，位于上面。",
+			"does": "跗跖韧带的一部分。"
+		},
+		"plantar_tmt": {
+			"joins": "中足骨至跖骨底，位于下面。",
+			"does": "跗跖韧带的一部分。"
+		},
+		"lisfranc": {
+			"joins": "楔骨至跖骨底，位于骨与骨之间。",
+			"does": "Lisfranc 韧带从内侧楔骨延伸至第2跖骨底。第1、2跖骨底之间没有韧带相连，因此它是中足的主要连接。",
+			"injury": "Lisfranc 损伤：由脚趾着地时扭转或挤压所致。在 X 线片上容易漏诊，一旦漏诊会致残。"
+		},
+		"intermetatarsal": {
+			"joins": "第2至第5跖骨底彼此之间。",
+			"does": "把各跖骨底连在一起。"
+		},
+		"dorsal_metatarsal": {
+			"joins": "跖骨底的背面。",
+			"does": "跖骨间韧带的一部分。"
+		},
+		"plantar_metatarsal": {
+			"joins": "跖骨底的下面。",
+			"does": "跖骨间韧带的一部分。"
+		},
+		"io_metatarsal": {
+			"joins": "跖骨底的相对面。",
+			"does": "跖骨底之间的深层连接。"
+		},
+		"deep_transverse_metatarsal": {
+			"joins": "全部五个跖骨头，横跨前脚掌。",
+			"does": "把前脚掌连在一起，使跖骨头无法向两边张开。",
+			"injury": "在开张足中被拉长；其下方的一条趾神经可能受到卡压（莫顿神经瘤）。"
+		},
+		"intersesamoid": {
+			"joins": "拇趾下方的两块籽骨。",
+			"does": "把两块籽骨固定在第1跖骨头下方的沟内。"
+		},
+		"mtp_capsules": {
+			"joins": "跖骨头至近节趾骨底。",
+			"does": "包裹脚趾根部的关节。"
+		},
+		"collateral_mtp": {
+			"joins": "每个跖骨头的两侧至该趾近节趾骨底。",
+			"does": "稳定趾根关节，防止侧向活动。",
+			"injury": "拇趾被强行向上扳时，拇趾的侧副韧带可能与跖板一同扭伤（草皮趾）。"
+		},
+		"plantar_mtp": {
+			"joins": "每个跖骨头的下面至该趾的趾骨底。",
+			"does": "粗厚的板状结构，防止脚趾过度向后弯曲；拇趾的跖板中嵌有籽骨。",
+			"injury": "草皮趾中撕裂的是拇趾的跖板；在较小的脚趾中，跖板撕裂会使脚趾偏离正常排列。"
+		},
+		"ip_capsule_great_toe": {
+			"joins": "拇趾的两块趾骨。",
+			"does": "包裹拇趾唯一的趾间关节。"
+		},
+		"pip_capsules_foot": {
+			"joins": "近节趾骨至中节趾骨。",
+			"does": "包裹脚趾的中间关节。"
+		},
+		"dip_capsules_foot": {
+			"joins": "中节趾骨至远节趾骨。",
+			"does": "包裹趾尖关节。"
+		},
+		"collateral_ip_foot": {
+			"joins": "每个脚趾关节的两侧。",
+			"does": "使脚趾关节成为纯粹的铰链关节。"
+		},
+		"plantar_ip_foot": {
+			"joins": "每个脚趾关节的下面。",
+			"does": "粗厚的板状结构，防止脚趾向后弯曲。"
+		}
+	}
+}

@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "Organi in 3D. Trascina per ruotare, scorri o pizzica per lo zoom, clicca un organo per selezionarlo.",
+		"rail_aria": "Apparati",
+		"loading_name": "Organi",
+		"sub": "Impara tutti gli organi del corpo",
+		"review_hint": "Clicca un organo per vederne il nome.",
+		"voice_title": "Comandi vocali (V), solo in inglese. Di’ una zona, come “head”, “chest”, “abdomen”, “pelvis” o “whole body”.",
+		"body": "Corpo",
+		"body_m": "Uomo",
+		"body_f": "Donna",
+		"body_m_title": "Organi riproduttivi maschili e uretra (G)",
+		"body_f_title": "Organi riproduttivi femminili (G)",
+		"layer_2": "Profondi",
+		"layer_1_title": "Tutti gli organi (L)",
+		"layer_2_title": "Nascondi gli organi esterni (polmoni, fegato, stomaco, intestino tenue, colon) per vedere cosa c’è dietro (L)",
+		"xray_title": "Guarda attraverso gli organi e clicca quelli dietro (X)",
+		"peel_title": "Clicca un organo per nasconderlo e vedere cosa c’è dietro. Maiusc+clic fa lo stesso.",
+		"bones_title": "Mostra o nascondi lo scheletro intorno agli organi (B)",
+		"view_hint_narrow": "Lo zoom sposta solo la telecamera; il quiz continua. Profondi nasconde gli organi esterni. Raggi X ti fa toccare organi dietro altri. La modalità nascondi nasconde l’organo che tocchi.",
+		"bones": "Organi",
+		"set_names": "Principali {n}",
+		"set_all": "Tutti {n}",
+		"set_hint_names": "I {n} organi che chiede un corso introduttivo di anatomia, in cinque apparati.",
+		"set_hint_all": "Ogni parte del modello, {n} in tutto: i lobi dei polmoni e del fegato, le parti di faringe, ipofisi e pene, il collo dell’utero e altro.",
+		"find_bone": "Trova un organo",
+		"search_ph": "es. fegato, trachea, surrene",
+		"credit": "Modelli 3D: {za}, basati su {bp} © The Database Center for Life Science, {cc}; organi pelvici femminili dallo {hra}, {ccby}. Fatto da @samplesize_1.",
+		"what_all": "Passare all’insieme completo",
+		"what_names": "Passare all’insieme principale",
+		"what_body": "Cambiare corpo ({body})",
+		"ctx_bone": "Fa parte dello scheletro, non è un organo. Il Bone Atlas ha tutte le 206 ossa.",
+		"ctx_heart": "Questo è il cuore. Non è in questo atlante; è previsto un Heart Atlas.",
+		"ctx_muscle": "Questo è il diaframma, il muscolo della respirazione tra torace e addome. Ce l’ha il Muscle Atlas.",
+		"ctx_other": "Questo non è uno degli organi.",
+		"thats_the_reveal": "Hai cliccato: {name}. Clicca l’organo che si illumina.",
+		"show_hidden": {
+			"one": "Mostra {n} organo nascosto",
+			"other": "Mostra {n} organi nascosti"
+		},
+		"voice_listening": "In ascolto… di’ “head”, “chest”, “abdomen”, “pelvis”, “whole body”",
+		"study_meta": "{i} di {n} · ← → per spostarti, o clicca un organo",
+		"no_bones": "Nessun organo in questa selezione",
+		"reveal_eyebrow": "Eccolo. Clicca l’organo che si illumina",
+		"whole_body": "Tutti gli apparati",
+		"hint_study": "Scorri gli organi con le frecce o clicca su uno per vederne il nome e cosa fa. Senza punteggio.",
+		"hint_practice": "Trova ogni organo. Gli errori tornano qualche domanda dopo finché non rispondi giusto.",
+		"hint_test": "Ogni organo una volta, a tempo, senza aiuti. Il tuo record è salvato in questo browser.",
+		"hints_hint_on": "I nomi includono quelli comuni, come “Trachea (condotto dell’aria)” e “Utero (matrice)”.",
+		"hints_hint_off": "Solo nomi anatomici, come “Trachea” e “Utero”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> zoom (di nuovo per sinistra, poi destra) · <kbd>Esc</kbd> togli selezione, poi allontana · <kbd>L</kbd> organi profondi · <kbd>G</kbd> uomo / donna · <kbd>V</kbd> voce · <kbd>H</kbd> suggerimenti · <kbd>X</kbd> raggi X · <kbd>B</kbd> ossa · <kbd>C</kbd> vista pulita · <kbd>R</kbd> reimposta vista",
+		"peel_on": "Modalità nascondi attiva: cliccando un organo lo nascondi.",
+		"layer_toast": [
+			"Strati: tutti gli organi",
+			"Strati: solo organi profondi"
+		],
+		"body_toast": [
+			"Corpo maschile",
+			"Corpo femminile"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Cavità nasale"
+		],
+		"nasal_septum": [
+			"Setto nasale (parete tra le narici)",
+			"Setto nasale"
+		],
+		"conchae": [
+			"Cornetti nasali inferiori (turbinati)",
+			"Cornetti nasali inferiori"
+		],
+		"frontal_sinus": [
+			"Seno frontale"
+		],
+		"sphenoid_sinus": [
+			"Seno sfenoidale"
+		],
+		"ethmoid_cells": [
+			"Seni etmoidali (cellule etmoidali)",
+			"Cellule etmoidali"
+		],
+		"nasopharynx": [
+			"Rinofaringe"
+		],
+		"oropharynx": [
+			"Orofaringe"
+		],
+		"laryngopharynx": [
+			"Laringofaringe (ipofaringe)",
+			"Laringofaringe"
+		],
+		"epiglottis": [
+			"Epiglottide"
+		],
+		"thyroid_cartilage": [
+			"Cartilagine tiroidea (pomo d’Adamo)",
+			"Cartilagine tiroidea"
+		],
+		"cricoid_cartilage": [
+			"Cartilagine cricoidea"
+		],
+		"arytenoid_cartilages": [
+			"Cartilagini aritenoidi"
+		],
+		"trachea": [
+			"Trachea (condotto dell’aria)",
+			"Trachea"
+		],
+		"main_bronchus_r": [
+			"Bronco principale destro"
+		],
+		"main_bronchus_l": [
+			"Bronco principale sinistro"
+		],
+		"lobar_bronchi": [
+			"Bronchi lobari (bronchi secondari)",
+			"Bronchi lobari"
+		],
+		"segmental_bronchi": [
+			"Bronchi segmentali (bronchi terziari)",
+			"Bronchi segmentali"
+		],
+		"lung_r_sup": [
+			"Lobo superiore del polmone destro"
+		],
+		"lung_r_mid": [
+			"Lobo medio del polmone destro"
+		],
+		"lung_r_inf": [
+			"Lobo inferiore del polmone destro"
+		],
+		"lung_l_sup": [
+			"Lobo superiore del polmone sinistro"
+		],
+		"lung_l_inf": [
+			"Lobo inferiore del polmone sinistro"
+		],
+		"tongue": [
+			"Lingua"
+		],
+		"soft_palate": [
+			"Palato molle"
+		],
+		"uvula": [
+			"Ugola"
+		],
+		"oesophagus": [
+			"Esofago (condotto del cibo)",
+			"Esofago"
+		],
+		"stomach": [
+			"Stomaco"
+		],
+		"duodenum": [
+			"Duodeno"
+		],
+		"jejunum": [
+			"Digiuno"
+		],
+		"ileum": [
+			"Ileo"
+		],
+		"appendix": [
+			"Appendice (appendice vermiforme)",
+			"Appendice vermiforme"
+		],
+		"ascending_colon": [
+			"Colon ascendente (con il cieco)",
+			"Colon ascendente"
+		],
+		"transverse_colon": [
+			"Colon trasverso"
+		],
+		"descending_colon": [
+			"Colon discendente"
+		],
+		"sigmoid_colon": [
+			"Colon sigmoideo"
+		],
+		"rectum": [
+			"Retto"
+		],
+		"parotid": [
+			"Ghiandole parotidi"
+		],
+		"submandibular": [
+			"Ghiandole sottomandibolari"
+		],
+		"sublingual": [
+			"Ghiandole sottolinguali"
+		],
+		"liver_right": [
+			"Lobo destro del fegato"
+		],
+		"liver_left": [
+			"Lobo sinistro del fegato"
+		],
+		"liver_quadrate": [
+			"Lobo quadrato del fegato"
+		],
+		"liver_caudate": [
+			"Lobo caudato del fegato"
+		],
+		"gallbladder": [
+			"Cistifellea"
+		],
+		"bile_duct": [
+			"Coledoco (dotto biliare comune)",
+			"Coledoco"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Rene destro"
+		],
+		"renal_pelvis_r": [
+			"Pelvi renale destra"
+		],
+		"kidney_l": [
+			"Rene sinistro"
+		],
+		"renal_pelvis_l": [
+			"Pelvi renale sinistra"
+		],
+		"ureters": [
+			"Ureteri"
+		],
+		"bladder": [
+			"Vescica urinaria"
+		],
+		"urethra": [
+			"Uretra"
+		],
+		"testes": [
+			"Testicoli (gonadi maschili)",
+			"Testicoli"
+		],
+		"epididymis": [
+			"Epididimo"
+		],
+		"ductus_deferens": [
+			"Dotto deferente (vaso deferente)",
+			"Dotto deferente"
+		],
+		"seminal_vesicles": [
+			"Vescichette seminali (ghiandole seminali)",
+			"Vescichette seminali"
+		],
+		"prostate": [
+			"Prostata"
+		],
+		"corpus_cavernosum": [
+			"Corpo cavernoso"
+		],
+		"corpus_spongiosum": [
+			"Corpo spugnoso"
+		],
+		"glans": [
+			"Glande"
+		],
+		"ovaries": [
+			"Ovaie"
+		],
+		"uterine_tubes": [
+			"Tube uterine (tube di Falloppio)",
+			"Tube uterine"
+		],
+		"uterus_body": [
+			"Corpo dell’utero"
+		],
+		"cervix": [
+			"Collo dell’utero (cervice)",
+			"Collo dell’utero"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Ipotalamo"
+		],
+		"adenohypophysis": [
+			"Adenoipofisi (ipofisi anteriore)",
+			"Adenoipofisi"
+		],
+		"neurohypophysis": [
+			"Neuroipofisi (ipofisi posteriore)",
+			"Neuroipofisi"
+		],
+		"pineal": [
+			"Ghiandola pineale"
+		],
+		"thyroid": [
+			"Ghiandola tiroidea"
+		],
+		"parathyroid_sup": [
+			"Ghiandole paratiroidi superiori"
+		],
+		"parathyroid_inf": [
+			"Ghiandole paratiroidi inferiori"
+		],
+		"thymus": [
+			"Timo"
+		],
+		"adrenals": [
+			"Ghiandole surrenali (ghiandole adrenali)",
+			"Ghiandole surrenali"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Cavità nasale"
+		],
+		"nasal_septum": [
+			"Setto nasale (parete tra le narici)",
+			"Setto nasale"
+		],
+		"conchae": [
+			"Cornetti nasali inferiori (turbinati)",
+			"Cornetti nasali inferiori"
+		],
+		"frontal_sinus": [
+			"Seno frontale"
+		],
+		"sphenoid_sinus": [
+			"Seno sfenoidale"
+		],
+		"ethmoid_cells": [
+			"Seni etmoidali (cellule etmoidali)",
+			"Cellule etmoidali"
+		],
+		"pharynx": [
+			"Faringe (gola)",
+			"Faringe"
+		],
+		"epiglottis": [
+			"Epiglottide"
+		],
+		"thyroid_cartilage": [
+			"Cartilagine tiroidea (pomo d’Adamo)",
+			"Cartilagine tiroidea"
+		],
+		"cricoid_cartilage": [
+			"Cartilagine cricoidea"
+		],
+		"arytenoid_cartilages": [
+			"Cartilagini aritenoidi"
+		],
+		"trachea": [
+			"Trachea (condotto dell’aria)",
+			"Trachea"
+		],
+		"bronchi": [
+			"Bronchi (albero bronchiale)",
+			"Bronchi"
+		],
+		"lung_r": [
+			"Polmone destro"
+		],
+		"lung_l": [
+			"Polmone sinistro"
+		],
+		"tongue": [
+			"Lingua"
+		],
+		"soft_palate": [
+			"Palato molle"
+		],
+		"uvula": [
+			"Ugola"
+		],
+		"oesophagus": [
+			"Esofago (condotto del cibo)",
+			"Esofago"
+		],
+		"stomach": [
+			"Stomaco"
+		],
+		"duodenum": [
+			"Duodeno"
+		],
+		"jejunum": [
+			"Digiuno"
+		],
+		"ileum": [
+			"Ileo"
+		],
+		"appendix": [
+			"Appendice (appendice vermiforme)",
+			"Appendice vermiforme"
+		],
+		"ascending_colon": [
+			"Colon ascendente (con il cieco)",
+			"Colon ascendente"
+		],
+		"transverse_colon": [
+			"Colon trasverso"
+		],
+		"descending_colon": [
+			"Colon discendente"
+		],
+		"sigmoid_colon": [
+			"Colon sigmoideo"
+		],
+		"rectum": [
+			"Retto"
+		],
+		"parotid": [
+			"Ghiandole parotidi"
+		],
+		"submandibular": [
+			"Ghiandole sottomandibolari"
+		],
+		"sublingual": [
+			"Ghiandole sottolinguali"
+		],
+		"liver": [
+			"Fegato"
+		],
+		"gallbladder": [
+			"Cistifellea"
+		],
+		"bile_duct": [
+			"Coledoco (dotto biliare comune)",
+			"Coledoco"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Rene destro"
+		],
+		"kidney_l": [
+			"Rene sinistro"
+		],
+		"ureters": [
+			"Ureteri"
+		],
+		"bladder": [
+			"Vescica urinaria"
+		],
+		"urethra": [
+			"Uretra"
+		],
+		"testes": [
+			"Testicoli (gonadi maschili)",
+			"Testicoli"
+		],
+		"epididymis": [
+			"Epididimo"
+		],
+		"ductus_deferens": [
+			"Dotto deferente (vaso deferente)",
+			"Dotto deferente"
+		],
+		"seminal_vesicles": [
+			"Vescichette seminali (ghiandole seminali)",
+			"Vescichette seminali"
+		],
+		"prostate": [
+			"Prostata"
+		],
+		"penis": [
+			"Pene"
+		],
+		"ovaries": [
+			"Ovaie"
+		],
+		"uterine_tubes": [
+			"Tube uterine (tube di Falloppio)",
+			"Tube uterine"
+		],
+		"uterus": [
+			"Utero (matrice)",
+			"Utero"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Ipotalamo"
+		],
+		"pituitary": [
+			"Ipofisi (ghiandola pituitaria)",
+			"Ipofisi"
+		],
+		"pineal": [
+			"Ghiandola pineale"
+		],
+		"thyroid": [
+			"Ghiandola tiroidea"
+		],
+		"parathyroids": [
+			"Ghiandole paratiroidi"
+		],
+		"thymus": [
+			"Timo"
+		],
+		"adrenals": [
+			"Ghiandole surrenali (ghiandole adrenali)",
+			"Ghiandole surrenali"
+		]
+	},
+	"regions": {
+		"respiratory": "Respiratorio",
+		"digestive": "Digerente",
+		"urinary": "Urinario",
+		"reproductive": "Riproduttivo",
+		"endocrine": "Endocrino"
+	},
+	"subs": {
+		"nose": "Naso e seni",
+		"pharynx": "Faringe",
+		"larynx": "Laringe",
+		"airways": "Trachea e bronchi",
+		"lungs": "Polmoni",
+		"mouth": "Bocca",
+		"oesophagus": "Faringe ed esofago",
+		"stomach": "Stomaco",
+		"small": "Intestino tenue",
+		"large": "Intestino crasso",
+		"accessory": "Organi annessi",
+		"kidneys": "Reni",
+		"ureters": "Ureteri",
+		"bladder": "Vescica e uretra",
+		"testes": "Testicoli e dotti",
+		"male_glands": "Prostata e vescichette",
+		"penis": "Pene",
+		"ovaries": "Ovaie e tube",
+		"uterus": "Utero e vagina",
+		"brain_glands": "Encefalo",
+		"neck_glands": "Collo e torace",
+		"abdominal_glands": "Addome e pelvi"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "Riscalda, umidifica e filtra l’aria che inspiri, e ospita nella sua volta i recettori dell’olfatto."
+		},
+		"nasal_septum": {
+			"does": "Divide la cavità nasale in due metà, sinistra e destra; è cartilagineo nella parte anteriore e osseo più indietro."
+		},
+		"conchae": {
+			"does": "Lamine ossee arrotolate che fanno vorticare l’aria in entrata, così che tocchi una superficie maggiore della mucosa calda e umida."
+		},
+		"frontal_sinus": {
+			"does": "Una cavità piena d’aria nell’osso frontale che contribuisce ad alleggerire il cranio; drena nella cavità nasale."
+		},
+		"sphenoid_sinus": {
+			"does": "Una cavità piena d’aria in profondità dietro il naso, appena sotto l’ipofisi; drena nella cavità nasale."
+		},
+		"ethmoid_cells": {
+			"does": "Un nido d’ape di piccole cavità piene d’aria tra gli occhi, che drenano nella cavità nasale."
+		},
+		"pharynx": {
+			"does": "Un condotto muscolare che porta l’aria alla laringe e il cibo all’esofago."
+		},
+		"nasopharynx": {
+			"does": "La parte superiore della faringe, dietro il naso; vi passa solo aria. Qui si aprono i condotti che portano all’orecchio medio (tube di Eustachio)."
+		},
+		"oropharynx": {
+			"does": "La parte media della faringe, dietro la bocca; vi passano sia l’aria sia il cibo."
+		},
+		"laryngopharynx": {
+			"does": "La parte inferiore della faringe, dove l’aria entra nella laringe e il cibo nell’esofago."
+		},
+		"epiglottis": {
+			"does": "Una linguetta a forma di foglia che si ripiega sulle vie aeree quando deglutisci, così che il cibo scenda nell’esofago."
+		},
+		"thyroid_cartilage": {
+			"does": "La cartilagine più grande della laringe; protegge le corde vocali, e la sua sporgenza anteriore è il pomo d’Adamo."
+		},
+		"cricoid_cartilage": {
+			"does": "Un anello di cartilagine alla base della laringe; l’unico anello cartilagineo completo delle vie aeree."
+		},
+		"arytenoid_cartilages": {
+			"does": "Due piccole piramidi di cartilagine poggiate sulla cartilagine cricoidea; vi si attaccano le corde vocali, e ruotano per aprire e chiudere lo spazio tra le corde."
+		},
+		"trachea": {
+			"does": "Porta l’aria dalla laringe ai bronchi; anelli di cartilagine a forma di C la mantengono aperta."
+		},
+		"bronchi": {
+			"does": "Le vie aeree ramificate che portano l’aria nei polmoni: due bronchi principali, poi i bronchi lobari e segmentali, fino ai minuscoli bronchioli."
+		},
+		"main_bronchus_r": {
+			"does": "Porta l’aria al polmone destro. È più largo, più corto e più verticale del sinistro, perciò gli oggetti inalati vi si incastrano più spesso."
+		},
+		"main_bronchus_l": {
+			"does": "Porta l’aria al polmone sinistro. Più lungo, più stretto e più orizzontale del destro, passa sotto l’arco dell’aorta."
+		},
+		"lobar_bronchi": {
+			"does": "Un bronco per ogni lobo del polmone: tre a destra, due a sinistra."
+		},
+		"segmental_bronchi": {
+			"does": "Un bronco per ogni segmento broncopolmonare: dieci nel polmone destro, da otto a dieci nel sinistro."
+		},
+		"bile_duct": {
+			"does": "Porta la bile dal fegato e dalla cistifellea al duodeno; vicino alla sua estremità di solito si unisce al dotto pancreatico."
+		},
+		"ductus_deferens": {
+			"does": "Un condotto muscolare che trasporta gli spermatozoi dall’epididimo, risalendo attraverso l’inguine e scendendo dietro la vescica, fino al dotto eiaculatore."
+		},
+		"lung_r": {
+			"does": "Porta ossigeno nel sangue ed elimina l’anidride carbonica (scambio gassoso). Il polmone destro ha tre lobi ed è più grande del sinistro."
+		},
+		"lung_l": {
+			"does": "Porta ossigeno nel sangue ed elimina l’anidride carbonica (scambio gassoso). Il polmone sinistro ha due lobi e un’incisura che fa spazio al cuore."
+		},
+		"lung_r_sup": {
+			"does": "Il lobo più alto del polmone destro."
+		},
+		"lung_r_mid": {
+			"does": "Il piccolo lobo medio, presente solo a destra; il polmone sinistro non ce l’ha."
+		},
+		"lung_r_inf": {
+			"does": "Il lobo più basso e più grande del polmone destro; poggia sul diaframma."
+		},
+		"lung_l_sup": {
+			"does": "Il lobo superiore del polmone sinistro; la sua punta inferiore a forma di lingua (la lingula) si curva sotto l’incisura per il cuore."
+		},
+		"lung_l_inf": {
+			"does": "Il lobo inferiore del polmone sinistro; poggia sul diaframma."
+		},
+		"tongue": {
+			"does": "Sposta il cibo per la masticazione e la deglutizione, aiuta ad articolare la parola e porta la maggior parte dei calici gustativi."
+		},
+		"soft_palate": {
+			"does": "La parte molle e posteriore del palato; quando deglutisci si solleva per chiudere il passaggio verso il naso."
+		},
+		"uvula": {
+			"does": "Il piccolo lobo che pende dal palato molle; aiuta a chiudere il passaggio verso il naso quando deglutisci."
+		},
+		"oesophagus": {
+			"does": "Un condotto muscolare che spinge il cibo deglutito dalla faringe allo stomaco in circa dieci secondi."
+		},
+		"stomach": {
+			"does": "Una sacca elastica che rimescola il cibo con acido ed enzimi, trasformando un pasto in chimo liquido."
+		},
+		"duodenum": {
+			"does": "La prima parte dell’intestino tenue, a forma di C; qui si riversano la bile e il succo pancreatico."
+		},
+		"jejunum": {
+			"does": "La parte centrale dell’intestino tenue, dove viene assorbita la maggior parte dei nutrienti."
+		},
+		"ileum": {
+			"does": "L’ultima e più lunga parte dell’intestino tenue; assorbe la vitamina B12 e i sali biliari, poi sbocca nel cieco."
+		},
+		"appendix": {
+			"does": "Una piccola sacca delle dimensioni di un dito che si diparte dal cieco, ricca di tessuto immunitario; la sua infiammazione si chiama appendicite."
+		},
+		"ascending_colon": {
+			"does": "Trasporta i residui verso l’alto lungo il lato destro dell’addome a partire dal cieco, la prima parte dell’intestino crasso, dove sbocca l’intestino tenue."
+		},
+		"transverse_colon": {
+			"does": "Attraversa l’addome da destra a sinistra sotto lo stomaco; assorbe acqua e sale dai residui."
+		},
+		"descending_colon": {
+			"does": "Scende lungo il lato sinistro dell’addome e immagazzina le feci mentre diventano più consistenti."
+		},
+		"sigmoid_colon": {
+			"does": "L’ultima curva del colon, a forma di S, che porta al retto."
+		},
+		"rectum": {
+			"does": "Trattiene le feci fino all’evacuazione; quando si distende, senti lo stimolo a svuotarlo."
+		},
+		"parotid": {
+			"does": "Le ghiandole salivari più grandi, davanti alle orecchie; producono una saliva acquosa ricca di amilasi."
+		},
+		"submandibular": {
+			"does": "Ghiandole salivari sotto la mandibola; producono la maggior parte della saliva a riposo."
+		},
+		"sublingual": {
+			"does": "Le più piccole tra le ghiandole salivari maggiori, sotto la lingua; la loro saliva è per lo più muco."
+		},
+		"liver": {
+			"does": "Elabora i nutrienti assorbiti, elimina le tossine dal sangue, immagazzina glicogeno e produce la bile."
+		},
+		"liver_right": {
+			"does": "Il grande lobo destro; costituisce la maggior parte della massa del fegato."
+		},
+		"liver_left": {
+			"does": "Il lobo sinistro, più piccolo, che si estende fino a sovrapporsi allo stomaco."
+		},
+		"liver_quadrate": {
+			"does": "Un piccolo lobo quadrato sulla faccia inferiore, accanto alla cistifellea."
+		},
+		"liver_caudate": {
+			"does": "Un piccolo lobo sulla faccia posteriore del fegato, accanto alla vena cava inferiore."
+		},
+		"gallbladder": {
+			"does": "Immagazzina e concentra la bile proveniente dal fegato e la rilascia nel duodeno dopo un pasto grasso."
+		},
+		"pancreas": {
+			"does": "Produce enzimi digestivi per l’intestino tenue, e insulina e glucagone per il controllo della glicemia."
+		},
+		"kidney_r": {
+			"does": "Filtra il sangue per produrre l’urina, bilanciando acqua, sali e acidità; produce anche ormoni per la pressione sanguigna e per i globuli rossi. Si trova un po’ più in basso del sinistro, sotto il fegato."
+		},
+		"kidney_l": {
+			"does": "Filtra il sangue per produrre l’urina, bilanciando acqua, sali e acidità; produce anche ormoni per la pressione sanguigna e per i globuli rossi. Si trova un po’ più in alto del destro, vicino alla milza."
+		},
+		"renal_pelvis_r": {
+			"does": "L’imbuto all’interno del rene che raccoglie l’urina e prosegue nell’uretere."
+		},
+		"renal_pelvis_l": {
+			"does": "L’imbuto all’interno del rene che raccoglie l’urina e prosegue nell’uretere."
+		},
+		"ureters": {
+			"does": "Condotti muscolari che spingono l’urina da ciascun rene giù fino alla vescica."
+		},
+		"bladder": {
+			"does": "Una sacca muscolare elastica che immagazzina l’urina, circa mezzo litro, finché non la svuoti."
+		},
+		"urethra": {
+			"does": "Porta l’urina fuori dalla vescica; nei maschi trasporta anche lo sperma."
+		},
+		"testes": {
+			"does": "Producono gli spermatozoi e l’ormone testosterone. Pendono nello scroto per restare un po’ più freschi del corpo."
+		},
+		"epididymis": {
+			"does": "Un condotto avvolto su sé stesso sul retro di ciascun testicolo, dove gli spermatozoi maturano e vengono immagazzinati."
+		},
+		"seminal_vesicles": {
+			"does": "Producono la maggior parte del liquido seminale, ricco di fruttosio per nutrire gli spermatozoi."
+		},
+		"prostate": {
+			"does": "Una ghiandola delle dimensioni di una noce sotto la vescica, che aggiunge allo sperma un liquido lattiginoso; l’uretra la attraversa."
+		},
+		"penis": {
+			"does": "Emette sperma e urina; tre cilindri di tessuto spugnoso si riempiono di sangue per l’erezione."
+		},
+		"corpus_cavernosum": {
+			"does": "Due cilindri spugnosi lungo la faccia superiore del pene, che si riempiono di sangue durante l’erezione."
+		},
+		"corpus_spongiosum": {
+			"does": "Il cilindro spugnoso lungo la faccia inferiore del pene, attorno all’uretra; mantiene aperta l’uretra durante l’erezione."
+		},
+		"glans": {
+			"does": "La punta sensibile del pene, l’estremità dilatata del corpo spugnoso."
+		},
+		"ovaries": {
+			"does": "Custodiscono gli ovuli, ne rilasciano uno circa una volta al mese e producono estrogeni e progesterone."
+		},
+		"uterine_tubes": {
+			"does": "Raccolgono l’ovulo rilasciato dall’ovaio e lo portano all’utero; la fecondazione avviene di solito nella tuba."
+		},
+		"uterus": {
+			"does": "Qui si impianta l’ovulo fecondato e cresce il bambino; la sua parete muscolare si contrae durante il travaglio."
+		},
+		"uterus_body": {
+			"does": "La parte principale dell’utero, con il fondo a forma di cupola in alto; il suo rivestimento interno si sfalda a ogni mestruazione."
+		},
+		"cervix": {
+			"does": "Lo stretto collo dell’utero, che si apre nella vagina; si dilata durante il parto."
+		},
+		"vagina": {
+			"does": "Il canale muscolare che va dal collo dell’utero all’esterno: il canale del parto e la via di uscita del flusso mestruale."
+		},
+		"hypothalamus": {
+			"does": "Il centro di controllo del cervello per ormoni, fame, sete e temperatura; dirige l’ipofisi."
+		},
+		"pituitary": {
+			"does": "La «ghiandola maestra» sotto il cervello; i suoi ormoni controllano la tiroide, le ghiandole surrenali, i testicoli o le ovaie, la crescita e l’equilibrio idrico."
+		},
+		"adenohypophysis": {
+			"does": "Il lobo anteriore: produce l’ormone della crescita, la prolattina e gli ormoni che controllano la tiroide, le ghiandole surrenali e i testicoli o le ovaie."
+		},
+		"neurohypophysis": {
+			"does": "Il lobo posteriore: rilascia ossitocina e ormone antidiuretico (vasopressina), entrambi prodotti nell’ipotalamo."
+		},
+		"pineal": {
+			"does": "Produce melatonina, che aiuta a regolare il ciclo sonno-veglia; si trova in profondità nel cervello."
+		},
+		"thyroid": {
+			"does": "Una ghiandola a forma di farfalla sulla parte anteriore della trachea; i suoi ormoni regolano il ritmo metabolico dell’organismo."
+		},
+		"parathyroids": {
+			"does": "Di solito quattro ghiandole grandi come un pisello sul retro della tiroide; il loro ormone aumenta il calcio nel sangue."
+		},
+		"parathyroid_sup": {
+			"does": "La coppia superiore, sul retro dei lobi tiroidei."
+		},
+		"parathyroid_inf": {
+			"does": "La coppia inferiore, vicino all’estremità inferiore dei lobi tiroidei."
+		},
+		"thymus": {
+			"does": "Qui maturano i linfociti T del sistema immunitario; si trova dietro lo sterno. Grande nei bambini, regredisce dopo la pubertà."
+		},
+		"adrenals": {
+			"does": "Producono cortisolo, aldosterone e adrenalina; ce n’è una sopra ciascun rene."
+		}
+	}
+}

@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "Tim và mạch máu 3D. Kéo để xoay, cuộn hoặc chụm để thu phóng, bấm vào một mạch máu để chọn.",
+		"loading_name": "Tim và mạch máu",
+		"sub": "Học tim và các mạch máu",
+		"review_hint": "Bấm vào mạch máu bất kỳ để xem tên.",
+		"voice_title": "Lệnh giọng nói (V), chỉ bằng tiếng Anh. Nói một vùng, ví dụ “heart”, “left arm”, “head” hoặc “whole body”.",
+		"layer_2": "Động mạch",
+		"layer_3": "Van",
+		"layer_1_title": "Động mạch, tĩnh mạch và tim",
+		"layer_2_title": "Ẩn tĩnh mạch: động mạch và thành tim",
+		"layer_3_title": "Ẩn mạch máu và thành tim: các van và cơ nhú bên trong",
+		"xray_title": "Nhìn xuyên mọi thứ và bấm vào mạch máu bên dưới (X)",
+		"peel_title": "Bấm vào một mạch máu để ẩn nó và xem thứ chạy bên dưới. Shift-bấm cũng vậy.",
+		"bones_title": "Hiện hoặc ẩn bộ xương và não mà mạch máu đi qua (B)",
+		"view_hint_narrow": "Thu phóng chỉ di chuyển camera; bài kiểm tra vẫn tiếp tục. X-quang cho bạn chạm vào mạch máu xuyên qua mọi thứ phía trước. Chế độ ẩn sẽ ẩn mạch máu bạn chạm.",
+		"bones": "Mạch máu",
+		"set_names": "81 chính",
+		"set_all": "Tất cả 250",
+		"set_hint_names": "81 phần mà các khóa giải phẫu dạy theo tên: các buồng và van tim, các mạch máu lớn, và các động mạch, tĩnh mạch chính của đầu, thân và tay chân. Mọi nhánh của một mạch đều tính cho mạch đó.",
+		"set_hint_all": "Mọi mạch máu, nhánh và lá van trong mô hình, tổng cộng 250, hỏi từng cái một.",
+		"find_bone": "Tìm mạch máu",
+		"search_ph": "vd. động mạch chủ, cảnh, đùi",
+		"what_all": "Chuyển sang tất cả 250",
+		"what_names": "Chuyển sang 81 chính",
+		"ctx_cns": "Đây là {name}. Các phần của nó có trong Brain Atlas.",
+		"ctx_organ": "Đây là {name}. Nó không phải mạch máu.",
+		"ctx_other": "Đây không phải là một mạch máu.",
+		"thats_the_reveal": "Đó là {name}. Bấm vào phần đang sáng.",
+		"zoom_heart": "Tim",
+		"zoom_brain": "Não",
+		"zoom_thigh": "Đùi",
+		"zoom_face": "Mặt",
+		"one_hand": [
+			"Cẳng tay và bàn tay trái",
+			"Cẳng tay và bàn tay phải"
+		],
+		"voice_listening": "Đang nghe… hãy nói “heart”, “left arm”, “head”, “whole body”",
+		"study_meta": "{i} / {n} · ← → để di chuyển, bấm vào mạch máu bất kỳ, Esc để bỏ chọn",
+		"peek_meta": "Không có trong bộ chính: chuyển Mạch máu sang Tất cả 250 để được hỏi · ← → về danh sách",
+		"no_bones": "Không có mạch máu nào trong lựa chọn này",
+		"reveal_eyebrow": "Nó đây. Bấm vào phần đang sáng",
+		"hint_study": "Đi qua từng mạch máu bằng phím mũi tên hoặc bấm vào một mạch để xem tên, nơi xuất phát và vùng nó cấp máu hoặc dẫn lưu. Esc bỏ chọn. Không tính điểm.",
+		"hint_practice": "Tìm từng mạch máu. Câu sai sẽ quay lại vài câu sau cho đến khi bạn làm đúng. Mạch nhỏ rất mảnh: bấm lệch một chút vẫn trúng. Van nằm bên trong tim: dùng X-quang hoặc lớp Van.",
+		"hint_test": "Mỗi mạch máu một lần, có tính giờ, không trợ giúp. Điểm cao nhất của bạn được lưu trong trình duyệt này.",
+		"hints_hint_on": "Tên kèm chức năng của mạch máu, như “Động mạch quay (mạch đập ở cổ tay)” và “Tĩnh mạch giữa khuỷu (tĩnh mạch lấy máu xét nghiệm ở khuỷu)”.",
+		"hints_hint_off": "Chỉ tên giải phẫu, như “Động mạch quay” và “Tĩnh mạch giữa khuỷu”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> thu phóng (bấm lại để xem bên trái, rồi bên phải) · <kbd>Esc</kbd> bỏ chọn, rồi thu nhỏ · <kbd>V</kbd> lệnh giọng nói · <kbd>L</kbd> các lớp · <kbd>H</kbd> gợi ý · <kbd>X</kbd> X-quang · <kbd>B</kbd> xương · <kbd>C</kbd> chế độ gọn · <kbd>R</kbd> đặt lại góc nhìn",
+		"peel_on": "Chế độ ẩn đang bật: bấm vào mạch máu sẽ ẩn nó.",
+		"layer_toast": [
+			"Tất cả: động mạch, tĩnh mạch và tim",
+			"Động mạch và tim: đã ẩn tĩnh mạch",
+			"Van: chỉ bên trong tim"
+		],
+		"drains": "Dẫn lưu:",
+		"receives": "Nhận:",
+		"sends": "Bơm đến:",
+		"between": "Nằm giữa:"
+	},
+	"units": {
+		"ra": [
+			"Tâm nhĩ phải (nhận máu xanh từ cơ thể)",
+			"Tâm nhĩ phải"
+		],
+		"rv": [
+			"Tâm thất phải (bơm lên phổi)",
+			"Tâm thất phải"
+		],
+		"la": [
+			"Tâm nhĩ trái (nhận máu đỏ từ phổi)",
+			"Tâm nhĩ trái"
+		],
+		"lv": [
+			"Tâm thất trái (bơm đi khắp cơ thể; thành dày nhất)",
+			"Tâm thất trái"
+		],
+		"pap_ant_rv": [
+			"Cơ nhú trước của tâm thất phải",
+			"Cơ nhú trước của tâm thất phải"
+		],
+		"pap_inf_rv": [
+			"Cơ nhú dưới của tâm thất phải",
+			"Cơ nhú dưới của tâm thất phải"
+		],
+		"pap_sept_rv": [
+			"Cơ nhú vách của tâm thất phải",
+			"Cơ nhú vách của tâm thất phải"
+		],
+		"pap_inf_lv": [
+			"Cơ nhú dưới của tâm thất trái",
+			"Cơ nhú dưới của tâm thất trái"
+		],
+		"leaflet_lc": [
+			"Lá vành trái của van động mạch chủ",
+			"Lá vành trái"
+		],
+		"leaflet_rc": [
+			"Lá vành phải của van động mạch chủ",
+			"Lá vành phải"
+		],
+		"leaflet_nc": [
+			"Lá không vành của van động mạch chủ (lá phía sau)",
+			"Lá không vành"
+		],
+		"pv_ant": [
+			"Lá trước của van động mạch phổi",
+			"Lá bán nguyệt trước của van động mạch phổi"
+		],
+		"pv_left": [
+			"Lá trái của van động mạch phổi",
+			"Lá bán nguyệt trái của van động mạch phổi"
+		],
+		"pv_right": [
+			"Lá phải của van động mạch phổi",
+			"Lá bán nguyệt phải của van động mạch phổi"
+		],
+		"tri_septal": [
+			"Lá vách của van ba lá",
+			"Lá vách của van ba lá"
+		],
+		"tri_inf": [
+			"Lá dưới (sau) của van ba lá",
+			"Lá dưới của van ba lá"
+		],
+		"mitral_post": [
+			"Lá sau của van hai lá",
+			"Lá sau của van hai lá"
+		],
+		"lca_main": [
+			"Động mạch vành trái (thân chung trái)",
+			"Động mạch vành trái"
+		],
+		"lad": [
+			"Động mạch liên thất trước (LAD, “kẻ tạo góa phụ”)",
+			"Động mạch liên thất trước (LAD)"
+		],
+		"cx": [
+			"Động mạch mũ (vòng quanh bên trái tim)",
+			"Động mạch mũ"
+		],
+		"rca": [
+			"Động mạch vành phải (bên phải và mặt dưới; nút tạo nhịp của tim)",
+			"Động mạch vành phải"
+		],
+		"coronary_sinus": [
+			"Xoang vành (gom máu tĩnh mạch của chính tim về tâm nhĩ phải)",
+			"Xoang vành"
+		],
+		"great_cardiac_v": [
+			"Tĩnh mạch tim lớn (đi cùng LAD, rồi vòng ra sau)",
+			"Tĩnh mạch tim lớn"
+		],
+		"middle_cardiac_v": [
+			"Tĩnh mạch tim giữa (rãnh sau giữa hai tâm thất)",
+			"Tĩnh mạch tim giữa"
+		],
+		"inf_lv_v": [
+			"Tĩnh mạch dưới của tâm thất trái (tĩnh mạch sau)",
+			"Tĩnh mạch dưới của tâm thất trái"
+		],
+		"asc_aorta": [
+			"Động mạch chủ lên (đoạn đầu; cho ra các động mạch vành)",
+			"Động mạch chủ lên"
+		],
+		"aortic_arch": [
+			"Cung động mạch chủ (cho ra ba nhánh lên đầu và tay)",
+			"Cung động mạch chủ"
+		],
+		"pulmonary_trunk": [
+			"Thân động mạch phổi (máu xanh từ tâm thất phải; chia trái và phải)",
+			"Thân động mạch phổi"
+		],
+		"pulm_artery": [
+			"Động mạch phổi (mỗi phổi một nhánh)",
+			"Động mạch phổi"
+		],
+		"lobar_pa": [
+			"Các động mạch thùy của phổi phải (trên, giữa, dưới)",
+			"Các động mạch thùy của phổi phải"
+		],
+		"segmental_pa": [
+			"Các động mạch phân thùy phổi (mỗi phân thùy phổi một nhánh)",
+			"Các động mạch phân thùy phổi"
+		],
+		"sup_pv": [
+			"Tĩnh mạch phổi trên"
+		],
+		"inf_pv": [
+			"Tĩnh mạch phổi dưới"
+		],
+		"segmental_pv": [
+			"Các nhánh của tĩnh mạch phổi (mỗi phân thùy phổi một nhánh)",
+			"Các tĩnh mạch phân thùy phổi"
+		],
+		"svc": [
+			"Tĩnh mạch chủ trên (đưa máu từ đầu và tay về)",
+			"Tĩnh mạch chủ trên"
+		],
+		"ivc": [
+			"Tĩnh mạch chủ dưới (đưa máu từ dưới cơ hoành về)",
+			"Tĩnh mạch chủ dưới"
+		],
+		"common_carotid": [
+			"Động mạch cảnh chung (mạch đập ở cổ)",
+			"Động mạch cảnh chung"
+		],
+		"ext_carotid": [
+			"Động mạch cảnh ngoài (mặt, da đầu, hàm)",
+			"Động mạch cảnh ngoài"
+		],
+		"int_carotid": [
+			"Động mạch cảnh trong (lên não và mắt; không có nhánh ở cổ)",
+			"Động mạch cảnh trong"
+		],
+		"vertebral_a": [
+			"Động mạch đốt sống (đi lên qua các lỗ đốt sống cổ để vào não)",
+			"Động mạch đốt sống"
+		],
+		"asc_pharyngeal": [
+			"Động mạch hầu lên (họng; nhánh mảnh nhất của động mạch cảnh)",
+			"Động mạch hầu lên"
+		],
+		"thyrocervical_trunk": [
+			"Thân giáp cổ (thân ngắn tách từ động mạch dưới đòn)",
+			"Thân giáp cổ"
+		],
+		"inferior_thyroid": [
+			"Động mạch giáp dưới (tuyến giáp và tuyến cận giáp)",
+			"Động mạch giáp dưới"
+		],
+		"transverse_cervical": [
+			"Động mạch ngang cổ (băng ngang cổ đến cơ thang)",
+			"Động mạch ngang cổ"
+		],
+		"costocervical": [
+			"Thân sườn cổ (các cơ sâu ở cổ và hai khoang gian sườn trên cùng)",
+			"Thân sườn cổ"
+		],
+		"int_jugular": [
+			"Tĩnh mạch cảnh trong (đường dẫn lưu chính của não, cạnh động mạch cảnh)",
+			"Tĩnh mạch cảnh trong"
+		],
+		"ext_jugular": [
+			"Tĩnh mạch cảnh ngoài (tĩnh mạch nhìn thấy ở bên cổ)",
+			"Tĩnh mạch cảnh ngoài"
+		],
+		"ant_jugular": [
+			"Tĩnh mạch cảnh trước (mặt trước cổ)",
+			"Tĩnh mạch cảnh trước"
+		],
+		"vertebral_v": [
+			"Tĩnh mạch đốt sống (đi cùng động mạch đốt sống)",
+			"Tĩnh mạch đốt sống"
+		],
+		"sup_thyroid_v": [
+			"Tĩnh mạch giáp trên"
+		],
+		"lingual_v": [
+			"Tĩnh mạch lưỡi (lưỡi)",
+			"Tĩnh mạch lưỡi"
+		],
+		"facial_a_trunk": [
+			"Động mạch mặt (sờ được trên xương hàm phía trước cơ cắn)",
+			"Động mạch mặt"
+		],
+		"labial_a": [
+			"Các động mạch môi (môi)",
+			"Các động mạch môi"
+		],
+		"angular_a": [
+			"Động mạch góc (tận cùng của động mạch mặt, cạnh mũi và mắt)",
+			"Động mạch góc"
+		],
+		"submental_a": [
+			"Động mạch dưới cằm (dưới cằm)",
+			"Động mạch dưới cằm"
+		],
+		"stemporal_trunk": [
+			"Động mạch thái dương nông (trên thái dương; sờ được trước tai)",
+			"Động mạch thái dương nông"
+		],
+		"frontal_branch": [
+			"Nhánh trán của động mạch thái dương nông (trán)",
+			"Nhánh trán của động mạch thái dương nông"
+		],
+		"transverse_facial": [
+			"Động mạch ngang mặt (băng ngang má, dưới gò má)",
+			"Động mạch ngang mặt"
+		],
+		"occipital_a": [
+			"Động mạch chẩm (da đầu phía sau)",
+			"Động mạch chẩm"
+		],
+		"maxillary_trunk": [
+			"Động mạch hàm (sau khớp hàm, vào vùng sâu của mặt)",
+			"Động mạch hàm"
+		],
+		"inferior_alveolar": [
+			"Động mạch huyệt răng dưới (qua xương hàm đến răng dưới và cằm)",
+			"Động mạch huyệt răng dưới"
+		],
+		"deep_temporal": [
+			"Các động mạch thái dương sâu (cơ thái dương)",
+			"Các động mạch thái dương sâu"
+		],
+		"buccal_a": [
+			"Động mạch má (má)",
+			"Động mạch má"
+		],
+		"post_sup_alveolar": [
+			"Động mạch huyệt răng trên sau (răng hàm trên phía sau)",
+			"Động mạch huyệt răng trên sau"
+		],
+		"infraorbital": [
+			"Động mạch dưới ổ mắt (má và răng cửa trên)",
+			"Động mạch dưới ổ mắt"
+		],
+		"palatine_a": [
+			"Các động mạch khẩu cái (vòm miệng)",
+			"Các động mạch khẩu cái"
+		],
+		"sphenopalatine": [
+			"Động mạch bướm khẩu cái (mũi; động mạch gây chảy máu cam)",
+			"Động mạch bướm khẩu cái"
+		],
+		"pterygoid_canal_a": [
+			"Động mạch ống chân bướm",
+			"Động mạch ống chân bướm"
+		],
+		"middle_meningeal": [
+			"Động mạch màng não giữa (màng cứng; rách khi vỡ xương vùng thái dương)",
+			"Động mạch màng não giữa"
+		],
+		"ophthalmic_trunk": [
+			"Động mạch mắt (nhánh đầu tiên của động mạch cảnh trong, vào ổ mắt)",
+			"Động mạch mắt"
+		],
+		"central_retinal": [
+			"Động mạch trung tâm võng mạc (nguồn máu duy nhất của võng mạc)",
+			"Động mạch trung tâm võng mạc"
+		],
+		"ciliary_a": [
+			"Các động mạch mi (thành nhãn cầu)",
+			"Các động mạch mi"
+		],
+		"lacrimal_a": [
+			"Động mạch lệ (tuyến lệ)",
+			"Động mạch lệ"
+		],
+		"ethmoidal_a": [
+			"Các động mạch sàng (trần mũi)",
+			"Các động mạch sàng"
+		],
+		"supraorbital_a": [
+			"Động mạch trên ổ mắt (trán, đi ra trên ổ mắt)",
+			"Động mạch trên ổ mắt"
+		],
+		"supratrochlear_a": [
+			"Động mạch trên ròng rọc (trán, gần đường giữa)",
+			"Động mạch trên ròng rọc"
+		],
+		"facial_v_trunk": [
+			"Tĩnh mạch mặt (đi theo động mạch mặt, không có van)",
+			"Tĩnh mạch mặt"
+		],
+		"angular_v": [
+			"Tĩnh mạch góc (góc trong của mắt; nối với xoang hang)",
+			"Tĩnh mạch góc"
+		],
+		"labial_v": [
+			"Các tĩnh mạch môi (môi)",
+			"Các tĩnh mạch môi"
+		],
+		"submental_v": [
+			"Tĩnh mạch dưới cằm (dưới cằm)",
+			"Tĩnh mạch dưới cằm"
+		],
+		"retromandibular_v": [
+			"Tĩnh mạch sau hàm dưới (sau xương hàm, trong tuyến mang tai)",
+			"Tĩnh mạch sau hàm dưới"
+		],
+		"stemporal_v": [
+			"Các tĩnh mạch thái dương nông (thái dương)",
+			"Các tĩnh mạch thái dương nông"
+		],
+		"maxillary_v": [
+			"Các tĩnh mạch hàm (vùng sâu của mặt)",
+			"Các tĩnh mạch hàm"
+		],
+		"occipital_v": [
+			"Tĩnh mạch chẩm (da đầu phía sau)",
+			"Tĩnh mạch chẩm"
+		],
+		"post_auricular_v": [
+			"Tĩnh mạch tai sau (sau tai)",
+			"Tĩnh mạch tai sau"
+		],
+		"ophthalmic_v": [
+			"Các tĩnh mạch mắt (từ ổ mắt về xoang hang)",
+			"Các tĩnh mạch mắt"
+		],
+		"basilar": [
+			"Động mạch nền (hai động mạch đốt sống hợp lại, chạy dưới cầu não)",
+			"Động mạch nền"
+		],
+		"pontine_branches": [
+			"Các nhánh cầu não của động mạch nền (các nhánh nhỏ vào cầu não)",
+			"Các nhánh cầu não của động mạch nền"
+		],
+		"aca_trunk": [
+			"Động mạch não trước (ra trước và lên trên giữa hai bán cầu)",
+			"Động mạch não trước"
+		],
+		"pericallosal": [
+			"Động mạch quanh thể chai (dọc mặt trên thể chai)",
+			"Động mạch quanh thể chai"
+		],
+		"callosomarginal": [
+			"Động mạch bờ thể chai (mặt trong thùy trán)",
+			"Động mạch bờ thể chai"
+		],
+		"orbitofrontal_a": [
+			"Các nhánh ổ mắt trán (mặt dưới thùy trán)",
+			"Các nhánh ổ mắt trán của động mạch não trước"
+		],
+		"acom": [
+			"Động mạch thông trước (đoạn nối ngắn giữa hai động mạch não trước; nơi phình mạch hay gặp nhất)",
+			"Động mạch thông trước"
+		],
+		"mca_m1": [
+			"Động mạch não giữa, đoạn M1 (thân, ra đến rãnh Sylvius)",
+			"Động mạch não giữa (M1)"
+		],
+		"mca_m2": [
+			"Động mạch não giữa, đoạn M2 (các nhánh thùy đảo, sâu trong rãnh Sylvius)",
+			"Động mạch não giữa (M2)"
+		],
+		"mca_m3": [
+			"Động mạch não giữa, đoạn M3 (ra khỏi rãnh lên bề mặt)",
+			"Động mạch não giữa (M3)"
+		],
+		"mca_cortical": [
+			"Các nhánh vỏ của động mạch não giữa (trán, đỉnh và thái dương)",
+			"Các nhánh vỏ của động mạch não giữa"
+		],
+		"striate": [
+			"Các động mạch bèo vân (nhánh sâu nhỏ; những nhánh chảy máu khi tăng huyết áp)",
+			"Các nhánh vân bên"
+		],
+		"pca_trunk": [
+			"Động mạch não sau (vòng quanh trung não ra phía sau não)",
+			"Động mạch não sau"
+		],
+		"pca_branches": [
+			"Các nhánh chẩm của động mạch não sau (vỏ não thị giác)",
+			"Các nhánh chẩm của động mạch não sau"
+		],
+		"pcom": [
+			"Động mạch thông sau (nối hệ cảnh với hệ nền)",
+			"Động mạch thông sau"
+		],
+		"sca": [
+			"Động mạch tiểu não trên (mặt trên tiểu não)",
+			"Động mạch tiểu não trên"
+		],
+		"aica": [
+			"Động mạch tiểu não trước dưới (AICA; mặt trước dưới tiểu não, tai trong)",
+			"Động mạch tiểu não trước dưới"
+		],
+		"pica": [
+			"Động mạch tiểu não sau dưới (PICA; phía sau tiểu não và mặt bên hành não)",
+			"Động mạch tiểu não sau dưới"
+		],
+		"ant_spinal": [
+			"Động mạch tủy sống trước (chạy dọc mặt trước tủy sống)",
+			"Động mạch tủy sống trước"
+		],
+		"sss": [
+			"Xoang dọc trên (dọc đỉnh hộp sọ, từ trước ra sau)",
+			"Xoang dọc trên"
+		],
+		"iss": [
+			"Xoang dọc dưới (bờ dưới liềm đại não)",
+			"Xoang dọc dưới"
+		],
+		"straight_sinus": [
+			"Xoang thẳng (nối xoang dọc dưới ra phía sau hộp sọ)",
+			"Xoang thẳng"
+		],
+		"transverse_sinus": [
+			"Xoang ngang (chạy ngang phía sau hộp sọ)",
+			"Xoang ngang"
+		],
+		"sigmoid_sinus": [
+			"Xoang sigma (uốn hình chữ S xuống tĩnh mạch cảnh trong)",
+			"Xoang sigma"
+		],
+		"cavernous_sinus": [
+			"Xoang hang (cạnh tuyến yên; động mạch cảnh và các dây thần kinh mắt đi qua)",
+			"Xoang hang"
+		],
+		"intercavernous": [
+			"Các xoang gian hang (nối hai xoang hang quanh tuyến yên)",
+			"Các xoang gian hang"
+		],
+		"petrosal_sinuses": [
+			"Các xoang đá (dọc xương đá)",
+			"Các xoang đá"
+		],
+		"occipital_sinus": [
+			"Xoang chẩm (nhỏ, phía sau nền sọ)",
+			"Xoang chẩm"
+		],
+		"basilar_plexus": [
+			"Đám rối tĩnh mạch nền (mạng trên mặt dốc)",
+			"Đám rối tĩnh mạch nền"
+		],
+		"brachiocephalic_trunk": [
+			"Thân động mạch cánh tay đầu (nhánh đầu tiên của cung; lên tay phải và nửa phải đầu)",
+			"Thân động mạch cánh tay đầu"
+		],
+		"subclavian_a": [
+			"Động mạch dưới đòn (dưới xương đòn, trên đường ra tay)",
+			"Động mạch dưới đòn"
+		],
+		"thoracic_aorta": [
+			"Động mạch chủ ngực (động mạch chủ xuống trong ngực, bên trái cột sống)",
+			"Động mạch chủ ngực"
+		],
+		"post_intercostal_a": [
+			"Các động mạch gian sườn sau (từ động mạch chủ, mỗi xương sườn một nhánh)",
+			"Các động mạch gian sườn sau"
+		],
+		"sup_phrenic_a": [
+			"Các động mạch hoành trên (mặt trên cơ hoành)",
+			"Các động mạch hoành trên"
+		],
+		"int_thoracic_trunk": [
+			"Động mạch ngực trong (chạy xuống mặt trong thành ngực cạnh xương ức)",
+			"Động mạch ngực trong"
+		],
+		"sup_epigastric_a": [
+			"Động mạch thượng vị trên (vào bao cơ thẳng bụng)",
+			"Động mạch thượng vị trên"
+		],
+		"musculophrenic_a": [
+			"Động mạch cơ hoành (dọc bờ sườn đến cơ hoành)",
+			"Động mạch cơ hoành"
+		],
+		"brachiocephalic_v": [
+			"Tĩnh mạch cánh tay đầu (tĩnh mạch cảnh + dưới đòn; hai bên hợp lại thành tĩnh mạch chủ trên)",
+			"Tĩnh mạch cánh tay đầu"
+		],
+		"subclavian_v": [
+			"Tĩnh mạch dưới đòn (máu của tay, dưới xương đòn)",
+			"Tĩnh mạch dưới đòn"
+		],
+		"azygos_v": [
+			"Tĩnh mạch đơn (lên bên phải cột sống, đổ vào tĩnh mạch chủ trên)",
+			"Tĩnh mạch đơn"
+		],
+		"hemiazygos_v": [
+			"Tĩnh mạch bán đơn (bên trái, phần dưới ngực)",
+			"Tĩnh mạch bán đơn"
+		],
+		"acc_hemiazygos_v": [
+			"Tĩnh mạch bán đơn phụ (bên trái, phần trên ngực)",
+			"Tĩnh mạch bán đơn phụ"
+		],
+		"sup_intercostal_v": [
+			"Tĩnh mạch gian sườn trên (các khoang gian sườn trên cùng)",
+			"Tĩnh mạch gian sườn trên"
+		],
+		"subcostal_v": [
+			"Tĩnh mạch dưới sườn (dưới xương sườn cuối)",
+			"Tĩnh mạch dưới sườn"
+		],
+		"asc_lumbar_v": [
+			"Tĩnh mạch thắt lưng lên (nối các tĩnh mạch thắt lưng với hệ tĩnh mạch đơn)",
+			"Tĩnh mạch thắt lưng lên"
+		],
+		"int_thoracic_v": [
+			"Các tĩnh mạch ngực trong (đi cùng động mạch, đổ vào tĩnh mạch cánh tay đầu)",
+			"Các tĩnh mạch ngực trong"
+		],
+		"sup_phrenic_v": [
+			"Tĩnh mạch hoành trên phải"
+		],
+		"abdominal_aorta": [
+			"Động mạch chủ bụng (từ cơ hoành đến chỗ chia đôi ở L4)",
+			"Động mạch chủ bụng"
+		],
+		"celiac_trunk": [
+			"Thân tạng (ngắn, to; nhánh lẻ đầu tiên, ở T12)",
+			"Thân tạng"
+		],
+		"left_gastric": [
+			"Động mạch vị trái (bờ cong nhỏ dạ dày)",
+			"Động mạch vị trái"
+		],
+		"splenic_a": [
+			"Động mạch lách (uốn lượn dọc tụy đến lách)",
+			"Động mạch lách"
+		],
+		"hepatic_a": [
+			"Động mạch gan chung và động mạch gan riêng (gan)",
+			"Các động mạch gan"
+		],
+		"gastroduodenal": [
+			"Động mạch vị tá tràng (sau tá tràng; bị loét ăn mòn)",
+			"Động mạch vị tá tràng"
+		],
+		"sma_trunk": [
+			"Động mạch mạc treo tràng trên (ở L1, xòe ra trong mạc treo)",
+			"Động mạch mạc treo tràng trên"
+		],
+		"ileocolic": [
+			"Động mạch hồi đại tràng (manh tràng, ruột thừa, cuối hồi tràng)",
+			"Động mạch hồi đại tràng"
+		],
+		"right_colic": [
+			"Động mạch đại tràng phải (đại tràng lên)",
+			"Động mạch đại tràng phải"
+		],
+		"middle_colic": [
+			"Động mạch đại tràng giữa (đại tràng ngang)",
+			"Động mạch đại tràng giữa"
+		],
+		"inf_pancreaticoduodenal": [
+			"Các động mạch tụy tá tràng dưới (đầu tụy và tá tràng)",
+			"Các động mạch tụy tá tràng dưới"
+		],
+		"ima_trunk": [
+			"Động mạch mạc treo tràng dưới (ở L3, đến đại tràng trái)",
+			"Động mạch mạc treo tràng dưới"
+		],
+		"left_colic": [
+			"Động mạch đại tràng trái (đại tràng xuống)",
+			"Động mạch đại tràng trái"
+		],
+		"sigmoid_a": [
+			"Các động mạch đại tràng sigma (đại tràng sigma)",
+			"Các động mạch đại tràng sigma"
+		],
+		"sup_rectal": [
+			"Động mạch trực tràng trên (tận cùng của động mạch mạc treo tràng dưới; trực tràng)",
+			"Động mạch trực tràng trên"
+		],
+		"marginal_a": [
+			"Động mạch bờ (của Drummond; nối mọi động mạch đại tràng dọc theo đại tràng)",
+			"Động mạch bờ"
+		],
+		"renal_a_trunk": [
+			"Động mạch thận (bên phải đi sau tĩnh mạch chủ dưới)",
+			"Động mạch thận"
+		],
+		"renal_divisions": [
+			"Các nhánh trước và sau của động mạch thận",
+			"Các nhánh của động mạch thận"
+		],
+		"intrarenal_a": [
+			"Các động mạch trong thận (phân thùy và gian thùy, bên trong thận)",
+			"Các động mạch trong thận"
+		],
+		"gonadal_a": [
+			"Động mạch tinh hoàn (động mạch sinh dục; dài, xuất phát thẳng từ động mạch chủ)",
+			"Động mạch tinh hoàn"
+		],
+		"inf_suprarenal": [
+			"Động mạch thượng thận dưới (tuyến thượng thận, từ động mạch thận)",
+			"Động mạch thượng thận dưới"
+		],
+		"inf_phrenic_a": [
+			"Động mạch hoành dưới (mặt dưới cơ hoành)",
+			"Động mạch hoành dưới"
+		],
+		"lumbar_a": [
+			"Các động mạch thắt lưng (bốn đôi từ mặt sau động mạch chủ)",
+			"Các động mạch thắt lưng"
+		],
+		"renal_v": [
+			"Tĩnh mạch thận (bên trái dài và chui dưới động mạch mạc treo tràng trên)",
+			"Tĩnh mạch thận"
+		],
+		"intrarenal_v": [
+			"Các tĩnh mạch trong thận (bên trong thận)",
+			"Các tĩnh mạch trong thận"
+		],
+		"hepatic_v": [
+			"Các tĩnh mạch gan (từ gan vào tĩnh mạch chủ dưới, ngay dưới cơ hoành)",
+			"Các tĩnh mạch gan"
+		],
+		"gonadal_v": [
+			"Tĩnh mạch tinh hoàn (tĩnh mạch sinh dục; bên trái đổ vào tĩnh mạch thận)",
+			"Tĩnh mạch tinh hoàn"
+		],
+		"lumbar_v": [
+			"Các tĩnh mạch thắt lưng (đổ vào tĩnh mạch chủ dưới)",
+			"Các tĩnh mạch thắt lưng"
+		],
+		"portal_v": [
+			"Tĩnh mạch cửa gan (toàn bộ máu của ruột, vào gan)",
+			"Tĩnh mạch cửa gan"
+		],
+		"smv": [
+			"Tĩnh mạch mạc treo tràng trên (ruột non và đại tràng phải)",
+			"Tĩnh mạch mạc treo tràng trên"
+		],
+		"splenic_v": [
+			"Tĩnh mạch lách (sau tụy, hợp với tĩnh mạch mạc treo tràng trên thành tĩnh mạch cửa)",
+			"Tĩnh mạch lách"
+		],
+		"imv": [
+			"Tĩnh mạch mạc treo tràng dưới (đại tràng trái, đổ vào tĩnh mạch lách)",
+			"Tĩnh mạch mạc treo tràng dưới"
+		],
+		"portal_tribs": [
+			"Các nhánh của hệ cửa (các tĩnh mạch đại tràng, sigma và vị mạc nối)",
+			"Các nhánh của hệ cửa"
+		],
+		"common_iliac_a": [
+			"Động mạch chậu chung (hai nhánh tận của động mạch chủ)",
+			"Động mạch chậu chung"
+		],
+		"external_iliac_a": [
+			"Động mạch chậu ngoài (dọc vành chậu; thành động mạch đùi)",
+			"Động mạch chậu ngoài"
+		],
+		"int_iliac_trunk": [
+			"Động mạch chậu trong (vào chậu hông; thân trước và thân sau)",
+			"Động mạch chậu trong"
+		],
+		"sup_gluteal_a": [
+			"Động mạch mông trên (ra qua khuyết ngồi lớn đến mông)",
+			"Động mạch mông trên"
+		],
+		"inf_gluteal_a": [
+			"Động mạch mông dưới (phần dưới mông)",
+			"Động mạch mông dưới"
+		],
+		"obturator_a": [
+			"Động mạch bịt (qua ống bịt đến mặt trong đùi)",
+			"Động mạch bịt"
+		],
+		"int_pudendal_a": [
+			"Động mạch thẹn trong (đáy chậu và cơ quan sinh dục)",
+			"Động mạch thẹn trong"
+		],
+		"iliolumbar_a": [
+			"Động mạch chậu thắt lưng (quay ngược lên hố chậu và thắt lưng)",
+			"Động mạch chậu thắt lưng"
+		],
+		"penile_a": [
+			"Các động mạch dương vật (mu và sâu)",
+			"Các động mạch dương vật"
+		],
+		"inf_epigastric_a": [
+			"Động mạch thượng vị dưới (đi lên sau cơ thẳng bụng; mốc của thoát vị)",
+			"Động mạch thượng vị dưới"
+		],
+		"median_sacral": [
+			"Động mạch cùng giữa (đuôi của động mạch chủ, chạy xuống xương cùng)",
+			"Động mạch cùng giữa"
+		],
+		"common_iliac_v": [
+			"Tĩnh mạch chậu chung (hai bên hợp lại ở L5 thành tĩnh mạch chủ dưới)",
+			"Tĩnh mạch chậu chung"
+		],
+		"external_iliac_v": [
+			"Tĩnh mạch chậu ngoài (tĩnh mạch đùi đi tiếp vào chậu hông)",
+			"Tĩnh mạch chậu ngoài"
+		],
+		"int_iliac_v_trunk": [
+			"Tĩnh mạch chậu trong (dẫn lưu chậu hông)",
+			"Tĩnh mạch chậu trong"
+		],
+		"gluteal_v": [
+			"Các tĩnh mạch mông (mông)",
+			"Các tĩnh mạch mông"
+		],
+		"int_pudendal_v": [
+			"Tĩnh mạch thẹn trong (đáy chậu)",
+			"Tĩnh mạch thẹn trong"
+		],
+		"lateral_sacral_v": [
+			"Các tĩnh mạch cùng bên (mặt trước xương cùng)",
+			"Các tĩnh mạch cùng bên"
+		],
+		"iliolumbar_v": [
+			"Tĩnh mạch chậu thắt lưng"
+		],
+		"penile_v": [
+			"Các tĩnh mạch mu dương vật (sâu và nông)",
+			"Các tĩnh mạch mu dương vật"
+		],
+		"inf_epigastric_v": [
+			"Tĩnh mạch thượng vị dưới"
+		],
+		"axillary_trunk": [
+			"Động mạch nách (động mạch dưới đòn đổi tên ở xương sườn 1, đi qua hõm nách)",
+			"Động mạch nách"
+		],
+		"thoracoacromial": [
+			"Động mạch ngực cùng vai (thân ngắn đến các cơ ngực và vai)",
+			"Động mạch ngực cùng vai"
+		],
+		"lateral_thoracic_a": [
+			"Động mạch ngực ngoài (xuống mặt bên ngực; vú)",
+			"Động mạch ngực ngoài"
+		],
+		"subscapular_a": [
+			"Động mạch dưới vai (cùng các nhánh mũ vai và ngực lưng)",
+			"Động mạch dưới vai"
+		],
+		"circumflex_humeral": [
+			"Các động mạch mũ cánh tay (vòng quanh cổ xương cánh tay)",
+			"Các động mạch mũ cánh tay"
+		],
+		"suprascapular_a": [
+			"Động mạch trên vai (qua khuyết vai đến các cơ xương bả vai)",
+			"Động mạch trên vai"
+		],
+		"brachial_trunk": [
+			"Động mạch cánh tay (mặt trong cánh tay, sờ được ở nếp khuỷu)",
+			"Động mạch cánh tay"
+		],
+		"deep_brachial": [
+			"Động mạch cánh tay sâu (xoắn ra sau cùng thần kinh quay)",
+			"Động mạch cánh tay sâu"
+		],
+		"collateral_a": [
+			"Các động mạch bên khuỷu (mạng quanh khớp)",
+			"Các động mạch bên cánh tay"
+		],
+		"cephalic_v": [
+			"Tĩnh mạch đầu (mặt ngoài cánh tay, theo rãnh lên vai)",
+			"Tĩnh mạch đầu"
+		],
+		"basilic_v": [
+			"Tĩnh mạch nền (mặt trong cánh tay; thành tĩnh mạch nách)",
+			"Tĩnh mạch nền"
+		],
+		"median_cubital": [
+			"Tĩnh mạch giữa khuỷu (tĩnh mạch lấy máu xét nghiệm ở khuỷu)",
+			"Tĩnh mạch giữa khuỷu"
+		],
+		"axillary_v": [
+			"Tĩnh mạch nách (hõm nách; thành tĩnh mạch dưới đòn)",
+			"Tĩnh mạch nách"
+		],
+		"brachial_v": [
+			"Các tĩnh mạch cánh tay (đôi, hai bên động mạch)",
+			"Các tĩnh mạch cánh tay"
+		],
+		"circumflex_humeral_v": [
+			"Các tĩnh mạch mũ cánh tay"
+		],
+		"subscapular_v": [
+			"Tĩnh mạch dưới vai (cùng tĩnh mạch mũ vai và ngực lưng)",
+			"Tĩnh mạch dưới vai"
+		],
+		"lateral_thoracic_v": [
+			"Tĩnh mạch ngực ngoài"
+		],
+		"suprascapular_v": [
+			"Tĩnh mạch trên vai (trên xương bả vai)",
+			"Tĩnh mạch trên vai"
+		],
+		"radial_trunk": [
+			"Động mạch quay (phía ngón cái của cẳng tay; sờ được ở cổ tay)",
+			"Động mạch quay"
+		],
+		"palmar_carpal_r": [
+			"Nhánh gan cổ tay của động mạch quay",
+			"Nhánh gan cổ tay của động mạch quay"
+		],
+		"dorsal_carpal_arch": [
+			"Cung mu cổ tay (mạng ở mu cổ tay)",
+			"Mạng lưới mu cổ tay"
+		],
+		"deep_palmar_arch": [
+			"Cung gan tay sâu (chủ yếu từ động mạch quay, dưới các gân)",
+			"Cung gan tay sâu"
+		],
+		"ulnar_trunk": [
+			"Động mạch trụ (phía ngón út của cẳng tay)",
+			"Động mạch trụ"
+		],
+		"ulnar_recurrent": [
+			"Các động mạch quặt ngược trụ (quay ngược lên khuỷu)",
+			"Động mạch quặt ngược trụ"
+		],
+		"common_interosseous": [
+			"Động mạch gian cốt chung (ngắn, từ động mạch trụ)",
+			"Động mạch gian cốt chung"
+		],
+		"post_interosseous": [
+			"Động mạch gian cốt sau (mặt sau cẳng tay)",
+			"Động mạch gian cốt sau"
+		],
+		"dorsal_carpal_u": [
+			"Nhánh mu cổ tay của động mạch trụ",
+			"Nhánh mu cổ tay của động mạch trụ"
+		],
+		"superficial_palmar_arch": [
+			"Cung gan tay nông (chủ yếu từ động mạch trụ, ngay dưới gan tay)",
+			"Cung gan tay nông"
+		],
+		"digital_a_hand": [
+			"Các động mạch ngón tay (dọc hai bên mỗi ngón)",
+			"Các động mạch ngón tay"
+		],
+		"forearm_deep_v": [
+			"Tĩnh mạch quay và tĩnh mạch trụ (sâu, đi đôi, cùng động mạch)",
+			"Tĩnh mạch quay và tĩnh mạch trụ"
+		],
+		"median_antebrachial_v": [
+			"Tĩnh mạch giữa cẳng tay (giữa mặt trước cẳng tay)",
+			"Tĩnh mạch giữa cẳng tay"
+		],
+		"dorsal_venous_network": [
+			"Mạng tĩnh mạch mu tay (nơi tĩnh mạch đầu và tĩnh mạch nền bắt đầu)",
+			"Mạng tĩnh mạch mu tay"
+		],
+		"palmar_venous": [
+			"Các cung tĩnh mạch gan tay (cùng các cung động mạch)",
+			"Các cung tĩnh mạch gan tay"
+		],
+		"femoral_trunk": [
+			"Động mạch đùi (động mạch chậu ngoài đổi tên dưới dây chằng bẹn)",
+			"Động mạch đùi"
+		],
+		"deep_femoral": [
+			"Động mạch đùi sâu (phần lớn các cơ đùi)",
+			"Động mạch đùi sâu"
+		],
+		"circumflex_femoral": [
+			"Các động mạch mũ đùi (vòng quanh cổ xương đùi; nhánh trong nuôi chỏm xương đùi)",
+			"Các động mạch mũ đùi"
+		],
+		"perforating_a": [
+			"Các động mạch xuyên (xuyên qua cơ khép lớn đến cơ đùi sau)",
+			"Các động mạch xuyên"
+		],
+		"superficial_femoral_br": [
+			"Các nhánh nông của động mạch đùi (thượng vị nông và thẹn ngoài)",
+			"Các nhánh nông của động mạch đùi"
+		],
+		"femoral_v": [
+			"Tĩnh mạch đùi (phía trong động mạch đùi ở bẹn)",
+			"Tĩnh mạch đùi"
+		],
+		"deep_femoral_v": [
+			"Tĩnh mạch đùi sâu (tĩnh mạch vùng sâu của đùi)",
+			"Tĩnh mạch đùi sâu"
+		],
+		"great_saphenous": [
+			"Tĩnh mạch hiển lớn (mặt trong chân, từ mắt cá lên bẹn; tĩnh mạch dài nhất, dùng làm mảnh ghép)",
+			"Tĩnh mạch hiển lớn"
+		],
+		"circumflex_femoral_v": [
+			"Các tĩnh mạch mũ đùi"
+		],
+		"external_pudendal_v": [
+			"Các tĩnh mạch thẹn ngoài (đổ vào tĩnh mạch hiển lớn)",
+			"Các tĩnh mạch thẹn ngoài"
+		],
+		"superficial_epigastric_v": [
+			"Tĩnh mạch thượng vị nông (da bụng dưới, đổ vào tĩnh mạch hiển lớn)",
+			"Tĩnh mạch thượng vị nông"
+		],
+		"perforating_v": [
+			"Các tĩnh mạch xuyên (nối tĩnh mạch nông với tĩnh mạch sâu)",
+			"Các tĩnh mạch xuyên"
+		],
+		"popliteal_a": [
+			"Động mạch khoeo (sau gối; sâu nhất trong hố khoeo)",
+			"Động mạch khoeo"
+		],
+		"genicular_a": [
+			"Các động mạch gối (mạng quanh gối)",
+			"Các động mạch gối"
+		],
+		"anterior_tibial": [
+			"Động mạch chày trước (qua màng gian cốt, chạy xuống mặt trước cẳng chân)",
+			"Động mạch chày trước"
+		],
+		"post_tibial_trunk": [
+			"Động mạch chày sau (xuống mặt sau bắp chân, sau mắt cá trong)",
+			"Động mạch chày sau"
+		],
+		"calcaneal_pt": [
+			"Các nhánh gót của động mạch chày sau (gót)",
+			"Các nhánh gót của động mạch chày sau"
+		],
+		"fibular_a": [
+			"Động mạch mác (chạy xuống mặt ngoài bắp chân cạnh xương mác)",
+			"Động mạch mác"
+		],
+		"dp_trunk": [
+			"Động mạch mu chân (động mạch chày trước đi tiếp trên mu bàn chân)",
+			"Động mạch mu chân"
+		],
+		"lateral_tarsal": [
+			"Động mạch cổ chân ngoài (băng ngang mu bàn chân)",
+			"Động mạch cổ chân ngoài"
+		],
+		"arcuate_a": [
+			"Động mạch cung và các động mạch đốt bàn mu chân (từ mu bàn chân đến các ngón)",
+			"Động mạch cung và các động mạch đốt bàn mu chân"
+		],
+		"deep_plantar_a": [
+			"Động mạch gan chân sâu (lặn giữa hai xương đốt bàn đầu tiên để khép kín cung gan chân)",
+			"Động mạch gan chân sâu"
+		],
+		"medial_plantar_a": [
+			"Động mạch gan chân trong (lòng bàn chân phía trong)",
+			"Động mạch gan chân trong"
+		],
+		"lateral_plantar_a": [
+			"Động mạch gan chân ngoài (lòng bàn chân phía ngoài, rồi uốn cong thành cung gan chân)",
+			"Động mạch gan chân ngoài"
+		],
+		"plantar_arch": [
+			"Cung gan chân và các động mạch ngón chân (sâu trong lòng bàn chân, ra các ngón)",
+			"Cung gan chân và các động mạch ngón chân gan chân"
+		],
+		"popliteal_v": [
+			"Tĩnh mạch khoeo (sau gối, giữa động mạch và thần kinh)",
+			"Tĩnh mạch khoeo"
+		],
+		"small_saphenous": [
+			"Tĩnh mạch hiển bé (lên mặt sau bắp chân, đổ vào tĩnh mạch khoeo)",
+			"Tĩnh mạch hiển bé"
+		],
+		"deep_leg_v": [
+			"Các tĩnh mạch sâu cẳng chân (chày và mác, đi đôi với động mạch; nơi huyết khối tĩnh mạch sâu bắt đầu)",
+			"Các tĩnh mạch sâu cẳng chân"
+		],
+		"genicular_v": [
+			"Các tĩnh mạch gối (quanh gối)",
+			"Các tĩnh mạch gối"
+		],
+		"dorsal_venous_arch": [
+			"Cung tĩnh mạch mu chân (nơi tĩnh mạch hiển lớn và hiển bé bắt đầu)",
+			"Cung tĩnh mạch mu chân"
+		],
+		"plantar_v": [
+			"Các tĩnh mạch gan chân (cái bơm của lòng bàn chân, bị ép mỗi bước đi)",
+			"Các tĩnh mạch gan chân"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Tâm nhĩ phải (nhận máu xanh từ cơ thể)",
+			"Tâm nhĩ phải"
+		],
+		"rv": [
+			"Tâm thất phải (bơm lên phổi)",
+			"Tâm thất phải"
+		],
+		"la": [
+			"Tâm nhĩ trái (nhận máu đỏ từ phổi)",
+			"Tâm nhĩ trái"
+		],
+		"lv": [
+			"Tâm thất trái (bơm đi khắp cơ thể; thành dày nhất)",
+			"Tâm thất trái"
+		],
+		"papillary": [
+			"Cơ nhú (giữ các lá van đóng nhờ dây chằng)",
+			"Cơ nhú"
+		],
+		"aortic_valve": [
+			"Van động mạch chủ (ba lá, từ tâm thất trái ra động mạch chủ)",
+			"Van động mạch chủ"
+		],
+		"pulmonary_valve": [
+			"Van động mạch phổi (ba lá, từ tâm thất phải ra thân động mạch phổi)",
+			"Van động mạch phổi"
+		],
+		"tricuspid": [
+			"Van ba lá (van nhĩ thất phải)",
+			"Van ba lá"
+		],
+		"mitral": [
+			"Van hai lá (van nhĩ thất trái)",
+			"Van hai lá"
+		],
+		"lca": [
+			"Động mạch vành trái (phần lớn tâm thất trái)",
+			"Động mạch vành trái"
+		],
+		"rca": [
+			"Động mạch vành phải (bên phải và mặt dưới; nút tạo nhịp của tim)",
+			"Động mạch vành phải"
+		],
+		"coronary_sinus": [
+			"Xoang vành (gom máu tĩnh mạch của chính tim về tâm nhĩ phải)",
+			"Xoang vành"
+		],
+		"cardiac_veins": [
+			"Các tĩnh mạch tim (lớn, giữa và dưới)",
+			"Các tĩnh mạch tim"
+		],
+		"asc_aorta": [
+			"Động mạch chủ lên (đoạn đầu; cho ra các động mạch vành)",
+			"Động mạch chủ lên"
+		],
+		"aortic_arch": [
+			"Cung động mạch chủ (cho ra ba nhánh lên đầu và tay)",
+			"Cung động mạch chủ"
+		],
+		"pulmonary_trunk": [
+			"Thân động mạch phổi (máu xanh từ tâm thất phải; chia trái và phải)",
+			"Thân động mạch phổi"
+		],
+		"pulmonary_arteries": [
+			"Các động mạch phổi (đưa máu xanh đến phổi)",
+			"Các động mạch phổi"
+		],
+		"pulmonary_veins": [
+			"Các tĩnh mạch phổi (bốn tĩnh mạch, đưa máu đỏ về tâm nhĩ trái)",
+			"Các tĩnh mạch phổi"
+		],
+		"svc": [
+			"Tĩnh mạch chủ trên (đưa máu từ đầu và tay về)",
+			"Tĩnh mạch chủ trên"
+		],
+		"ivc": [
+			"Tĩnh mạch chủ dưới (đưa máu từ dưới cơ hoành về)",
+			"Tĩnh mạch chủ dưới"
+		],
+		"common_carotid": [
+			"Động mạch cảnh chung (mạch đập ở cổ)",
+			"Động mạch cảnh chung"
+		],
+		"ext_carotid": [
+			"Động mạch cảnh ngoài (mặt, da đầu, hàm)",
+			"Động mạch cảnh ngoài"
+		],
+		"int_carotid": [
+			"Động mạch cảnh trong (lên não và mắt; không có nhánh ở cổ)",
+			"Động mạch cảnh trong"
+		],
+		"vertebral_a": [
+			"Động mạch đốt sống (đi lên qua các lỗ đốt sống cổ để vào não)",
+			"Động mạch đốt sống"
+		],
+		"asc_pharyngeal": [
+			"Động mạch hầu lên (họng; nhánh mảnh nhất của động mạch cảnh)",
+			"Động mạch hầu lên"
+		],
+		"thyrocervical": [
+			"Thân giáp cổ và các nhánh của nó",
+			"Thân giáp cổ"
+		],
+		"costocervical": [
+			"Thân sườn cổ (các cơ sâu ở cổ và hai khoang gian sườn trên cùng)",
+			"Thân sườn cổ"
+		],
+		"int_jugular": [
+			"Tĩnh mạch cảnh trong (đường dẫn lưu chính của não, cạnh động mạch cảnh)",
+			"Tĩnh mạch cảnh trong"
+		],
+		"ext_jugular": [
+			"Tĩnh mạch cảnh ngoài (tĩnh mạch nhìn thấy ở bên cổ)",
+			"Tĩnh mạch cảnh ngoài"
+		],
+		"ant_jugular": [
+			"Tĩnh mạch cảnh trước (mặt trước cổ)",
+			"Tĩnh mạch cảnh trước"
+		],
+		"vertebral_v": [
+			"Tĩnh mạch đốt sống (đi cùng động mạch đốt sống)",
+			"Tĩnh mạch đốt sống"
+		],
+		"sup_thyroid_v": [
+			"Tĩnh mạch giáp trên"
+		],
+		"lingual_v": [
+			"Tĩnh mạch lưỡi (lưỡi)",
+			"Tĩnh mạch lưỡi"
+		],
+		"facial_a": [
+			"Động mạch mặt (uốn qua xương hàm lên góc mắt)",
+			"Động mạch mặt"
+		],
+		"sup_temporal": [
+			"Động mạch thái dương nông (mạch đập trước tai)",
+			"Động mạch thái dương nông"
+		],
+		"occipital_a": [
+			"Động mạch chẩm (da đầu phía sau)",
+			"Động mạch chẩm"
+		],
+		"maxillary": [
+			"Động mạch hàm (vùng sâu của mặt: hàm, răng, mũi, khẩu cái)",
+			"Động mạch hàm"
+		],
+		"middle_meningeal": [
+			"Động mạch màng não giữa (màng cứng; rách khi vỡ xương vùng thái dương)",
+			"Động mạch màng não giữa"
+		],
+		"ophthalmic": [
+			"Động mạch mắt (mắt và trán)",
+			"Động mạch mắt"
+		],
+		"facial_v": [
+			"Tĩnh mạch mặt (dẫn máu mặt về tĩnh mạch cảnh trong)",
+			"Tĩnh mạch mặt"
+		],
+		"retromandibular_v": [
+			"Tĩnh mạch sau hàm dưới (sau xương hàm, trong tuyến mang tai)",
+			"Tĩnh mạch sau hàm dưới"
+		],
+		"stemporal_v": [
+			"Các tĩnh mạch thái dương nông (thái dương)",
+			"Các tĩnh mạch thái dương nông"
+		],
+		"maxillary_v": [
+			"Các tĩnh mạch hàm (vùng sâu của mặt)",
+			"Các tĩnh mạch hàm"
+		],
+		"occipital_v": [
+			"Tĩnh mạch chẩm (da đầu phía sau)",
+			"Tĩnh mạch chẩm"
+		],
+		"post_auricular_v": [
+			"Tĩnh mạch tai sau (sau tai)",
+			"Tĩnh mạch tai sau"
+		],
+		"ophthalmic_v": [
+			"Các tĩnh mạch mắt (từ ổ mắt về xoang hang)",
+			"Các tĩnh mạch mắt"
+		],
+		"basilar": [
+			"Động mạch nền (hai động mạch đốt sống hợp lại, chạy dưới cầu não)",
+			"Động mạch nền"
+		],
+		"pontine_branches": [
+			"Các nhánh cầu não của động mạch nền (các nhánh nhỏ vào cầu não)",
+			"Các nhánh cầu não của động mạch nền"
+		],
+		"aca": [
+			"Động mạch não trước (mặt trong thùy trán; chân)",
+			"Động mạch não trước"
+		],
+		"acom": [
+			"Động mạch thông trước (đoạn nối ngắn giữa hai động mạch não trước; nơi phình mạch hay gặp nhất)",
+			"Động mạch thông trước"
+		],
+		"mca": [
+			"Động mạch não giữa (mặt ngoài của não; động mạch hay gây đột quỵ)",
+			"Động mạch não giữa"
+		],
+		"pca": [
+			"Động mạch não sau (thùy chẩm; thị giác)",
+			"Động mạch não sau"
+		],
+		"pcom": [
+			"Động mạch thông sau (nối hệ cảnh với hệ nền)",
+			"Động mạch thông sau"
+		],
+		"cerebellar": [
+			"Các động mạch tiểu não (trên, trước dưới, sau dưới)",
+			"Các động mạch tiểu não"
+		],
+		"ant_spinal": [
+			"Động mạch tủy sống trước (chạy dọc mặt trước tủy sống)",
+			"Động mạch tủy sống trước"
+		],
+		"dural_sinuses": [
+			"Các xoang tĩnh mạch màng cứng (các kênh dẫn lưu của não)",
+			"Các xoang tĩnh mạch màng cứng"
+		],
+		"brachiocephalic_trunk": [
+			"Thân động mạch cánh tay đầu (nhánh đầu tiên của cung; lên tay phải và nửa phải đầu)",
+			"Thân động mạch cánh tay đầu"
+		],
+		"subclavian_a": [
+			"Động mạch dưới đòn (dưới xương đòn, trên đường ra tay)",
+			"Động mạch dưới đòn"
+		],
+		"thoracic_aorta": [
+			"Động mạch chủ ngực (động mạch chủ xuống trong ngực, bên trái cột sống)",
+			"Động mạch chủ ngực"
+		],
+		"post_intercostal_a": [
+			"Các động mạch gian sườn sau (từ động mạch chủ, mỗi xương sườn một nhánh)",
+			"Các động mạch gian sườn sau"
+		],
+		"sup_phrenic_a": [
+			"Các động mạch hoành trên (mặt trên cơ hoành)",
+			"Các động mạch hoành trên"
+		],
+		"internal_thoracic": [
+			"Động mạch ngực trong (sau xương ức; động mạch dùng để bắc cầu)",
+			"Động mạch ngực trong"
+		],
+		"brachiocephalic_v": [
+			"Tĩnh mạch cánh tay đầu (tĩnh mạch cảnh + dưới đòn; hai bên hợp lại thành tĩnh mạch chủ trên)",
+			"Tĩnh mạch cánh tay đầu"
+		],
+		"subclavian_v": [
+			"Tĩnh mạch dưới đòn (máu của tay, dưới xương đòn)",
+			"Tĩnh mạch dưới đòn"
+		],
+		"azygos": [
+			"Hệ tĩnh mạch đơn (dẫn máu thành ngực về tĩnh mạch chủ trên)",
+			"Hệ tĩnh mạch đơn"
+		],
+		"int_thoracic_v": [
+			"Các tĩnh mạch ngực trong (đi cùng động mạch, đổ vào tĩnh mạch cánh tay đầu)",
+			"Các tĩnh mạch ngực trong"
+		],
+		"sup_phrenic_v": [
+			"Tĩnh mạch hoành trên phải"
+		],
+		"abdominal_aorta": [
+			"Động mạch chủ bụng (từ cơ hoành đến chỗ chia đôi ở L4)",
+			"Động mạch chủ bụng"
+		],
+		"celiac": [
+			"Thân tạng (dạ dày, gan, lách, tụy)",
+			"Thân tạng"
+		],
+		"sma": [
+			"Động mạch mạc treo tràng trên (ruột non và đại tràng phải)",
+			"Động mạch mạc treo tràng trên"
+		],
+		"ima": [
+			"Động mạch mạc treo tràng dưới (đại tràng trái và trực tràng)",
+			"Động mạch mạc treo tràng dưới"
+		],
+		"renal_a": [
+			"Động mạch thận (mỗi thận một động mạch; mỗi bên một phần năm cung lượng tim)",
+			"Động mạch thận"
+		],
+		"gonadal_a": [
+			"Động mạch tinh hoàn (động mạch sinh dục; dài, xuất phát thẳng từ động mạch chủ)",
+			"Động mạch tinh hoàn"
+		],
+		"inf_suprarenal": [
+			"Động mạch thượng thận dưới (tuyến thượng thận, từ động mạch thận)",
+			"Động mạch thượng thận dưới"
+		],
+		"inf_phrenic_a": [
+			"Động mạch hoành dưới (mặt dưới cơ hoành)",
+			"Động mạch hoành dưới"
+		],
+		"lumbar_a": [
+			"Các động mạch thắt lưng (bốn đôi từ mặt sau động mạch chủ)",
+			"Các động mạch thắt lưng"
+		],
+		"renal_v": [
+			"Tĩnh mạch thận (bên trái dài và chui dưới động mạch mạc treo tràng trên)",
+			"Tĩnh mạch thận"
+		],
+		"intrarenal_v": [
+			"Các tĩnh mạch trong thận (bên trong thận)",
+			"Các tĩnh mạch trong thận"
+		],
+		"hepatic_v": [
+			"Các tĩnh mạch gan (từ gan vào tĩnh mạch chủ dưới, ngay dưới cơ hoành)",
+			"Các tĩnh mạch gan"
+		],
+		"gonadal_v": [
+			"Tĩnh mạch tinh hoàn (tĩnh mạch sinh dục; bên trái đổ vào tĩnh mạch thận)",
+			"Tĩnh mạch tinh hoàn"
+		],
+		"lumbar_v": [
+			"Các tĩnh mạch thắt lưng (đổ vào tĩnh mạch chủ dưới)",
+			"Các tĩnh mạch thắt lưng"
+		],
+		"portal": [
+			"Hệ tĩnh mạch cửa gan (đưa máu từ ruột về gan)",
+			"Hệ tĩnh mạch cửa gan"
+		],
+		"common_iliac_a": [
+			"Động mạch chậu chung (hai nhánh tận của động mạch chủ)",
+			"Động mạch chậu chung"
+		],
+		"external_iliac_a": [
+			"Động mạch chậu ngoài (dọc vành chậu; thành động mạch đùi)",
+			"Động mạch chậu ngoài"
+		],
+		"internal_iliac": [
+			"Động mạch chậu trong (các tạng chậu hông và mông)",
+			"Động mạch chậu trong"
+		],
+		"inf_epigastric_a": [
+			"Động mạch thượng vị dưới (đi lên sau cơ thẳng bụng; mốc của thoát vị)",
+			"Động mạch thượng vị dưới"
+		],
+		"median_sacral": [
+			"Động mạch cùng giữa (đuôi của động mạch chủ, chạy xuống xương cùng)",
+			"Động mạch cùng giữa"
+		],
+		"common_iliac_v": [
+			"Tĩnh mạch chậu chung (hai bên hợp lại ở L5 thành tĩnh mạch chủ dưới)",
+			"Tĩnh mạch chậu chung"
+		],
+		"external_iliac_v": [
+			"Tĩnh mạch chậu ngoài (tĩnh mạch đùi đi tiếp vào chậu hông)",
+			"Tĩnh mạch chậu ngoài"
+		],
+		"internal_iliac_v": [
+			"Tĩnh mạch chậu trong (và các nhánh của nó)",
+			"Tĩnh mạch chậu trong"
+		],
+		"penile_v": [
+			"Các tĩnh mạch mu dương vật (sâu và nông)",
+			"Các tĩnh mạch mu dương vật"
+		],
+		"inf_epigastric_v": [
+			"Tĩnh mạch thượng vị dưới"
+		],
+		"axillary": [
+			"Động mạch nách (đi qua hõm nách)",
+			"Động mạch nách"
+		],
+		"brachial": [
+			"Động mạch cánh tay (động mạch quấn băng đo huyết áp)",
+			"Động mạch cánh tay"
+		],
+		"cephalic_v": [
+			"Tĩnh mạch đầu (mặt ngoài cánh tay, theo rãnh lên vai)",
+			"Tĩnh mạch đầu"
+		],
+		"basilic_v": [
+			"Tĩnh mạch nền (mặt trong cánh tay; thành tĩnh mạch nách)",
+			"Tĩnh mạch nền"
+		],
+		"median_cubital": [
+			"Tĩnh mạch giữa khuỷu (tĩnh mạch lấy máu xét nghiệm ở khuỷu)",
+			"Tĩnh mạch giữa khuỷu"
+		],
+		"axillary_v": [
+			"Tĩnh mạch nách (hõm nách; thành tĩnh mạch dưới đòn)",
+			"Tĩnh mạch nách"
+		],
+		"brachial_v": [
+			"Các tĩnh mạch cánh tay (đôi, hai bên động mạch)",
+			"Các tĩnh mạch cánh tay"
+		],
+		"circumflex_humeral_v": [
+			"Các tĩnh mạch mũ cánh tay"
+		],
+		"subscapular_v": [
+			"Tĩnh mạch dưới vai (cùng tĩnh mạch mũ vai và ngực lưng)",
+			"Tĩnh mạch dưới vai"
+		],
+		"lateral_thoracic_v": [
+			"Tĩnh mạch ngực ngoài"
+		],
+		"suprascapular_v": [
+			"Tĩnh mạch trên vai (trên xương bả vai)",
+			"Tĩnh mạch trên vai"
+		],
+		"radial": [
+			"Động mạch quay (mạch đập ở cổ tay)",
+			"Động mạch quay"
+		],
+		"ulnar": [
+			"Động mạch trụ (mặt trong cẳng tay; phần lớn gan tay)",
+			"Động mạch trụ"
+		],
+		"digital_a_hand": [
+			"Các động mạch ngón tay (dọc hai bên mỗi ngón)",
+			"Các động mạch ngón tay"
+		],
+		"forearm_deep_v": [
+			"Tĩnh mạch quay và tĩnh mạch trụ (sâu, đi đôi, cùng động mạch)",
+			"Tĩnh mạch quay và tĩnh mạch trụ"
+		],
+		"median_antebrachial_v": [
+			"Tĩnh mạch giữa cẳng tay (giữa mặt trước cẳng tay)",
+			"Tĩnh mạch giữa cẳng tay"
+		],
+		"dorsal_venous_network": [
+			"Mạng tĩnh mạch mu tay (nơi tĩnh mạch đầu và tĩnh mạch nền bắt đầu)",
+			"Mạng tĩnh mạch mu tay"
+		],
+		"palmar_venous": [
+			"Các cung tĩnh mạch gan tay (cùng các cung động mạch)",
+			"Các cung tĩnh mạch gan tay"
+		],
+		"femoral": [
+			"Động mạch đùi (mạch đập ở bẹn)",
+			"Động mạch đùi"
+		],
+		"femoral_v": [
+			"Tĩnh mạch đùi (phía trong động mạch đùi ở bẹn)",
+			"Tĩnh mạch đùi"
+		],
+		"deep_femoral_v": [
+			"Tĩnh mạch đùi sâu (tĩnh mạch vùng sâu của đùi)",
+			"Tĩnh mạch đùi sâu"
+		],
+		"great_saphenous": [
+			"Tĩnh mạch hiển lớn (mặt trong chân, từ mắt cá lên bẹn; tĩnh mạch dài nhất, dùng làm mảnh ghép)",
+			"Tĩnh mạch hiển lớn"
+		],
+		"circumflex_femoral_v": [
+			"Các tĩnh mạch mũ đùi"
+		],
+		"external_pudendal_v": [
+			"Các tĩnh mạch thẹn ngoài (đổ vào tĩnh mạch hiển lớn)",
+			"Các tĩnh mạch thẹn ngoài"
+		],
+		"superficial_epigastric_v": [
+			"Tĩnh mạch thượng vị nông (da bụng dưới, đổ vào tĩnh mạch hiển lớn)",
+			"Tĩnh mạch thượng vị nông"
+		],
+		"perforating_v": [
+			"Các tĩnh mạch xuyên (nối tĩnh mạch nông với tĩnh mạch sâu)",
+			"Các tĩnh mạch xuyên"
+		],
+		"popliteal_a": [
+			"Động mạch khoeo (sau gối; sâu nhất trong hố khoeo)",
+			"Động mạch khoeo"
+		],
+		"genicular_a": [
+			"Các động mạch gối (mạng quanh gối)",
+			"Các động mạch gối"
+		],
+		"anterior_tibial": [
+			"Động mạch chày trước (qua màng gian cốt, chạy xuống mặt trước cẳng chân)",
+			"Động mạch chày trước"
+		],
+		"post_tibial": [
+			"Động mạch chày sau (sau mắt cá trong)",
+			"Động mạch chày sau"
+		],
+		"fibular_a": [
+			"Động mạch mác (chạy xuống mặt ngoài bắp chân cạnh xương mác)",
+			"Động mạch mác"
+		],
+		"dorsalis_pedis": [
+			"Động mạch mu chân (mạch đập trên mu bàn chân)",
+			"Động mạch mu chân"
+		],
+		"plantar": [
+			"Các động mạch gan chân (lòng bàn chân: gan chân trong, gan chân ngoài, cung gan chân)",
+			"Các động mạch gan chân"
+		],
+		"popliteal_v": [
+			"Tĩnh mạch khoeo (sau gối, giữa động mạch và thần kinh)",
+			"Tĩnh mạch khoeo"
+		],
+		"small_saphenous": [
+			"Tĩnh mạch hiển bé (lên mặt sau bắp chân, đổ vào tĩnh mạch khoeo)",
+			"Tĩnh mạch hiển bé"
+		],
+		"deep_leg_v": [
+			"Các tĩnh mạch sâu cẳng chân (chày và mác, đi đôi với động mạch; nơi huyết khối tĩnh mạch sâu bắt đầu)",
+			"Các tĩnh mạch sâu cẳng chân"
+		],
+		"genicular_v": [
+			"Các tĩnh mạch gối (quanh gối)",
+			"Các tĩnh mạch gối"
+		],
+		"dorsal_venous_arch": [
+			"Cung tĩnh mạch mu chân (nơi tĩnh mạch hiển lớn và hiển bé bắt đầu)",
+			"Cung tĩnh mạch mu chân"
+		],
+		"plantar_v": [
+			"Các tĩnh mạch gan chân (cái bơm của lòng bàn chân, bị ép mỗi bước đi)",
+			"Các tĩnh mạch gan chân"
+		]
+	},
+	"regions": {
+		"heart": "Tim",
+		"head": "Đầu và cổ",
+		"torso": "Thân mình",
+		"arm": "Tay",
+		"leg": "Chân"
+	},
+	"subs": {
+		"chambers": "Các buồng tim",
+		"valves": "Van tim",
+		"coronary": "Mạch vành",
+		"great": "Mạch máu lớn",
+		"neck": "Cổ",
+		"face": "Mặt",
+		"brain": "Não",
+		"chest": "Ngực",
+		"abdomen": "Bụng",
+		"pelvis": "Chậu hông",
+		"shoulder": "Vai và cánh tay",
+		"forearm": "Cẳng tay và bàn tay",
+		"thigh": "Hông và đùi",
+		"lowerleg": "Cẳng chân và bàn chân"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Xương đỉnh phải",
+		"b_parietal_bone_l": "Xương đỉnh trái",
+		"b_frontal_bone": "Xương trán",
+		"b_occipital_bone": "Xương chẩm",
+		"b_sphenoid_bone": "Xương bướm",
+		"b_temporal_bone_r": "Xương thái dương phải",
+		"b_ethmoid_bone": "Xương sàng",
+		"b_inferior_nasal_concha_bone_r": "Xương xoăn mũi dưới phải",
+		"b_lacrimal_bone_r": "Xương lệ phải",
+		"b_nasal_bone_r": "Xương mũi phải",
+		"b_maxilla_r": "Xương hàm trên phải",
+		"b_palatine_bone_r": "Xương khẩu cái phải",
+		"b_zygomatic_bone_r": "Xương gò má phải",
+		"b_mandible": "Xương hàm dưới",
+		"b_hyoid_bone": "Xương móng",
+		"b_malleus_r": "Xương búa phải",
+		"b_incus_r": "Xương đe phải",
+		"b_stapes_r": "Xương bàn đạp phải",
+		"b_atlas_c1": "Đốt đội (C1)",
+		"b_vertebra_c6": "Đốt sống C6",
+		"b_vertebra_c3": "Đốt sống C3",
+		"b_vertebra_c5": "Đốt sống C5",
+		"b_vertebra_c7": "Đốt sống C7",
+		"b_vertebra_c4": "Đốt sống C4",
+		"b_vertebra_t2": "Đốt sống T2",
+		"b_vertebra_t3": "Đốt sống T3",
+		"b_vertebra_t4": "Đốt sống T4",
+		"b_vertebra_t5": "Đốt sống T5",
+		"b_vertebra_t6": "Đốt sống T6",
+		"b_vertebra_t7": "Đốt sống T7",
+		"b_vertebra_t9": "Đốt sống T9",
+		"b_vertebra_t10": "Đốt sống T10",
+		"b_vertebra_t11": "Đốt sống T11",
+		"b_vertebra_t12": "Đốt sống T12",
+		"b_vertebra_t8": "Đốt sống T8",
+		"b_vertebra_t1": "Đốt sống T1",
+		"b_vertebra_l1": "Đốt sống L1",
+		"b_vertebra_l2": "Đốt sống L2",
+		"b_vertebra_l4": "Đốt sống L4",
+		"b_vertebra_l5": "Đốt sống L5",
+		"b_vertebra_l3": "Đốt sống L3",
+		"b_coccyx": "Xương cụt",
+		"b_fifth_rib_r": "Xương sườn 5 phải",
+		"b_first_rib_r": "Xương sườn 1 phải",
+		"b_fourth_rib_r": "Xương sườn 4 phải",
+		"b_second_rib_r": "Xương sườn 2 phải",
+		"b_seventh_rib_r": "Xương sườn 7 phải",
+		"b_sixth_rib_r": "Xương sườn 6 phải",
+		"b_third_rib_r": "Xương sườn 3 phải",
+		"b_eleventh_rib_r": "Xương sườn 11 phải",
+		"b_twelfth_rib_r": "Xương sườn 12 phải",
+		"b_eighth_rib_r": "Xương sườn 8 phải",
+		"b_ninth_rib_r": "Xương sườn 9 phải",
+		"b_tenth_rib_r": "Xương sườn 10 phải",
+		"b_manubrium_of_sternum": "Cán xương ức",
+		"b_xiphoid_process": "Mũi ức",
+		"b_body_of_sternum": "Thân xương ức",
+		"b_clavicle_r": "Xương đòn phải",
+		"b_humerus_r": "Xương cánh tay phải",
+		"b_patella_r": "Xương bánh chè phải",
+		"b_talus_r": "Xương sên phải",
+		"b_calcaneus_r": "Xương gót phải",
+		"b_navicular_bone_r": "Xương ghe phải",
+		"b_cuboid_bone_r": "Xương hộp phải",
+		"b_intermediate_cuneiform_bone_r": "Xương chêm giữa phải",
+		"b_lateral_cuneiform_bone_r": "Xương chêm ngoài phải",
+		"b_medial_cuneiform_bone_r": "Xương chêm trong phải",
+		"b_first_metatarsal_bone_r": "Xương đốt bàn chân 1 phải",
+		"b_fifth_metatarsal_bone_r": "Xương đốt bàn chân 5 phải",
+		"b_second_metatarsal_bone_r": "Xương đốt bàn chân 2 phải",
+		"b_third_metatarsal_bone_r": "Xương đốt bàn chân 3 phải",
+		"b_fourth_metatarsal_bone_r": "Xương đốt bàn chân 4 phải",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Đốt xa ngón chân 5 phải",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Đốt xa ngón chân 1 phải",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Đốt xa ngón chân 4 phải",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Đốt xa ngón chân 2 phải",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Đốt xa ngón chân 3 phải",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Đốt giữa ngón chân 2 phải",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Đốt giữa ngón chân 3 phải",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Đốt giữa ngón chân 4 phải",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Đốt giữa ngón chân 5 phải",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Đốt gần ngón chân 1 phải",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Đốt gần ngón chân 2 phải",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Đốt gần ngón chân 3 phải",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Đốt gần ngón chân 4 phải",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Đốt gần ngón chân 5 phải",
+		"b_sesamoid_bones_of_foot_r": "Xương vừng bàn chân phải",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Đốt xa ngón tay 1 phải",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Đốt xa ngón tay 2 phải",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Đốt xa ngón tay 3 phải",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Đốt xa ngón tay 4 phải",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Đốt xa ngón tay 5 phải",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Đốt giữa ngón tay 2 phải",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Đốt giữa ngón tay 3 phải",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Đốt giữa ngón tay 4 phải",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Đốt giữa ngón tay 5 phải",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Đốt gần ngón tay 1 phải",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Đốt gần ngón tay 2 phải",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Đốt gần ngón tay 3 phải",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Đốt gần ngón tay 4 phải",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Đốt gần ngón tay 5 phải",
+		"b_first_metacarpal_bone_r": "Xương đốt bàn tay 1 phải",
+		"b_second_metacarpal_bone_r": "Xương đốt bàn tay 2 phải",
+		"b_third_metacarpal_bone_r": "Xương đốt bàn tay 3 phải",
+		"b_fourth_metacarpal_bone_r": "Xương đốt bàn tay 4 phải",
+		"b_fifth_metacarpal_bone_r": "Xương đốt bàn tay 5 phải",
+		"b_capitate_bone_r": "Xương cả phải",
+		"b_hamate_bone_r": "Xương móc phải",
+		"b_lunate_bone_r": "Xương nguyệt phải",
+		"b_pisiform_bone_r": "Xương đậu phải",
+		"b_scaphoid_bone_r": "Xương thuyền phải",
+		"b_trapezium_bone_r": "Xương thang phải",
+		"b_trapezoid_bone_r": "Xương thê phải",
+		"b_triquetrum_bone_r": "Xương tháp phải",
+		"b_axis_c2": "Đốt trục (C2)",
+		"b_scapula_r": "Xương bả vai phải",
+		"b_radius_r": "Xương quay phải",
+		"b_ulna_r": "Xương trụ phải",
+		"b_femur_r": "Xương đùi phải",
+		"b_hip_bone_r": "Xương chậu phải",
+		"b_tibia_r": "Xương chày phải",
+		"b_fibula_r": "Xương mác phải",
+		"b_sacrum": "Xương cùng",
+		"b_temporal_bone_l": "Xương thái dương trái",
+		"b_inferior_nasal_concha_bone_l": "Xương xoăn mũi dưới trái",
+		"b_lacrimal_bone_l": "Xương lệ trái",
+		"b_nasal_bone_l": "Xương mũi trái",
+		"b_vomer": "Xương lá mía",
+		"b_maxilla_l": "Xương hàm trên trái",
+		"b_palatine_bone_l": "Xương khẩu cái trái",
+		"b_zygomatic_bone_l": "Xương gò má trái",
+		"b_malleus_l": "Xương búa trái",
+		"b_incus_l": "Xương đe trái",
+		"b_stapes_l": "Xương bàn đạp trái",
+		"b_fifth_rib_l": "Xương sườn 5 trái",
+		"b_first_rib_l": "Xương sườn 1 trái",
+		"b_fourth_rib_l": "Xương sườn 4 trái",
+		"b_second_rib_l": "Xương sườn 2 trái",
+		"b_seventh_rib_l": "Xương sườn 7 trái",
+		"b_sixth_rib_l": "Xương sườn 6 trái",
+		"b_third_rib_l": "Xương sườn 3 trái",
+		"b_eleventh_rib_l": "Xương sườn 11 trái",
+		"b_twelfth_rib_l": "Xương sườn 12 trái",
+		"b_ninth_rib_l": "Xương sườn 9 trái",
+		"b_tenth_rib_l": "Xương sườn 10 trái",
+		"b_clavicle_l": "Xương đòn trái",
+		"b_humerus_l": "Xương cánh tay trái",
+		"b_patella_l": "Xương bánh chè trái",
+		"b_talus_l": "Xương sên trái",
+		"b_calcaneus_l": "Xương gót trái",
+		"b_navicular_bone_l": "Xương ghe trái",
+		"b_cuboid_bone_l": "Xương hộp trái",
+		"b_intermediate_cuneiform_bone_l": "Xương chêm giữa trái",
+		"b_lateral_cuneiform_bone_l": "Xương chêm ngoài trái",
+		"b_medial_cuneiform_bone_l": "Xương chêm trong trái",
+		"b_first_metatarsal_bone_l": "Xương đốt bàn chân 1 trái",
+		"b_fifth_metatarsal_bone_l": "Xương đốt bàn chân 5 trái",
+		"b_second_metatarsal_bone_l": "Xương đốt bàn chân 2 trái",
+		"b_third_metatarsal_bone_l": "Xương đốt bàn chân 3 trái",
+		"b_fourth_metatarsal_bone_l": "Xương đốt bàn chân 4 trái",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Đốt xa ngón chân 5 trái",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Đốt xa ngón chân 1 trái",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Đốt xa ngón chân 4 trái",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Đốt xa ngón chân 2 trái",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Đốt xa ngón chân 3 trái",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Đốt giữa ngón chân 2 trái",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Đốt giữa ngón chân 3 trái",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Đốt giữa ngón chân 4 trái",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Đốt giữa ngón chân 5 trái",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Đốt gần ngón chân 1 trái",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Đốt gần ngón chân 2 trái",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Đốt gần ngón chân 3 trái",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Đốt gần ngón chân 4 trái",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Đốt gần ngón chân 5 trái",
+		"b_sesamoid_bones_of_foot_l": "Xương vừng bàn chân trái",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Đốt xa ngón tay 1 trái",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Đốt xa ngón tay 2 trái",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Đốt xa ngón tay 3 trái",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Đốt xa ngón tay 4 trái",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Đốt xa ngón tay 5 trái",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Đốt giữa ngón tay 2 trái",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Đốt giữa ngón tay 3 trái",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Đốt giữa ngón tay 4 trái",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Đốt giữa ngón tay 5 trái",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Đốt gần ngón tay 1 trái",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Đốt gần ngón tay 2 trái",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Đốt gần ngón tay 3 trái",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Đốt gần ngón tay 4 trái",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Đốt gần ngón tay 5 trái",
+		"b_first_metacarpal_bone_l": "Xương đốt bàn tay 1 trái",
+		"b_second_metacarpal_bone_l": "Xương đốt bàn tay 2 trái",
+		"b_third_metacarpal_bone_l": "Xương đốt bàn tay 3 trái",
+		"b_fourth_metacarpal_bone_l": "Xương đốt bàn tay 4 trái",
+		"b_fifth_metacarpal_bone_l": "Xương đốt bàn tay 5 trái",
+		"b_capitate_bone_l": "Xương cả trái",
+		"b_hamate_bone_l": "Xương móc trái",
+		"b_lunate_bone_l": "Xương nguyệt trái",
+		"b_pisiform_bone_l": "Xương đậu trái",
+		"b_scaphoid_bone_l": "Xương thuyền trái",
+		"b_trapezium_bone_l": "Xương thang trái",
+		"b_trapezoid_bone_l": "Xương thê trái",
+		"b_triquetrum_bone_l": "Xương tháp trái",
+		"b_scapula_l": "Xương bả vai trái",
+		"b_radius_l": "Xương quay trái",
+		"b_ulna_l": "Xương trụ trái",
+		"b_femur_l": "Xương đùi trái",
+		"b_hip_bone_l": "Xương chậu trái",
+		"b_tibia_l": "Xương chày trái",
+		"b_fibula_l": "Xương mác trái",
+		"b_eighth_rib_l": "Xương sườn 8 trái",
+		"brain": "Não",
+		"t_lower_canine_l": "Răng nanh hàm dưới bên trái",
+		"t_lower_canine_r": "Răng nanh hàm dưới bên phải",
+		"t_lower_first_molar_tooth_l": "Răng hàm lớn thứ nhất hàm dưới bên trái",
+		"t_lower_first_molar_tooth_r": "Răng hàm lớn thứ nhất hàm dưới bên phải",
+		"t_lower_first_premolar_l": "Răng tiền hàm thứ nhất hàm dưới bên trái",
+		"t_lower_first_premolar_r": "Răng tiền hàm thứ nhất hàm dưới bên phải",
+		"t_lower_lateral_incisor_l": "Răng cửa bên hàm dưới bên trái",
+		"t_lower_lateral_incisor_r": "Răng cửa bên hàm dưới bên phải",
+		"t_lower_medial_incisor_l": "Răng cửa giữa hàm dưới bên trái",
+		"t_lower_medial_incisor_r": "Răng cửa giữa hàm dưới bên phải",
+		"t_lower_second_molar_tooth_l": "Răng hàm lớn thứ hai hàm dưới bên trái",
+		"t_lower_second_molar_tooth_r": "Răng hàm lớn thứ hai hàm dưới bên phải",
+		"t_lower_second_premolar_l": "Răng tiền hàm thứ hai hàm dưới bên trái",
+		"t_lower_second_premolar_r": "Răng tiền hàm thứ hai hàm dưới bên phải",
+		"t_upper_canine_l": "Răng nanh hàm trên bên trái",
+		"t_upper_canine_r": "Răng nanh hàm trên bên phải",
+		"t_upper_first_molar_tooth_l": "Răng hàm lớn thứ nhất hàm trên bên trái",
+		"t_upper_first_molar_tooth_r": "Răng hàm lớn thứ nhất hàm trên bên phải",
+		"t_upper_first_premolar_l": "Răng tiền hàm thứ nhất hàm trên bên trái",
+		"t_upper_first_premolar_r": "Răng tiền hàm thứ nhất hàm trên bên phải",
+		"t_upper_lateral_incisor_l": "Răng cửa bên hàm trên bên trái",
+		"t_upper_lateral_incisor_r": "Răng cửa bên hàm trên bên phải",
+		"t_upper_medial_incisor_l": "Răng cửa giữa hàm trên bên trái",
+		"t_upper_medial_incisor_r": "Răng cửa giữa hàm trên bên phải",
+		"t_upper_second_molar_tooth_l": "Răng hàm lớn thứ hai hàm trên bên trái",
+		"t_upper_second_molar_tooth_r": "Răng hàm lớn thứ hai hàm trên bên phải",
+		"t_upper_second_premolar_l": "Răng tiền hàm thứ hai hàm trên bên trái",
+		"t_upper_second_premolar_r": "Răng tiền hàm thứ hai hàm trên bên phải"
+	},
+	"notes": {
+		"ra": {
+			"receives": "Máu nghèo oxy từ toàn bộ cơ thể, qua tĩnh mạch chủ trên và tĩnh mạch chủ dưới, và từ chính cơ tim, qua xoang vành.",
+			"sends": "Qua van ba lá vào tâm thất phải. Thành của nó chứa nút xoang nhĩ, bộ tạo nhịp của tim.",
+			"injury": "Rung nhĩ: các tâm nhĩ rung lên thay vì co bóp; cục máu đông có thể hình thành trong tiểu nhĩ trái và gây đột quỵ."
+		},
+		"rv": {
+			"receives": "Máu nghèo oxy từ tâm nhĩ phải, qua van ba lá.",
+			"sends": "Qua van động mạch phổi vào thân động mạch phổi rồi tiếp đến phổi. Thành của nó mỏng hơn thành tâm thất trái: phổi là một vòng tuần hoàn áp lực thấp.",
+			"injury": "Suy khi áp lực trong các động mạch phổi cao (tăng áp động mạch phổi; gọi là tâm phế khi nguyên nhân là bệnh phổi) hoặc sau một cục máu đông lớn trong phổi: các tĩnh mạch cổ nổi phồng và chân phù."
+		},
+		"la": {
+			"receives": "Máu giàu oxy từ phổi, qua bốn tĩnh mạch phổi. Nó tạo nên phần lớn mặt sau của tim.",
+			"sends": "Qua van hai lá vào tâm thất trái.",
+			"injury": "To ra khi van hai lá bị hở hoặc hẹp; tiểu nhĩ của nó là nơi cục máu đông hình thành trong rung nhĩ."
+		},
+		"lv": {
+			"receives": "Máu giàu oxy từ tâm nhĩ trái, qua van hai lá.",
+			"sends": "Qua van động mạch chủ vào động mạch chủ rồi đi khắp cơ thể. Thành của nó dày khoảng gấp ba thành tâm thất phải, và nó tạo nên mỏm tim, nơi sờ thấy nhịp đập.",
+			"injury": "Nhồi máu cơ tim chủ yếu làm tổn thương thành của nó. Phần lớn suy tim là suy tâm thất trái: tâm thất bơm yếu (phân suất tống máu thấp) hoặc đổ đầy kém."
+		},
+		"papillary": {
+			"receives": "Những cơ hình ngón tay nhô lên từ thành tâm thất, nối với các lá van bằng những sợi dây mảnh là các dây chằng (thừng gân).",
+			"sends": "Chúng căng lại khi tâm thất co bóp, nhờ đó các lá van không bị lật ngược vào tâm nhĩ.",
+			"injury": "Một cơ nhú có thể bị đứt trong những ngày sau nhồi máu cơ tim: van đột ngột bị hở và tim suy trong vòng vài giờ."
+		},
+		"pap_ant_rv": {
+			"receives": "Từ thành trước của tâm thất phải; cơ lớn nhất trong ba cơ.",
+			"sends": "Các dây chằng đến lá trước và lá dưới của van ba lá."
+		},
+		"pap_inf_rv": {
+			"receives": "Từ sàn của tâm thất phải.",
+			"sends": "Các dây chằng đến lá dưới và lá vách của van ba lá."
+		},
+		"pap_sept_rv": {
+			"receives": "Một cơ nhỏ từ vách liên thất, gần đường ra thân động mạch phổi.",
+			"sends": "Các dây chằng đến lá vách và lá trước của van ba lá."
+		},
+		"pap_inf_lv": {
+			"receives": "Một trong hai cơ nhú lớn của tâm thất trái (cơ nhú trước không có trong mô hình này).",
+			"sends": "Các dây chằng đến cả hai lá của van hai lá.",
+			"injury": "Nó chỉ có một nguồn cấp máu, ở phần lớn mọi người là từ động mạch vành phải, nên nhồi máu cơ tim thành dưới có thể làm nó bị đứt."
+		},
+		"aortic_valve": {
+			"between": "Tâm thất trái và động mạch chủ lên.",
+			"supplies": "Ba lá van hình bán nguyệt (vành trái, vành phải và không vành) căng đầy rồi đóng sập lại khi tâm thất giãn ra: tiếng tim thứ hai. Các động mạch vành xuất phát ngay phía trên hai trong ba lá này.",
+			"injury": "Hẹp lại theo tuổi (hẹp van động mạch chủ): tiếng thổi thô ráp, đau ngực, khó thở, ngất; được thay bằng phẫu thuật hoặc qua ống thông (TAVI)."
+		},
+		"leaflet_lc": {
+			"between": "Tâm thất trái và động mạch chủ; lá bên trái.",
+			"supplies": "Túi của nó (xoang) là nơi động mạch vành trái bắt đầu."
+		},
+		"leaflet_rc": {
+			"between": "Tâm thất trái và động mạch chủ; lá phía trước.",
+			"supplies": "Túi của nó là nơi động mạch vành phải bắt đầu."
+		},
+		"leaflet_nc": {
+			"between": "Tâm thất trái và động mạch chủ; lá phía sau, không có động mạch vành nào ở phía trên.",
+			"supplies": "Nằm áp vào vách liên nhĩ, gần nút nhĩ thất và bó nhĩ thất."
+		},
+		"pulmonary_valve": {
+			"between": "Tâm thất phải và thân động mạch phổi.",
+			"supplies": "Ba lá van hình bán nguyệt (trước, trái và phải). Nó đóng muộn hơn van động mạch chủ một chút, và còn muộn hơn nữa khi hít vào, nên tiếng tim thứ hai tách làm đôi.",
+			"injury": "Hẹp bẩm sinh ở một số trẻ em (hẹp van động mạch phổi), đơn độc hoặc là một phần của tứ chứng Fallot; thường được nong rộng bằng bóng."
+		},
+		"tricuspid": {
+			"between": "Tâm nhĩ phải và tâm thất phải.",
+			"supplies": "Ba lá van (trước, vách và dưới; lá trước không có trong mô hình này), được giữ bằng các dây chằng từ các cơ nhú. Đóng lại khi tâm thất co bóp: một phần của tiếng tim thứ nhất.",
+			"injury": "Bị hở khi tâm thất phải giãn căng (như trong tăng áp động mạch phổi), và khi nhiễm trùng khu trú trên van (viêm nội tâm mạc) ở người tiêm chích ma túy."
+		},
+		"tri_septal": {
+			"between": "Tâm nhĩ phải và tâm thất phải; lá van áp vào vách liên thất.",
+			"supplies": "Bó dẫn truyền của tim (bó His) đi sát chỗ bám của nó."
+		},
+		"tri_inf": {
+			"between": "Tâm nhĩ phải và tâm thất phải; lá van phía dưới, phía sau (lá dưới hay lá sau).",
+			"supplies": "Được giữ chủ yếu bằng các dây chằng từ cơ nhú dưới."
+		},
+		"mitral": {
+			"between": "Tâm nhĩ trái và tâm thất trái.",
+			"supplies": "Hai lá van, một lá trước lớn và một lá sau nhỏ hơn (chỉ lá sau có trong mô hình này): một van hai lá đúng nghĩa, có hình giống chiếc mũ mitre của giám mục. Đóng lại cùng tiếng tim thứ nhất.",
+			"injury": "Sa van (một lá van mềm nhẽo) thường gặp và thường vô hại; sốt thấp khớp để lại sẹo làm van hẹp lại (hẹp van hai lá); hở van xảy ra sau nhồi máu cơ tim và ở những trái tim bị giãn to."
+		},
+		"mitral_post": {
+			"between": "Tâm nhĩ trái và tâm thất trái; lá van phía sau, nhỏ hơn, gồm ba múi.",
+			"supplies": "Lá van hay bị sa nhất."
+		},
+		"lca": {
+			"from": "Động mạch chủ, từ xoang vành trái ngay trên van động mạch chủ. Một thân chung trái ngắn chia thành động mạch liên thất trước (động mạch xuống trước trái, LAD) và động mạch mũ.",
+			"supplies": "Mặt trước và bên trái của tim: phần lớn tâm thất trái, hai phần ba trước của vách liên thất, tâm nhĩ trái và phần lớn các nhánh bó của hệ dẫn truyền.",
+			"injury": "Tắc ở thân chung trái là loại nhồi máu cơ tim nguy hiểm nhất; bệnh ở vị trí này thường được điều trị bằng phẫu thuật bắc cầu."
+		},
+		"lca_main": {
+			"from": "Xoang vành trái của động mạch chủ; dài 1–2 cm, nằm sau thân động mạch phổi.",
+			"supplies": "Chia thành động mạch liên thất trước (LAD) và động mạch mũ."
+		},
+		"lad": {
+			"from": "Thân chung trái, chạy xuống rãnh trước giữa hai tâm thất đến mỏm tim.",
+			"supplies": "Thành trước của tâm thất trái và hai phần ba trước của vách liên thất (các nhánh vách), kể cả nhánh phải của bó His.",
+			"injury": "Động mạch hay bị tắc nhất trong nhồi máu cơ tim; chỗ tắc gần gốc của nó là “kẻ tạo góa phụ”. Thành trước bị hoại tử, và có thể dẫn đến block tim."
+		},
+		"cx": {
+			"from": "Thân chung trái, vòng quanh bờ trái trong rãnh giữa tâm nhĩ và tâm thất.",
+			"supplies": "Mặt bên và mặt sau của tâm thất trái, và tâm nhĩ trái. Ở khoảng một trên mười người, nó còn cho ra động mạch liên thất sau, cấp máu cho phần sau của vách liên thất và nút nhĩ thất (ưu thế trái)."
+		},
+		"rca": {
+			"from": "Động mạch chủ, từ xoang vành phải; vòng quanh bờ phải trong rãnh giữa tâm nhĩ và tâm thất, rồi ở phần lớn mọi người chạy xuống rãnh sau thành động mạch liên thất sau (ưu thế phải).",
+			"supplies": "Tâm nhĩ phải và tâm thất phải, và ở phần lớn mọi người còn có mặt dưới của tâm thất trái, một phần ba sau của vách liên thất, nút xoang nhĩ và nút nhĩ thất.",
+			"injury": "Tắc ở đây gây nhồi máu cơ tim thành dưới, thường kèm nhịp tim chậm và block tim, vì các nút mất nguồn cấp máu."
+		},
+		"coronary_sinus": {
+			"from": "Tĩnh mạch tim lớn, nở rộng ra trong rãnh sau giữa tâm nhĩ và tâm thất; đổ vào tâm nhĩ phải cạnh lỗ đổ của tĩnh mạch chủ dưới.",
+			"drains": "Phần lớn máu tĩnh mạch của chính tim: các tĩnh mạch tim lớn, tim giữa và tim nhỏ và tĩnh mạch dưới của tâm thất trái.",
+			"injury": "Trong liệu pháp tái đồng bộ tim để điều trị suy tim, một dây điện cực tạo nhịp được luồn qua xoang vành vào một tĩnh mạch tim để tạo nhịp cho tâm thất trái từ phía ngoài."
+		},
+		"cardiac_veins": {
+			"from": "Các tĩnh mạch trên bề mặt tim, chạy cùng các động mạch vành, đổ vào xoang vành.",
+			"drains": "Chính cơ tim.",
+			"injury": "Trong phẫu thuật tim, dung dịch liệt tim (cardioplegia, dung dịch làm tim ngừng đập và bảo vệ tim) có thể được truyền ngược qua xoang vành vào các tĩnh mạch này."
+		},
+		"great_cardiac_v": {
+			"from": "Bắt đầu ở mỏm tim và đi lên cạnh động mạch liên thất trước (LAD), rồi vòng sang trái trong rãnh nhĩ thất để trở thành xoang vành.",
+			"drains": "Mặt trước của cả hai tâm thất và vách liên thất."
+		},
+		"middle_cardiac_v": {
+			"from": "Đi lên rãnh sau giữa hai tâm thất cạnh động mạch liên thất sau, đổ vào xoang vành.",
+			"drains": "Mặt sau của cả hai tâm thất."
+		},
+		"inf_lv_v": {
+			"from": "Đi lên mặt sau của tâm thất trái, đổ vào xoang vành.",
+			"drains": "Mặt dưới của tâm thất trái."
+		},
+		"asc_aorta": {
+			"from": "Tâm thất trái, qua van động mạch chủ; dài khoảng 5 cm, nằm trong màng ngoài tim, đi lên và sang phải phía sau thân động mạch phổi.",
+			"supplies": "Chỉ hai động mạch vành, xuất phát từ hai trong ba chỗ phình (xoang động mạch chủ) ở gốc của nó.",
+			"injury": "Giãn thành phình động mạch trong hội chứng Marfan và khi van động mạch chủ chỉ có hai lá; vết rách ở thành (bóc tách) là một cấp cứu ngoại khoa, với cơn đau ngực đột ngột như xé."
+		},
+		"aortic_arch": {
+			"from": "Động mạch chủ lên, uốn cong ra sau và sang trái, vắt qua phế quản gốc trái và động mạch phổi trái, ở bên trái khí quản; trở thành động mạch chủ ngực ở T4.",
+			"supplies": "Ba nhánh từ mặt trên, theo thứ tự: thân động mạch cánh tay đầu, động mạch cảnh chung trái và động mạch dưới đòn trái. Dây chằng động mạch (di tích của ống động mạch thời bào thai) neo mặt dưới của cung vào động mạch phổi trái.",
+			"injury": "Hẹp eo động mạch chủ: một chỗ hẹp ngay sau động mạch dưới đòn trái; huyết áp cao ở tay, mạch yếu ở chân. Giảm tốc đột ngột, như trong tai nạn ô tô, làm rách động mạch chủ ở chỗ cung kết thúc, cạnh dây chằng động mạch."
+		},
+		"pulmonary_trunk": {
+			"from": "Tâm thất phải, qua van động mạch phổi; dài khoảng 5 cm, ở phía trước động mạch chủ lên, rồi chia ra dưới cung động mạch chủ thành động mạch phổi phải và trái.",
+			"supplies": "Máu nghèo oxy đến cả hai phổi. Cùng với các nhánh của nó, đây là động mạch duy nhất ở người trưởng thành mang máu nghèo oxy.",
+			"injury": "Một cục máu đông lớn mắc lại ở chỗ chia đôi (thuyên tắc hình yên ngựa) có thể làm ngừng tuần hoàn; áp lực trong nó tăng cao là tăng áp động mạch phổi."
+		},
+		"pulmonary_arteries": {
+			"from": "Thân động mạch phổi, mỗi phổi một động mạch, đi vào ở rốn phổi cạnh phế quản gốc rồi chia theo từng thùy, sau đó theo từng phân thùy.",
+			"supplies": "Các mao mạch quanh phế nang, nơi máu nhận oxy; bản thân mô phổi được nuôi bởi các động mạch phế quản. Được vẽ màu xanh lam, màu thường dùng cho các mạch mang máu nghèo oxy.",
+			"injury": "Thuyên tắc phổi: một cục máu đông từ tĩnh mạch chân đi lên qua tim phải và mắc lại ở một động mạch thùy hoặc phân thùy, gây khó thở đột ngột, đau ngực và giảm oxy máu."
+		},
+		"pulm_artery": {
+			"from": "Chỗ chia đôi của thân động mạch phổi; động mạch bên phải dài hơn, đi sau động mạch chủ lên và tĩnh mạch chủ trên.",
+			"supplies": "Mỗi động mạch cấp máu cho toàn bộ một phổi."
+		},
+		"lobar_pa": {
+			"from": "Động mạch phổi phải, mỗi nhánh đến một trong ba thùy của phổi phải.",
+			"supplies": "Thùy trên, thùy giữa và thùy dưới của phổi phải (hai động mạch thùy của phổi trái được vẽ cùng các động mạch phân thùy của nó)."
+		},
+		"segmental_pa": {
+			"from": "Các động mạch thùy, mỗi nhánh cho một phân thùy phổi, chạy cùng phế quản của phân thùy đó.",
+			"supplies": "Các phân thùy phổi: mười ở phổi phải, tám đến mười ở phổi trái."
+		},
+		"pulmonary_veins": {
+			"from": "Mỗi phổi hai tĩnh mạch (một trên và một dưới), từ rốn phổi đi thẳng vào mặt sau của tâm nhĩ trái.",
+			"drains": "Máu giàu oxy từ phổi. Đây là những tĩnh mạch duy nhất ở người trưởng thành mang máu giàu oxy, vì vậy chúng được vẽ màu đỏ.",
+			"injury": "Rung nhĩ thường khởi phát từ các ổ phát điện lạc chỗ nơi các tĩnh mạch này đổ vào tâm nhĩ trái; thủ thuật triệt đốt cô lập chúng bằng một vòng sẹo."
+		},
+		"sup_pv": {
+			"from": "Từ thùy trên (và ở bên phải, cả thùy giữa) vào phần trên của tâm nhĩ trái.",
+			"drains": "Thùy trên của mỗi phổi, và thùy giữa của phổi phải."
+		},
+		"inf_pv": {
+			"from": "Từ thùy dưới vào phần dưới mặt sau của tâm nhĩ trái.",
+			"drains": "Thùy dưới của mỗi phổi."
+		},
+		"segmental_pv": {
+			"from": "Chạy giữa các phân thùy, không đi cùng phế quản, hợp lại thành tĩnh mạch phổi trên và tĩnh mạch phổi dưới.",
+			"drains": "Các phân thùy của mỗi phổi."
+		},
+		"svc": {
+			"from": "Hai tĩnh mạch cánh tay đầu hợp lại phía sau sụn sườn 1 bên phải; đi xuống 7 cm vào phần trên của tâm nhĩ phải. Tĩnh mạch đơn uốn cong đổ vào mặt sau của nó.",
+			"drains": "Mọi thứ phía trên cơ hoành trừ tim và phổi: đầu, cổ, tay và thành ngực.",
+			"injury": "Một khối ung thư phổi chèn ép lên nó gây sưng phù mặt và tay màu đỏ tía, kèm tĩnh mạch cổ nổi phồng (tắc tĩnh mạch chủ trên). Đầu của các đường truyền tĩnh mạch trung tâm nằm ở đầu dưới của nó."
+		},
+		"ivc": {
+			"from": "Hai tĩnh mạch chậu chung hợp lại ở L5; đi lên bên phải động mạch chủ, trong một rãnh ở mặt sau gan, và xuyên qua cơ hoành ở T8 vào sàn của tâm nhĩ phải.",
+			"drains": "Mọi thứ phía dưới cơ hoành: chân, chậu hông, thận, tuyến sinh dục, và gan (gan đưa máu của ruột về qua các tĩnh mạch gan).",
+			"injury": "Vào cuối thai kỳ, tử cung đè lên nó khi người phụ nữ nằm ngửa, khiến người đó cảm thấy choáng váng, muốn ngất. Có thể đặt một bộ lọc trong nó để giữ lại các cục máu đông từ chân."
+		},
+		"common_carotid": {
+			"from": "Động mạch bên phải tách từ thân động mạch cánh tay đầu, bên trái tách thẳng từ cung động mạch chủ; đi lên cổ cạnh khí quản trong bao cảnh cùng tĩnh mạch cảnh trong và dây thần kinh lang thang.",
+			"supplies": "Chia đôi ở ngang bờ trên sụn giáp (C4) thành động mạch cảnh ngoài và cảnh trong; không có nhánh riêng nào. Chỗ chia đôi chứa xoang cảnh (bộ cảm nhận huyết áp) và tiểu thể cảnh (bộ cảm nhận oxy).",
+			"injury": "Mạch đập sờ thấy cạnh thanh quản; ấn vào xoang cảnh có thể làm tim đập chậm lại. Mảng xơ vữa ở chỗ chia đôi có thể đẩy cục máu đông lên não."
+		},
+		"ext_carotid": {
+			"from": "Động mạch cảnh chung ở C4, đi lên xuyên qua tuyến mang tai đến phía sau cổ xương hàm dưới.",
+			"supplies": "Mặt, da đầu, hai hàm, lưỡi, họng và tuyến giáp, qua tám nhánh: giáp trên, hầu lên, lưỡi, mặt, chẩm, tai sau, và hai nhánh tận là động mạch hàm và động mạch thái dương nông (các động mạch giáp trên, lưỡi và tai sau không có trong mô hình này).",
+			"injury": "Các nhánh của nó chảy máu nhiều trong vết thương ở mặt và da đầu, nhưng có thể thắt động mạch này: bên đối diện sẽ đảm nhận thay."
+		},
+		"int_carotid": {
+			"from": "Động mạch cảnh chung ở C4, đi thẳng lên cổ không phân nhánh, qua ống động mạch cảnh trong xương thái dương và qua xoang hang vào hộp sọ.",
+			"supplies": "Hai phần ba trước của não (dưới dạng động mạch não trước và não giữa) và mắt (động mạch mắt).",
+			"injury": "Một nguồn gây đột quỵ thường gặp: mảng xơ vữa ở gốc của nó, hoặc một vết rách ở thành (bóc tách), đẩy cục máu đông lên não. Phẫu thuật bóc nội mạc động mạch cảnh lấy bỏ mảng xơ vữa."
+		},
+		"vertebral_a": {
+			"from": "Đoạn thứ nhất của động mạch dưới đòn, đi lên qua các lỗ ở mỏm ngang từ C6 đến C1, vòng ra sau đốt đội và qua lỗ lớn xương chẩm.",
+			"supplies": "Tủy sống (động mạch tủy sống trước) và mặt dưới của tiểu não (động mạch tiểu não sau dưới). Sau đó hai động mạch hợp lại thành động mạch nền, cấp máu cho thân não, tiểu não và phần sau của não.",
+			"injury": "Một cú vặn cổ đột ngột, đôi khi là nắn chỉnh cổ, có thể làm rách thành của nó (bóc tách): đột quỵ thân não hoặc tiểu não ở người trẻ."
+		},
+		"asc_pharyngeal": {
+			"from": "Mặt trong của động mạch cảnh ngoài, gần gốc; nhánh nhỏ nhất.",
+			"supplies": "Hầu, khẩu cái mềm, tai giữa và một phần màng cứng."
+		},
+		"thyrocervical": {
+			"from": "Đoạn thứ nhất của động mạch dưới đòn, một thân ngắn và to ở bờ trong cơ bậc thang trước.",
+			"supplies": "Tuyến giáp, các cơ cổ và các cơ xương bả vai, qua các động mạch giáp dưới, ngang cổ và trên vai."
+		},
+		"thyrocervical_trunk": {
+			"from": "Động mạch dưới đòn, cạnh động mạch đốt sống.",
+			"supplies": "Chia ngay thành các động mạch giáp dưới, ngang cổ và trên vai."
+		},
+		"inferior_thyroid": {
+			"from": "Thân giáp cổ, uốn cong lên trên và vào trong, phía sau bao cảnh.",
+			"supplies": "Phần dưới tuyến giáp, các tuyến cận giáp, thanh quản và thực quản.",
+			"injury": "Dây thần kinh thanh quản quặt ngược luồn giữa các nhánh của nó: một mối nguy trong phẫu thuật tuyến giáp."
+		},
+		"transverse_cervical": {
+			"from": "Thân giáp cổ, băng ngang nền cổ phía trước các cơ bậc thang và đám rối thần kinh cánh tay.",
+			"supplies": "Cơ thang (nhánh nông) và các cơ dọc bờ trong xương bả vai (nhánh sâu)."
+		},
+		"costocervical": {
+			"from": "Mặt sau của động mạch dưới đòn, uốn cong ra sau vắt qua vòm đỉnh phổi.",
+			"supplies": "Các cơ sâu ở cổ (động mạch cổ sâu) và hai khoang gian sườn đầu tiên (động mạch gian sườn trên cùng)."
+		},
+		"int_jugular": {
+			"from": "Xoang sigma, ra khỏi hộp sọ qua lỗ tĩnh mạch cảnh; đi xuống cổ trong bao cảnh, hợp với tĩnh mạch dưới đòn phía sau đầu trong xương đòn để tạo thành tĩnh mạch cánh tay đầu.",
+			"drains": "Não, mặt (qua tĩnh mạch mặt và tĩnh mạch sau hàm dưới) và cổ.",
+			"injury": "Mạch đập của nó (mạch tĩnh mạch cảnh) cho thấy áp lực trong tim phải. Đây là vị trí tiêu chuẩn để đặt đường truyền tĩnh mạch trung tâm và catheter lọc máu."
+		},
+		"ext_jugular": {
+			"from": "Tĩnh mạch sau hàm dưới và tĩnh mạch tai sau hợp lại phía sau góc hàm; chạy chéo xuống trên mặt cơ ức đòn chũm, đổ vào tĩnh mạch dưới đòn.",
+			"drains": "Da đầu và phần bên của mặt.",
+			"injury": "Tĩnh mạch nổi rõ trên cổ khi một người rặn hoặc la hét; nó căng phồng trong suy tim phải."
+		},
+		"ant_jugular": {
+			"from": "Các tĩnh mạch nhỏ dưới cằm, đi xuống hai bên đường giữa cổ, đổ vào tĩnh mạch cảnh ngoài hoặc tĩnh mạch dưới đòn.",
+			"drains": "Mặt trước cổ."
+		},
+		"vertebral_v": {
+			"from": "Một đám rối quanh động mạch đốt sống ở cổ, đi xuống qua các lỗ ngang, đổ vào tĩnh mạch cánh tay đầu.",
+			"drains": "Các cơ sâu ở cổ và các đám rối tĩnh mạch cột sống."
+		},
+		"sup_thyroid_v": {
+			"from": "Phần trên tuyến giáp, đổ vào tĩnh mạch cảnh trong.",
+			"drains": "Phần trên tuyến giáp và thanh quản."
+		},
+		"lingual_v": {
+			"from": "Lưỡi, đổ vào tĩnh mạch cảnh trong.",
+			"drains": "Lưỡi và sàn miệng."
+		},
+		"facial_a": {
+			"from": "Động mạch cảnh ngoài, ngay trên động mạch lưỡi; uốn vòng dưới xương hàm, vắt qua bờ dưới xương hàm ở phía trước cơ cắn, rồi uốn lượn lên qua miệng đến góc trong của mắt.",
+			"supplies": "Hạnh nhân khẩu cái (nhánh hạnh nhân), tuyến dưới hàm, môi (các động mạch môi), mũi và góc trong của mắt (động mạch góc), và cằm (động mạch dưới cằm).",
+			"injury": "Mạch đập của nó sờ thấy ở bờ dưới xương hàm, phía trước cơ cắn. Nguồn cấp máu dồi dào của mặt khiến vết thương ở mặt chảy nhiều máu và lành tốt."
+		},
+		"facial_a_trunk": {
+			"from": "Động mạch cảnh ngoài, móc qua xương hàm dưới phía trước cơ cắn.",
+			"supplies": "Mặt, qua các nhánh môi, mũi bên và góc."
+		},
+		"labial_a": {
+			"from": "Động mạch mặt ở hai khóe miệng, mỗi môi một động mạch.",
+			"supplies": "Môi; động mạch của hai bên nối với nhau ở đường giữa, nên một vết cắt ở môi chảy máu từ cả hai mép vết cắt."
+		},
+		"angular_a": {
+			"from": "Đoạn tận của động mạch mặt, đi lên cạnh mũi.",
+			"supplies": "Phần bên của mũi và góc trong của mắt, nơi nó nối với động mạch mắt."
+		},
+		"submental_a": {
+			"from": "Động mạch mặt ở dưới xương hàm, chạy ra trước dọc theo cơ hàm móng.",
+			"supplies": "Sàn miệng và cằm."
+		},
+		"sup_temporal": {
+			"from": "Nhánh tận nhỏ hơn của động mạch cảnh ngoài, đi ra từ đỉnh tuyến mang tai phía trước tai và lên qua thái dương.",
+			"supplies": "Da đầu vùng thái dương và trán (nhánh trán) và vùng trên tai (nhánh đỉnh), phần bên của mặt (động mạch ngang mặt) và tai.",
+			"injury": "Mạch đập của nó sờ thấy ngay trước tai. Bị viêm và đau khi ấn trong viêm động mạch tế bào khổng lồ ở người cao tuổi (đau đầu, đau hàm khi nhai, nguy cơ mù): sinh thiết động mạch này cho chẩn đoán xác định."
+		},
+		"stemporal_trunk": {
+			"from": "Động mạch cảnh ngoài trong tuyến mang tai, đi lên phía trước tai.",
+			"supplies": "Da đầu vùng thái dương."
+		},
+		"frontal_branch": {
+			"from": "Động mạch thái dương nông phía trên tai, chạy ra trước qua trán.",
+			"supplies": "Trán và phần trước da đầu; động mạch ngoằn ngoèo thường nhìn thấy được ở thái dương."
+		},
+		"transverse_facial": {
+			"from": "Động mạch thái dương nông trong tuyến mang tai, chạy ra trước băng ngang má, giữa xương gò má và ống tuyến mang tai.",
+			"supplies": "Tuyến mang tai, cơ cắn và da má."
+		},
+		"occipital_a": {
+			"from": "Mặt sau của động mạch cảnh ngoài, dọc bờ dưới cơ hai bụng, trong một rãnh trên hộp sọ ở phía trong mỏm chũm, rồi đi lên vắt qua phía sau đầu.",
+			"supplies": "Da đầu phía sau, cơ ức đòn chũm và các cơ sâu ở cổ."
+		},
+		"maxillary": {
+			"from": "Nhánh tận lớn hơn của động mạch cảnh ngoài, phía sau cổ xương hàm dưới, chạy ra trước qua hố dưới thái dương đến hố chân bướm khẩu cái phía sau xương hàm trên.",
+			"supplies": "Vùng sâu của mặt: răng dưới và cằm (động mạch huyệt răng dưới), màng cứng (động mạch màng não giữa), các cơ nhai (các nhánh thái dương sâu, cơ cắn và chân bướm), má (động mạch má), răng trên (động mạch huyệt răng trên sau, động mạch dưới ổ mắt), khẩu cái (các động mạch khẩu cái) và mũi (động mạch bướm khẩu cái).",
+			"injury": "Nhánh bướm khẩu cái của nó là nguồn thường gặp của chảy máu cam nặng từ phía sau mũi; nhánh màng não giữa của nó bị rách trong vỡ xương sọ ở vùng thái dương."
+		},
+		"maxillary_trunk": {
+			"from": "Động mạch cảnh ngoài phía sau xương hàm, giữa cổ xương hàm dưới và dây chằng bướm hàm.",
+			"supplies": "Chạy qua hố dưới thái dương vào hố chân bướm khẩu cái, cho ra tất cả các nhánh vùng sâu của mặt trên đường đi."
+		},
+		"inferior_alveolar": {
+			"from": "Động mạch hàm, đi xuống vào lỗ hàm dưới cùng dây thần kinh huyệt răng dưới.",
+			"supplies": "Răng dưới và xương hàm dưới, đi ra ở cằm thành nhánh cằm; nhánh hàm móng của nó cấp máu cho cơ hàm móng, cơ của sàn miệng."
+		},
+		"deep_temporal": {
+			"from": "Động mạch hàm, đi lên trên hộp sọ dưới cơ thái dương.",
+			"supplies": "Cơ thái dương."
+		},
+		"buccal_a": {
+			"from": "Động mạch hàm, chạy ra trước lên cơ mút.",
+			"supplies": "Cơ mút, da và niêm mạc má."
+		},
+		"post_sup_alveolar": {
+			"from": "Động mạch hàm, chạy xuống mặt sau xương hàm trên.",
+			"supplies": "Các răng hàm lớn và răng tiền hàm hàm trên, nướu của chúng và xoang hàm trên."
+		},
+		"infraorbital": {
+			"from": "Động mạch hàm, qua sàn ổ mắt và đi ra dưới mắt.",
+			"supplies": "Các răng trước hàm trên, mí mắt dưới, phần bên của mũi và môi trên."
+		},
+		"palatine_a": {
+			"from": "Động mạch hàm trong hố chân bướm khẩu cái, đi xuống ống khẩu cái.",
+			"supplies": "Khẩu cái cứng (động mạch khẩu cái lớn) và khẩu cái mềm (các động mạch khẩu cái bé).",
+			"injury": "Phải tránh động mạch khẩu cái lớn khi lấy mô từ khẩu cái để ghép nướu."
+		},
+		"sphenopalatine": {
+			"from": "Đoạn tận của động mạch hàm, qua lỗ bướm khẩu cái vào phía sau mũi.",
+			"supplies": "Niêm mạc mũi: thành bên (các nhánh mũi bên sau) và vách mũi (các nhánh vách sau).",
+			"injury": "Phần lớn chảy máu cam từ phía sau mũi là do động mạch này; khi ép không cầm được, động mạch được thắt hoặc làm tắc qua ống thông (nút mạch)."
+		},
+		"pterygoid_canal_a": {
+			"from": "Động mạch hàm trong hố chân bướm khẩu cái, chạy ra sau qua ống chân bướm.",
+			"supplies": "Phần trên của hầu, vòi tai và hòm nhĩ."
+		},
+		"middle_meningeal": {
+			"from": "Động mạch hàm phía sau xương hàm, đi lên qua lỗ gai vào hộp sọ; tỏa ra trong các rãnh ở mặt trong xương thái dương và xương đỉnh.",
+			"supplies": "Màng cứng và các xương sọ; không cấp máu cho bản thân não.",
+			"injury": "Một cú đánh vào thái dương (pterion) có thể làm rách nó: máu tụ ngoài màng cứng, một khối máu đông giữa xương sọ và màng cứng có thể gây tử vong sau một khoảng tỉnh. Một cấp cứu ngoại khoa."
+		},
+		"ophthalmic": {
+			"from": "Động mạch cảnh trong, ngay khi ra khỏi xoang hang, chạy ra trước qua ống thị giác bên dưới dây thần kinh thị giác vào ổ mắt.",
+			"supplies": "Mắt (động mạch trung tâm võng mạc và các động mạch mi), tuyến lệ, các cơ vận nhãn, mí mắt, trần mũi (các động mạch sàng) và trán (động mạch trên ổ mắt và động mạch trên ròng rọc).",
+			"injury": "Một cục máu đông trong nó, hoặc trong nhánh trung tâm võng mạc của nó, gây mất thị lực đột ngột ở một mắt (mù thoáng qua, amaurosis fugax, khi thị lực trở lại; tắc động mạch võng mạc khi không trở lại)."
+		},
+		"ophthalmic_trunk": {
+			"from": "Động mạch cảnh trong, qua ống thị giác.",
+			"supplies": "Mọi thứ trong ổ mắt, và trán."
+		},
+		"central_retinal": {
+			"from": "Động mạch mắt, đi vào dây thần kinh thị giác và dọc theo trục giữa của nó đến phía sau nhãn cầu.",
+			"supplies": "Các lớp trong của võng mạc; nguồn cấp máu duy nhất của các lớp này.",
+			"injury": "Một cục máu đông trong nó gây mù đột ngột, không đau ở một mắt. Các nhánh của nó là những động mạch nhìn thấy được qua kính soi đáy mắt."
+		},
+		"ciliary_a": {
+			"from": "Động mạch mắt, xuyên qua mặt sau nhãn cầu quanh dây thần kinh thị giác.",
+			"supplies": "Màng mạch, lớp ngoài võng mạc, thể mi và mống mắt."
+		},
+		"lacrimal_a": {
+			"from": "Động mạch mắt, dọc thành ngoài ổ mắt.",
+			"supplies": "Tuyến lệ, phần ngoài mí mắt và kết mạc."
+		},
+		"ethmoidal_a": {
+			"from": "Động mạch mắt, qua ống sàng trước và ống sàng sau ở thành trong ổ mắt.",
+			"supplies": "Các xoang sàng, trần và vách mũi, và màng cứng của phần trước hộp sọ.",
+			"injury": "Động mạch sàng trước góp phần cấp máu cho phần trước vách mũi, nơi phần lớn các ca chảy máu cam thông thường bắt đầu."
+		},
+		"supraorbital_a": {
+			"from": "Động mạch mắt, đi ra qua khuyết ở bờ trên ổ mắt.",
+			"supplies": "Trán và phần trước da đầu."
+		},
+		"supratrochlear_a": {
+			"from": "Động mạch mắt, đi ra ở góc trên trong của ổ mắt.",
+			"supplies": "Phần giữa của trán."
+		},
+		"facial_v": {
+			"from": "Bắt đầu là tĩnh mạch góc ở góc trong của mắt và chạy xuống phía sau động mạch mặt đến xương hàm. Tại đó nó hợp với nhánh trước của tĩnh mạch sau hàm dưới (thành tĩnh mạch mặt chung) và đổ vào tĩnh mạch cảnh trong.",
+			"drains": "Mặt: mí mắt, mũi, môi, má và cằm.",
+			"injury": "Máu trong nó có thể chảy theo cả hai chiều, và nó thông với xoang hang qua tĩnh mạch góc và các tĩnh mạch mắt, nên nhiễm trùng gần mũi (“tam giác nguy hiểm”) có thể lan vào trong hộp sọ."
+		},
+		"facial_v_trunk": {
+			"from": "Tĩnh mạch góc, chạy xuống mặt phía sau động mạch mặt, đổ vào tĩnh mạch cảnh trong.",
+			"drains": "Mặt."
+		},
+		"angular_v": {
+			"from": "Tĩnh mạch trên ròng rọc và tĩnh mạch trên ổ mắt hợp lại ở góc trong của mắt; trở thành tĩnh mạch mặt.",
+			"drains": "Trán và mí mắt; nó thông với tĩnh mạch mắt trên và qua đó với xoang hang."
+		},
+		"labial_v": {
+			"from": "Môi, đổ vào tĩnh mạch mặt.",
+			"drains": "Môi."
+		},
+		"submental_v": {
+			"from": "Dưới cằm, đổ vào tĩnh mạch mặt.",
+			"drains": "Cằm và sàn miệng."
+		},
+		"retromandibular_v": {
+			"from": "Tĩnh mạch thái dương nông và tĩnh mạch hàm hợp lại trong tuyến mang tai, đi xuống phía sau xương hàm; chia thành một nhánh trước (đến tĩnh mạch mặt) và một nhánh sau (đến tĩnh mạch cảnh ngoài).",
+			"drains": "Thái dương, vùng sâu của mặt và tuyến mang tai.",
+			"injury": "Một mốc trong phẫu thuật tuyến mang tai: các nhánh của dây thần kinh mặt nằm ngay nông hơn nó."
+		},
+		"stemporal_v": {
+			"from": "Da đầu vùng thái dương, đi xuống phía trước tai, đổ vào tĩnh mạch sau hàm dưới.",
+			"drains": "Phần bên của da đầu."
+		},
+		"maxillary_v": {
+			"from": "Đám rối tĩnh mạch chân bướm trong hố dưới thái dương, chạy ra sau để hợp với tĩnh mạch thái dương nông trong tuyến mang tai.",
+			"drains": "Vùng sâu của mặt, các cơ nhai và mũi."
+		},
+		"occipital_v": {
+			"from": "Da đầu phía sau, đi xuống đổ vào các tĩnh mạch sâu ở cổ và tĩnh mạch đốt sống.",
+			"drains": "Da đầu phía sau."
+		},
+		"post_auricular_v": {
+			"from": "Phía sau tai, đi xuống hợp với tĩnh mạch sau hàm dưới để tạo thành tĩnh mạch cảnh ngoài.",
+			"drains": "Da đầu phía sau tai."
+		},
+		"ophthalmic_v": {
+			"from": "Ổ mắt, chạy ra sau qua khe ổ mắt trên vào xoang hang.",
+			"drains": "Nhãn cầu, các cơ vận nhãn và mí mắt; tĩnh mạch mắt trên thông với tĩnh mạch góc ở mặt.",
+			"injury": "Con đường mà nhiễm trùng ở mặt đến được xoang hang."
+		},
+		"basilar": {
+			"from": "Hai động mạch đốt sống hợp lại ở bờ dưới cầu não; đi lên rãnh giữa ở mặt trước cầu não rồi chia thành hai động mạch não sau.",
+			"supplies": "Cầu não (các nhánh cầu não), tai trong và phần trước tiểu não (động mạch tiểu não trước dưới), mặt trên tiểu não (động mạch tiểu não trên) và, qua các động mạch não sau, phần sau của não.",
+			"injury": "Một cục máu đông làm tắc nó có thể gây hội chứng khóa trong: tỉnh táo nhưng không cử động được gì ngoài mắt."
+		},
+		"pontine_branches": {
+			"from": "Hai bên của động mạch nền, nhiều nhánh nhỏ li ti.",
+			"supplies": "Cầu não.",
+			"injury": "Tắc một nhánh gây đột quỵ mạch máu nhỏ (đột quỵ ổ khuyết)."
+		},
+		"aca": {
+			"from": "Nhánh tận nhỏ hơn của động mạch cảnh trong, chạy ra trước và vào trong phía trên dây thần kinh thị giác, nối với động mạch bên kia bằng động mạch thông trước, rồi đi lên và ra sau ở đường giữa, vắt qua thể chai.",
+			"supplies": "Mặt trong của thùy trán và thùy đỉnh, kể cả vùng chân của các dải vỏ não vận động và cảm giác.",
+			"injury": "Đột quỵ ở đây làm yếu chân bên đối diện nhiều hơn tay, và có thể gây thờ ơ và tiểu không tự chủ."
+		},
+		"aca_trunk": {
+			"from": "Động mạch cảnh trong, chạy ra trước vắt qua dây thần kinh thị giác đến đường giữa.",
+			"supplies": "Phần trước mặt trong của não."
+		},
+		"pericallosal": {
+			"from": "Động mạch não trước, chạy ra sau dọc mặt trên thể chai.",
+			"supplies": "Thể chai và mặt trong của thùy đỉnh."
+		},
+		"callosomarginal": {
+			"from": "Động mạch não trước, đi lên và ra sau trong rãnh đai.",
+			"supplies": "Mặt trong thùy trán và tiểu thùy cạnh trung tâm (vùng chân)."
+		},
+		"orbitofrontal_a": {
+			"from": "Động mạch não trước gần gốc, chạy ra trước dưới thùy trán.",
+			"supplies": "Mặt ổ mắt của thùy trán."
+		},
+		"acom": {
+			"from": "Một đoạn nối ngắn giữa hai động mạch não trước, phía trước giao thoa thị giác; phần trước của đa giác Willis.",
+			"supplies": "Cho phép một động mạch cảnh cấp máu cho cả hai nửa phần trước của não nếu động mạch bên kia bị tắc.",
+			"injury": "Vị trí thường gặp nhất của phình mạch hình túi. Khi túi phình vỡ sẽ gây xuất huyết dưới nhện điển hình: cơn đau đầu đột ngột, dữ dội, “tệ nhất từ trước đến nay”."
+		},
+		"mca": {
+			"from": "Nhánh tận lớn hơn của động mạch cảnh trong, chạy ngang ra ngoài dọc rãnh Sylvius, rồi vắt qua thùy đảo và ra mặt ngoài của bán cầu.",
+			"supplies": "Phần lớn mặt ngoài của thùy trán, thùy đỉnh và thùy thái dương (các vùng mặt, tay, lời nói và thính giác) và, qua các nhánh vân sâu, bao trong và các hạch nền.",
+			"injury": "Loại đột quỵ thường gặp nhất: mặt và tay bên đối diện yếu và tê, kèm mất ngôn ngữ (thất ngôn) nếu ở bên trái, hoặc lãng quên một bên nếu ở bên phải. Cục máu đông ở thân M1 có thể được kéo ra bằng ống thông (lấy huyết khối)."
+		},
+		"mca_m1": {
+			"from": "Động mạch cảnh trong, chạy ngang ra ngoài đến rãnh Sylvius; đoạn M1 (đoạn bướm).",
+			"supplies": "Cho ra các động mạch bèo vân; tắc ở đây gây ra những ổ đột quỵ động mạch não giữa lớn nhất."
+		},
+		"mca_m2": {
+			"from": "Thân M1 chia nhánh trong rãnh Sylvius và chạy trên thùy đảo; đoạn M2 (đoạn thùy đảo).",
+			"supplies": "Thùy đảo."
+		},
+		"mca_m3": {
+			"from": "Các nhánh M2 quặt ra ngoài qua mép rãnh Sylvius; đoạn M3 (đoạn nắp).",
+			"supplies": "Các nắp (operculum), những phần của các thùy che phủ thùy đảo."
+		},
+		"mca_cortical": {
+			"from": "Các đoạn M3, tỏa ra trên mặt ngoài của bán cầu (M4).",
+			"supplies": "Vỏ não thùy trán (trước trán, trước trung tâm, trung tâm), thùy đỉnh (sau trung tâm, đỉnh sau, góc) và thùy thái dương (thái dương trước, giữa, sau, thái dương – chẩm)."
+		},
+		"striate": {
+			"from": "Đoạn M1, đi thẳng lên qua chất thủng trước.",
+			"supplies": "Bao trong, nhân bèo sẫm và nhân đuôi.",
+			"injury": "Chúng có thể vỡ khi tăng huyết áp (xuất huyết sâu trong não) hoặc tắc trong đột quỵ ổ khuyết (yếu vận động đơn thuần)."
+		},
+		"pca": {
+			"from": "Đoạn tận của động mạch nền, vòng quanh trung não ngay phía trên dây thần kinh vận nhãn, chạy ra sau dưới thùy thái dương đến thùy chẩm.",
+			"supplies": "Thùy chẩm (vỏ não thị giác), mặt dưới thùy thái dương, đồi thị và trung não.",
+			"injury": "Đột quỵ ở đây làm mù nửa thị trường ở bên đối diện (bán manh đồng danh), đôi khi bệnh nhân không nhận ra điều đó."
+		},
+		"pca_trunk": {
+			"from": "Chỗ chia đôi của động mạch nền, vòng quanh trung não.",
+			"supplies": "Trung não, đồi thị và mặt dưới thùy thái dương."
+		},
+		"pca_branches": {
+			"from": "Động mạch não sau ở dưới thùy chẩm.",
+			"supplies": "Vỏ não thị giác (nhánh cựa của động mạch chẩm trong) và phần sau của thùy đỉnh."
+		},
+		"pcom": {
+			"from": "Động mạch cảnh trong, chạy ra sau để nối với động mạch não sau; hai cạnh bên của đa giác Willis.",
+			"supplies": "Nối tuần hoàn phía trước (hệ cảnh) với tuần hoàn phía sau (hệ nền); các nhánh nhỏ đến đồi thị và dải thị giác.",
+			"injury": "Phình mạch trên động mạch này có thể chèn ép dây thần kinh vận nhãn: sụp mi, đồng tử giãn và mắt lệch xuống dưới và ra ngoài."
+		},
+		"cerebellar": {
+			"from": "Ba đôi: động mạch sau dưới từ các động mạch đốt sống, động mạch trước dưới và động mạch trên từ động mạch nền.",
+			"supplies": "Tiểu não, cùng phần thân não nằm cạnh mỗi động mạch.",
+			"injury": "Tắc gây chóng mặt, nôn và vụng về cùng bên; tắc động mạch sau dưới gây hội chứng hành não bên (Wallenberg)."
+		},
+		"sca": {
+			"from": "Phần trên cùng của động mạch nền, ngay dưới động mạch não sau, vòng ra sau quanh trung não.",
+			"supplies": "Mặt trên tiểu não và phần trên cầu não; thường là mạch máu chèn ép dây thần kinh sinh ba trong đau dây thần kinh sinh ba."
+		},
+		"aica": {
+			"from": "Phần dưới động mạch nền, chạy ngang ra ngoài quanh cầu não về phía ống tai trong.",
+			"supplies": "Phần trước mặt dưới tiểu não, phần dưới cầu não và, qua động mạch mê đạo, tai trong.",
+			"injury": "Đột quỵ ở động mạch này có thể gây điếc đột ngột kèm chóng mặt."
+		},
+		"pica": {
+			"from": "Động mạch đốt sống ngay trước khi hợp vào động mạch nền, uốn lượn quanh hành não.",
+			"supplies": "Phần sau mặt dưới tiểu não và mặt bên hành não.",
+			"injury": "Hội chứng hành não bên (Wallenberg): chóng mặt, khàn tiếng, khó nuốt, hội chứng Horner, và mất cảm giác đau và nhiệt ở mặt cùng bên và ở nửa người bên đối diện."
+		},
+		"ant_spinal": {
+			"from": "Hai nhánh nhỏ từ các động mạch đốt sống hợp lại thành một mạch, chạy xuống mặt trước tủy sống.",
+			"supplies": "Hai phần ba trước của tủy sống trên toàn bộ chiều dài, được các động mạch phân đoạn tăng cường dọc đường đi.",
+			"injury": "Hội chứng động mạch tủy sống trước: liệt và mất cảm giác đau và nhiệt bên dưới mức tổn thương, nhưng cảm giác tư thế vẫn còn."
+		},
+		"dural_sinuses": {
+			"from": "Các kênh nằm giữa hai lớp của màng cứng, không có van: xoang dọc trên dọc theo đỉnh, xoang dọc dưới và xoang thẳng ở đường giữa, xoang ngang và xoang sigma vòng quanh phía sau, và các xoang hang cạnh tuyến yên. Chúng đổ vào các tĩnh mạch cảnh trong.",
+			"drains": "Não (qua các tĩnh mạch não), màng não và, qua các tĩnh mạch liên lạc, da đầu; xoang dọc trên còn hấp thu dịch não tủy.",
+			"injury": "Có thể bị huyết khối (huyết khối xoang tĩnh mạch), nhất là quanh thời gian mang thai và sinh nở và khi dùng thuốc tránh thai: đau đầu, co giật, tăng áp lực trong hộp sọ. Nhiễm trùng lan từ mặt đến xoang hang."
+		},
+		"sss": {
+			"from": "Phần trước hộp sọ, chạy ra sau dọc bờ trên của liềm đại não đến phía sau hộp sọ (hội lưu các xoang), thường chuyển tiếp thành xoang ngang phải.",
+			"drains": "Phần trên của não và dịch não tủy (qua các hạt màng nhện).",
+			"injury": "Huyết khối ở đây là loại huyết khối xoang tĩnh mạch thường gặp nhất."
+		},
+		"iss": {
+			"from": "Bờ tự do phía dưới của liềm đại não, chạy ra sau hợp với tĩnh mạch não lớn để tạo thành xoang thẳng.",
+			"drains": "Mặt trong của các bán cầu."
+		},
+		"straight_sinus": {
+			"from": "Xoang dọc dưới và tĩnh mạch não lớn Galen, chạy ra sau dọc chỗ nối giữa liềm đại não và lều tiểu não đến hội lưu các xoang.",
+			"drains": "Vùng sâu của não: đồi thị và các hạch nền."
+		},
+		"transverse_sinus": {
+			"from": "Hội lưu ở phía sau hộp sọ, chạy ngang ra ngoài trong một rãnh trên xương chẩm dọc bờ lều tiểu não.",
+			"drains": "Các xoang dọc và xoang thẳng, và phần sau của não."
+		},
+		"sigmoid_sinus": {
+			"from": "Xoang ngang, uốn cong đi xuống trong một rãnh hình chữ S ở mặt trong phần chũm xương thái dương đến lỗ tĩnh mạch cảnh, nơi nó trở thành tĩnh mạch cảnh trong.",
+			"drains": "Tất cả các xoang khác ở cùng bên.",
+			"injury": "Nhiễm trùng tai giữa có thể lan qua xương chũm vào xoang này (huyết khối xoang sigma)."
+		},
+		"cavernous_sinus": {
+			"from": "Hai bên tuyến yên và thân xương bướm, dẫn lưu ra sau qua các xoang đá. Động mạch cảnh trong và dây thần kinh vận nhãn ngoài chạy qua nó; các dây thần kinh III, IV, V1 và V2 nằm trong thành của nó.",
+			"drains": "Ổ mắt (các tĩnh mạch mắt), mặt (qua tĩnh mạch góc) và mặt dưới của não.",
+			"injury": "Nhiễm trùng hoặc huyết khối ở đây: mắt sưng, lồi, các cơ vận nhãn bị liệt. Rách động mạch cảnh bên trong xoang gây mắt đỏ, đập theo mạch (thông động mạch cảnh – xoang hang)."
+		},
+		"intercavernous": {
+			"from": "Băng ngang đường giữa ở phía trước và phía sau cuống tuyến yên, nối hai xoang hang thành một vòng.",
+			"drains": "Tuyến yên.",
+			"injury": "Nằm cản đường trong phẫu thuật tuyến yên qua xoang bướm."
+		},
+		"petrosal_sinuses": {
+			"from": "Phía sau xoang hang, dọc bờ trên (xoang đá trên) và bờ dưới (xoang đá dưới) của phần đá xương thái dương đến xoang ngang, xoang sigma và hành tĩnh mạch cảnh.",
+			"drains": "Xoang hang và tai trong.",
+			"injury": "Máu từ các xoang đá dưới được lấy mẫu để tìm một khối u tuyến yên gây ra quá nhiều cortisol bằng cách tiết ACTH (bệnh Cushing)."
+		},
+		"occipital_sinus": {
+			"from": "Phía sau lỗ lớn xương chẩm, đi lên theo liềm tiểu não đến hội lưu các xoang.",
+			"drains": "Phần sau tiểu não và đám rối tĩnh mạch đốt sống."
+		},
+		"basilar_plexus": {
+			"from": "Một mạng lưới trên mặt dốc (sườn dốc phía sau tuyến yên), nối hai xoang đá dưới.",
+			"drains": "Các xoang hang, xuống đến đám rối tĩnh mạch đốt sống."
+		},
+		"brachiocephalic_trunk": {
+			"from": "Nhánh đầu tiên và lớn nhất của cung động mạch chủ, đi lên và sang phải phía sau cán xương ức, chia đôi phía sau khớp ức đòn phải.",
+			"supplies": "Động mạch dưới đòn phải (tay phải) và động mạch cảnh chung phải (nửa phải đầu và cổ). Không có thân bên trái: động mạch cảnh và động mạch dưới đòn trái tách thẳng từ cung.",
+			"injury": "Có thể bị ống mở khí quản ăn mòn: chảy máu ồ ạt vào khí quản."
+		},
+		"subclavian_a": {
+			"from": "Động mạch bên phải tách từ thân động mạch cánh tay đầu, bên trái tách thẳng từ cung; uốn cong vắt qua vòm đỉnh phổi và xương sườn 1, phía sau cơ bậc thang trước, trở thành động mạch nách ở bờ ngoài xương sườn 1.",
+			"supplies": "Tay (dưới tên động mạch nách), não (động mạch đốt sống), thành ngực (động mạch ngực trong), tuyến giáp và vai (thân giáp cổ) và vùng sâu của cổ (thân sườn cổ).",
+			"injury": "Bị kẹp giữa xương sườn 1 và xương đòn trong hội chứng lối thoát ngực. Một chỗ hẹp gần gốc của nó có thể khiến tay hút máu chảy ngược xuống động mạch đốt sống (hội chứng trộm máu dưới đòn)."
+		},
+		"thoracic_aorta": {
+			"from": "Cung động mạch chủ ở T4, đi xuống bên trái các thân đốt sống phía sau tim và thực quản, xuyên qua cơ hoành ở T12.",
+			"supplies": "Thành ngực (chín đôi động mạch gian sườn sau và các động mạch dưới sườn), phế quản, thực quản, màng ngoài tim và mặt trên cơ hoành (các động mạch hoành trên).",
+			"injury": "Có thể bị rách (bóc tách) hoặc phình ra (phình động mạch); bóc tách có thể cắt đứt các nhánh đến tủy sống và gây liệt hai chân."
+		},
+		"post_intercostal_a": {
+			"from": "Mặt sau động mạch chủ ngực, mỗi động mạch cho một trong chín khoang gian sườn dưới (hai khoang trên cùng nhận từ thân sườn cổ); chạy dọc rãnh dưới mỗi xương sườn, tĩnh mạch ở trên và thần kinh ở dưới.",
+			"supplies": "Các cơ và da của thành ngực, các xương sườn, tủy sống (các nhánh tủy sống) và vú.",
+			"injury": "Ống dẫn lưu ngực được đặt sát bờ trên một xương sườn để tránh chúng. Giãn to trong hẹp eo động mạch chủ, tạo các vết khuyết ở xương sườn trên phim X-quang."
+		},
+		"sup_phrenic_a": {
+			"from": "Phần dưới động mạch chủ ngực, các nhánh nhỏ đi xuống cơ hoành.",
+			"supplies": "Mặt trên cơ hoành."
+		},
+		"internal_thoracic": {
+			"from": "Động mạch dưới đòn, đi xuống phía sau các sụn sườn, cách bờ xương ức một khoát ngón tay, chia ở khoang gian sườn thứ sáu thành động mạch thượng vị trên và động mạch cơ hoành.",
+			"supplies": "Thành ngực trước (các nhánh gian sườn trước), vú, màng ngoài tim, thành bụng trên (động mạch thượng vị trên) và cơ hoành (động mạch cơ hoành).",
+			"injury": "Động mạch bên trái là mảnh ghép được ưu tiên trong phẫu thuật bắc cầu mạch vành: vẫn giữ nguyên đầu trên, nó được xoay xuống và khâu nối vào động mạch liên thất trước (LAD), và thường vẫn thông suốt trong nhiều thập kỷ."
+		},
+		"int_thoracic_trunk": {
+			"from": "Động mạch dưới đòn, đi xuống mặt trong của thành ngực trước.",
+			"supplies": "Các nhánh gian sườn trước đến các khoang gian sườn phía trước và vú."
+		},
+		"sup_epigastric_a": {
+			"from": "Động mạch ngực trong ở khoang gian sườn thứ sáu, đi xuống vào bao cơ thẳng bụng.",
+			"supplies": "Phần trên cơ thẳng bụng, gặp động mạch thượng vị dưới quanh rốn."
+		},
+		"musculophrenic_a": {
+			"from": "Động mạch ngực trong, dọc mặt trong bờ sườn.",
+			"supplies": "Các khoang gian sườn dưới và cơ hoành."
+		},
+		"brachiocephalic_v": {
+			"from": "Tĩnh mạch cảnh trong và tĩnh mạch dưới đòn hợp lại phía sau khớp ức đòn; tĩnh mạch bên trái dài hơn, băng ngang phía sau cán xương ức để hợp với tĩnh mạch bên phải tạo thành tĩnh mạch chủ trên.",
+			"drains": "Mỗi tĩnh mạch dẫn lưu một bên đầu, cổ và tay, cộng thêm tuyến giáp (các tĩnh mạch giáp dưới), thành ngực (các tĩnh mạch ngực trong) và các tĩnh mạch đốt sống.",
+			"injury": "Tĩnh mạch bên trái có thể bị ép giữa xương ức và cung động mạch chủ; đường truyền tĩnh mạch trung tâm đi qua cả hai."
+		},
+		"subclavian_v": {
+			"from": "Tĩnh mạch nách đổi tên ở xương sườn 1, phía trước cơ bậc thang trước (động mạch chạy phía sau cơ này), hợp với tĩnh mạch cảnh trong để tạo thành tĩnh mạch cánh tay đầu.",
+			"drains": "Tay, vai và thành ngực; nó nhận tĩnh mạch cảnh ngoài và, ở bên trái, ống ngực.",
+			"injury": "Một vị trí kinh điển để đặt đường truyền tĩnh mạch trung tâm (dưới xương đòn); bị huyết khối sau khi dùng tay gắng sức nhiều (Paget–Schroetter) hoặc quanh dây điện cực máy tạo nhịp."
+		},
+		"azygos": {
+			"from": "Bên phải: tĩnh mạch đơn, từ tĩnh mạch thắt lưng lên và tĩnh mạch dưới sườn, đi lên bên phải cột sống, uốn cong vắt qua cuống phổi phải đổ vào tĩnh mạch chủ trên. Bên trái: tĩnh mạch bán đơn (ở dưới) và tĩnh mạch bán đơn phụ (ở trên), băng ngang cột sống để hợp vào tĩnh mạch đơn.",
+			"drains": "Các tĩnh mạch gian sườn sau của cả hai bên, thực quản, phế quản và màng ngoài tim; một đường vòng nối giữa tĩnh mạch chủ dưới và tĩnh mạch chủ trên.",
+			"injury": "Nếu tĩnh mạch chủ dưới bị tắc, hệ tĩnh mạch đơn đưa máu của phần dưới cơ thể về tim. Các chỗ nối của nó với tĩnh mạch dạ dày ở đoạn dưới thực quản giãn thành búi giãn tĩnh mạch trong bệnh gan."
+		},
+		"azygos_v": {
+			"from": "Tĩnh mạch thắt lưng lên phải và tĩnh mạch dưới sườn phải, đi lên qua cơ hoành cạnh động mạch chủ, uốn cong đổ vào mặt sau tĩnh mạch chủ trên ở T4.",
+			"drains": "Các tĩnh mạch gian sườn sau bên phải, các tĩnh mạch bán đơn, thực quản và phế quản.",
+			"injury": "Quai của nó là một mốc trên phim X-quang ngực; nó giãn to khi một trong hai tĩnh mạch chủ bị tắc."
+		},
+		"hemiazygos_v": {
+			"from": "Tĩnh mạch thắt lưng lên trái và tĩnh mạch dưới sườn trái, đi lên bên trái cột sống, băng ngang phía sau động mạch chủ ở T9 để hợp vào tĩnh mạch đơn.",
+			"drains": "Các tĩnh mạch gian sườn sau dưới bên trái."
+		},
+		"acc_hemiazygos_v": {
+			"from": "Các tĩnh mạch gian sườn trên bên trái, đi xuống bên trái cột sống, băng ngang sang tĩnh mạch đơn ở T7–T8.",
+			"drains": "Các khoang gian sườn trái từ thứ tư đến thứ tám."
+		},
+		"sup_intercostal_v": {
+			"from": "Các khoang gian sườn thứ hai đến thứ tư; tĩnh mạch bên phải đổ vào tĩnh mạch đơn, tĩnh mạch bên trái vắt qua cung động mạch chủ đổ vào tĩnh mạch cánh tay đầu trái.",
+			"drains": "Các khoang gian sườn trên."
+		},
+		"subcostal_v": {
+			"from": "Khoang dưới xương sườn thứ mười hai, đổ vào tĩnh mạch đơn (bên phải) hoặc tĩnh mạch bán đơn (bên trái).",
+			"drains": "Phần thấp nhất của thành ngực."
+		},
+		"asc_lumbar_v": {
+			"from": "Tĩnh mạch chậu chung, đi lên phía trước các mỏm ngang đốt sống thắt lưng, trở thành tĩnh mạch đơn (bên phải) và tĩnh mạch bán đơn (bên trái).",
+			"drains": "Các tĩnh mạch thắt lưng; một đường vòng dài khi tĩnh mạch chủ dưới bị tắc."
+		},
+		"int_thoracic_v": {
+			"from": "Đi cùng động mạch ngực trong, từ các tĩnh mạch cơ hoành và thượng vị trên, đi lên đổ vào tĩnh mạch cánh tay đầu.",
+			"drains": "Phần trước thành ngực, vú và thành bụng trên."
+		},
+		"sup_phrenic_v": {
+			"from": "Mặt trên cơ hoành, đổ vào tĩnh mạch đơn.",
+			"drains": "Cơ hoành."
+		},
+		"abdominal_aorta": {
+			"from": "Động mạch chủ ngực, xuyên qua cơ hoành ở T12, đi xuống bên trái đường giữa phía trước cột sống rồi chia đôi ở L4 (ngang mức rốn) thành hai động mạch chậu chung.",
+			"supplies": "Ba nhánh lẻ đến ống tiêu hóa (thân tạng ở T12, động mạch mạc treo tràng trên ở L1, mạc treo tràng dưới ở L3), các nhánh đôi đến tuyến thượng thận, thận (L1–2) và tuyến sinh dục, cơ hoành (động mạch hoành dưới), thành sau (các động mạch thắt lưng) và xương cùng (động mạch cùng giữa).",
+			"injury": "Phình ra theo tuổi thành phình động mạch, sờ thấy như một khối đập theo mạch phía trên rốn; khi vỡ thường gây tử vong, vì vậy nhiều nước tầm soát cho nam giới từ 65 tuổi."
+		},
+		"celiac": {
+			"from": "Mặt trước động mạch chủ ngay dưới cơ hoành (T12), một thân dài khoảng 1 cm chia ngay thành ba nhánh.",
+			"supplies": "Ruột trước (đoạn dưới thực quản, dạ dày, nửa đầu tá tràng, gan, túi mật và tụy) và lách, qua động mạch vị trái, động mạch lách và động mạch gan chung.",
+			"injury": "Có thể bị dây chằng cung giữa của cơ hoành chèn ép; các nhánh của nó chảy máu trong loét dạ dày tá tràng."
+		},
+		"celiac_trunk": {
+			"from": "Động mạch chủ ở T12.",
+			"supplies": "Chia thành động mạch vị trái, động mạch lách và động mạch gan chung."
+		},
+		"left_gastric": {
+			"from": "Thân tạng, đi lên đến chỗ nối dạ dày – thực quản, rồi dọc bờ cong nhỏ dạ dày.",
+			"supplies": "Đoạn dưới thực quản và bờ cong nhỏ dạ dày, gặp động mạch vị phải."
+		},
+		"splenic_a": {
+			"from": "Thân tạng, uốn lượn sang trái dọc bờ trên tụy đến lách.",
+			"supplies": "Lách, thân và đuôi tụy, và bờ cong lớn dạ dày (các động mạch vị ngắn và động mạch vị mạc nối trái).",
+			"injury": "Động mạch uốn lượn nhiều nhất trong cơ thể. Phình động mạch lách là loại thường gặp nhất trong các động mạch của ống tiêu hóa và có thể vỡ, nhất là khi mang thai."
+		},
+		"hepatic_a": {
+			"from": "Thân tạng, chạy sang phải dọc bờ trên tụy (động mạch gan chung), rồi đi lên trong bờ tự do của mạc nối nhỏ (động mạch gan riêng) cùng ống mật chủ và tĩnh mạch cửa, vào gan.",
+			"supplies": "Gan (một phần tư lượng máu nhưng khoảng một nửa lượng oxy của gan; tĩnh mạch cửa mang phần còn lại), túi mật (động mạch túi mật), dạ dày (động mạch vị phải) và tá tràng cùng tụy (động mạch vị tá tràng).",
+			"injury": "Được kẹp cùng tĩnh mạch cửa để kiểm soát chảy máu ở gan (thủ thuật Pringle)."
+		},
+		"gastroduodenal": {
+			"from": "Động mạch gan chung, đi xuống phía sau đoạn một tá tràng.",
+			"supplies": "Tá tràng và đầu tụy (động mạch tụy tá tràng trên) và bờ cong lớn dạ dày (động mạch vị mạc nối phải).",
+			"injury": "Ổ loét tá tràng ở thành sau có thể ăn mòn nó: chảy máu ồ ạt."
+		},
+		"sma": {
+			"from": "Mặt trước động mạch chủ ở L1, ngay dưới thân tạng, đi xuống phía sau tụy và vắt qua đoạn ba tá tràng vào rễ mạc treo.",
+			"supplies": "Ruột giữa: phần còn lại của tá tràng, toàn bộ ruột non, ruột thừa, manh tràng, đại tràng lên và hai phần ba đại tràng ngang.",
+			"injury": "Một cục máu đông trong nó làm hoại tử ruột non trong vòng vài giờ (thiếu máu mạc treo: đau dữ dội, nhưng khám thấy rất ít dấu hiệu). Nó cũng có thể kẹp tá tràng hoặc tĩnh mạch thận trái vào động mạch chủ."
+		},
+		"sma_trunk": {
+			"from": "Động mạch chủ ở L1, tỏa ra trong mạc treo.",
+			"supplies": "Khoảng 15 nhánh hỗng tràng và hồi tràng (không có trong mô hình này), cùng với các động mạch hồi đại tràng, đại tràng phải và đại tràng giữa."
+		},
+		"ileocolic": {
+			"from": "Nhánh thấp nhất bên phải của động mạch mạc treo tràng trên, đi xuống hố chậu phải.",
+			"supplies": "Đoạn cuối hồi tràng, manh tràng, ruột thừa (động mạch ruột thừa) và đoạn đầu đại tràng lên.",
+			"injury": "Động mạch ruột thừa được thắt khi cắt ruột thừa. Đây là một động mạch tận, nên ruột thừa bị viêm sưng có thể mất nguồn cấp máu, hoại tử và vỡ."
+		},
+		"right_colic": {
+			"from": "Bên phải động mạch mạc treo tràng trên (thường tách từ động mạch hồi đại tràng), chạy ngang đến đại tràng lên.",
+			"supplies": "Đại tràng lên."
+		},
+		"middle_colic": {
+			"from": "Mặt trước động mạch mạc treo tràng trên ngay dưới tụy, đi vào mạc treo đại tràng ngang.",
+			"supplies": "Đại tràng ngang; nhánh trái của nó gặp động mạch đại tràng trái trong động mạch bờ."
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "Nhánh đầu tiên của động mạch mạc treo tràng trên, quặt ngược lên đến đầu tụy.",
+			"supplies": "Đầu tụy và phần dưới tá tràng, nối với động mạch tụy tá tràng trên từ thân tạng: chỗ nối giữa nguồn cấp máu của ruột trước và ruột giữa."
+		},
+		"ima": {
+			"from": "Mặt trước động mạch chủ ở L3, cách chỗ chia đôi vài centimét, đi xuống và sang trái phía sau phúc mạc.",
+			"supplies": "Ruột sau: một phần ba cuối đại tràng ngang, đại tràng xuống, đại tràng sigma và phần trên trực tràng, qua các động mạch đại tràng trái, sigma và trực tràng trên.",
+			"injury": "Đại tràng ở góc lách, nơi vùng cấp máu của động mạch mạc treo tràng trên và dưới gặp nhau, bị tổn thương đầu tiên khi huyết áp tụt (viêm đại tràng thiếu máu cục bộ)."
+		},
+		"ima_trunk": {
+			"from": "Động mạch chủ ở L3.",
+			"supplies": "Cho ra các động mạch đại tràng trái, sigma và trực tràng trên."
+		},
+		"left_colic": {
+			"from": "Động mạch mạc treo tràng dưới, đi lên và sang trái; chia thành một nhánh lên đến góc lách và một nhánh xuống.",
+			"supplies": "Đại tràng xuống và đầu trái của đại tràng ngang."
+		},
+		"sigmoid_a": {
+			"from": "Động mạch mạc treo tràng dưới, hai đến bốn nhánh đi vào mạc treo đại tràng sigma.",
+			"supplies": "Đại tràng sigma."
+		},
+		"sup_rectal": {
+			"from": "Đoạn tiếp nối của động mạch mạc treo tràng dưới, vắt qua các mạch chậu chung trái vào chậu hông.",
+			"supplies": "Phần trên trực tràng, gặp các động mạch trực tràng giữa và dưới; các nhánh của nó cấp máu cho các đệm trĩ."
+		},
+		"marginal_a": {
+			"from": "Một cung mạch liên tục dọc bờ trong của đại tràng, do các động mạch đại tràng tạo nên.",
+			"supplies": "Toàn bộ đại tràng, nối động mạch mạc treo tràng trên và dưới để động mạch này có thể đảm nhận thay cho động mạch kia.",
+			"injury": "Mảnh hoặc không có ở góc lách, phần đại tràng có nguy cơ cao nhất khi huyết áp tụt."
+		},
+		"renal_a": {
+			"from": "Hai bên động mạch chủ ở L1–2, ngay dưới động mạch mạc treo tràng trên; động mạch bên phải dài hơn và đi phía sau tĩnh mạch chủ dưới. Mỗi động mạch chia thành nhánh trước và nhánh sau ở rốn thận, rồi thành các động mạch phân thùy.",
+			"supplies": "Thận và tuyến thượng thận (động mạch thượng thận dưới) và niệu quản. Cùng nhau chúng nhận một phần năm cung lượng tim.",
+			"injury": "Hẹp (do xơ vữa, hoặc loạn sản xơ cơ ở phụ nữ trẻ) gây tăng huyết áp và thận teo nhỏ."
+		},
+		"renal_a_trunk": {
+			"from": "Động mạch chủ ở L1–2, phía sau tĩnh mạch thận.",
+			"supplies": "Chia ở rốn thận thành nhánh trước và nhánh sau."
+		},
+		"renal_divisions": {
+			"from": "Động mạch thận ở rốn thận.",
+			"supplies": "Nhánh trước cấp máu cho bốn trong năm phân thùy của thận, nhánh sau cho phân thùy phía sau; giữa chúng là một mặt phẳng gần như không có mạch máu."
+		},
+		"intrarenal_a": {
+			"from": "Các nhánh trước và sau, thành các động mạch phân thùy rồi các động mạch gian thùy giữa các tháp thận.",
+			"supplies": "Mỗi động mạch phân thùy cấp máu cho một phân thùy của thận, không chồng lấn: tắc một động mạch làm hoại tử phân thùy của nó."
+		},
+		"gonadal_a": {
+			"from": "Mặt trước động mạch chủ ngay dưới các động mạch thận; dài và mảnh, đi xuống thành sau vắt qua niệu quản đến lỗ bẹn sâu rồi xuống theo thừng tinh đến tinh hoàn (ở nữ, động mạch buồng trứng chạy đến buồng trứng trong chậu hông).",
+			"supplies": "Tinh hoàn và mào tinh (buồng trứng và vòi tử cung ở nữ).",
+			"injury": "Bạch huyết của tinh hoàn đổ về các hạch cạnh động mạch chủ, theo đường đi của động mạch này, nên ung thư tinh hoàn lan đến đó, chứ không đến vùng bẹn."
+		},
+		"inf_suprarenal": {
+			"from": "Động mạch thận, đi lên đến tuyến thượng thận.",
+			"supplies": "Tuyến thượng thận, cùng với các động mạch thượng thận trên và giữa."
+		},
+		"inf_phrenic_a": {
+			"from": "Động mạch chủ ngay dưới cơ hoành (hoặc thân tạng).",
+			"supplies": "Mặt dưới cơ hoành và tuyến thượng thận (động mạch thượng thận trên)."
+		},
+		"lumbar_a": {
+			"from": "Mặt sau động mạch chủ, bốn đôi, vòng quanh hai bên các đốt sống thắt lưng giống như các động mạch gian sườn.",
+			"supplies": "Các cơ lưng, tủy sống và các màng bọc của nó, và thành bụng.",
+			"injury": "Có thể tiếp tục đổ máu vào túi phình sau khi đặt stent graft (rò nội mạch type II)."
+		},
+		"renal_v": {
+			"from": "Rốn của mỗi thận, phía trước động mạch thận, đổ vào tĩnh mạch chủ dưới ở L1–2. Tĩnh mạch bên trái dài gấp ba, băng ngang phía trước động mạch chủ, giữa động mạch chủ và động mạch mạc treo tràng trên, và nhận tĩnh mạch sinh dục trái và tĩnh mạch thượng thận trái.",
+			"drains": "Thận; ở bên trái còn có tuyến sinh dục và tuyến thượng thận.",
+			"injury": "Tĩnh mạch bên trái có thể bị kẹp giữa động mạch chủ và động mạch mạc treo tràng trên (hội chứng kẹp hạt dẻ); u thận có thể phát triển dọc theo nó vào tĩnh mạch chủ dưới."
+		},
+		"intrarenal_v": {
+			"from": "Giữa các tháp thận, hợp lại ở rốn thận thành tĩnh mạch thận.",
+			"drains": "Thận."
+		},
+		"hepatic_v": {
+			"from": "Ba tĩnh mạch lớn (phải, giữa, trái) từ phần trên của gan, đổ thẳng vào tĩnh mạch chủ dưới ngay dưới cơ hoành; không có đoạn nào nằm ngoài gan.",
+			"drains": "Gan: toàn bộ máu do tĩnh mạch cửa và động mạch gan đưa đến.",
+			"injury": "Bị tắc trong hội chứng Budd–Chiari: gan to, đau và có dịch trong ổ bụng."
+		},
+		"gonadal_v": {
+			"from": "Tinh hoàn, đi lên theo thừng tinh dưới dạng đám rối hình dây leo, rồi dọc thành sau: tĩnh mạch bên phải đổ vào tĩnh mạch chủ dưới, tĩnh mạch bên trái đổ vào tĩnh mạch thận trái.",
+			"drains": "Tinh hoàn (ở nữ, tĩnh mạch buồng trứng dẫn lưu buồng trứng).",
+			"injury": "Tĩnh mạch bên trái đổ vuông góc vào một tĩnh mạch có áp lực cao hơn, nên phần lớn các trường hợp giãn tĩnh mạch thừng tinh xảy ra ở bên trái."
+		},
+		"lumbar_v": {
+			"from": "Thành sau, bốn đôi, đổ vào mặt sau tĩnh mạch chủ dưới và các tĩnh mạch thắt lưng lên.",
+			"drains": "Các cơ lưng và các đám rối tĩnh mạch đốt sống."
+		},
+		"portal": {
+			"from": "Tĩnh mạch mạc treo tràng trên và tĩnh mạch lách hợp lại phía sau cổ tụy. Tĩnh mạch cửa đi lên trong bờ tự do của mạc nối nhỏ, phía sau ống mật chủ và động mạch gan, và các nhánh của nó tận cùng ở các xoang gan (sinusoid). Nó nối hai mạng mao mạch (ruột và gan) và không có van.",
+			"drains": "Toàn bộ ống tiêu hóa từ đoạn dưới thực quản đến phần trên trực tràng, cùng với lách, tụy và túi mật: máu giàu chất dinh dưỡng đến gan để được xử lý.",
+			"injury": "Xơ gan làm tăng áp lực trong nó (tăng áp lực tĩnh mạch cửa): máu đi đường vòng qua các búi giãn tĩnh mạch ở thực quản (có thể chảy máu gây tử vong), quanh rốn và ở trực tràng, và dịch tích tụ đầy ổ bụng (cổ trướng)."
+		},
+		"portal_v": {
+			"from": "Phía sau cổ tụy, đi lên 8 cm đến cửa gan, chia thành nhánh phải và nhánh trái.",
+			"drains": "Ống tiêu hóa, lách và tụy, đưa đến gan để xử lý. Được vẽ màu tím, màu thường dùng cho hệ cửa.",
+			"injury": "Một shunt tạo xuyên qua gan (TIPS) nối nó với một tĩnh mạch gan để hạ áp lực tĩnh mạch cửa. Nó có thể bị huyết khối trong xơ gan và viêm tụy."
+		},
+		"smv": {
+			"from": "Ruột non và đại tràng phải, đi lên rễ mạc treo ở bên phải động mạch mạc treo tràng trên, hợp với tĩnh mạch lách phía sau tụy.",
+			"drains": "Hỗng tràng, hồi tràng, manh tràng, ruột thừa, đại tràng lên và đại tràng ngang, và đầu tụy."
+		},
+		"splenic_v": {
+			"from": "Lách, phía sau tụy (thẳng hơn động mạch), để hợp với tĩnh mạch mạc treo tràng trên; nó thường nhận tĩnh mạch mạc treo tràng dưới.",
+			"drains": "Lách, thân và đuôi tụy, và dạ dày.",
+			"injury": "Viêm tụy hoặc ung thư tụy có thể gây huyết khối trong nó: lách to và giãn tĩnh mạch chỉ ở dạ dày."
+		},
+		"imv": {
+			"from": "Phần trên trực tràng và đại tràng trái, đi lên bên trái phía sau phúc mạc, đổ vào tĩnh mạch lách (đôi khi vào tĩnh mạch mạc treo tràng trên).",
+			"drains": "Phần trên trực tràng, đại tràng sigma và đại tràng xuống."
+		},
+		"portal_tribs": {
+			"from": "Đi cùng các động mạch tương ứng: các tĩnh mạch đại tràng và sigma đổ vào các tĩnh mạch mạc treo tràng, các tĩnh mạch vị mạc nối dọc bờ cong lớn dạ dày đổ vào tĩnh mạch lách và tĩnh mạch mạc treo tràng trên.",
+			"drains": "Đại tràng và dạ dày."
+		},
+		"common_iliac_a": {
+			"from": "Chỗ chia đôi của động mạch chủ ở L4, đi xuống và ra ngoài khoảng 5 cm đến vành chậu, chia phía trước khớp cùng chậu thành động mạch chậu ngoài và chậu trong. Niệu quản bắt chéo qua chỗ chia đôi.",
+			"supplies": "Không có nhánh riêng nào ngoài hai động mạch chậu: chân (chậu ngoài) và chậu hông (chậu trong).",
+			"injury": "Mảng xơ vữa ở đây gây đau mông và đùi khi đi bộ; có thể đặt stent vào nó qua đường bẹn."
+		},
+		"external_iliac_a": {
+			"from": "Động mạch chậu chung, dọc vành chậu trên cơ thắt lưng rồi chui dưới dây chằng bẹn, nơi nó trở thành động mạch đùi.",
+			"supplies": "Chân (dưới tên động mạch đùi), cùng với động mạch thượng vị dưới (thành bụng) và động mạch mũ chậu sâu (xương chậu).",
+			"injury": "Hẹp gây đau đùi khi đi bộ (đau cách hồi) và mạch bẹn yếu."
+		},
+		"internal_iliac": {
+			"from": "Động mạch chậu chung, đi xuống vào chậu hông phía trước khớp cùng chậu; chia thành thân trước (các tạng, mông và đáy chậu) và thân sau (mông và thành sau).",
+			"supplies": "Bàng quang, trực tràng và các cơ quan sinh dục (tử cung và âm đạo ở nữ), mông (các động mạch mông), mặt trong đùi (động mạch bịt) và đáy chậu (động mạch thẹn trong).",
+			"injury": "Được thắt hoặc nút bằng coil để cầm chảy máu nặng vùng chậu, do vỡ xương chậu hoặc sau sinh."
+		},
+		"int_iliac_trunk": {
+			"from": "Động mạch chậu chung ở vành chậu, đi 4 cm vào chậu hông.",
+			"supplies": "Thân trước: các tạng chậu hông, động mạch bịt, thẹn trong và mông dưới. Thân sau: động mạch chậu thắt lưng, cùng bên và mông trên."
+		},
+		"sup_gluteal_a": {
+			"from": "Thân sau của động mạch chậu trong, ra khỏi chậu hông qua lỗ ngồi lớn phía trên cơ hình lê.",
+			"supplies": "Cơ mông nhỡ và cơ mông bé, cơ căng mạc đùi và khớp hông.",
+			"injury": "Bị rách trong gãy xương chậu. Tiêm bắp được thực hiện ở phần trên ngoài của mông để tránh nó và dây thần kinh ngồi."
+		},
+		"inf_gluteal_a": {
+			"from": "Thân trước của động mạch chậu trong, ra ngoài qua lỗ ngồi lớn phía dưới cơ hình lê cùng dây thần kinh ngồi.",
+			"supplies": "Cơ mông lớn, mặt sau khớp hông và phần trên của các cơ đùi sau."
+		},
+		"obturator_a": {
+			"from": "Thân trước của động mạch chậu trong, dọc thành bên chậu hông và ra ngoài qua ống bịt.",
+			"supplies": "Các cơ khép ở mặt trong đùi và chỏm xương đùi (qua dây chằng chỏm đùi).",
+			"injury": "Ở tới một phần ba số người, nó lại tách từ động mạch thượng vị dưới và bắt chéo qua xương mu (“corona mortis”), một mối nguy trong phẫu thuật thoát vị và phẫu thuật vùng chậu."
+		},
+		"int_pudendal_a": {
+			"from": "Thân trước của động mạch chậu trong, ra khỏi chậu hông dưới cơ hình lê, vòng quanh gai ngồi và vào đáy chậu qua lỗ ngồi bé.",
+			"supplies": "Đáy chậu: ống hậu môn, các cơ và da của đáy chậu, và mô cương của dương vật hoặc âm vật."
+		},
+		"iliolumbar_a": {
+			"from": "Thân sau của động mạch chậu trong, quặt ngược lên ra khỏi chậu hông phía sau cơ thắt lưng.",
+			"supplies": "Cơ chậu và hố chậu (nhánh chậu), cơ thắt lưng và cơ vuông thắt lưng (nhánh thắt lưng) và ống sống (nhánh tủy sống)."
+		},
+		"penile_a": {
+			"from": "Động mạch thẹn trong ở đáy chậu: động mạch sâu đi vào giữa mỗi thể hang, động mạch mu chạy dọc mặt trên dương vật.",
+			"supplies": "Mô cương (các động mạch sâu, giãn ra để gây cương) và da và quy đầu (các động mạch mu).",
+			"injury": "Thuốc điều trị rối loạn cương dương làm giãn cơ trơn của các động mạch này; động mạch bị hẹp là nguyên nhân thường gặp của rối loạn cương dương."
+		},
+		"inf_epigastric_a": {
+			"from": "Động mạch chậu ngoài ngay trên dây chằng bẹn, đi lên và vào trong phía sau cơ thẳng bụng để gặp động mạch thượng vị trên.",
+			"supplies": "Phần dưới cơ thẳng bụng và thành bụng.",
+			"injury": "Mốc để phân loại thoát vị bẹn: thoát vị trực tiếp phồng ra ở phía trong của nó, thoát vị gián tiếp ở phía ngoài. Có thể bị tổn thương do đặt trocar nội soi sai vị trí."
+		},
+		"median_sacral": {
+			"from": "Mặt sau động mạch chủ ngay trên chỗ chia đôi, đi xuống theo đường giữa trên mặt xương cùng.",
+			"supplies": "Xương cùng, xương cụt và mặt sau trực tràng."
+		},
+		"common_iliac_v": {
+			"from": "Tĩnh mạch chậu ngoài và chậu trong hợp lại phía trước khớp cùng chậu; hai tĩnh mạch chậu chung hợp lại ở L5, phía sau động mạch chậu chung phải, để tạo thành tĩnh mạch chủ dưới.",
+			"drains": "Chân và chậu hông của một bên.",
+			"injury": "Tĩnh mạch bên trái bị động mạch chậu chung phải ép vào cột sống (hội chứng May–Thurner), một lý do khiến huyết khối tĩnh mạch sâu hay gặp hơn ở chân trái."
+		},
+		"external_iliac_v": {
+			"from": "Tĩnh mạch đùi đổi tên dưới dây chằng bẹn, chạy dọc vành chậu ở phía trong động mạch.",
+			"drains": "Chân và phần dưới thành bụng (tĩnh mạch thượng vị dưới)."
+		},
+		"internal_iliac_v": {
+			"from": "Các nhánh từ các tạng chậu hông, mông và đáy chậu hợp lại phía sau động mạch chậu trong thành một thân ngắn, thân này hợp với tĩnh mạch chậu ngoài.",
+			"drains": "Bàng quang, trực tràng, tuyến tiền liệt hoặc tử cung và âm đạo, mông (các tĩnh mạch mông) và đáy chậu (tĩnh mạch thẹn trong). Các đám rối của nó thông với các tĩnh mạch đốt sống.",
+			"injury": "Ung thư tuyến tiền liệt có thể đến cột sống qua các đường thông không có van của nó với các tĩnh mạch đốt sống."
+		},
+		"int_iliac_v_trunk": {
+			"from": "Các đám rối chậu hông, hợp với tĩnh mạch chậu ngoài ở vành chậu.",
+			"drains": "Chậu hông."
+		},
+		"gluteal_v": {
+			"from": "Mông, đi ngược vào trong qua lỗ ngồi lớn cùng các động mạch mông.",
+			"drains": "Các cơ mông và mặt sau đùi."
+		},
+		"int_pudendal_v": {
+			"from": "Đáy chậu, đi ngược dọc động mạch thẹn trong vào chậu hông.",
+			"drains": "Ống hậu môn, đáy chậu và các tĩnh mạch sâu của dương vật hoặc âm vật."
+		},
+		"lateral_sacral_v": {
+			"from": "Mặt trước xương cùng, đi cùng các động mạch cùng bên.",
+			"drains": "Ống cùng và đám rối tĩnh mạch của nó."
+		},
+		"iliolumbar_v": {
+			"from": "Hố chậu và vùng thắt lưng, đổ vào tĩnh mạch chậu chung.",
+			"drains": "Cơ chậu, cơ thắt lưng và cơ vuông thắt lưng."
+		},
+		"penile_v": {
+			"from": "Dọc mặt trên dương vật: tĩnh mạch mu sâu dưới mạc sâu đổ vào đám rối tiền liệt, các tĩnh mạch mu nông trong da đổ vào các tĩnh mạch thẹn ngoài.",
+			"drains": "Mô cương (tĩnh mạch sâu) và da (tĩnh mạch nông).",
+			"injury": "Tĩnh mạch mu sâu là tĩnh mạch mà vòng thắt dương vật chặn lại để duy trì cương."
+		},
+		"inf_epigastric_v": {
+			"from": "Đi cùng động mạch thượng vị dưới phía sau cơ thẳng bụng, đổ vào tĩnh mạch chậu ngoài.",
+			"drains": "Phần dưới thành bụng."
+		},
+		"axillary": {
+			"from": "Động mạch dưới đòn đổi tên ở bờ ngoài xương sườn 1, đi qua hõm nách phía sau cơ ngực bé (cơ này chia nó thành ba đoạn), đến bờ dưới cơ tròn lớn, nơi nó trở thành động mạch cánh tay. Được các bó của đám rối thần kinh cánh tay bao quanh.",
+			"supplies": "Vùng vai: thành ngực và vú (các động mạch ngực cùng vai và ngực ngoài), xương bả vai (động mạch dưới vai) và khớp vai cùng cơ delta (các động mạch mũ cánh tay).",
+			"injury": "Bị rách hoặc kéo căng trong trật khớp vai và gãy cổ xương cánh tay; vòng nối quanh xương bả vai cho phép máu chảy vòng qua chỗ tắc."
+		},
+		"axillary_trunk": {
+			"from": "Động mạch dưới đòn ở xương sườn 1, đi xuống qua hõm nách đến cơ tròn lớn.",
+			"supplies": "Sáu nhánh, rồi đến động mạch cánh tay."
+		},
+		"thoracoacromial": {
+			"from": "Đoạn hai của động mạch nách, xuyên qua mạc đòn ngực và chia ngay thành bốn nhánh.",
+			"supplies": "Các cơ ngực (các nhánh ngực), cơ delta, mỏm cùng vai và xương đòn."
+		},
+		"lateral_thoracic_a": {
+			"from": "Đoạn hai của động mạch nách, đi xuống mặt bên ngực dọc theo cơ ngực bé.",
+			"supplies": "Cơ răng trước, các cơ ngực và phần bên của vú."
+		},
+		"subscapular_a": {
+			"from": "Đoạn ba của động mạch nách, nhánh lớn nhất, đi xuống dọc cơ dưới vai.",
+			"supplies": "Cơ dưới vai, mặt sau xương bả vai (động mạch mũ vai, qua khoang tam giác) và cơ lưng rộng (động mạch ngực lưng).",
+			"injury": "Động mạch ngực lưng nuôi vạt cơ lưng rộng dùng trong tái tạo vú."
+		},
+		"circumflex_humeral": {
+			"from": "Đoạn ba của động mạch nách, vòng quanh cổ phẫu thuật xương cánh tay; động mạch mũ sau lớn hơn và chạy cùng thần kinh nách.",
+			"supplies": "Cơ delta, khớp vai và chỏm xương cánh tay.",
+			"injury": "Bị rách cùng thần kinh nách trong gãy cổ phẫu thuật xương cánh tay."
+		},
+		"suprascapular_a": {
+			"from": "Thân giáp cổ, chạy ra sau băng ngang cổ, vắt qua dây chằng ngang vai trên (thần kinh đi dưới dây chằng) đến mặt sau xương bả vai.",
+			"supplies": "Cơ trên gai, cơ dưới gai và khớp vai; một phần của vòng nối quanh xương bả vai."
+		},
+		"brachial": {
+			"from": "Động mạch nách đổi tên ở cơ tròn lớn, đi xuống mặt trong cánh tay cùng thần kinh giữa, phía trước khuỷu dưới cân cơ nhị đầu, chia ở cổ xương quay thành động mạch quay và động mạch trụ.",
+			"supplies": "Cánh tay: cơ tam đầu và mặt sau cánh tay (động mạch cánh tay sâu), cơ nhị đầu và cơ cánh tay, xương cánh tay và khuỷu (các động mạch bên).",
+			"injury": "Băng quấn đo huyết áp ép lên nó; mạch đập của nó sờ thấy ở mặt trong khuỷu. Bị tổn thương trong gãy trên lồi cầu ở trẻ em: bàn tay lạnh, và co rút Volkmann nếu bị bỏ sót."
+		},
+		"brachial_trunk": {
+			"from": "Động mạch nách, đi xuống mặt trong cánh tay đến nếp khuỷu.",
+			"supplies": "Cánh tay, rồi đến động mạch quay và động mạch trụ."
+		},
+		"deep_brachial": {
+			"from": "Động mạch cánh tay gần gốc, xoắn quanh mặt sau xương cánh tay trong rãnh thần kinh quay cùng thần kinh quay.",
+			"supplies": "Cơ tam đầu và mặt sau cánh tay; tận cùng bằng các động mạch bên quay và bên giữa ở khuỷu."
+		},
+		"collateral_a": {
+			"from": "Động mạch cánh tay và động mạch cánh tay sâu phía trên khuỷu, gặp các nhánh quặt ngược từ phía dưới.",
+			"supplies": "Khớp khuỷu và một đường vòng quanh khớp, để cẳng tay vẫn được cấp máu khi gập khuỷu."
+		},
+		"cephalic_v": {
+			"from": "Đầu ngoài của mạng tĩnh mạch mu tay, đi lên phía ngón cái của cẳng tay, mặt ngoài cánh tay và rãnh giữa cơ delta và cơ ngực lớn, lặn sâu ở dưới xương đòn đổ vào tĩnh mạch nách.",
+			"drains": "Phía ngoài bàn tay, cẳng tay và cánh tay.",
+			"injury": "Được dùng để đặt kim luồn ở cẳng tay và tạo lỗ thông động – tĩnh mạch để lọc máu ở cổ tay; rãnh delta ngực là nơi luồn dây điện cực máy tạo nhịp vào."
+		},
+		"basilic_v": {
+			"from": "Đầu trong của mạng tĩnh mạch mu tay, đi lên phía ngón út của cẳng tay và mặt trong cánh tay, xuyên qua mạc sâu ở khoảng giữa cánh tay để hợp với các tĩnh mạch cánh tay tạo thành tĩnh mạch nách.",
+			"drains": "Phía trong bàn tay, cẳng tay và cánh tay.",
+			"injury": "Tĩnh mạch to hơn và thẳng hơn trong hai tĩnh mạch: được dùng để đặt PICC (catheter tĩnh mạch trung tâm đặt từ ngoại vi) và tạo lỗ thông động – tĩnh mạch ở cánh tay."
+		},
+		"median_cubital": {
+			"from": "Một đoạn nối ngắn băng ngang mặt trước khuỷu từ tĩnh mạch đầu đến tĩnh mạch nền, nằm trên cân cơ nhị đầu.",
+			"drains": "Nối hai hệ tĩnh mạch nông với nhau.",
+			"injury": "Tĩnh mạch dùng để lấy máu xét nghiệm và hiến máu: to, cố định, và được cân cơ nhị đầu ngăn cách với động mạch cánh tay."
+		},
+		"axillary_v": {
+			"from": "Tĩnh mạch nền và các tĩnh mạch cánh tay hợp lại ở cơ tròn lớn, đi lên qua hõm nách ở phía trong động mạch, trở thành tĩnh mạch dưới đòn ở xương sườn 1.",
+			"drains": "Toàn bộ tay (nó nhận tĩnh mạch đầu gần đoạn cuối) và phần bên của ngực.",
+			"injury": "Đánh dấu giới hạn trên của việc nạo vét hạch nách trong phẫu thuật ung thư vú. Có thể bị huyết khối quanh catheter và dây điện cực máy tạo nhịp."
+		},
+		"brachial_v": {
+			"from": "Tĩnh mạch quay và tĩnh mạch trụ hợp lại ở khuỷu, hai tĩnh mạch ở hai bên động mạch cánh tay, đổ vào tĩnh mạch nách.",
+			"drains": "Vùng sâu của cánh tay."
+		},
+		"circumflex_humeral_v": {
+			"from": "Vòng quanh cổ xương cánh tay cùng các động mạch, đổ vào tĩnh mạch nách.",
+			"drains": "Vai."
+		},
+		"subscapular_v": {
+			"from": "Đi cùng động mạch dưới vai và các nhánh của nó, đổ vào tĩnh mạch nách.",
+			"drains": "Mặt sau xương bả vai và cơ lưng rộng."
+		},
+		"lateral_thoracic_v": {
+			"from": "Chạy dọc mặt bên ngực, đổ vào tĩnh mạch nách.",
+			"drains": "Mặt bên ngực và vú."
+		},
+		"suprascapular_v": {
+			"from": "Đi cùng động mạch trên vai, đổ vào tĩnh mạch cảnh ngoài hoặc tĩnh mạch dưới đòn.",
+			"drains": "Mặt sau xương bả vai."
+		},
+		"radial": {
+			"from": "Nhánh tận nhỏ hơn của động mạch cánh tay, đi xuống phía ngón cái của cẳng tay dưới cơ cánh tay quay, qua cổ tay (nơi sờ thấy mạch), vòng ra sau dưới các gân ngón cái qua hõm lào giải phẫu, và đi giữa hai xương đốt bàn tay đầu tiên vào gan tay để tạo thành cung gan tay sâu.",
+			"supplies": "Phía ngón cái của cẳng tay, cổ tay (các nhánh cổ tay), mu bàn tay (cung mu cổ tay) và vùng sâu gan tay (cung gan tay sâu, cùng các động mạch gan đốt bàn tay).",
+			"injury": "Mạch thường bắt, sờ ở cổ tay; động mạch dùng để lấy khí máu, thông tim và tạo lỗ thông động – tĩnh mạch để lọc máu. Nghiệm pháp Allen kiểm tra xem riêng động mạch trụ có đủ cấp máu cho bàn tay không trước khi dùng động mạch quay."
+		},
+		"radial_trunk": {
+			"from": "Động mạch cánh tay ở khuỷu, đi xuống phía ngón cái của cẳng tay.",
+			"supplies": "Phía ngón cái của cẳng tay, rồi gan tay dưới dạng cung gan tay sâu."
+		},
+		"palmar_carpal_r": {
+			"from": "Động mạch quay ở cổ tay, băng ngang mặt trước khối xương cổ tay.",
+			"supplies": "Khớp cổ tay, gặp nhánh gan cổ tay của động mạch trụ."
+		},
+		"dorsal_carpal_arch": {
+			"from": "Động mạch quay ở hõm lào giải phẫu cùng các nhánh từ động mạch trụ và các động mạch gian cốt, băng ngang mu cổ tay.",
+			"supplies": "Mu cổ tay và, qua các động mạch mu đốt bàn tay, mu các ngón tay."
+		},
+		"deep_palmar_arch": {
+			"from": "Động mạch quay đi vào gan tay, cùng nhánh sâu của động mạch trụ; gần cổ tay hơn cung nông một khoát ngón tay, nằm trên các xương đốt bàn tay dưới các gân gấp.",
+			"supplies": "Các động mạch gan đốt bàn tay, nối vào các động mạch gan ngón tay chung, và ngón cái và ngón trỏ (động mạch chính ngón cái và động mạch quay ngón trỏ)."
+		},
+		"ulnar": {
+			"from": "Nhánh tận lớn hơn của động mạch cánh tay, đi sâu xuống phía ngón út của cẳng tay cùng thần kinh trụ, qua cổ tay cạnh xương đậu (ống Guyon) vào gan tay thành cung gan tay nông.",
+			"supplies": "Vùng sâu cẳng tay (động mạch gian cốt chung), cổ tay và phần lớn các ngón tay (cung gan tay nông và các động mạch gan ngón tay chung và riêng).",
+			"injury": "Bị tổn thương khi dùng gót bàn tay làm búa (hội chứng búa mô út): động mạch bị huyết khối, và ngón nhẫn và ngón út trở nên lạnh, nhợt nhạt và đau."
+		},
+		"ulnar_trunk": {
+			"from": "Động mạch cánh tay ở khuỷu, đi xuống mặt trong cẳng tay.",
+			"supplies": "Cẳng tay, rồi cung gan tay nông."
+		},
+		"ulnar_recurrent": {
+			"from": "Động mạch trụ ngay dưới khuỷu, quặt ngược lên phía trong khớp.",
+			"supplies": "Khuỷu, gặp các động mạch bên trụ."
+		},
+		"common_interosseous": {
+			"from": "Động mạch trụ ngay dưới khuỷu, một thân ngắn chia thành động mạch gian cốt trước và động mạch gian cốt sau.",
+			"supplies": "Vùng sâu cẳng tay ở hai bên màng gian cốt."
+		},
+		"post_interosseous": {
+			"from": "Động mạch gian cốt chung, chạy ra sau vắt qua bờ trên màng gian cốt; nhánh quặt ngược quay lên khuỷu.",
+			"supplies": "Các cơ duỗi của cẳng tay."
+		},
+		"dorsal_carpal_u": {
+			"from": "Động mạch trụ ở cổ tay, vòng ra mu đến cung mu cổ tay.",
+			"supplies": "Mu cổ tay và ngón út."
+		},
+		"superficial_palmar_arch": {
+			"from": "Động mạch trụ ở gan tay, được khép kín bởi một nhánh của động mạch quay; nằm ngay dưới cân gan tay, ngang mức kẽ ngón cái khi dạng ngón cái hết cỡ.",
+			"supplies": "Ba động mạch gan ngón tay chung đến các kẽ ngón, chia thành các động mạch ngón tay riêng chạy dọc các ngón.",
+			"injury": "Bị cắt trong vết thương gan tay: cung bị đứt chảy máu từ cả hai đầu, vì nó được cấp máu từ cả hai phía."
+		},
+		"digital_a_hand": {
+			"from": "Các cung gan tay (các động mạch gan ngón tay, mỗi bên của mỗi ngón một động mạch) và cung mu cổ tay (các động mạch mu đốt bàn tay và mu ngón tay).",
+			"supplies": "Các ngón tay: các động mạch phía gan tay là nguồn cấp máu chính, chạy cạnh các dây thần kinh ngón tay.",
+			"injury": "Chỉ một trong hai động mạch gan ngón tay của một ngón là đủ để giữ ngón đó sống, nên phẫu thuật viên khi nối lại ngón tay bị đứt rời (trồng lại) nối ít nhất một động mạch."
+		},
+		"forearm_deep_v": {
+			"from": "Các cặp tĩnh mạch (tĩnh mạch tùy hành) đi dọc động mạch quay và động mạch trụ, từ các cung tĩnh mạch gan tay lên đến khuỷu, nơi chúng hợp lại thành các tĩnh mạch cánh tay.",
+			"drains": "Vùng sâu cẳng tay và bàn tay."
+		},
+		"median_antebrachial_v": {
+			"from": "Đám rối tĩnh mạch gan tay, đi lên giữa mặt trước cẳng tay, đổ vào tĩnh mạch nền hoặc tĩnh mạch giữa khuỷu.",
+			"drains": "Gan tay và mặt trước cẳng tay."
+		},
+		"dorsal_venous_network": {
+			"from": "Các tĩnh mạch mu ngón tay hợp lại trên mu bàn tay thành một mạng lưới, trở thành tĩnh mạch đầu ở phía ngón cái và tĩnh mạch nền ở phía ngón út.",
+			"drains": "Các ngón tay và mu bàn tay.",
+			"injury": "Một vị trí thường dùng để đặt kim luồn: các tĩnh mạch ở đây dễ nhìn thấy, nhưng dễ di động và dễ bầm tím."
+		},
+		"palmar_venous": {
+			"from": "Đi cùng các cung động mạch gan tay, từ các tĩnh mạch gan ngón tay, đổ vào tĩnh mạch quay và tĩnh mạch trụ.",
+			"drains": "Gan tay và các ngón tay."
+		},
+		"femoral": {
+			"from": "Động mạch chậu ngoài đổi tên khi đi dưới dây chằng bẹn, tại điểm giữa bẹn (giữa khớp mu và điểm nhô ra trước nhất của xương chậu); đi xuống qua tam giác đùi (thần kinh, động mạch, tĩnh mạch, từ ngoài vào trong) và ống cơ khép, qua lỗ gân cơ khép để trở thành động mạch khoeo.",
+			"supplies": "Đùi: động mạch đùi sâu (phần lớn các cơ đùi và xương đùi), các động mạch mũ đùi (khớp hông), và các nhánh nhỏ đến da vùng bẹn và bụng dưới.",
+			"injury": "Mạch bẹn; động mạch được chọc kim để chụp mạch và thông tim. Thường bị tắc trong ống cơ khép, nhất là ở người hút thuốc: đau bắp chân khi đi bộ (đau cách hồi)."
+		},
+		"femoral_trunk": {
+			"from": "Động mạch chậu ngoài dưới dây chằng bẹn, đi xuống đùi đến lỗ gân cơ khép.",
+			"supplies": "Động mạch đùi sâu và đùi; rồi đến động mạch khoeo."
+		},
+		"deep_femoral": {
+			"from": "Mặt sau động mạch đùi, 4 cm dưới dây chằng, đi xuống phía sau nó giữa cơ lược và cơ khép dài.",
+			"supplies": "Phần lớn đùi: các cơ khép, các cơ đùi sau (các động mạch xuyên) và xương đùi, cùng với các động mạch mũ đùi.",
+			"injury": "Giữ cho chân sống khi động mạch đùi bị tắc ở thấp hơn; chảy máu nhiều trong gãy thân xương đùi."
+		},
+		"circumflex_femoral": {
+			"from": "Động mạch đùi sâu (đôi khi là động mạch đùi), vòng quanh cổ xương đùi: động mạch mũ đùi trong chạy ra sau giữa cơ lược và cơ thắt lưng chậu, động mạch mũ đùi ngoài chạy ra ngoài dưới cơ may.",
+			"supplies": "Khớp hông và chỏm và cổ xương đùi (chủ yếu là động mạch mũ đùi trong, qua các động mạch mạc giữ đi lên dọc cổ xương đùi); động mạch mũ đùi ngoài cấp máu cho cơ tứ đầu đùi và gối (nhánh xuống).",
+			"injury": "Gãy cổ xương đùi có di lệch làm rách các động mạch mạc giữ, và chỏm xương đùi có thể bị hoại tử (hoại tử vô mạch), vì vậy ở người cao tuổi chỏm thường được thay thế thay vì cố định bằng vít."
+		},
+		"perforating_a": {
+			"from": "Động mạch đùi sâu, ba hoặc bốn nhánh xuyên qua cơ khép lớn sát xương đùi.",
+			"supplies": "Các cơ đùi sau và mặt sau đùi, và thân xương đùi."
+		},
+		"superficial_femoral_br": {
+			"from": "Động mạch đùi ngay dưới dây chằng bẹn, các nhánh nhỏ đi lên vắt qua dây chằng và vào trong.",
+			"supplies": "Da bụng dưới (động mạch thượng vị nông) và da vùng bẹn và cơ quan sinh dục ngoài (các động mạch thẹn ngoài)."
+		},
+		"femoral_v": {
+			"from": "Tĩnh mạch khoeo đổi tên ở lỗ gân cơ khép, đi lên ống cơ khép phía sau động mạch và qua tam giác đùi ở phía trong động mạch, trở thành tĩnh mạch chậu ngoài dưới dây chằng bẹn. Nó nhận tĩnh mạch đùi sâu và tĩnh mạch hiển lớn.",
+			"drains": "Toàn bộ chân.",
+			"injury": "Huyết khối tĩnh mạch sâu lan đến nó là loại dễ trôi lên phổi nhất. Được dùng để đặt đường truyền tĩnh mạch trung tâm trong cấp cứu, ngay phía trong mạch đập động mạch đùi."
+		},
+		"deep_femoral_v": {
+			"from": "Các tĩnh mạch xuyên và tĩnh mạch mũ của đùi, đổ vào tĩnh mạch đùi ngay dưới bẹn.",
+			"drains": "Vùng sâu của đùi."
+		},
+		"great_saphenous": {
+			"from": "Đầu trong của cung tĩnh mạch mu chân, phía trước mắt cá trong, đi lên mặt trong cẳng chân, cách xương bánh chè một bàn tay về phía sau, rồi lên mặt trong đùi, qua lỗ tĩnh mạch hiển trong mạc để đổ vào tĩnh mạch đùi, 4 cm dưới dây chằng bẹn.",
+			"drains": "Da mặt trong cẳng chân và đùi, bụng dưới và cơ quan sinh dục ngoài (qua các nhánh của nó ở vùng bẹn).",
+			"injury": "Tĩnh mạch dài nhất cơ thể, được lấy làm mảnh ghép trong phẫu thuật bắc cầu mạch vành. Van suy yếu trong nó gây giãn tĩnh mạch. Ở mắt cá có thể bộc lộ nó để tạo đường truyền cấp cứu; thần kinh hiển chạy cạnh nó."
+		},
+		"circumflex_femoral_v": {
+			"from": "Vòng quanh cổ xương đùi cùng các động mạch, đổ vào tĩnh mạch đùi sâu hoặc tĩnh mạch đùi.",
+			"drains": "Vùng hông."
+		},
+		"external_pudendal_v": {
+			"from": "Cơ quan sinh dục ngoài và vùng bẹn, đổ vào tĩnh mạch hiển lớn gần đoạn cuối.",
+			"drains": "Da cơ quan sinh dục ngoài và bụng dưới."
+		},
+		"superficial_epigastric_v": {
+			"from": "Phần dưới thành bụng, đổ vào tĩnh mạch hiển lớn ở lỗ tĩnh mạch hiển.",
+			"drains": "Da bụng dưới; thông với các tĩnh mạch ngực và, qua rốn, với hệ cửa."
+		},
+		"perforating_v": {
+			"from": "Các tĩnh mạch ngắn xuyên qua mạc sâu từ các tĩnh mạch nông (hệ hiển lớn và hiển bé) đến các tĩnh mạch sâu, có van chỉ cho máu chảy vào trong.",
+			"drains": "Máu từ các tĩnh mạch nông vào các tĩnh mạch sâu.",
+			"injury": "Các tĩnh mạch xuyên bị hở van đẩy máu ra ngoài và gây giãn tĩnh mạch và loét chân."
+		},
+		"popliteal_a": {
+			"from": "Động mạch đùi đổi tên ở lỗ gân cơ khép, đi thẳng xuống mặt sau gối, là cấu trúc sâu nhất trong hố khoeo (động mạch, tĩnh mạch, thần kinh, từ sâu ra nông), chia ở bờ dưới cơ khoeo thành động mạch chày trước và chày sau.",
+			"supplies": "Khớp gối (năm động mạch gối) và các cơ bắp chân (các động mạch bắp chân).",
+			"injury": "Mạch đập của nó khó sờ thấy. Phình động mạch ở đây là loại thường gặp nhất ở các chi và có thể bị huyết khối, cắt đứt nguồn máu đến cẳng chân. Bị rách trong trật khớp gối."
+		},
+		"genicular_a": {
+			"from": "Động mạch khoeo: các đôi trên và dưới (trong và ngoài) vòng quanh gối, và động mạch gối giữa đi vào khớp; chúng gặp nhau thành một mạng lưới trên xương bánh chè (mạng mạch bánh chè), cùng với động mạch gối xuống từ động mạch đùi.",
+			"supplies": "Khớp gối, các dây chằng chéo (động mạch gối giữa) và xương bánh chè; một đường vòng quanh động mạch khoeo khi gối gập."
+		},
+		"anterior_tibial": {
+			"from": "Nhánh tận nhỏ hơn của động mạch khoeo, chạy ra trước qua một khe ở bờ trên màng gian cốt, đi xuống mặt trước màng giữa cơ chày trước và cơ duỗi ngón cái dài, qua cổ chân để trở thành động mạch mu chân.",
+			"supplies": "Mặt trước cẳng chân (khoang duỗi) và cổ chân.",
+			"injury": "Khoang của nó (mặt trước cẳng chân) là khoang hay bị hội chứng chèn ép khoang nhất sau gãy xương cẳng chân. Dấu hiệu sớm là đau dữ dội, tăng lên khi kéo căng các ngón chân; mạch thường vẫn sờ thấy."
+		},
+		"post_tibial": {
+			"from": "Nhánh tận lớn hơn của động mạch khoeo, đi xuống mặt sau bắp chân dưới cơ dép cùng thần kinh chày, phía sau mắt cá trong giữa các gân gấp (thần kinh nằm ngay phía sau nó), chia dưới mạc giữ gân gấp thành động mạch gan chân trong và động mạch gan chân ngoài.",
+			"supplies": "Mặt sau bắp chân (và, qua động mạch mác, mặt ngoài bắp chân), gót (các nhánh gót) và lòng bàn chân.",
+			"injury": "Sờ thấy ở khoảng giữa mắt cá trong và gân gót (Achilles); một trong hai mạch ở bàn chân được kiểm tra ở người đái tháo đường và người hút thuốc."
+		},
+		"post_tibial_trunk": {
+			"from": "Động mạch khoeo dưới cơ khoeo, đi xuống bắp chân đến phía sau mắt cá trong.",
+			"supplies": "Bắp chân, rồi đến các động mạch gan chân."
+		},
+		"calcaneal_pt": {
+			"from": "Động mạch chày sau ngay trên cổ chân, chạy ra sau đến gót.",
+			"supplies": "Đệm gót và da gót chân.",
+			"injury": "Khi động mạch chày sau bị bệnh, loét gót chân khó lành."
+		},
+		"fibular_a": {
+			"from": "Động mạch chày sau ngay dưới gối, đi xuống mặt sau bắp chân sát xương mác dưới cơ gấp ngón cái dài, tận cùng bằng các nhánh gót đến phía ngoài gót.",
+			"supplies": "Mặt ngoài bắp chân (các cơ mác, xuyên qua vách), xương mác và phía ngoài gót; một nhánh xuyên cấp máu cho mặt trước cổ chân.",
+			"injury": "Thường là động mạch cuối cùng còn thông ở chân của người đái tháo đường; vạt xương mác dùng để tái tạo xương hàm được nâng lên trên cuống động mạch này."
+		},
+		"dorsalis_pedis": {
+			"from": "Động mạch chày trước đổi tên ở cổ chân, đi trên mu bàn chân ngay phía ngoài gân cơ duỗi ngón cái dài, giữa hai xương đốt bàn chân đầu tiên (động mạch gan chân sâu) để khép kín cung gan chân.",
+			"supplies": "Mu bàn chân (các động mạch cổ chân ngoài và động mạch cung, các động mạch đốt bàn mu chân và mu ngón chân) và cung gan chân.",
+			"injury": "Mạch còn lại ở bàn chân, sờ thấy trên mu bàn chân cạnh gân ngón chân cái; ở một số người khỏe mạnh hoàn toàn không sờ thấy."
+		},
+		"dp_trunk": {
+			"from": "Động mạch chày trước ở cổ chân, đi trên mu bàn chân.",
+			"supplies": "Cho ra động mạch cổ chân ngoài và động mạch cung, rồi lặn xuống lòng bàn chân."
+		},
+		"lateral_tarsal": {
+			"from": "Động mạch mu chân gần cổ chân, chạy ra ngoài dưới cơ duỗi các ngón chân ngắn.",
+			"supplies": "Các xương cổ chân phía ngoài và cơ duỗi các ngón chân ngắn."
+		},
+		"arcuate_a": {
+			"from": "Động mạch mu chân ở nền các xương đốt bàn chân, uốn cong ra ngoài vắt qua chúng; các động mạch đốt bàn mu chân của nó chạy đến các kẽ ngón chân và chia thành các động mạch mu ngón chân.",
+			"supplies": "Mu bàn chân và mu các ngón chân."
+		},
+		"deep_plantar_a": {
+			"from": "Đoạn tận của động mạch mu chân, đi thẳng xuống giữa xương đốt bàn chân thứ nhất và thứ hai vào lòng bàn chân.",
+			"supplies": "Khép kín cung gan chân, nối với động mạch gan chân ngoài, và cấp máu cho ngón chân cái."
+		},
+		"plantar": {
+			"from": "Động mạch chày sau chia dưới mạc giữ gân gấp phía sau mắt cá trong: động mạch gan chân trong dọc phía trong lòng bàn chân, động mạch gan chân ngoài băng ngang sang phía ngoài rồi uốn cong trở vào trong thành cung gan chân, được động mạch gan chân sâu từ mu bàn chân nối vào.",
+			"supplies": "Lòng bàn chân và các ngón chân: cung gan chân cho ra các động mạch gan đốt bàn chân, chia thành các động mạch ngón chân.",
+			"injury": "Lòng bàn chân được cấp máu từ động mạch chày sau, nên khi động mạch này bị tắc (như thường gặp trong đái tháo đường), các vết loét ở lòng bàn chân lành kém."
+		},
+		"medial_plantar_a": {
+			"from": "Động mạch chày sau dưới mạc giữ gân gấp, nhánh nhỏ hơn, dọc phía trong lòng bàn chân dưới cơ dạng ngón cái.",
+			"supplies": "Phía trong lòng bàn chân và ngón chân cái."
+		},
+		"lateral_plantar_a": {
+			"from": "Động mạch chày sau, nhánh lớn hơn, chạy chéo qua lòng bàn chân đến nền xương đốt bàn chân thứ năm, rồi uốn cong vào trong thành cung gan chân.",
+			"supplies": "Phía ngoài lòng bàn chân và các ngón chân nhỏ; cung gan chân."
+		},
+		"plantar_arch": {
+			"from": "Động mạch gan chân ngoài uốn cong băng qua nền các xương đốt bàn chân, được động mạch gan chân sâu khép kín; bốn động mạch gan đốt bàn chân chạy ra trước, nối với các động mạch phía mu (các nhánh xuyên) và chia thành các động mạch gan ngón chân chung và riêng.",
+			"supplies": "Các ngón chân và phần trước lòng bàn chân."
+		},
+		"popliteal_v": {
+			"from": "Tĩnh mạch chày trước và chày sau hợp lại ở bờ dưới cơ khoeo, đi lên qua hố khoeo giữa động mạch (ở sâu) và thần kinh chày (ở nông), trở thành tĩnh mạch đùi ở lỗ gân cơ khép. Nó nhận tĩnh mạch hiển bé.",
+			"drains": "Toàn bộ chân dưới gối.",
+			"injury": "Một trong các tĩnh mạch sâu được kiểm tra bằng siêu âm để tìm cục máu đông (huyết khối tĩnh mạch sâu); kén Baker có thể chèn ép nó."
+		},
+		"small_saphenous": {
+			"from": "Đầu ngoài của cung tĩnh mạch mu chân, phía sau mắt cá ngoài, đi lên đường giữa bắp chân cùng thần kinh bắp chân, xuyên qua mạc để tận cùng ở tĩnh mạch khoeo phía sau gối.",
+			"drains": "Da phía ngoài bàn chân và mặt sau bắp chân.",
+			"injury": "Van suy yếu của nó gây giãn tĩnh mạch ở mặt sau bắp chân; thần kinh bắp chân bên cạnh có nguy cơ bị tổn thương khi rút bỏ tĩnh mạch."
+		},
+		"deep_leg_v": {
+			"from": "Các cặp tĩnh mạch đi dọc các động mạch chày trước, chày sau và mác, từ bàn chân đi lên hợp lại thành tĩnh mạch khoeo; có van, và được bơm cơ bắp chân ép rỗng máu sau mỗi bước đi.",
+			"drains": "Vùng sâu bắp chân và bàn chân.",
+			"injury": "Nơi huyết khối tĩnh mạch sâu thường bắt đầu (ở bắp chân, sau bất động, phẫu thuật, chuyến bay dài hoặc khi dùng thuốc tránh thai); cục máu đông phát triển lên quá gối có thể trôi lên phổi."
+		},
+		"genicular_v": {
+			"from": "Vòng quanh gối cùng các động mạch gối, đổ vào tĩnh mạch khoeo.",
+			"drains": "Khớp gối."
+		},
+		"dorsal_venous_arch": {
+			"from": "Các tĩnh mạch mu ngón chân và mu đốt bàn chân hợp lại thành một cung vắt qua các xương đốt bàn chân trên mu bàn chân; đầu trong của nó trở thành tĩnh mạch hiển lớn, đầu ngoài thành tĩnh mạch hiển bé.",
+			"drains": "Các ngón chân và mu bàn chân.",
+			"injury": "Nhìn thấy được trên mu bàn chân và được dùng để đặt kim luồn khi không dùng được tĩnh mạch ở tay."
+		},
+		"plantar_v": {
+			"from": "Các tĩnh mạch gan ngón chân và gan đốt bàn chân đổ vào một cung gan chân sâu, rồi các tĩnh mạch gan chân trong và ngoài phía sau mắt cá trong đổ vào các tĩnh mạch chày sau.",
+			"drains": "Lòng bàn chân.",
+			"injury": "Đám rối tĩnh mạch gan chân là một cái bơm: bị ép sau mỗi bước đi, nó đẩy máu lên chân, một lý do khiến đi bộ giúp phòng ngừa huyết khối tĩnh mạch sâu."
+		}
+	}
+}

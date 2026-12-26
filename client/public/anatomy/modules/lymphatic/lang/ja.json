@@ -1,0 +1,1598 @@
+{
+	"ui": {
+		"canvas_aria": "3D のリンパ系。ドラッグで回転、スクロールかピンチでズーム、リンパ節群をクリックで選択します。",
+		"loading_name": "リンパ系",
+		"sub": "全身のリンパ節を覚えよう",
+		"review_hint": "リンパ節や臓器をクリックすると名前が出ます。",
+		"voice_title": "音声コマンド（V）、英語のみ。部位を言います。たとえば「neck」「left armpit」「abdomen」「whole body」。",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "すべて",
+		"layer_2_title": "",
+		"xray_title": "すべてを透かして、その下のリンパ節をクリックします（X）",
+		"peel_title": "リンパ節群をクリックすると隠れて、その下にあるものが見えます。Shift クリックでも同じです。",
+		"bones_btn": "周囲",
+		"bones_title": "リンパ節のまわりの骨格、臓器、血管の表示を切り替えます（B）",
+		"view_hint_narrow": "ズームはカメラを動かすだけで、クイズはそのまま続きます。X線で手前に何があってもリンパ節をタップできます。非表示モードではタップしたリンパ節が隠れます。",
+		"bones": "リンパ",
+		"set_names": "主要 37",
+		"set_all": "全 109",
+		"set_hint_names": "解剖学の授業で名前を覚える 37 の部分：脾臓、胸腺、扁桃、胸管と乳び槽、首、わきの下、胸、腹、骨盤、鼡径部のリンパ節群。群のどのメンバーもその群として数えます。",
+		"set_hint_all": "モデルのすべてのリンパ節群、臓器、管、全部で 109 を 1 つずつ出題します。",
+		"find_bone": "リンパ節群を探す",
+		"search_ph": "例：腋窩、鼡径、脾臓",
+		"what_all": "全 109 に切り替える",
+		"what_names": "主要 37 に切り替える",
+		"ctx_organ": "これは{name}で、周囲の一部です。その横のリンパ節がリンパ系です。",
+		"ctx_other": "これはリンパ系の一部ではありません。",
+		"thats_the_reveal": "これが{name}です。光っている部分をクリックしてください。",
+		"zoom_axilla": "わきの下",
+		"zoom_elbow": "腕と肘",
+		"zoom_groin": "鼡径部",
+		"zoom_knee": "膝と脚",
+		"zoom_face": "頭",
+		"zoom_organs": "臓器と管",
+		"one_axilla": [
+			"左のわきの下",
+			"右のわきの下"
+		],
+		"one_elbow": [
+			"左の腕と肘",
+			"右の腕と肘"
+		],
+		"one_groin": [
+			"左の鼡径部",
+			"右の鼡径部"
+		],
+		"one_knee": [
+			"左の膝と脚",
+			"右の膝と脚"
+		],
+		"voice_listening": "聞いています…「neck」「left armpit」「abdomen」「whole body」と言ってください",
+		"study_meta": "{i} / {n} · ← → で移動、リンパ節をクリック、Esc で解除",
+		"peek_meta": "主要セットにはありません：出題されるには「リンパ」を全 109 にしてください · ← → でリストに戻る",
+		"no_bones": "この選択には何もありません",
+		"reveal_eyebrow": "ここです。光っている部分をクリック",
+		"hint_study": "矢印でリンパ節群を順に見るか、クリックして名前、流れ込むもの、リンパの次の行き先を見ます。Esc で選択を解除します。採点はありません。",
+		"hint_practice": "リンパ節群をひとつずつ見つけます。間違えたものは、正解するまで数問後にまた出ます。リンパ節は小さいので、少し横をクリックしても当たります。深いリンパ節は周囲の後ろにあります：X線を使うか周囲を隠してください（B）。",
+		"hint_test": "すべてのリンパ節群を 1 回ずつ、時間を計って、助けなしで。ベストスコアはこのブラウザに保存されます。",
+		"hints_hint_on": "名前に場所と流れ込むものが付きます。たとえば「頸静脈二腹筋リンパ節（扁桃のリンパ節、下顎角の下）」。",
+		"hints_hint_off": "解剖学の名前だけ。たとえば「頸静脈二腹筋リンパ節」「浅鼡径リンパ節」。",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> ズーム（もう一度で左、さらに右）· <kbd>Esc</kbd> 選択解除、次にズームアウト · <kbd>V</kbd> 音声コマンド · <kbd>H</kbd> ヒント · <kbd>X</kbd> X線 · <kbd>B</kbd> 骨 · <kbd>C</kbd> すっきり表示 · <kbd>R</kbd> 表示をリセット",
+		"peel_on": "非表示モードオン：リンパ節群をクリックすると隠れます。",
+		"layer_toast": [
+			"すべて",
+			"",
+			""
+		],
+		"receives": "流れ込むもの：",
+		"to": "行き先：",
+		"role": "役割："
+	},
+	"units": {
+		"spleen": [
+			"脾臓（血液のフィルター、左の肋骨の下）",
+			"脾臓"
+		],
+		"thymus": [
+			"胸腺（胸骨の後ろ、T細胞が成熟する場所、子どもでは大きい）",
+			"胸腺"
+		],
+		"tonsil": [
+			"口蓋扁桃（いわゆる扁桃腺、のどの奥）",
+			"口蓋扁桃"
+		],
+		"cisterna": [
+			"乳び槽（脚と腸のリンパが集まる袋）",
+			"乳び槽"
+		],
+		"thoracic_duct": [
+			"胸管（体の主要なリンパ管、左静脈角へ）",
+			"胸管"
+		],
+		"right_duct": [
+			"右リンパ本幹（頭、腕、胸の右側、右静脈角へ）",
+			"右リンパ本幹"
+		],
+		"lumbar_trunk": [
+			"腰リンパ本幹（腰リンパ節から乳び槽へ）",
+			"腰リンパ本幹"
+		],
+		"intestinal_trunk": [
+			"腸リンパ本幹（脂肪を含む白いリンパを腸から乳び槽へ）",
+			"腸リンパ本幹"
+		],
+		"occipital": [
+			"後頭リンパ節（後頭部、髪の生え際）",
+			"後頭リンパ節"
+		],
+		"mastoid": [
+			"乳突リンパ節（耳の後ろ、乳様突起の上）",
+			"乳突リンパ節"
+		],
+		"sup_parotid": [
+			"浅耳下腺リンパ節（耳の前の頬の腺の表面）",
+			"浅耳下腺リンパ節"
+		],
+		"preauricular": [
+			"耳介前リンパ節（耳のすぐ前）",
+			"耳介前リンパ節"
+		],
+		"infraauricular": [
+			"耳介下リンパ節（耳たぶの下）",
+			"耳介下リンパ節"
+		],
+		"intraparotid": [
+			"耳下腺内リンパ節（耳下腺の中）",
+			"耳下腺内リンパ節"
+		],
+		"nasolabial": [
+			"鼻唇リンパ節（鼻の横）",
+			"鼻唇リンパ節"
+		],
+		"buccinator": [
+			"頬筋リンパ節（頬の中、頬筋の上）",
+			"頬筋リンパ節"
+		],
+		"mandibular": [
+			"下顎リンパ節（顔面動脈が下顎を越える所）",
+			"下顎リンパ節"
+		],
+		"submental": [
+			"オトガイ下リンパ節（あごの下：下唇、あご先、舌先）",
+			"オトガイ下リンパ節"
+		],
+		"submandibular": [
+			"顎下リンパ節（下顎の下：顔、口、歯）",
+			"顎下リンパ節"
+		],
+		"sup_ant_cervical": [
+			"前浅頸リンパ節（前頸静脈に沿う、首の前）",
+			"前浅頸リンパ節"
+		],
+		"sup_lat_cervical": [
+			"外側浅頸リンパ節（外頸静脈に沿う）",
+			"外側浅頸リンパ節"
+		],
+		"pretracheal": [
+			"気管前リンパ節（気管の前）",
+			"気管前リンパ節"
+		],
+		"thyroid_nodes": [
+			"甲状腺リンパ節（甲状腺の上）",
+			"甲状腺リンパ節"
+		],
+		"paratracheal_c": [
+			"頸部の気管傍リンパ節（気管の横、反回神経に沿う）",
+			"頸部の気管傍リンパ節"
+		],
+		"jugulodigastric": [
+			"頸静脈二腹筋リンパ節（扁桃のリンパ節、下顎角の下）",
+			"頸静脈二腹筋リンパ節"
+		],
+		"lat_sup_jugular": [
+			"上外側頸静脈リンパ節（深頸リンパ節の上部の鎖）",
+			"上外側頸静脈リンパ節"
+		],
+		"inf_deep_lat_cervical": [
+			"下外側深頸リンパ節（深頸の下部の鎖、頸静脈肩甲舌骨筋リンパ節を含む）",
+			"下外側深頸リンパ節"
+		],
+		"ant_inf_jugular": [
+			"前下頸静脈リンパ節（深頸の下部の鎖、静脈の前）",
+			"前下頸静脈リンパ節"
+		],
+		"supraclavicular": [
+			"鎖骨上リンパ節（鎖骨の上、左のものはウィルヒョウのリンパ節）",
+			"鎖骨上リンパ節"
+		],
+		"retropharyngeal": [
+			"咽頭後リンパ節（のどの後ろ、脊椎の前）",
+			"咽頭後リンパ節"
+		],
+		"parasternal": [
+			"胸骨傍リンパ節（胸骨の横、内胸動静脈に沿う、乳房の内側）",
+			"胸骨傍リンパ節"
+		],
+		"intercostal": [
+			"肋間リンパ節（各肋間の後ろ寄り）",
+			"肋間リンパ節"
+		],
+		"prevertebral": [
+			"椎前リンパ節（胸椎の前）",
+			"椎前リンパ節"
+		],
+		"sup_diaphragmatic": [
+			"上横隔リンパ節（横隔膜の上面）",
+			"上横隔リンパ節"
+		],
+		"inf_diaphragmatic": [
+			"下横隔リンパ節（横隔膜の下、下横隔動脈に沿う）",
+			"下横隔リンパ節"
+		],
+		"brachiocephalic_n": [
+			"腕頭リンパ節（心臓の上の大静脈の前）",
+			"腕頭リンパ節"
+		],
+		"prepericardial": [
+			"心膜前リンパ節（心膜の前、胸骨の後ろ）",
+			"心膜前リンパ節"
+		],
+		"lat_pericardial": [
+			"外側心膜リンパ節（心膜の横、横隔神経に沿う）",
+			"外側心膜リンパ節"
+		],
+		"paratracheal_t": [
+			"胸部の気管傍リンパ節（分岐部より上の気管の両側）",
+			"胸部の気管傍リンパ節"
+		],
+		"juxtaoesophageal": [
+			"食道傍リンパ節（食道に沿う）",
+			"食道傍リンパ節"
+		],
+		"lig_arteriosum_n": [
+			"動脈管索リンパ節（大動脈弓の下）",
+			"動脈管索リンパ節"
+		],
+		"azygos_arch_n": [
+			"奇静脈弓リンパ節（奇静脈が弓を描いて大静脈に入る所）",
+			"奇静脈弓リンパ節"
+		],
+		"sup_tracheobronchial": [
+			"上気管気管支リンパ節（気管と各気管支の間の角）",
+			"上気管気管支リンパ節"
+		],
+		"inf_tracheobronchial": [
+			"下気管気管支リンパ節（気管分岐下リンパ節、気管の分岐部の下）",
+			"下気管気管支リンパ節"
+		],
+		"intrapulmonary": [
+			"肺内リンパ節（肺の中、気管支に沿う、大人では都会のすすで黒い）",
+			"肺内リンパ節"
+		],
+		"precaval": [
+			"大静脈前リンパ節（下大静脈の前）",
+			"大静脈前リンパ節"
+		],
+		"lat_caval": [
+			"大静脈外側リンパ節（下大静脈の右）",
+			"大静脈外側リンパ節"
+		],
+		"retrocaval": [
+			"大静脈後リンパ節（下大静脈の後ろ）",
+			"大静脈後リンパ節"
+		],
+		"intermediate_lumbar": [
+			"中間腰リンパ節（大動脈と大静脈の間）",
+			"中間腰リンパ節"
+		],
+		"preaortic": [
+			"大動脈前リンパ節（大動脈の前、腸への枝の周り）",
+			"大動脈前リンパ節"
+		],
+		"lat_aortic": [
+			"大動脈外側リンパ節（大動脈の左、左の精巣と腎臓）",
+			"大動脈外側リンパ節"
+		],
+		"retroaortic": [
+			"大動脈後リンパ節（大動脈の後ろ）",
+			"大動脈後リンパ節"
+		],
+		"inf_epigastric_n": [
+			"下腹壁リンパ節（下腹壁の下腹壁動静脈に沿う）",
+			"下腹壁リンパ節"
+		],
+		"coeliac": [
+			"腹腔リンパ節（腹腔動脈の周り、胃、肝臓、脾臓、膵臓の最後のフィルター）",
+			"腹腔リンパ節"
+		],
+		"right_gastric_n": [
+			"右胃リンパ節（胃の小弯に沿う）",
+			"右胃リンパ節"
+		],
+		"right_gastroomental_n": [
+			"右胃大網リンパ節（胃の大弯に沿う）",
+			"右胃大網リンパ節"
+		],
+		"pyloric": [
+			"幽門リンパ節（胃の出口の周り：幽門上、幽門下、幽門後）",
+			"幽門リンパ節"
+		],
+		"sup_pancreatic": [
+			"上膵リンパ節（膵臓の上縁、脾動脈に沿う）",
+			"上膵リンパ節"
+		],
+		"inf_pancreatic": [
+			"下膵リンパ節（膵臓の下縁に沿う）",
+			"下膵リンパ節"
+		],
+		"sup_pancreaticoduodenal": [
+			"上膵十二指腸リンパ節（膵頭と十二指腸の間）",
+			"上膵十二指腸リンパ節"
+		],
+		"splenic_n": [
+			"脾リンパ節（脾門）",
+			"脾リンパ節"
+		],
+		"cystic": [
+			"胆嚢リンパ節（胆嚢頸、外科医の目印、ルンドのリンパ節）",
+			"胆嚢リンパ節"
+		],
+		"central_sma": [
+			"中心上腸間膜リンパ節（腸間膜根、動脈の起始の周り）",
+			"中心上腸間膜リンパ節"
+		],
+		"juxtaintestinal": [
+			"腸傍腸間膜リンパ節（小腸の近くの腸間膜に散らばる）",
+			"腸傍腸間膜リンパ節"
+		],
+		"ileocolic": [
+			"回結腸リンパ節（盲腸へ向かう回結腸動脈に沿う）",
+			"回結腸リンパ節"
+		],
+		"precaecal": [
+			"盲腸前リンパ節（盲腸の前）",
+			"盲腸前リンパ節"
+		],
+		"retrocaecal": [
+			"盲腸後リンパ節（盲腸の後ろ）",
+			"盲腸後リンパ節"
+		],
+		"appendicular": [
+			"虫垂リンパ節（虫垂間膜の中）",
+			"虫垂リンパ節"
+		],
+		"right_colic_n": [
+			"右結腸リンパ節（右結腸動脈に沿う、上行結腸）",
+			"右結腸リンパ節"
+		],
+		"middle_colic_n": [
+			"中結腸リンパ節（中結腸動脈に沿う、横行結腸）",
+			"中結腸リンパ節"
+		],
+		"paracolic_sma": [
+			"結腸傍リンパ節（右と横行結腸の内側の縁に沿う）",
+			"結腸傍上腸間膜リンパ節"
+		],
+		"left_colic_n": [
+			"左結腸リンパ節（左結腸動脈に沿う、下行結腸）",
+			"左結腸リンパ節"
+		],
+		"sigmoid_n": [
+			"S状結腸リンパ節（S状結腸間膜の中）",
+			"S状結腸リンパ節"
+		],
+		"medial_common_iliac": [
+			"内側総腸骨リンパ節（2本の総腸骨動脈の間の角）",
+			"内側総腸骨リンパ節"
+		],
+		"lateral_common_iliac": [
+			"外側総腸骨リンパ節（総腸骨動脈の外側、大腰筋の上）",
+			"外側総腸骨リンパ節"
+		],
+		"intermediate_common_iliac": [
+			"中間総腸骨リンパ節（総腸骨動静脈の後ろ）",
+			"中間総腸骨リンパ節"
+		],
+		"subaortic": [
+			"大動脈下リンパ節（大動脈の分岐部のすぐ下、岬角）",
+			"大動脈下リンパ節"
+		],
+		"median_sacral_n": [
+			"正中仙骨リンパ節（仙骨の前面、正中仙骨動脈に沿う）",
+			"正中仙骨リンパ節"
+		],
+		"medial_external_iliac": [
+			"内側外腸骨リンパ節（外腸骨静脈の内側）",
+			"内側外腸骨リンパ節"
+		],
+		"intermediate_external_iliac": [
+			"中間外腸骨リンパ節（外腸骨動脈と静脈の間）",
+			"中間外腸骨リンパ節"
+		],
+		"lacunar": [
+			"裂孔リンパ節（鼡径靱帯のすぐ内側、内側のものはクロケのリンパ節）",
+			"裂孔リンパ節"
+		],
+		"obturator": [
+			"閉鎖リンパ節（骨盤の側壁で閉鎖神経に沿う）",
+			"閉鎖リンパ節"
+		],
+		"sup_gluteal_n": [
+			"上殿リンパ節（上殿動脈、大坐骨切痕の内側）",
+			"上殿リンパ節"
+		],
+		"inf_gluteal_n": [
+			"下殿リンパ節（下殿動脈）",
+			"下殿リンパ節"
+		],
+		"lat_sacral_n": [
+			"外側仙骨リンパ節（仙骨孔の横、外側仙骨動脈に沿う）",
+			"外側仙骨リンパ節"
+		],
+		"prevesical": [
+			"膀胱前リンパ節（膀胱の前）",
+			"膀胱前リンパ節"
+		],
+		"postvesical": [
+			"膀胱後リンパ節（膀胱の後ろ）",
+			"膀胱後リンパ節"
+		],
+		"lat_vesical": [
+			"外側膀胱リンパ節（膀胱の横）",
+			"外側膀胱リンパ節"
+		],
+		"pararectal": [
+			"直腸傍リンパ節（直腸の横、その間膜の中）",
+			"直腸傍リンパ節"
+		],
+		"apical_axillary": [
+			"上腋窩リンパ節（わきの下の頂上、すべてがここを通る）",
+			"上腋窩リンパ節"
+		],
+		"central_axillary": [
+			"中心腋窩リンパ節（わきの下の脂肪の中、触れることができる）",
+			"中心腋窩リンパ節"
+		],
+		"lateral_axillary": [
+			"外側（上腕）腋窩リンパ節（腋窩静脈に沿う、腕）",
+			"外側腋窩リンパ節"
+		],
+		"anterior_axillary": [
+			"前（胸筋）腋窩リンパ節（大胸筋の後ろ、乳房の大部分）",
+			"前腋窩リンパ節"
+		],
+		"posterior_axillary": [
+			"後（肩甲下）腋窩リンパ節（肩甲下動静脈に沿う、背中）",
+			"後腋窩リンパ節"
+		],
+		"interpectoral": [
+			"胸筋間リンパ節（ロッターのリンパ節、2つの胸筋の間）",
+			"胸筋間リンパ節"
+		],
+		"infraclavicular": [
+			"鎖骨下リンパ節（三角筋胸筋リンパ節、鎖骨の下で橈側皮静脈に沿う）",
+			"鎖骨下リンパ節"
+		],
+		"brachial": [
+			"上腕リンパ節（上腕の上腕動静脈に沿う）",
+			"上腕リンパ節"
+		],
+		"cubital_n": [
+			"肘リンパ節（深部、肘で上腕動脈の横）",
+			"肘リンパ節"
+		],
+		"supratrochlear": [
+			"滑車上リンパ節（肘の内側のすぐ上、尺側皮静脈に沿う、手と前腕）",
+			"滑車上リンパ節"
+		],
+		"superomedial_inguinal": [
+			"上内側浅鼡径リンパ節（外陰部、会陰、下腹壁）",
+			"上内側浅鼡径リンパ節"
+		],
+		"superolateral_inguinal": [
+			"上外側浅鼡径リンパ節（殿部と下腹壁の側面）",
+			"上外側浅鼡径リンパ節"
+		],
+		"inferior_inguinal": [
+			"下浅鼡径リンパ節（大伏在静脈に沿う、脚全体の皮膚）",
+			"下浅鼡径リンパ節"
+		],
+		"proximal_deep_inguinal": [
+			"近位深鼡径リンパ節（最も高い位置、大腿管の中：クロケのリンパ節）",
+			"近位深鼡径リンパ節"
+		],
+		"intermediate_deep_inguinal": [
+			"中間深鼡径リンパ節（大腿静脈の横）",
+			"中間深鼡径リンパ節"
+		],
+		"sup_popliteal": [
+			"浅膝窩リンパ節（小伏在静脈の終わり、かかとと足の外側）",
+			"浅膝窩リンパ節"
+		],
+		"deep_popliteal": [
+			"深膝窩リンパ節（膝窩動静脈の周り、脚の深部）",
+			"深膝窩リンパ節"
+		],
+		"ant_tibial_n": [
+			"前脛骨リンパ節（骨間膜の上、前脛骨動静脈とともに）",
+			"前脛骨リンパ節"
+		],
+		"post_tibial_n": [
+			"後脛骨リンパ節（ふくらはぎの後脛骨動静脈に沿う）",
+			"後脛骨リンパ節"
+		],
+		"fibular_n": [
+			"腓骨リンパ節（腓骨動静脈に沿う）",
+			"腓骨リンパ節"
+		]
+	},
+	"groups": {
+		"spleen": [
+			"脾臓（血液のフィルター、左の肋骨の下）",
+			"脾臓"
+		],
+		"thymus": [
+			"胸腺（胸骨の後ろ、T細胞が成熟する場所、子どもでは大きい）",
+			"胸腺"
+		],
+		"tonsil": [
+			"口蓋扁桃（いわゆる扁桃腺、のどの奥）",
+			"口蓋扁桃"
+		],
+		"cisterna": [
+			"乳び槽（脚と腸のリンパが集まる袋）",
+			"乳び槽"
+		],
+		"thoracic_duct": [
+			"胸管（体の主要なリンパ管、左静脈角へ）",
+			"胸管"
+		],
+		"right_duct": [
+			"右リンパ本幹（頭、腕、胸の右側、右静脈角へ）",
+			"右リンパ本幹"
+		],
+		"lumbar_trunks": [
+			"腰リンパ本幹（脚、骨盤、腎臓のリンパを乳び槽へ運ぶ）",
+			"腰リンパ本幹"
+		],
+		"intestinal_trunk": [
+			"腸リンパ本幹（脂肪を含む白いリンパを腸から乳び槽へ）",
+			"腸リンパ本幹"
+		],
+		"occipital": [
+			"後頭リンパ節（後頭部、髪の生え際）",
+			"後頭リンパ節"
+		],
+		"mastoid": [
+			"乳突リンパ節（耳の後ろ、乳様突起の上）",
+			"乳突リンパ節"
+		],
+		"parotid": [
+			"耳下腺リンパ節（耳の前の頬の腺の中と表面）",
+			"耳下腺リンパ節"
+		],
+		"facial": [
+			"顔面リンパ節（頬を横切る顔面静脈に沿う）",
+			"顔面リンパ節"
+		],
+		"submental": [
+			"オトガイ下リンパ節（あごの下：下唇、あご先、舌先）",
+			"オトガイ下リンパ節"
+		],
+		"submandibular": [
+			"顎下リンパ節（下顎の下：顔、口、歯）",
+			"顎下リンパ節"
+		],
+		"superficial_cervical": [
+			"浅頸リンパ節（外頸静脈と首の前に沿う）",
+			"浅頸リンパ節"
+		],
+		"deep_ant_cervical": [
+			"前深頸リンパ節（喉頭、甲状腺、気管の周り）",
+			"前深頸リンパ節"
+		],
+		"deep_cervical": [
+			"深頸リンパ節（内頸静脈に沿う鎖、首の主な排出路）",
+			"外側深頸リンパ節"
+		],
+		"supraclavicular": [
+			"鎖骨上リンパ節（鎖骨の上、左のものはウィルヒョウのリンパ節）",
+			"鎖骨上リンパ節"
+		],
+		"retropharyngeal": [
+			"咽頭後リンパ節（のどの後ろ、脊椎の前）",
+			"咽頭後リンパ節"
+		],
+		"parasternal": [
+			"胸骨傍リンパ節（胸骨の横、内胸動静脈に沿う、乳房の内側）",
+			"胸骨傍リンパ節"
+		],
+		"intercostal": [
+			"肋間リンパ節（各肋間の後ろ寄り）",
+			"肋間リンパ節"
+		],
+		"parietal_thoracic": [
+			"胸壁のリンパ節（胸骨傍、肋間、椎前、横隔）",
+			"壁側胸リンパ節"
+		],
+		"diaphragmatic": [
+			"横隔リンパ節（横隔膜の両面）",
+			"横隔リンパ節"
+		],
+		"mediastinal": [
+			"縦隔リンパ節（心臓、大血管、食道の周り）",
+			"縦隔リンパ節"
+		],
+		"tracheobronchial": [
+			"気管気管支リンパ節（気管の分岐部、肺門リンパ節）",
+			"気管気管支リンパ節"
+		],
+		"intrapulmonary": [
+			"肺内リンパ節（肺の中、気管支に沿う、大人では都会のすすで黒い）",
+			"肺内リンパ節"
+		],
+		"lumbar": [
+			"腰リンパ節（大動脈傍：大動脈と大静脈に沿う）",
+			"腰リンパ節"
+		],
+		"inf_epigastric_n": [
+			"下腹壁リンパ節（下腹壁の下腹壁動静脈に沿う）",
+			"下腹壁リンパ節"
+		],
+		"coeliac": [
+			"腹腔リンパ節（腹腔動脈の周り、胃、肝臓、脾臓、膵臓の最後のフィルター）",
+			"腹腔リンパ節"
+		],
+		"gastric": [
+			"胃リンパ節（胃の弯曲と幽門に沿う）",
+			"胃リンパ節"
+		],
+		"pancreatic": [
+			"膵リンパ節（膵臓と十二指腸ループに沿う）",
+			"膵リンパ節"
+		],
+		"splenic_n": [
+			"脾リンパ節（脾門）",
+			"脾リンパ節"
+		],
+		"cystic": [
+			"胆嚢リンパ節（胆嚢頸、外科医の目印、ルンドのリンパ節）",
+			"胆嚢リンパ節"
+		],
+		"sma_nodes": [
+			"上腸間膜リンパ節（小腸と右の結腸）",
+			"上腸間膜リンパ節"
+		],
+		"ima_nodes": [
+			"下腸間膜リンパ節（左の結腸とS状結腸）",
+			"下腸間膜リンパ節"
+		],
+		"common_iliac": [
+			"総腸骨リンパ節（脚と骨盤のリンパが合流し、腰リンパ節へ向かう）",
+			"総腸骨リンパ節"
+		],
+		"external_iliac": [
+			"外腸骨リンパ節（深鼡径のリンパが上がる途中）",
+			"外腸骨リンパ節"
+		],
+		"internal_iliac": [
+			"内腸骨リンパ節（骨盤内臓と殿部）",
+			"内腸骨リンパ節"
+		],
+		"visceral_pelvic": [
+			"骨盤内臓リンパ節（膀胱と直腸の横）",
+			"骨盤内臓リンパ節"
+		],
+		"axillary": [
+			"腋窩リンパ節（わきの下：腕、乳房、胸壁を受ける5群）",
+			"腋窩リンパ節"
+		],
+		"interpectoral": [
+			"胸筋間リンパ節（ロッターのリンパ節、2つの胸筋の間）",
+			"胸筋間リンパ節"
+		],
+		"infraclavicular": [
+			"鎖骨下リンパ節（三角筋胸筋リンパ節、鎖骨の下で橈側皮静脈に沿う）",
+			"鎖骨下リンパ節"
+		],
+		"brachial": [
+			"上腕リンパ節（上腕の上腕動静脈に沿う）",
+			"上腕リンパ節"
+		],
+		"cubital": [
+			"肘リンパ節（肘の内側の上）",
+			"肘リンパ節"
+		],
+		"superficial_inguinal": [
+			"浅鼡径リンパ節（鼡径部の皮膚のすぐ下）",
+			"浅鼡径リンパ節"
+		],
+		"deep_inguinal": [
+			"深鼡径リンパ節（鼡径靱帯の下で大腿静脈の横）",
+			"深鼡径リンパ節"
+		],
+		"popliteal": [
+			"膝窩リンパ節（膝の後ろ）",
+			"膝窩リンパ節"
+		],
+		"leg_nodes": [
+			"下腿のリンパ節（脚の血管に沿う小さく一定しないリンパ節）",
+			"前脛骨・後脛骨・腓骨リンパ節"
+		]
+	},
+	"regions": {
+		"organs": "臓器と管",
+		"head": "頭頸部",
+		"torso": "体幹",
+		"arm": "腕",
+		"leg": "脚"
+	},
+	"subs": {
+		"lymphoid": "リンパ性器官",
+		"ducts": "リンパ本幹と管",
+		"headnodes": "頭",
+		"neck": "首",
+		"chest": "胸部",
+		"abdomen": "腹部",
+		"pelvis": "骨盤",
+		"axilla": "わきの下",
+		"armnodes": "腕と肘",
+		"groin": "鼡径部",
+		"legnodes": "膝と脚"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "右頭頂骨",
+		"b_parietal_bone_l": "左頭頂骨",
+		"b_frontal_bone": "前頭骨",
+		"b_occipital_bone": "後頭骨",
+		"b_sphenoid_bone": "蝶形骨",
+		"b_temporal_bone_r": "右側頭骨",
+		"b_ethmoid_bone": "篩骨",
+		"b_inferior_nasal_concha_bone_r": "右下鼻甲介",
+		"b_lacrimal_bone_r": "右涙骨",
+		"b_nasal_bone_r": "右鼻骨",
+		"b_maxilla_r": "右上顎骨",
+		"b_palatine_bone_r": "右口蓋骨",
+		"b_zygomatic_bone_r": "右頬骨",
+		"b_mandible": "下顎骨",
+		"b_hyoid_bone": "舌骨",
+		"b_malleus_r": "右ツチ骨",
+		"b_incus_r": "右キヌタ骨",
+		"b_stapes_r": "右アブミ骨",
+		"b_atlas_c1": "環椎（C1）",
+		"b_vertebra_c6": "第6頸椎",
+		"b_vertebra_c3": "第3頸椎",
+		"b_vertebra_c5": "第5頸椎",
+		"b_vertebra_c7": "第7頸椎",
+		"b_vertebra_c4": "第4頸椎",
+		"b_vertebra_t2": "第2胸椎",
+		"b_vertebra_t3": "第3胸椎",
+		"b_vertebra_t4": "第4胸椎",
+		"b_vertebra_t5": "第5胸椎",
+		"b_vertebra_t6": "第6胸椎",
+		"b_vertebra_t7": "第7胸椎",
+		"b_vertebra_t9": "第9胸椎",
+		"b_vertebra_t10": "第10胸椎",
+		"b_vertebra_t11": "第11胸椎",
+		"b_vertebra_t12": "第12胸椎",
+		"b_vertebra_t8": "第8胸椎",
+		"b_vertebra_t1": "第1胸椎",
+		"b_vertebra_l1": "第1腰椎",
+		"b_vertebra_l2": "第2腰椎",
+		"b_vertebra_l4": "第4腰椎",
+		"b_vertebra_l5": "第5腰椎",
+		"b_vertebra_l3": "第3腰椎",
+		"b_coccyx": "尾骨",
+		"b_fifth_rib_r": "右第5肋骨",
+		"b_first_rib_r": "右第1肋骨",
+		"b_fourth_rib_r": "右第4肋骨",
+		"b_second_rib_r": "右第2肋骨",
+		"b_seventh_rib_r": "右第7肋骨",
+		"b_sixth_rib_r": "右第6肋骨",
+		"b_third_rib_r": "右第3肋骨",
+		"b_eleventh_rib_r": "右第11肋骨",
+		"b_twelfth_rib_r": "右第12肋骨",
+		"b_eighth_rib_r": "右第8肋骨",
+		"b_ninth_rib_r": "右第9肋骨",
+		"b_tenth_rib_r": "右第10肋骨",
+		"b_manubrium_of_sternum": "胸骨柄",
+		"b_xiphoid_process": "剣状突起",
+		"b_body_of_sternum": "胸骨体",
+		"b_clavicle_r": "右鎖骨",
+		"b_humerus_r": "右上腕骨",
+		"b_patella_r": "右膝蓋骨",
+		"b_talus_r": "右距骨",
+		"b_calcaneus_r": "右踵骨",
+		"b_navicular_bone_r": "右舟状骨（足）",
+		"b_cuboid_bone_r": "右立方骨",
+		"b_intermediate_cuneiform_bone_r": "右中間楔状骨",
+		"b_lateral_cuneiform_bone_r": "右外側楔状骨",
+		"b_medial_cuneiform_bone_r": "右内側楔状骨",
+		"b_first_metatarsal_bone_r": "右第1中足骨",
+		"b_fifth_metatarsal_bone_r": "右第5中足骨",
+		"b_second_metatarsal_bone_r": "右第2中足骨",
+		"b_third_metatarsal_bone_r": "右第3中足骨",
+		"b_fourth_metatarsal_bone_r": "右第4中足骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "右第5趾末節骨",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "右第1趾末節骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "右第4趾末節骨",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "右第2趾末節骨",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "右第3趾末節骨",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "右第2趾中節骨",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "右第3趾中節骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "右第4趾中節骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "右第5趾中節骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "右第1趾基節骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "右第2趾基節骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "右第3趾基節骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "右第4趾基節骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "右第5趾基節骨",
+		"b_sesamoid_bones_of_foot_r": "右足の種子骨",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "右第1指末節骨",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "右第2指末節骨",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "右第3指末節骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "右第4指末節骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "右第5指末節骨",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "右第2指中節骨",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "右第3指中節骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "右第4指中節骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "右第5指中節骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "右第1指基節骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "右第2指基節骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "右第3指基節骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "右第4指基節骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "右第5指基節骨",
+		"b_first_metacarpal_bone_r": "右第1中手骨",
+		"b_second_metacarpal_bone_r": "右第2中手骨",
+		"b_third_metacarpal_bone_r": "右第3中手骨",
+		"b_fourth_metacarpal_bone_r": "右第4中手骨",
+		"b_fifth_metacarpal_bone_r": "右第5中手骨",
+		"b_capitate_bone_r": "右有頭骨",
+		"b_hamate_bone_r": "右有鉤骨",
+		"b_lunate_bone_r": "右月状骨",
+		"b_pisiform_bone_r": "右豆状骨",
+		"b_scaphoid_bone_r": "右舟状骨（手）",
+		"b_trapezium_bone_r": "右大菱形骨",
+		"b_trapezoid_bone_r": "右小菱形骨",
+		"b_triquetrum_bone_r": "右三角骨",
+		"b_axis_c2": "軸椎（C2）",
+		"b_scapula_r": "右肩甲骨",
+		"b_radius_r": "右橈骨",
+		"b_ulna_r": "右尺骨",
+		"b_femur_r": "右大腿骨",
+		"b_hip_bone_r": "右寛骨",
+		"b_tibia_r": "右脛骨",
+		"b_fibula_r": "右腓骨",
+		"b_sacrum": "仙骨",
+		"b_temporal_bone_l": "左側頭骨",
+		"b_inferior_nasal_concha_bone_l": "左下鼻甲介",
+		"b_lacrimal_bone_l": "左涙骨",
+		"b_nasal_bone_l": "左鼻骨",
+		"b_vomer": "鋤骨",
+		"b_maxilla_l": "左上顎骨",
+		"b_palatine_bone_l": "左口蓋骨",
+		"b_zygomatic_bone_l": "左頬骨",
+		"b_malleus_l": "左ツチ骨",
+		"b_incus_l": "左キヌタ骨",
+		"b_stapes_l": "左アブミ骨",
+		"b_fifth_rib_l": "左第5肋骨",
+		"b_first_rib_l": "左第1肋骨",
+		"b_fourth_rib_l": "左第4肋骨",
+		"b_second_rib_l": "左第2肋骨",
+		"b_seventh_rib_l": "左第7肋骨",
+		"b_sixth_rib_l": "左第6肋骨",
+		"b_third_rib_l": "左第3肋骨",
+		"b_eleventh_rib_l": "左第11肋骨",
+		"b_twelfth_rib_l": "左第12肋骨",
+		"b_ninth_rib_l": "左第9肋骨",
+		"b_tenth_rib_l": "左第10肋骨",
+		"b_clavicle_l": "左鎖骨",
+		"b_humerus_l": "左上腕骨",
+		"b_patella_l": "左膝蓋骨",
+		"b_talus_l": "左距骨",
+		"b_calcaneus_l": "左踵骨",
+		"b_navicular_bone_l": "左舟状骨（足）",
+		"b_cuboid_bone_l": "左立方骨",
+		"b_intermediate_cuneiform_bone_l": "左中間楔状骨",
+		"b_lateral_cuneiform_bone_l": "左外側楔状骨",
+		"b_medial_cuneiform_bone_l": "左内側楔状骨",
+		"b_first_metatarsal_bone_l": "左第1中足骨",
+		"b_fifth_metatarsal_bone_l": "左第5中足骨",
+		"b_second_metatarsal_bone_l": "左第2中足骨",
+		"b_third_metatarsal_bone_l": "左第3中足骨",
+		"b_fourth_metatarsal_bone_l": "左第4中足骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "左第5趾末節骨",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "左第1趾末節骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "左第4趾末節骨",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "左第2趾末節骨",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "左第3趾末節骨",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "左第2趾中節骨",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "左第3趾中節骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "左第4趾中節骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "左第5趾中節骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "左第1趾基節骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "左第2趾基節骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "左第3趾基節骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "左第4趾基節骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "左第5趾基節骨",
+		"b_sesamoid_bones_of_foot_l": "左足の種子骨",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "左第1指末節骨",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "左第2指末節骨",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "左第3指末節骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "左第4指末節骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "左第5指末節骨",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "左第2指中節骨",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "左第3指中節骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "左第4指中節骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "左第5指中節骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "左第1指基節骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "左第2指基節骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "左第3指基節骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "左第4指基節骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "左第5指基節骨",
+		"b_first_metacarpal_bone_l": "左第1中手骨",
+		"b_second_metacarpal_bone_l": "左第2中手骨",
+		"b_third_metacarpal_bone_l": "左第3中手骨",
+		"b_fourth_metacarpal_bone_l": "左第4中手骨",
+		"b_fifth_metacarpal_bone_l": "左第5中手骨",
+		"b_capitate_bone_l": "左有頭骨",
+		"b_hamate_bone_l": "左有鉤骨",
+		"b_lunate_bone_l": "左月状骨",
+		"b_pisiform_bone_l": "左豆状骨",
+		"b_scaphoid_bone_l": "左舟状骨（手）",
+		"b_trapezium_bone_l": "左大菱形骨",
+		"b_trapezoid_bone_l": "左小菱形骨",
+		"b_triquetrum_bone_l": "左三角骨",
+		"b_scapula_l": "左肩甲骨",
+		"b_radius_l": "左橈骨",
+		"b_ulna_l": "左尺骨",
+		"b_femur_l": "左大腿骨",
+		"b_hip_bone_l": "左寛骨",
+		"b_tibia_l": "左脛骨",
+		"b_fibula_l": "左腓骨",
+		"b_eighth_rib_l": "左第8肋骨",
+		"lung_r": "右肺",
+		"lung_l": "左肺",
+		"trachea": "気管",
+		"oesophagus": "食道",
+		"stomach": "胃",
+		"duodenum": "十二指腸",
+		"jejunum": "小腸",
+		"colon": "結腸",
+		"liver": "肝臓",
+		"gallbladder": "胆嚢",
+		"pancreas": "膵臓",
+		"kidney_l": "左腎臓",
+		"kidney_r": "右腎臓",
+		"bladder": "膀胱",
+		"thyroid": "甲状腺",
+		"parotid_gland_l": "左耳下腺",
+		"parotid_gland_r": "右耳下腺",
+		"submandibular_gland_l": "左顎下腺",
+		"submandibular_gland_r": "右顎下腺",
+		"aorta": "大動脈",
+		"vena_cava": "大静脈",
+		"brachiocephalic_v": "腕頭静脈",
+		"ijv_l": "左内頸静脈",
+		"ijv_r": "右内頸静脈",
+		"carotid": "総頸動脈",
+		"subclavian_a": "鎖骨下動脈",
+		"axillary_v_l": "左腋窩動静脈",
+		"axillary_v_r": "右腋窩動静脈",
+		"azygos": "奇静脈",
+		"iliac_l": "左腸骨動静脈",
+		"iliac_r": "右腸骨動静脈",
+		"femoral_l": "左大腿動静脈",
+		"femoral_r": "右大腿動静脈",
+		"popliteal_l": "左膝窩動脈",
+		"popliteal_r": "右膝窩動脈",
+		"t_lower_canine_l": "左下の犬歯",
+		"t_lower_canine_r": "右下の犬歯",
+		"t_lower_first_molar_tooth_l": "左下の第一大臼歯",
+		"t_lower_first_molar_tooth_r": "右下の第一大臼歯",
+		"t_lower_first_premolar_l": "左下の第一小臼歯",
+		"t_lower_first_premolar_r": "右下の第一小臼歯",
+		"t_lower_lateral_incisor_l": "左下の側切歯",
+		"t_lower_lateral_incisor_r": "右下の側切歯",
+		"t_lower_medial_incisor_l": "左下の中切歯",
+		"t_lower_medial_incisor_r": "右下の中切歯",
+		"t_lower_second_molar_tooth_l": "左下の第二大臼歯",
+		"t_lower_second_molar_tooth_r": "右下の第二大臼歯",
+		"t_lower_second_premolar_l": "左下の第二小臼歯",
+		"t_lower_second_premolar_r": "右下の第二小臼歯",
+		"t_upper_canine_l": "左上の犬歯",
+		"t_upper_canine_r": "右上の犬歯",
+		"t_upper_first_molar_tooth_l": "左上の第一大臼歯",
+		"t_upper_first_molar_tooth_r": "右上の第一大臼歯",
+		"t_upper_first_premolar_l": "左上の第一小臼歯",
+		"t_upper_first_premolar_r": "右上の第一小臼歯",
+		"t_upper_lateral_incisor_l": "左上の側切歯",
+		"t_upper_lateral_incisor_r": "右上の側切歯",
+		"t_upper_medial_incisor_l": "左上の中切歯",
+		"t_upper_medial_incisor_r": "右上の中切歯",
+		"t_upper_second_molar_tooth_l": "左上の第二大臼歯",
+		"t_upper_second_molar_tooth_r": "右上の第二大臼歯",
+		"t_upper_second_premolar_l": "左上の第二小臼歯",
+		"t_upper_second_premolar_r": "右上の第二小臼歯"
+	},
+	"notes": {
+		"spleen": {
+			"role": "最大のリンパ性器官で、こぶしほどの大きさがあり、胃の後ろ、左の第9〜11肋骨の下にあります。赤脾髄は血液をろ過して古い赤血球や細菌を取り除き、白脾髄は血液中の病原体に対する免疫応答を始めます。リンパは脾臓を通りません。流れ込む（輸入）リンパ管がないためです。",
+			"injury": "伝染性単核球症、マラリア、白血病、門脈圧亢進症で腫大し、そのときは左の肋骨の下に触れることがあります。もろく血液に富むため、鈍的腹部外傷で最も多く裂ける臓器です。摘出すると、莢膜をもつ細菌（肺炎球菌、髄膜炎菌）による重症感染症のリスクが生涯残るため、ワクチンを接種します。"
+		},
+		"thymus": {
+			"role": "胸骨上部の後ろ、大血管の前にある、2つの葉からなる腺です。骨髄から来た未熟なリンパ球がここでT細胞に成熟し、自分の体の組織を攻撃しかねないものは除かれます。思春期に最も大きく、その後は縮んで脂肪に置き換わります。",
+			"injury": "ディジョージ症候群では欠損しているか小さく、T細胞が少なすぎる状態になります。胸腺腫（胸腺の腫瘍）と胸腺過形成は重症筋無力症と関連し、胸腺を摘出すると重症筋無力症が改善することがあります。乳児では、胸部X線で正常な「帆（セイル）」状の陰影をつくることがあります。"
+		},
+		"tonsil": {
+			"role": "口の奥の左右に1つずつ、口蓋弓の間にあるリンパ組織の塊です。咽頭扁桃（アデノイド）、耳管扁桃、舌扁桃とともにワルダイエル咽頭輪をつくり、その中で最も大きい部分です。吸い込んだものや飲み込んだものを調べ、それに対する免疫応答を始めます。",
+			"injury": "扁桃炎：のどの痛み、発熱、頸静脈二腹筋リンパ節の腫れと圧痛。扁桃周囲膿瘍は、扁桃のわきにうみがたまったものです。扁桃摘出術は感染の繰り返しや睡眠時無呼吸に対して行われます。術後の出血はたいてい顔面動脈の扁桃枝か外口蓋静脈から起こります。"
+		},
+		"cisterna": {
+			"receives": "左右の腰リンパ本幹（両脚、骨盤、腎臓、腹壁の後部と側部）と腸リンパ本幹（消化管、肝臓、脾臓、膵臓。食後は脂肪を含む乳白色の乳びを運びます）。",
+			"to": "細くなって胸管に続き、胸管がそのリンパを横隔膜の大動脈裂孔を通して上へ運びます。",
+			"injury": "L1–L2の前、大動脈の右、横隔膜の右脚の後ろにあります。1つの袋ではなく、管の網になっていることも多いです。手術で裂けると乳びが腹腔に漏れます（乳び腹水）。ここでは教科書の記載をもとに描いています。Z-Anatomyのモデルには含まれていません。"
+		},
+		"thoracic_duct": {
+			"receives": "乳び槽（横隔膜より下のすべて）、上る途中で後肋間リンパ節と左気管支縦隔リンパ本幹、そして終わりで左頸リンパ本幹と左鎖骨下リンパ本幹：体のリンパの4分の3です。",
+			"to": "左静脈角に注ぎます。左静脈角は、左内頸静脈と左鎖骨下静脈が合流して左腕頭静脈をつくる所です。",
+			"injury": "食道の後ろで大動脈と奇静脈の間を上り、およそT5の高さで左へ渡り、首の付け根で左鎖骨下動脈の上を弓状に越えます。胸部の手術や刺し傷で裂けると、乳びが胸膜腔に漏れます（乳び胸）。描かれた経路は、モデルの大動脈、奇静脈、食道の上で教科書の目印をたどったものです。"
+		},
+		"right_duct": {
+			"receives": "右の頸リンパ本幹、鎖骨下リンパ本幹、気管支縦隔リンパ本幹：頭頸部の右側、右腕、右の胸壁と肺、肝臓の上面。体のリンパの約4分の1です。",
+			"to": "右内頸静脈と右鎖骨下静脈が合流する右静脈角に注ぎます。3本の本幹が別々に静脈へ開くことも多く、その場合この管は長さ約1 cmしかないか、存在しません。",
+			"injury": "ここでは右静脈角にある短い管として描いています。Z-Anatomyのモデルには含まれていません。"
+		},
+		"lumbar_trunks": {
+			"receives": "大動脈外側リンパ節と大静脈外側リンパ節（腰リンパ節）：脚、骨盤、腎臓、副腎、精巣または卵巣、腹壁の深部のリンパで、すでに鼡径、腸骨、腰のリンパ節の鎖でろ過されています。",
+			"to": "乳び槽。左の本幹は大動脈の後ろを横切ってそこへ達します。",
+			"injury": "ここでは最も低い腰リンパ節から乳び槽まで描いています。Z-Anatomyのモデルにはリンパ管がありません。"
+		},
+		"intestinal_trunk": {
+			"receives": "大動脈前リンパ節（腹腔リンパ節、上腸間膜リンパ節、下腸間膜リンパ節）：胃、腸、肝臓、脾臓、膵臓。脂っこい食事の後は、乳び（小腸の乳び管が吸収した脂肪）で白く流れます。",
+			"to": "乳び槽。",
+			"injury": "ふつうは1本ですが、数本のこともあります。ここでは腹腔リンパ節から乳び槽まで描いています。Z-Anatomyのモデルにはリンパ管がありません。"
+		},
+		"occipital": {
+			"receives": "頭皮の後部。",
+			"to": "深頸リンパ節（上部へ、副神経リンパ節を経て）。",
+			"injury": "頭皮の感染症（アタマジラミ、伝染性膿痂疹）や風疹で腫れます。風疹では典型的な徴候です。"
+		},
+		"mastoid": {
+			"receives": "耳の後ろと上の頭皮、耳介の後面、外耳道。",
+			"to": "深頸リンパ節。",
+			"injury": "耳介後リンパ節とも呼ばれます。風疹や頭皮の感染症で、耳の後ろで腫れます。"
+		},
+		"parotid": {
+			"receives": "額とこめかみ、まぶたと結膜、耳介、鼻根、頬。深部のものは外耳道、中耳、耳下腺そのものからも受けます。",
+			"to": "深頸リンパ節、主に頸静脈二腹筋リンパ節のあたり。",
+			"injury": "目の充血とともに耳介前リンパ節が腫れていれば、ウイルス性またはクラミジアによる結膜炎が疑われます。耳下腺リンパ節のがんは、頭皮や顔の皮膚がんから転移したものであることが多いです。"
+		},
+		"sup_parotid": {
+			"receives": "額、こめかみ、まぶた、耳介、鼻の側面。",
+			"to": "深耳下腺リンパ節と深頸リンパ節。"
+		},
+		"preauricular": {
+			"receives": "まぶた、結膜、こめかみ、耳介の前部。",
+			"to": "深頸リンパ節。"
+		},
+		"infraauricular": {
+			"receives": "耳たぶ、耳下腺、頬。",
+			"to": "深頸リンパ節。"
+		},
+		"intraparotid": {
+			"receives": "耳下腺、外耳道、中耳、まぶた。",
+			"to": "深頸リンパ節。"
+		},
+		"facial": {
+			"receives": "まぶた、鼻、頬、唇、頬と歯ぐきの粘膜。",
+			"to": "顎下リンパ節。",
+			"injury": "顔面静脈に沿った、小さく一定しないリンパ節です。頬筋リンパ節と下顎リンパ節は、歯や皮膚の感染で炎症を起こすと触れることがあります。"
+		},
+		"nasolabial": {
+			"receives": "鼻の側面と上唇。",
+			"to": "顎下リンパ節。"
+		},
+		"buccinator": {
+			"receives": "頬とその内側の粘膜。",
+			"to": "顎下リンパ節。"
+		},
+		"mandibular": {
+			"receives": "頬、唇、歯ぐき。",
+			"to": "顎下リンパ節。"
+		},
+		"submental": {
+			"receives": "あご先、下唇の中央、舌先、口腔底、下の切歯。",
+			"to": "顎下リンパ節と、深頸リンパ節の頸静脈肩甲舌骨筋リンパ節。",
+			"injury": "頸部のレベルIAです。唇や舌先のがんで調べられます。下の前歯の感染で腫れます。"
+		},
+		"submandibular": {
+			"receives": "顔面リンパ節を経た顔、鼻と副鼻腔、頬、上唇と下唇の両わき、歯ぐきと大部分の歯、舌の前3分の2の両縁、口腔底、顎下腺そのもの。",
+			"to": "深頸リンパ節（頸静脈二腹筋リンパ節と頸静脈肩甲舌骨筋リンパ節）。",
+			"injury": "レベルIBです。歯の感染で最もよく腫れるリンパ節です。硬いものは口腔がんの徴候のことがあります。"
+		},
+		"superficial_cervical": {
+			"receives": "首の皮膚、耳たぶ、耳下腺部。",
+			"to": "深頸リンパ節。",
+			"injury": "皮膚のすぐ下にあります。前のものは前頸静脈に沿い、外側のものは胸鎖乳突筋の上で外頸静脈に沿っていて、そこでは触れやすいです。"
+		},
+		"sup_ant_cervical": {
+			"receives": "首の前面の皮膚。",
+			"to": "深頸リンパ節と前深頸リンパ節。"
+		},
+		"sup_lat_cervical": {
+			"receives": "耳たぶ、耳下腺部、胸鎖乳突筋の上の皮膚。",
+			"to": "深頸リンパ節。"
+		},
+		"deep_ant_cervical": {
+			"receives": "喉頭、甲状腺、気管、食道の上部。",
+			"to": "深頸リンパ節。最も低いものは縦隔リンパ節へも。",
+			"injury": "レベルVI、中央区域です。気管前リンパ節と気管傍（反回神経）リンパ節は甲状腺がんが最初に達する場所で、甲状腺とともに切除されることが多いです。輪状甲状膜の上にあるデルフィアン（喉頭前）リンパ節が腫れていれば、甲状腺がんや喉頭がんの徴候のことがあります。"
+		},
+		"pretracheal": {
+			"receives": "甲状腺、喉頭、気管。",
+			"to": "深頸リンパ節と縦隔リンパ節。"
+		},
+		"thyroid_nodes": {
+			"receives": "甲状腺。",
+			"to": "深頸リンパ節。"
+		},
+		"paratracheal_c": {
+			"receives": "甲状腺、気管、喉頭、食道。",
+			"to": "深頸リンパ節と縦隔リンパ節。"
+		},
+		"deep_cervical": {
+			"receives": "頭頸部のほかのすべてのリンパ節。一部の器官は直接ここへも流れ込みます：扁桃、舌、咽頭、鼻は上部群へ、甲状腺、喉頭、気管、頭皮の後部は下部群へ。",
+			"to": "頸リンパ本幹。左では胸管に、右では右リンパ本幹（または直接静脈角）に合流します。",
+			"injury": "レベルII〜IVで、胸鎖乳突筋の下を内頸静脈に沿って並びます：頸部郭清術で切除される鎖です。頸静脈二腹筋リンパ節（レベルII）は扁桃炎や舌がんで腫れ、頸静脈肩甲舌骨筋リンパ節（レベルIII/IV）は舌先のがんで腫れます。"
+		},
+		"jugulodigastric": {
+			"receives": "口蓋扁桃、舌の奥、咽頭、そして顎下リンパ節から送られてくる顔と口のリンパ。",
+			"to": "深頸リンパ節を下って頸リンパ本幹へ。",
+			"injury": "「扁桃のリンパ節」で、下顎角のすぐ下、顎二腹筋後腹が内頸静脈と交差する所にあります。首で最も大きなリンパ節のひとつで、のどが痛いときに腫れるリンパ節です。"
+		},
+		"lat_sup_jugular": {
+			"receives": "耳下腺リンパ節、後頭リンパ節、乳突リンパ節、咽頭後リンパ節。鼻、咽頭、耳。",
+			"to": "下部の深頸リンパ節。"
+		},
+		"inf_deep_lat_cervical": {
+			"receives": "上部の深頸リンパ節、喉頭、甲状腺、気管、そして頸静脈肩甲舌骨筋リンパ節を経て舌。",
+			"to": "頸リンパ本幹。",
+			"injury": "鎖骨上（斜角筋）リンパ節はこの群の一部です。頸静脈肩甲舌骨筋リンパ節は、肩甲舌骨筋が内頸静脈と交差する所にあります。"
+		},
+		"ant_inf_jugular": {
+			"receives": "甲状腺、喉頭、上部の深頸リンパ節。",
+			"to": "頸リンパ本幹。"
+		},
+		"supraclavicular": {
+			"receives": "下部の深頸リンパ節と上腋窩リンパ節。左のものは胸管の終わりにあるため、腹部と胸部のリンパが届くことがあります。",
+			"to": "頸リンパ本幹と鎖骨下リンパ本幹を経て静脈角へ。",
+			"injury": "レベルIVとVです。左の鎖骨上リンパ節の腫大（ウィルヒョウのリンパ節、トロアジエ徴候）は、胸管を上って運ばれた胃がんなどの腹部のがんの最初の徴候であることがあります。右のものの腫大は、むしろ肺がんや食道がんを示唆します。"
+		},
+		"retropharyngeal": {
+			"receives": "上咽頭、鼻腔と副鼻腔の後部、耳管と中耳、軟口蓋、咽頭の上部。",
+			"to": "上部の深頸リンパ節。",
+			"injury": "咽頭と椎前筋膜の間、C1–C3の前にあります。幼い子どもでは、のどの感染の後に膿瘍をつくることがあります（咽後膿瘍：首のこわばり、よだれ、のどの奥のふくらみ）。年齢とともに小さくなるため、大人ではまれです。"
+		},
+		"parasternal": {
+			"receives": "乳房の内側部、前胸壁と上腹壁、肝臓の上面、横隔膜。",
+			"to": "気管支縦隔リンパ本幹を経て、胸管または右リンパ本幹へ。",
+			"injury": "内胸リンパ節とも呼ばれ、胸骨のわきの各肋間に1〜2個ずつ、内胸動静脈に沿ってあります。乳房の内側の区域の乳がんはここへ転移することがあり、ここのリンパ節は診察では触れられません。"
+		},
+		"intercostal": {
+			"receives": "胸壁の後部と側部、壁側胸膜。",
+			"to": "上部のものは胸管（左）または右リンパ本幹（右）へ。下部のものは下って乳び槽へ。",
+			"injury": "椎骨のわきの肋骨頭のところにあります。"
+		},
+		"parietal_thoracic": {
+			"receives": "胸壁、横隔膜、壁側胸膜。",
+			"to": "気管支縦隔リンパ本幹と胸管。"
+		},
+		"prevertebral": {
+			"receives": "脊柱と胸壁の後部。",
+			"to": "胸管。"
+		},
+		"diaphragmatic": {
+			"receives": "横隔膜、心膜、肝臓の上面、胸膜の下部。",
+			"to": "胸骨傍リンパ節、縦隔リンパ節、腰リンパ節。",
+			"injury": "上横隔リンパ節は胸腔側の面に3群あり、下横隔リンパ節は下面で下横隔動脈に沿っています。"
+		},
+		"sup_diaphragmatic": {
+			"receives": "横隔膜、心膜、肝臓の上面。",
+			"to": "胸骨傍リンパ節と縦隔リンパ節。"
+		},
+		"inf_diaphragmatic": {
+			"receives": "横隔膜の下面と肝臓の後部。",
+			"to": "腰リンパ節（大動脈外側リンパ節）。"
+		},
+		"mediastinal": {
+			"receives": "心臓と心膜、胸腺、食道、気管、そして気管気管支リンパ節を経て肺。",
+			"to": "気管支縦隔リンパ本幹を経て、左では胸管へ、右では右リンパ本幹へ。",
+			"injury": "胸部CTで病期判定に使われるリンパ節です（国際肺がんリンパ節マップのステーション1〜9）。肺がん、リンパ腫、サルコイドーシス、結核で腫大し、反回神経（声がれ）や上大静脈を圧迫することがあります。"
+		},
+		"brachiocephalic_n": {
+			"receives": "胸腺、甲状腺、心膜、心臓の前面。",
+			"to": "気管支縦隔リンパ本幹。"
+		},
+		"prepericardial": {
+			"receives": "心膜の前面と横隔膜。",
+			"to": "腕頭リンパ節と胸骨傍リンパ節。"
+		},
+		"lat_pericardial": {
+			"receives": "心膜の側面と横隔膜。",
+			"to": "腕頭リンパ節と気管気管支リンパ節。"
+		},
+		"paratracheal_t": {
+			"receives": "気管気管支リンパ節、気管、食道。",
+			"to": "気管支縦隔リンパ本幹。",
+			"injury": "肺がんリンパ節マップのステーション2と4で、超音波気管支鏡（EBUS）による検査で、気道の壁越しに針で採取されます。"
+		},
+		"juxtaoesophageal": {
+			"receives": "食道と心膜の後部。",
+			"to": "胸管と気管気管支リンパ節。",
+			"injury": "食道がんはこの鎖に沿って上下両方向へ、首と腹腔リンパ節まで広がります。"
+		},
+		"lig_arteriosum_n": {
+			"receives": "大動脈弓の周辺と左肺。",
+			"to": "左の気管傍リンパ節。",
+			"injury": "肺がんリンパ節マップのステーション5（大動脈肺動脈窓）です。ここのがんは、大動脈弓の下を回る左反回神経を傷つけることがあります（声がれ）。"
+		},
+		"azygos_arch_n": {
+			"receives": "右肺と気管。",
+			"to": "右の気管傍リンパ節。",
+			"injury": "奇静脈弓のところにある右気管傍リンパ節（ステーション4R）です。腫大するとX線で右の気管気管支角に見える「奇静脈リンパ節」です。"
+		},
+		"tracheobronchial": {
+			"receives": "肺内リンパ節と気管支肺（肺門）リンパ節を経た肺、気管支、気管、心臓、食道。",
+			"to": "気管傍リンパ節と気管支縦隔リンパ本幹。",
+			"injury": "胸部X線やCTで見える肺門リンパ節と気管分岐部リンパ節です。サルコイドーシスやリンパ腫では両側で、肺がんや結核では片側で腫大します。都会に住む人や喫煙者では炭素で黒くなっています。"
+		},
+		"sup_tracheobronchial": {
+			"receives": "気管支肺（肺門）リンパ節と気管支。",
+			"to": "気管傍リンパ節。",
+			"injury": "肺がんリンパ節マップのステーション10と4で、気管と左右の主気管支の間の角にあります。"
+		},
+		"inf_tracheobronchial": {
+			"receives": "両肺、気管の下部、食道、心臓。",
+			"to": "主に右の気管傍リンパ節。そのため左肺下部のリンパは右側へ渡ります。",
+			"injury": "気管の分岐部の下にある気管分岐下リンパ節（ステーション7）で、気管支鏡検査で針により採取されます。腫大するとX線で分岐部の角度が広がります。"
+		},
+		"intrapulmonary": {
+			"receives": "肺の組織と区域気管支。",
+			"to": "肺根にある気管支肺（肺門）リンパ節、その後、気管気管支リンパ節。",
+			"injury": "肺の中で気管支に沿ってあります（ステーション11〜14）。都会の空気や煙から吸い込んだ炭素がここにたまるため、大人の肺では剖検で黒いリンパ節が見られます。"
+		},
+		"lumbar": {
+			"receives": "総腸骨リンパ節（つまり両脚と骨盤）、腎臓、副腎、精巣または卵巣、卵管と子宮底、腹壁の後部と側部。",
+			"to": "左右の腰リンパ本幹を経て乳び槽へ。",
+			"injury": "精巣がんでCTにより病期判定される大動脈周囲・大静脈周囲リンパ節です。精巣は血管を伴って腰部から下降してきたため、精巣がんは鼡径部ではなくここへ広がります。右（大静脈）、中間、左（大動脈）の3つの鎖があります。"
+		},
+		"precaval": {
+			"receives": "骨盤の右側、右の腎臓、精巣または卵巣。",
+			"to": "右腰リンパ本幹。"
+		},
+		"lat_caval": {
+			"receives": "右の総腸骨リンパ節、右の腎臓、副腎、精巣または卵巣。",
+			"to": "右腰リンパ本幹。"
+		},
+		"retrocaval": {
+			"receives": "腹壁の後部の右側と、右の総腸骨リンパ節。",
+			"to": "右腰リンパ本幹。"
+		},
+		"intermediate_lumbar": {
+			"receives": "左右両側からのリンパで、右（大静脈）と左（大動脈）の鎖の間を行き来します。",
+			"to": "左右の腰リンパ本幹。",
+			"injury": "「大動脈大静脈間」リンパ節で、右の精巣がんが最初に達する場所です。"
+		},
+		"preaortic": {
+			"receives": "腹腔リンパ節、上腸間膜リンパ節、下腸間膜リンパ節：胃から直腸上部までの消化管と、肝臓、脾臓、膵臓。",
+			"to": "腸リンパ本幹。"
+		},
+		"lat_aortic": {
+			"receives": "左の総腸骨リンパ節、左の腎臓、副腎、精巣または卵巣、腹壁の後部の左側。",
+			"to": "左腰リンパ本幹。",
+			"injury": "左の精巣がんが最初に達する場所で、精巣静脈が注ぐ左腎静脈の高さにあります。"
+		},
+		"retroaortic": {
+			"receives": "腹壁の後部。",
+			"to": "左腰リンパ本幹。"
+		},
+		"inf_epigastric_n": {
+			"receives": "下腹壁動静脈の周りの、前腹壁の下部。",
+			"to": "外腸骨リンパ節。"
+		},
+		"coeliac": {
+			"receives": "胃（胃リンパ節を経て）、肝臓と胆嚢（肝リンパ節）、脾臓と膵臓（脾リンパ節と膵リンパ節）、十二指腸の第1部。",
+			"to": "腸リンパ本幹を経て乳び槽へ。",
+			"injury": "T12の高さで腹腔動脈の周りにあります。前腸の最後のフィルターで、胃がんや膵がんの病期判定で調べられます。そのリンパは胸管に達するため、胃がんが左の鎖骨上リンパ節（ウィルヒョウのリンパ節）に現れることがあります。"
+		},
+		"gastric": {
+			"receives": "胃：小弯は左右の胃リンパ節へ、大弯は胃大網リンパ節へ、幽門は幽門リンパ節へ。",
+			"to": "腹腔リンパ節。",
+			"injury": "胃がんは最初にここへ広がります。外科医はこれらを番号付きの「ステーション」で区別し（日本で生まれた方式）、胃とともに切除します。"
+		},
+		"right_gastric_n": {
+			"receives": "小弯の幽門部。",
+			"to": "肝リンパ節と腹腔リンパ節。"
+		},
+		"right_gastroomental_n": {
+			"receives": "大弯の右半分と大網。",
+			"to": "幽門リンパ節と腹腔リンパ節。"
+		},
+		"pyloric": {
+			"receives": "幽門、十二指腸の第1部、膵頭。",
+			"to": "肝リンパ節と腹腔リンパ節。"
+		},
+		"pancreatic": {
+			"receives": "膵臓、そして膵十二指腸リンパ節を経て十二指腸。",
+			"to": "腹腔リンパ節と上腸間膜リンパ節。",
+			"injury": "膵がんは見つかったときにはすでにここに達していることが多く、それが治すのが非常に難しい理由のひとつです。"
+		},
+		"sup_pancreatic": {
+			"receives": "膵体部と膵尾部、胃の上部。",
+			"to": "腹腔リンパ節。"
+		},
+		"inf_pancreatic": {
+			"receives": "膵臓の下部と十二指腸。",
+			"to": "上腸間膜リンパ節。"
+		},
+		"sup_pancreaticoduodenal": {
+			"receives": "膵頭と十二指腸。",
+			"to": "肝リンパ節と腹腔リンパ節。"
+		},
+		"splenic_n": {
+			"receives": "脾臓、膵尾部、胃底部。",
+			"to": "脾動脈に沿って腹腔リンパ節へ。"
+		},
+		"cystic": {
+			"receives": "胆嚢。",
+			"to": "肝リンパ節と腹腔リンパ節。",
+			"injury": "カロー三角の目印です。胆嚢動脈がすぐ近くを走るため、外科医は胆嚢を摘出するときにこのリンパ節を探します。ルンドのリンパ節、マスカーニのリンパ節とも呼ばれます。"
+		},
+		"sma_nodes": {
+			"receives": "空腸、回腸、盲腸、虫垂、上行結腸、横行結腸の大部分。3段になっていて、腸のそばの腸傍リンパ節、動脈に沿った中間リンパ節、動脈の根もとの中心リンパ節があります。",
+			"to": "腹腔リンパ節と大動脈前リンパ節、そして腸リンパ本幹。",
+			"injury": "腸間膜の中に約100〜200個あります。腸間膜リンパ節炎（子どもでウイルス感染の後に回結腸リンパ節が腫れるもの）は虫垂炎のように見えることがあります。結腸がんはこれらのうちいくつにがんがあるかで病期が決まるため、がんの手術では腸とともに腸間膜を切除します。"
+		},
+		"central_sma": {
+			"receives": "ほかのすべての上腸間膜リンパ節。",
+			"to": "大動脈前リンパ節と腸リンパ本幹。"
+		},
+		"juxtaintestinal": {
+			"receives": "空腸と回腸。",
+			"to": "動脈に沿った中間リンパ節、その後、中心リンパ節。"
+		},
+		"ileocolic": {
+			"receives": "回腸の末端、盲腸、虫垂。",
+			"to": "中心上腸間膜リンパ節。",
+			"injury": "腸間膜リンパ節炎や、回腸末端のクローン病で腫れる群です。"
+		},
+		"precaecal": {
+			"receives": "盲腸。",
+			"to": "回結腸リンパ節。"
+		},
+		"retrocaecal": {
+			"receives": "盲腸と、盲腸の後ろにある虫垂。",
+			"to": "回結腸リンパ節。"
+		},
+		"appendicular": {
+			"receives": "虫垂。",
+			"to": "回結腸リンパ節。"
+		},
+		"right_colic_n": {
+			"receives": "上行結腸。",
+			"to": "中心上腸間膜リンパ節。"
+		},
+		"middle_colic_n": {
+			"receives": "横行結腸。",
+			"to": "中心上腸間膜リンパ節。"
+		},
+		"paracolic_sma": {
+			"receives": "上行結腸と横行結腸の、内側の縁に沿った部分。",
+			"to": "右結腸リンパ節と中結腸リンパ節。"
+		},
+		"ima_nodes": {
+			"receives": "横行結腸の左3分の1、下行結腸、S状結腸、直腸上部。",
+			"to": "下腸間膜動脈の根もとにある大動脈前リンパ節、その後、腸リンパ本幹。",
+			"injury": "左側の結腸と直腸のがんはこれらに沿って広がります。動脈の起始部にある主リンパ節が最も高い位置にあり、そこにがんがあると見通しが悪くなります。"
+		},
+		"left_colic_n": {
+			"receives": "下行結腸と横行結腸の左側。",
+			"to": "動脈の根もとにある下腸間膜リンパ節。"
+		},
+		"sigmoid_n": {
+			"receives": "S状結腸。",
+			"to": "動脈の根もとにある下腸間膜リンパ節。"
+		},
+		"common_iliac": {
+			"receives": "外腸骨リンパ節と内腸骨リンパ節：両脚、骨盤内臓、会陰、下腹壁。",
+			"to": "腰リンパ節（大動脈外側リンパ節と大静脈外側リンパ節）。",
+			"injury": "腰（大動脈周囲）リンパ節の鎖の手前にある、骨盤の最後の中継点です。子宮頸がん、膀胱がん、前立腺がんの手術でよく切除されます。"
+		},
+		"medial_common_iliac": {
+			"receives": "内腸骨リンパ節と骨盤内臓。",
+			"to": "腰リンパ節。"
+		},
+		"lateral_common_iliac": {
+			"receives": "外腸骨リンパ節、つまり脚と下腹壁。",
+			"to": "腰リンパ節。"
+		},
+		"intermediate_common_iliac": {
+			"receives": "外腸骨リンパ節と内腸骨リンパ節。",
+			"to": "腰リンパ節。"
+		},
+		"subaortic": {
+			"receives": "左右の内側総腸骨リンパ節の鎖と直腸。",
+			"to": "腰リンパ節。",
+			"injury": "大動脈の分岐部の下、仙骨の岬角の上にあるリンパ節です。"
+		},
+		"median_sacral_n": {
+			"receives": "骨盤の後壁と直腸。",
+			"to": "大動脈下リンパ節と総腸骨リンパ節。"
+		},
+		"external_iliac": {
+			"receives": "深鼡径リンパ節（つまり脚全体）、下腹壁、膀胱、前立腺または子宮頸部と腟の上部、陰茎亀頭または陰核亀頭。",
+			"to": "総腸骨リンパ節。",
+			"injury": "外腸骨動静脈に沿った内側、中間、外側の3つの鎖です。膀胱がん、前立腺がん、子宮頸がんがここへ広がります。閉鎖リンパ節は、前立腺がんや膀胱がんが最初に達するリンパ節のひとつです。"
+		},
+		"medial_external_iliac": {
+			"receives": "深鼡径リンパ節、膀胱、前立腺、子宮頸部、陰茎亀頭または陰核亀頭。",
+			"to": "総腸骨リンパ節。"
+		},
+		"intermediate_external_iliac": {
+			"receives": "深鼡径リンパ節と下腹壁。",
+			"to": "総腸骨リンパ節。"
+		},
+		"lacunar": {
+			"receives": "鼡径靱帯の下を通る、深鼡径リンパ節からのリンパ。",
+			"to": "外腸骨リンパ節の鎖。",
+			"injury": "大腿管の中にある内側の裂孔リンパ節は、クロケ（ローゼンミュラー）のリンパ節とされることが多いです。腫れると大腿ヘルニアと間違えられることがあります。"
+		},
+		"obturator": {
+			"receives": "膀胱、前立腺、子宮頸部、腟の上部。",
+			"to": "外腸骨リンパ節と内腸骨リンパ節。",
+			"injury": "骨盤の側壁で閉鎖神経に沿ってあります。前立腺がんと膀胱がんのセンチネル領域で、骨盤リンパ節郭清で切除されます。"
+		},
+		"internal_iliac": {
+			"receives": "骨盤内臓（膀胱、前立腺または子宮と腟、直腸）、会陰の深部、殿リンパ節を経た殿部、太ももの裏。",
+			"to": "総腸骨リンパ節。",
+			"injury": "内腸骨動脈とその枝の周りにあります。直腸がん、子宮頸がん、前立腺がんがここへ広がります。"
+		},
+		"sup_gluteal_n": {
+			"receives": "上殿動静脈に沿った、殿部と股関節の後ろ。",
+			"to": "内腸骨リンパ節と総腸骨リンパ節。"
+		},
+		"inf_gluteal_n": {
+			"receives": "殿部の下部、太ももの裏、会陰の深部。",
+			"to": "内腸骨リンパ節。"
+		},
+		"lat_sacral_n": {
+			"receives": "骨盤の後壁、直腸、前立腺または子宮頸部。",
+			"to": "内腸骨リンパ節と総腸骨リンパ節。"
+		},
+		"visceral_pelvic": {
+			"receives": "膀胱（膀胱傍リンパ節）と直腸（直腸傍リンパ節）。",
+			"to": "内腸骨リンパ節と外腸骨リンパ節。",
+			"injury": "臓器のわきの脂肪の中にある小さなリンパ節で、膀胱がんと直腸がんが最初に達します。"
+		},
+		"prevesical": {
+			"receives": "膀胱の前面。",
+			"to": "外腸骨リンパ節。"
+		},
+		"postvesical": {
+			"receives": "膀胱の後面、精嚢、前立腺。",
+			"to": "内腸骨リンパ節。"
+		},
+		"lat_vesical": {
+			"receives": "膀胱の側面。",
+			"to": "外腸骨リンパ節と内腸骨リンパ節。"
+		},
+		"pararectal": {
+			"receives": "直腸と肛門管の上部。",
+			"to": "下腸間膜リンパ節（直腸上部）と内腸骨リンパ節（直腸下部）。",
+			"injury": "直腸間膜の中にあるため、直腸がんの手術ではこれらを取るために直腸間膜全体を切除します（直腸間膜全切除）。"
+		},
+		"axillary": {
+			"receives": "腕と手（外側群）、乳房と前胸壁（前群）、背中と肩（後群）。中心群と上群は、ほかの3群から集めます。",
+			"to": "鎖骨下リンパ本幹を経て、左では胸管へ、右では右リンパ本幹または静脈角へ。",
+			"injury": "わきの下にある20〜30個のリンパ節で、乳がんで調べられ、生検されます。外科医はこれらを3つのレベルに分けます：Iは小胸筋の外側、IIはその後ろ、III（上部）はその内側。切除すると腕がむくむこと（リンパ浮腫）があります。"
+		},
+		"apical_axillary": {
+			"receives": "ほかのすべての腋窩リンパ節群、鎖骨下リンパ節、乳房の上部。",
+			"to": "鎖骨下リンパ本幹。",
+			"injury": "レベルIIIで、わきの下の頂上で小胸筋の内側にあります。"
+		},
+		"central_axillary": {
+			"receives": "外側群、前群、後群。",
+			"to": "上腋窩リンパ節。",
+			"injury": "わきの下の脂肪の中で胸壁に接しています。診察で最も触れやすいリンパ節です。小胸筋の後ろにあるものはレベルIIです。"
+		},
+		"lateral_axillary": {
+			"receives": "橈側皮静脈に沿った帯状の部分を除く、ほぼ腕全体（深部のリンパと尺側皮静脈側）。",
+			"to": "中心腋窩リンパ節と上腋窩リンパ節。",
+			"injury": "上腕群とも呼ばれ、腋窩静脈の後ろにあります。レベルIです。"
+		},
+		"anterior_axillary": {
+			"receives": "乳房（そのリンパの大部分）と、へそまでの体幹の前面と側面の皮膚と筋。",
+			"to": "中心腋窩リンパ節と上腋窩リンパ節。",
+			"injury": "胸筋群で、小胸筋の下縁で外側胸動静脈に沿っています。ほとんどの乳がんが最初に達する（センチネル）リンパ節です。レベルIです。"
+		},
+		"posterior_axillary": {
+			"receives": "腸骨稜までの背中の皮膚と筋、肩の後部。",
+			"to": "中心腋窩リンパ節と上腋窩リンパ節。",
+			"injury": "肩甲下群で、わきの下の後ろで肩甲下動静脈に沿っています。胸背神経がその間を走るため、これらを切除するときに傷つくおそれがあります。"
+		},
+		"interpectoral": {
+			"receives": "乳房と胸筋。",
+			"to": "上腋窩リンパ節。",
+			"injury": "ロッターのリンパ節で、大胸筋と小胸筋の間にある1〜4個の小さなリンパ節です。乳がんの手術で切除されることがあります。"
+		},
+		"infraclavicular": {
+			"receives": "橈側皮静脈に沿った手と前腕の母指側、乳房の上部。",
+			"to": "上腋窩リンパ節と鎖骨下リンパ本幹。",
+			"injury": "三角筋胸筋リンパ節で、三角筋と大胸筋の間の溝の、橈側皮静脈が深部へ入る所にあります。わきの下の下部のリンパ節を飛ばす、母指側からの経路です。"
+		},
+		"brachial": {
+			"receives": "上腕動静脈に沿った、前腕と上腕の深部。",
+			"to": "外側腋窩リンパ節。"
+		},
+		"cubital": {
+			"receives": "尺側皮静脈に沿った手と前腕の小指側（滑車上リンパ節）と、上腕動脈に沿った前腕の深部（肘リンパ節）。",
+			"to": "外側腋窩リンパ節と中心腋窩リンパ節。",
+			"injury": "手の感染症や、サルコイドーシス、梅毒、リンパ腫で、内側上顆の上に触れます（「滑車上リンパ節」）。"
+		},
+		"cubital_n": {
+			"receives": "上腕動静脈に沿った前腕の深部。",
+			"to": "外側腋窩リンパ節。"
+		},
+		"supratrochlear": {
+			"receives": "尺側皮静脈に沿った、手と前腕の小指側。",
+			"to": "外側腋窩リンパ節。",
+			"injury": "内側上顆の数cm上にある滑車上リンパ節です。手の感染症や一部の全身性の病気で腫れます。"
+		},
+		"superficial_inguinal": {
+			"receives": "脚全体の皮膚（かかとと足の外側を除く）、殿部、へそより下の下腹壁、会陰と肛門、陰嚢または外陰、陰茎（亀頭を除く）、腟の下部。子宮円索に沿って、子宮底の一部も。",
+			"to": "深鼡径リンパ節と外腸骨リンパ節。",
+			"injury": "鼡径部の皮膚のすぐ下にある10〜20個のリンパ節で、鼡径靱帯の下に横に並ぶ群と、大伏在静脈に沿って縦に並ぶ群があります。脚、足、外陰部の感染症や、外陰がん、肛門がん、陰茎がんで腫れます。硬いリンパ節は、脚の悪性黒色腫が広がったものであることがあります。"
+		},
+		"superomedial_inguinal": {
+			"receives": "外陰部、会陰、肛門、下腹壁。",
+			"to": "深鼡径リンパ節と外腸骨リンパ節。"
+		},
+		"superolateral_inguinal": {
+			"receives": "殿部と下腹壁の側面。",
+			"to": "深鼡径リンパ節と外腸骨リンパ節。"
+		},
+		"inferior_inguinal": {
+			"receives": "大伏在静脈に沿った脚の皮膚。",
+			"to": "深鼡径リンパ節。"
+		},
+		"deep_inguinal": {
+			"receives": "浅鼡径リンパ節、大腿動静脈に沿った脚の深部のリンパ（膝窩リンパ節から）、陰茎亀頭または陰核亀頭。",
+			"to": "外腸骨リンパ節。",
+			"injury": "大腿静脈の内側にある1〜3個のリンパ節です。最も高い位置のもの（クロケのリンパ節）は大腿管の中にあります。腫れると大腿ヘルニアと間違えられることがあり、その逆もあります。"
+		},
+		"proximal_deep_inguinal": {
+			"receives": "ほかの深鼡径リンパ節と浅鼡径リンパ節。",
+			"to": "外腸骨リンパ節。",
+			"injury": "クロケ（ローゼンミュラー）のリンパ節で、鼡径靱帯のすぐ下の大腿管の中にあります。"
+		},
+		"intermediate_deep_inguinal": {
+			"receives": "膝窩リンパ節（大腿静脈に沿った脚の深部）と浅鼡径リンパ節。",
+			"to": "近位深鼡径リンパ節と外腸骨リンパ節。"
+		},
+		"popliteal": {
+			"receives": "小伏在静脈に沿ったかかとと足の外側（浅膝窩リンパ節）、膝関節、脛骨動静脈に沿った下腿の深部のリンパ（深膝窩リンパ節）。",
+			"to": "大腿動静脈に沿って深鼡径リンパ節へ。",
+			"injury": "膝の後ろの脂肪の中にある6個ほどの小さなリンパ節で、触れることはまれです。かかとや足の外側の感染は、鼡径部より先にここへ届きます。"
+		},
+		"sup_popliteal": {
+			"receives": "小伏在静脈に沿った、かかとと足の外側。",
+			"to": "深膝窩リンパ節。"
+		},
+		"deep_popliteal": {
+			"receives": "前・後脛骨動静脈に沿った下腿の深部、膝関節、浅膝窩リンパ節。",
+			"to": "大腿静脈に沿って深鼡径リンパ節へ。"
+		},
+		"leg_nodes": {
+			"receives": "前脛骨動静脈、後脛骨動静脈、腓骨動静脈に沿った、下腿の深部の筋と骨。",
+			"to": "深膝窩リンパ節。",
+			"injury": "単独で存在する、小さく一定しないリンパ節です。"
+		},
+		"ant_tibial_n": {
+			"receives": "下腿の前方コンパートメント。",
+			"to": "深膝窩リンパ節。",
+			"injury": "骨間膜の上、前脛骨動静脈のそばにあります。ないことも多いです。"
+		},
+		"post_tibial_n": {
+			"receives": "下腿の後部。",
+			"to": "深膝窩リンパ節。"
+		},
+		"fibular_n": {
+			"receives": "腓骨動静脈に沿った、下腿の外側。",
+			"to": "深膝窩リンパ節。"
+		}
+	}
+}

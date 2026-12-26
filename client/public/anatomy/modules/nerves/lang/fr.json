@@ -1,0 +1,1739 @@
+{
+	"ui": {
+		"canvas_aria": "Nerfs en 3D. Faites glisser pour pivoter, faites défiler ou pincez pour zoomer, cliquez sur un nerf pour le sélectionner.",
+		"loading_name": "Nerfs",
+		"sub": "Apprenez tous les nerfs du corps",
+		"review_hint": "Cliquez sur un nerf pour voir son nom.",
+		"voice_title": "Commandes vocales (V), en anglais seulement. Dites une zone, par exemple « left arm », « head », « spine » ou « whole body ».",
+		"layer_2": "Tous",
+		"layer_3": "Tous",
+		"layer_1_title": "",
+		"layer_2_title": "",
+		"xray_title": "Voir à travers tout et cliquer sur le nerf dessous (X)",
+		"peel_title": "Cliquez sur un nerf pour le masquer et voir ce qui passe dessous. Maj+clic fait de même.",
+		"bones_title": "Afficher ou masquer le squelette, l’encéphale et les organes que traversent les nerfs (B)",
+		"view_hint_narrow": "Le zoom ne déplace que la caméra ; le quiz continue. Les rayons X permettent de toucher un nerf à travers ce qui est devant. Le mode masquer cache le nerf touché.",
+		"bones": "Nerfs",
+		"set_names": "Principaux 50",
+		"set_all": "Tous 127",
+		"set_hint_names": "Les 50 nerfs que les cours d’anatomie enseignent par leur nom : les 12 nerfs crâniens, les plexus et les grands nerfs des membres. Toute branche d’un nerf compte pour lui.",
+		"set_hint_all": "Chaque nerf et chaque branche du modèle, 127 au total, demandés un par un.",
+		"find_bone": "Trouver un nerf",
+		"search_ph": "ex. vague, sciatique, médian",
+		"what_all": "Passer aux 127",
+		"what_names": "Passer aux 50 principaux",
+		"ctx_cns": "C’est : {name}. Le Brain Atlas en a les parties.",
+		"ctx_organ": "C’est : {name}. Ce n’est pas l’un des nerfs.",
+		"ctx_other": "Ce n’est pas l’un des nerfs.",
+		"thats_the_reveal": "Cliqué : {name}. Cliquez sur le nerf qui brille.",
+		"zoom_spine": "Colonne",
+		"zoom_trunk": "Tronc",
+		"zoom_plexus": "Plexus",
+		"zoom_thigh": "Cuisse",
+		"zoom_face": "Visage et mâchoire",
+		"one_plexus": [
+			"Plexus gauche",
+			"Plexus droit"
+		],
+		"voice_listening": "À l’écoute… dites « left arm », « head », « spine », « whole body »",
+		"study_meta": "{i} sur {n} · ← → pour avancer, cliquez sur un nerf, Échap pour effacer",
+		"peek_meta": "Pas dans l’ensemble principal : passez Nerfs à Tous 127 pour être interrogé dessus · ← → retour à la liste",
+		"no_bones": "Aucun nerf dans cette sélection",
+		"reveal_eyebrow": "Le voici. Cliquez sur le nerf qui brille",
+		"hint_study": "Parcourez les nerfs avec les flèches ou cliquez sur l’un d’eux pour voir son nom, son origine et ce qu’il innerve. Échap efface la sélection. Sans score.",
+		"hint_practice": "Trouvez chaque nerf. Les erreurs reviennent quelques questions plus tard jusqu’à la bonne réponse. Les nerfs sont fins : un clic un peu à côté compte aussi.",
+		"hint_test": "Chaque nerf une fois, chronométré, sans aide. Votre meilleur score est enregistré dans ce navigateur.",
+		"hints_hint_on": "Les noms disent à quoi sert le nerf, comme « Nerf ulnaire (le nerf qui fourmille quand on se cogne le coude) » et « Nerf trochléaire (IV, regard en bas et en dedans) ».",
+		"hints_hint_off": "Noms anatomiques seulement, comme « Nerf ulnaire » et « Nerf trochléaire (IV) ».",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (encore pour gauche, puis droite) · <kbd>Échap</kbd> effacer la sélection, puis dézoomer · <kbd>V</kbd> commandes vocales · <kbd>H</kbd> indices · <kbd>X</kbd> rayons X · <kbd>B</kbd> os · <kbd>C</kbd> vue épurée · <kbd>R</kbd> réinitialiser la vue",
+		"peel_on": "Mode masquer activé : cliquer sur un nerf le masque.",
+		"layer_toast": [
+			"",
+			"",
+			""
+		],
+		"injury": "Lésion :"
+	},
+	"units": {
+		"cn1": [
+			"Nerf olfactif (I, odorat)",
+			"Nerf olfactif (I)"
+		],
+		"cn2": [
+			"Nerf optique (II, vue)",
+			"Nerf optique (II)"
+		],
+		"cn3": [
+			"Nerf oculomoteur (III, la plupart des mouvements de l’œil)",
+			"Nerf oculomoteur (III)"
+		],
+		"cn4": [
+			"Nerf trochléaire (IV, regard en bas et en dedans)",
+			"Nerf trochléaire (IV)"
+		],
+		"cn5": [
+			"Nerf trijumeau (V, tronc)",
+			"Nerf trijumeau (V)"
+		],
+		"cn5_sensory_root": [
+			"Racine sensitive du nerf trijumeau",
+			"Racine sensitive du nerf trijumeau"
+		],
+		"cn5_motor_root": [
+			"Racine motrice du nerf trijumeau",
+			"Racine motrice du nerf trijumeau"
+		],
+		"cn6": [
+			"Nerf abducens (VI, regard en dehors)",
+			"Nerf abducens (VI)"
+		],
+		"cn7": [
+			"Nerf facial (VII, tronc)",
+			"Nerf facial (VII)"
+		],
+		"chorda_tympani": [
+			"Corde du tympan (rameau du goût du nerf facial)",
+			"Corde du tympan"
+		],
+		"cn8": [
+			"Nerf vestibulocochléaire (VIII, tronc)",
+			"Nerf vestibulocochléaire (VIII)"
+		],
+		"vestibular_n": [
+			"Nerf vestibulaire (équilibre)",
+			"Nerf vestibulaire"
+		],
+		"cochlear_n": [
+			"Nerf cochléaire (audition)",
+			"Nerf cochléaire"
+		],
+		"cn9": [
+			"Nerf glossopharyngien (IX, gorge et goût à l’arrière de la langue)",
+			"Nerf glossopharyngien (IX)"
+		],
+		"cn10": [
+			"Nerf vague (X, le nerf errant du cœur et de l’intestin)",
+			"Nerf vague (X)"
+		],
+		"cn11": [
+			"Nerf accessoire (XI, haussement d’épaules, rotation de la tête)",
+			"Nerf accessoire (XI)"
+		],
+		"cn12": [
+			"Nerf hypoglosse (XII, mouvements de la langue)",
+			"Nerf hypoglosse (XII)"
+		],
+		"ophthalmic_n": [
+			"Nerf ophtalmique (V1)",
+			"Nerf ophtalmique"
+		],
+		"maxillary_n": [
+			"Nerf maxillaire (V2)",
+			"Nerf maxillaire"
+		],
+		"meningeal_maxillary": [
+			"Rameau méningé du nerf maxillaire",
+			"Rameau méningé du nerf maxillaire"
+		],
+		"mandibular_ant_div": [
+			"Tronc antérieur du nerf mandibulaire (vers les muscles masticateurs)",
+			"Tronc antérieur du nerf mandibulaire"
+		],
+		"mandibular_post_div": [
+			"Tronc postérieur du nerf mandibulaire (vers la langue, les dents et le menton)",
+			"Tronc postérieur du nerf mandibulaire"
+		],
+		"buccal_n": [
+			"Nerf buccal (joue)",
+			"Nerf buccal"
+		],
+		"lingual_n": [
+			"Nerf lingual (sensibilité de la langue)",
+			"Nerf lingual"
+		],
+		"inferior_alveolar": [
+			"Nerf alvéolaire inférieur (dents du bas, le nerf du dentiste)",
+			"Nerf alvéolaire inférieur"
+		],
+		"mental_n": [
+			"Nerf mentonnier (menton et lèvre inférieure)",
+			"Nerf mentonnier"
+		],
+		"n_mylohyoid": [
+			"Nerf mylohyoïdien (plancher de la bouche)",
+			"Nerf mylohyoïdien"
+		],
+		"anterior_root": [
+			"Racines antérieures des nerfs spinaux (motrices, sortent de la moelle)",
+			"Racines antérieures des nerfs spinaux"
+		],
+		"posterior_root": [
+			"Racines postérieures des nerfs spinaux (sensitives, entrent dans la moelle)",
+			"Racines postérieures des nerfs spinaux"
+		],
+		"cauda_equina": [
+			"Queue de cheval (les racines sous la moelle)",
+			"Queue de cheval"
+		],
+		"intercostal_nn": [
+			"Nerfs intercostaux (entre les côtes)",
+			"Nerfs intercostaux"
+		],
+		"sympathetic_trunk": [
+			"Tronc sympathique"
+		],
+		"sympathetic_ganglia": [
+			"Ganglions du tronc sympathique (les perles de la chaîne)",
+			"Ganglions du tronc sympathique"
+		],
+		"sympathetic_nn": [
+			"Nerfs sympathiques (branches issues du tronc)",
+			"Nerfs sympathiques"
+		],
+		"iliohypogastric": [
+			"Nerf ilio-hypogastrique (paroi du bas-ventre)",
+			"Nerf ilio-hypogastrique"
+		],
+		"ilioinguinal": [
+			"Nerf ilio-inguinal (aine)",
+			"Nerf ilio-inguinal"
+		],
+		"genitofemoral_n": [
+			"Nerf génitofémoral (tronc)",
+			"Nerf génitofémoral"
+		],
+		"genital_br": [
+			"Rameau génital du nerf génitofémoral",
+			"Rameau génital du nerf génitofémoral"
+		],
+		"femoral_br_gf": [
+			"Rameau fémoral du nerf génitofémoral (peau sous le pli de l’aine)",
+			"Rameau fémoral du nerf génitofémoral"
+		],
+		"pudendal": [
+			"Nerf pudendal (le périnée)",
+			"Nerf pudendal"
+		],
+		"bp_roots": [
+			"Racines du plexus brachial (C5–T1)",
+			"Racines du plexus brachial"
+		],
+		"bp_sup_trunk": [
+			"Tronc supérieur du plexus brachial (C5–C6)",
+			"Tronc supérieur du plexus brachial"
+		],
+		"bp_mid_trunk": [
+			"Tronc moyen du plexus brachial (C7)",
+			"Tronc moyen du plexus brachial"
+		],
+		"bp_inf_trunk": [
+			"Tronc inférieur du plexus brachial (C8–T1)",
+			"Tronc inférieur du plexus brachial"
+		],
+		"bp_sup_ant": [
+			"Division antérieure du tronc supérieur",
+			"Division antérieure du tronc supérieur"
+		],
+		"bp_sup_post": [
+			"Division postérieure du tronc supérieur",
+			"Division postérieure du tronc supérieur"
+		],
+		"bp_mid_ant": [
+			"Division antérieure du tronc moyen",
+			"Division antérieure du tronc moyen"
+		],
+		"bp_mid_post": [
+			"Division postérieure du tronc moyen",
+			"Division postérieure du tronc moyen"
+		],
+		"bp_inf_ant": [
+			"Division antérieure du tronc inférieur",
+			"Division antérieure du tronc inférieur"
+		],
+		"bp_inf_post": [
+			"Division postérieure du tronc inférieur",
+			"Division postérieure du tronc inférieur"
+		],
+		"posterior_cord": [
+			"Faisceau postérieur du plexus brachial (donne les nerfs radial et axillaire)",
+			"Faisceau postérieur du plexus brachial"
+		],
+		"dorsal_scapular": [
+			"Nerf dorsal de la scapula (rhomboïdes)",
+			"Nerf dorsal de la scapula"
+		],
+		"long_thoracic": [
+			"Nerf thoracique long (dentelé antérieur, scapula alata)",
+			"Nerf thoracique long"
+		],
+		"suprascapular": [
+			"Nerf suprascapulaire (supra-épineux et infra-épineux)",
+			"Nerf suprascapulaire"
+		],
+		"subclavian_n": [
+			"Nerf subclavier (le muscle subclavier)",
+			"Nerf subclavier"
+		],
+		"lateral_pectoral": [
+			"Nerf pectoral latéral (grand pectoral)",
+			"Nerf pectoral latéral"
+		],
+		"medial_pectoral": [
+			"Nerf pectoral médial (petit et grand pectoral)",
+			"Nerf pectoral médial"
+		],
+		"sup_subscapular": [
+			"Nerf subscapulaire supérieur (subscapulaire)",
+			"Nerf subscapulaire supérieur"
+		],
+		"inf_subscapular": [
+			"Nerf subscapulaire inférieur (subscapulaire et grand rond)",
+			"Nerf subscapulaire inférieur"
+		],
+		"thoracodorsal": [
+			"Nerf thoracodorsal (grand dorsal)",
+			"Nerf thoracodorsal"
+		],
+		"axillary_n": [
+			"Nerf axillaire (tronc)",
+			"Nerf axillaire"
+		],
+		"axillary_muscular": [
+			"Rameaux musculaires du nerf axillaire (deltoïde, petit rond)",
+			"Rameaux musculaires du nerf axillaire"
+		],
+		"sup_lat_brachial_cut": [
+			"Nerf cutané latéral supérieur du bras (peau sur le deltoïde)",
+			"Nerf cutané latéral supérieur du bras"
+		],
+		"musculocutaneous_n": [
+			"Nerf musculocutané (tronc)",
+			"Nerf musculocutané"
+		],
+		"lat_antebrachial_cut": [
+			"Nerf cutané latéral de l’avant-bras (peau de la face externe de l’avant-bras)",
+			"Nerf cutané latéral de l’avant-bras"
+		],
+		"median_n": [
+			"Nerf médian (tronc)",
+			"Nerf médian"
+		],
+		"ulnar_n": [
+			"Nerf ulnaire (tronc)",
+			"Nerf ulnaire"
+		],
+		"radial_n": [
+			"Nerf radial (tronc)",
+			"Nerf radial"
+		],
+		"radial_muscular": [
+			"Rameaux musculaires du nerf radial (triceps)",
+			"Rameaux musculaires du nerf radial"
+		],
+		"inf_lat_brachial_cut": [
+			"Nerf cutané latéral inférieur du bras (peau du bas de la face externe du bras)",
+			"Nerf cutané latéral inférieur du bras"
+		],
+		"post_antebrachial_cut": [
+			"Nerf cutané postérieur de l’avant-bras (peau de l’arrière de l’avant-bras)",
+			"Nerf cutané postérieur de l’avant-bras"
+		],
+		"medial_brachial_cut": [
+			"Nerf cutané médial du bras (peau de la face interne du bras)",
+			"Nerf cutané médial du bras"
+		],
+		"med_antebrachial_cut_n": [
+			"Nerf cutané médial de l’avant-bras (tronc)",
+			"Nerf cutané médial de l’avant-bras"
+		],
+		"med_antebrachial_ant": [
+			"Rameau antérieur du nerf cutané médial de l’avant-bras",
+			"Rameau antérieur du nerf cutané médial de l’avant-bras"
+		],
+		"med_antebrachial_post": [
+			"Rameau postérieur du nerf cutané médial de l’avant-bras",
+			"Rameau postérieur du nerf cutané médial de l’avant-bras"
+		],
+		"ant_interosseous": [
+			"Nerf interosseux antérieur (fléchisseurs profonds de l’avant-bras)",
+			"Nerf interosseux antérieur"
+		],
+		"median_muscular": [
+			"Rameaux musculaires du nerf médian (fléchisseurs de l’avant-bras, muscles du pouce)",
+			"Rameaux musculaires du nerf médian"
+		],
+		"palmar_br_median": [
+			"Rameau palmaire du nerf médian (peau de la paume)",
+			"Rameau palmaire du nerf médian"
+		],
+		"common_palmar_median": [
+			"Nerfs digitaux palmaires communs du nerf médian",
+			"Nerfs digitaux palmaires communs du nerf médian"
+		],
+		"proper_palmar_median": [
+			"Nerfs digitaux palmaires propres du nerf médian (du pouce à la moitié de l’annulaire)",
+			"Nerfs digitaux palmaires propres du nerf médian"
+		],
+		"median_ulnar_comm": [
+			"Rameau communicant entre les nerfs médian et ulnaire",
+			"Rameau communicant du nerf médian avec le nerf ulnaire"
+		],
+		"ulnar_muscular": [
+			"Rameaux musculaires du nerf ulnaire (fléchisseur ulnaire du carpe)",
+			"Rameaux musculaires du nerf ulnaire"
+		],
+		"palmar_br_ulnar": [
+			"Rameau palmaire du nerf ulnaire",
+			"Rameau palmaire du nerf ulnaire"
+		],
+		"dorsal_br_ulnar": [
+			"Rameau dorsal du nerf ulnaire (dos de la main)",
+			"Rameau dorsal du nerf ulnaire"
+		],
+		"dorsal_digital_ulnar": [
+			"Nerfs digitaux dorsaux du nerf ulnaire",
+			"Nerfs digitaux dorsaux du nerf ulnaire"
+		],
+		"superficial_br_ulnar": [
+			"Rameau superficiel du nerf ulnaire (peau du côté de l’auriculaire)",
+			"Rameau superficiel du nerf ulnaire"
+		],
+		"deep_br_ulnar": [
+			"Rameau profond du nerf ulnaire (les petits muscles de la main)",
+			"Rameau profond du nerf ulnaire"
+		],
+		"common_palmar_ulnar": [
+			"Nerfs digitaux palmaires communs du nerf ulnaire",
+			"Nerfs digitaux palmaires communs du nerf ulnaire"
+		],
+		"proper_palmar_ulnar": [
+			"Nerfs digitaux palmaires propres du nerf ulnaire (auriculaire, moitié de l’annulaire)",
+			"Nerfs digitaux palmaires propres du nerf ulnaire"
+		],
+		"deep_br_radial": [
+			"Rameau profond du nerf radial (entre dans le supinateur)",
+			"Rameau profond du nerf radial"
+		],
+		"post_interosseous": [
+			"Nerf interosseux postérieur (extenseurs de l’avant-bras)",
+			"Nerf interosseux postérieur"
+		],
+		"superficial_br_radial": [
+			"Rameau superficiel du nerf radial (dos du côté du pouce)",
+			"Rameau superficiel du nerf radial"
+		],
+		"dorsal_digital_radial": [
+			"Nerfs digitaux dorsaux du nerf radial",
+			"Nerfs digitaux dorsaux du nerf radial"
+		],
+		"femoral_n": [
+			"Nerf fémoral (tronc)",
+			"Nerf fémoral"
+		],
+		"ant_cut_femoral": [
+			"Rameaux cutanés antérieurs du nerf fémoral (peau de l’avant de la cuisse)",
+			"Rameaux cutanés antérieurs du nerf fémoral"
+		],
+		"lat_fem_cut": [
+			"Nerf cutané latéral de la cuisse (peau de la face externe de la cuisse)",
+			"Nerf cutané latéral de la cuisse"
+		],
+		"obturator_n": [
+			"Nerf obturateur (tronc)",
+			"Nerf obturateur"
+		],
+		"obturator_ant": [
+			"Rameau antérieur du nerf obturateur",
+			"Rameau antérieur du nerf obturateur"
+		],
+		"obturator_post": [
+			"Rameau postérieur du nerf obturateur",
+			"Rameau postérieur du nerf obturateur"
+		],
+		"sciatic": [
+			"Nerf sciatique (le gros nerf de l’arrière de la cuisse)",
+			"Nerf sciatique"
+		],
+		"post_fem_cut_n": [
+			"Nerf cutané postérieur de la cuisse (tronc)",
+			"Nerf cutané postérieur de la cuisse"
+		],
+		"post_fem_cut_ant_root": [
+			"Racine antérieure du nerf cutané postérieur de la cuisse",
+			"Racine antérieure du nerf cutané postérieur de la cuisse"
+		],
+		"post_fem_cut_post_root": [
+			"Racine postérieure du nerf cutané postérieur de la cuisse",
+			"Racine postérieure du nerf cutané postérieur de la cuisse"
+		],
+		"superior_gluteal": [
+			"Nerf glutéal supérieur (moyen et petit fessiers, le nerf de la hanche qui tombe)",
+			"Nerf glutéal supérieur"
+		],
+		"n_piriformis": [
+			"Nerf du muscle piriforme",
+			"Nerf du muscle piriforme"
+		],
+		"n_quadratus_femoris": [
+			"Nerf du muscle carré fémoral",
+			"Nerf du muscle carré fémoral"
+		],
+		"saphenous_n": [
+			"Nerf saphène (tronc)",
+			"Nerf saphène"
+		],
+		"infrapatellar_saph": [
+			"Rameau infrapatellaire du nerf saphène (peau sous la rotule)",
+			"Rameau infrapatellaire du nerf saphène"
+		],
+		"medial_crural_cut": [
+			"Rameaux cutanés médiaux de la jambe du nerf saphène (peau de la face interne de la jambe)",
+			"Rameaux cutanés médiaux de la jambe du nerf saphène"
+		],
+		"tibial_n": [
+			"Nerf tibial (tronc)",
+			"Nerf tibial"
+		],
+		"medial_sural_cut": [
+			"Nerf cutané sural médial (issu du tibial, rejoint le sural)",
+			"Nerf cutané sural médial"
+		],
+		"common_fibular_n": [
+			"Nerf fibulaire commun (tronc, autour du col de la fibula)",
+			"Nerf fibulaire commun"
+		],
+		"sural_comm": [
+			"Rameau communicant sural du nerf fibulaire commun",
+			"Rameau communicant sural du nerf fibulaire commun"
+		],
+		"sural_n": [
+			"Nerf sural (tronc)",
+			"Nerf sural"
+		],
+		"superficial_fibular_n": [
+			"Nerf fibulaire superficiel (tronc)",
+			"Nerf fibulaire superficiel"
+		],
+		"deep_fibular_n": [
+			"Nerf fibulaire profond (tronc)",
+			"Nerf fibulaire profond"
+		],
+		"deep_fibular_muscular": [
+			"Rameaux musculaires du nerf fibulaire profond (tibial antérieur, extenseurs des orteils)",
+			"Rameaux musculaires du nerf fibulaire profond"
+		],
+		"medial_dorsal_cut_foot": [
+			"Nerf cutané dorsal médial du pied",
+			"Nerf cutané dorsal médial du pied"
+		],
+		"intermediate_dorsal_cut_foot": [
+			"Nerf cutané dorsal intermédiaire du pied",
+			"Nerf cutané dorsal intermédiaire du pied"
+		],
+		"dorsal_digital_sup_fib": [
+			"Nerfs digitaux dorsaux du nerf fibulaire superficiel",
+			"Nerfs digitaux dorsaux du nerf fibulaire superficiel"
+		],
+		"dorsal_digital_deep_fib": [
+			"Nerfs digitaux dorsaux du nerf fibulaire profond (la commissure entre gros orteil et deuxième orteil)",
+			"Nerfs digitaux dorsaux du nerf fibulaire profond"
+		],
+		"medial_plantar_n": [
+			"Nerf plantaire médial (tronc)",
+			"Nerf plantaire médial"
+		],
+		"common_plantar_medial": [
+			"Nerfs digitaux plantaires communs du nerf plantaire médial",
+			"Nerfs digitaux plantaires communs du nerf plantaire médial"
+		],
+		"proper_plantar_medial": [
+			"Nerfs digitaux plantaires propres du nerf plantaire médial (du gros orteil à la moitié du quatrième)",
+			"Nerfs digitaux plantaires propres du nerf plantaire médial"
+		],
+		"lateral_plantar_n": [
+			"Nerf plantaire latéral (tronc)",
+			"Nerf plantaire latéral"
+		],
+		"common_plantar_lateral": [
+			"Nerfs digitaux plantaires communs du nerf plantaire latéral",
+			"Nerfs digitaux plantaires communs du nerf plantaire latéral"
+		],
+		"proper_plantar_lateral": [
+			"Nerfs digitaux plantaires propres du nerf plantaire latéral (petit orteil, moitié du quatrième)",
+			"Nerfs digitaux plantaires propres du nerf plantaire latéral"
+		]
+	},
+	"groups": {
+		"cn1": [
+			"Nerf olfactif (I, odorat)",
+			"Nerf olfactif (I)"
+		],
+		"cn2": [
+			"Nerf optique (II, vue)",
+			"Nerf optique (II)"
+		],
+		"cn3": [
+			"Nerf oculomoteur (III, la plupart des mouvements de l’œil)",
+			"Nerf oculomoteur (III)"
+		],
+		"cn4": [
+			"Nerf trochléaire (IV, regard en bas et en dedans)",
+			"Nerf trochléaire (IV)"
+		],
+		"trigeminal": [
+			"Nerf trijumeau (V, sensibilité du visage, mastication)",
+			"Nerf trijumeau (V)"
+		],
+		"cn6": [
+			"Nerf abducens (VI, regard en dehors)",
+			"Nerf abducens (VI)"
+		],
+		"facial": [
+			"Nerf facial (VII, mimique, goût)",
+			"Nerf facial (VII)"
+		],
+		"vestibulocochlear": [
+			"Nerf vestibulocochléaire (VIII, audition et équilibre)",
+			"Nerf vestibulocochléaire (VIII)"
+		],
+		"cn9": [
+			"Nerf glossopharyngien (IX, gorge et goût à l’arrière de la langue)",
+			"Nerf glossopharyngien (IX)"
+		],
+		"cn10": [
+			"Nerf vague (X, le nerf errant du cœur et de l’intestin)",
+			"Nerf vague (X)"
+		],
+		"cn11": [
+			"Nerf accessoire (XI, haussement d’épaules, rotation de la tête)",
+			"Nerf accessoire (XI)"
+		],
+		"cn12": [
+			"Nerf hypoglosse (XII, mouvements de la langue)",
+			"Nerf hypoglosse (XII)"
+		],
+		"ophthalmic": [
+			"Nerf ophtalmique (V1, front et œil)",
+			"Nerf ophtalmique"
+		],
+		"maxillary": [
+			"Nerf maxillaire (V2, joue et dents du haut)",
+			"Nerf maxillaire"
+		],
+		"mandibular": [
+			"Nerf mandibulaire (V3, mâchoire, dents du bas, muscles masticateurs)",
+			"Nerf mandibulaire"
+		],
+		"spinal_roots": [
+			"Racines des nerfs spinaux",
+			"Racines des nerfs spinaux"
+		],
+		"cauda_equina": [
+			"Queue de cheval (les racines sous la moelle)",
+			"Queue de cheval"
+		],
+		"intercostal_nn": [
+			"Nerfs intercostaux (entre les côtes)",
+			"Nerfs intercostaux"
+		],
+		"sympathetic": [
+			"Tronc sympathique (la chaîne du combat ou de la fuite)",
+			"Tronc sympathique"
+		],
+		"iliohypogastric": [
+			"Nerf ilio-hypogastrique (paroi du bas-ventre)",
+			"Nerf ilio-hypogastrique"
+		],
+		"ilioinguinal": [
+			"Nerf ilio-inguinal (aine)",
+			"Nerf ilio-inguinal"
+		],
+		"genitofemoral": [
+			"Nerf génitofémoral"
+		],
+		"pudendal": [
+			"Nerf pudendal (le périnée)",
+			"Nerf pudendal"
+		],
+		"bp_roots": [
+			"Racines du plexus brachial (C5–T1)",
+			"Racines du plexus brachial"
+		],
+		"bp_trunks": [
+			"Troncs du plexus brachial (supérieur, moyen, inférieur)",
+			"Troncs du plexus brachial"
+		],
+		"posterior_cord": [
+			"Faisceau postérieur du plexus brachial (donne les nerfs radial et axillaire)",
+			"Faisceau postérieur du plexus brachial"
+		],
+		"dorsal_scapular": [
+			"Nerf dorsal de la scapula (rhomboïdes)",
+			"Nerf dorsal de la scapula"
+		],
+		"long_thoracic": [
+			"Nerf thoracique long (dentelé antérieur, scapula alata)",
+			"Nerf thoracique long"
+		],
+		"suprascapular": [
+			"Nerf suprascapulaire (supra-épineux et infra-épineux)",
+			"Nerf suprascapulaire"
+		],
+		"subclavian_n": [
+			"Nerf subclavier (le muscle subclavier)",
+			"Nerf subclavier"
+		],
+		"pectoral_nn": [
+			"Nerfs pectoraux (médial et latéral)",
+			"Nerfs pectoraux"
+		],
+		"subscapular_nn": [
+			"Nerfs subscapulaires et thoracodorsal",
+			"Nerfs subscapulaires"
+		],
+		"axillary": [
+			"Nerf axillaire (deltoïde et peau de l’épaule)",
+			"Nerf axillaire"
+		],
+		"musculocutaneous": [
+			"Nerf musculocutané (nerf du biceps)",
+			"Nerf musculocutané"
+		],
+		"median": [
+			"Nerf médian (nerf du canal carpien)",
+			"Nerf médian"
+		],
+		"ulnar": [
+			"Nerf ulnaire (le nerf qui fourmille quand on se cogne le coude)",
+			"Nerf ulnaire"
+		],
+		"radial": [
+			"Nerf radial (nerf de la main tombante)",
+			"Nerf radial"
+		],
+		"medial_brachial_cut": [
+			"Nerf cutané médial du bras (peau de la face interne du bras)",
+			"Nerf cutané médial du bras"
+		],
+		"med_antebrachial_cut": [
+			"Nerf cutané médial de l’avant-bras (peau de la face interne de l’avant-bras)",
+			"Nerf cutané médial de l’avant-bras"
+		],
+		"femoral": [
+			"Nerf fémoral (nerf du quadriceps)",
+			"Nerf fémoral"
+		],
+		"lat_fem_cut": [
+			"Nerf cutané latéral de la cuisse (peau de la face externe de la cuisse)",
+			"Nerf cutané latéral de la cuisse"
+		],
+		"obturator": [
+			"Nerf obturateur (nerf de la face interne de la cuisse)",
+			"Nerf obturateur"
+		],
+		"sciatic": [
+			"Nerf sciatique (le gros nerf de l’arrière de la cuisse)",
+			"Nerf sciatique"
+		],
+		"post_fem_cut": [
+			"Nerf cutané postérieur de la cuisse (peau de l’arrière de la cuisse)",
+			"Nerf cutané postérieur de la cuisse"
+		],
+		"superior_gluteal": [
+			"Nerf glutéal supérieur (moyen et petit fessiers, le nerf de la hanche qui tombe)",
+			"Nerf glutéal supérieur"
+		],
+		"n_piriformis": [
+			"Nerf du muscle piriforme",
+			"Nerf du muscle piriforme"
+		],
+		"n_quadratus_femoris": [
+			"Nerf du muscle carré fémoral",
+			"Nerf du muscle carré fémoral"
+		],
+		"saphenous": [
+			"Nerf saphène (peau de la face interne de la jambe)",
+			"Nerf saphène"
+		],
+		"tibial": [
+			"Nerf tibial (mollet et plante du pied)",
+			"Nerf tibial"
+		],
+		"common_fibular": [
+			"Nerf fibulaire commun (nerf du pied tombant)",
+			"Nerf fibulaire commun"
+		],
+		"sural": [
+			"Nerf sural (peau du bord externe de la cheville)",
+			"Nerf sural"
+		],
+		"superficial_fibular": [
+			"Nerf fibulaire superficiel (peau du dos du pied)",
+			"Nerf fibulaire superficiel"
+		],
+		"deep_fibular": [
+			"Nerf fibulaire profond (relève le pied)",
+			"Nerf fibulaire profond"
+		],
+		"medial_plantar": [
+			"Nerf plantaire médial (plante interne)",
+			"Nerf plantaire médial"
+		],
+		"lateral_plantar": [
+			"Nerf plantaire latéral (plante externe)",
+			"Nerf plantaire latéral"
+		]
+	},
+	"regions": {
+		"head": "Tête et cou",
+		"torso": "Tronc",
+		"arm": "Bras",
+		"leg": "Jambe"
+	},
+	"subs": {
+		"cranial": "Nerfs crâniens",
+		"face": "Visage et mâchoire",
+		"spine": "Moelle et racines",
+		"chest": "Thorax",
+		"pelvis": "Abdomen et bassin",
+		"plexus": "Plexus brachial",
+		"upperarm": "Épaule et bras",
+		"hand": "Avant-bras et main",
+		"thigh": "Hanche et cuisse",
+		"lowerleg": "Jambe (sous le genou)",
+		"foot": "Pied"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Os pariétal droit",
+		"b_parietal_bone_l": "Os pariétal gauche",
+		"b_frontal_bone": "Os frontal",
+		"b_occipital_bone": "Os occipital",
+		"b_sphenoid_bone": "Os sphénoïde",
+		"b_temporal_bone_r": "Os temporal droit",
+		"b_ethmoid_bone": "Os ethmoïde",
+		"b_inferior_nasal_concha_bone_r": "Cornet nasal inférieur droit",
+		"b_lacrimal_bone_r": "Os lacrymal droit",
+		"b_nasal_bone_r": "Os nasal droit",
+		"b_maxilla_r": "Maxillaire droit (mâchoire supérieure)",
+		"b_palatine_bone_r": "Os palatin droit",
+		"b_zygomatic_bone_r": "Os zygomatique droit (pommette)",
+		"b_mandible": "Mandibule (mâchoire inférieure)",
+		"b_hyoid_bone": "Os hyoïde",
+		"b_malleus_r": "Malléus droit (marteau)",
+		"b_incus_r": "Incus droit (enclume)",
+		"b_stapes_r": "Stapès droit (étrier)",
+		"b_atlas_c1": "Atlas (C1)",
+		"b_vertebra_c6": "Vertèbre C6",
+		"b_vertebra_c3": "Vertèbre C3",
+		"b_vertebra_c5": "Vertèbre C5",
+		"b_vertebra_c7": "Vertèbre C7",
+		"b_vertebra_c4": "Vertèbre C4",
+		"b_vertebra_t2": "Vertèbre T2",
+		"b_vertebra_t3": "Vertèbre T3",
+		"b_vertebra_t4": "Vertèbre T4",
+		"b_vertebra_t5": "Vertèbre T5",
+		"b_vertebra_t6": "Vertèbre T6",
+		"b_vertebra_t7": "Vertèbre T7",
+		"b_vertebra_t9": "Vertèbre T9",
+		"b_vertebra_t10": "Vertèbre T10",
+		"b_vertebra_t11": "Vertèbre T11",
+		"b_vertebra_t12": "Vertèbre T12",
+		"b_vertebra_t8": "Vertèbre T8",
+		"b_vertebra_t1": "Vertèbre T1",
+		"b_vertebra_l1": "Vertèbre L1",
+		"b_vertebra_l2": "Vertèbre L2",
+		"b_vertebra_l4": "Vertèbre L4",
+		"b_vertebra_l5": "Vertèbre L5",
+		"b_vertebra_l3": "Vertèbre L3",
+		"b_coccyx": "Coccyx",
+		"b_fifth_rib_r": "5e côte droite",
+		"b_first_rib_r": "1re côte droite",
+		"b_fourth_rib_r": "4e côte droite",
+		"b_second_rib_r": "2e côte droite",
+		"b_seventh_rib_r": "7e côte droite",
+		"b_sixth_rib_r": "6e côte droite",
+		"b_third_rib_r": "3e côte droite",
+		"b_eleventh_rib_r": "11e côte droite",
+		"b_twelfth_rib_r": "12e côte droite",
+		"b_eighth_rib_r": "8e côte droite",
+		"b_ninth_rib_r": "9e côte droite",
+		"b_tenth_rib_r": "10e côte droite",
+		"b_manubrium_of_sternum": "Manubrium sternal",
+		"b_xiphoid_process": "Processus xiphoïde",
+		"b_body_of_sternum": "Corps du sternum",
+		"b_clavicle_r": "Clavicule droite",
+		"b_humerus_r": "Humérus droit",
+		"b_patella_r": "Patella droite (rotule)",
+		"b_talus_r": "Talus droit (astragale)",
+		"b_calcaneus_r": "Calcanéus droit (os du talon)",
+		"b_navicular_bone_r": "Os naviculaire droit",
+		"b_cuboid_bone_r": "Os cuboïde droit",
+		"b_intermediate_cuneiform_bone_r": "Os cunéiforme intermédiaire droit",
+		"b_lateral_cuneiform_bone_r": "Os cunéiforme latéral droit",
+		"b_medial_cuneiform_bone_r": "Os cunéiforme médial droit",
+		"b_first_metatarsal_bone_r": "1er métatarsien droit (gros orteil)",
+		"b_fifth_metatarsal_bone_r": "5e métatarsien droit (petit orteil)",
+		"b_second_metatarsal_bone_r": "2e métatarsien droit (2e orteil)",
+		"b_third_metatarsal_bone_r": "3e métatarsien droit (3e orteil)",
+		"b_fourth_metatarsal_bone_r": "4e métatarsien droit (4e orteil)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Phalange distale droite — petit orteil",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Phalange distale droite — gros orteil",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Phalange distale droite — 4e orteil",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Phalange distale droite — 2e orteil",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Phalange distale droite — 3e orteil",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Phalange moyenne droite — 2e orteil",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Phalange moyenne droite — 3e orteil",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Phalange moyenne droite — 4e orteil",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Phalange moyenne droite — petit orteil",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Phalange proximale droite — gros orteil",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Phalange proximale droite — 2e orteil",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Phalange proximale droite — 3e orteil",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Phalange proximale droite — 4e orteil",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Phalange proximale droite — petit orteil",
+		"b_sesamoid_bones_of_foot_r": "Os sésamoïdes du pied droit",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Phalange distale droite — pouce",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Phalange distale droite — index",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Phalange distale droite — majeur",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Phalange distale droite — annulaire",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Phalange distale droite — auriculaire",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Phalange moyenne droite — index",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Phalange moyenne droite — majeur",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Phalange moyenne droite — annulaire",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Phalange moyenne droite — auriculaire",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Phalange proximale droite — pouce",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Phalange proximale droite — index",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Phalange proximale droite — majeur",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Phalange proximale droite — annulaire",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Phalange proximale droite — auriculaire",
+		"b_first_metacarpal_bone_r": "1er métacarpien droit (pouce)",
+		"b_second_metacarpal_bone_r": "2e métacarpien droit (index)",
+		"b_third_metacarpal_bone_r": "3e métacarpien droit (majeur)",
+		"b_fourth_metacarpal_bone_r": "4e métacarpien droit (annulaire)",
+		"b_fifth_metacarpal_bone_r": "5e métacarpien droit (auriculaire)",
+		"b_capitate_bone_r": "Os capitatum droit (grand os)",
+		"b_hamate_bone_r": "Os hamatum droit (os crochu)",
+		"b_lunate_bone_r": "Os lunatum droit (semi-lunaire)",
+		"b_pisiform_bone_r": "Os pisiforme droit",
+		"b_scaphoid_bone_r": "Os scaphoïde droit",
+		"b_trapezium_bone_r": "Os trapèze droit",
+		"b_trapezoid_bone_r": "Os trapézoïde droit",
+		"b_triquetrum_bone_r": "Os triquetrum droit (pyramidal)",
+		"b_axis_c2": "Axis (C2)",
+		"b_scapula_r": "Scapula droite (omoplate)",
+		"b_radius_r": "Radius droit",
+		"b_ulna_r": "Ulna droite (cubitus)",
+		"b_femur_r": "Fémur droit",
+		"b_hip_bone_r": "Os coxal droit (os de la hanche)",
+		"b_tibia_r": "Tibia droit",
+		"b_fibula_r": "Fibula droite (péroné)",
+		"b_sacrum": "Sacrum",
+		"b_temporal_bone_l": "Os temporal gauche",
+		"b_inferior_nasal_concha_bone_l": "Cornet nasal inférieur gauche",
+		"b_lacrimal_bone_l": "Os lacrymal gauche",
+		"b_nasal_bone_l": "Os nasal gauche",
+		"b_vomer": "Vomer",
+		"b_maxilla_l": "Maxillaire gauche (mâchoire supérieure)",
+		"b_palatine_bone_l": "Os palatin gauche",
+		"b_zygomatic_bone_l": "Os zygomatique gauche (pommette)",
+		"b_malleus_l": "Malléus gauche (marteau)",
+		"b_incus_l": "Incus gauche (enclume)",
+		"b_stapes_l": "Stapès gauche (étrier)",
+		"b_fifth_rib_l": "5e côte gauche",
+		"b_first_rib_l": "1re côte gauche",
+		"b_fourth_rib_l": "4e côte gauche",
+		"b_second_rib_l": "2e côte gauche",
+		"b_seventh_rib_l": "7e côte gauche",
+		"b_sixth_rib_l": "6e côte gauche",
+		"b_third_rib_l": "3e côte gauche",
+		"b_eleventh_rib_l": "11e côte gauche",
+		"b_twelfth_rib_l": "12e côte gauche",
+		"b_ninth_rib_l": "9e côte gauche",
+		"b_tenth_rib_l": "10e côte gauche",
+		"b_clavicle_l": "Clavicule gauche",
+		"b_humerus_l": "Humérus gauche",
+		"b_patella_l": "Patella gauche (rotule)",
+		"b_talus_l": "Talus gauche (astragale)",
+		"b_calcaneus_l": "Calcanéus gauche (os du talon)",
+		"b_navicular_bone_l": "Os naviculaire gauche",
+		"b_cuboid_bone_l": "Os cuboïde gauche",
+		"b_intermediate_cuneiform_bone_l": "Os cunéiforme intermédiaire gauche",
+		"b_lateral_cuneiform_bone_l": "Os cunéiforme latéral gauche",
+		"b_medial_cuneiform_bone_l": "Os cunéiforme médial gauche",
+		"b_first_metatarsal_bone_l": "1er métatarsien gauche (gros orteil)",
+		"b_fifth_metatarsal_bone_l": "5e métatarsien gauche (petit orteil)",
+		"b_second_metatarsal_bone_l": "2e métatarsien gauche (2e orteil)",
+		"b_third_metatarsal_bone_l": "3e métatarsien gauche (3e orteil)",
+		"b_fourth_metatarsal_bone_l": "4e métatarsien gauche (4e orteil)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Phalange distale gauche — petit orteil",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Phalange distale gauche — gros orteil",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Phalange distale gauche — 4e orteil",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Phalange distale gauche — 2e orteil",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Phalange distale gauche — 3e orteil",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Phalange moyenne gauche — 2e orteil",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Phalange moyenne gauche — 3e orteil",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Phalange moyenne gauche — 4e orteil",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Phalange moyenne gauche — petit orteil",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Phalange proximale gauche — gros orteil",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Phalange proximale gauche — 2e orteil",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Phalange proximale gauche — 3e orteil",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Phalange proximale gauche — 4e orteil",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Phalange proximale gauche — petit orteil",
+		"b_sesamoid_bones_of_foot_l": "Os sésamoïdes du pied gauche",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Phalange distale gauche — pouce",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Phalange distale gauche — index",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Phalange distale gauche — majeur",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Phalange distale gauche — annulaire",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Phalange distale gauche — auriculaire",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Phalange moyenne gauche — index",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Phalange moyenne gauche — majeur",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Phalange moyenne gauche — annulaire",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Phalange moyenne gauche — auriculaire",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Phalange proximale gauche — pouce",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Phalange proximale gauche — index",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Phalange proximale gauche — majeur",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Phalange proximale gauche — annulaire",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Phalange proximale gauche — auriculaire",
+		"b_first_metacarpal_bone_l": "1er métacarpien gauche (pouce)",
+		"b_second_metacarpal_bone_l": "2e métacarpien gauche (index)",
+		"b_third_metacarpal_bone_l": "3e métacarpien gauche (majeur)",
+		"b_fourth_metacarpal_bone_l": "4e métacarpien gauche (annulaire)",
+		"b_fifth_metacarpal_bone_l": "5e métacarpien gauche (auriculaire)",
+		"b_capitate_bone_l": "Os capitatum gauche (grand os)",
+		"b_hamate_bone_l": "Os hamatum gauche (os crochu)",
+		"b_lunate_bone_l": "Os lunatum gauche (semi-lunaire)",
+		"b_pisiform_bone_l": "Os pisiforme gauche",
+		"b_scaphoid_bone_l": "Os scaphoïde gauche",
+		"b_trapezium_bone_l": "Os trapèze gauche",
+		"b_trapezoid_bone_l": "Os trapézoïde gauche",
+		"b_triquetrum_bone_l": "Os triquetrum gauche (pyramidal)",
+		"b_scapula_l": "Scapula gauche (omoplate)",
+		"b_radius_l": "Radius gauche",
+		"b_ulna_l": "Ulna gauche (cubitus)",
+		"b_femur_l": "Fémur gauche",
+		"b_hip_bone_l": "Os coxal gauche (os de la hanche)",
+		"b_tibia_l": "Tibia gauche",
+		"b_fibula_l": "Fibula gauche (péroné)",
+		"b_eighth_rib_l": "8e côte gauche",
+		"spinal_dura": "Sac dural autour de la moelle épinière",
+		"eyeball_l": "Globe oculaire gauche",
+		"eyeball_r": "Globe oculaire droit",
+		"cornea_l": "Cornée gauche",
+		"cornea_r": "Cornée droite",
+		"cochlea_l": "Cochlée gauche (oreille interne)",
+		"cochlea_r": "Cochlée droite (oreille interne)",
+		"vestibule_l": "Vestibule gauche (oreille interne)",
+		"vestibule_r": "Vestibule droit (oreille interne)",
+		"brain": "Encéphale",
+		"t_lower_canine_l": "Canine inférieure gauche",
+		"t_lower_canine_r": "Canine inférieure droite",
+		"t_lower_first_molar_tooth_l": "Première molaire inférieure gauche",
+		"t_lower_first_molar_tooth_r": "Première molaire inférieure droite",
+		"t_lower_first_premolar_l": "Première prémolaire inférieure gauche",
+		"t_lower_first_premolar_r": "Première prémolaire inférieure droite",
+		"t_lower_lateral_incisor_l": "Incisive latérale inférieure gauche",
+		"t_lower_lateral_incisor_r": "Incisive latérale inférieure droite",
+		"t_lower_medial_incisor_l": "Incisive centrale inférieure gauche",
+		"t_lower_medial_incisor_r": "Incisive centrale inférieure droite",
+		"t_lower_second_molar_tooth_l": "Deuxième molaire inférieure gauche",
+		"t_lower_second_molar_tooth_r": "Deuxième molaire inférieure droite",
+		"t_lower_second_premolar_l": "Deuxième prémolaire inférieure gauche",
+		"t_lower_second_premolar_r": "Deuxième prémolaire inférieure droite",
+		"t_upper_canine_l": "Canine supérieure gauche",
+		"t_upper_canine_r": "Canine supérieure droite",
+		"t_upper_first_molar_tooth_l": "Première molaire supérieure gauche",
+		"t_upper_first_molar_tooth_r": "Première molaire supérieure droite",
+		"t_upper_first_premolar_l": "Première prémolaire supérieure gauche",
+		"t_upper_first_premolar_r": "Première prémolaire supérieure droite",
+		"t_upper_lateral_incisor_l": "Incisive latérale supérieure gauche",
+		"t_upper_lateral_incisor_r": "Incisive latérale supérieure droite",
+		"t_upper_medial_incisor_l": "Incisive centrale supérieure gauche",
+		"t_upper_medial_incisor_r": "Incisive centrale supérieure droite",
+		"t_upper_second_molar_tooth_l": "Deuxième molaire supérieure gauche",
+		"t_upper_second_molar_tooth_r": "Deuxième molaire supérieure droite",
+		"t_upper_second_premolar_l": "Deuxième prémolaire supérieure gauche",
+		"t_upper_second_premolar_r": "Deuxième prémolaire supérieure droite"
+	},
+	"notes": {
+		"cn1": {
+			"from": "Le bulbe olfactif, sous le lobe frontal ; ses fibres traversent les orifices de la lame criblée.",
+			"supplies": "L’odorat : la muqueuse du toit des fosses nasales.",
+			"injury": "Arraché au niveau de la lame criblée dans les traumatismes crâniens qui secouent l’encéphale : perte de l’odorat."
+		},
+		"cn2": {
+			"from": "La rétine, puis vers l’arrière par le canal optique jusqu’au chiasma optique.",
+			"supplies": "La vue. En réalité un faisceau de l’encéphale, enveloppé de méninges.",
+			"injury": "Son extrémité dans l’œil (la papille optique) gonfle quand la pression monte dans le crâne (œdème papillaire) ; son inflammation (névrite optique), souvent liée à la sclérose en plaques, brouille la vue."
+		},
+		"cn3": {
+			"from": "Le mésencéphale, puis vers l’avant par la fissure orbitaire supérieure.",
+			"supplies": "Quatre des six muscles qui meuvent l’œil (tous sauf le droit latéral et l’oblique supérieur), le releveur de la paupière supérieure, et les muscles qui rétrécissent la pupille et accommodent le cristallin.",
+			"injury": "Sa paralysie donne une paupière tombante et un œil dévié en bas et en dehors ; une pupille dilatée en plus évoque une compression du nerf."
+		},
+		"cn4": {
+			"from": "L’arrière du mésencéphale : le seul nerf crânien à sortir par l’arrière, le plus fin, et celui dont le trajet dans le crâne est le plus long.",
+			"supplies": "Un seul muscle : l’oblique supérieur, qui tourne l’œil vers le bas (surtout quand l’œil regarde en dedans, vers le nez) et le fait pivoter vers l’intérieur.",
+			"injury": "Sa paralysie donne une vision double en regardant vers le bas, comme en descendant un escalier ; la tête s’incline du côté opposé à l’atteinte."
+		},
+		"trigeminal": {
+			"from": "La face latérale du pont, par une grosse racine sensitive et une petite racine motrice ; il se divise en nerfs ophtalmique, maxillaire et mandibulaire.",
+			"supplies": "La sensibilité du visage, des dents, de la muqueuse de la bouche et du nez, et de la dure-mère ; les muscles masticateurs.",
+			"injury": "Névralgie du trijumeau : des douleurs du visage en coups de poignard, déclenchées par le toucher ou la mastication. Le zona touche le plus souvent la branche ophtalmique."
+		},
+		"cn5": {
+			"from": "La face latérale du pont, vers l’avant jusqu’au ganglion trigéminal.",
+			"supplies": "Le tronc qui porte les trois branches."
+		},
+		"cn5_sensory_root": {
+			"from": "Le pont, jusqu’au ganglion trigéminal.",
+			"supplies": "La grosse racine : toute la sensibilité du visage entre par ici."
+		},
+		"cn5_motor_root": {
+			"from": "Le pont ; elle passe sous le ganglion et rejoint le nerf mandibulaire.",
+			"supplies": "La petite racine : les fibres motrices des muscles masticateurs."
+		},
+		"cn6": {
+			"from": "La jonction entre le pont et le bulbe rachidien, avec un long trajet dans le crâne.",
+			"supplies": "Un seul muscle : le droit latéral, qui tourne l’œil vers l’extérieur.",
+			"injury": "Souvent le premier nerf à lâcher quand la pression monte dans le crâne : l’œil ne peut plus tourner vers l’extérieur et la personne voit double."
+		},
+		"facial": {
+			"from": "La jonction entre le pont et le bulbe rachidien, par le méat acoustique interne et le canal facial ; il sort par le foramen stylo-mastoïdien.",
+			"supplies": "Tous les muscles de la mimique ; le goût des deux tiers antérieurs de la langue ; les larmes et la salive.",
+			"injury": "Paralysie de Bell : toute une moitié du visage s’affaisse, front compris, l’œil ne peut pas se fermer et le goût peut être modifié."
+		},
+		"cn7": {
+			"from": "Le tronc cérébral jusqu’au visage, à travers l’os temporal.",
+			"supplies": "Le tronc, avant qu’il ne s’épanouisse en éventail dans la glande parotide vers le visage."
+		},
+		"chorda_tympani": {
+			"from": "Le nerf facial dans l’os temporal ; elle croise la face interne du tympan pour rejoindre le nerf lingual.",
+			"supplies": "Le goût des deux tiers antérieurs de la langue et les glandes salivaires situées sous la mâchoire et sous la langue."
+		},
+		"vestibulocochlear": {
+			"from": "La jonction entre le pont et le bulbe rachidien ; il entre dans le méat acoustique interne à côté du nerf facial.",
+			"supplies": "L’audition (partie cochléaire) et l’équilibre (partie vestibulaire).",
+			"injury": "Un schwannome vestibulaire (neurinome de l’acoustique) sur ce nerf provoque une baisse d’audition et des bourdonnements d’une oreille ; son inflammation (névrite vestibulaire) donne un vertige rotatoire."
+		},
+		"cn8": {
+			"from": "Le tronc cérébral jusqu’à l’oreille interne.",
+			"supplies": "Le tronc, avant qu’il ne se divise pour la cochlée et les organes de l’équilibre."
+		},
+		"vestibular_n": {
+			"from": "Le vestibule et les canaux semi-circulaires.",
+			"supplies": "L’équilibre : où est le haut et comment la tête tourne."
+		},
+		"cochlear_n": {
+			"from": "La cochlée.",
+			"supplies": "L’audition."
+		},
+		"cn9": {
+			"from": "Le bulbe rachidien ; il sort par le foramen jugulaire.",
+			"supplies": "La sensibilité et le goût du tiers postérieur de la langue, la sensibilité de la gorge (pour le réflexe nauséeux), la glande parotide, un muscle de la déglutition (le stylo-pharyngien) et les capteurs carotidiens de la pression artérielle.",
+			"injury": "Rarement atteint seul ; le signe en est la perte du réflexe nauséeux de ce côté."
+		},
+		"cn10": {
+			"from": "Le bulbe rachidien ; il sort par le foramen jugulaire, puis descend dans le cou jusqu’au thorax et à l’abdomen.",
+			"supplies": "Le larynx et les muscles de la déglutition ; l’innervation « repos et digestion » (parasympathique) du cœur, des poumons et de l’intestin, jusqu’aux deux tiers du côlon transverse.",
+			"injury": "Sa branche laryngée récurrente peut être lésée en chirurgie thyroïdienne et thoracique : voix rauque."
+		},
+		"cn11": {
+			"from": "La partie haute de la moelle épinière ; il monte par le foramen magnum et sort par le foramen jugulaire.",
+			"supplies": "Deux muscles : le sterno-cléido-mastoïdien (tourne la tête) et le trapèze (hausse les épaules).",
+			"injury": "Sectionné en chirurgie du cou, par exemple lors d’une biopsie ganglionnaire sur le côté du cou : épaule tombante et haussement d’épaule faible."
+		},
+		"cn12": {
+			"from": "Le bulbe rachidien ; il sort par le canal du nerf hypoglosse.",
+			"supplies": "Tous les muscles de la langue sauf un (le palato-glosse, innervé par le nerf vague).",
+			"injury": "Sa paralysie fait dévier la langue tirée du côté atteint."
+		},
+		"ophthalmic": {
+			"from": "Le ganglion trigéminal ; il passe par la fissure orbitaire supérieure.",
+			"supplies": "La sensibilité du front, du cuir chevelu, de la paupière supérieure, de la cornée, de l’arête et de la pointe du nez, et de l’avant de la muqueuse nasale.",
+			"injury": "La branche la plus souvent touchée par le zona ; une cornée insensible peut s’ulcérer."
+		},
+		"ophthalmic_n": {
+			"from": "Le ganglion trigéminal, jusqu’à l’orbite.",
+			"supplies": "La première branche, la plus petite, uniquement sensitive."
+		},
+		"maxillary": {
+			"from": "Le ganglion trigéminal ; il passe par le foramen rond.",
+			"supplies": "La sensibilité de la joue, de la paupière inférieure, de la lèvre supérieure, des dents et gencives du haut, du palais et de la plus grande partie de la muqueuse nasale.",
+			"injury": "Anesthésié par les dentistes pour soigner les dents du haut ; lésé dans les fractures de la pommette (joue engourdie)."
+		},
+		"maxillary_n": {
+			"from": "Le ganglion trigéminal, jusqu’à la fosse ptérygo-palatine.",
+			"supplies": "La deuxième branche, uniquement sensitive."
+		},
+		"meningeal_maxillary": {
+			"from": "Le nerf maxillaire, dans le crâne, avant qu’il ne sorte par le foramen rond.",
+			"supplies": "La sensibilité de la dure-mère de la fosse crânienne moyenne."
+		},
+		"mandibular": {
+			"from": "Le ganglion trigéminal ; il passe par le foramen ovale. C’est la seule branche à contenir des fibres motrices.",
+			"supplies": "La sensibilité de la mâchoire, des dents du bas, de la lèvre inférieure, du menton, de la muqueuse de la joue et de l’avant de la langue ; les muscles masticateurs.",
+			"injury": "Sa branche alvéolaire inférieure est le nerf que le dentiste anesthésie pour les dents du bas ; une lèvre inférieure engourdie après l’extraction d’une dent de sagesse signifie que cette branche a été lésée."
+		},
+		"mandibular_ant_div": {
+			"from": "Le nerf mandibulaire, juste sous le foramen ovale.",
+			"supplies": "Surtout moteur : le masséter, le temporal et le ptérygoïdien latéral ; plus le nerf buccal, pour la sensibilité de la joue."
+		},
+		"mandibular_post_div": {
+			"from": "Le nerf mandibulaire, juste sous le foramen ovale.",
+			"supplies": "Surtout sensitif : les nerfs lingual, alvéolaire inférieur et auriculo-temporal."
+		},
+		"buccal_n": {
+			"from": "Le tronc antérieur du nerf mandibulaire.",
+			"supplies": "La sensibilité de la joue, dedans et dehors. À ne pas confondre avec les rameaux buccaux du nerf facial, qui font bouger la joue."
+		},
+		"lingual_n": {
+			"from": "Le tronc postérieur du nerf mandibulaire, rejoint par la corde du tympan.",
+			"supplies": "La sensibilité des deux tiers antérieurs de la langue et du plancher de la bouche ; il transporte les fibres gustatives du nerf facial."
+		},
+		"inferior_alveolar": {
+			"from": "Le tronc postérieur du nerf mandibulaire ; il entre dans le canal mandibulaire.",
+			"supplies": "Les dents et gencives du bas, puis il sort par le foramen mentonnier sous le nom de nerf mentonnier.",
+			"injury": "Le nerf anesthésié pour soigner les dents du bas ; lésé lors de l’extraction des dents de sagesse et dans les fractures de la mâchoire (lèvre inférieure et menton engourdis)."
+		},
+		"mental_n": {
+			"from": "Le nerf alvéolaire inférieur ; il sort par le foramen mentonnier.",
+			"supplies": "La sensibilité du menton et de la lèvre inférieure."
+		},
+		"n_mylohyoid": {
+			"from": "Le nerf alvéolaire inférieur, avant son entrée dans la mâchoire.",
+			"supplies": "Le mylohyoïdien et le ventre antérieur du digastrique : le plancher de la bouche."
+		},
+		"spinal_roots": {
+			"from": "Chaque segment de la moelle épinière, avec deux racines de chaque côté : antérieure (motrice) et postérieure (sensitive, avec son ganglion), qui s’unissent en un seul nerf spinal dans le foramen intervertébral.",
+			"supplies": "La peau et les muscles du cou, du tronc et des membres : 31 paires de nerfs spinaux.",
+			"injury": "Une hernie discale comprime une racine : douleur et fourmillements le long du membre, dans la bande de peau de cette racine (sciatique, pour L5 ou S1)."
+		},
+		"anterior_root": {
+			"from": "La face antérieure de la moelle épinière, une racine par segment.",
+			"supplies": "Elle conduit les fibres motrices de la moelle jusqu’aux muscles."
+		},
+		"posterior_root": {
+			"from": "La face postérieure de la moelle épinière, une racine par segment, renflée par le ganglion spinal (ganglion de la racine postérieure, ou dorsale).",
+			"supplies": "Elle apporte la sensibilité à la moelle : toucher, douleur, température, position."
+		},
+		"cauda_equina": {
+			"from": "L’extrémité de la moelle épinière, qui s’arrête vers L1 chez l’adulte ; les racines lombaires et sacrales continuent de descendre jusqu’à leurs sorties.",
+			"supplies": "Les jambes, la vessie, l’intestin et le périnée.",
+			"injury": "Syndrome de la queue de cheval : une volumineuse hernie discale comprime le faisceau de racines, ce qui donne un engourdissement en selle, des jambes faibles et une perte du contrôle de la vessie et de l’intestin. C’est une urgence chirurgicale."
+		},
+		"intercostal_nn": {
+			"from": "Les rameaux antérieurs des nerfs spinaux thoraciques, de T1 à T11, un dans chaque espace intercostal.",
+			"supplies": "Les muscles intercostaux, ainsi que la peau et le revêtement interne de la paroi thoracique ; les nerfs inférieurs se prolongent vers l’avant dans les muscles et la peau de la paroi abdominale.",
+			"injury": "Lésés dans les fractures de côtes et la chirurgie thoracique ; le zona suit la bande de peau d’un nerf autour du thorax, en une ceinture de vésicules."
+		},
+		"sympathetic": {
+			"from": "Deux chaînes le long des corps vertébraux, de la base du crâne au coccyx. Elles reçoivent des fibres de la moelle de T1 à L2 et envoient des rameaux communicants à chaque nerf spinal.",
+			"supplies": "Combat ou fuite : les pupilles, la fréquence cardiaque, les vaisseaux sanguins, les glandes sudoripares, et l’intestin par les nerfs splanchniques.",
+			"injury": "Syndrome de Claude Bernard-Horner quand la partie cervicale est lésée (tumeurs de l’apex pulmonaire, blessures du cou) : paupière tombante, petite pupille et visage sec de ce côté."
+		},
+		"sympathetic_trunk": {
+			"from": "Le long de la colonne vertébrale, de la base du crâne au coccyx.",
+			"supplies": "La chaîne elle-même, qui transporte les fibres sympathiques vers le haut et vers le bas du corps."
+		},
+		"sympathetic_ganglia": {
+			"from": "Le long du tronc, environ un par segment spinal (au cou, fusionnés en trois).",
+			"supplies": "Là où la plupart des fibres sympathiques venues de la moelle font synapse avec les neurones qui gagnent les organes et la peau."
+		},
+		"sympathetic_nn": {
+			"from": "Les ganglions thoraciques du tronc.",
+			"supplies": "Les nerfs splanchniques et les rameaux communicants : l’innervation sympathique de l’intestin et des nerfs spinaux."
+		},
+		"iliohypogastric": {
+			"from": "L1, le haut du plexus lombaire ; il contourne le flanc entre les muscles abdominaux.",
+			"supplies": "Les muscles du bas-ventre et la peau au-dessus de l’aine et de la face externe de la hanche.",
+			"injury": "Lésé lors des cures de hernie et des appendicectomies : douleur brûlante au-dessus de l’aine."
+		},
+		"ilioinguinal": {
+			"from": "L1, juste sous l’ilio-hypogastrique ; il parcourt le canal inguinal.",
+			"supplies": "Les muscles du bas-ventre et la peau de l’aine, du haut de la face interne de la cuisse et de l’avant des organes génitaux.",
+			"injury": "Le nerf le plus souvent lésé lors des cures de hernie inguinale : douleur et engourdissement de l’aine."
+		},
+		"genitofemoral": {
+			"from": "L1–L2 ; il descend sur la face antérieure du psoas et se divise en un rameau génital et un rameau fémoral.",
+			"supplies": "Le muscle crémaster et la peau du scrotum ou des grandes lèvres ; la peau du haut de la cuisse sous le pli de l’aine.",
+			"injury": "Lésé en chirurgie herniaire et pelvienne : douleur de l’aine et du haut de la cuisse. Son rameau génital est la voie motrice du réflexe crémastérien."
+		},
+		"genitofemoral_n": {
+			"from": "L1–L2, sur le psoas.",
+			"supplies": "Le tronc, avant sa division."
+		},
+		"genital_br": {
+			"from": "Le nerf génitofémoral ; il parcourt le canal inguinal.",
+			"supplies": "Le muscle crémaster et la peau du scrotum ou des grandes lèvres."
+		},
+		"femoral_br_gf": {
+			"from": "Le nerf génitofémoral ; il passe sous le ligament inguinal à côté de l’artère fémorale.",
+			"supplies": "Une zone de peau en haut de la face antérieure de la cuisse."
+		},
+		"pudendal": {
+			"from": "S2–S4 du plexus sacral ; il sort du bassin par le grand foramen ischiatique, contourne l’épine ischiatique et rentre par le petit foramen ischiatique vers le périnée.",
+			"supplies": "Le périnée : les sphincters volontaires (externes) de l’anus et de l’urètre, le plancher pelvien, et la sensibilité des organes génitaux.",
+			"injury": "Comprimé par de longues heures sur une selle de vélo (engourdissement) ; anesthésié par un bloc pudendal lors de l’accouchement."
+		},
+		"bp_roots": {
+			"from": "Les rameaux antérieurs de C5, C6, C7, C8 et T1, entre les muscles scalènes.",
+			"supplies": "Tout le membre supérieur, par l’intermédiaire des troncs, des divisions et des faisceaux.",
+			"injury": "Racines arrachées de la moelle dans les accidents de moto et les accouchements difficiles ; l’atteinte des racines supérieures (C5–C6) donne le bras en « pourboire de serveur » (paralysie d’Erb)."
+		},
+		"bp_trunks": {
+			"from": "Les racines, dans le cou : C5 et C6 forment le tronc supérieur, C7 le tronc moyen, C8 et T1 le tronc inférieur.",
+			"supplies": "Chaque tronc se divise en une division antérieure et une division postérieure ; les antérieures vont à la face antérieure du membre supérieur, les postérieures à sa face postérieure.",
+			"injury": "Le tronc supérieur est étiré quand la tête et l’épaule sont écartées de force ; le tronc inférieur est comprimé par une côte cervicale ou une tumeur de l’apex pulmonaire (muscles de la main faibles et fondus)."
+		},
+		"bp_sup_trunk": {
+			"from": "C5 et C6.",
+			"supplies": "Les nerfs suprascapulaire et subclavier en partent ; ses divisions alimentent les faisceaux latéral et postérieur."
+		},
+		"bp_mid_trunk": {
+			"from": "C7 seule.",
+			"supplies": "Ses divisions alimentent les faisceaux latéral et postérieur."
+		},
+		"bp_inf_trunk": {
+			"from": "C8 et T1, en arc au-dessus de la première côte.",
+			"supplies": "Ses divisions alimentent les faisceaux médial et postérieur : l’innervation des petits muscles de la main passe par ici."
+		},
+		"bp_sup_ant": {
+			"from": "Le tronc supérieur.",
+			"supplies": "Elle rejoint la division antérieure du tronc moyen pour former le faisceau latéral."
+		},
+		"bp_sup_post": {
+			"from": "Le tronc supérieur.",
+			"supplies": "L’une des trois divisions qui forment le faisceau postérieur."
+		},
+		"bp_mid_ant": {
+			"from": "Le tronc moyen.",
+			"supplies": "Elle rejoint la division antérieure du tronc supérieur pour former le faisceau latéral."
+		},
+		"bp_mid_post": {
+			"from": "Le tronc moyen.",
+			"supplies": "L’une des trois divisions qui forment le faisceau postérieur."
+		},
+		"bp_inf_ant": {
+			"from": "Le tronc inférieur.",
+			"supplies": "Elle se prolonge en faisceau médial."
+		},
+		"bp_inf_post": {
+			"from": "Le tronc inférieur.",
+			"supplies": "L’une des trois divisions qui forment le faisceau postérieur."
+		},
+		"posterior_cord": {
+			"from": "Les divisions postérieures des trois troncs, en arrière de l’artère axillaire.",
+			"supplies": "La face postérieure du membre supérieur : les nerfs axillaire et radial, ainsi que les nerfs subscapulaires et thoracodorsal.",
+			"injury": "Comprimé par une béquille sous l’aisselle : deltoïde et triceps faibles, et main tombante."
+		},
+		"dorsal_scapular": {
+			"from": "La racine C5 ; il traverse le scalène moyen.",
+			"supplies": "Les rhomboïdes et l’élévateur de la scapula, qui tirent la scapula vers l’intérieur et vers le haut.",
+			"injury": "Peut être comprimé là où il traverse le scalène moyen : des rhomboïdes faibles laissent la scapula s’écarter de la colonne."
+		},
+		"long_thoracic": {
+			"from": "Les racines C5, C6 et C7 ; il descend sur le côté du thorax, à la surface du dentelé antérieur.",
+			"supplies": "Un seul muscle : le dentelé antérieur, qui plaque la scapula contre le thorax et la fait pivoter pour lever le bras.",
+			"injury": "Lésé en chirurgie du sein et par des sangles lourdes : la scapula se décolle (scapula alata) quand le bras pousse vers l’avant."
+		},
+		"suprascapular": {
+			"from": "Le tronc supérieur ; il passe par l’incisure supra-scapulaire, sous son ligament.",
+			"supplies": "Le supra-épineux et l’infra-épineux : le début de l’élévation du bras sur le côté, et sa rotation externe.",
+			"injury": "Comprimé dans l’incisure par le ligament ou par un kyste, chez les volleyeurs et les lanceurs : muscles de la scapula fondus et rotation externe faible."
+		},
+		"subclavian_n": {
+			"from": "Le tronc supérieur.",
+			"supplies": "Le muscle subclavier, sous la clavicule, et parfois un rameau pour le nerf phrénique."
+		},
+		"pectoral_nn": {
+			"from": "Le nerf pectoral latéral naît du faisceau latéral, le médial du faisceau médial ; ils forment une anse autour de l’artère axillaire.",
+			"supplies": "Le grand pectoral (les deux) et le petit pectoral (le médial).",
+			"injury": "Rarement lésés ; repérés et préservés en chirurgie du sein."
+		},
+		"lateral_pectoral": {
+			"from": "Le faisceau latéral (C5–C7).",
+			"supplies": "Les parties claviculaire et sternale haute du grand pectoral."
+		},
+		"medial_pectoral": {
+			"from": "Le faisceau médial (C8–T1).",
+			"supplies": "Le petit pectoral et la partie basse du grand pectoral."
+		},
+		"subscapular_nn": {
+			"from": "Le faisceau postérieur, sur le subscapulaire.",
+			"supplies": "Le subscapulaire et le grand rond (les deux nerfs subscapulaires) et le grand dorsal (le nerf thoracodorsal) : les muscles qui ramènent le bras contre le corps et le tournent vers l’intérieur.",
+			"injury": "Le nerf thoracodorsal est exposé en chirurgie de l’aisselle : grand dorsal faible."
+		},
+		"sup_subscapular": {
+			"from": "Le faisceau postérieur.",
+			"supplies": "La partie haute du subscapulaire."
+		},
+		"inf_subscapular": {
+			"from": "Le faisceau postérieur.",
+			"supplies": "La partie basse du subscapulaire et le grand rond."
+		},
+		"thoracodorsal": {
+			"from": "Le faisceau postérieur, entre les deux nerfs subscapulaires.",
+			"supplies": "Le grand dorsal, le grand muscle de traction du dos."
+		},
+		"axillary": {
+			"from": "Le faisceau postérieur (C5–C6) ; il passe vers l’arrière par l’espace quadrangulaire et contourne le col chirurgical de l’humérus.",
+			"supplies": "Le deltoïde et le petit rond ; la peau qui recouvre le deltoïde.",
+			"injury": "Étiré dans les luxations de l’épaule et les fractures du col chirurgical de l’humérus : deltoïde faible et peau insensible sur le bas du deltoïde (la zone de l’« insigne du régiment »)."
+		},
+		"axillary_n": {
+			"from": "Le faisceau postérieur ; il contourne le col chirurgical de l’humérus.",
+			"supplies": "Le tronc, avant sa division pour le deltoïde et la peau."
+		},
+		"axillary_muscular": {
+			"from": "Le nerf axillaire, en arrière de l’humérus.",
+			"supplies": "Le deltoïde et le petit rond."
+		},
+		"sup_lat_brachial_cut": {
+			"from": "Le nerf axillaire ; il contourne le bord postérieur du deltoïde.",
+			"supplies": "La peau sur le bas du deltoïde : la zone de l’« insigne du régiment »."
+		},
+		"musculocutaneous": {
+			"from": "Le faisceau latéral (C5–C7) ; il traverse le coracobrachial.",
+			"supplies": "La face antérieure du bras : biceps, brachial et coracobrachial ; puis la peau de la face externe de l’avant-bras.",
+			"injury": "Rarement lésé seul ; s’il l’est, biceps faible et face externe de l’avant-bras engourdie."
+		},
+		"musculocutaneous_n": {
+			"from": "Le faisceau latéral ; il traverse le coracobrachial puis descend entre le biceps et le brachial.",
+			"supplies": "Les muscles de la face antérieure du bras."
+		},
+		"lat_antebrachial_cut": {
+			"from": "Le nerf musculocutané ; il émerge à côté du tendon du biceps.",
+			"supplies": "La peau de la face externe (côté pouce) de l’avant-bras."
+		},
+		"median": {
+			"from": "Les faisceaux latéral et médial (C6–T1) ; il descend le long de la face interne du bras avec l’artère brachiale et passe par le canal carpien.",
+			"supplies": "La plupart des fléchisseurs et des pronateurs de l’avant-bras, les muscles de l’éminence thénar, et la sensibilité de la face palmaire du pouce, de l’index, du majeur et de la moitié de l’annulaire.",
+			"injury": "Syndrome du canal carpien : fourmillements des doigts la nuit et fonte de l’éminence thénar. Également lésé par les plaies de la face antérieure du poignet."
+		},
+		"median_n": {
+			"from": "Les deux faisceaux, réunis en avant de l’artère axillaire.",
+			"supplies": "Le tronc : aucune branche dans le bras, puis il continue dans l’avant-bras."
+		},
+		"ant_interosseous": {
+			"from": "Le nerf médian sous le coude, sur la membrane interosseuse.",
+			"supplies": "Le long fléchisseur du pouce, la moitié du fléchisseur profond des doigts destinée à l’index et au majeur, et le carré pronateur : les muscles qui font le signe « OK ».",
+			"injury": "Sa paralysie empêche de fléchir le bout du pouce et de l’index : ils ne peuvent pas former un O bien rond, et la sensibilité est normale."
+		},
+		"median_muscular": {
+			"from": "Le nerf médian au coude et dans la main.",
+			"supplies": "Le rond pronateur, la plupart des fléchisseurs du poignet et des doigts, et le rameau récurrent destiné aux muscles du pouce."
+		},
+		"palmar_br_median": {
+			"from": "Le nerf médian juste au-dessus du poignet.",
+			"supplies": "La peau de la paume à la base du pouce ; épargné dans le syndrome du canal carpien car il passe au-dessus du canal, pas dedans."
+		},
+		"common_palmar_median": {
+			"from": "Le nerf médian dans la paume.",
+			"supplies": "Les trois nerfs qui se divisent en nerfs des doigts du côté du pouce."
+		},
+		"proper_palmar_median": {
+			"from": "Les nerfs digitaux palmaires communs.",
+			"supplies": "La sensibilité de la face palmaire du pouce, de l’index, du majeur et de la moitié de l’annulaire, ainsi que les lombricaux de l’index et du majeur."
+		},
+		"median_ulnar_comm": {
+			"from": "La paume, entre les nerfs médian et ulnaire.",
+			"supplies": "Une liaison qui partage l’innervation de l’annulaire ; elle varie d’une personne à l’autre."
+		},
+		"ulnar": {
+			"from": "Le faisceau médial (C8–T1) ; il passe derrière l’épicondyle médial au coude et descend du côté de l’auriculaire de l’avant-bras.",
+			"supplies": "Le fléchisseur ulnaire du carpe et la moitié du fléchisseur profond des doigts, presque tous les petits muscles de la main, et la sensibilité de l’auriculaire et de la moitié de l’annulaire.",
+			"injury": "C’est lui qui fourmille quand on se cogne le coude, et il peut y être comprimé (syndrome du tunnel cubital). Sa paralysie affaiblit les petits muscles de la main et recourbe l’annulaire et l’auriculaire (main en griffe)."
+		},
+		"ulnar_n": {
+			"from": "Le faisceau médial ; il descend le long de la face interne du bras et passe derrière le coude.",
+			"supplies": "Le tronc, sans aucune branche au-dessus du coude."
+		},
+		"ulnar_muscular": {
+			"from": "Le nerf ulnaire juste sous le coude.",
+			"supplies": "Le fléchisseur ulnaire du carpe et la moitié ulnaire du fléchisseur profond des doigts."
+		},
+		"palmar_br_ulnar": {
+			"from": "Le nerf ulnaire dans le bas de l’avant-bras.",
+			"supplies": "La peau de la paume du côté de l’auriculaire."
+		},
+		"dorsal_br_ulnar": {
+			"from": "Le nerf ulnaire au-dessus du poignet ; il contourne le bord de la main jusqu’à son dos.",
+			"supplies": "La peau du dos de la main du côté de l’auriculaire."
+		},
+		"dorsal_digital_ulnar": {
+			"from": "Le rameau dorsal du nerf ulnaire.",
+			"supplies": "Le dos de l’auriculaire et de la moitié de l’annulaire."
+		},
+		"superficial_br_ulnar": {
+			"from": "Le nerf ulnaire dans le canal de Guyon, au poignet.",
+			"supplies": "Le court palmaire et la peau de la face palmaire de l’auriculaire et de la moitié de l’annulaire."
+		},
+		"deep_br_ulnar": {
+			"from": "Le nerf ulnaire dans le canal de Guyon ; il s’enfonce dans la paume.",
+			"supplies": "Les petits muscles de la main : les muscles hypothénariens, tous les interosseux, deux lombricaux et l’adducteur du pouce.",
+			"injury": "Comprimé par le guidon chez les cyclistes : doigts faibles et maladroits, avec une sensibilité normale."
+		},
+		"common_palmar_ulnar": {
+			"from": "Le rameau superficiel du nerf ulnaire.",
+			"supplies": "Il se divise en nerfs des doigts pour l’annulaire et l’auriculaire."
+		},
+		"proper_palmar_ulnar": {
+			"from": "Le nerf digital palmaire commun.",
+			"supplies": "La sensibilité de l’auriculaire et de la moitié ulnaire de l’annulaire."
+		},
+		"radial": {
+			"from": "Le faisceau postérieur (C5–T1) ; il s’enroule en spirale autour de la face postérieure de l’humérus dans son sillon, puis passe en avant de la face latérale du coude.",
+			"supplies": "Tous les muscles de la face postérieure du bras et de l’avant-bras (triceps, extenseurs du poignet et des doigts) ; la peau de la face postérieure du bras et de l’avant-bras, et du côté pouce du dos de la main.",
+			"injury": "Lésé dans les fractures de la diaphyse humérale, là où le nerf repose sur l’os, ou comprimé en dormant un bras posé sur un dossier de chaise (paralysie du samedi soir) : main tombante."
+		},
+		"radial_n": {
+			"from": "Le faisceau postérieur ; il contourne la face postérieure de l’humérus.",
+			"supplies": "Le tronc, jusqu’au coude où il se divise."
+		},
+		"radial_muscular": {
+			"from": "Le nerf radial dans le bras.",
+			"supplies": "Les trois chefs du triceps, l’anconé, le brachioradial et le long extenseur radial du carpe."
+		},
+		"inf_lat_brachial_cut": {
+			"from": "Le nerf radial dans le sillon du nerf radial.",
+			"supplies": "La peau de la face externe du bras, sous le deltoïde."
+		},
+		"post_antebrachial_cut": {
+			"from": "Le nerf radial dans le sillon du nerf radial.",
+			"supplies": "La peau le long de la face postérieure de l’avant-bras."
+		},
+		"deep_br_radial": {
+			"from": "Le nerf radial au coude ; il pénètre dans le muscle supinateur.",
+			"supplies": "Le supinateur et le court extenseur radial du carpe ; il se prolonge en nerf interosseux postérieur."
+		},
+		"post_interosseous": {
+			"from": "Le rameau profond du nerf radial, à sa sortie du supinateur.",
+			"supplies": "Les extenseurs des doigts et du pouce, le long abducteur du pouce et l’extenseur ulnaire du carpe.",
+			"injury": "Comprimé dans le supinateur : les doigts tombent, mais le poignet s’étend encore et la sensibilité est normale."
+		},
+		"superficial_br_radial": {
+			"from": "Le nerf radial au coude ; il descend sous le brachioradial.",
+			"supplies": "Uniquement sensitif : le dos de la main du côté du pouce.",
+			"injury": "Pincé par des bracelets de montre trop serrés et des menottes : engourdissement du dos de la première commissure, entre le pouce et l’index."
+		},
+		"dorsal_digital_radial": {
+			"from": "Le rameau superficiel du nerf radial.",
+			"supplies": "Le dos du pouce, de l’index, du majeur et de la moitié de l’annulaire, sans atteindre le bout des doigts."
+		},
+		"med_antebrachial_cut": {
+			"from": "Le faisceau médial (C8–T1) ; il descend le long de la face interne du bras à côté de la veine basilique.",
+			"supplies": "La peau de la face interne de l’avant-bras, en avant et en arrière."
+		},
+		"medial_brachial_cut": {
+			"from": "Le faisceau médial (C8–T1) ; c’est la plus petite branche du plexus.",
+			"supplies": "La peau de la face interne du bras, jusqu’au coude."
+		},
+		"med_antebrachial_cut_n": {
+			"from": "Le faisceau médial.",
+			"supplies": "Le tronc, le long de la face interne du bras jusqu’au coude."
+		},
+		"med_antebrachial_ant": {
+			"from": "Le nerf cutané médial de l’avant-bras, au coude.",
+			"supplies": "La peau de la face interne de l’avant-bras, sur l’avant."
+		},
+		"med_antebrachial_post": {
+			"from": "Le nerf cutané médial de l’avant-bras, au coude.",
+			"supplies": "La peau de la face interne de l’avant-bras, sur l’arrière."
+		},
+		"femoral": {
+			"from": "L2–L4 du plexus lombaire ; il descend entre le psoas et l’iliaque, puis passe sous le ligament inguinal.",
+			"supplies": "Le quadriceps, le sartorius, le pectiné et l’iliaque ; la sensibilité de la face antérieure de la cuisse et, par le nerf saphène, de la face interne de la jambe jusqu’au pied.",
+			"injury": "Lésé en chirurgie de la hanche et par les hémorragies pelviennes : le genou se dérobe et le réflexe rotulien disparaît."
+		},
+		"femoral_n": {
+			"from": "L2–L4 ; il passe sous le ligament inguinal à côté de l’artère fémorale.",
+			"supplies": "Le tronc, qui se ramifie juste sous l’aine."
+		},
+		"ant_cut_femoral": {
+			"from": "Le nerf fémoral, sous le ligament inguinal.",
+			"supplies": "La peau des faces antérieure et interne de la cuisse."
+		},
+		"lat_fem_cut": {
+			"from": "L2–L3 ; il passe sur l’iliaque et sous le ligament inguinal, près de son extrémité externe.",
+			"supplies": "Uniquement sensitif : la peau de la face externe de la cuisse.",
+			"injury": "Méralgie paresthésique : comprimé par une ceinture serrée, une grossesse ou une prise de poids, il donne une zone engourdie et brûlante sur la face externe de la cuisse."
+		},
+		"obturator": {
+			"from": "L2–L4 du plexus lombaire ; il passe par le canal obturateur jusqu’à la face interne de la cuisse.",
+			"supplies": "Les muscles adducteurs et le gracile ; une zone de peau sur la face interne de la cuisse.",
+			"injury": "Comprimé par les tumeurs pelviennes et lors de l’accouchement : douleur de la face interne de la cuisse et difficulté à serrer les genoux l’un contre l’autre."
+		},
+		"obturator_n": {
+			"from": "L2–L4 ; il passe par le canal obturateur.",
+			"supplies": "Le tronc, qui se divise en rameaux en avant et en arrière du court adducteur."
+		},
+		"obturator_ant": {
+			"from": "Le nerf obturateur, en avant du court adducteur.",
+			"supplies": "Le long adducteur, le court adducteur, le gracile et la peau de la face interne de la cuisse."
+		},
+		"obturator_post": {
+			"from": "Le nerf obturateur, en arrière du court adducteur.",
+			"supplies": "L’obturateur externe et le grand adducteur (sa partie adductrice)."
+		},
+		"sciatic": {
+			"from": "L4–S3 du plexus sacral ; il sort par le grand foramen ischiatique sous le piriforme et descend à l’arrière de la cuisse. C’est le nerf le plus gros du corps.",
+			"supplies": "Les ischio-jambiers et, par les nerfs tibial et fibulaire commun en lesquels il se divise, tous les muscles sous le genou et la plus grande partie de la peau à ce niveau.",
+			"injury": "La sciatique est généralement due à un disque qui comprime ses racines, pas le nerf lui-même ; le nerf est lésé par les luxations de la hanche et les injections fessières mal placées."
+		},
+		"post_fem_cut": {
+			"from": "S1–S3 du plexus sacral ; il descend à l’arrière de la cuisse sous le fascia.",
+			"supplies": "Uniquement sensitif : la peau du bas de la fesse, d’une partie du périnée, de l’arrière de la cuisse et de l’arrière du genou.",
+			"injury": "Rarement lésé ; irrité par la station assise prolongée."
+		},
+		"post_fem_cut_n": {
+			"from": "S1–S3 ; il passe par le grand foramen ischiatique.",
+			"supplies": "Le tronc, à l’arrière de la cuisse."
+		},
+		"post_fem_cut_ant_root": {
+			"from": "S2–S3.",
+			"supplies": "L’une des deux racines qui s’unissent pour former le nerf."
+		},
+		"post_fem_cut_post_root": {
+			"from": "S1–S2.",
+			"supplies": "L’une des deux racines qui s’unissent pour former le nerf."
+		},
+		"superior_gluteal": {
+			"from": "L4–S1 ; il sort par le grand foramen ischiatique au-dessus du piriforme.",
+			"supplies": "Le moyen fessier, le petit fessier et le tenseur du fascia lata : les muscles qui gardent le bassin à l’horizontale quand tu te tiens sur une jambe.",
+			"injury": "Lésé par les prothèses de hanche et les injections fessières : le bassin s’abaisse du côté opposé à chaque pas sur la jambe atteinte (boiterie de Trendelenburg)."
+		},
+		"n_piriformis": {
+			"from": "S1–S2, dans le bassin.",
+			"supplies": "Le muscle piriforme."
+		},
+		"n_quadratus_femoris": {
+			"from": "L4–S1, en profondeur par rapport au nerf sciatique.",
+			"supplies": "Le carré fémoral et le jumeau inférieur, et un filet pour l’articulation de la hanche."
+		},
+		"saphenous": {
+			"from": "Le nerf fémoral ; il descend dans le canal des adducteurs, sort sur la face interne du genou et longe la face interne de la jambe avec la grande veine saphène.",
+			"supplies": "Uniquement sensitif : la peau de la face interne du genou, de la jambe et de la cheville, et du bord interne du pied. C’est la plus longue branche du nerf fémoral.",
+			"injury": "Sectionné en chirurgie du genou et lors des éveinages : face interne de la jambe engourdie."
+		},
+		"saphenous_n": {
+			"from": "Le nerf fémoral ; il parcourt le canal des adducteurs.",
+			"supplies": "Le tronc, le long de la face interne de la jambe."
+		},
+		"infrapatellar_saph": {
+			"from": "Le nerf saphène, au genou.",
+			"supplies": "La peau sous la patella.",
+			"injury": "Souvent sectionné en chirurgie du genou (arthroscopie, prothèse de genou) : une zone engourdie sous la patella."
+		},
+		"medial_crural_cut": {
+			"from": "Le nerf saphène dans la jambe.",
+			"supplies": "La peau de la face interne de la jambe jusqu’à la cheville."
+		},
+		"tibial": {
+			"from": "Le nerf sciatique ; il s’en sépare au-dessus du genou, descend tout droit dans la fosse poplitée et passe derrière la malléole médiale.",
+			"supplies": "Le mollet (gastrocnémien, soléaire, fléchisseurs profonds) et, par les nerfs plantaires, la plante du pied.",
+			"injury": "Comprimé derrière la malléole médiale dans le syndrome du canal tarsien : brûlures de la plante du pied."
+		},
+		"tibial_n": {
+			"from": "Le nerf sciatique, au-dessus du genou.",
+			"supplies": "Le tronc, à travers l’arrière du genou et le mollet."
+		},
+		"medial_sural_cut": {
+			"from": "Le nerf tibial dans la fosse poplitée.",
+			"supplies": "Il rejoint le rameau du fibulaire commun pour former le nerf sural."
+		},
+		"common_fibular": {
+			"from": "Le nerf sciatique au-dessus du genou ; il longe le bord interne du tendon du biceps fémoral et contourne le col de la fibula, où il repose sur l’os juste sous la peau.",
+			"supplies": "Par ses deux branches : les muscles qui relèvent le pied et le tournent vers l’extérieur, et la peau de la face externe de la jambe et du dos du pied.",
+			"injury": "Le nerf le plus souvent lésé à la jambe : atteint au col de la fibula par un coup, un plâtre trop serré ou les jambes croisées. Pied tombant, avec une marche en steppage."
+		},
+		"common_fibular_n": {
+			"from": "Le nerf sciatique ; il contourne le col de la fibula.",
+			"supplies": "Le tronc, qui se divise en nerfs fibulaires superficiel et profond."
+		},
+		"sural_comm": {
+			"from": "Le nerf fibulaire commun dans la fosse poplitée.",
+			"supplies": "Il rejoint le nerf cutané sural médial pour former le nerf sural."
+		},
+		"sural": {
+			"from": "Des rameaux des nerfs tibial et fibulaire commun, qui s’unissent dans le mollet ; il descend derrière la malléole latérale.",
+			"supplies": "Uniquement sensitif : le côté externe du talon et de la cheville, et le bord externe du pied.",
+			"injury": "Le nerf que les chirurgiens prélèvent le plus souvent comme greffon ; sectionné en chirurgie du tendon d’Achille et de la cheville (bord externe du pied engourdi)."
+		},
+		"sural_n": {
+			"from": "Le mollet, derrière la malléole latérale.",
+			"supplies": "La peau du côté externe du pied et de la cheville."
+		},
+		"superficial_fibular": {
+			"from": "Le nerf fibulaire commun au col de la fibula ; il descend sur la face externe de la jambe entre les muscles fibulaires.",
+			"supplies": "Le long et le court fibulaire (tournent le pied vers l’extérieur) et la peau du bas de la face externe de la jambe et de la plus grande partie du dos du pied.",
+			"injury": "Étiré dans les entorses de la cheville : dos du pied engourdi."
+		},
+		"superficial_fibular_n": {
+			"from": "Le nerf fibulaire commun ; il descend dans la loge latérale.",
+			"supplies": "Le tronc, qui perce le fascia dans le bas de la jambe."
+		},
+		"deep_fibular": {
+			"from": "Le nerf fibulaire commun au col de la fibula ; il gagne l’avant de la jambe avec l’artère tibiale antérieure.",
+			"supplies": "Le tibial antérieur, les extenseurs des orteils et le troisième fibulaire (relèvent le pied et les orteils), et la peau de la commissure entre les deux premiers orteils.",
+			"injury": "Lésé dans le syndrome de la loge antérieure et comprimé par des bottes serrées : pied qui se relève mal et commissure entre les deux premiers orteils engourdie."
+		},
+		"deep_fibular_n": {
+			"from": "Le nerf fibulaire commun ; il entre dans la loge antérieure.",
+			"supplies": "Le tronc, le long de l’avant de la jambe jusqu’à la cheville."
+		},
+		"deep_fibular_muscular": {
+			"from": "Le nerf fibulaire profond à l’avant de la jambe.",
+			"supplies": "Le tibial antérieur, le long extenseur de l’hallux, le long extenseur des orteils, le troisième fibulaire et les courts extenseurs des orteils."
+		},
+		"medial_dorsal_cut_foot": {
+			"from": "Le nerf fibulaire superficiel, au-dessus de la cheville.",
+			"supplies": "La peau de la partie interne du dos du pied, du côté interne du gros orteil, et des faces qui se regardent des deuxième et troisième orteils."
+		},
+		"intermediate_dorsal_cut_foot": {
+			"from": "Le nerf fibulaire superficiel, au-dessus de la cheville.",
+			"supplies": "La peau de la partie externe du dos du pied et des faces qui se regardent des troisième, quatrième et petit orteils."
+		},
+		"dorsal_digital_sup_fib": {
+			"from": "Les deux nerfs cutanés dorsaux du pied.",
+			"supplies": "Le dessus des orteils, sauf la première commissure et le côté externe du petit orteil."
+		},
+		"dorsal_digital_deep_fib": {
+			"from": "Le nerf fibulaire profond sur le dos du pied.",
+			"supplies": "La peau de la commissure entre le gros orteil et le deuxième orteil : la zone où l’on teste le nerf fibulaire profond."
+		},
+		"medial_plantar": {
+			"from": "Le nerf tibial derrière la malléole médiale, sous l’abducteur de l’hallux. C’est l’équivalent, au pied, du nerf médian.",
+			"supplies": "L’abducteur de l’hallux, le court fléchisseur des orteils, le court fléchisseur de l’hallux et le premier lombrical ; la sensibilité de la partie interne de la plante et des trois premiers orteils et demi.",
+			"injury": "Pied du joggeur : comprimé sous la voûte plantaire, il donne des brûlures de la partie interne de la plante."
+		},
+		"medial_plantar_n": {
+			"from": "Le nerf tibial dans le canal tarsien.",
+			"supplies": "Le tronc, vers l’avant le long de la partie interne de la plante."
+		},
+		"common_plantar_medial": {
+			"from": "Le nerf plantaire médial dans la plante.",
+			"supplies": "Trois nerfs qui se divisent en nerfs des orteils du côté du gros orteil."
+		},
+		"proper_plantar_medial": {
+			"from": "Les nerfs digitaux plantaires communs.",
+			"supplies": "Le dessous du gros orteil, du deuxième, du troisième et de la moitié du quatrième orteil."
+		},
+		"lateral_plantar": {
+			"from": "Le nerf tibial derrière la malléole médiale ; il traverse la plante vers le côté externe. C’est l’équivalent, au pied, du nerf ulnaire.",
+			"supplies": "La plupart des petits muscles du pied (interosseux, les trois lombricaux externes, adducteur de l’hallux, carré plantaire, muscles du petit orteil) ; la sensibilité de la partie externe de la plante et du dernier orteil et demi.",
+			"injury": "Sa première branche est comprimée sous le talon dans certains cas de douleur du talon (nerf de Baxter)."
+		},
+		"lateral_plantar_n": {
+			"from": "Le nerf tibial dans le canal tarsien ; il traverse la plante.",
+			"supplies": "Le tronc, avec son rameau profond destiné aux petits muscles."
+		},
+		"common_plantar_lateral": {
+			"from": "Le rameau superficiel du nerf plantaire latéral.",
+			"supplies": "Il se divise en nerfs des orteils du côté du petit orteil."
+		},
+		"proper_plantar_lateral": {
+			"from": "Le nerf digital plantaire commun.",
+			"supplies": "Le dessous du petit orteil et la moitié externe du quatrième orteil."
+		}
+	}
+}

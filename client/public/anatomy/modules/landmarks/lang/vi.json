@@ -1,0 +1,4379 @@
+{
+	"ui": {
+		"canvas_aria": "Bộ xương 3D. Kéo để xoay, cuộn hoặc chụm hai ngón để thu phóng, nhấp vào một phần của xương để chọn.",
+		"rail_aria": "Xương",
+		"loading_name": "Mốc xương",
+		"sub": "Học các mốc giải phẫu của từng xương",
+		"review_hint": "Nhấp vào bất kỳ mốc nào để xem tên.",
+		"voice_title": "Lệnh giọng nói (V), chỉ bằng tiếng Anh. Hãy nói tên một xương, như “left femur”, “scapula”, “sphenoid” hoặc “whole skeleton”.",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "Tất cả",
+		"layer_2_title": "",
+		"xray_title": "Nhìn xuyên qua xương và nhấp vào mốc ở mặt bên kia (X)",
+		"peel_title": "Nhấp vào một mốc để ẩn nó và xem phía sau. Shift-nhấp cũng vậy.",
+		"bones_btn": "Bộ xương",
+		"bones_title": "Hiện hoặc ẩn các xương bạn không học (B)",
+		"view_hint_narrow": "Thu phóng chỉ di chuyển camera; bài kiểm tra vẫn tiếp tục. X-quang cho phép bạn chạm vào mốc ở mặt bên kia của xương. Chế độ bóc lớp ẩn mốc bạn chạm vào.",
+		"bones": "Mốc",
+		"set_names": "Chính 218",
+		"set_all": "Tất cả 350",
+		"set_hint_names": "218 mốc xương mà khóa giải phẫu đầu tiên hỏi trong bài thi thực hành.",
+		"set_hint_all": "Tất cả 350: thêm các mốc nhỏ hơn của khóa giải phẫu vùng, và hỏi riêng từng phần của đốt sống điển hình.",
+		"find_bone": "Tìm một mốc",
+		"search_ph": "vd. mấu chuyển, lỗ lớn, mỏm cùng vai",
+		"what_all": "Chuyển sang tất cả 350",
+		"what_names": "Chuyển sang 218 mốc chính",
+		"ctx_organ": "Đây là {name}.",
+		"ctx_bone": "Đây là {name}. Ở đây không có mốc nào được đánh dấu trên nó.",
+		"ctx_other": "Đây không phải là một trong các mốc.",
+		"thats_the_reveal": "Đây là {name}. Hãy nhấp vào mốc đang sáng.",
+		"voice_listening": "Đang nghe… hãy nói “left femur”, “scapula”, “sphenoid”, “whole skeleton”",
+		"study_meta": "{i} / {n} · ← → để di chuyển, hoặc nhấp vào bất kỳ mốc nào",
+		"peek_meta": "Không có trong bộ Chính: chuyển Mốc sang Tất cả 350 để được hỏi mốc này · ← → quay lại danh sách",
+		"no_bones": "Không có mốc nào trong phần đã chọn",
+		"reveal_eyebrow": "Nó ở đây. Hãy nhấp vào mốc đang sáng",
+		"whole_body": "Toàn bộ xương",
+		"hint_study": "Duyệt từng mốc bằng phím mũi tên, hoặc nhấp vào bất kỳ phần nào của xương, để xem tên, nó là gì và cái gì bám hoặc đi qua đó. Không tính điểm.",
+		"hint_practice": "Tìm từng mốc. Mốc bạn trả lời sai sẽ quay lại sau vài câu cho đến khi bạn làm đúng. Hãy xoay xương: nhiều mốc nằm ở mặt sau hoặc mặt dưới.",
+		"hint_test": "Mỗi mốc một lần, có tính giờ, không trợ giúp. Điểm cao nhất của bạn được lưu trong trình duyệt này.",
+		"hints_hint_on": "Tên kèm cách gọi thông thường nếu có, như “Mỏm khuỷu (đầu nhọn của khuỷu tay)”.",
+		"hints_hint_off": "Chỉ tên giải phẫu, như “Mỏm khuỷu” và “Mỏm trên lồi cầu trong xương cánh tay”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> thu phóng · <kbd>Esc</kbd> bỏ chọn, rồi thu nhỏ · <kbd>V</kbd> lệnh giọng nói · <kbd>H</kbd> gợi ý · <kbd>X</kbd> X-quang · <kbd>B</kbd> bộ xương · <kbd>C</kbd> chế độ gọn · <kbd>R</kbd> đặt lại góc nhìn",
+		"peel_on": "Chế độ bóc lớp đang bật: nhấp vào một mốc sẽ ẩn nó.",
+		"layer_toast": [
+			"Tất cả",
+			"",
+			""
+		],
+		"ctx_tooth": "Đây là một chiếc răng. Tooth Atlas có tất cả các răng.",
+		"ctx_cartilage": "Đây là {name}: sụn, không phải xương.",
+		"ctx_rest": "Đây là {name}, phần nằm giữa các mốc có tên.",
+		"what": "Là gì:",
+		"clinic": "Lâm sàng:",
+		"zoom_all": "Bộ xương",
+		"zoom_skull": "Hộp sọ",
+		"zoom_spine": "Thân mình",
+		"zoom_leg": "Chân",
+		"zoom_frontal": "Xương trán",
+		"zoom_parietal": "Xương đỉnh và các đường khớp",
+		"one_parietal": [
+			"Xương đỉnh và các đường khớp trái",
+			"Xương đỉnh và các đường khớp phải"
+		],
+		"zoom_occipital": "Xương chẩm",
+		"zoom_temporal": "Xương thái dương",
+		"one_temporal": [
+			"Xương thái dương trái",
+			"Xương thái dương phải"
+		],
+		"zoom_sphenoid": "Xương bướm",
+		"zoom_ethmoid": "Xương sàng",
+		"zoom_face": "Xương hàm trên, gò má và khẩu cái",
+		"one_face": [
+			"Xương hàm trên, gò má và khẩu cái trái",
+			"Xương hàm trên, gò má và khẩu cái phải"
+		],
+		"zoom_mandible": "Xương hàm dưới và xương móng",
+		"zoom_atlas": "Đốt đội (C1)",
+		"zoom_axis": "Đốt trục (C2)",
+		"zoom_vertebrae": "Đốt sống điển hình",
+		"zoom_sacrum": "Xương cùng",
+		"zoom_sternum": "Xương ức",
+		"one_ribs": [
+			"Xương sườn trái",
+			"Xương sườn phải"
+		],
+		"zoom_clavicle": "Xương đòn",
+		"one_clavicle": [
+			"Xương đòn trái",
+			"Xương đòn phải"
+		],
+		"zoom_scapula": "Xương vai",
+		"one_scapula": [
+			"Xương vai trái",
+			"Xương vai phải"
+		],
+		"zoom_humerus": "Xương cánh tay",
+		"one_humerus": [
+			"Xương cánh tay trái",
+			"Xương cánh tay phải"
+		],
+		"zoom_radius": "Xương quay",
+		"one_radius": [
+			"Xương quay trái",
+			"Xương quay phải"
+		],
+		"zoom_ulna": "Xương trụ",
+		"one_ulna": [
+			"Xương trụ trái",
+			"Xương trụ phải"
+		],
+		"zoom_hip": "Xương chậu",
+		"one_hip": [
+			"Xương chậu trái",
+			"Xương chậu phải"
+		],
+		"zoom_femur": "Xương đùi",
+		"one_femur": [
+			"Xương đùi trái",
+			"Xương đùi phải"
+		],
+		"zoom_patella": "Xương bánh chè",
+		"one_patella": [
+			"Xương bánh chè trái",
+			"Xương bánh chè phải"
+		],
+		"zoom_tibia": "Xương chày",
+		"one_tibia": [
+			"Xương chày trái",
+			"Xương chày phải"
+		],
+		"zoom_fibula": "Xương mác",
+		"one_fibula": [
+			"Xương mác trái",
+			"Xương mác phải"
+		],
+		"zoom_talus": "Xương sên",
+		"one_talus": [
+			"Xương sên trái",
+			"Xương sên phải"
+		],
+		"zoom_calcaneus": "Xương gót",
+		"one_calcaneus": [
+			"Xương gót trái",
+			"Xương gót phải"
+		],
+		"zoom_b_navicular_bone": "Xương ghe",
+		"one_b_navicular_bone": [
+			"Xương ghe trái",
+			"Xương ghe phải"
+		],
+		"zoom_b_cuboid_bone": "Xương hộp",
+		"one_b_cuboid_bone": [
+			"Xương hộp trái",
+			"Xương hộp phải"
+		],
+		"zoom_b_fifth_metatarsal_bone": "Xương đốt bàn chân V",
+		"one_b_fifth_metatarsal_bone": [
+			"Xương đốt bàn chân V trái",
+			"Xương đốt bàn chân V phải"
+		],
+		"zoom_b_first_metatarsal_bone": "Xương đốt bàn chân I",
+		"one_b_first_metatarsal_bone": [
+			"Xương đốt bàn chân I trái",
+			"Xương đốt bàn chân I phải"
+		],
+		"zoom_b_hamate_bone": "Xương móc",
+		"one_b_hamate_bone": [
+			"Xương móc trái",
+			"Xương móc phải"
+		],
+		"zoom_b_scaphoid_bone": "Xương thuyền",
+		"one_b_scaphoid_bone": [
+			"Xương thuyền trái",
+			"Xương thuyền phải"
+		],
+		"zoom_b_trapezium_bone": "Xương thang",
+		"one_b_trapezium_bone": [
+			"Xương thang trái",
+			"Xương thang phải"
+		],
+		"zoom_b_third_metacarpal_bone": "Xương đốt bàn tay III",
+		"one_b_third_metacarpal_bone": [
+			"Xương đốt bàn tay III trái",
+			"Xương đốt bàn tay III phải"
+		],
+		"zoom_b_proximal_phalanx_of_third_finger_of_hand": "Đốt gần ngón giữa",
+		"one_b_proximal_phalanx_of_third_finger_of_hand": [
+			"Đốt gần ngón giữa trái",
+			"Đốt gần ngón giữa phải"
+		],
+		"zoom_b_vertebra_c4": "Đốt sống cổ (C4)",
+		"zoom_b_vertebra_t8": "Đốt sống ngực (T8)",
+		"zoom_b_vertebra_l3": "Đốt sống thắt lưng (L3)",
+		"zoom_b_manubrium_of_sternum": "Cán xương ức",
+		"zoom_b_body_of_sternum": "Thân xương ức",
+		"zoom_b_xiphoid_process": "Mỏm mũi kiếm",
+		"zoom_b_sixth_rib": "Xương sườn điển hình (thứ 6)",
+		"one_b_sixth_rib": [
+			"Xương sườn điển hình trái (thứ 6)",
+			"Xương sườn điển hình phải (thứ 6)"
+		],
+		"zoom_b_first_rib": "Xương sườn thứ nhất",
+		"one_b_first_rib": [
+			"Xương sườn thứ nhất trái",
+			"Xương sườn thứ nhất phải"
+		],
+		"zoom_b_maxilla": "Xương hàm trên",
+		"one_b_maxilla": [
+			"Xương hàm trên trái",
+			"Xương hàm trên phải"
+		],
+		"zoom_b_zygomatic_bone": "Xương gò má",
+		"one_b_zygomatic_bone": [
+			"Xương gò má trái",
+			"Xương gò má phải"
+		],
+		"zoom_b_palatine_bone": "Xương khẩu cái",
+		"one_b_palatine_bone": [
+			"Xương khẩu cái trái",
+			"Xương khẩu cái phải"
+		],
+		"zoom_b_mandible": "Xương hàm dưới",
+		"zoom_b_hyoid_bone": "Xương móng"
+	},
+	"units": {
+		"hip_bone_asis": [
+			"Gai chậu trước trên (điểm nhô ở phía trước hông)",
+			"Gai chậu trước trên"
+		],
+		"hip_bone_psis": [
+			"Gai chậu sau trên (dưới lúm đồng tiền ở phía sau khung chậu)",
+			"Gai chậu sau trên"
+		],
+		"hip_bone_aiis": [
+			"Gai chậu trước dưới"
+		],
+		"hip_bone_piis": [
+			"Gai chậu sau dưới"
+		],
+		"hip_bone_tubercle_of_iliac_crest": [
+			"Củ mào chậu"
+		],
+		"hip_bone_pubic_tubercle": [
+			"Củ mu"
+		],
+		"hip_bone_iliopubic_eminence": [
+			"Gò chậu mu"
+		],
+		"hip_bone_ischial_spine": [
+			"Gai ngồi"
+		],
+		"hip_bone_lunate_surface": [
+			"Diện nguyệt ổ cối"
+		],
+		"hip_bone_auricular_surface": [
+			"Diện nhĩ xương cánh chậu"
+		],
+		"hip_bone_symphysial_surface": [
+			"Diện khớp mu"
+		],
+		"hip_bone_acetabular_notch": [
+			"Khuyết ổ cối"
+		],
+		"hip_bone_acetabular_fossa": [
+			"Hố ổ cối"
+		],
+		"hip_bone_obturator_groove": [
+			"Rãnh bịt"
+		],
+		"hip_bone_anterior_gluteal_line": [
+			"Đường mông trước"
+		],
+		"hip_bone_posterior_gluteal_line": [
+			"Đường mông sau"
+		],
+		"hip_bone_inferior_gluteal_line": [
+			"Đường mông dưới"
+		],
+		"hip_bone_arcuate_line": [
+			"Đường cung"
+		],
+		"hip_bone_pecten_pubis": [
+			"Lược xương mu (đường lược)"
+		],
+		"hip_bone_pubic_crest": [
+			"Mào mu"
+		],
+		"hip_bone_greater_sciatic_notch": [
+			"Khuyết ngồi lớn"
+		],
+		"hip_bone_lesser_sciatic_notch": [
+			"Khuyết ngồi bé"
+		],
+		"hip_bone_obturator_foramen": [
+			"Lỗ bịt"
+		],
+		"hip_bone_iliac_crest": [
+			"Mào chậu (vành xương hông nơi bạn chống tay)",
+			"Mào chậu"
+		],
+		"hip_bone_iliac_tuberosity": [
+			"Lồi củ chậu"
+		],
+		"hip_bone_ischial_tuberosity": [
+			"Ụ ngồi (chỗ xương tì khi ngồi)",
+			"Ụ ngồi"
+		],
+		"hip_bone_iliac_fossa": [
+			"Hố chậu"
+		],
+		"hip_bone_gluteal_surface": [
+			"Mặt mông xương cánh chậu"
+		],
+		"hip_bone_superior_pubic_ramus": [
+			"Ngành trên xương mu"
+		],
+		"hip_bone_inferior_pubic_ramus": [
+			"Ngành dưới xương mu"
+		],
+		"hip_bone_ischial_ramus": [
+			"Ngành xương ngồi"
+		],
+		"hip_bone_body_of_pubis": [
+			"Thân xương mu"
+		],
+		"hip_bone_body_of_ischium": [
+			"Thân xương ngồi"
+		],
+		"hip_bone_body_of_ilium": [
+			"Thân xương cánh chậu"
+		],
+		"femur_fovea_capitis": [
+			"Hố chỏm xương đùi"
+		],
+		"femur_head": [
+			"Chỏm xương đùi (quả cầu của khớp hông)",
+			"Chỏm xương đùi"
+		],
+		"femur_quadrate_tubercle": [
+			"Củ cơ vuông"
+		],
+		"femur_lesser_trochanter": [
+			"Mấu chuyển bé"
+		],
+		"femur_intertrochanteric_crest": [
+			"Mào gian mấu"
+		],
+		"femur_intertrochanteric_line": [
+			"Đường gian mấu"
+		],
+		"femur_trochanteric_fossa": [
+			"Hố mấu chuyển"
+		],
+		"femur_neck": [
+			"Cổ xương đùi"
+		],
+		"femur_greater_trochanter": [
+			"Mấu chuyển lớn (u xương sờ thấy ở mặt bên hông)",
+			"Mấu chuyển lớn"
+		],
+		"femur_adductor_tubercle": [
+			"Củ cơ khép"
+		],
+		"femur_medial_epicondyle": [
+			"Mỏm trên lồi cầu trong xương đùi (u xương ở mặt trong đầu gối)",
+			"Mỏm trên lồi cầu trong xương đùi"
+		],
+		"femur_lateral_epicondyle": [
+			"Mỏm trên lồi cầu ngoài xương đùi (u xương ở mặt ngoài đầu gối)",
+			"Mỏm trên lồi cầu ngoài xương đùi"
+		],
+		"femur_patellar_surface": [
+			"Diện bánh chè (rãnh cho xương bánh chè trượt)",
+			"Diện bánh chè"
+		],
+		"femur_intercondylar_fossa": [
+			"Hố gian lồi cầu"
+		],
+		"femur_medial_condyle": [
+			"Lồi cầu trong xương đùi"
+		],
+		"femur_lateral_condyle": [
+			"Lồi cầu ngoài xương đùi"
+		],
+		"femur_gluteal_tuberosity": [
+			"Lồi củ mông"
+		],
+		"femur_pectineal_line": [
+			"Đường lược xương đùi"
+		],
+		"femur_linea_aspera": [
+			"Đường ráp (tiếng Latinh nghĩa là “đường gồ ghề”)",
+			"Đường ráp"
+		],
+		"femur_medial_supracondylar_line": [
+			"Đường trên lồi cầu trong"
+		],
+		"femur_lateral_supracondylar_line": [
+			"Đường trên lồi cầu ngoài"
+		],
+		"femur_popliteal_surface": [
+			"Diện khoeo"
+		],
+		"femur_shaft": [
+			"Thân xương đùi"
+		],
+		"patella_apex": [
+			"Đỉnh xương bánh chè"
+		],
+		"patella_base": [
+			"Nền xương bánh chè"
+		],
+		"patella_articular_surface": [
+			"Mặt khớp xương bánh chè"
+		],
+		"patella_anterior_surface": [
+			"Mặt trước xương bánh chè (mặt trước của đầu gối)",
+			"Mặt trước xương bánh chè"
+		],
+		"tibia_intercondylar_eminence": [
+			"Lồi gian lồi cầu"
+		],
+		"tibia_gerdys_tubercle": [
+			"Củ dải chậu chày (củ Gerdy)"
+		],
+		"tibia_fibular_facet": [
+			"Diện khớp mác của xương chày"
+		],
+		"tibia_tibial_tuberosity": [
+			"Lồi củ chày (u xương dưới xương bánh chè)",
+			"Lồi củ chày"
+		],
+		"tibia_soleal_line": [
+			"Đường cơ dép"
+		],
+		"tibia_anterior_border": [
+			"Bờ trước xương chày (ống quyển)",
+			"Bờ trước xương chày"
+		],
+		"tibia_interosseous_border": [
+			"Bờ gian cốt xương chày"
+		],
+		"tibia_fibular_notch": [
+			"Khuyết mác"
+		],
+		"tibia_medial_malleolus": [
+			"Mắt cá trong (u xương ở mặt trong cổ chân)",
+			"Mắt cá trong"
+		],
+		"tibia_inferior_articular_surface": [
+			"Mặt khớp dưới xương chày"
+		],
+		"tibia_medial_condyle": [
+			"Lồi cầu trong xương chày"
+		],
+		"tibia_lateral_condyle": [
+			"Lồi cầu ngoài xương chày"
+		],
+		"tibia_medial_surface": [
+			"Mặt trong xương chày (mặt phẳng của ống quyển)",
+			"Mặt trong xương chày"
+		],
+		"tibia_shaft": [
+			"Thân xương chày"
+		],
+		"fibula_apex_of_head": [
+			"Đỉnh chỏm xương mác (mỏm trâm)"
+		],
+		"fibula_malleolar_fossa": [
+			"Hố mắt cá"
+		],
+		"fibula_interosseous_border": [
+			"Bờ gian cốt xương mác"
+		],
+		"fibula_head": [
+			"Chỏm xương mác (u tròn sờ thấy ở mặt ngoài cẳng chân, ngay dưới gối)",
+			"Chỏm xương mác"
+		],
+		"fibula_neck": [
+			"Cổ xương mác"
+		],
+		"fibula_lateral_malleolus": [
+			"Mắt cá ngoài (u xương ở mặt ngoài cổ chân)",
+			"Mắt cá ngoài"
+		],
+		"fibula_shaft": [
+			"Thân xương mác"
+		],
+		"calcaneus_fibular_trochlea": [
+			"Ròng rọc mác (củ cơ mác)",
+			"Ròng rọc mác"
+		],
+		"calcaneus_posterior_talar_facet": [
+			"Diện khớp sên sau"
+		],
+		"calcaneus_cuboid_facet": [
+			"Diện khớp xương hộp"
+		],
+		"calcaneus_sustentaculum_tali": [
+			"Mỏm đỡ sên (cái giá đỡ xương sên)",
+			"Mỏm đỡ sên"
+		],
+		"calcaneus_calcaneal_tuberosity": [
+			"Củ gót (gót chân)",
+			"Củ gót"
+		],
+		"talus_lateral_process": [
+			"Mỏm ngoài xương sên"
+		],
+		"talus_trochlea": [
+			"Ròng rọc xương sên (vòm của khớp cổ chân)",
+			"Ròng rọc xương sên"
+		],
+		"talus_head": [
+			"Chỏm xương sên"
+		],
+		"talus_posterior_process": [
+			"Mỏm sau xương sên"
+		],
+		"talus_neck": [
+			"Cổ xương sên"
+		],
+		"navicular_bone_tuberosity": [
+			"Lồi củ xương ghe (u xương ở bờ trong bàn chân, trước cổ chân)",
+			"Lồi củ xương ghe"
+		],
+		"cuboid_bone_groove": [
+			"Rãnh gân cơ mác dài (rãnh cơ mác)",
+			"Rãnh gân cơ mác dài"
+		],
+		"fifth_metatarsal_bone_tuberosity": [
+			"Lồi củ xương đốt bàn chân V (u xương ở giữa bờ ngoài bàn chân)",
+			"Lồi củ xương đốt bàn chân V"
+		],
+		"first_metatarsal_bone_head": [
+			"Chỏm xương đốt bàn chân (phần đệm trước của lòng bàn chân)",
+			"Chỏm xương đốt bàn chân"
+		],
+		"first_metatarsal_bone_base": [
+			"Nền xương đốt bàn chân"
+		],
+		"first_metatarsal_bone_shaft": [
+			"Thân xương đốt bàn chân (thân)",
+			"Thân xương đốt bàn chân"
+		],
+		"clavicle_conoid_tubercle": [
+			"Củ nón"
+		],
+		"clavicle_trapezoid_line": [
+			"Đường thang"
+		],
+		"clavicle_costoclavicular_impression": [
+			"Ấn dây chằng sườn đòn (lồi củ sườn)",
+			"Ấn dây chằng sườn đòn"
+		],
+		"clavicle_subclavian_groove": [
+			"Rãnh dưới đòn"
+		],
+		"clavicle_sternal_end": [
+			"Đầu ức xương đòn"
+		],
+		"clavicle_acromial_end": [
+			"Đầu cùng vai xương đòn"
+		],
+		"clavicle_shaft": [
+			"Thân xương đòn"
+		],
+		"scapula_supraglenoid_tubercle": [
+			"Củ trên ổ chảo"
+		],
+		"scapula_infraglenoid_tubercle": [
+			"Củ dưới ổ chảo"
+		],
+		"scapula_glenoid_cavity": [
+			"Ổ chảo (hõm khớp vai)",
+			"Ổ chảo"
+		],
+		"scapula_suprascapular_notch": [
+			"Khuyết vai (khuyết trên vai)",
+			"Khuyết vai"
+		],
+		"scapula_spinoglenoid_notch": [
+			"Khuyết gai ổ chảo (khuyết vai lớn)",
+			"Khuyết gai ổ chảo"
+		],
+		"scapula_superior_angle": [
+			"Góc trên xương vai"
+		],
+		"scapula_inferior_angle": [
+			"Góc dưới xương vai (đầu dưới của xương bả vai)",
+			"Góc dưới xương vai"
+		],
+		"scapula_superior_border": [
+			"Bờ trên xương vai"
+		],
+		"scapula_medial_border": [
+			"Bờ trong xương vai (bờ cột sống: bờ gần xương sống nhất)",
+			"Bờ trong xương vai"
+		],
+		"scapula_coracoid_process": [
+			"Mỏm quạ (“mỏ quạ” nằm dưới phần ngoài xương đòn)",
+			"Mỏm quạ"
+		],
+		"scapula_acromion": [
+			"Mỏm cùng vai (đầu xương nhọn của vai)",
+			"Mỏm cùng vai"
+		],
+		"scapula_neck": [
+			"Cổ xương vai"
+		],
+		"scapula_lateral_border": [
+			"Bờ ngoài xương vai (bờ nách: bờ gần nách nhất)",
+			"Bờ ngoài xương vai"
+		],
+		"scapula_spine": [
+			"Gai vai (gờ xương sờ thấy ngang mặt sau xương bả vai)",
+			"Gai vai"
+		],
+		"scapula_supraspinous_fossa": [
+			"Hố trên gai"
+		],
+		"scapula_infraspinous_fossa": [
+			"Hố dưới gai"
+		],
+		"scapula_subscapular_fossa": [
+			"Hố dưới vai"
+		],
+		"humerus_anatomical_neck": [
+			"Cổ giải phẫu xương cánh tay"
+		],
+		"humerus_head": [
+			"Chỏm xương cánh tay"
+		],
+		"humerus_crest_of_greater_tubercle": [
+			"Mào củ lớn (mép ngoài rãnh cơ nhị đầu)",
+			"Mào củ lớn"
+		],
+		"humerus_crest_of_lesser_tubercle": [
+			"Mào củ bé (mép trong rãnh cơ nhị đầu)",
+			"Mào củ bé"
+		],
+		"humerus_intertubercular_sulcus": [
+			"Rãnh gian củ (rãnh cơ nhị đầu)",
+			"Rãnh gian củ"
+		],
+		"humerus_lesser_tubercle": [
+			"Củ bé"
+		],
+		"humerus_greater_tubercle": [
+			"Củ lớn"
+		],
+		"humerus_surgical_neck": [
+			"Cổ phẫu thuật xương cánh tay"
+		],
+		"humerus_capitulum": [
+			"Chỏm con"
+		],
+		"humerus_trochlea": [
+			"Ròng rọc xương cánh tay"
+		],
+		"humerus_coronoid_fossa": [
+			"Hố vẹt"
+		],
+		"humerus_radial_fossa": [
+			"Hố quay"
+		],
+		"humerus_olecranon_fossa": [
+			"Hố khuỷu"
+		],
+		"humerus_groove_for_ulnar_nerve": [
+			"Rãnh thần kinh trụ (chỗ va vào thì tê buốt cả cánh tay)",
+			"Rãnh thần kinh trụ"
+		],
+		"humerus_medial_epicondyle": [
+			"Mỏm trên lồi cầu trong xương cánh tay (u xương ở mặt trong khuỷu tay)",
+			"Mỏm trên lồi cầu trong xương cánh tay"
+		],
+		"humerus_lateral_epicondyle": [
+			"Mỏm trên lồi cầu ngoài xương cánh tay (u xương ở mặt ngoài khuỷu tay)",
+			"Mỏm trên lồi cầu ngoài xương cánh tay"
+		],
+		"humerus_medial_supracondylar_ridge": [
+			"Mào trên lồi cầu trong"
+		],
+		"humerus_lateral_supracondylar_ridge": [
+			"Mào trên lồi cầu ngoài"
+		],
+		"humerus_deltoid_tuberosity": [
+			"Lồi củ delta"
+		],
+		"humerus_radial_groove": [
+			"Rãnh thần kinh quay (rãnh xoắn)",
+			"Rãnh thần kinh quay"
+		],
+		"humerus_shaft": [
+			"Thân xương cánh tay"
+		],
+		"radius_dorsal_tubercle": [
+			"Củ mặt sau xương quay (củ Lister)"
+		],
+		"radius_ulnar_notch": [
+			"Khuyết trụ xương quay"
+		],
+		"radius_carpal_articular_surface": [
+			"Diện khớp cổ tay xương quay"
+		],
+		"radius_styloid_process": [
+			"Mỏm trâm quay (đầu xương nhọn ở phía ngón cái của cổ tay)",
+			"Mỏm trâm quay"
+		],
+		"radius_head": [
+			"Chỏm xương quay"
+		],
+		"radius_neck": [
+			"Cổ xương quay"
+		],
+		"radius_radial_tuberosity": [
+			"Lồi củ quay"
+		],
+		"radius_interosseous_border": [
+			"Bờ gian cốt xương quay"
+		],
+		"radius_shaft": [
+			"Thân xương quay"
+		],
+		"ulna_radial_notch": [
+			"Khuyết quay xương trụ"
+		],
+		"ulna_trochlear_notch": [
+			"Khuyết ròng rọc"
+		],
+		"ulna_ulnar_tuberosity": [
+			"Lồi củ xương trụ"
+		],
+		"ulna_coronoid_process": [
+			"Mỏm vẹt xương trụ"
+		],
+		"ulna_olecranon": [
+			"Mỏm khuỷu (đầu nhọn của khuỷu tay)",
+			"Mỏm khuỷu"
+		],
+		"ulna_styloid_process": [
+			"Mỏm trâm trụ"
+		],
+		"ulna_head": [
+			"Chỏm xương trụ"
+		],
+		"ulna_supinator_crest": [
+			"Mào cơ ngửa"
+		],
+		"ulna_interosseous_border": [
+			"Bờ gian cốt xương trụ"
+		],
+		"ulna_shaft": [
+			"Thân xương trụ"
+		],
+		"hamate_bone_hook": [
+			"Móc xương móc (cái móc)",
+			"Móc xương móc"
+		],
+		"scaphoid_bone_tubercle": [
+			"Củ xương thuyền"
+		],
+		"trapezium_bone_tubercle": [
+			"Củ xương thang (gờ xương thang)",
+			"Củ xương thang"
+		],
+		"third_metacarpal_bone_styloid_process": [
+			"Mỏm trâm xương đốt bàn tay III"
+		],
+		"third_metacarpal_bone_head": [
+			"Chỏm xương đốt bàn tay (khớp đốt ngón tay)",
+			"Chỏm xương đốt bàn tay"
+		],
+		"third_metacarpal_bone_base": [
+			"Nền xương đốt bàn tay"
+		],
+		"third_metacarpal_bone_shaft": [
+			"Thân xương đốt bàn tay (thân)",
+			"Thân xương đốt bàn tay"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_head": [
+			"Chỏm đốt ngón"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_base": [
+			"Nền đốt ngón"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_shaft": [
+			"Thân đốt ngón (thân)",
+			"Thân đốt ngón"
+		],
+		"atlas_c1_facet_for_dens": [
+			"Diện khớp răng"
+		],
+		"atlas_c1_anterior_tubercle": [
+			"Củ trước đốt đội"
+		],
+		"atlas_c1_posterior_tubercle": [
+			"Củ sau đốt đội"
+		],
+		"atlas_c1_groove_for_vertebral_artery": [
+			"Rãnh động mạch đốt sống"
+		],
+		"atlas_c1_superior_articular_facet": [
+			"Diện khớp trên đốt đội"
+		],
+		"atlas_c1_inferior_articular_facet": [
+			"Diện khớp dưới đốt đội"
+		],
+		"atlas_c1_transverse_foramen": [
+			"Lỗ ngang đốt đội"
+		],
+		"atlas_c1_transverse_process": [
+			"Mỏm ngang đốt đội"
+		],
+		"atlas_c1_anterior_arch": [
+			"Cung trước đốt đội"
+		],
+		"atlas_c1_posterior_arch": [
+			"Cung sau đốt đội"
+		],
+		"atlas_c1_lateral_mass": [
+			"Khối bên đốt đội"
+		],
+		"axis_c2_dens": [
+			"Mỏm răng (cái chốt để đốt đội xoay quanh)",
+			"Mỏm răng"
+		],
+		"axis_c2_superior_articular_facet": [
+			"Diện khớp trên đốt trục"
+		],
+		"axis_c2_transverse_foramen": [
+			"Lỗ ngang đốt trục"
+		],
+		"axis_c2_transverse_process": [
+			"Mỏm ngang đốt trục"
+		],
+		"axis_c2_spinous_process": [
+			"Mỏm gai đốt trục (u xương đầu tiên sờ thấy ở đường giữa ngay dưới hộp sọ)",
+			"Mỏm gai đốt trục"
+		],
+		"axis_c2_lamina": [
+			"Mảnh đốt trục"
+		],
+		"axis_c2_body": [
+			"Thân đốt trục"
+		],
+		"vertebra_c4_transverse_foramen": [
+			"Lỗ ngang"
+		],
+		"vertebra_c4_anterior_tubercle": [
+			"Củ trước mỏm ngang đốt sống cổ"
+		],
+		"vertebra_c4_posterior_tubercle": [
+			"Củ sau mỏm ngang đốt sống cổ"
+		],
+		"vertebra_c4_uncinate_process": [
+			"Mỏm móc"
+		],
+		"vertebra_c4_pedicle": [
+			"Cuống đốt sống cổ"
+		],
+		"vertebra_c4_vertebral_foramen": [
+			"Lỗ đốt sống cổ"
+		],
+		"vertebra_c4_spinous_process": [
+			"Mỏm gai đốt sống cổ"
+		],
+		"vertebra_c4_superior_articular_process": [
+			"Mỏm khớp trên đốt sống cổ"
+		],
+		"vertebra_c4_inferior_articular_process": [
+			"Mỏm khớp dưới đốt sống cổ"
+		],
+		"vertebra_c4_transverse_process": [
+			"Mỏm ngang đốt sống cổ"
+		],
+		"vertebra_c4_lamina": [
+			"Mảnh đốt sống cổ"
+		],
+		"vertebra_c4_body": [
+			"Thân đốt sống cổ"
+		],
+		"vertebra_t8_superior_costal_facet": [
+			"Hố sườn trên"
+		],
+		"vertebra_t8_inferior_costal_facet": [
+			"Hố sườn dưới"
+		],
+		"vertebra_t8_transverse_costal_facet": [
+			"Hố sườn mỏm ngang"
+		],
+		"vertebra_t8_vertebral_foramen": [
+			"Lỗ đốt sống ngực"
+		],
+		"vertebra_t8_transverse_process": [
+			"Mỏm ngang đốt sống ngực"
+		],
+		"vertebra_t8_superior_articular_process": [
+			"Mỏm khớp trên đốt sống ngực"
+		],
+		"vertebra_t8_inferior_articular_process": [
+			"Mỏm khớp dưới đốt sống ngực"
+		],
+		"vertebra_t8_spinous_process": [
+			"Mỏm gai đốt sống ngực (một trong các u xương sờ thấy dọc giữa lưng)",
+			"Mỏm gai đốt sống ngực"
+		],
+		"vertebra_t8_pedicle": [
+			"Cuống đốt sống ngực"
+		],
+		"vertebra_t8_lamina": [
+			"Mảnh đốt sống ngực"
+		],
+		"vertebra_t8_body": [
+			"Thân đốt sống ngực"
+		],
+		"vertebra_l3_vertebral_foramen": [
+			"Lỗ đốt sống thắt lưng"
+		],
+		"vertebra_l3_mammillary_process": [
+			"Mỏm vú"
+		],
+		"vertebra_l3_spinous_process": [
+			"Mỏm gai đốt sống thắt lưng (u xương sờ thấy ở giữa thắt lưng)",
+			"Mỏm gai đốt sống thắt lưng"
+		],
+		"vertebra_l3_transverse_process": [
+			"Mỏm ngang đốt sống thắt lưng"
+		],
+		"vertebra_l3_superior_articular_process": [
+			"Mỏm khớp trên đốt sống thắt lưng"
+		],
+		"vertebra_l3_inferior_articular_process": [
+			"Mỏm khớp dưới đốt sống thắt lưng"
+		],
+		"vertebra_l3_pedicle": [
+			"Cuống đốt sống thắt lưng"
+		],
+		"vertebra_l3_lamina": [
+			"Mảnh đốt sống thắt lưng"
+		],
+		"vertebra_l3_body": [
+			"Thân đốt sống thắt lưng"
+		],
+		"sacrum_anterior_sacral_foramina": [
+			"Các lỗ cùng trước"
+		],
+		"sacrum_posterior_sacral_foramina": [
+			"Các lỗ cùng sau"
+		],
+		"sacrum_sacral_hiatus": [
+			"Khe cùng"
+		],
+		"sacrum_sacral_canal": [
+			"Ống cùng"
+		],
+		"sacrum_sacral_cornu": [
+			"Sừng cùng (sừng)",
+			"Sừng cùng"
+		],
+		"sacrum_apex": [
+			"Đỉnh xương cùng"
+		],
+		"sacrum_auricular_surface": [
+			"Diện nhĩ xương cùng (mặt hình tai)",
+			"Diện nhĩ xương cùng"
+		],
+		"sacrum_promontory": [
+			"Ụ nhô"
+		],
+		"sacrum_base": [
+			"Nền xương cùng"
+		],
+		"sacrum_superior_articular_process": [
+			"Mỏm khớp trên xương cùng"
+		],
+		"sacrum_sacral_tuberosity": [
+			"Lồi củ cùng"
+		],
+		"sacrum_lateral_sacral_crest": [
+			"Mào cùng ngoài"
+		],
+		"sacrum_median_sacral_crest": [
+			"Mào cùng giữa"
+		],
+		"sacrum_transverse_ridges": [
+			"Các gờ ngang xương cùng"
+		],
+		"sacrum_ala": [
+			"Cánh xương cùng (cánh)",
+			"Cánh xương cùng"
+		],
+		"manubrium_of_sternum_clavicular_notch": [
+			"Khuyết đòn"
+		],
+		"manubrium_of_sternum_jugular_notch": [
+			"Khuyết tĩnh mạch cảnh (hõm trên ức) (chỗ lõm ở chân cổ)",
+			"Khuyết tĩnh mạch cảnh (hõm trên ức)"
+		],
+		"manubrium_of_sternum_costal_notches": [
+			"Các khuyết sườn"
+		],
+		"manubrium_of_sternum_manubrium": [
+			"Cán xương ức (tay cầm)",
+			"Cán xương ức"
+		],
+		"body_of_sternum_costal_notches": [
+			"Các khuyết sườn"
+		],
+		"body_of_sternum_sternal_angle": [
+			"Góc ức (góc Louis)",
+			"Góc ức"
+		],
+		"body_of_sternum_body": [
+			"Thân xương ức"
+		],
+		"xiphoid_process_xiphoid_process": [
+			"Mỏm mũi kiếm (chóp nhỏ ở đầu dưới xương ức)",
+			"Mỏm mũi kiếm"
+		],
+		"sixth_rib_head": [
+			"Chỏm sườn"
+		],
+		"sixth_rib_tubercle": [
+			"Củ sườn"
+		],
+		"sixth_rib_neck": [
+			"Cổ sườn"
+		],
+		"sixth_rib_costal_groove": [
+			"Rãnh sườn"
+		],
+		"sixth_rib_angle": [
+			"Góc sườn"
+		],
+		"sixth_rib_sternal_end": [
+			"Đầu ức (đầu trước) xương sườn"
+		],
+		"sixth_rib_shaft": [
+			"Thân xương sườn (thân)",
+			"Thân xương sườn"
+		],
+		"first_rib_scalene_tubercle": [
+			"Củ cơ bậc thang (u nhỏ ở bờ trong xương sườn thứ nhất, giữa hai rãnh)",
+			"Củ cơ bậc thang"
+		],
+		"first_rib_groove_for_subclavian_artery": [
+			"Rãnh động mạch dưới đòn (rãnh ngay sau củ cơ bậc thang)",
+			"Rãnh động mạch dưới đòn"
+		],
+		"first_rib_groove_for_subclavian_vein": [
+			"Rãnh tĩnh mạch dưới đòn (rãnh ở trước củ cơ bậc thang)",
+			"Rãnh tĩnh mạch dưới đòn"
+		],
+		"frontal_bone_supraorbital_foramen": [
+			"Lỗ trên ổ mắt (khuyết)"
+		],
+		"frontal_bone_supraorbital_margin": [
+			"Bờ trên ổ mắt (vành xương phía trên hốc mắt)",
+			"Bờ trên ổ mắt"
+		],
+		"frontal_bone_zygomatic_process": [
+			"Mỏm gò má xương trán"
+		],
+		"frontal_bone_glabella": [
+			"Gian mày (chỗ phẳng giữa hai lông mày)",
+			"Gian mày"
+		],
+		"frontal_bone_superciliary_arch": [
+			"Cung mày (gờ xương dưới lông mày)",
+			"Cung mày"
+		],
+		"frontal_bone_frontal_eminence": [
+			"Ụ trán (chỗ phồng tròn của trán)",
+			"Ụ trán"
+		],
+		"frontal_bone_frontal_crest": [
+			"Mào trán"
+		],
+		"frontal_bone_orbital_part": [
+			"Phần ổ mắt xương trán"
+		],
+		"frontal_bone_squamous_part": [
+			"Phần trai xương trán (vầng trán)",
+			"Phần trai xương trán"
+		],
+		"parietal_bone_parietal_foramen": [
+			"Lỗ đỉnh"
+		],
+		"parietal_bone_squamous_suture": [
+			"Đường khớp trai"
+		],
+		"parietal_bone_coronal_suture": [
+			"Đường khớp vành"
+		],
+		"parietal_bone_sagittal_suture": [
+			"Đường khớp dọc"
+		],
+		"parietal_bone_lambdoid_suture": [
+			"Đường khớp lambda"
+		],
+		"parietal_bone_superior_temporal_line": [
+			"Đường thái dương trên"
+		],
+		"parietal_bone_inferior_temporal_line": [
+			"Đường thái dương dưới"
+		],
+		"parietal_bone_parietal_eminence": [
+			"Ụ đỉnh (chỗ rộng nhất của đầu)",
+			"Ụ đỉnh"
+		],
+		"occipital_bone_hypoglossal_canal": [
+			"Ống thần kinh hạ thiệt"
+		],
+		"occipital_bone_occipital_condyle": [
+			"Lồi cầu chẩm"
+		],
+		"occipital_bone_jugular_notch": [
+			"Khuyết tĩnh mạch cảnh xương chẩm"
+		],
+		"occipital_bone_foramen_magnum": [
+			"Lỗ lớn (lỗ to ở nền sọ)",
+			"Lỗ lớn"
+		],
+		"occipital_bone_external_occipital_protuberance": [
+			"Ụ chẩm ngoài (u xương ở sau đầu)",
+			"Ụ chẩm ngoài"
+		],
+		"occipital_bone_internal_occipital_protuberance": [
+			"Ụ chẩm trong"
+		],
+		"occipital_bone_external_occipital_crest": [
+			"Mào chẩm ngoài"
+		],
+		"occipital_bone_superior_nuchal_line": [
+			"Đường gáy trên"
+		],
+		"occipital_bone_inferior_nuchal_line": [
+			"Đường gáy dưới"
+		],
+		"occipital_bone_groove_for_transverse_sinus": [
+			"Rãnh xoang ngang"
+		],
+		"occipital_bone_basilar_part": [
+			"Phần nền xương chẩm"
+		],
+		"occipital_bone_squamous_part": [
+			"Phần trai xương chẩm (phía sau hộp sọ)",
+			"Phần trai xương chẩm"
+		],
+		"temporal_bone_stylomastoid_foramen": [
+			"Lỗ trâm chũm"
+		],
+		"temporal_bone_carotid_canal": [
+			"Ống động mạch cảnh"
+		],
+		"temporal_bone_jugular_fossa": [
+			"Hố tĩnh mạch cảnh"
+		],
+		"temporal_bone_internal_acoustic_meatus": [
+			"Ống tai trong"
+		],
+		"temporal_bone_external_acoustic_meatus": [
+			"Ống tai ngoài (lỗ tai)",
+			"Ống tai ngoài"
+		],
+		"temporal_bone_styloid_process": [
+			"Mỏm trâm xương thái dương"
+		],
+		"temporal_bone_mastoid_notch": [
+			"Khuyết chũm"
+		],
+		"temporal_bone_mastoid_process": [
+			"Mỏm chũm (u xương sờ thấy sau dái tai)",
+			"Mỏm chũm"
+		],
+		"temporal_bone_articular_tubercle": [
+			"Củ khớp"
+		],
+		"temporal_bone_mandibular_fossa": [
+			"Hố hàm dưới (hõm của khớp hàm)",
+			"Hố hàm dưới"
+		],
+		"temporal_bone_zygomatic_process": [
+			"Mỏm gò má xương thái dương (nửa sau của cung gò má)",
+			"Mỏm gò má xương thái dương"
+		],
+		"temporal_bone_tympanic_part": [
+			"Phần nhĩ xương thái dương"
+		],
+		"temporal_bone_petrous_part": [
+			"Phần đá xương thái dương"
+		],
+		"temporal_bone_squamous_part": [
+			"Phần trai xương thái dương"
+		],
+		"sphenoid_bone_posterior_clinoid_process": [
+			"Mỏm yên sau"
+		],
+		"sphenoid_bone_anterior_clinoid_process": [
+			"Mỏm yên trước"
+		],
+		"sphenoid_bone_tuberculum_sellae": [
+			"Củ yên"
+		],
+		"sphenoid_bone_optic_canal": [
+			"Ống thị giác"
+		],
+		"sphenoid_bone_foramen_rotundum": [
+			"Lỗ tròn"
+		],
+		"sphenoid_bone_foramen_spinosum": [
+			"Lỗ gai"
+		],
+		"sphenoid_bone_foramen_ovale": [
+			"Lỗ bầu dục"
+		],
+		"sphenoid_bone_superior_orbital_fissure": [
+			"Khe ổ mắt trên"
+		],
+		"sphenoid_bone_dorsum_sellae": [
+			"Lưng yên"
+		],
+		"sphenoid_bone_sella_turcica": [
+			"Hố yên (“yên ngựa Thổ Nhĩ Kỳ”)",
+			"Hố yên"
+		],
+		"sphenoid_bone_pterygoid_hamulus": [
+			"Móc chân bướm"
+		],
+		"sphenoid_bone_medial_pterygoid_plate": [
+			"Mảnh trong chân bướm"
+		],
+		"sphenoid_bone_lateral_pterygoid_plate": [
+			"Mảnh ngoài chân bướm"
+		],
+		"sphenoid_bone_lesser_wing": [
+			"Cánh nhỏ xương bướm"
+		],
+		"sphenoid_bone_greater_wing": [
+			"Cánh lớn xương bướm"
+		],
+		"sphenoid_bone_body": [
+			"Thân xương bướm"
+		],
+		"ethmoid_bone_crista_galli": [
+			"Mào gà (tiếng Latinh là crista galli)",
+			"Mào gà"
+		],
+		"ethmoid_bone_cribriform_plate": [
+			"Mảnh sàng (thủng lỗ như cái sàng)",
+			"Mảnh sàng"
+		],
+		"ethmoid_bone_perpendicular_plate": [
+			"Mảnh thẳng xương sàng"
+		],
+		"ethmoid_bone_orbital_plate": [
+			"Mảnh ổ mắt xương sàng (còn gọi là lá giấy, mỏng như tờ giấy)",
+			"Mảnh ổ mắt xương sàng"
+		],
+		"ethmoid_bone_superior_nasal_concha": [
+			"Xoăn mũi trên"
+		],
+		"ethmoid_bone_middle_nasal_concha": [
+			"Xoăn mũi giữa"
+		],
+		"maxilla_infraorbital_foramen": [
+			"Lỗ dưới ổ mắt"
+		],
+		"maxilla_anterior_nasal_spine": [
+			"Gai mũi trước"
+		],
+		"maxilla_incisive_fossa": [
+			"Hố răng cửa"
+		],
+		"maxilla_palatine_process": [
+			"Mỏm khẩu cái xương hàm trên (phần trước vòm miệng)",
+			"Mỏm khẩu cái xương hàm trên"
+		],
+		"maxilla_alveolar_process": [
+			"Mỏm huyệt răng xương hàm trên"
+		],
+		"maxilla_frontal_process": [
+			"Mỏm trán xương hàm trên"
+		],
+		"maxilla_zygomatic_process": [
+			"Mỏm gò má xương hàm trên"
+		],
+		"maxilla_orbital_surface": [
+			"Mặt ổ mắt xương hàm trên"
+		],
+		"maxilla_body": [
+			"Thân xương hàm trên"
+		],
+		"zygomatic_bone_frontal_process": [
+			"Mỏm trán xương gò má"
+		],
+		"zygomatic_bone_temporal_process": [
+			"Mỏm thái dương xương gò má"
+		],
+		"zygomatic_bone_body": [
+			"Thân xương gò má (gò má)",
+			"Thân xương gò má"
+		],
+		"palatine_bone_perpendicular_plate": [
+			"Mảnh thẳng xương khẩu cái"
+		],
+		"palatine_bone_horizontal_plate": [
+			"Mảnh ngang xương khẩu cái (phần sau vòm miệng)",
+			"Mảnh ngang xương khẩu cái"
+		],
+		"mandible_lingula": [
+			"Lưỡi xương hàm dưới"
+		],
+		"mandible_mandibular_foramen": [
+			"Lỗ hàm dưới"
+		],
+		"mandible_mental_foramen": [
+			"Lỗ cằm"
+		],
+		"mandible_mandibular_notch": [
+			"Khuyết hàm dưới"
+		],
+		"mandible_mylohyoid_line": [
+			"Đường hàm móng"
+		],
+		"mandible_oblique_line": [
+			"Đường chéo xương hàm dưới"
+		],
+		"mandible_alveolar_process": [
+			"Phần huyệt răng xương hàm dưới"
+		],
+		"mandible_mental_protuberance": [
+			"Ụ cằm (chóp cằm)",
+			"Ụ cằm"
+		],
+		"mandible_condylar_process": [
+			"Mỏm lồi cầu xương hàm dưới (u xương tạo nên khớp hàm)",
+			"Mỏm lồi cầu xương hàm dưới"
+		],
+		"mandible_coronoid_process": [
+			"Mỏm vẹt xương hàm dưới"
+		],
+		"mandible_angle": [
+			"Góc hàm dưới (góc hàm dưới tai)",
+			"Góc hàm dưới"
+		],
+		"mandible_ramus": [
+			"Ngành xương hàm dưới"
+		],
+		"mandible_body": [
+			"Thân xương hàm dưới"
+		],
+		"hyoid_bone_lesser_horn": [
+			"Sừng nhỏ xương móng"
+		],
+		"hyoid_bone_greater_horn": [
+			"Sừng lớn xương móng"
+		],
+		"hyoid_bone_body": [
+			"Thân xương móng"
+		]
+	},
+	"groups": {
+		"hip_bone_asis": [
+			"Gai chậu trước trên (điểm nhô ở phía trước hông)",
+			"Gai chậu trước trên"
+		],
+		"hip_bone_psis": [
+			"Gai chậu sau trên (dưới lúm đồng tiền ở phía sau khung chậu)",
+			"Gai chậu sau trên"
+		],
+		"hip_bone_aiis": [
+			"Gai chậu trước dưới"
+		],
+		"hip_bone_piis": [
+			"Gai chậu sau dưới"
+		],
+		"hip_bone_tubercle_of_iliac_crest": [
+			"Củ mào chậu"
+		],
+		"hip_bone_pubic_tubercle": [
+			"Củ mu"
+		],
+		"hip_bone_iliopubic_eminence": [
+			"Gò chậu mu"
+		],
+		"hip_bone_ischial_spine": [
+			"Gai ngồi"
+		],
+		"hip_bone_lunate_surface": [
+			"Diện nguyệt ổ cối"
+		],
+		"hip_bone_auricular_surface": [
+			"Diện nhĩ xương cánh chậu"
+		],
+		"hip_bone_symphysial_surface": [
+			"Diện khớp mu"
+		],
+		"hip_bone_acetabular_notch": [
+			"Khuyết ổ cối"
+		],
+		"hip_bone_acetabular_fossa": [
+			"Hố ổ cối"
+		],
+		"hip_bone_obturator_groove": [
+			"Rãnh bịt"
+		],
+		"hip_bone_anterior_gluteal_line": [
+			"Đường mông trước"
+		],
+		"hip_bone_posterior_gluteal_line": [
+			"Đường mông sau"
+		],
+		"hip_bone_inferior_gluteal_line": [
+			"Đường mông dưới"
+		],
+		"hip_bone_arcuate_line": [
+			"Đường cung"
+		],
+		"hip_bone_pecten_pubis": [
+			"Lược xương mu (đường lược)"
+		],
+		"hip_bone_pubic_crest": [
+			"Mào mu"
+		],
+		"hip_bone_greater_sciatic_notch": [
+			"Khuyết ngồi lớn"
+		],
+		"hip_bone_lesser_sciatic_notch": [
+			"Khuyết ngồi bé"
+		],
+		"hip_bone_obturator_foramen": [
+			"Lỗ bịt"
+		],
+		"hip_bone_iliac_crest": [
+			"Mào chậu (vành xương hông nơi bạn chống tay)",
+			"Mào chậu"
+		],
+		"hip_bone_iliac_tuberosity": [
+			"Lồi củ chậu"
+		],
+		"hip_bone_ischial_tuberosity": [
+			"Ụ ngồi (chỗ xương tì khi ngồi)",
+			"Ụ ngồi"
+		],
+		"hip_bone_iliac_fossa": [
+			"Hố chậu"
+		],
+		"hip_bone_gluteal_surface": [
+			"Mặt mông xương cánh chậu"
+		],
+		"hip_bone_superior_pubic_ramus": [
+			"Ngành trên xương mu"
+		],
+		"hip_bone_inferior_pubic_ramus": [
+			"Ngành dưới xương mu"
+		],
+		"hip_bone_ischial_ramus": [
+			"Ngành xương ngồi"
+		],
+		"hip_bone_body_of_pubis": [
+			"Thân xương mu"
+		],
+		"hip_bone_body_of_ischium": [
+			"Thân xương ngồi"
+		],
+		"hip_bone_body_of_ilium": [
+			"Thân xương cánh chậu"
+		],
+		"femur_fovea_capitis": [
+			"Hố chỏm xương đùi"
+		],
+		"femur_head": [
+			"Chỏm xương đùi (quả cầu của khớp hông)",
+			"Chỏm xương đùi"
+		],
+		"femur_quadrate_tubercle": [
+			"Củ cơ vuông"
+		],
+		"femur_lesser_trochanter": [
+			"Mấu chuyển bé"
+		],
+		"femur_intertrochanteric_crest": [
+			"Mào gian mấu"
+		],
+		"femur_intertrochanteric_line": [
+			"Đường gian mấu"
+		],
+		"femur_trochanteric_fossa": [
+			"Hố mấu chuyển"
+		],
+		"femur_neck": [
+			"Cổ xương đùi"
+		],
+		"femur_greater_trochanter": [
+			"Mấu chuyển lớn (u xương sờ thấy ở mặt bên hông)",
+			"Mấu chuyển lớn"
+		],
+		"femur_adductor_tubercle": [
+			"Củ cơ khép"
+		],
+		"femur_medial_epicondyle": [
+			"Mỏm trên lồi cầu trong xương đùi (u xương ở mặt trong đầu gối)",
+			"Mỏm trên lồi cầu trong xương đùi"
+		],
+		"femur_lateral_epicondyle": [
+			"Mỏm trên lồi cầu ngoài xương đùi (u xương ở mặt ngoài đầu gối)",
+			"Mỏm trên lồi cầu ngoài xương đùi"
+		],
+		"femur_patellar_surface": [
+			"Diện bánh chè (rãnh cho xương bánh chè trượt)",
+			"Diện bánh chè"
+		],
+		"femur_intercondylar_fossa": [
+			"Hố gian lồi cầu"
+		],
+		"femur_medial_condyle": [
+			"Lồi cầu trong xương đùi"
+		],
+		"femur_lateral_condyle": [
+			"Lồi cầu ngoài xương đùi"
+		],
+		"femur_gluteal_tuberosity": [
+			"Lồi củ mông"
+		],
+		"femur_pectineal_line": [
+			"Đường lược xương đùi"
+		],
+		"femur_linea_aspera": [
+			"Đường ráp (tiếng Latinh nghĩa là “đường gồ ghề”)",
+			"Đường ráp"
+		],
+		"femur_medial_supracondylar_line": [
+			"Đường trên lồi cầu trong"
+		],
+		"femur_lateral_supracondylar_line": [
+			"Đường trên lồi cầu ngoài"
+		],
+		"femur_popliteal_surface": [
+			"Diện khoeo"
+		],
+		"femur_shaft": [
+			"Thân xương đùi"
+		],
+		"patella_apex": [
+			"Đỉnh xương bánh chè"
+		],
+		"patella_base": [
+			"Nền xương bánh chè"
+		],
+		"patella_articular_surface": [
+			"Mặt khớp xương bánh chè"
+		],
+		"patella_anterior_surface": [
+			"Mặt trước xương bánh chè (mặt trước của đầu gối)",
+			"Mặt trước xương bánh chè"
+		],
+		"tibia_intercondylar_eminence": [
+			"Lồi gian lồi cầu"
+		],
+		"tibia_gerdys_tubercle": [
+			"Củ dải chậu chày (củ Gerdy)"
+		],
+		"tibia_fibular_facet": [
+			"Diện khớp mác của xương chày"
+		],
+		"tibia_tibial_tuberosity": [
+			"Lồi củ chày (u xương dưới xương bánh chè)",
+			"Lồi củ chày"
+		],
+		"tibia_soleal_line": [
+			"Đường cơ dép"
+		],
+		"tibia_anterior_border": [
+			"Bờ trước xương chày (ống quyển)",
+			"Bờ trước xương chày"
+		],
+		"tibia_interosseous_border": [
+			"Bờ gian cốt xương chày"
+		],
+		"tibia_fibular_notch": [
+			"Khuyết mác"
+		],
+		"tibia_medial_malleolus": [
+			"Mắt cá trong (u xương ở mặt trong cổ chân)",
+			"Mắt cá trong"
+		],
+		"tibia_inferior_articular_surface": [
+			"Mặt khớp dưới xương chày"
+		],
+		"tibia_medial_condyle": [
+			"Lồi cầu trong xương chày"
+		],
+		"tibia_lateral_condyle": [
+			"Lồi cầu ngoài xương chày"
+		],
+		"tibia_medial_surface": [
+			"Mặt trong xương chày (mặt phẳng của ống quyển)",
+			"Mặt trong xương chày"
+		],
+		"tibia_shaft": [
+			"Thân xương chày"
+		],
+		"fibula_apex_of_head": [
+			"Đỉnh chỏm xương mác (mỏm trâm)"
+		],
+		"fibula_malleolar_fossa": [
+			"Hố mắt cá"
+		],
+		"fibula_interosseous_border": [
+			"Bờ gian cốt xương mác"
+		],
+		"fibula_head": [
+			"Chỏm xương mác (u tròn sờ thấy ở mặt ngoài cẳng chân, ngay dưới gối)",
+			"Chỏm xương mác"
+		],
+		"fibula_neck": [
+			"Cổ xương mác"
+		],
+		"fibula_lateral_malleolus": [
+			"Mắt cá ngoài (u xương ở mặt ngoài cổ chân)",
+			"Mắt cá ngoài"
+		],
+		"fibula_shaft": [
+			"Thân xương mác"
+		],
+		"calcaneus_fibular_trochlea": [
+			"Ròng rọc mác (củ cơ mác)",
+			"Ròng rọc mác"
+		],
+		"calcaneus_posterior_talar_facet": [
+			"Diện khớp sên sau"
+		],
+		"calcaneus_cuboid_facet": [
+			"Diện khớp xương hộp"
+		],
+		"calcaneus_sustentaculum_tali": [
+			"Mỏm đỡ sên (cái giá đỡ xương sên)",
+			"Mỏm đỡ sên"
+		],
+		"calcaneus_calcaneal_tuberosity": [
+			"Củ gót (gót chân)",
+			"Củ gót"
+		],
+		"talus_lateral_process": [
+			"Mỏm ngoài xương sên"
+		],
+		"talus_trochlea": [
+			"Ròng rọc xương sên (vòm của khớp cổ chân)",
+			"Ròng rọc xương sên"
+		],
+		"talus_head": [
+			"Chỏm xương sên"
+		],
+		"talus_posterior_process": [
+			"Mỏm sau xương sên"
+		],
+		"talus_neck": [
+			"Cổ xương sên"
+		],
+		"navicular_bone_tuberosity": [
+			"Lồi củ xương ghe (u xương ở bờ trong bàn chân, trước cổ chân)",
+			"Lồi củ xương ghe"
+		],
+		"cuboid_bone_groove": [
+			"Rãnh gân cơ mác dài (rãnh cơ mác)",
+			"Rãnh gân cơ mác dài"
+		],
+		"fifth_metatarsal_bone_tuberosity": [
+			"Lồi củ xương đốt bàn chân V (u xương ở giữa bờ ngoài bàn chân)",
+			"Lồi củ xương đốt bàn chân V"
+		],
+		"first_metatarsal_bone_head": [
+			"Chỏm xương đốt bàn chân (phần đệm trước của lòng bàn chân)",
+			"Chỏm xương đốt bàn chân"
+		],
+		"first_metatarsal_bone_base": [
+			"Nền xương đốt bàn chân"
+		],
+		"first_metatarsal_bone_shaft": [
+			"Thân xương đốt bàn chân (thân)",
+			"Thân xương đốt bàn chân"
+		],
+		"clavicle_conoid_tubercle": [
+			"Củ nón"
+		],
+		"clavicle_trapezoid_line": [
+			"Đường thang"
+		],
+		"clavicle_costoclavicular_impression": [
+			"Ấn dây chằng sườn đòn (lồi củ sườn)",
+			"Ấn dây chằng sườn đòn"
+		],
+		"clavicle_subclavian_groove": [
+			"Rãnh dưới đòn"
+		],
+		"clavicle_sternal_end": [
+			"Đầu ức xương đòn"
+		],
+		"clavicle_acromial_end": [
+			"Đầu cùng vai xương đòn"
+		],
+		"clavicle_shaft": [
+			"Thân xương đòn"
+		],
+		"scapula_supraglenoid_tubercle": [
+			"Củ trên ổ chảo"
+		],
+		"scapula_infraglenoid_tubercle": [
+			"Củ dưới ổ chảo"
+		],
+		"scapula_glenoid_cavity": [
+			"Ổ chảo (hõm khớp vai)",
+			"Ổ chảo"
+		],
+		"scapula_suprascapular_notch": [
+			"Khuyết vai (khuyết trên vai)",
+			"Khuyết vai"
+		],
+		"scapula_spinoglenoid_notch": [
+			"Khuyết gai ổ chảo (khuyết vai lớn)",
+			"Khuyết gai ổ chảo"
+		],
+		"scapula_superior_angle": [
+			"Góc trên xương vai"
+		],
+		"scapula_inferior_angle": [
+			"Góc dưới xương vai (đầu dưới của xương bả vai)",
+			"Góc dưới xương vai"
+		],
+		"scapula_superior_border": [
+			"Bờ trên xương vai"
+		],
+		"scapula_medial_border": [
+			"Bờ trong xương vai (bờ cột sống: bờ gần xương sống nhất)",
+			"Bờ trong xương vai"
+		],
+		"scapula_coracoid_process": [
+			"Mỏm quạ (“mỏ quạ” nằm dưới phần ngoài xương đòn)",
+			"Mỏm quạ"
+		],
+		"scapula_acromion": [
+			"Mỏm cùng vai (đầu xương nhọn của vai)",
+			"Mỏm cùng vai"
+		],
+		"scapula_neck": [
+			"Cổ xương vai"
+		],
+		"scapula_lateral_border": [
+			"Bờ ngoài xương vai (bờ nách: bờ gần nách nhất)",
+			"Bờ ngoài xương vai"
+		],
+		"scapula_spine": [
+			"Gai vai (gờ xương sờ thấy ngang mặt sau xương bả vai)",
+			"Gai vai"
+		],
+		"scapula_supraspinous_fossa": [
+			"Hố trên gai"
+		],
+		"scapula_infraspinous_fossa": [
+			"Hố dưới gai"
+		],
+		"scapula_subscapular_fossa": [
+			"Hố dưới vai"
+		],
+		"humerus_anatomical_neck": [
+			"Cổ giải phẫu xương cánh tay"
+		],
+		"humerus_head": [
+			"Chỏm xương cánh tay"
+		],
+		"humerus_crest_of_greater_tubercle": [
+			"Mào củ lớn (mép ngoài rãnh cơ nhị đầu)",
+			"Mào củ lớn"
+		],
+		"humerus_crest_of_lesser_tubercle": [
+			"Mào củ bé (mép trong rãnh cơ nhị đầu)",
+			"Mào củ bé"
+		],
+		"humerus_intertubercular_sulcus": [
+			"Rãnh gian củ (rãnh cơ nhị đầu)",
+			"Rãnh gian củ"
+		],
+		"humerus_lesser_tubercle": [
+			"Củ bé"
+		],
+		"humerus_greater_tubercle": [
+			"Củ lớn"
+		],
+		"humerus_surgical_neck": [
+			"Cổ phẫu thuật xương cánh tay"
+		],
+		"humerus_capitulum": [
+			"Chỏm con"
+		],
+		"humerus_trochlea": [
+			"Ròng rọc xương cánh tay"
+		],
+		"humerus_coronoid_fossa": [
+			"Hố vẹt"
+		],
+		"humerus_radial_fossa": [
+			"Hố quay"
+		],
+		"humerus_olecranon_fossa": [
+			"Hố khuỷu"
+		],
+		"humerus_groove_for_ulnar_nerve": [
+			"Rãnh thần kinh trụ (chỗ va vào thì tê buốt cả cánh tay)",
+			"Rãnh thần kinh trụ"
+		],
+		"humerus_medial_epicondyle": [
+			"Mỏm trên lồi cầu trong xương cánh tay (u xương ở mặt trong khuỷu tay)",
+			"Mỏm trên lồi cầu trong xương cánh tay"
+		],
+		"humerus_lateral_epicondyle": [
+			"Mỏm trên lồi cầu ngoài xương cánh tay (u xương ở mặt ngoài khuỷu tay)",
+			"Mỏm trên lồi cầu ngoài xương cánh tay"
+		],
+		"humerus_medial_supracondylar_ridge": [
+			"Mào trên lồi cầu trong"
+		],
+		"humerus_lateral_supracondylar_ridge": [
+			"Mào trên lồi cầu ngoài"
+		],
+		"humerus_deltoid_tuberosity": [
+			"Lồi củ delta"
+		],
+		"humerus_radial_groove": [
+			"Rãnh thần kinh quay (rãnh xoắn)",
+			"Rãnh thần kinh quay"
+		],
+		"humerus_shaft": [
+			"Thân xương cánh tay"
+		],
+		"radius_dorsal_tubercle": [
+			"Củ mặt sau xương quay (củ Lister)"
+		],
+		"radius_ulnar_notch": [
+			"Khuyết trụ xương quay"
+		],
+		"radius_carpal_articular_surface": [
+			"Diện khớp cổ tay xương quay"
+		],
+		"radius_styloid_process": [
+			"Mỏm trâm quay (đầu xương nhọn ở phía ngón cái của cổ tay)",
+			"Mỏm trâm quay"
+		],
+		"radius_head": [
+			"Chỏm xương quay"
+		],
+		"radius_neck": [
+			"Cổ xương quay"
+		],
+		"radius_radial_tuberosity": [
+			"Lồi củ quay"
+		],
+		"radius_interosseous_border": [
+			"Bờ gian cốt xương quay"
+		],
+		"radius_shaft": [
+			"Thân xương quay"
+		],
+		"ulna_radial_notch": [
+			"Khuyết quay xương trụ"
+		],
+		"ulna_trochlear_notch": [
+			"Khuyết ròng rọc"
+		],
+		"ulna_ulnar_tuberosity": [
+			"Lồi củ xương trụ"
+		],
+		"ulna_coronoid_process": [
+			"Mỏm vẹt xương trụ"
+		],
+		"ulna_olecranon": [
+			"Mỏm khuỷu (đầu nhọn của khuỷu tay)",
+			"Mỏm khuỷu"
+		],
+		"ulna_styloid_process": [
+			"Mỏm trâm trụ"
+		],
+		"ulna_head": [
+			"Chỏm xương trụ"
+		],
+		"ulna_supinator_crest": [
+			"Mào cơ ngửa"
+		],
+		"ulna_interosseous_border": [
+			"Bờ gian cốt xương trụ"
+		],
+		"ulna_shaft": [
+			"Thân xương trụ"
+		],
+		"hamate_bone_hook": [
+			"Móc xương móc (cái móc)",
+			"Móc xương móc"
+		],
+		"scaphoid_bone_tubercle": [
+			"Củ xương thuyền"
+		],
+		"trapezium_bone_tubercle": [
+			"Củ xương thang (gờ xương thang)",
+			"Củ xương thang"
+		],
+		"third_metacarpal_bone_styloid_process": [
+			"Mỏm trâm xương đốt bàn tay III"
+		],
+		"third_metacarpal_bone_head": [
+			"Chỏm xương đốt bàn tay (khớp đốt ngón tay)",
+			"Chỏm xương đốt bàn tay"
+		],
+		"third_metacarpal_bone_base": [
+			"Nền xương đốt bàn tay"
+		],
+		"third_metacarpal_bone_shaft": [
+			"Thân xương đốt bàn tay (thân)",
+			"Thân xương đốt bàn tay"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_head": [
+			"Chỏm đốt ngón"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_base": [
+			"Nền đốt ngón"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_shaft": [
+			"Thân đốt ngón (thân)",
+			"Thân đốt ngón"
+		],
+		"atlas_c1_facet_for_dens": [
+			"Diện khớp răng"
+		],
+		"atlas_c1_anterior_tubercle": [
+			"Củ trước đốt đội"
+		],
+		"atlas_c1_posterior_tubercle": [
+			"Củ sau đốt đội"
+		],
+		"atlas_c1_groove_for_vertebral_artery": [
+			"Rãnh động mạch đốt sống"
+		],
+		"atlas_c1_superior_articular_facet": [
+			"Diện khớp trên đốt đội"
+		],
+		"atlas_c1_inferior_articular_facet": [
+			"Diện khớp dưới đốt đội"
+		],
+		"atlas_c1_transverse_foramen": [
+			"Lỗ ngang đốt đội"
+		],
+		"atlas_c1_transverse_process": [
+			"Mỏm ngang đốt đội"
+		],
+		"atlas_c1_anterior_arch": [
+			"Cung trước đốt đội"
+		],
+		"atlas_c1_posterior_arch": [
+			"Cung sau đốt đội"
+		],
+		"atlas_c1_lateral_mass": [
+			"Khối bên đốt đội"
+		],
+		"axis_c2_dens": [
+			"Mỏm răng (cái chốt để đốt đội xoay quanh)",
+			"Mỏm răng"
+		],
+		"axis_c2_superior_articular_facet": [
+			"Diện khớp trên đốt trục"
+		],
+		"axis_c2_transverse_foramen": [
+			"Lỗ ngang đốt trục"
+		],
+		"axis_c2_transverse_process": [
+			"Mỏm ngang đốt trục"
+		],
+		"axis_c2_spinous_process": [
+			"Mỏm gai đốt trục (u xương đầu tiên sờ thấy ở đường giữa ngay dưới hộp sọ)",
+			"Mỏm gai đốt trục"
+		],
+		"axis_c2_lamina": [
+			"Mảnh đốt trục"
+		],
+		"axis_c2_body": [
+			"Thân đốt trục"
+		],
+		"vertebra_c4_transverse_foramen": [
+			"Lỗ ngang"
+		],
+		"vertebra_c4_anterior_tubercle": [
+			"Củ trước mỏm ngang đốt sống cổ"
+		],
+		"vertebra_c4_posterior_tubercle": [
+			"Củ sau mỏm ngang đốt sống cổ"
+		],
+		"vertebra_c4_uncinate_process": [
+			"Mỏm móc"
+		],
+		"vertebra_c4_pedicle": [
+			"Cuống đốt sống cổ"
+		],
+		"vertebra_c4_vertebral_foramen": [
+			"Lỗ đốt sống cổ"
+		],
+		"vertebra_c4_spinous_process": [
+			"Mỏm gai đốt sống cổ"
+		],
+		"vertebra_c4_superior_articular_process": [
+			"Mỏm khớp trên đốt sống cổ"
+		],
+		"vertebra_c4_inferior_articular_process": [
+			"Mỏm khớp dưới đốt sống cổ"
+		],
+		"vertebra_c4_transverse_process": [
+			"Mỏm ngang đốt sống cổ"
+		],
+		"vertebra_c4_lamina": [
+			"Mảnh đốt sống cổ"
+		],
+		"vertebra_c4_body": [
+			"Thân đốt sống cổ"
+		],
+		"vertebra_t8_superior_costal_facet": [
+			"Hố sườn trên"
+		],
+		"vertebra_t8_inferior_costal_facet": [
+			"Hố sườn dưới"
+		],
+		"vertebra_t8_transverse_costal_facet": [
+			"Hố sườn mỏm ngang"
+		],
+		"vertebra_t8_vertebral_foramen": [
+			"Lỗ đốt sống ngực"
+		],
+		"vertebra_t8_transverse_process": [
+			"Mỏm ngang đốt sống ngực"
+		],
+		"vertebra_t8_superior_articular_process": [
+			"Mỏm khớp trên đốt sống ngực"
+		],
+		"vertebra_t8_inferior_articular_process": [
+			"Mỏm khớp dưới đốt sống ngực"
+		],
+		"vertebra_t8_spinous_process": [
+			"Mỏm gai đốt sống ngực (một trong các u xương sờ thấy dọc giữa lưng)",
+			"Mỏm gai đốt sống ngực"
+		],
+		"vertebra_t8_pedicle": [
+			"Cuống đốt sống ngực"
+		],
+		"vertebra_t8_lamina": [
+			"Mảnh đốt sống ngực"
+		],
+		"vertebra_t8_body": [
+			"Thân đốt sống ngực"
+		],
+		"vertebra_l3_vertebral_foramen": [
+			"Lỗ đốt sống thắt lưng"
+		],
+		"vertebra_l3_mammillary_process": [
+			"Mỏm vú"
+		],
+		"vertebra_l3_spinous_process": [
+			"Mỏm gai đốt sống thắt lưng (u xương sờ thấy ở giữa thắt lưng)",
+			"Mỏm gai đốt sống thắt lưng"
+		],
+		"vertebra_l3_transverse_process": [
+			"Mỏm ngang đốt sống thắt lưng"
+		],
+		"vertebra_l3_superior_articular_process": [
+			"Mỏm khớp trên đốt sống thắt lưng"
+		],
+		"vertebra_l3_inferior_articular_process": [
+			"Mỏm khớp dưới đốt sống thắt lưng"
+		],
+		"vertebra_l3_pedicle": [
+			"Cuống đốt sống thắt lưng"
+		],
+		"vertebra_l3_lamina": [
+			"Mảnh đốt sống thắt lưng"
+		],
+		"vertebra_l3_body": [
+			"Thân đốt sống thắt lưng"
+		],
+		"sacrum_anterior_sacral_foramina": [
+			"Các lỗ cùng trước"
+		],
+		"sacrum_posterior_sacral_foramina": [
+			"Các lỗ cùng sau"
+		],
+		"sacrum_sacral_hiatus": [
+			"Khe cùng"
+		],
+		"sacrum_sacral_canal": [
+			"Ống cùng"
+		],
+		"sacrum_sacral_cornu": [
+			"Sừng cùng (sừng)",
+			"Sừng cùng"
+		],
+		"sacrum_apex": [
+			"Đỉnh xương cùng"
+		],
+		"sacrum_auricular_surface": [
+			"Diện nhĩ xương cùng (mặt hình tai)",
+			"Diện nhĩ xương cùng"
+		],
+		"sacrum_promontory": [
+			"Ụ nhô"
+		],
+		"sacrum_base": [
+			"Nền xương cùng"
+		],
+		"sacrum_superior_articular_process": [
+			"Mỏm khớp trên xương cùng"
+		],
+		"sacrum_sacral_tuberosity": [
+			"Lồi củ cùng"
+		],
+		"sacrum_lateral_sacral_crest": [
+			"Mào cùng ngoài"
+		],
+		"sacrum_median_sacral_crest": [
+			"Mào cùng giữa"
+		],
+		"sacrum_transverse_ridges": [
+			"Các gờ ngang xương cùng"
+		],
+		"sacrum_ala": [
+			"Cánh xương cùng (cánh)",
+			"Cánh xương cùng"
+		],
+		"manubrium_of_sternum_clavicular_notch": [
+			"Khuyết đòn"
+		],
+		"manubrium_of_sternum_jugular_notch": [
+			"Khuyết tĩnh mạch cảnh (hõm trên ức) (chỗ lõm ở chân cổ)",
+			"Khuyết tĩnh mạch cảnh (hõm trên ức)"
+		],
+		"manubrium_of_sternum_costal_notches": [
+			"Các khuyết sườn"
+		],
+		"manubrium_of_sternum_manubrium": [
+			"Cán xương ức (tay cầm)",
+			"Cán xương ức"
+		],
+		"body_of_sternum_costal_notches": [
+			"Các khuyết sườn"
+		],
+		"body_of_sternum_sternal_angle": [
+			"Góc ức (góc Louis)",
+			"Góc ức"
+		],
+		"body_of_sternum_body": [
+			"Thân xương ức"
+		],
+		"xiphoid_process_xiphoid_process": [
+			"Mỏm mũi kiếm (chóp nhỏ ở đầu dưới xương ức)",
+			"Mỏm mũi kiếm"
+		],
+		"sixth_rib_head": [
+			"Chỏm sườn"
+		],
+		"sixth_rib_tubercle": [
+			"Củ sườn"
+		],
+		"sixth_rib_neck": [
+			"Cổ sườn"
+		],
+		"sixth_rib_costal_groove": [
+			"Rãnh sườn"
+		],
+		"sixth_rib_angle": [
+			"Góc sườn"
+		],
+		"sixth_rib_sternal_end": [
+			"Đầu ức (đầu trước) xương sườn"
+		],
+		"sixth_rib_shaft": [
+			"Thân xương sườn (thân)",
+			"Thân xương sườn"
+		],
+		"first_rib_scalene_tubercle": [
+			"Củ cơ bậc thang (u nhỏ ở bờ trong xương sườn thứ nhất, giữa hai rãnh)",
+			"Củ cơ bậc thang"
+		],
+		"first_rib_groove_for_subclavian_artery": [
+			"Rãnh động mạch dưới đòn (rãnh ngay sau củ cơ bậc thang)",
+			"Rãnh động mạch dưới đòn"
+		],
+		"first_rib_groove_for_subclavian_vein": [
+			"Rãnh tĩnh mạch dưới đòn (rãnh ở trước củ cơ bậc thang)",
+			"Rãnh tĩnh mạch dưới đòn"
+		],
+		"frontal_bone_supraorbital_foramen": [
+			"Lỗ trên ổ mắt (khuyết)"
+		],
+		"frontal_bone_supraorbital_margin": [
+			"Bờ trên ổ mắt (vành xương phía trên hốc mắt)",
+			"Bờ trên ổ mắt"
+		],
+		"frontal_bone_zygomatic_process": [
+			"Mỏm gò má xương trán"
+		],
+		"frontal_bone_glabella": [
+			"Gian mày (chỗ phẳng giữa hai lông mày)",
+			"Gian mày"
+		],
+		"frontal_bone_superciliary_arch": [
+			"Cung mày (gờ xương dưới lông mày)",
+			"Cung mày"
+		],
+		"frontal_bone_frontal_eminence": [
+			"Ụ trán (chỗ phồng tròn của trán)",
+			"Ụ trán"
+		],
+		"frontal_bone_frontal_crest": [
+			"Mào trán"
+		],
+		"frontal_bone_orbital_part": [
+			"Phần ổ mắt xương trán"
+		],
+		"frontal_bone_squamous_part": [
+			"Phần trai xương trán (vầng trán)",
+			"Phần trai xương trán"
+		],
+		"parietal_bone_parietal_foramen": [
+			"Lỗ đỉnh"
+		],
+		"parietal_bone_squamous_suture": [
+			"Đường khớp trai"
+		],
+		"parietal_bone_coronal_suture": [
+			"Đường khớp vành"
+		],
+		"parietal_bone_sagittal_suture": [
+			"Đường khớp dọc"
+		],
+		"parietal_bone_lambdoid_suture": [
+			"Đường khớp lambda"
+		],
+		"parietal_bone_superior_temporal_line": [
+			"Đường thái dương trên"
+		],
+		"parietal_bone_inferior_temporal_line": [
+			"Đường thái dương dưới"
+		],
+		"parietal_bone_parietal_eminence": [
+			"Ụ đỉnh (chỗ rộng nhất của đầu)",
+			"Ụ đỉnh"
+		],
+		"occipital_bone_hypoglossal_canal": [
+			"Ống thần kinh hạ thiệt"
+		],
+		"occipital_bone_occipital_condyle": [
+			"Lồi cầu chẩm"
+		],
+		"occipital_bone_jugular_notch": [
+			"Khuyết tĩnh mạch cảnh xương chẩm"
+		],
+		"occipital_bone_foramen_magnum": [
+			"Lỗ lớn (lỗ to ở nền sọ)",
+			"Lỗ lớn"
+		],
+		"occipital_bone_external_occipital_protuberance": [
+			"Ụ chẩm ngoài (u xương ở sau đầu)",
+			"Ụ chẩm ngoài"
+		],
+		"occipital_bone_internal_occipital_protuberance": [
+			"Ụ chẩm trong"
+		],
+		"occipital_bone_external_occipital_crest": [
+			"Mào chẩm ngoài"
+		],
+		"occipital_bone_superior_nuchal_line": [
+			"Đường gáy trên"
+		],
+		"occipital_bone_inferior_nuchal_line": [
+			"Đường gáy dưới"
+		],
+		"occipital_bone_groove_for_transverse_sinus": [
+			"Rãnh xoang ngang"
+		],
+		"occipital_bone_basilar_part": [
+			"Phần nền xương chẩm"
+		],
+		"occipital_bone_squamous_part": [
+			"Phần trai xương chẩm (phía sau hộp sọ)",
+			"Phần trai xương chẩm"
+		],
+		"temporal_bone_stylomastoid_foramen": [
+			"Lỗ trâm chũm"
+		],
+		"temporal_bone_carotid_canal": [
+			"Ống động mạch cảnh"
+		],
+		"temporal_bone_jugular_fossa": [
+			"Hố tĩnh mạch cảnh"
+		],
+		"temporal_bone_internal_acoustic_meatus": [
+			"Ống tai trong"
+		],
+		"temporal_bone_external_acoustic_meatus": [
+			"Ống tai ngoài (lỗ tai)",
+			"Ống tai ngoài"
+		],
+		"temporal_bone_styloid_process": [
+			"Mỏm trâm xương thái dương"
+		],
+		"temporal_bone_mastoid_notch": [
+			"Khuyết chũm"
+		],
+		"temporal_bone_mastoid_process": [
+			"Mỏm chũm (u xương sờ thấy sau dái tai)",
+			"Mỏm chũm"
+		],
+		"temporal_bone_articular_tubercle": [
+			"Củ khớp"
+		],
+		"temporal_bone_mandibular_fossa": [
+			"Hố hàm dưới (hõm của khớp hàm)",
+			"Hố hàm dưới"
+		],
+		"temporal_bone_zygomatic_process": [
+			"Mỏm gò má xương thái dương (nửa sau của cung gò má)",
+			"Mỏm gò má xương thái dương"
+		],
+		"temporal_bone_tympanic_part": [
+			"Phần nhĩ xương thái dương"
+		],
+		"temporal_bone_petrous_part": [
+			"Phần đá xương thái dương"
+		],
+		"temporal_bone_squamous_part": [
+			"Phần trai xương thái dương"
+		],
+		"sphenoid_bone_posterior_clinoid_process": [
+			"Mỏm yên sau"
+		],
+		"sphenoid_bone_anterior_clinoid_process": [
+			"Mỏm yên trước"
+		],
+		"sphenoid_bone_tuberculum_sellae": [
+			"Củ yên"
+		],
+		"sphenoid_bone_optic_canal": [
+			"Ống thị giác"
+		],
+		"sphenoid_bone_foramen_rotundum": [
+			"Lỗ tròn"
+		],
+		"sphenoid_bone_foramen_spinosum": [
+			"Lỗ gai"
+		],
+		"sphenoid_bone_foramen_ovale": [
+			"Lỗ bầu dục"
+		],
+		"sphenoid_bone_superior_orbital_fissure": [
+			"Khe ổ mắt trên"
+		],
+		"sphenoid_bone_dorsum_sellae": [
+			"Lưng yên"
+		],
+		"sphenoid_bone_sella_turcica": [
+			"Hố yên (“yên ngựa Thổ Nhĩ Kỳ”)",
+			"Hố yên"
+		],
+		"sphenoid_bone_pterygoid_hamulus": [
+			"Móc chân bướm"
+		],
+		"sphenoid_bone_medial_pterygoid_plate": [
+			"Mảnh trong chân bướm"
+		],
+		"sphenoid_bone_lateral_pterygoid_plate": [
+			"Mảnh ngoài chân bướm"
+		],
+		"sphenoid_bone_lesser_wing": [
+			"Cánh nhỏ xương bướm"
+		],
+		"sphenoid_bone_greater_wing": [
+			"Cánh lớn xương bướm"
+		],
+		"sphenoid_bone_body": [
+			"Thân xương bướm"
+		],
+		"ethmoid_bone_crista_galli": [
+			"Mào gà (tiếng Latinh là crista galli)",
+			"Mào gà"
+		],
+		"ethmoid_bone_cribriform_plate": [
+			"Mảnh sàng (thủng lỗ như cái sàng)",
+			"Mảnh sàng"
+		],
+		"ethmoid_bone_perpendicular_plate": [
+			"Mảnh thẳng xương sàng"
+		],
+		"ethmoid_bone_orbital_plate": [
+			"Mảnh ổ mắt xương sàng (còn gọi là lá giấy, mỏng như tờ giấy)",
+			"Mảnh ổ mắt xương sàng"
+		],
+		"ethmoid_bone_superior_nasal_concha": [
+			"Xoăn mũi trên"
+		],
+		"ethmoid_bone_middle_nasal_concha": [
+			"Xoăn mũi giữa"
+		],
+		"maxilla_infraorbital_foramen": [
+			"Lỗ dưới ổ mắt"
+		],
+		"maxilla_anterior_nasal_spine": [
+			"Gai mũi trước"
+		],
+		"maxilla_incisive_fossa": [
+			"Hố răng cửa"
+		],
+		"maxilla_palatine_process": [
+			"Mỏm khẩu cái xương hàm trên (phần trước vòm miệng)",
+			"Mỏm khẩu cái xương hàm trên"
+		],
+		"maxilla_alveolar_process": [
+			"Mỏm huyệt răng xương hàm trên"
+		],
+		"maxilla_frontal_process": [
+			"Mỏm trán xương hàm trên"
+		],
+		"maxilla_zygomatic_process": [
+			"Mỏm gò má xương hàm trên"
+		],
+		"maxilla_orbital_surface": [
+			"Mặt ổ mắt xương hàm trên"
+		],
+		"maxilla_body": [
+			"Thân xương hàm trên"
+		],
+		"zygomatic_bone_frontal_process": [
+			"Mỏm trán xương gò má"
+		],
+		"zygomatic_bone_temporal_process": [
+			"Mỏm thái dương xương gò má"
+		],
+		"zygomatic_bone_body": [
+			"Thân xương gò má (gò má)",
+			"Thân xương gò má"
+		],
+		"palatine_bone_perpendicular_plate": [
+			"Mảnh thẳng xương khẩu cái"
+		],
+		"palatine_bone_horizontal_plate": [
+			"Mảnh ngang xương khẩu cái (phần sau vòm miệng)",
+			"Mảnh ngang xương khẩu cái"
+		],
+		"mandible_lingula": [
+			"Lưỡi xương hàm dưới"
+		],
+		"mandible_mandibular_foramen": [
+			"Lỗ hàm dưới"
+		],
+		"mandible_mental_foramen": [
+			"Lỗ cằm"
+		],
+		"mandible_mandibular_notch": [
+			"Khuyết hàm dưới"
+		],
+		"mandible_mylohyoid_line": [
+			"Đường hàm móng"
+		],
+		"mandible_oblique_line": [
+			"Đường chéo xương hàm dưới"
+		],
+		"mandible_alveolar_process": [
+			"Phần huyệt răng xương hàm dưới"
+		],
+		"mandible_mental_protuberance": [
+			"Ụ cằm (chóp cằm)",
+			"Ụ cằm"
+		],
+		"mandible_condylar_process": [
+			"Mỏm lồi cầu xương hàm dưới (u xương tạo nên khớp hàm)",
+			"Mỏm lồi cầu xương hàm dưới"
+		],
+		"mandible_coronoid_process": [
+			"Mỏm vẹt xương hàm dưới"
+		],
+		"mandible_angle": [
+			"Góc hàm dưới (góc hàm dưới tai)",
+			"Góc hàm dưới"
+		],
+		"mandible_ramus": [
+			"Ngành xương hàm dưới"
+		],
+		"mandible_body": [
+			"Thân xương hàm dưới"
+		],
+		"hyoid_bone_lesser_horn": [
+			"Sừng nhỏ xương móng"
+		],
+		"hyoid_bone_greater_horn": [
+			"Sừng lớn xương móng"
+		],
+		"hyoid_bone_body": [
+			"Thân xương móng"
+		],
+		"hip_bone_ilium": [
+			"Xương cánh chậu (phần trên hình quạt của xương chậu)",
+			"Xương cánh chậu"
+		],
+		"hip_bone_pubis": [
+			"Xương mu (phần trước của xương chậu)",
+			"Xương mu"
+		],
+		"hip_bone_ischium": [
+			"Xương ngồi (phần dưới sau: xương bạn ngồi lên)",
+			"Xương ngồi"
+		],
+		"hip_bone_acetabulum": [
+			"Ổ cối (hõm khớp hông)",
+			"Ổ cối"
+		],
+		"vertebra_pedicle": [
+			"Cuống cung đốt sống"
+		],
+		"vertebra_vertebral_foramen": [
+			"Lỗ đốt sống"
+		],
+		"vertebra_spinous_process": [
+			"Mỏm gai"
+		],
+		"vertebra_superior_articular_process": [
+			"Mỏm khớp trên"
+		],
+		"vertebra_inferior_articular_process": [
+			"Mỏm khớp dưới"
+		],
+		"vertebra_transverse_process": [
+			"Mỏm ngang"
+		],
+		"vertebra_lamina": [
+			"Mảnh cung đốt sống"
+		],
+		"vertebra_body": [
+			"Thân đốt sống"
+		]
+	},
+	"regions": {
+		"skull": "Hộp sọ",
+		"spine": "Cột sống và lồng ngực",
+		"arm": "Vai và tay",
+		"leg": "Hông và chân"
+	},
+	"subs": {
+		"frontal": "Xương trán",
+		"parietal": "Xương đỉnh và các đường khớp",
+		"occipital": "Xương chẩm",
+		"temporal": "Xương thái dương",
+		"sphenoid": "Xương bướm",
+		"ethmoid": "Xương sàng",
+		"face": "Xương hàm trên, gò má và khẩu cái",
+		"mandible": "Xương hàm dưới và xương móng",
+		"atlas": "Đốt đội (C1)",
+		"axis": "Đốt trục (C2)",
+		"vertebrae": "Đốt sống điển hình",
+		"sacrum": "Xương cùng",
+		"sternum": "Xương ức",
+		"ribs": "Xương sườn",
+		"clavicle": "Xương đòn",
+		"scapula": "Xương vai",
+		"humerus": "Xương cánh tay",
+		"radius": "Xương quay",
+		"ulna": "Xương trụ",
+		"hand": "Bàn tay",
+		"hip": "Xương chậu",
+		"femur": "Xương đùi",
+		"patella": "Xương bánh chè",
+		"tibia": "Xương chày",
+		"fibula": "Xương mác",
+		"talus": "Xương sên",
+		"calcaneus": "Xương gót",
+		"foot": "Bàn chân"
+	},
+	"tips": {
+		"all": "Chọn một xương ở bên trái để học riêng. Mỗi vùng có tên nằm đúng chỗ mà các sách giải phẫu chuẩn đặt nó.",
+		"skull": "Mỏm, lỗ, hố, ống: một chỗ nhô, một cái lỗ, một chỗ lõm, một đường ống. Phần lớn mốc ở hộp sọ được đặt tên theo hình dạng và thứ đi qua nó.",
+		"spine": "Mọi đốt sống có cùng các phần: thân ở trước, cung ở sau, và các mỏm cho cơ và khớp. Các vùng khác nhau ở chi tiết.",
+		"arm": "Chỏm, cổ, củ, mỏm trên lồi cầu, lồi cầu: các xương dài lặp lại cùng một bộ từ. Học một lần ở xương cánh tay.",
+		"leg": "Mấu chuyển chỉ có ở xương đùi; mắt cá là các u xương ở cổ chân. Xương chậu là ba xương dính liền: xương cánh chậu, xương ngồi, xương mu.",
+		"frontal": "Xương trán còn làm trần ổ mắt và sàn phần trước của hộp sọ.",
+		"parietal": "Bốn đường khớp bao quanh xương đỉnh: đường khớp vành ở trước, đường khớp dọc ở giữa, đường khớp lambda ở sau, đường khớp trai ở dưới.",
+		"occipital": "Lỗ lớn là nơi thân não chuyển thành tủy sống; hai lồi cầu bên cạnh tựa lên đốt đội.",
+		"temporal": "Bốn phần: phần trai (dẹt), phần nhĩ (ống tai), phần chũm (sau tai), phần đá (khối đá chứa tai trong).",
+		"sphenoid": "Một con bướm: thân có hố yên, hai cánh lớn, hai cánh nhỏ, và các mỏm chân bướm buông xuống dưới.",
+		"ethmoid": "Một xương nhẹ, xốp nằm giữa hai ổ mắt: trần và thành trên của ổ mũi.",
+		"face": "Xương hàm trên mang các răng hàm trên và phần lớn khẩu cái cứng; xương khẩu cái hoàn thiện nó ở phía sau.",
+		"mandible": "Thân, góc, ngành; mỗi ngành kết thúc bằng hai mỏm, mỏm vẹt ở trước và mỏm lồi cầu ở sau.",
+		"atlas": "C1 không có thân và không có mỏm gai: một vòng gồm hai cung và hai khối bên đỡ hộp sọ.",
+		"axis": "C2 có mỏm răng, cái chốt để đốt đội xoay quanh khi bạn lắc đầu.",
+		"vertebrae": "Cổ: lỗ ở mỏm ngang, mỏm gai chẻ đôi. Ngực: diện khớp cho xương sườn, mỏm gai dài chúc xuống. Thắt lưng: thân to, mỏm gai hình rìu.",
+		"sacrum": "Năm đốt sống dính liền: mào cùng giữa là các mỏm gai của chúng, các lỗ là khoảng hở giữa chúng, nơi các dây thần kinh cùng đi ra.",
+		"sternum": "Cán, thân, mỏm mũi kiếm. Góc ức giữa hai phần đầu đánh dấu xương sườn thứ hai.",
+		"ribs": "Một xương sườn điển hình: chỏm (hai diện khớp), cổ, củ, góc, thân với rãnh sườn ở mặt dưới.",
+		"clavicle": "Đầu ức tròn, đầu cùng vai dẹt; củ nón nằm ở mặt dưới, về phía sau.",
+		"scapula": "Ba hố cho chóp xoay: hố trên gai, hố dưới gai, hố dưới vai. Gai vai kết thúc ở mỏm cùng vai.",
+		"humerus": "Củ lớn ở ngoài, củ bé ở trước; chỏm con khớp với xương quay, ròng rọc khớp với xương trụ.",
+		"radius": "Xương quay ở phía ngón cái: chỏm nhỏ ở khuỷu, đầu rộng ở cổ tay.",
+		"ulna": "Xương trụ ở phía ngón út: to ở khuỷu (mỏm khuỷu), nhỏ ở cổ tay (chỏm của nó ở đầu cổ tay).",
+		"hand": "Xương cổ tay, xương đốt bàn tay, đốt ngón tay. Mỗi xương dài của bàn tay có nền, thân và chỏm.",
+		"hip": "Xương cánh chậu ở trên, xương ngồi ở dưới và sau, xương mu ở trước. Chúng gặp nhau ở ổ cối.",
+		"femur": "Mấu chuyển lớn ở ngoài, mấu chuyển bé ở sau trong; đường ráp chạy dọc mặt sau.",
+		"patella": "Một hình tam giác chóp quay xuống: nền ở trên, đỉnh ở dưới; mặt sau trượt trên xương đùi.",
+		"tibia": "Xương ống quyển: hai lồi cầu phẳng ở trên, lồi củ ở trước, mắt cá trong ở cổ chân.",
+		"fibula": "Xương mảnh ở phía ngoài cẳng chân: chỏm ở gối, mắt cá ngoài ở cổ chân. Nó chịu rất ít trọng lượng cơ thể.",
+		"talus": "Xương sên đỡ cẳng chân: ròng rọc nằm dưới xương chày, chỏm hướng ra trước tới xương ghe, và nó tựa lên xương gót.",
+		"calcaneus": "Xương gót: củ gót ở sau, mỏm đỡ sên (cái giá đỡ xương sên) ở mặt trong.",
+		"foot": "Xương cổ chân, xương đốt bàn chân, đốt ngón chân. Mỗi xương dài của bàn chân có nền, thân và chỏm."
+	},
+	"context": {
+		"parietal_bone_rest_l": "Xương đỉnh trái",
+		"parietal_bone_rest_r": "Xương đỉnh phải",
+		"frontal_bone_rest": "Xương trán",
+		"occipital_bone_rest": "Xương chẩm",
+		"ethmoid_bone_rest": "Xương sàng",
+		"b_inferior_nasal_concha_bone_r": "Xương xoăn mũi dưới phải",
+		"b_lacrimal_bone_r": "Xương lệ phải",
+		"b_nasal_bone_r": "Xương mũi phải",
+		"mandible_rest": "Xương hàm dưới",
+		"b_malleus_r": "Xương búa phải",
+		"b_incus_r": "Xương đe phải",
+		"b_stapes_r": "Xương bàn đạp phải",
+		"t_upper_medial_incisor_r": "Răng cửa giữa hàm trên bên phải",
+		"t_upper_lateral_incisor_r": "Răng cửa bên hàm trên bên phải",
+		"t_upper_canine_r": "Răng nanh hàm trên bên phải",
+		"t_lower_medial_incisor_r": "Răng cửa giữa hàm dưới bên phải",
+		"t_lower_lateral_incisor_r": "Răng cửa bên hàm dưới bên phải",
+		"t_lower_canine_r": "Răng nanh hàm dưới bên phải",
+		"t_upper_first_premolar_r": "Răng tiền hàm thứ nhất hàm trên bên phải",
+		"t_upper_second_premolar_r": "Răng tiền hàm thứ hai hàm trên bên phải",
+		"t_upper_first_molar_tooth_r": "Răng hàm lớn thứ nhất hàm trên bên phải",
+		"t_upper_second_molar_tooth_r": "Răng hàm lớn thứ hai hàm trên bên phải",
+		"t_lower_first_premolar_r": "Răng tiền hàm thứ nhất hàm dưới bên phải",
+		"t_lower_second_premolar_r": "Răng tiền hàm thứ hai hàm dưới bên phải",
+		"t_lower_first_molar_tooth_r": "Răng hàm lớn thứ nhất hàm dưới bên phải",
+		"t_lower_second_molar_tooth_r": "Răng hàm lớn thứ hai hàm dưới bên phải",
+		"b_vertebra_c6": "Đốt sống C6",
+		"b_vertebra_c3": "Đốt sống C3",
+		"b_vertebra_c5": "Đốt sống C5",
+		"b_vertebra_c7": "Đốt sống C7",
+		"vertebra_c4_rest": "Đốt sống C4",
+		"b_vertebra_t2": "Đốt sống T2",
+		"b_vertebra_t3": "Đốt sống T3",
+		"b_vertebra_t4": "Đốt sống T4",
+		"b_vertebra_t5": "Đốt sống T5",
+		"b_vertebra_t6": "Đốt sống T6",
+		"b_vertebra_t7": "Đốt sống T7",
+		"b_vertebra_t9": "Đốt sống T9",
+		"b_vertebra_t10": "Đốt sống T10",
+		"b_vertebra_t11": "Đốt sống T11",
+		"b_vertebra_t12": "Đốt sống T12",
+		"vertebra_t8_rest": "Đốt sống T8",
+		"b_vertebra_t1": "Đốt sống T1",
+		"b_vertebra_l1": "Đốt sống L1",
+		"b_vertebra_l2": "Đốt sống L2",
+		"b_vertebra_l4": "Đốt sống L4",
+		"b_vertebra_l5": "Đốt sống L5",
+		"vertebra_l3_rest": "Đốt sống L3",
+		"b_coccyx": "Xương cụt",
+		"b_fifth_rib_r": "Xương sườn 5 phải",
+		"b_fourth_rib_r": "Xương sườn 4 phải",
+		"b_second_rib_r": "Xương sườn 2 phải",
+		"b_seventh_rib_r": "Xương sườn 7 phải",
+		"b_third_rib_r": "Xương sườn 3 phải",
+		"b_eleventh_rib_r": "Xương sườn 11 phải",
+		"b_twelfth_rib_r": "Xương sườn 12 phải",
+		"b_eighth_rib_r": "Xương sườn 8 phải",
+		"b_ninth_rib_r": "Xương sườn 9 phải",
+		"b_tenth_rib_r": "Xương sườn 10 phải",
+		"c_costal_cartilage_of_first_rib_r": "Sụn sườn 1 phải",
+		"c_costal_cartilage_of_second_rib_r": "Sụn sườn 2 phải",
+		"c_costal_cartilage_of_third_rib_r": "Sụn sườn 3 phải",
+		"c_costal_cartilage_of_fourth_rib_r": "Sụn sườn 4 phải",
+		"c_costal_cartilage_of_fifth_rib_r": "Sụn sườn 5 phải",
+		"c_costal_cartilage_of_sixth_rib_r": "Sụn sườn 6 phải",
+		"c_costal_cartilage_of_seventh_rib_r": "Sụn sườn 7 phải",
+		"c_costal_cartilage_of_eighth_rib_r": "Sụn sườn 8 phải",
+		"c_costal_cartilage_of_tenth_rib_r": "Sụn sườn 10 phải",
+		"c_costal_cartilage_of_ninth_rib_r": "Sụn sườn 9 phải",
+		"b_intermediate_cuneiform_bone_r": "Xương chêm giữa phải",
+		"b_lateral_cuneiform_bone_r": "Xương chêm ngoài phải",
+		"b_medial_cuneiform_bone_r": "Xương chêm trong phải",
+		"b_second_metatarsal_bone_r": "Xương đốt bàn chân 2 phải",
+		"b_third_metatarsal_bone_r": "Xương đốt bàn chân 3 phải",
+		"b_fourth_metatarsal_bone_r": "Xương đốt bàn chân 4 phải",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Đốt xa ngón chân 5 phải",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Đốt xa ngón chân 1 phải",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Đốt xa ngón chân 4 phải",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Đốt xa ngón chân 2 phải",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Đốt xa ngón chân 3 phải",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Đốt giữa ngón chân 2 phải",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Đốt giữa ngón chân 3 phải",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Đốt giữa ngón chân 4 phải",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Đốt giữa ngón chân 5 phải",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Đốt gần ngón chân 1 phải",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Đốt gần ngón chân 2 phải",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Đốt gần ngón chân 3 phải",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Đốt gần ngón chân 4 phải",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Đốt gần ngón chân 5 phải",
+		"b_sesamoid_bones_of_foot_r": "Xương vừng bàn chân phải",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Đốt xa ngón tay 1 phải",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Đốt xa ngón tay 2 phải",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Đốt xa ngón tay 3 phải",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Đốt xa ngón tay 4 phải",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Đốt xa ngón tay 5 phải",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Đốt giữa ngón tay 2 phải",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Đốt giữa ngón tay 3 phải",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Đốt giữa ngón tay 4 phải",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Đốt giữa ngón tay 5 phải",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Đốt gần ngón tay 1 phải",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Đốt gần ngón tay 2 phải",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Đốt gần ngón tay 4 phải",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Đốt gần ngón tay 5 phải",
+		"b_first_metacarpal_bone_r": "Xương đốt bàn tay 1 phải",
+		"b_second_metacarpal_bone_r": "Xương đốt bàn tay 2 phải",
+		"b_fourth_metacarpal_bone_r": "Xương đốt bàn tay 4 phải",
+		"b_fifth_metacarpal_bone_r": "Xương đốt bàn tay 5 phải",
+		"b_capitate_bone_r": "Xương cả phải",
+		"b_lunate_bone_r": "Xương nguyệt phải",
+		"b_pisiform_bone_r": "Xương đậu phải",
+		"b_trapezoid_bone_r": "Xương thê phải",
+		"b_triquetrum_bone_r": "Xương tháp phải",
+		"axis_c2_rest": "Đốt trục (C2)",
+		"sacrum_rest": "Xương cùng",
+		"temporal_bone_rest_l": "Xương thái dương trái",
+		"temporal_bone_rest_r": "Xương thái dương phải",
+		"b_inferior_nasal_concha_bone_l": "Xương xoăn mũi dưới trái",
+		"b_lacrimal_bone_l": "Xương lệ trái",
+		"b_nasal_bone_l": "Xương mũi trái",
+		"b_vomer": "Xương lá mía",
+		"maxilla_rest_l": "Xương hàm trên trái",
+		"maxilla_rest_r": "Xương hàm trên phải",
+		"palatine_bone_rest_l": "Xương khẩu cái trái",
+		"palatine_bone_rest_r": "Xương khẩu cái phải",
+		"b_malleus_l": "Xương búa trái",
+		"b_incus_l": "Xương đe trái",
+		"b_stapes_l": "Xương bàn đạp trái",
+		"t_upper_medial_incisor_l": "Răng cửa giữa hàm trên bên trái",
+		"t_upper_lateral_incisor_l": "Răng cửa bên hàm trên bên trái",
+		"t_upper_canine_l": "Răng nanh hàm trên bên trái",
+		"t_lower_medial_incisor_l": "Răng cửa giữa hàm dưới bên trái",
+		"t_lower_lateral_incisor_l": "Răng cửa bên hàm dưới bên trái",
+		"t_lower_canine_l": "Răng nanh hàm dưới bên trái",
+		"t_upper_first_premolar_l": "Răng tiền hàm thứ nhất hàm trên bên trái",
+		"t_upper_second_premolar_l": "Răng tiền hàm thứ hai hàm trên bên trái",
+		"t_upper_first_molar_tooth_l": "Răng hàm lớn thứ nhất hàm trên bên trái",
+		"t_upper_second_molar_tooth_l": "Răng hàm lớn thứ hai hàm trên bên trái",
+		"t_lower_first_premolar_l": "Răng tiền hàm thứ nhất hàm dưới bên trái",
+		"t_lower_second_premolar_l": "Răng tiền hàm thứ hai hàm dưới bên trái",
+		"t_lower_first_molar_tooth_l": "Răng hàm lớn thứ nhất hàm dưới bên trái",
+		"t_lower_second_molar_tooth_l": "Răng hàm lớn thứ hai hàm dưới bên trái",
+		"b_fifth_rib_l": "Xương sườn 5 trái",
+		"first_rib_rest_l": "Xương sườn 1 trái",
+		"first_rib_rest_r": "Xương sườn 1 phải",
+		"b_fourth_rib_l": "Xương sườn 4 trái",
+		"b_second_rib_l": "Xương sườn 2 trái",
+		"b_seventh_rib_l": "Xương sườn 7 trái",
+		"b_third_rib_l": "Xương sườn 3 trái",
+		"b_eleventh_rib_l": "Xương sườn 11 trái",
+		"b_twelfth_rib_l": "Xương sườn 12 trái",
+		"b_ninth_rib_l": "Xương sườn 9 trái",
+		"b_tenth_rib_l": "Xương sườn 10 trái",
+		"c_costal_cartilage_of_first_rib_l": "Sụn sườn 1 trái",
+		"c_costal_cartilage_of_second_rib_l": "Sụn sườn 2 trái",
+		"c_costal_cartilage_of_third_rib_l": "Sụn sườn 3 trái",
+		"c_costal_cartilage_of_fourth_rib_l": "Sụn sườn 4 trái",
+		"c_costal_cartilage_of_fifth_rib_l": "Sụn sườn 5 trái",
+		"c_costal_cartilage_of_sixth_rib_l": "Sụn sườn 6 trái",
+		"c_costal_cartilage_of_seventh_rib_l": "Sụn sườn 7 trái",
+		"c_costal_cartilage_of_eighth_rib_l": "Sụn sườn 8 trái",
+		"c_costal_cartilage_of_tenth_rib_l": "Sụn sườn 10 trái",
+		"c_costal_cartilage_of_ninth_rib_l": "Sụn sườn 9 trái",
+		"humerus_rest_l": "Xương cánh tay trái",
+		"humerus_rest_r": "Xương cánh tay phải",
+		"talus_rest_l": "Xương sên trái",
+		"talus_rest_r": "Xương sên phải",
+		"calcaneus_rest_l": "Xương gót trái",
+		"calcaneus_rest_r": "Xương gót phải",
+		"navicular_bone_rest_l": "Xương ghe trái",
+		"navicular_bone_rest_r": "Xương ghe phải",
+		"cuboid_bone_rest_l": "Xương hộp trái",
+		"cuboid_bone_rest_r": "Xương hộp phải",
+		"b_intermediate_cuneiform_bone_l": "Xương chêm giữa trái",
+		"b_lateral_cuneiform_bone_l": "Xương chêm ngoài trái",
+		"b_medial_cuneiform_bone_l": "Xương chêm trong trái",
+		"fifth_metatarsal_bone_rest_l": "Xương đốt bàn chân 5 trái",
+		"fifth_metatarsal_bone_rest_r": "Xương đốt bàn chân 5 phải",
+		"b_second_metatarsal_bone_l": "Xương đốt bàn chân 2 trái",
+		"b_third_metatarsal_bone_l": "Xương đốt bàn chân 3 trái",
+		"b_fourth_metatarsal_bone_l": "Xương đốt bàn chân 4 trái",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Đốt xa ngón chân 5 trái",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Đốt xa ngón chân 1 trái",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Đốt xa ngón chân 4 trái",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Đốt xa ngón chân 2 trái",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Đốt xa ngón chân 3 trái",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Đốt giữa ngón chân 2 trái",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Đốt giữa ngón chân 3 trái",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Đốt giữa ngón chân 4 trái",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Đốt giữa ngón chân 5 trái",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Đốt gần ngón chân 1 trái",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Đốt gần ngón chân 2 trái",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Đốt gần ngón chân 3 trái",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Đốt gần ngón chân 4 trái",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Đốt gần ngón chân 5 trái",
+		"b_sesamoid_bones_of_foot_l": "Xương vừng bàn chân trái",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Đốt xa ngón tay 1 trái",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Đốt xa ngón tay 2 trái",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Đốt xa ngón tay 3 trái",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Đốt xa ngón tay 4 trái",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Đốt xa ngón tay 5 trái",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Đốt giữa ngón tay 2 trái",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Đốt giữa ngón tay 3 trái",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Đốt giữa ngón tay 4 trái",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Đốt giữa ngón tay 5 trái",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Đốt gần ngón tay 1 trái",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Đốt gần ngón tay 2 trái",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Đốt gần ngón tay 4 trái",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Đốt gần ngón tay 5 trái",
+		"b_first_metacarpal_bone_l": "Xương đốt bàn tay 1 trái",
+		"b_second_metacarpal_bone_l": "Xương đốt bàn tay 2 trái",
+		"b_fourth_metacarpal_bone_l": "Xương đốt bàn tay 4 trái",
+		"b_fifth_metacarpal_bone_l": "Xương đốt bàn tay 5 trái",
+		"b_capitate_bone_l": "Xương cả trái",
+		"hamate_bone_rest_l": "Xương móc trái",
+		"hamate_bone_rest_r": "Xương móc phải",
+		"b_lunate_bone_l": "Xương nguyệt trái",
+		"b_pisiform_bone_l": "Xương đậu trái",
+		"scaphoid_bone_rest_l": "Xương thuyền trái",
+		"scaphoid_bone_rest_r": "Xương thuyền phải",
+		"trapezium_bone_rest_l": "Xương thang trái",
+		"trapezium_bone_rest_r": "Xương thang phải",
+		"b_trapezoid_bone_l": "Xương thê trái",
+		"b_triquetrum_bone_l": "Xương tháp trái",
+		"hip_bone_rest_l": "Xương chậu trái",
+		"hip_bone_rest_r": "Xương chậu phải",
+		"tibia_rest_l": "Xương chày trái",
+		"tibia_rest_r": "Xương chày phải",
+		"b_eighth_rib_l": "Xương sườn 8 trái"
+	},
+	"notes": {
+		"hip_bone_asis": {
+			"what": "Đầu trước của mào chậu, một mỏm tù dễ sờ thấy dưới da.",
+			"does": "Cơ may và dây chằng bẹn bám vào đây.",
+			"clinic": "Chiều dài chân được đo từ điểm này đến mắt cá trong."
+		},
+		"hip_bone_psis": {
+			"what": "Đầu sau của mào chậu. Nó nằm ngang mức đốt sống cùng thứ hai.",
+			"does": "Các dây chằng của khớp cùng chậu bám vào đây."
+		},
+		"hip_bone_aiis": {
+			"what": "Một u tù ở bờ trước xương cánh chậu, dưới gai chậu trước trên và ngay trên vành ổ cối.",
+			"does": "Đầu thẳng của cơ thẳng đùi và dây chằng chậu đùi bám vào đây."
+		},
+		"hip_bone_piis": {
+			"what": "Một mỏm nhỏ ở bờ sau xương cánh chậu, dưới gai chậu sau trên, ở đầu sau của diện nhĩ và phía trên cùng của khuyết ngồi lớn.",
+			"does": "Các dây chằng của khớp cùng chậu bám quanh nó."
+		},
+		"hip_bone_tubercle_of_iliac_crest": {
+			"what": "Một chỗ dày lên của mép ngoài mào chậu, cách gai chậu trước trên khoảng 5 cm về phía sau.",
+			"does": "Dải chậu chày bám vào đây.",
+			"clinic": "Mặt phẳng đi qua hai củ này cắt ngang đốt sống thắt lưng thứ năm."
+		},
+		"hip_bone_pubic_tubercle": {
+			"what": "Một u nhỏ ở đầu ngoài của mào mu, cách đường giữa khoảng 2,5 cm.",
+			"does": "Dây chằng bẹn bám vào đây.",
+			"clinic": "Một mốc để phân biệt các loại thoát vị vùng bẹn: thoát vị bẹn lộ ra ở trên và ở phía trong củ mu, thoát vị đùi ở dưới và ở phía ngoài."
+		},
+		"hip_bone_iliopubic_eminence": {
+			"what": "Một chỗ gồ thấp trên vành chậu, ở phía trước ổ cối.",
+			"does": "Đánh dấu nơi xương cánh chậu và xương mu đã dính liền với nhau; cơ thắt lưng chậu chạy trong rãnh ngay phía ngoài nó."
+		},
+		"hip_bone_ischial_spine": {
+			"what": "Một mỏm nhọn nhô ra từ bờ sau xương ngồi, giữa khuyết ngồi lớn và khuyết ngồi bé.",
+			"does": "Dây chằng cùng gai bám vào đỉnh của nó; cơ cụt, cơ nâng hậu môn và cơ sinh đôi trên xuất phát từ đây.",
+			"clinic": "Có thể sờ thấy nó qua âm đạo, và nó là mốc để gây tê thần kinh thẹn."
+		},
+		"hip_bone_lunate_surface": {
+			"what": "Mặt khớp nhẵn hình móng ngựa của ổ cối, hở ở phía dưới.",
+			"does": "Được phủ sụn; nó khớp với chỏm xương đùi."
+		},
+		"hip_bone_auricular_surface": {
+			"what": "Mặt khớp hình tai ở mặt trong xương cánh chậu, về phía sau.",
+			"does": "Khớp với xương cùng, tạo thành khớp cùng chậu."
+		},
+		"hip_bone_symphysial_surface": {
+			"what": "Mặt hình bầu dục, gồ ghề ở phía trong thân xương mu.",
+			"does": "Được nối với mặt tương ứng của xương mu bên kia bằng một đĩa sụn sợi: khớp mu."
+		},
+		"hip_bone_acetabular_notch": {
+			"what": "Chỗ hở ở vành dưới ổ cối, giữa hai đầu của diện nguyệt, dẫn từ hố ổ cối về phía lỗ bịt.",
+			"does": "Được dây chằng ngang ổ cối bắc ngang qua; mạch máu và thần kinh đi vào khớp hông ở bên dưới dây chằng này."
+		},
+		"hip_bone_acetabular_fossa": {
+			"what": "Phần đáy gồ ghề, không có mặt khớp, ở giữa ổ cối, được diện nguyệt bao quanh.",
+			"does": "Chứa một đệm mỡ; dây chằng chỏm đùi nằm trong hố này."
+		},
+		"hip_bone_obturator_groove": {
+			"what": "Một rãnh ở mặt dưới ngành trên xương mu, ở phần trên cùng của lỗ bịt.",
+			"does": "Thần kinh và mạch bịt rời khỏi khung chậu qua rãnh này (màng đóng phần còn lại của lỗ biến nó thành ống bịt)."
+		},
+		"hip_bone_anterior_gluteal_line": {
+			"what": "Đường dài nhất trong ba đường mông: một gờ mờ bắt đầu ở mào chậu, cách đầu trước của mào khoảng 4 cm về phía sau, rồi uốn cong ra sau và xuống dưới tới phần trên của khuyết ngồi lớn.",
+			"does": "Ngăn cách nguyên ủy của cơ mông nhỡ (ở trên và sau đường này) với nguyên ủy của cơ mông bé (ở dưới nó)."
+		},
+		"hip_bone_posterior_gluteal_line": {
+			"what": "Đường mông ngắn nhất: nó chạy xuống từ mào chậu, cách đầu sau của mào khoảng 5 cm về phía trước, hướng về phần trên của khuyết ngồi lớn.",
+			"does": "Cơ mông lớn xuất phát ở phía sau đường này, cơ mông nhỡ ở phía trước."
+		},
+		"hip_bone_inferior_gluteal_line": {
+			"what": "Đường mông mờ nhất: nó bắt đầu ở khuyết giữa hai gai chậu trước và cong ra sau tới giữa khuyết ngồi lớn, cao hơn ổ cối một chút.",
+			"does": "Cơ mông bé xuất phát ở phía trên đường này."
+		},
+		"hip_bone_arcuate_line": {
+			"what": "Một gờ tròn, nhẵn ở mặt trong xương cánh chậu, chạy từ diện nhĩ xuống dưới và ra trước tới gò chậu mu. Nó là bờ dưới của hố chậu.",
+			"does": "Một phần của vành chậu, ranh giới ngăn chậu lớn (chậu giả) ở trên với chậu bé (chậu thật) ở dưới; lược xương mu nối tiếp nó ra phía trước."
+		},
+		"hip_bone_pecten_pubis": {
+			"what": "Gờ sắc chạy dọc phía trên ngành trên xương mu, từ củ mu ra sau và ra ngoài để nối tiếp với đường cung của xương cánh chậu.",
+			"does": "Một phần của vành chậu; dây chằng lược và dây chằng khuyết bám vào đây, và cơ lược xuất phát từ đây."
+		},
+		"hip_bone_pubic_crest": {
+			"what": "Bờ trên của thân xương mu, giữa khớp mu và củ mu.",
+			"does": "Cơ thẳng bụng và cơ tháp bám vào đây."
+		},
+		"hip_bone_greater_sciatic_notch": {
+			"what": "Khuyết lớn và sâu ở bờ sau xương chậu, giữa gai chậu sau dưới ở trên và gai ngồi ở dưới.",
+			"does": "Dây chằng cùng gai và dây chằng cùng ụ ngồi biến nó thành lỗ ngồi lớn, qua đó cơ hình lê, thần kinh ngồi, cùng các mạch và thần kinh mông và thẹn rời khỏi khung chậu.",
+			"clinic": "Nó rộng hơn ở khung chậu nữ."
+		},
+		"hip_bone_lesser_sciatic_notch": {
+			"what": "Khuyết nông, nhẵn ở bờ sau xương ngồi, dưới gai ngồi và trên ụ ngồi.",
+			"does": "Gân cơ bịt trong vòng quanh khuyết này để rời khỏi khung chậu; dây chằng cùng gai và dây chằng cùng ụ ngồi biến nó thành lỗ ngồi bé."
+		},
+		"hip_bone_obturator_foramen": {
+			"what": "Lỗ lớn ở phần dưới xương chậu, được xương mu và xương ngồi bao quanh. Ở đây được đánh dấu là vành của lỗ.",
+			"does": "Ở người sống, lỗ gần như được màng bịt đóng kín; thần kinh và mạch bịt đi qua khe hở còn lại ở phía trên của lỗ."
+		},
+		"hip_bone_iliac_crest": {
+			"what": "Bờ trên dày, cong của xương cánh chậu, chạy từ gai chậu trước trên ở phía trước đến gai chậu sau trên ở phía sau.",
+			"does": "Các cơ thành bụng (các cơ chéo bụng và cơ ngang bụng), cơ lưng rộng, cơ vuông thắt lưng và cơ căng mạc đùi bám dọc theo nó.",
+			"clinic": "Điểm cao nhất của nó ngang mức đốt sống thắt lưng thứ tư, là mốc hướng dẫn khi chọc dò thắt lưng."
+		},
+		"hip_bone_iliac_tuberosity": {
+			"what": "Vùng gồ ghề, nhô cao ở mặt trong xương cánh chậu, phía trên và phía sau diện nhĩ.",
+			"does": "Các dây chằng cùng chậu gian cốt và cùng chậu sau rất chắc bám vào đây."
+		},
+		"hip_bone_ischial_tuberosity": {
+			"what": "Khối gồ ghề lớn ở phía sau và dưới cùng của xương ngồi.",
+			"does": "Nhóm cơ đùi sau (cơ bán màng, cơ bán gân và đầu dài cơ nhị đầu đùi), một phần cơ khép lớn và dây chằng cùng ụ ngồi bám vào đây.",
+			"clinic": "Ở thanh thiếu niên, một cú co kéo đột ngột, mạnh của nhóm cơ đùi sau có thể làm bứt một mảnh xương khỏi ụ ngồi (gãy bong điểm bám)."
+		},
+		"hip_bone_iliac_fossa": {
+			"what": "Hõm lớn, nhẵn ở mặt trong của cánh chậu, dưới mào chậu và trên đường cung.",
+			"does": "Cơ chậu xuất phát từ đây."
+		},
+		"hip_bone_gluteal_surface": {
+			"what": "Mặt ngoài của cánh chậu, có ba đường mông chạy ngang qua.",
+			"does": "Các cơ mông xuất phát từ đây: cơ mông lớn ở sau đường mông sau, cơ mông nhỡ giữa đường mông sau và đường mông trước, cơ mông bé giữa đường mông trước và đường mông dưới."
+		},
+		"hip_bone_superior_pubic_ramus": {
+			"what": "Thanh xương chạy từ thân xương mu lên trên, ra sau và ra ngoài tới ổ cối, phía trên lỗ bịt.",
+			"does": "Đầu ngoài của nó tạo nên một phần năm phía trước của ổ cối; cơ lược xuất phát từ mặt trên của nó.",
+			"clinic": "Các ngành xương mu là vị trí gãy thường gặp sau một cú ngã ở tuổi già."
+		},
+		"hip_bone_inferior_pubic_ramus": {
+			"what": "Thanh xương chạy từ thân xương mu xuống dưới, ra sau và ra ngoài để nối với ngành xương ngồi, phía dưới lỗ bịt.",
+			"does": "Cơ thon, cơ khép ngắn và cơ bịt ngoài xuất phát từ đây."
+		},
+		"hip_bone_ischial_ramus": {
+			"what": "Thanh xương chạy ra trước và vào trong từ ụ ngồi để nối với ngành dưới xương mu, phía dưới lỗ bịt.",
+			"does": "Cùng với ngành dưới xương mu, nó tạo thành ngành ngồi mu; cơ khép lớn và các cơ bịt xuất phát từ đây."
+		},
+		"hip_bone_body_of_pubis": {
+			"what": "Phần dẹt ở phía trong của xương mu, sát đường giữa, nơi hai ngành tỏa ra.",
+			"does": "Gặp xương mu bên kia ở khớp mu; cơ khép dài xuất phát từ mặt trước của nó."
+		},
+		"hip_bone_body_of_ischium": {
+			"what": "Phần dày của xương ngồi ở dưới và sau ổ cối, kéo xuống tới ụ ngồi.",
+			"does": "Tạo nên phần dưới sau của ổ cối (khoảng hai phần năm ổ cối) và bờ sau của lỗ bịt."
+		},
+		"hip_bone_body_of_ilium": {
+			"what": "Phần dưới dày của xương cánh chậu, bên dưới cánh chậu.",
+			"does": "Tạo nên phần trên của ổ cối (khoảng hai phần năm ổ cối) và truyền sức nặng của thân mình từ khớp cùng chậu xuống khớp hông."
+		},
+		"femur_fovea_capitis": {
+			"what": "Một hố nhỏ trên chỏm, hơi ở dưới và sau tâm của chỏm: phần duy nhất của chỏm không có sụn.",
+			"does": "Dây chằng chỏm đùi (dây chằng tròn) bám vào đây và mang một động mạch nhỏ tới chỏm."
+		},
+		"femur_head": {
+			"what": "Khối cầu nhẵn ở đầu trên xương đùi, lớn hơn nửa hình cầu một chút, hướng lên trên, vào trong và hơi ra trước.",
+			"does": "Lắp vào ổ cối, hõm khớp của xương chậu, để tạo thành khớp hông.",
+			"clinic": "Phần lớn máu đến chỏm đi dọc theo cổ, vì vậy gãy cổ xương đùi có thể khiến chỏm mất nguồn cấp máu (hoại tử vô mạch)."
+		},
+		"femur_quadrate_tubercle": {
+			"what": "Một u tròn nhỏ trên mào gian mấu, nằm ở khoảng một phần ba đến một nửa chiều dài của mào tính từ trên xuống.",
+			"does": "Cơ vuông đùi, một cơ xoay đùi ra ngoài, bám tận vào đây."
+		},
+		"femur_lesser_trochanter": {
+			"what": "Một u hình nón ở phía sau và phía trong của xương đùi, ngay dưới cổ.",
+			"does": "Cơ thắt lưng chậu (cơ thắt lưng lớn và cơ chậu), cơ gấp chính của khớp hông, bám tận vào đây."
+		},
+		"femur_intertrochanteric_crest": {
+			"what": "Một gờ dày, nhẵn ở mặt sau xương đùi, chạy chéo xuống dưới và vào trong từ bờ sau mấu chuyển lớn đến mấu chuyển bé. Nó đánh dấu nơi cổ nối với thân ở phía sau.",
+			"does": "Cơ vuông đùi bám tận vào củ cơ vuông trên mào này và vào phần xương ngay bên dưới."
+		},
+		"femur_intertrochanteric_line": {
+			"what": "Một đường gồ ghề ở mặt trước xương đùi, chạy chéo xuống dưới và vào trong từ mấu chuyển lớn về phía mấu chuyển bé. Nó đánh dấu nơi cổ nối với thân ở phía trước.",
+			"does": "Dây chằng chậu đùi, dây chằng khỏe nhất của khớp hông, và bao khớp bám vào đường này; phần trên cùng của cơ rộng trong xuất phát từ phần dưới của nó."
+		},
+		"femur_trochanteric_fossa": {
+			"what": "Một hố sâu ở mặt trong mấu chuyển lớn, nơi mấu chuyển nhô ra phía trên mặt sau của cổ.",
+			"does": "Gân cơ bịt ngoài bám tận vào hố này."
+		},
+		"femur_neck": {
+			"what": "Thanh xương hẹp hơn nối chỏm với thân. Nó chạy xuống dưới và ra ngoài, tận hết ở đường gian mấu phía trước và mào gian mấu phía sau.",
+			"does": "Giữ chỏm cách xa thân, tạo với thân một góc khoảng 125 độ, nhờ đó đùi có thể vung ra mà không vướng khung chậu. Bao khớp hông bám quanh cổ.",
+			"clinic": "Một trong hai vị trí thường gặp của “gãy xương hông” ở người lớn tuổi (vị trí kia là vùng giữa hai mấu chuyển)."
+		},
+		"femur_greater_trochanter": {
+			"what": "Khối nhô lớn, gần vuông ở đầu trên của thân, phía ngoài cổ.",
+			"does": "Cơ mông nhỡ và cơ mông bé bám tận vào đây, cơ hình lê, cơ bịt trong và các cơ sinh đôi cũng vậy; phần trên cùng của cơ rộng ngoài xuất phát từ bờ dưới của nó."
+		},
+		"femur_adductor_tubercle": {
+			"what": "Một u nhọn nhỏ ở phía trên cùng của mỏm trên lồi cầu trong, nơi đường trên lồi cầu trong kết thúc.",
+			"does": "Gân của phần thuộc nhóm cơ đùi sau của cơ khép lớn bám tận vào đây."
+		},
+		"femur_medial_epicondyle": {
+			"what": "U xương rộng ở mặt trong lồi cầu trong, phía trên mặt khớp. Nó là điểm nằm trong nhất của đầu dưới xương đùi.",
+			"does": "Dây chằng bên chày (bên trong) của khớp gối bám vào đây."
+		},
+		"femur_lateral_epicondyle": {
+			"what": "U xương ở mặt ngoài lồi cầu ngoài, phía trên mặt khớp. Nó nhỏ hơn mỏm trên lồi cầu trong.",
+			"does": "Dây chằng bên mác (bên ngoài) của khớp gối bám vào đây; gân cơ khoeo xuất phát từ một rãnh ngay bên dưới nó."
+		},
+		"femur_patellar_surface": {
+			"what": "Mặt khớp nhẵn, có rãnh ở mặt trước đầu dưới, nối liền hai lồi cầu. Phía ngoài của nó rộng hơn và lên cao hơn.",
+			"does": "Mặt sau xương bánh chè trượt trên mặt này khi gối gấp và duỗi."
+		},
+		"femur_intercondylar_fossa": {
+			"what": "Khuyết sâu giữa hai lồi cầu, ở mặt sau và mặt dưới của đầu dưới.",
+			"does": "Các dây chằng chéo của khớp gối nằm trong hố này: dây chằng chéo trước bám vào thành ngoài, dây chằng chéo sau bám vào thành trong của hố."
+		},
+		"femur_medial_condyle": {
+			"what": "Khối tròn lớn ở phía trong, một trong hai khối ở đầu dưới xương đùi. Mặt dưới và mặt sau nhẵn của nó là mặt khớp.",
+			"does": "Tựa lên lồi cầu trong xương chày và sụn chêm trong để tạo thành khớp gối. Nó hẹp hơn lồi cầu ngoài nhưng xuống thấp hơn, vì vậy hai lồi cầu nằm ngang bằng nhau dù thân xương chếch vào trong."
+		},
+		"femur_lateral_condyle": {
+			"what": "Khối tròn lớn ở phía ngoài, một trong hai khối ở đầu dưới xương đùi. Mặt dưới và mặt sau nhẵn của nó là mặt khớp.",
+			"does": "Tựa lên lồi cầu ngoài xương chày và sụn chêm ngoài để tạo thành khớp gối. Đây là lồi cầu rộng hơn trong hai lồi cầu."
+		},
+		"femur_gluteal_tuberosity": {
+			"what": "Một gờ dọc gồ ghề ở mặt sau phần trên thân xương, chạy lên từ mép ngoài đường ráp về phía nền mấu chuyển lớn.",
+			"does": "Các thớ sâu của cơ mông lớn bám tận vào đây (phần còn lại của cơ nhập vào dải chậu chày)."
+		},
+		"femur_pectineal_line": {
+			"what": "Một đường mờ ở mặt sau phần trên thân xương, chạy từ nền mấu chuyển bé xuống đường ráp. (Xương mu cũng có một đường lược riêng.)",
+			"does": "Cơ lược bám tận vào đường này."
+		},
+		"femur_linea_aspera": {
+			"what": "Một gờ nhô cao, gồ ghề chạy dọc một phần ba giữa mặt sau thân xương, có một mép trong và một mép ngoài.",
+			"does": "Các cơ khép (cơ khép dài, cơ khép ngắn và cơ khép lớn) và đầu ngắn cơ nhị đầu đùi bám vào đây; cơ rộng trong xuất phát từ mép trong và cơ rộng ngoài từ mép ngoài."
+		},
+		"femur_medial_supracondylar_line": {
+			"what": "Gờ phía trong trong hai gờ mà đường ráp tách ra ở một phần ba dưới thân xương. Nó chạy xuống tới củ cơ khép và là gờ mờ hơn trong hai gờ.",
+			"does": "Cơ khép lớn và cơ rộng trong bám dọc theo nó. Đường này nhẵn đi ở chỗ động mạch đùi bắt chéo qua để ra phía sau gối."
+		},
+		"femur_lateral_supracondylar_line": {
+			"what": "Gờ phía ngoài trong hai gờ mà đường ráp tách ra ở một phần ba dưới thân xương. Nó chạy xuống tới mỏm trên lồi cầu ngoài và là gờ sắc hơn trong hai gờ.",
+			"does": "Đầu ngắn cơ nhị đầu đùi xuất phát từ phần trên của nó và cơ gan chân từ đầu dưới; tấm mạc ngăn cách các cơ phía trước và phía sau đùi bám dọc theo nó."
+		},
+		"femur_popliteal_surface": {
+			"what": "Vùng tam giác phẳng ở mặt sau của một phần ba dưới thân xương, giữa hai đường trên lồi cầu và phía trên các lồi cầu.",
+			"does": "Tạo nên đáy phần trên của hố khoeo, chỗ lõm sau gối. Động mạch khoeo nằm áp vào mặt này.",
+			"clinic": "Vì động mạch nằm ngay trên xương ở đây, gãy xương ngay trên các lồi cầu có thể làm tổn thương nó."
+		},
+		"femur_shaft": {
+			"what": "Khối trụ dài giữa các mấu chuyển và các lồi cầu, hơi cong ra trước. Nó chếch vào trong từ hông xuống gối.",
+			"does": "Cơ rộng giữa xuất phát từ mặt trước và mặt ngoài của nó; các cơ khác của đùi bao quanh nó."
+		},
+		"patella_apex": {
+			"what": "Đầu dưới nhọn của xương bánh chè.",
+			"does": "Dây chằng bánh chè chạy từ đây xuống lồi củ chày."
+		},
+		"patella_base": {
+			"what": "Bờ trên dày của xương bánh chè. Xương bánh chè là một hình tam giác bo tròn có đỉnh quay xuống dưới, vì vậy nền là phần trên cùng của nó.",
+			"does": "Gân cơ tứ đầu đùi bám vào đây (các thớ từ cơ thẳng đùi và cơ rộng giữa)."
+		},
+		"patella_articular_surface": {
+			"what": "Ba phần tư trên nhẵn của mặt sau xương bánh chè, được một gờ dọc chia thành một diện ngoài lớn hơn và một diện trong nhỏ hơn.",
+			"does": "Trượt trên diện bánh chè của xương đùi khi gối gấp và duỗi."
+		},
+		"patella_anterior_surface": {
+			"what": "Mặt trước gồ ghề, hơi vồng của xương bánh chè, nằm ngay dưới da.",
+			"does": "Các thớ của gân cơ tứ đầu đùi chạy xuống qua mặt này tới dây chằng bánh chè. Một túi thanh dịch (túi thanh dịch trước bánh chè) nằm giữa mặt này và da.",
+			"clinic": "Quỳ gối lâu có thể làm túi thanh dịch đó bị viêm: viêm túi thanh dịch trước bánh chè, hay “đầu gối người giúp việc”."
+		},
+		"tibia_intercondylar_eminence": {
+			"what": "Gờ nhô cao ở giữa mặt trên xương chày, giữa hai mặt khớp. Nó kết thúc bằng hai đỉnh nhỏ, củ gian lồi cầu trong và củ gian lồi cầu ngoài.",
+			"does": "Nó lắp vào khuyết giữa hai lồi cầu xương đùi. Các dây chằng chéo và các đầu (sừng) của sụn chêm bám vào các vùng gồ ghề ngay phía trước và phía sau nó."
+		},
+		"tibia_gerdys_tubercle": {
+			"what": "Một u thấp, nhẵn ở mặt trước lồi cầu ngoài, giữa lồi củ chày và chỏm xương mác.",
+			"does": "Dải chậu chày, dải dài chạy dọc mặt ngoài đùi, bám vào đây."
+		},
+		"tibia_fibular_facet": {
+			"what": "Một mặt khớp nhỏ, phẳng, gần tròn ở dưới phần sau của lồi cầu ngoài, hướng xuống dưới, ra sau và sang bên.",
+			"does": "Nó tiếp khớp với chỏm xương mác ở khớp chày mác gần (trên)."
+		},
+		"tibia_tibial_tuberosity": {
+			"what": "U xương hình thuôn dài ở mặt trước xương chày ngay dưới các lồi cầu, ở đầu trên của bờ trước.",
+			"does": "Dây chằng bánh chè bám vào đây: qua dây chằng này, cơ tứ đầu đùi duỗi gối.",
+			"clinic": "Ở các vận động viên đang tuổi lớn, lực kéo của dây chằng bánh chè có thể làm nó đau và nhô to (bệnh Osgood-Schlatter)."
+		},
+		"tibia_soleal_line": {
+			"what": "Một gờ gồ ghề chạy chéo ngang mặt sau phần trên thân xương, từ ngay dưới diện khớp mác xuống dưới và vào trong tới bờ trong.",
+			"does": "Một phần cơ dép xuất phát từ đây. Cơ khoeo bám tận vào vùng tam giác phía trên nó."
+		},
+		"tibia_anterior_border": {
+			"what": "Mào sắc chạy dọc mặt trước thân xương, bắt đầu từ lồi củ chày. Nó nằm ngay dưới da; ở một phần ba dưới, nó trở nên nhẵn, tròn và chuyển hướng về phía mắt cá trong.",
+			"does": "Nó ngăn cách mặt trong với mặt ngoài. Mạc sâu cẳng chân bám vào bờ này."
+		},
+		"tibia_interosseous_border": {
+			"what": "Bờ ngoài của thân xương, hướng về xương mác. Nó bắt đầu ở phía trước diện khớp mác và ở đầu dưới thì tách đôi để bao quanh khuyết mác.",
+			"does": "Màng gian cốt, tấm màng nối xương chày với xương mác, bám dọc theo nó."
+		},
+		"tibia_fibular_notch": {
+			"what": "Hõm tam giác nông ở mặt ngoài đầu dưới xương chày, nơi bờ gian cốt tách đôi.",
+			"does": "Đầu dưới xương mác nằm trong khuyết này, được các dây chằng chắc giữ chặt: khớp chày mác xa (một khớp sợi)."
+		},
+		"tibia_medial_malleolus": {
+			"what": "Mỏm to khỏe nhô xuống dưới từ mặt trong đầu dưới xương chày.",
+			"does": "Mặt ngoài của nó là mặt khớp cho mặt trong xương sên. Dây chằng delta (dây chằng trong) của khớp cổ chân tỏa ra từ đỉnh của nó, và gân cơ chày sau cùng gân cơ gấp các ngón chân dài tạo rãnh ở mặt sau của nó."
+		},
+		"tibia_inferior_articular_surface": {
+			"what": "Mặt khớp nhẵn, có bốn cạnh ở mặt dưới xương chày, lõm theo chiều trước sau.",
+			"does": "Nó tựa lên mặt trên (ròng rọc) của xương sên và tạo nên trần của khớp cổ chân; nó liền tiếp với mặt khớp của mắt cá trong."
+		},
+		"tibia_medial_condyle": {
+			"what": "Khối rộng ở phía trong (bên trong), một trong hai khối tạo nên đầu trên xương chày: gồm mặt khớp hình bầu dục, hơi lõm ở trên và phần xương bên dưới, xuống tới chỗ thân xương bắt đầu.",
+			"does": "Mặt trên của nó đỡ lồi cầu trong xương đùi, với sụn chêm trong ở giữa. Cơ bán màng bám tận vào một rãnh ở mặt sau của nó, và dây chằng bên chày (bên trong) bám vào mặt trong của nó.",
+			"clinic": "Hai mặt khớp này gộp lại được gọi là mâm chày; gãy xuyên qua chúng là gãy mâm chày."
+		},
+		"tibia_lateral_condyle": {
+			"what": "Khối rộng ở phía ngoài (bên ngoài), một trong hai khối ở đầu trên xương chày: gồm mặt khớp gần tròn ở trên và phần xương bên dưới. Ở phía sau, nó nhô ra phía trên thân xương, nơi chỏm xương mác lắp vào bên dưới nó.",
+			"does": "Mặt trên của nó đỡ lồi cầu ngoài xương đùi, với sụn chêm ngoài ở giữa. Dải chậu chày bám vào mặt trước của nó (củ Gerdy) và xương mác tiếp khớp với nó ở phía sau."
+		},
+		"tibia_medial_surface": {
+			"what": "Mặt nhẵn, hơi lồi của thân xương giữa bờ trước và bờ trong, hướng ra trước và vào trong. Gần như toàn bộ mặt này nằm ngay dưới da.",
+			"does": "Không có cơ nào xuất phát từ mặt này. Gần đầu trên, cơ may, cơ thon và cơ bán gân bám tận cạnh nhau (chân ngỗng).",
+			"clinic": "Vì chỉ có da phủ bên trên, các đầu gãy của xương chày thường đâm thủng da ở đây (gãy hở). Phần trên là vị trí đặt kim truyền trong xương khi cấp cứu."
+		},
+		"tibia_shaft": {
+			"what": "Phần giữa dài, có ba cạnh của xương chày, nằm giữa hai đầu loe rộng, với bờ trước, bờ trong và bờ gian cốt, cùng mặt trong, mặt ngoài và mặt sau.",
+			"does": "Cơ chày trước xuất phát từ mặt ngoài; cơ dép, cơ gấp các ngón chân dài và cơ chày sau xuất phát từ mặt sau, và cơ khoeo bám tận ở đó."
+		},
+		"fibula_apex_of_head": {
+			"what": "Mỏm tù nhô lên từ phía sau chỏm xương mác.",
+			"does": "Các dây chằng ở góc sau ngoài của gối bám vào nó (dây chằng khoeo cung và dây chằng khoeo mác)."
+		},
+		"fibula_malleolar_fossa": {
+			"what": "Hố gồ ghề ở mặt trong mắt cá ngoài, phía sau và phía dưới mặt khớp của nó.",
+			"does": "Dây chằng sên mác sau bám vào hố này."
+		},
+		"fibula_interosseous_border": {
+			"what": "Gờ ở mặt trong thân xương, hướng về xương chày. Gần đầu trên, nó chạy sát phía sau bờ trước; xuống thấp hơn, nó tách xa dần bờ trước và kết thúc ngay trên mặt khớp của mắt cá ngoài.",
+			"does": "Màng gian cốt, tấm màng nối xương mác với xương chày, bám dọc theo nó."
+		},
+		"fibula_head": {
+			"what": "Đầu trên phình to của xương mác. Một mặt khớp phẳng ở phía trên trong của chỏm hướng lên trên, ra trước và vào trong.",
+			"does": "Mặt khớp đó tiếp khớp với diện khớp mác ở dưới lồi cầu ngoài xương chày (khớp chày mác gần). Gân cơ nhị đầu đùi và dây chằng bên mác (bên ngoài) của khớp gối bám vào chỏm."
+		},
+		"fibula_neck": {
+			"what": "Phần hơi thắt hẹp của xương mác ngay dưới chỏm.",
+			"does": "Thần kinh mác chung (thần kinh hông khoeo ngoài) vòng quanh mặt ngoài của nó, nằm sát ngay trên xương.",
+			"clinic": "Gãy xương hoặc va đập ở đây có thể làm tổn thương thần kinh này và gây bàn chân rủ: không nâng được bàn chân ở cổ chân."
+		},
+		"fibula_lateral_malleolus": {
+			"what": "Đầu dưới nhọn của xương mác. Nó xuống thấp hơn và nằm lùi về sau hơn mắt cá trong.",
+			"does": "Một mặt khớp hình tam giác ở mặt trong của nó ôm lấy mặt ngoài xương sên. Các dây chằng bên ngoài của khớp cổ chân bám vào nó, và gân cơ mác dài và cơ mác ngắn chạy trong một rãnh dọc mặt sau của nó.",
+			"clinic": "Đây là phần bị gãy nhiều nhất của cổ chân."
+		},
+		"fibula_shaft": {
+			"what": "Thân dài, mảnh của xương mác, giữa cổ và mắt cá ngoài.",
+			"does": "Nó chịu rất ít trọng lượng; chủ yếu là nơi bám của các cơ: các cơ mác ở mặt ngoài, cơ dép và cơ gấp ngón chân cái dài ở phía sau, và các cơ duỗi ngón chân ở phía trước."
+		},
+		"calcaneus_fibular_trochlea": {
+			"what": "Một gờ chéo nhỏ ở mặt ngoài xương gót, phía dưới và phía trước đỉnh mắt cá ngoài.",
+			"does": "Nó ngăn cách hai gân cơ mác: gân cơ mác ngắn đi phía trên và gân cơ mác dài đi phía dưới gờ này."
+		},
+		"calcaneus_posterior_talar_facet": {
+			"what": "Mặt khớp lớn nhất ở mặt trên xương gót: một diện hình bầu dục ở giữa mặt trên, lồi theo chiều từ sau ra trước, nằm sau rãnh (rãnh gót) ngăn cách nó với mỏm đỡ sên.",
+			"does": "Nó khớp với mặt dưới thân xương sên để tạo thành khớp dưới sên (khớp sên gót), nơi bàn chân nghiêng trong và nghiêng ngoài."
+		},
+		"calcaneus_cuboid_facet": {
+			"what": "Mặt khớp hình yên ngựa phủ đầu trước xương gót.",
+			"does": "Nó khớp với xương hộp ở khớp gót hộp, nửa ngoài của khớp ngang cổ chân."
+		},
+		"calcaneus_sustentaculum_tali": {
+			"what": "Một cái giá xương nằm ngang nhô vào trong từ phần trước trên của xương gót.",
+			"does": "Mặt trên của nó mang diện khớp giữa, nơi xương sên tựa lên. Gân cơ gấp ngón chân cái dài chạy trong rãnh ở mặt dưới của nó, còn dây chằng gót ghe gan chân (dây chằng lò xo) và một phần dây chằng delta bám vào bờ của nó."
+		},
+		"calcaneus_calcaneal_tuberosity": {
+			"what": "Đầu sau lớn, gồ ghề của xương gót: gồm mặt sau và hai mỏm tròn (mỏm trong và mỏm ngoài) ở bên dưới, chạm đất.",
+			"does": "Gân gót (gân Achilles) bám tận vào giữa mặt sau của nó. Mỏm trong ở bên dưới là nguyên ủy của cơ dạng ngón chân cái, cơ gấp các ngón chân ngắn và cân gan chân; mỏm ngoài là nguyên ủy của cơ dạng ngón chân út.",
+			"clinic": "Nó chịu trọng lượng cơ thể khi gót chạm đất; đau dưới mỏm trong của nó là vị trí thường gặp của viêm cân gan chân."
+		},
+		"talus_lateral_process": {
+			"what": "Khối xương hình nêm nhô sang bên từ phần dưới thân xương sên, dưới ròng rọc; nó là góc dưới của diện khớp hình tam giác dành cho mắt cá ngoài.",
+			"does": "Mặt ngoài của nó khớp với mắt cá ngoài của xương mác và mặt dưới khớp với xương gót; dây chằng sên gót ngoài bám vào đỉnh của nó.",
+			"clinic": "Đây là phần bị gãy trong “gãy xương của người trượt ván tuyết”, loại gãy dễ bị nhầm với bong gân cổ chân."
+		},
+		"talus_trochlea": {
+			"what": "Mặt khớp nhẵn hình ròng rọc ở mặt trên thân xương sên: lồi theo chiều trước sau và hơi lõm theo chiều ngang. Các diện khớp cho hai mắt cá chạy xuống từ bờ trong và bờ ngoài của nó.",
+			"does": "Nó khớp với đầu dưới xương chày ở khớp cổ chân, và được mắt cá trong (xương chày) và mắt cá ngoài (xương mác) kẹp chặt từ hai bên.",
+			"clinic": "Phía trước của nó rộng hơn phía sau, vì vậy cổ chân vững nhất khi bàn chân được kéo lên (gấp mu) và kém vững nhất khi bàn chân duỗi xuống."
+		},
+		"talus_head": {
+			"what": "Đầu trước tròn của xương sên, được phủ sụn; nó hướng ra trước và hơi vào trong.",
+			"does": "Phía trước của nó khớp với xương ghe; mặt dưới tựa lên dây chằng gót ghe gan chân (dây chằng lò xo) và lên các diện khớp ở phía trước xương gót."
+		},
+		"talus_posterior_process": {
+			"what": "Phần nhô ra ở phía sau xương sên, sau ròng rọc. Nó có hai u, một củ ngoài lớn hơn và một củ trong nhỏ hơn, với một rãnh ở giữa.",
+			"does": "Gân cơ gấp ngón chân cái dài chạy trong rãnh này. Dây chằng sên mác sau bám vào củ ngoài.",
+			"clinic": "Củ ngoài đôi khi là một xương nhỏ riêng biệt, xương tam giác (os trigonum)."
+		},
+		"talus_neck": {
+			"what": "Phần thắt hẹp, gồ ghề của xương sên giữa chỏm ở phía trước và thân cùng ròng rọc ở phía sau. Ở mặt dưới của nó có một rãnh sâu, rãnh sên.",
+			"does": "Các dây chằng của cổ chân và bao khớp bám vào các mặt gồ ghề của nó, và nhiều mạch máu nuôi thân xương sên đi vào ở đây. Rãnh sên và rãnh tương ứng trên xương gót tạo thành ống cổ chân, nơi có dây chằng sên gót gian cốt.",
+			"clinic": "Gãy cổ xương sên có thể cắt đứt nguồn cấp máu cho thân xương sên, khi đó thân xương có thể bị chết (hoại tử vô mạch)."
+		},
+		"navicular_bone_tuberosity": {
+			"what": "Khối nhô tròn ở đầu trong xương ghe, hướng vào trong và xuống dưới về phía gan chân.",
+			"does": "Đây là nơi bám tận chính của gân cơ chày sau.",
+			"clinic": "Có thể sờ thấy nó ở bờ trong bàn chân, phía dưới và phía trước mắt cá trong; chiều cao của nó so với mặt sàn được dùng để đánh giá vòm trong của bàn chân."
+		},
+		"cuboid_bone_groove": {
+			"what": "Một rãnh ở mặt dưới xương hộp, ngay sau các mặt khớp cho xương đốt bàn chân IV và V. Nó bắt đầu ở một khuyết trên bờ ngoài và chạy chéo ra trước và vào trong, phía sau nó là một gờ tận cùng ở phía ngoài bằng lồi củ xương hộp.",
+			"does": "Gân cơ mác dài vòng xuống dưới bàn chân ở đây, trên đường băng qua gan chân tới xương chêm trong và nền xương đốt bàn chân I."
+		},
+		"fifth_metatarsal_bone_tuberosity": {
+			"what": "Mỏm gồ ghề ở mặt ngoài nền (đầu gần cổ chân) của xương đốt bàn chân V. Nó nhô ra sau và sang bên, vượt ra ngoài khớp với xương hộp.",
+			"does": "Gân cơ mác ngắn bám tận vào đây, và dải ngoài của cân gan chân bám vào nó.",
+			"clinic": "Một cú nghiêng trong đột ngột của bàn chân có thể làm bứt nó ra (gãy bong điểm bám), loại gãy dễ bị nhầm với bong gân cổ chân."
+		},
+		"first_metatarsal_bone_head": {
+			"what": "Đầu xa tròn của một xương đốt bàn chân, đầu ở gần ngón chân.",
+			"does": "Nó khớp với nền đốt gần ở khớp đốt bàn ngón chân. Dưới chỏm xương đốt bàn chân I có hai rãnh, trong đó hai xương vừng của ngón chân cái trượt qua lại."
+		},
+		"first_metatarsal_bone_base": {
+			"what": "Đầu gần rộng của một xương đốt bàn chân, đầu ở gần cổ chân.",
+			"does": "Nó khớp với các xương cổ chân ở các khớp cổ chân đốt bàn: xương đốt bàn chân I với xương chêm trong, II và III với các xương chêm còn lại, IV và V với xương hộp. Nền của các xương II đến V cũng tiếp xúc với các xương bên cạnh. Ở xương I, cơ chày trước và cơ mác dài bám tận vào đây."
+		},
+		"first_metatarsal_bone_shaft": {
+			"what": "Phần giữa dài của một xương đốt bàn chân, giữa nền và chỏm. Nó hơi cong, lõm về phía gan chân.",
+			"does": "Các cơ gian cốt của bàn chân xuất phát từ hai bên thân các xương đốt bàn chân.",
+			"clinic": "Thân xương đốt bàn chân II và III là vị trí thường gặp của gãy do mỏi (“gãy hành quân”)."
+		},
+		"clavicle_conoid_tubercle": {
+			"what": "Một u nhỏ ở mặt dưới xương, sát bờ sau, nơi một phần ba ngoài dẹt gặp hai phần ba trong tròn hơn. Nó nằm phía trên mỏm quạ của xương vai.",
+			"does": "Dây chằng nón, phần trong của dây chằng quạ đòn, bám vào nó và buộc xương đòn vào mỏm quạ."
+		},
+		"clavicle_trapezoid_line": {
+			"what": "Một gờ gồ ghề, mờ ở mặt dưới của một phần ba ngoài, chạy ra trước và ra ngoài từ củ nón về phía đầu cùng vai. Trên nhiều xương, khó nhìn thấy hoặc sờ thấy nó.",
+			"does": "Dây chằng thang, phần ngoài của dây chằng quạ đòn, bám dọc theo nó và buộc xương đòn vào mỏm quạ."
+		},
+		"clavicle_costoclavicular_impression": {
+			"what": "Một hõm bầu dục gồ ghề ở mặt dưới xương, gần đầu ức.",
+			"does": "Dây chằng sườn đòn bám vào đây và buộc xương đòn vào xương sườn thứ nhất và sụn sườn của nó."
+		},
+		"clavicle_subclavian_groove": {
+			"what": "Một rãnh nông chạy dọc mặt dưới phần giữa thân xương.",
+			"does": "Cơ dưới đòn bám tận vào rãnh này."
+		},
+		"clavicle_sternal_end": {
+			"what": "Đầu trong dày của xương, có một mặt khớp hướng về xương ức.",
+			"does": "Khớp với cán xương ức và sụn sườn thứ nhất ở khớp ức đòn, khớp duy nhất giữa các xương của chi trên và thân mình."
+		},
+		"clavicle_acromial_end": {
+			"what": "Đầu ngoài dẹt của xương, có một mặt khớp nhỏ hình bầu dục.",
+			"does": "Khớp với mỏm cùng vai của xương vai ở khớp cùng đòn."
+		},
+		"clavicle_shaft": {
+			"what": "Thân hình chữ S giữa hai đầu: hai phần ba trong cong ra trước và một phần ba ngoài cong ra sau.",
+			"does": "Cơ ngực lớn và cơ ức đòn chũm bám vào phần trong của nó, cơ delta và cơ thang bám vào phần ngoài.",
+			"clinic": "Một trong những xương hay gãy nhất: nó thường gãy ở một phần ba giữa, điển hình là khi ngã đập vai hoặc ngã chống tay duỗi thẳng."
+		},
+		"scapula_supraglenoid_tubercle": {
+			"what": "Một vùng gồ ghề nhỏ ngay trên đỉnh ổ chảo, ở nền mỏm quạ.",
+			"does": "Đầu dài cơ nhị đầu cánh tay xuất phát từ đây."
+		},
+		"scapula_infraglenoid_tubercle": {
+			"what": "Một vùng gồ ghề ngay dưới ổ chảo, ở đầu trên của bờ ngoài.",
+			"does": "Đầu dài cơ tam đầu cánh tay xuất phát từ đây."
+		},
+		"scapula_glenoid_cavity": {
+			"what": "Mặt khớp nông hình quả lê ở góc ngoài xương vai, hẹp ở trên và rộng ở dưới. Nó hướng ra ngoài, hơi ra trước và lên trên.",
+			"does": "Nó tiếp khớp với chỏm xương cánh tay để tạo thành khớp vai (khớp ổ chảo cánh tay). Một vòng sụn sợi, sụn viền ổ chảo, bám quanh vành của nó và làm nó sâu thêm.",
+			"clinic": "Ổ khớp nhỏ và nông hơn nhiều so với chỏm xương cánh tay, điều này khiến khớp vai rất linh hoạt và dễ trật."
+		},
+		"scapula_suprascapular_notch": {
+			"what": "Một khuyết ở bờ trên, ngay phía trong nền mỏm quạ.",
+			"does": "Dây chằng ngang vai trên bắc ngang qua khuyết. Thần kinh trên vai đi qua khuyết, dưới dây chằng; động mạch trên vai thường đi phía trên dây chằng.",
+			"clinic": "Thần kinh trên vai có thể bị chèn ép ở đây, làm yếu cơ trên gai và cơ dưới gai."
+		},
+		"scapula_spinoglenoid_notch": {
+			"what": "Khe giữa bờ ngoài của gai vai và mặt sau cổ xương vai, dưới nền mỏm cùng vai. Nó nối hố trên gai với hố dưới gai.",
+			"does": "Thần kinh và mạch trên vai đi qua khuyết này, vòng quanh bờ ngoài của gai vai, để tới cơ dưới gai."
+		},
+		"scapula_superior_angle": {
+			"what": "Góc mỏng, tròn ở đỉnh xương vai, nơi bờ trên và bờ trong gặp nhau.",
+			"does": "Cơ nâng vai bám tận vào đây và vào phần bờ trong ngay bên dưới."
+		},
+		"scapula_inferior_angle": {
+			"what": "Góc dày, gồ ghề ở dưới cùng, nơi bờ trong và bờ ngoài gặp nhau.",
+			"does": "Cơ tròn lớn xuất phát từ mặt sau của nó, đôi khi cùng với vài thớ của cơ lưng rộng, cơ này bắt chéo qua góc dưới.",
+			"clinic": "Nó nằm trên xương sườn thứ bảy hoặc khoang gian sườn bên dưới, và trượt ra trước quanh lồng ngực khi giơ tay lên."
+		},
+		"scapula_superior_border": {
+			"what": "Bờ ngắn nhất và mỏng nhất, chạy từ góc trên ra ngoài tới nền mỏm quạ. Khuyết vai cắt vào đầu ngoài của nó.",
+			"does": "Bụng dưới của cơ vai móng xuất phát từ bờ này, cạnh khuyết vai."
+		},
+		"scapula_medial_border": {
+			"what": "Bờ dài nhất, chạy từ góc trên xuống góc dưới.",
+			"does": "Cơ răng cưa trước bám tận dọc mép trước của nó; cơ nâng vai, cơ trám bé và cơ trám lớn bám tận dọc mép sau, theo thứ tự từ trên xuống.",
+			"clinic": "Nếu cơ răng cưa trước bị liệt (tổn thương thần kinh ngực dài), bờ này nhấc khỏi thành ngực: “xương vai hình cánh”."
+		},
+		"scapula_coracoid_process": {
+			"what": "Một mỏm dày hình móc nhô lên từ phía trên cổ xương vai, ngay trên ổ chảo, rồi uốn cong ra trước và ra ngoài dưới xương đòn.",
+			"does": "Cơ ngực bé bám tận vào nó; cơ quạ cánh tay và đầu ngắn cơ nhị đầu cánh tay xuất phát từ đỉnh của nó. Các dây chằng quạ đòn, quạ cùng vai và quạ cánh tay bám vào nó."
+		},
+		"scapula_acromion": {
+			"what": "Đầu ngoài rộng, dẹt của gai vai: từ góc mỏm cùng vai, nó quay ra trước và nhô ra phía trên khớp vai.",
+			"does": "Một diện khớp nhỏ hình bầu dục ở bờ trong của nó tiếp khớp với đầu ngoài xương đòn (khớp cùng đòn). Cơ delta xuất phát từ bờ ngoài của nó và cơ thang bám dọc bờ trong.",
+			"clinic": "Ngã đập vào đỉnh vai có thể làm rách các dây chằng của khớp cùng đòn (“tách khớp vai”)."
+		},
+		"scapula_neck": {
+			"what": "Vòng xương hơi thắt hẹp ngay phía trong vành ổ chảo, nối phần đầu (phần mang ổ khớp) với phần còn lại của xương vai. Nó thấy rõ nhất ở phía dưới và phía sau.",
+			"does": "Nó mang ổ chảo; mỏm quạ nhô lên từ phần trên của nó.",
+			"clinic": "Gãy ở đây thường chạy qua “cổ phẫu thuật”: từ khuyết vai, phía trong nền mỏm quạ, xuống tới bờ ngoài."
+		},
+		"scapula_lateral_border": {
+			"what": "Bờ dày chạy từ ngay dưới ổ chảo xuống dưới và ra sau tới góc dưới.",
+			"does": "Cơ tròn bé xuất phát từ phần trên mặt sau của bờ này và cơ tròn lớn từ gần đầu dưới của nó; củ dưới ổ chảo nằm ở đầu trên của nó."
+		},
+		"scapula_spine": {
+			"what": "Tấm xương bắt chéo mặt sau xương vai, từ một vùng tam giác nhẵn ở bờ trong ra ngoài và lên trên tới mỏm cùng vai. Nó ngăn cách hố trên gai ở trên với hố dưới gai ở dưới.",
+			"does": "Cơ thang bám tận vào mép trên của mào gai vai và cơ delta xuất phát từ mép dưới.",
+			"clinic": "Đầu trong (gốc) của nó nằm ngang mức mỏm gai của đốt sống ngực thứ ba."
+		},
+		"scapula_supraspinous_fossa": {
+			"what": "Hõm nhỏ hơn ở mặt sau xương vai, phía trên gai vai.",
+			"does": "Cơ trên gai xuất phát từ hai phần ba trong của hố. Thần kinh và mạch trên vai bắt chéo qua đáy hố, từ khuyết vai đến khuyết gai ổ chảo."
+		},
+		"scapula_infraspinous_fossa": {
+			"what": "Mặt rộng ở mặt sau xương vai, phía dưới gai vai.",
+			"does": "Cơ dưới gai xuất phát từ hai phần ba trong của hố. Cơ tròn bé xuất phát từ một dải cạnh bờ ngoài, và cơ tròn lớn từ mặt sau góc dưới."
+		},
+		"scapula_subscapular_fossa": {
+			"what": "Hõm rộng, nông chiếm gần hết mặt trước (mặt sườn), mặt hướng về các xương sườn.",
+			"does": "Cơ dưới vai xuất phát từ hố này; các gờ chéo chạy ngang qua hố là chỗ bám cho các dải gân bên trong cơ đó."
+		},
+		"humerus_anatomical_neck": {
+			"what": "Rãnh nông chạy vòng quanh vành của chỏm, ngăn cách mặt khớp của chỏm với hai củ.",
+			"does": "Bao khớp vai bám dọc theo nó.",
+			"clinic": "Gãy ở đây không thường gặp, nhưng có thể cắt đứt nguồn cấp máu cho chỏm."
+		},
+		"humerus_head": {
+			"what": "Nửa khối cầu nhẵn ở đầu trên của xương. Nó hướng vào trong về phía thân mình, hơi lên trên và ra sau.",
+			"does": "Áp vào ổ chảo của xương vai để tạo thành khớp vai."
+		},
+		"humerus_crest_of_greater_tubercle": {
+			"what": "Gờ chạy xuống từ củ lớn dọc theo mép ngoài của rãnh gian củ.",
+			"does": "Cơ ngực lớn bám tận vào gờ này."
+		},
+		"humerus_crest_of_lesser_tubercle": {
+			"what": "Gờ chạy xuống từ củ bé dọc theo mép trong của rãnh gian củ.",
+			"does": "Cơ tròn lớn bám tận vào gờ này."
+		},
+		"humerus_intertubercular_sulcus": {
+			"what": "Rãnh chạy xuống dọc mặt trước đầu trên, giữa củ lớn và củ bé.",
+			"does": "Gân đầu dài cơ nhị đầu cánh tay chạy trong rãnh này, và cơ lưng rộng bám tận vào đáy rãnh."
+		},
+		"humerus_lesser_tubercle": {
+			"what": "U nhỏ hơn ở mặt trước đầu trên, ngay phía trong rãnh gian củ.",
+			"does": "Cơ dưới vai, cơ thứ tư của chóp xoay, bám tận vào đây."
+		},
+		"humerus_greater_tubercle": {
+			"what": "U lớn ở mặt ngoài (phía bên ngoài) của đầu trên, cạnh chỏm.",
+			"does": "Ba trong bốn cơ của chóp xoay bám tận vào đây, theo thứ tự từ trên vòng ra sau: cơ trên gai, cơ dưới gai và cơ tròn bé."
+		},
+		"humerus_surgical_neck": {
+			"what": "Chỗ thắt hẹp ngay dưới chỏm và các củ, nơi đầu trên rộng của xương nối với thân.",
+			"does": "Thần kinh nách và động mạch mũ cánh tay sau vòng quanh nó.",
+			"clinic": "Một vị trí thường gặp của gãy xương cánh tay, đặc biệt khi người lớn tuổi bị ngã; thần kinh nách có thể bị tổn thương, làm yếu cơ delta."
+		},
+		"humerus_capitulum": {
+			"what": "Khối tròn ở phần ngoài của đầu dưới. Nó hướng ra trước và xuống dưới, và không lan tới mặt sau của xương.",
+			"does": "Khớp với chỏm xương quay."
+		},
+		"humerus_trochlea": {
+			"what": "Mặt khớp hình ống chỉ ở phần trong của đầu dưới, cuộn từ mặt trước vòng ra mặt sau.",
+			"does": "Khớp với khuyết ròng rọc của xương trụ: bản lề của khớp khuỷu."
+		},
+		"humerus_coronoid_fossa": {
+			"what": "Hõm ở mặt trước đầu dưới, ngay trên ròng rọc.",
+			"does": "Nhận mỏm vẹt của xương trụ khi khuỷu gấp hết mức."
+		},
+		"humerus_radial_fossa": {
+			"what": "Hõm nhỏ, nông ở mặt trước đầu dưới, phía trên chỏm con và phía ngoài hố vẹt.",
+			"does": "Nhận bờ của chỏm xương quay khi khuỷu gấp hết mức."
+		},
+		"humerus_olecranon_fossa": {
+			"what": "Hõm sâu ở mặt sau đầu dưới, ngay trên ròng rọc.",
+			"does": "Nhận mỏm khuỷu của xương trụ khi khuỷu duỗi thẳng."
+		},
+		"humerus_groove_for_ulnar_nerve": {
+			"what": "Một rãnh nông, nhẵn ở mặt sau mỏm trên lồi cầu trong, giữa mỏm này và bờ trong của ròng rọc.",
+			"does": "Thần kinh trụ chạy xuống qua rãnh này trên đường vào cẳng tay.",
+			"clinic": "Ở đây thần kinh nằm ngay dưới da, vì vậy một cú va chạm gây cảm giác tê buốt lan xuống ngón út, và gãy mỏm trên lồi cầu trong có thể làm tổn thương nó."
+		},
+		"humerus_medial_epicondyle": {
+			"what": "Mỏm tù lớn ở mặt trong đầu dưới, phía trên và phía trong ròng rọc.",
+			"does": "Gân chung của các cơ gấp cẳng tay và dây chằng bên trụ bám vào đây; thần kinh trụ đi phía sau nó.",
+			"clinic": "Khuỷu tay người chơi golf là tình trạng đau ở nguyên ủy gân này."
+		},
+		"humerus_lateral_epicondyle": {
+			"what": "Mỏm nhỏ hơn ở mặt ngoài đầu dưới, phía trên và phía ngoài chỏm con.",
+			"does": "Gân chung của các cơ duỗi cẳng tay và dây chằng bên quay bám vào đây.",
+			"clinic": "Khuỷu tay quần vợt là tình trạng đau ở nguyên ủy gân này."
+		},
+		"humerus_medial_supracondylar_ridge": {
+			"what": "Bờ trong sắc của phần dưới thân xương, chạy lên từ mỏm trên lồi cầu trong.",
+			"does": "Vách gian cơ trong bám dọc theo nó, và cơ sấp tròn xuất phát từ đầu dưới của nó."
+		},
+		"humerus_lateral_supracondylar_ridge": {
+			"what": "Bờ ngoài sắc của phần dưới thân xương, chạy lên từ mỏm trên lồi cầu ngoài.",
+			"does": "Cơ cánh tay quay xuất phát từ hai phần ba trên của nó và cơ duỗi cổ tay quay dài từ một phần ba dưới."
+		},
+		"humerus_deltoid_tuberosity": {
+			"what": "Một vùng nhô cao, gồ ghề hình chữ V ở mặt ngoài thân xương, cao hơn điểm giữa một chút.",
+			"does": "Cơ delta bám tận vào đây."
+		},
+		"humerus_radial_groove": {
+			"what": "Một rãnh rộng, nông chạy chéo xuống mặt sau thân xương, từ phía trong ở trên ra phía ngoài ở dưới, kết thúc ngay phía sau và phía dưới lồi củ delta.",
+			"does": "Thần kinh quay và động mạch cánh tay sâu nằm trong rãnh này, giữa đầu ngoài và đầu trong cơ tam đầu.",
+			"clinic": "Gãy giữa thân xương có thể làm tổn thương thần kinh quay ở đây, gây cổ tay rủ."
+		},
+		"humerus_shaft": {
+			"what": "Phần giữa dài của xương, từ cổ phẫu thuật xuống tới các mỏm trên lồi cầu: gần tròn ở trên, có ba cạnh và dẹt ở dưới.",
+			"does": "Cơ cánh tay xuất phát từ mặt trước của nó, đầu trong và đầu ngoài cơ tam đầu từ mặt sau; cơ quạ cánh tay bám tận vào mặt trong."
+		},
+		"radius_dorsal_tubercle": {
+			"what": "Một gờ nhỏ ở mặt sau đầu dưới xương quay, gần chính giữa. Có thể sờ thấy nó như một u nhỏ ở mu cổ tay.",
+			"does": "Gân cơ duỗi ngón cái dài móc quanh mặt trong của củ, dùng nó như một ròng rọc để đổi hướng về phía ngón cái.",
+			"clinic": "Một mốc cho tiêm và phẫu thuật vùng cổ tay; sau gãy xương vùng cổ tay, gân cơ duỗi ngón cái dài có thể bị sờn và đứt do cọ vào củ này."
+		},
+		"radius_ulnar_notch": {
+			"what": "Mặt khớp hẹp, nhẵn, lõm ở mặt trong đầu dưới xương quay.",
+			"does": "Khớp với chỏm xương trụ (khớp quay trụ xa): xương quay xoay quanh xương trụ ở đây khi sấp và ngửa."
+		},
+		"radius_carpal_articular_surface": {
+			"what": "Mặt dưới nhẵn, lõm của đầu dưới xương quay.",
+			"does": "Khớp với xương thuyền (phần ngoài) và xương nguyệt (phần trong) để tạo thành khớp cổ tay. Xương trụ không trực tiếp tham gia khớp này."
+		},
+		"radius_styloid_process": {
+			"what": "Khối xương hình nón nhô xuống dưới từ mặt ngoài đầu dưới xương quay.",
+			"does": "Cơ cánh tay quay bám tận vào nền của nó và dây chằng bên quay của cổ tay bám vào đỉnh. Gân cơ dạng ngón cái dài và gân cơ duỗi ngón cái ngắn chạy qua mặt ngoài của nó.",
+			"clinic": "Ở người sống, nó xuống thấp hơn mỏm trâm trụ khoảng 1 cm; mất đi sự chênh lệch đó là một dấu hiệu gãy xương quay. Gãy chỉ riêng qua mỏm này là “gãy xương tài xế”."
+		},
+		"radius_head": {
+			"what": "Đầu trên hình đĩa của xương quay, ở khuỷu. Mặt trên của nó là một chén nông và vành của nó là một dải nhẵn chạy vòng quanh.",
+			"does": "Chén nhận chỏm con của xương cánh tay; khi cẳng tay xoay, vành xoay trong khuyết quay của xương trụ, được dây chằng vòng giữ tại chỗ.",
+			"clinic": "Thường bị gãy khi ngã chống tay duỗi thẳng. Ở trẻ nhỏ, một cú kéo tay có thể làm chỏm trượt một phần ra khỏi dây chằng vòng (“khuỷu tay bị kéo”)."
+		},
+		"radius_neck": {
+			"what": "Phần ngắn, hẹp, nhẵn ngay dưới chỏm, phía trên lồi củ quay.",
+			"does": "Bờ dưới của dây chằng vòng (dải giữ chỏm áp vào xương trụ) ôm lỏng lấy cổ; các thớ trên của cơ ngửa bám vào mặt sau của nó."
+		},
+		"radius_radial_tuberosity": {
+			"what": "U hình bầu dục ngay dưới cổ, ở mặt trong xương quay, mặt hướng về xương trụ.",
+			"does": "Gân cơ nhị đầu cánh tay bám tận vào phần sau gồ ghề của nó; một túi thanh dịch nằm giữa gân và phần trước nhẵn của nó."
+		},
+		"radius_interosseous_border": {
+			"what": "Bờ trong sắc của thân xương, hướng về xương trụ. Nó bắt đầu ngay dưới phía sau lồi củ quay và chạy xuống tới khuyết trụ.",
+			"does": "Màng gian cốt, tấm màng nối xương quay với xương trụ và truyền lực giữa hai xương, bám dọc theo nó."
+		},
+		"radius_shaft": {
+			"what": "Phần giữa dài của xương quay, giữa lồi củ và đầu dưới loe rộng. Thiết diện của nó hình tam giác và nó hơi cong ra ngoài.",
+			"does": "Các cơ gấp ngón cái và các ngón tay xuất phát từ mặt trước của nó, cơ dạng ngón cái dài và cơ duỗi ngón cái ngắn từ mặt sau, và cơ sấp tròn bám tận ở khoảng giữa mặt ngoài.",
+			"clinic": "Xương quay hay gãy nhất ngay trên cổ tay, nơi thân loe rộng thành đầu dưới (gãy Colles, do ngã chống tay duỗi thẳng)."
+		},
+		"ulna_radial_notch": {
+			"what": "Một hõm nhỏ, nhẵn ở mặt ngoài mỏm vẹt, ngay dưới khuyết ròng rọc.",
+			"does": "Vành chỏm xương quay xoay trong hõm này (khớp quay trụ gần). Dây chằng vòng, dây chằng giữ chỏm tại đó, được gắn vào bờ trước và bờ sau của khuyết."
+		},
+		"ulna_trochlear_notch": {
+			"what": "Mặt khớp sâu hình chữ C ở đầu trên xương trụ, mở ra phía trước, giữa mỏm khuỷu ở trên và mỏm vẹt ở dưới.",
+			"does": "Ôm lấy ròng rọc của xương cánh tay, tạo nên bản lề của khớp khuỷu."
+		},
+		"ulna_ulnar_tuberosity": {
+			"what": "Một vùng gồ ghề ở mặt trước xương trụ ngay dưới mỏm vẹt.",
+			"does": "Cơ cánh tay, cơ gấp chính của khuỷu, bám tận vào đây."
+		},
+		"ulna_coronoid_process": {
+			"what": "Gờ hình tam giác nhô ra trước từ mặt trước xương trụ ngay dưới khớp khuỷu. Mặt trên của nó là phần dưới của khuyết ròng rọc.",
+			"does": "Cơ cánh tay bám tận vào mặt trước của nó, và dải trước của dây chằng bên trụ bám vào một u nhỏ ở bờ trong của nó (củ sublime). Đỉnh của nó lắp vào hố vẹt của xương cánh tay khi khuỷu gấp.",
+			"clinic": "Nó ngăn xương trụ trượt ra sau khỏi xương cánh tay, vì vậy nó thường bị gãy khi khuỷu bị trật."
+		},
+		"ulna_olecranon": {
+			"what": "Đầu trên dày của xương trụ, nhô lên phía sau khớp khuỷu và cong ra trước phía trên khớp như một cái móc.",
+			"does": "Cơ tam đầu cánh tay bám tận vào đỉnh của nó. Mặt trước của nó là phần trên của khuyết ròng rọc, và khi khuỷu duỗi thẳng, mỏ của nó lắp vào hố khuỷu của xương cánh tay.",
+			"clinic": "Nó nằm ngay dưới da, nên một cú ngã đập khuỷu có thể làm gãy nó; khi đó cơ tam đầu kéo mảnh gãy lên trên. Túi thanh dịch phủ trên nó sưng lên trong “khuỷu tay học sinh”."
+		},
+		"ulna_styloid_process": {
+			"what": "Chốt ngắn nhô xuống từ phía sau trong của chỏm xương trụ.",
+			"does": "Dây chằng bên trụ của cổ tay bám vào đỉnh của nó, và đĩa khớp bám vào hố ở nền của nó. Gân cơ duỗi cổ tay trụ chạy trong một rãnh bên cạnh nó.",
+			"clinic": "Nó thường bị gãy rời cùng lúc với gãy đầu dưới xương quay."
+		},
+		"ulna_head": {
+			"what": "Đầu dưới tròn, nhỏ của xương trụ, ở cổ tay. (Chỏm xương trụ ở cổ tay; chỏm xương quay ở khuỷu.)",
+			"does": "Vành của nó xoay trong khuyết trụ của xương quay (khớp quay trụ xa). Mặt dưới của nó tựa lên đĩa khớp, đĩa này giữ cho xương trụ nằm ngoài chính khớp cổ tay.",
+			"clinic": "Nó tạo nên u xương ở mu cổ tay phía ngón út, thấy rõ nhất khi úp lòng bàn tay xuống."
+		},
+		"ulna_supinator_crest": {
+			"what": "Một gờ ở mặt ngoài phần trên xương trụ, chạy xuống từ bờ sau của khuyết quay. Hõm phía trước nó là hố cơ ngửa.",
+			"does": "Một phần cơ ngửa xuất phát từ gờ này và từ hõm phía trước nó."
+		},
+		"ulna_interosseous_border": {
+			"what": "Bờ ngoài sắc của thân xương, hướng về xương quay. Nó tiếp nối xuống từ mào cơ ngửa và mờ dần phía trên chỏm.",
+			"does": "Màng gian cốt, tấm màng nối xương trụ với xương quay, bám dọc theo nó."
+		},
+		"ulna_shaft": {
+			"what": "Phần giữa dài của xương trụ, thiết diện có ba cạnh và thon nhỏ dần về phía cổ tay.",
+			"does": "Cơ gấp các ngón sâu xuất phát từ mặt trước và mặt trong của nó, các cơ duỗi sâu của ngón cái và ngón trỏ từ mặt sau. Bờ sau của nó nằm dưới da suốt chiều dài.",
+			"clinic": "Một cú đánh đỡ bằng cẳng tay giơ lên làm gãy riêng xương này (“gãy do dùi cui”)."
+		},
+		"hamate_bone_hook": {
+			"what": "Một mỏm cong hình móc nhô ra trước (về phía lòng bàn tay) từ mặt gan tay của xương móc, ở phía ngón út của cổ tay; đỉnh của nó cong về phía ngón cái.",
+			"does": "Mạc giữ gân gấp (dây chằng ngang cổ tay) bám vào nó, vì vậy nó tạo nên thành trong của ống cổ tay; nó cũng là thành ngoài của ống trụ (ống Guyon). Cơ gấp ngón út ngắn và cơ đối chiếu ngón út xuất phát từ đây.",
+			"clinic": "Nó có thể bị gãy do cán gậy golf, gậy đánh bóng hoặc vợt; thần kinh trụ chạy cạnh nó và có thể bị tổn thương."
+		},
+		"scaphoid_bone_tubercle": {
+			"what": "Một u tròn ở mặt gan tay của xương thuyền, ở đầu xa phía ngón cái; nó hướng ra trước, về phía lòng bàn tay.",
+			"does": "Mạc giữ gân gấp (dây chằng ngang cổ tay) bám vào nó, và một số thớ của cơ dạng ngón cái ngắn có thể xuất phát từ đây.",
+			"clinic": "Có thể sờ thấy nó ở chân gò ngón cái (ô mô cái), tại nếp gấp cổ tay; ấn đau ở đây là một trong các dấu hiệu của gãy xương thuyền."
+		},
+		"trapezium_bone_tubercle": {
+			"what": "Một gờ ở mặt gan tay của xương thang, nhô ra trước, về phía lòng bàn tay. Ngay phía trong nó (phía xa ngón cái) là một rãnh.",
+			"does": "Gân cơ gấp cổ tay quay chạy trong rãnh cạnh củ. Mạc giữ gân gấp (dây chằng ngang cổ tay) bám vào củ, và các cơ của gò ngón cái (cơ đối chiếu ngón cái, cơ dạng ngón cái ngắn và cơ gấp ngón cái ngắn) xuất phát từ củ và vùng xung quanh."
+		},
+		"third_metacarpal_bone_styloid_process": {
+			"what": "Một mỏm nhọn nhỏ ở mặt sau (mặt mu) của nền xương đốt bàn tay III, phía ngón cái; nó hướng lên về phía cẳng tay, phía sau xương cả.",
+			"does": "Cơ duỗi cổ tay quay ngắn bám tận vào mặt sau của nền, cạnh mỏm này."
+		},
+		"third_metacarpal_bone_head": {
+			"what": "Đầu xa tròn của một xương đốt bàn tay.",
+			"does": "Nó khớp với nền đốt gần ở khớp đốt bàn ngón tay; các dây chằng bên của khớp này bám vào các hố và củ ở hai bên chỏm.",
+			"clinic": "Các chỏm này chính là những khớp đốt ngón tay nhô lên khi nắm tay. Gãy ngay sau chỏm xương đốt bàn tay V là “gãy của võ sĩ quyền Anh”."
+		},
+		"third_metacarpal_bone_base": {
+			"what": "Đầu gần loe rộng của một xương đốt bàn tay, đầu ở cổ tay.",
+			"does": "Nó khớp với hàng xa của các xương cổ tay ở khớp cổ tay đốt bàn (xương đốt bàn tay III với xương cả), và nền của các xương đốt bàn tay II đến V cũng tiếp xúc với các xương bên cạnh. Các cơ cổ tay bám tận vào các nền: cơ duỗi cổ tay quay ngắn vào mặt sau nền xương III."
+		},
+		"third_metacarpal_bone_shaft": {
+			"what": "Phần giữa dài của một xương đốt bàn tay, giữa nền và chỏm. Nó hơi cong, lõm về phía lòng bàn tay.",
+			"does": "Các cơ gian cốt xuất phát từ hai bên thân các xương đốt bàn tay; mặt sau của mỗi thân nằm ngay dưới da mu bàn tay."
+		},
+		"proximal_phalanx_of_third_finger_of_hand_head": {
+			"what": "Đầu xa của một đốt ngón. Ở đốt gần hoặc đốt giữa, nó có hình ròng rọc, với hai lồi cầu nhỏ và một rãnh ở giữa.",
+			"does": "Nó khớp với nền của đốt kế tiếp ở một khớp gian đốt, một khớp bản lề chỉ gấp và duỗi."
+		},
+		"proximal_phalanx_of_third_finger_of_hand_base": {
+			"what": "Đầu gần loe rộng của một đốt ngón, đầu ở gần cổ tay.",
+			"does": "Mặt khớp lõm của nó nhận chỏm của xương liền trước: ở đốt gần là chỏm xương đốt bàn tay (khớp đốt ngón tay), ở đốt giữa hoặc đốt xa là chỏm của đốt ngón liền trước."
+		},
+		"proximal_phalanx_of_third_finger_of_hand_shaft": {
+			"what": "Phần giữa của một đốt ngón, giữa nền và chỏm. Nó tròn ở mặt mu, phẳng ở mặt gan tay, và thon nhỏ dần về phía chỏm.",
+			"does": "Các bao xơ giữ các gân gấp áp sát vào ngón tay bám dọc hai bờ của mặt gan tay phẳng của nó."
+		},
+		"atlas_c1_facet_for_dens": {
+			"what": "Mặt nhỏ, nhẵn, hình bầu dục ở đường giữa trên mặt sau cung trước.",
+			"does": "Mặt trước của mỏm răng đốt trục xoay áp vào mặt này (khớp đội trục giữa), nhờ đó đầu quay được sang hai bên."
+		},
+		"atlas_c1_anterior_tubercle": {
+			"what": "U nhỏ ở đường giữa trên mặt trước cung trước.",
+			"does": "Dây chằng dọc trước và các cơ dài cổ bám vào đây."
+		},
+		"atlas_c1_posterior_tubercle": {
+			"what": "U nhỏ ở đường giữa phía sau cung sau. Đó là tất cả những gì đốt đội có để thay cho mỏm gai.",
+			"does": "Dây chằng gáy và các cơ thẳng đầu sau bé bám vào đây. Kích thước nhỏ của nó chừa chỗ cho đầu ngửa ra sau."
+		},
+		"atlas_c1_groove_for_vertebral_artery": {
+			"what": "Rãnh rộng, nông chạy ngang mặt trên cung sau, ngay phía sau mỗi khối bên.",
+			"does": "Động mạch đốt sống, sau khi đi lên qua lỗ ngang, uốn ra sau và vào trong quanh khối bên trong rãnh này trước khi vào hộp sọ. Thần kinh cổ thứ nhất (thần kinh dưới chẩm) cũng nằm trong rãnh."
+		},
+		"atlas_c1_superior_articular_facet": {
+			"what": "Mặt khớp lớn, hình quả thận, lõm như chén ở mặt trên mỗi khối bên. Nó hướng lên trên và hơi về phía đường giữa.",
+			"does": "Nhận lồi cầu chẩm của hộp sọ (khớp đội chẩm), nơi đầu gật như khi nói “có”."
+		},
+		"atlas_c1_inferior_articular_facet": {
+			"what": "Mặt khớp tròn, gần phẳng ở mặt dưới mỗi khối bên. Nó hướng xuống dưới và hơi về phía đường giữa.",
+			"does": "Tựa lên mặt khớp trên của đốt trục (khớp đội trục bên), nơi đốt đội và đầu xoay như khi nói “không”."
+		},
+		"atlas_c1_transverse_foramen": {
+			"what": "Lỗ tròn xuyên qua mỗi mỏm ngang. Ở đây được đánh dấu là thành và vành của lỗ.",
+			"does": "Động mạch đốt sống đi lên qua lỗ này và tĩnh mạch đốt sống đi xuống; sau đó động mạch quay ra sau vào rãnh của nó trên cung sau."
+		},
+		"atlas_c1_transverse_process": {
+			"what": "Mỏm nhô sang bên từ mỗi khối bên, có lỗ ngang xuyên qua. Nó dài hơn các mỏm ngang của những đốt sống cổ bên dưới, giúp các cơ xoay đầu có đòn bẩy tốt.",
+			"does": "Các cơ xoay và nghiêng đầu bám vào đây: cơ chéo đầu trên và cơ chéo đầu dưới, cơ thẳng đầu ngoài, cơ nâng vai và cơ gối cổ.",
+			"clinic": "Có thể sờ thấy đỉnh của nó giữa góc hàm và mỏm chũm sau tai."
+		},
+		"atlas_c1_anterior_arch": {
+			"what": "Thanh ngắn, mảnh nối hai khối bên ở phía trước. Nó chiếm khoảng một phần năm vòng của đốt đội, đốt sống không có thân.",
+			"does": "Giữ mỏm răng của đốt trục áp vào mặt sau của nó. Màng đội chẩm trước bám vào bờ trên của nó."
+		},
+		"atlas_c1_posterior_arch": {
+			"what": "Thanh dài, cong nối hai khối bên ở phía sau. Nó chiếm khoảng hai phần năm vòng.",
+			"does": "Bao quanh tủy sống từ phía sau. Màng đội chẩm sau bám vào bờ trên của nó."
+		},
+		"atlas_c1_lateral_mass": {
+			"what": "Khối xương dày ở mỗi bên của vòng, giữa cung trước và cung sau. Nó mang một mặt khớp ở trên và một ở dưới; một củ nhỏ ở mặt trong của nó là chỗ neo dây chằng ngang, dây chằng giữ mỏm răng tại chỗ.",
+			"does": "Truyền sức nặng của đầu từ hộp sọ xuống đốt trục.",
+			"clinic": "Một cú va đập vào đỉnh đầu có thể đẩy các khối bên tách xa nhau và làm gãy các cung (gãy Jefferson)."
+		},
+		"axis_c2_dens": {
+			"what": "Chốt to khỏe nhô thẳng lên từ mặt trên thân đốt trục, với một cổ hơi thắt ở chỗ nối với thân. Chỉ đốt trục mới có mỏm này.",
+			"does": "Là trục xoay để quay đầu: mặt trước của nó tiếp khớp với diện khớp trên cung trước đốt đội, và dây chằng ngang của đốt đội chạy ngang qua một rãnh ở mặt sau của nó, giữ nó tại chỗ. Dây chằng đỉnh và các dây chằng cánh buộc đỉnh của nó vào hộp sọ.",
+			"clinic": "Ngã hoặc va đập vào đầu có thể làm gãy mỏm răng, thường gặp nhất là gãy ngang qua nền của nó (gãy mỏm răng)."
+		},
+		"axis_c2_superior_articular_facet": {
+			"what": "Mặt khớp lớn, tròn, hơi lồi ở mỗi bên mỏm răng, trên thân và cuống. Nó hướng lên trên và hơi ra ngoài.",
+			"does": "Mặt khớp dưới của đốt đội tựa và trượt trên mặt này (khớp đội trục bên) khi đốt đội và đầu xoay quanh mỏm răng."
+		},
+		"axis_c2_transverse_foramen": {
+			"what": "Lỗ xuyên qua mỗi mỏm ngang, dưới phần ngoài của mặt khớp trên. Không giống các lỗ ngang của những đốt sống bên dưới, nó chạy chếch lên trên và ra ngoài. Ở đây được đánh dấu là thành và vành của lỗ.",
+			"does": "Động mạch đốt sống đi lên qua lỗ này và uốn ra ngoài để tới lỗ ngang của đốt đội, vốn nằm cách xa nhau hơn."
+		},
+		"axis_c2_transverse_process": {
+			"what": "Mỏm rất nhỏ ở mỗi bên, một thanh chống vòng dưới phần ngoài của mặt khớp trên và kết thúc bằng một đỉnh tù duy nhất.",
+			"does": "Bao quanh lỗ ngang. Cơ nâng vai, cơ bậc thang giữa và cơ gối cổ bám vào đỉnh của nó."
+		},
+		"axis_c2_spinous_process": {
+			"what": "Mỏm lớn, khỏe nhô ra sau ở đường giữa từ chỗ hai mảnh gặp nhau. Mặt dưới của nó có rãnh và đỉnh của nó chẻ đôi.",
+			"does": "Các cơ xoay đầu và ngửa đầu ra sau bám vào đây: cơ thẳng đầu sau lớn, cơ chéo đầu dưới và cơ bán gai cổ, cùng với dây chằng gáy."
+		},
+		"axis_c2_lamina": {
+			"what": "Tấm dày, chắc ở mỗi bên phía sau cung, chạy từ mỏm khớp dưới tới mỏm gai; hai mảnh gặp nhau ở đường giữa.",
+			"does": "Tạo nên mái của lỗ đốt sống và bảo vệ tủy sống từ phía sau. Dây chằng vàng (các dây chằng đàn hồi nối các mảnh kế cận) bám vào đây."
+		},
+		"axis_c2_body": {
+			"what": "Khối xương dưới mỏm răng, ở phía trước cao hơn phía sau, có một gờ dọc chạy giữa mặt trước.",
+			"does": "Mang mỏm răng và hai mặt khớp trên. Mặt dưới của nó dính với đĩa gian đốt sống giữa C2 và C3 (không có đĩa nào ở trên nó). Các cơ dài cổ bám ở hai bên gờ trước."
+		},
+		"vertebra_c4_transverse_foramen": {
+			"what": "Lỗ tròn xuyên qua mỗi mỏm ngang, cạnh thân đốt. Ở đây được đánh dấu là thành và vành của lỗ. Chỉ các đốt sống cổ mới có lỗ này.",
+			"does": "Động mạch đốt sống đi lên qua các lỗ ngang từ C6 đến C1, được các tĩnh mạch đốt sống và các dây thần kinh giao cảm bao quanh."
+		},
+		"vertebra_c4_anterior_tubercle": {
+			"what": "U ở đầu ngoài của thanh trước mỏm ngang, phía trước và phía ngoài lỗ ngang.",
+			"does": "Cơ bậc thang trước, cơ dài cổ và cơ dài đầu bám vào đây. Thanh trước tương ứng với một xương sườn.",
+			"clinic": "Củ trước lớn của C6 là củ cảnh, nơi có thể ép động mạch cảnh chung vào."
+		},
+		"vertebra_c4_posterior_tubercle": {
+			"what": "U ở đỉnh ngoài của mỏm ngang, phía sau và phía ngoài củ trước và thấp hơn một chút, ở bên kia rãnh dành cho thần kinh sống.",
+			"does": "Cơ bậc thang giữa, cơ nâng vai và các cơ lưng dài ở cổ (cơ dài nhất cổ và cơ chậu sườn cổ) bám vào đây."
+		},
+		"vertebra_c4_uncinate_process": {
+			"what": "Mép nhô cao, hình móc chạy dọc mỗi bờ bên của mặt trên thân đốt, làm mặt này có hình yên ngựa. Đây là đặc điểm của các đốt sống cổ từ C3 trở xuống.",
+			"does": "Áp vào bờ dưới vát của thân đốt phía trên, tạo thành một khớp móc đốt sống nhỏ (khớp Luschka). Nó hạn chế động tác nghiêng sang bên và ngăn đốt sống phía trên trượt ra sau."
+		},
+		"vertebra_c4_pedicle": {
+			"what": "Thanh ngắn ở mỗi bên chạy ra sau và ra ngoài từ góc sau của thân đốt tới cột khớp. Nó ngăn cách lỗ đốt sống với lỗ ngang.",
+			"does": "Nối cung với thân. Các khuyết ở trên và dưới nó tạo nên các lỗ gian đốt sống, nơi các thần kinh sống đi ra."
+		},
+		"vertebra_c4_vertebral_foramen": {
+			"what": "Lỗ lớn hình tam giác phía sau thân đốt, được thân, các cuống và các mảnh bao quanh. Ở đây được đánh dấu là thành trong của vòng đó (mặt sau thân đốt ở phía trước, các mảnh ở phía sau).",
+			"does": "Lỗ đốt sống của tất cả các đốt sống xếp thẳng hàng tạo thành ống sống, chứa tủy sống và các màng bọc của nó. Ở cổ, nơi tủy sống dày nhất, ống sống rộng rãi."
+		},
+		"vertebra_c4_spinous_process": {
+			"what": "Mỏm ngắn nhô ra sau ở đường giữa từ chỗ hai mảnh gặp nhau. Đỉnh của nó chẻ đôi.",
+			"does": "Dây chằng gáy và các cơ sâu của cổ (như cơ bán gai cổ và cơ nhiều chân) bám vào đây."
+		},
+		"vertebra_c4_superior_articular_process": {
+			"what": "Nửa trên của cột khớp, khối xương ở mỗi bên nơi cuống và mảnh gặp nhau. Mặt khớp phẳng, hình bầu dục (diện khớp) của nó hướng lên trên và ra sau.",
+			"does": "Diện khớp của nó tiếp khớp với mỏm khớp dưới của đốt sống phía trên (C3), tạo thành một khớp mỏm khớp (khớp liên mấu). Các diện khớp cổ nằm nghiêng cho phép cổ gấp và xoay dễ dàng."
+		},
+		"vertebra_c4_inferior_articular_process": {
+			"what": "Nửa dưới của cột khớp ở mỗi bên. Diện khớp phẳng, hình bầu dục của nó hướng xuống dưới và ra trước.",
+			"does": "Diện khớp của nó tiếp khớp với mỏm khớp trên của đốt sống phía dưới (C5), tạo thành một khớp mỏm khớp."
+		},
+		"vertebra_c4_transverse_process": {
+			"what": "Mỏm ngắn ở mỗi bên thân đốt, có lỗ ngang xuyên qua. Nó có một thanh trước mọc ra từ mặt bên thân đốt và một thanh sau mọc ra từ cuống và cột khớp, hai thanh nối với nhau ở phía ngoài lỗ bằng một tấm có rãnh ở mặt trên.",
+			"does": "Thần kinh sống (C4) chạy ra ngoài trong rãnh ở mặt trên của nó, phía sau động mạch đốt sống. Các cơ bậc thang và các cơ cổ khác bám vào hai củ của nó."
+		},
+		"vertebra_c4_lamina": {
+			"what": "Tấm hẹp, mỏng ở mỗi bên chạy ra sau và về phía đường giữa từ cột khớp tới mỏm gai, nơi hai mảnh gặp nhau.",
+			"does": "Tạo nên mái của lỗ đốt sống và bảo vệ tủy sống từ phía sau. Dây chằng vàng (các dây chằng đàn hồi nối các mảnh kế cận) bám vào đây."
+		},
+		"vertebra_c4_body": {
+			"what": "Khối nhỏ ở phía trước đốt sống, chiều ngang rộng hơn chiều trước sau.",
+			"does": "Chịu sức nặng của đầu và cổ phía trên nó. Mặt trên và mặt dưới của nó dính với các đĩa gian đốt sống."
+		},
+		"vertebra_t8_superior_costal_facet": {
+			"what": "Một mặt khớp nhỏ ở mỗi bên thân đốt, tại góc sau trên, cạnh gốc cuống. Nó là một nửa ổ khớp, nên còn được gọi là nửa diện khớp.",
+			"does": "Tiếp khớp với phần dưới chỏm xương sườn thứ tám. Phần trên của chỏm sườn đó tiếp khớp với hố sườn dưới của T7, với đĩa gian đốt sống ở giữa."
+		},
+		"vertebra_t8_inferior_costal_facet": {
+			"what": "Một mặt khớp nhỏ (nửa diện khớp) ở mỗi bên thân đốt, tại góc sau dưới, phía trước khuyết dưới cuống.",
+			"does": "Tiếp khớp với phần trên chỏm xương sườn thứ chín, phần dưới của chỏm này tiếp khớp với hố sườn trên của T9."
+		},
+		"vertebra_t8_transverse_costal_facet": {
+			"what": "Mặt khớp nhỏ hình bầu dục ở đỉnh mỗi mỏm ngang. Ở các đốt sống ngực trên, nó lõm như chén và hướng ra trước; ở các đốt dưới, như T8, nó phẳng hơn và chủ yếu hướng lên trên, hơi ra ngoài và ra trước.",
+			"does": "Tiếp khớp với củ của xương sườn thứ tám (khớp sườn mỏm ngang), vì vậy mỗi xương sườn điển hình được giữ vào chính đốt sống của nó tại hai điểm: chỏm và củ."
+		},
+		"vertebra_t8_vertebral_foramen": {
+			"what": "Lỗ phía sau thân đốt, được thân, các cuống và các mảnh bao quanh; ở vùng ngực nó nhỏ và gần tròn. Ở đây được đánh dấu là thành trong của vòng đó.",
+			"does": "Lỗ đốt sống của tất cả các đốt sống xếp thẳng hàng tạo thành ống sống, chứa tủy sống và các màng bọc của nó."
+		},
+		"vertebra_t8_transverse_process": {
+			"what": "Thanh dày, đầu phình như chùy ở mỗi bên, nhô sang bên và ra sau từ cung, phía sau cuống và mỏm khớp trên.",
+			"does": "Đỡ xương sườn: diện khớp ở đỉnh của nó tiếp khớp với củ xương sườn thứ tám. Các cơ lưng sâu và các dây chằng buộc xương sườn vào đốt sống bám vào đây."
+		},
+		"vertebra_t8_superior_articular_process": {
+			"what": "Tấm mỏng ở mỗi bên nhô lên từ chỗ nối giữa cuống và mảnh. Mặt khớp phẳng (diện khớp) của nó hướng ra sau và hơi ra ngoài.",
+			"does": "Diện khớp của nó tiếp khớp với mỏm khớp dưới của đốt sống phía trên (T7), tạo thành một khớp mỏm khớp (khớp liên mấu). Các diện khớp ngực phẳng, gần thẳng đứng cho phép thân mình xoay."
+		},
+		"vertebra_t8_inferior_articular_process": {
+			"what": "Góc ngoài dưới của mỗi mảnh, chỉ nhô xuống dưới mảnh một chút. Diện khớp của nó ở mặt trước, hướng ra trước và hơi về phía đường giữa.",
+			"does": "Diện khớp của nó tiếp khớp với mỏm khớp trên của đốt sống phía dưới (T9), tạo thành một khớp mỏm khớp."
+		},
+		"vertebra_t8_spinous_process": {
+			"what": "Gai dài, mảnh dốc mạnh xuống dưới và ra sau ở đường giữa từ chỗ hai mảnh gặp nhau, chồng lên đốt sống phía dưới.",
+			"does": "Dây chằng trên gai, dây chằng gian gai và các cơ lưng (cơ thang, cơ lưng rộng và các cơ lưng sâu) bám vào đây.",
+			"clinic": "Vì dốc rất mạnh, đỉnh của một mỏm gai ở giữa vùng ngực nằm ngang mức thân đốt sống phía dưới."
+		},
+		"vertebra_t8_pedicle": {
+			"what": "Thanh ngắn ở mỗi bên chạy ra sau và hơi lên trên từ phần trên thân đốt tới cột xương mang các mỏm khớp và mỏm ngang. Nó tạo nên thành bên của lỗ đốt sống.",
+			"does": "Nối cung với thân. Khuyết sâu dưới nó, cùng với khuyết nông trên cuống của đốt sống kế tiếp, tạo nên lỗ gian đốt sống, nơi một thần kinh sống đi ra."
+		},
+		"vertebra_t8_lamina": {
+			"what": "Tấm rộng, dày ở mỗi bên phía sau cung, chạy từ các mỏm khớp tới mỏm gai. Hai mảnh gặp nhau ở đường giữa, và mỗi mảnh chồng lên mảnh bên dưới như ngói lợp mái.",
+			"does": "Tạo nên mái của lỗ đốt sống và bảo vệ tủy sống từ phía sau. Dây chằng vàng (các dây chằng đàn hồi nối các mảnh kế cận) bám vào đây."
+		},
+		"vertebra_t8_body": {
+			"what": "Khối hình trái tim ở phía trước đốt sống, chiều trước sau xấp xỉ bằng chiều ngang.",
+			"does": "Chịu sức nặng của thân mình phía trên nó. Mặt trên và mặt dưới của nó dính với các đĩa gian đốt sống, và hai bên mang các diện khớp cho chỏm các xương sườn."
+		},
+		"vertebra_l3_vertebral_foramen": {
+			"what": "Lỗ hình tam giác phía sau thân đốt, được thân, các cuống và các mảnh bao quanh. Ở đây được đánh dấu là thành trong của vòng đó.",
+			"does": "Lỗ đốt sống của tất cả các đốt sống xếp thẳng hàng tạo thành ống sống. Ở L3, nó chứa đuôi ngựa (bó rễ thần kinh nằm dưới đầu tận của tủy sống) trong các màng bọc của nó.",
+			"clinic": "Tủy sống kết thúc ở khoảng L1 đến L2, vì vậy kim có thể vào ống sống dưới mức đó mà không chạm vào tủy."
+		},
+		"vertebra_l3_mammillary_process": {
+			"what": "U tròn ở bờ sau của mỗi mỏm khớp trên.",
+			"does": "Cơ nhiều chân, cơ sâu giữ vững cột sống, bám vào đây."
+		},
+		"vertebra_l3_spinous_process": {
+			"what": "Phiến dày, đầu vuông nhô thẳng ra sau ở đường giữa từ chỗ hai mảnh gặp nhau.",
+			"does": "Dây chằng trên gai và dây chằng gian gai, các cơ lưng (cơ dựng sống và cơ nhiều chân) và mạc ngực thắt lưng bám vào đây.",
+			"clinic": "Các mỏm gai thắt lưng gần như nằm ngang, để lại khoảng trống giữa chúng cho kim chọc dò thắt lưng (L3/L4 hoặc L4/L5)."
+		},
+		"vertebra_l3_transverse_process": {
+			"what": "Thanh dài, mảnh nhô sang bên ở mỗi bên từ chỗ nối giữa cuống và mảnh, phía trước các mỏm khớp.",
+			"does": "Cơ thắt lưng lớn, cơ vuông thắt lưng và mạc ngực thắt lưng bám vào đây. Nó tương ứng với một xương sườn (thành phần sườn)."
+		},
+		"vertebra_l3_superior_articular_process": {
+			"what": "Mỏm ở mỗi bên nhô lên từ chỗ nối giữa cuống và mảnh. Mặt khớp lõm (diện khớp) của nó hướng ra sau và về phía đường giữa.",
+			"does": "Diện khớp của nó ôm lấy mỏm khớp dưới của đốt sống phía trên (L2), tạo thành một khớp mỏm khớp (khớp liên mấu) cho phép cúi ra trước và ngửa ra sau nhưng ít xoay."
+		},
+		"vertebra_l3_inferior_articular_process": {
+			"what": "Mỏm ở mỗi bên buông xuống từ góc ngoài dưới của mảnh. Diện khớp lồi của nó hướng ra trước và ra ngoài.",
+			"does": "Lắp vào giữa các mỏm khớp trên của đốt sống phía dưới (L4), tạo thành một khớp mỏm khớp."
+		},
+		"vertebra_l3_pedicle": {
+			"what": "Thanh ngắn, dày ở mỗi bên chạy thẳng ra sau từ phần trên thân đốt tới cột xương mang các mỏm khớp. Nó tạo nên thành bên của lỗ đốt sống.",
+			"does": "Nối cung với thân. Các khuyết ở trên và dưới nó (khuyết dưới sâu hơn nhiều) gặp các khuyết của đốt sống kế cận để tạo nên các lỗ gian đốt sống, nơi các thần kinh sống đi ra.",
+			"clinic": "Phẫu thuật viên cố định cột sống thắt lưng bằng các vít bắt xuyên qua cuống vào thân đốt."
+		},
+		"vertebra_l3_lamina": {
+			"what": "Tấm rộng, dẹt ở mỗi bên phía sau cung, chạy từ các mỏm khớp tới mỏm gai; hai mảnh gặp nhau ở đường giữa và tạo nên mái của lỗ đốt sống. Dải xương giữa mỏm khớp trên và mỏm khớp dưới là phần gian mỏm khớp (pars interarticularis) của mảnh.",
+			"does": "Bảo vệ các thành phần trong ống sống từ phía sau. Dây chằng vàng (các dây chằng đàn hồi nối các mảnh kế cận) bám vào đây.",
+			"clinic": "Gãy do mỏi ở phần gian mỏm khớp là hở eo đốt sống (spondylolysis). Trong phẫu thuật cắt mảnh cung đốt sống, các mảnh được lấy bỏ để giải ép các dây thần kinh."
+		},
+		"vertebra_l3_body": {
+			"what": "Khối lớn hình quả thận ở phía trước đốt sống, chiều ngang rộng hơn chiều trước sau. Thân các đốt sống thắt lưng lớn nhất trong cột sống.",
+			"does": "Chịu sức nặng của thân mình. Mặt trên và mặt dưới phẳng của nó dính với các đĩa gian đốt sống."
+		},
+		"sacrum_anterior_sacral_foramina": {
+			"what": "Bốn cặp lỗ ở mặt chậu (mặt trước), mỗi lỗ ở một đầu của mỗi gờ ngang.",
+			"does": "Ngành trước của các thần kinh cùng S1 đến S4 rời ống cùng qua các lỗ này, và các nhánh của động mạch cùng bên đi vào."
+		},
+		"sacrum_posterior_sacral_foramina": {
+			"what": "Bốn cặp lỗ ở mặt lưng (mặt sau), nhỏ hơn các lỗ trước và nằm ngay phía sau chúng.",
+			"does": "Ngành sau của các thần kinh cùng S1 đến S4 đi ra qua các lỗ này."
+		},
+		"sacrum_sacral_hiatus": {
+			"what": "Chỗ hở ở đầu dưới thành sau ống cùng, giữa hai sừng cùng. Nó có mặt vì các mảnh của đốt sống cùng thứ năm (đôi khi cả đốt thứ tư) không gặp nhau ở đường giữa.",
+			"does": "Lỗ dưới của ống cùng; ở người sống, một dây chằng đóng kín nó.",
+			"clinic": "Gây tê ngoài màng cứng đường xương cùng được thực hiện qua khe này; người ta sờ hai sừng cùng ở hai bên để tìm nó."
+		},
+		"sacrum_sacral_canal": {
+			"what": "Đoạn dưới của ống sống, chạy xuống bên trong xương cùng. Lỗ trên của nó, phía sau thân đốt sống cùng thứ nhất, có hình tam giác.",
+			"does": "Chứa các rễ thần kinh cùng và cụt (phần dưới của đuôi ngựa) và dây tận cùng; các lỗ cùng mở ra từ ống này."
+		},
+		"sacrum_sacral_cornu": {
+			"what": "Một mỏm nhỏ buông xuống ở mỗi bên khe cùng: mỏm khớp dưới của đốt sống cùng thứ năm.",
+			"does": "Được các dây chằng nối với sừng của xương cụt bên dưới.",
+			"clinic": "Có thể sờ thấy hai sừng cùng ở đầu trên của khe mông, và chúng đánh dấu khe cùng nằm giữa chúng."
+		},
+		"sacrum_apex": {
+			"what": "Đầu dưới hẹp của xương cùng, mang một mặt khớp hình bầu dục.",
+			"does": "Khớp với xương cụt ở khớp cùng cụt."
+		},
+		"sacrum_auricular_surface": {
+			"what": "Mặt khớp hình tai ở phần trên mỗi bên xương cùng.",
+			"does": "Tiếp khớp với diện nhĩ của xương cánh chậu (xương chậu) để tạo thành khớp cùng chậu."
+		},
+		"sacrum_promontory": {
+			"what": "Mép trước nhô ra của mặt trên thân đốt sống cùng thứ nhất, ở đường giữa.",
+			"does": "Tạo nên phần sau của vành chậu (bờ của eo chậu trên); các đường kính trước sau của khung chậu (các đường kính nhô mu) được đo từ đây."
+		},
+		"sacrum_base": {
+			"what": "Đầu trên của xương cùng, hướng lên trên và ra trước. Phần giữa của nó, được đánh dấu ở đây, là mặt trên hình bầu dục của thân đốt sống cùng thứ nhất; hai cánh xương cùng nằm ở hai bên.",
+			"does": "Mang đĩa gian đốt sống thắt lưng cùng, đĩa nối xương cùng với đốt sống thắt lưng thứ năm."
+		},
+		"sacrum_superior_articular_process": {
+			"what": "Một mỏm nhô lên từ nền ở mỗi bên, phía sau thân đốt. Mặt khớp của nó hướng ra sau và về phía đường giữa.",
+			"does": "Tạo khớp mỏm khớp với mỏm khớp dưới của đốt sống thắt lưng thứ năm."
+		},
+		"sacrum_sacral_tuberosity": {
+			"what": "Vùng gồ ghề, lỗ chỗ ngay phía sau diện nhĩ ở mỗi bên.",
+			"does": "Các dây chằng cùng chậu gian cốt và cùng chậu sau rất chắc, giữ xương cùng ở giữa hai xương chậu, bám vào đây."
+		},
+		"sacrum_lateral_sacral_crest": {
+			"what": "Một hàng u nhỏ ở mỗi bên mặt lưng, phía ngoài các lỗ cùng sau.",
+			"does": "Nó là các mỏm ngang đã dính liền của các đốt sống cùng. Các dây chằng cùng chậu sau bám vào các u phía trên và dây chằng cùng ụ ngồi bám vào các u phía dưới."
+		},
+		"sacrum_median_sacral_crest": {
+			"what": "Gờ chạy dọc đường giữa của mặt lưng, có ba hoặc bốn u trên đó.",
+			"does": "Nó là các mỏm gai đã dính liền của ba hoặc bốn đốt sống cùng trên. Dây chằng trên gai kết thúc ở đây."
+		},
+		"sacrum_transverse_ridges": {
+			"what": "Bốn gờ chạy ngang mặt chậu (mặt trước), mỗi gờ chạy từ một lỗ cùng trước tới lỗ tương ứng ở bên kia.",
+			"does": "Chúng đánh dấu nơi thân của năm đốt sống cùng đã dính liền; ở trẻ em, các đĩa nằm giữa các thân ở đây."
+		},
+		"sacrum_ala": {
+			"what": "Mặt trên rộng, nhẵn của phần bên, ở mỗi bên thân đốt sống cùng thứ nhất. Nó hướng lên trên và ra trước.",
+			"does": "Cơ thắt lưng lớn và thân thắt lưng cùng (bó thần kinh nối đám rối thắt lưng với đám rối cùng) nằm trên nó; vài thớ của cơ chậu xuất phát từ đây."
+		},
+		"manubrium_of_sternum_clavicular_notch": {
+			"what": "Một hõm bầu dục ở mỗi góc trên của cán xương ức, cạnh khuyết tĩnh mạch cảnh. Nó hướng lên trên, ra sau và sang bên.",
+			"does": "Nhận đầu trong (đầu ức) của xương đòn để tạo thành khớp ức đòn, khớp duy nhất giữa các xương của chi trên và thân mình."
+		},
+		"manubrium_of_sternum_jugular_notch": {
+			"what": "Khuyết nông ở giữa bờ trên cán xương ức, giữa hai khuyết đòn.",
+			"does": "Các thớ của dây chằng gian đòn, dây chằng chạy từ xương đòn bên này sang xương đòn bên kia, bám dọc theo nó.",
+			"clinic": "Dễ sờ thấy giữa đầu trong của hai xương đòn; nó nằm ở khoảng ngang mức đĩa gian đốt sống giữa đốt sống ngực thứ hai và thứ ba, và có thể sờ thấy khí quản ngay phía trên nó."
+		},
+		"manubrium_of_sternum_costal_notches": {
+			"what": "Ở mỗi bờ bên của cán xương ức: một khuyết ngay dưới khuyết đòn dành cho sụn sườn thứ nhất, và một nửa khuyết ở góc dưới, cùng với một nửa khuyết trên thân xương ức, nhận sụn sườn thứ hai.",
+			"does": "Sụn sườn của xương sườn thứ nhất và thứ hai nối vào xương ức ở đây."
+		},
+		"manubrium_of_sternum_manubrium": {
+			"what": "Phần trên rộng của xương ức: gần như có bốn cạnh, ở trên rộng và dày hơn ở dưới.",
+			"does": "Mang hai xương đòn và hai cặp sụn sườn đầu tiên. Cơ ức đòn chũm và cơ ngực lớn xuất phát từ mặt trước của nó, cơ ức móng và cơ ức giáp từ mặt sau."
+		},
+		"body_of_sternum_costal_notches": {
+			"what": "Các khuyết dọc mỗi bờ bên của thân xương ức, dành cho sụn sườn của các xương sườn 2 đến 7. Khuyết thứ hai là một nửa khuyết ở góc trên, được cán xương ức hoàn chỉnh; khuyết thứ bảy là một nửa khuyết ở góc dưới, được mỏm mũi kiếm hoàn chỉnh.",
+			"does": "Sụn sườn của các xương sườn thật nối vào xương ức ở đây (các khớp ức sườn)."
+		},
+		"body_of_sternum_sternal_angle": {
+			"what": "Gờ chạy ngang mặt trước xương ức, nơi cán xương ức gặp thân xương ức, hai phần này hơi tạo góc với nhau. Ở đây nó được đánh dấu ở bờ trên của thân.",
+			"does": "Đây là khớp cán ức. Sụn sườn thứ hai nối vào xương ức ở mức này.",
+			"clinic": "Dễ sờ thấy, ở khoảng 5 cm dưới khuyết tĩnh mạch cảnh: các xương sườn được đếm bắt đầu từ xương sườn thứ hai, nằm ngay cạnh góc ức. Nó nằm ngang mức đĩa gian đốt sống giữa đốt sống ngực thứ tư và thứ năm, nơi khí quản chia đôi và cung động mạch chủ bắt đầu và kết thúc."
+		},
+		"body_of_sternum_body": {
+			"what": "Phần giữa dài, dẹt của xương ức, giữa cán xương ức và mỏm mũi kiếm.",
+			"does": "Cơ ngực lớn xuất phát từ mặt trước của nó và cơ ngang ngực từ mặt sau phần dưới. Các gờ ngang mờ ở mặt trước đánh dấu nơi bốn mảnh của nó đã dính liền."
+		},
+		"xiphoid_process_xiphoid_process": {
+			"what": "Đầu dưới nhỏ, mỏng, nhọn của xương ức, dưới thân xương ức. Ở người trẻ nó là sụn và hóa xương khi trưởng thành.",
+			"does": "Đường trắng và cơ thẳng bụng bám vào mặt trước của nó, và phần ức của cơ hoành bám vào mặt sau.",
+			"clinic": "Nó nằm ở khoảng ngang mức đốt sống ngực thứ chín hoặc thứ mười. Ép ngực được thực hiện ở phía trên nó: ấn vào nó có thể làm gãy rời nó."
+		},
+		"sixth_rib_head": {
+			"what": "Đầu hơi phình to của xương sườn ở phía cột sống. Nó mang hai mặt khớp nhỏ, một trên và một dưới, với một gờ (mào chỏm sườn) ở giữa.",
+			"does": "Diện khớp dưới tiếp khớp với thân đốt sống cùng số (ở đây là T6) và diện khớp trên với đốt sống phía trên (T5); mào được buộc vào đĩa gian đốt sống giữa hai đốt. Cùng nhau chúng tạo thành khớp chỏm sườn."
+		},
+		"sixth_rib_tubercle": {
+			"what": "Một u ở mặt sau xương sườn, nơi cổ gặp thân. Phần dưới trong của nó là một mặt khớp nhỏ hình bầu dục; phần trên ngoài gồ ghề.",
+			"does": "Diện khớp tiếp khớp với đỉnh mỏm ngang của đốt sống cùng số (ở đây là T6): khớp sườn mỏm ngang. Phần gồ ghề là chỗ bám của dây chằng sườn ngang ngoài."
+		},
+		"sixth_rib_neck": {
+			"what": "Đoạn xương sườn ngắn, dẹt giữa chỏm và củ. Nó nằm trước mỏm ngang của đốt sống.",
+			"does": "Các dây chằng sườn ngang buộc nó vào mỏm ngang của chính đốt sống của nó và của đốt sống phía trên."
+		},
+		"sixth_rib_costal_groove": {
+			"what": "Một rãnh nông chạy dọc mặt trong bờ dưới của thân xương sườn. Nó sâu nhất gần góc sườn và mờ dần về phía trước.",
+			"does": "Che chở tĩnh mạch, động mạch và thần kinh gian sườn (theo thứ tự đó từ trên xuống) trên đường chúng chạy vòng quanh lồng ngực.",
+			"clinic": "Kim hoặc ống dẫn lưu ngực được đưa vào ngay trên bờ trên của một xương sườn, để tránh các mạch máu và thần kinh nằm trong rãnh của xương sườn phía trên."
+		},
+		"sixth_rib_angle": {
+			"what": "Chỗ cách củ sườn vài centimet, nơi thân xương sườn gập mạnh ra trước. Đây là phần nằm sau nhất của xương sườn và được đánh dấu ở mặt ngoài bằng một đường chéo mờ.",
+			"does": "Cơ chậu sườn (cột ngoài cùng của cơ dựng sống) bám dọc theo đường của góc sườn.",
+			"clinic": "Xương sườn yếu nhất ngay phía trước góc sườn, nơi xảy ra phần lớn các trường hợp gãy xương sườn."
+		},
+		"sixth_rib_sternal_end": {
+			"what": "Đầu trước của xương sườn, tận cùng bằng một chén nhỏ hình bầu dục.",
+			"does": "Sụn sườn, phần nối xương sườn với xương ức, được gắn vào chén này."
+		},
+		"sixth_rib_shaft": {
+			"what": "Phần chính dài, mỏng, dẹt và cong của xương sườn, từ củ sườn tới đầu ức. Nó có một mặt ngoài và một mặt trong, một bờ trên tròn và một bờ dưới sắc.",
+			"does": "Các cơ gian sườn bám dọc bờ trên và bờ dưới của nó; cơ răng cưa trước và cơ chéo bụng ngoài xuất phát từ mặt ngoài của nó."
+		},
+		"first_rib_scalene_tubercle": {
+			"what": "Một củ nhỏ ở bờ trong xương sườn thứ nhất, ở đầu của gờ thấp ngăn cách hai rãnh trên mặt trên của xương.",
+			"does": "Cơ bậc thang trước, cơ chạy xuống từ các đốt sống cổ, bám tận vào đây.",
+			"clinic": "Nó là mốc phân chia giữa tĩnh mạch dưới đòn (phía trước cơ bậc thang trước) với động mạch dưới đòn và đám rối cánh tay (phía sau cơ này); một xương sườn thừa (xương sườn cổ) hoặc một cơ bậc thang bị căng có thể chèn ép chúng ở đây (hội chứng lối ra lồng ngực)."
+		},
+		"first_rib_groove_for_subclavian_artery": {
+			"what": "Một rãnh nông bắt chéo mặt trên xương sườn thứ nhất, ngay sau củ cơ bậc thang.",
+			"does": "Động mạch dưới đòn và thân dưới đám rối cánh tay vòng qua xương sườn ở đây, giữa cơ bậc thang trước (phía trước) và cơ bậc thang giữa (phía sau).",
+			"clinic": "Có thể ép động mạch vào xương sườn ở đây để làm chậm chảy máu từ cánh tay, bằng cách ấn xuống dưới và ra sau ở phía sau điểm giữa xương đòn."
+		},
+		"first_rib_groove_for_subclavian_vein": {
+			"what": "Một rãnh nông bắt chéo mặt trên xương sườn thứ nhất, phía trước củ cơ bậc thang.",
+			"does": "Tĩnh mạch dưới đòn bắt chéo xương sườn ở đây, phía trước cơ bậc thang trước, trên đường đi hợp với tĩnh mạch cảnh trong phía sau khớp ức đòn."
+		},
+		"frontal_bone_supraorbital_foramen": {
+			"what": "Một khuyết nhỏ (ở một số hộp sọ khép kín thành lỗ) trên bờ trên ổ mắt, ở khoảng một phần ba chiều dài bờ tính từ phía mũi.",
+			"does": "Thần kinh trên ổ mắt (một nhánh của thần kinh mắt, thuộc thần kinh sinh ba) và các mạch trên ổ mắt đi qua đây tới trán và da đầu.",
+			"clinic": "Ấn vào đây là một cách chuẩn để kiểm tra đáp ứng với kích thích đau; có thể gây tê thần kinh ở đây để làm tê vùng trán."
+		},
+		"frontal_bone_supraorbital_margin": {
+			"what": "Bờ trên cong, nhô rõ của ổ mắt, nơi trán quặt xuống thành trần hốc mắt. Ở phía ngoài, nó kết thúc ở mỏm gò má.",
+			"does": "Nó bảo vệ mắt từ phía trên; thần kinh và mạch trên ổ mắt bắt chéo qua nó tại khuyết hoặc lỗ trên ổ mắt."
+		},
+		"frontal_bone_zygomatic_process": {
+			"what": "Đầu ngoài khỏe của bờ trên ổ mắt, nhô xuống ở góc ngoài hốc mắt.",
+			"does": "Nó gặp mỏm trán của xương gò má ở đường khớp trán gò má, tạo nên vành ngoài của ổ mắt. Đường thái dương bắt đầu từ đây."
+		},
+		"frontal_bone_glabella": {
+			"what": "Vùng nhẵn, hơi nhô ở đường giữa trán, giữa hai cung mày và ngay trên gốc mũi.",
+			"does": "Nó là một mốc bề mặt hơn là chỗ bám: các số đo hộp sọ được lấy từ đây, và các xoang trán nằm trong xương phía sau nó.",
+			"clinic": "Gõ vào đây để kiểm tra phản xạ chớp mắt (nghiệm pháp gõ gian mày)."
+		},
+		"frontal_bone_superciliary_arch": {
+			"what": "Một gờ cong ngay trên bờ trên ổ mắt ở mỗi bên, nhô rõ nhất gần đường giữa, nơi hai cung được nối với nhau bởi gian mày.",
+			"does": "Nó nằm trên xoang trán. Nó thường nhô rõ hơn ở nam giới."
+		},
+		"frontal_bone_frontal_eminence": {
+			"what": "Chỗ phồng tròn của mặt ngoài ở mỗi bên, khoảng 3 cm trên bờ trên ổ mắt.",
+			"does": "Nó đánh dấu nơi xương ở bên đó bắt đầu cốt hóa. Nó tạo cho trán hình dáng tròn."
+		},
+		"frontal_bone_frontal_crest": {
+			"what": "Một gờ ở đường giữa mặt trong (mặt hướng về não), chạy lên từ lỗ tịt; lên cao hơn, nó mở ra thành rãnh xoang dọc trên.",
+			"does": "Liềm đại não, nếp màng cứng nằm giữa hai nửa não, bám vào đây."
+		},
+		"frontal_bone_orbital_part": {
+			"what": "Tấm nằm ngang mỏng ở mỗi bên, quặt ra sau từ bờ trên ổ mắt. Mặt dưới của nó là trần ổ mắt; mặt trên là một phần sàn hố sọ trước.",
+			"does": "Nó ngăn cách hốc mắt với thùy trán của não. Tuyến lệ nằm trong một hõm ở góc trước ngoài của nó, và ròng rọc của cơ chéo trên được gắn gần góc trước trong."
+		},
+		"frontal_bone_squamous_part": {
+			"what": "Tấm lớn, cong tạo nên trán và phần trước vòm sọ. Mặt ngoài của nó nhẵn; mặt trong lõm vào để chứa các thùy trán của não.",
+			"does": "Nó bảo vệ các thùy trán. Cơ trán và da đầu nằm trên nó, và nó gặp các xương đỉnh ở phía sau tại đường khớp vành."
+		},
+		"parietal_bone_parietal_foramen": {
+			"what": "Một lỗ nhỏ sát bờ dọc (bờ trên), cách góc trên sau của xương (điểm lambda) vài centimet về phía trước. Nó thường không có ở một hoặc cả hai bên.",
+			"does": "Một tĩnh mạch liên lạc đi qua lỗ này tới xoang dọc trên, đôi khi cùng với một nhánh nhỏ của động mạch chẩm."
+		},
+		"parietal_bone_squamous_suture": {
+			"what": "Phần giữa cong, vát của bờ dưới, được phần trai mỏng của xương thái dương chồng lên.",
+			"does": "Một khớp sợi giữa xương đỉnh và phần trai xương thái dương. Phía trước nó, bờ này gặp cánh lớn xương bướm (đường khớp bướm đỉnh); phía sau, gặp phần chũm của xương thái dương (đường khớp đỉnh chũm).",
+			"clinic": "Điểm pterion, nơi xương trán, xương đỉnh, xương bướm và xương thái dương gặp nhau ở đầu trước của đường khớp này, là phần mỏng nhất ở thành bên hộp sọ; động mạch màng não giữa chạy ngay bên trong nó."
+		},
+		"parietal_bone_coronal_suture": {
+			"what": "Bờ trước của xương đỉnh, nơi nó gặp xương trán. Đường khớp chạy ngang qua đỉnh hộp sọ từ bên này sang bên kia.",
+			"does": "Một khớp sợi giữa xương trán và hai xương đỉnh. Nó gặp đường khớp dọc tại điểm bregma, vị trí thóp trước ở trẻ sơ sinh.",
+			"clinic": "Thóp trước (“chỗ mềm”) thường đóng vào khoảng 18 tháng đến 2 tuổi."
+		},
+		"parietal_bone_sagittal_suture": {
+			"what": "Bờ trên của xương đỉnh, ở đường giữa hộp sọ, nơi nó gặp xương đỉnh bên kia. Đây là bờ dài nhất và có răng cưa sâu nhất.",
+			"does": "Một khớp sợi giữa hai xương đỉnh, chạy từ điểm bregma ở phía trước đến điểm lambda ở phía sau. Rãnh xoang dọc trên chạy dọc mặt trong của nó."
+		},
+		"parietal_bone_lambdoid_suture": {
+			"what": "Bờ sau của xương đỉnh, nơi nó gặp xương chẩm. Hai bên hợp lại tạo thành hình chữ lambda của tiếng Hy Lạp.",
+			"does": "Một khớp sợi giữa các xương đỉnh và xương chẩm. Nó gặp đường khớp dọc tại điểm lambda, vị trí thóp sau ở trẻ sơ sinh."
+		},
+		"parietal_bone_superior_temporal_line": {
+			"what": "Đường trên trong hai đường cong mờ uốn vòng từ trước ra sau ngang qua mặt ngoài, dưới ụ đỉnh. Nó nối tiếp đường thái dương của xương trán.",
+			"does": "Mạc thái dương, tấm màng dai phủ cơ thái dương, bám dọc theo nó."
+		},
+		"parietal_bone_inferior_temporal_line": {
+			"what": "Đường dưới trong hai đường cong ở mặt ngoài, khoảng 1 cm dưới đường trên và song song với nó. Ở phía sau, nó cong xuống dưới và ra trước về phía xương thái dương, nơi nó tiếp nối thành mào trên chũm.",
+			"does": "Nó đánh dấu giới hạn trên của nguyên ủy cơ thái dương, cơ làm khép hàm."
+		},
+		"parietal_bone_parietal_eminence": {
+			"what": "Phần phồng nhất của mặt ngoài, gần trung tâm, phía trên các đường thái dương.",
+			"does": "Nó đánh dấu nơi xương bắt đầu cốt hóa. Hộp sọ thường rộng nhất ở khoảng giữa hai ụ đỉnh."
+		},
+		"occipital_bone_hypoglossal_canal": {
+			"what": "Một đường hầm ngắn xuyên qua xương ngay trên mỗi lồi cầu chẩm. Lỗ trong của nó ở thành bên lỗ lớn; lỗ ngoài ở phía trước và phía ngoài lồi cầu.",
+			"does": "Thần kinh hạ thiệt (dây thần kinh sọ XII), dây vận động lưỡi, rời hộp sọ qua ống này."
+		},
+		"occipital_bone_occipital_condyle": {
+			"what": "Một mặt khớp nhẵn, hình bầu dục, lồi ở mặt dưới xương, ở mỗi bên lỗ lớn. Hai lồi cầu chụm lại về phía trước.",
+			"does": "Nó nằm trong mặt khớp trên của đốt đội (C1), tạo thành khớp đội chẩm, nơi đầu gật “có”."
+		},
+		"occipital_bone_jugular_notch": {
+			"what": "Một khuyết ở bờ trước của xương ở mỗi bên, phía ngoài lồi cầu chẩm và phía trong mỏm tĩnh mạch cảnh.",
+			"does": "Cùng với khuyết tương ứng của xương thái dương, nó tạo thành lỗ tĩnh mạch cảnh, qua đó tĩnh mạch cảnh trong và các dây thần kinh sọ IX, X và XI rời hộp sọ."
+		},
+		"occipital_bone_foramen_magnum": {
+			"what": "Lỗ lớn hình bầu dục ở sàn của xương, giữa hai lồi cầu chẩm, với phần nền ở phía trước và phần trai ở phía sau. Ở đây được đánh dấu là dải xương quanh lỗ.",
+			"does": "Thân não (hành não) đi qua lỗ này để trở thành tủy sống, cùng với các màng bọc của nó (màng não), các động mạch đốt sống, các động mạch tủy sống và rễ tủy của các thần kinh phụ.",
+			"clinic": "Áp lực trong sọ tăng có thể đẩy hạnh nhân tiểu não xuống qua lỗ này và chèn ép thân não (thoát vị hạnh nhân tiểu não)."
+		},
+		"occipital_bone_external_occipital_protuberance": {
+			"what": "Chỗ nhô ở đường giữa mặt ngoài, khoảng giữa đỉnh xương và lỗ lớn. Đỉnh của nó được gọi là điểm inion.",
+			"does": "Dây chằng gáy và cơ thang bám vào đây."
+		},
+		"occipital_bone_internal_occipital_protuberance": {
+			"what": "Điểm nhô ở giữa mặt trong (mặt hướng về não), nơi bốn nhánh của gờ hình chữ thập (lồi chữ thập) gặp nhau. Nó nằm đối diện ụ chẩm ngoài.",
+			"does": "Các xoang tĩnh mạch màng cứng gặp nhau ở đây (hội lưu các xoang), và liềm đại não cùng lều tiểu não bám quanh nó."
+		},
+		"occipital_bone_external_occipital_crest": {
+			"what": "Gờ ở đường giữa mặt ngoài chạy xuống từ ụ chẩm ngoài tới phía sau lỗ lớn. Nó còn được gọi là đường gáy giữa.",
+			"does": "Dây chằng gáy, dải chắc ở đường giữa sau cổ, bám vào đây."
+		},
+		"occipital_bone_superior_nuchal_line": {
+			"what": "Một gờ cong chạy sang bên từ ụ chẩm ngoài ở mỗi bên. Nó ngăn cách phần trên của mặt ngoài, được da đầu phủ, với phần dưới gồ ghề, nơi các cơ cổ bám.",
+			"does": "Cơ thang bám vào một phần ba trong của nó, còn cơ ức đòn chũm, cơ gối đầu và bụng chẩm của cơ chẩm trán bám vào phần ngoài."
+		},
+		"occipital_bone_inferior_nuchal_line": {
+			"what": "Một gờ mờ hơn chạy sang bên từ giữa mào chẩm ngoài ở mỗi bên, dưới đường gáy trên, rồi cong ra trước.",
+			"does": "Cơ thẳng đầu sau lớn và cơ thẳng đầu sau bé bám vào đường này và phần xương bên dưới; cơ bán gai đầu và cơ chéo đầu trên bám giữa đường này và đường gáy trên."
+		},
+		"occipital_bone_groove_for_transverse_sinus": {
+			"what": "Một rãnh rộng, nông ở mặt trong chạy sang bên từ ụ chẩm trong ở mỗi bên, giữa hõm chứa đại não ở trên và hõm chứa tiểu não ở dưới.",
+			"does": "Xoang ngang, một kênh tĩnh mạch lớn trong màng cứng dẫn máu từ não về, nằm trong rãnh này; lều tiểu não bám vào hai bờ rãnh."
+		},
+		"occipital_bone_basilar_part": {
+			"what": "Thanh xương dày có bốn cạnh ở phía trước lỗ lớn, dốc lên trên và ra trước để nối với thân xương bướm.",
+			"does": "Mặt trên của nó (một phần của dốc nền) đỡ thân não. Ở mặt dưới, củ hầu là chỗ neo thành sau họng, và cơ dài đầu cùng cơ thẳng đầu trước bám vào đây."
+		},
+		"occipital_bone_squamous_part": {
+			"what": "Tấm lớn, cong ở trên và sau lỗ lớn, tạo nên phía sau và phần dưới phía sau của hộp sọ.",
+			"does": "Mặt trong của nó chứa các thùy chẩm của đại não ở trên và tiểu não ở dưới; mặt ngoài mang các đường gáy, nơi các cơ sau cổ bám. Nó gặp các xương đỉnh ở đường khớp lambda."
+		},
+		"temporal_bone_stylomastoid_foramen": {
+			"what": "Lỗ nhỏ ở mặt dưới xương, giữa gốc mỏm trâm và mỏm chũm.",
+			"does": "Thần kinh mặt (dây thần kinh sọ VII) rời hộp sọ qua lỗ này; động mạch trâm chũm đi vào."
+		},
+		"temporal_bone_carotid_canal": {
+			"what": "Một đường hầm xuyên qua phần đá. Lỗ dưới tròn của nó ở mặt dưới, phía trước hố tĩnh mạch cảnh; sau đó nó gập ra trước và vào trong để mở ra ở đỉnh phần đá.",
+			"does": "Động mạch cảnh trong, cùng mạng lưới thần kinh giao cảm của nó, đi vào hộp sọ qua ống này."
+		},
+		"temporal_bone_jugular_fossa": {
+			"what": "Hõm sâu ở mặt dưới phần đá, ngay sau lỗ dưới của ống động mạch cảnh.",
+			"does": "Chứa hành ở đầu trên tĩnh mạch cảnh trong. Cùng với xương chẩm phía sau, nó tạo thành lỗ tĩnh mạch cảnh."
+		},
+		"temporal_bone_internal_acoustic_meatus": {
+			"what": "Lỗ gần giữa mặt sau phần đá, hướng vào trong hộp sọ.",
+			"does": "Thần kinh mặt (VII) và thần kinh tiền đình ốc tai (VIII, thính giác và thăng bằng) đi qua đây cùng với động mạch mê đạo.",
+			"clinic": "U bao sợi thần kinh tiền đình (u dây thần kinh thính giác) phát triển ở đây và chèn ép các dây thần kinh này: mất thính lực một bên."
+		},
+		"temporal_bone_external_acoustic_meatus": {
+			"what": "Lỗ tròn ở mặt bên xương, phía sau hố hàm dưới và phía trước mỏm chũm, cùng với ống ngắn dẫn vào trong từ lỗ đó.",
+			"does": "Dẫn âm thanh tới màng nhĩ, màng này đóng đầu trong của ống. Phần sụn của ống tai được gắn vào vành của nó."
+		},
+		"temporal_bone_styloid_process": {
+			"what": "Gai mảnh hướng xuống dưới và ra trước từ mặt dưới xương, ngay dưới ống tai.",
+			"does": "Ba cơ (cơ trâm móng, cơ trâm lưỡi, cơ trâm hầu) và hai dây chằng (dây chằng trâm móng, dây chằng trâm hàm) treo từ mỏm này."
+		},
+		"temporal_bone_mastoid_notch": {
+			"what": "Rãnh ở mặt trong của mỏm chũm, nhìn thấy từ phía dưới.",
+			"does": "Bụng sau cơ hai bụng xuất phát từ đây."
+		},
+		"temporal_bone_mastoid_process": {
+			"what": "Khối xương hình nón nhô xuống dưới phía sau ống tai.",
+			"does": "Cơ ức đòn chũm, cơ gối đầu và cơ dài nhất đầu bám vào đây. Bên trong nó có các tế bào khí chũm như tổ ong, thông với tai giữa.",
+			"clinic": "Nhiễm trùng tai giữa có thể lan vào các tế bào khí chũm (viêm xương chũm)."
+		},
+		"temporal_bone_articular_tubercle": {
+			"what": "Gờ tròn ở mặt dưới gốc mỏm gò má, tạo nên bờ trước của hố hàm dưới.",
+			"does": "Khi há miệng rộng, chỏm xương hàm dưới trượt ra trước khỏi hố lên gờ này.",
+			"clinic": "Khi trật khớp hàm, chỏm xương hàm dưới đã trượt ra trước củ khớp và không thể trở lại."
+		},
+		"temporal_bone_mandibular_fossa": {
+			"what": "Hõm nhẵn ở mặt dưới xương, bên dưới gốc mỏm gò má và ngay trước ống tai.",
+			"does": "Chỏm (lồi cầu) xương hàm dưới nằm trong hố này: cùng nhau chúng tạo thành khớp thái dương hàm."
+		},
+		"temporal_bone_zygomatic_process": {
+			"what": "Thanh dài chạy ra trước từ phần dưới của phần trai, ngay trước lỗ tai.",
+			"does": "Đầu của nó nối với xương gò má để hoàn chỉnh cung gò má. Cơ cắn (một cơ nhai) xuất phát từ bờ dưới của cung."
+		},
+		"temporal_bone_tympanic_part": {
+			"what": "Tấm cong ở dưới phần trai và trước mỏm chũm, bao quanh ống tai.",
+			"does": "Tạo nên thành trước, sàn và một phần thành sau của ống tai xương, và thành sau của hố hàm dưới. Bờ dưới của nó bao lấy gốc mỏm trâm."
+		},
+		"temporal_bone_petrous_part": {
+			"what": "Khối xương hình tháp rất đặc chạy ra trước và vào trong từ vùng tai vào nền sọ, giữa xương bướm và xương chẩm.",
+			"does": "Chứa tai giữa và tai trong. Gờ trên của nó ngăn cách hố sọ giữa và hố sọ sau."
+		},
+		"temporal_bone_squamous_part": {
+			"what": "Tấm mỏng, dẹt hình quạt tạo nên thành bên hộp sọ phía trên tai.",
+			"does": "Cơ thái dương (một cơ nhai) xuất phát từ mặt ngoài của nó. Bờ trên của nó chồng lên xương đỉnh ở đường khớp trai."
+		},
+		"sphenoid_bone_posterior_clinoid_process": {
+			"what": "U nhỏ ở mỗi góc trên của lưng yên.",
+			"does": "Bờ bám của lều tiểu não được gắn vào đây."
+		},
+		"sphenoid_bone_anterior_clinoid_process": {
+			"what": "U hướng ra sau ở đầu trong bờ sau của mỗi cánh nhỏ, ngay cạnh ống thị giác.",
+			"does": "Bờ tự do của lều tiểu não (tấm màng cứng giữa đại não và tiểu não) bám vào đây."
+		},
+		"sphenoid_bone_tuberculum_sellae": {
+			"what": "Gờ thấp chạy ngang đường giữa, tạo nên thành trước của hố yên, ngay sau rãnh giao thoa thị giác.",
+			"does": "Đánh dấu bờ trước của hố tuyến yên; hoành yên (mái màng cứng phủ trên tuyến yên) bám vào đây."
+		},
+		"sphenoid_bone_optic_canal": {
+			"what": "Ống tròn ngắn ở gốc mỗi cánh nhỏ, cạnh phía trước thân xương, dẫn ra trước vào ổ mắt.",
+			"does": "Thần kinh thị giác (dây thần kinh sọ II) và động mạch mắt đi qua ống này."
+		},
+		"sphenoid_bone_foramen_rotundum": {
+			"what": "Lỗ tròn ở phần trước trong của cánh lớn, ngay dưới đầu trong của khe ổ mắt trên. Đây là lỗ đầu tiên trong ba lỗ xếp thành hàng.",
+			"does": "Thần kinh hàm trên (V2) đi ra trước qua lỗ này tới hố chân bướm khẩu cái."
+		},
+		"sphenoid_bone_foramen_spinosum": {
+			"what": "Lỗ tròn nhỏ ngay phía sau và phía ngoài lỗ bầu dục, ở góc sau của cánh lớn, phía trước gai xương bướm.",
+			"does": "Động mạch màng não giữa đi vào hộp sọ qua lỗ này.",
+			"clinic": "Một cú đánh vào thái dương có thể làm rách động mạch màng não giữa: máu tụ ngoài màng cứng."
+		},
+		"sphenoid_bone_foramen_ovale": {
+			"what": "Lỗ lớn hình bầu dục ở cánh lớn, phía sau và phía ngoài lỗ tròn.",
+			"does": "Thần kinh hàm dưới (V3) rời hộp sọ qua lỗ này, cùng với động mạch màng não phụ."
+		},
+		"sphenoid_bone_superior_orbital_fissure": {
+			"what": "Khe dài giữa cánh nhỏ ở trên và cánh lớn ở dưới, mở từ hố sọ giữa vào ổ mắt.",
+			"does": "Các dây thần kinh vận động nhãn cầu (thần kinh vận nhãn III, thần kinh ròng rọc IV, thần kinh vận nhãn ngoài VI), các nhánh của thần kinh mắt (V1) và tĩnh mạch mắt trên đi qua khe này."
+		},
+		"sphenoid_bone_dorsum_sellae": {
+			"what": "Tấm xương vuông dựng đứng phía sau hố yên, tạo nên thành sau của hố.",
+			"does": "Các góc trên của nó là các mỏm yên sau. Mặt sau của nó dốc xuống về phía xương chẩm, là phần trên của dốc nền."
+		},
+		"sphenoid_bone_sella_turcica": {
+			"what": "Hõm hình yên ngựa ở giữa mặt trên của thân xương, giữa củ yên ở phía trước và lưng yên ở phía sau.",
+			"does": "Phần sâu nhất của nó, hố tuyến yên, chứa tuyến yên.",
+			"clinic": "U tuyến yên làm hố yên rộng ra và có thể chèn ép giao thoa thị giác nằm ngay phía trên và phía trước nó."
+		},
+		"sphenoid_bone_pterygoid_hamulus": {
+			"what": "Móc nhỏ ở đầu dưới mảnh trong chân bướm.",
+			"does": "Gân cơ căng màn hầu (cơ làm căng khẩu cái mềm) vòng quanh móc này như quanh một ròng rọc."
+		},
+		"sphenoid_bone_medial_pterygoid_plate": {
+			"what": "Tấm ở trong, hẹp hơn và dài hơn, trong hai tấm buông xuống từ chỗ nối giữa thân và cánh lớn; ở dưới nó kết thúc bằng móc chân bướm.",
+			"does": "Tạo nên thành bên của phần sau ổ mũi. Cơ khít hầu trên bám vào bờ sau của nó."
+		},
+		"sphenoid_bone_lateral_pterygoid_plate": {
+			"what": "Tấm ở ngoài, rộng và mỏng, trong hai tấm buông xuống dưới cánh lớn, hơi xoay ra ngoài.",
+			"does": "Cả hai cơ chân bướm xuất phát từ tấm này: cơ chân bướm ngoài từ mặt ngoài và cơ chân bướm trong từ mặt trong của nó."
+		},
+		"sphenoid_bone_lesser_wing": {
+			"what": "Tấm mỏng hình tam giác nhô sang bên từ phần trước trên của thân xương ở mỗi bên.",
+			"does": "Tạo nên phần sau trần ổ mắt và bờ sau của hố sọ trước; khe ổ mắt trên nằm dưới nó."
+		},
+		"sphenoid_bone_greater_wing": {
+			"what": "Tấm lớn, cong vươn ra ngoài và lên trên từ mỗi bên thân xương.",
+			"does": "Tạo nên một phần sàn hố sọ giữa, phần sau thành bên của ổ mắt, và một phần thành bên hộp sọ ở thái dương."
+		},
+		"sphenoid_bone_body": {
+			"what": "Phần trung tâm hình khối lập phương của xương, ở đường giữa, từ đó các cánh và các mỏm chân bướm mọc ra.",
+			"does": "Nó rỗng: chứa hai xoang bướm. Hố yên nằm ở mặt trên của nó.",
+			"clinic": "Phẫu thuật viên tiếp cận tuyến yên qua mũi và xoang bướm (đường qua xoang bướm)."
+		},
+		"ethmoid_bone_crista_galli": {
+			"what": "Mào dựng đứng hình tam giác ở đường giữa trên đỉnh xương sàng, nhô lên vào khoang sọ giữa hai nửa của mảnh sàng.",
+			"does": "Liềm đại não, nếp màng cứng nằm giữa hai bán cầu đại não, bám vào đây."
+		},
+		"ethmoid_bone_cribriform_plate": {
+			"what": "Tấm nằm ngang hẹp ở mỗi bên mào gà, tạo nên trần ổ mũi và một phần sàn hố sọ trước. Ở người sống, nó bị nhiều lỗ nhỏ xuyên thủng (không được dựng trên mô hình này).",
+			"does": "Các sợi của thần kinh khứu giác (dây thần kinh ngửi) đi lên qua các lỗ của nó từ mũi tới hành khứu, nằm trên mảnh này.",
+			"clinic": "Gãy ở đây có thể làm đứt các sợi khứu giác (mất khứu giác) và làm dịch não tủy rò vào mũi."
+		},
+		"ethmoid_bone_perpendicular_plate": {
+			"what": "Tấm mỏng, dẹt buông xuống ở đường giữa từ mặt dưới mảnh sàng.",
+			"does": "Nó tạo nên phần trên của vách mũi, bức vách ngăn hai nửa mũi; ở phía dưới và phía sau nó gặp xương lá mía, ở phía trước gặp sụn vách mũi."
+		},
+		"ethmoid_bone_orbital_plate": {
+			"what": "Tấm nhẵn, thuôn dài tạo nên mặt ngoài của mỗi mê đạo sàng (khối bên).",
+			"does": "Nó tạo nên phần lớn thành trong của ổ mắt và che phủ các tế bào khí sàng.",
+			"clinic": "Nó mỏng đến mức dễ vỡ trong các chấn thương ổ mắt, và nhiễm trùng các tế bào sàng có thể lan qua nó vào ổ mắt."
+		},
+		"ethmoid_bone_superior_nasal_concha": {
+			"what": "Tấm cong nhỏ ở phần trên sau mặt trong của mỗi mê đạo, phía trên xoăn mũi giữa và được ngăn cách với nó bằng một khe, ngách mũi trên.",
+			"does": "Nó nhô vào phần trên cùng của ổ mũi; các tế bào sàng sau dẫn lưu vào ngách mũi trên bên dưới nó."
+		},
+		"ethmoid_bone_middle_nasal_concha": {
+			"what": "Tấm dài, cuộn chiếm phần lớn mặt trong của mỗi mê đạo và buông xuống từ đó với một bờ dưới tự do.",
+			"does": "Nó nhô vào ổ mũi, làm tăng diện tích bề mặt làm ấm và làm ẩm không khí; khoảng dưới nó là ngách mũi giữa, nơi xoang trán, xoang hàm trên và các tế bào sàng trước và giữa dẫn lưu vào."
+		},
+		"maxilla_infraorbital_foramen": {
+			"what": "Lỗ ở mặt trước thân xương, ngay dưới bờ dưới ổ mắt.",
+			"does": "Thần kinh và mạch dưới ổ mắt đi ra ở đây để chi phối và cấp máu cho mi dưới, mặt bên mũi, má và môi trên."
+		},
+		"maxilla_anterior_nasal_spine": {
+			"what": "Mỏm xương nhỏ nhô ra trước ở đường giữa, ở đáy lỗ mũi trước; mỗi xương hàm trên tạo nên một nửa của nó.",
+			"does": "Sụn vách mũi bám vào đây."
+		},
+		"maxilla_incisive_fossa": {
+			"what": "Một hõm nông ở mặt trước xương hàm trên, ngay trên các ổ răng cửa, giữa các ổ này và gò răng nanh (gờ dọc trên chân răng nanh). Một số sách cũng dùng tên này cho hố ở vòm miệng ngay sau các răng cửa, nơi ống răng cửa mở ra; hố đó không được đánh dấu ở đây.",
+			"does": "Cơ hạ vách mũi, một cơ nhỏ kéo chóp mũi xuống, xuất phát từ đây; một bó nhỏ của cơ vòng miệng (cơ của môi) bám ngay bên dưới nó."
+		},
+		"maxilla_palatine_process": {
+			"what": "Tấm nằm ngang chạy từ thân xương về phía đường giữa, nơi nó gặp mỏm tương ứng của xương hàm trên bên kia.",
+			"does": "Hai mỏm khẩu cái tạo nên ba phần tư trước của khẩu cái cứng: vòm miệng ở dưới và sàn ổ mũi ở trên. Ở phía sau, mỗi mỏm gặp mảnh ngang của xương khẩu cái.",
+			"clinic": "Nếu hai mỏm không dính liền trước khi sinh, kết quả là hở hàm ếch."
+		},
+		"maxilla_alveolar_process": {
+			"what": "Gờ dày, cong dọc đáy xương hàm trên, chứa các ổ răng (huyệt răng) của các răng ở hàm trên.",
+			"does": "Nó giữ tám răng trên ở bên của nó. Cơ mút xuất phát từ mặt ngoài của nó, cạnh các răng hàm lớn.",
+			"clinic": "Giống như phần huyệt răng của xương hàm dưới, nó bị tiêu dần sau khi mất răng."
+		},
+		"maxilla_frontal_process": {
+			"what": "Tấm khỏe nhô lên từ thân xương cạnh mũi, giữa xương mũi ở phía trước và xương lệ ở phía sau, lên tới xương trán.",
+			"does": "Nó tạo nên một phần mặt bên mũi và vành trong của ổ mắt; dây chằng mi trong và một phần cơ vòng mắt bám vào nó."
+		},
+		"maxilla_zygomatic_process": {
+			"what": "Mỏm gồ ghề hình tam giác ở mặt ngoài thân xương, nơi mặt trước, mặt sau và mặt ổ mắt của thân gặp nhau.",
+			"does": "Nó nối với xương gò má (xương má)."
+		},
+		"maxilla_orbital_surface": {
+			"what": "Mặt trên nhẵn, hình tam giác của thân xương.",
+			"does": "Nó tạo nên phần lớn sàn ổ mắt. Rãnh dưới ổ mắt, rãnh dẫn thần kinh và mạch dưới ổ mắt ra trước tới lỗ dưới ổ mắt, chạy ngang qua mặt này.",
+			"clinic": "Tấm mỏng này là phần bị vỡ trong gãy ổ mắt kiểu “blow-out”."
+		},
+		"maxilla_body": {
+			"what": "Phần trung tâm, gần hình tháp của xương hàm trên, từ đó bốn mỏm nhô ra. Nó rỗng.",
+			"does": "Nó chứa xoang hàm trên, xoang lớn nhất trong các xoang khí cạnh mũi; các mặt của nó hướng về má, ổ mắt, ổ mũi và hố dưới thái dương."
+		},
+		"zygomatic_bone_frontal_process": {
+			"what": "Nhánh dày chạy lên từ thân xương, dọc mặt ngoài ổ mắt.",
+			"does": "Nó gặp mỏm gò má của xương trán ở trên và cánh lớn xương bướm ở phía sau, và tạo nên vành ngoài cùng một phần thành ngoài của ổ mắt."
+		},
+		"zygomatic_bone_temporal_process": {
+			"what": "Nhánh chạy ra sau từ thân xương gò má, kết thúc bằng một bờ vát có răng cưa.",
+			"does": "Nó gặp mỏm gò má của xương thái dương; cùng nhau chúng tạo nên cung gò má, thanh xương mà bạn có thể sờ thấy giữa má và tai. Cơ cắn xuất phát từ bờ dưới của nó."
+		},
+		"zygomatic_bone_body": {
+			"what": "Phần trung tâm có bốn góc của xương, tạo nên gò má. Góc trước dưới của nó vươn ra trước và vào trong để nối với xương hàm trên.",
+			"does": "Cơ gò má lớn và cơ gò má bé xuất phát từ mặt ngoài (mặt má) của nó; các mặt trong của nó tạo nên một phần sàn và thành ngoài ổ mắt, cùng một phần thành hố thái dương."
+		},
+		"palatine_bone_perpendicular_plate": {
+			"what": "Tấm mỏng, dựng đứng nhô lên từ bờ ngoài mảnh ngang, áp vào mặt sau xương hàm trên.",
+			"does": "Nó tạo nên phần sau thành ngoài ổ mũi; mặt ngoài của nó hoàn chỉnh ống dẫn thần kinh và mạch khẩu cái lớn xuống khẩu cái. Mỏm ổ mắt và mỏm bướm nằm trên bờ trên của nó."
+		},
+		"palatine_bone_horizontal_plate": {
+			"what": "Tấm phẳng, có bốn cạnh ở đáy xương khẩu cái hình chữ L, vươn tới đường giữa, nơi nó gặp mảnh tương ứng bên kia.",
+			"does": "Hai mảnh ngang tạo nên một phần tư sau của khẩu cái cứng, phía sau các mỏm khẩu cái của xương hàm trên: vòm miệng ở dưới, sàn mũi ở trên. Khẩu cái mềm treo từ bờ sau tự do của nó."
+		},
+		"mandible_lingula": {
+			"what": "Lưỡi xương nhỏ ở bờ trước lỗ hàm dưới, che một phần lỗ.",
+			"does": "Dây chằng bướm hàm bám vào đây."
+		},
+		"mandible_mandibular_foramen": {
+			"what": "Lỗ gần giữa mặt trong của ngành xương hàm dưới; nó dẫn vào ống hàm dưới bên trong xương.",
+			"does": "Thần kinh và mạch huyệt răng dưới đi vào đây để chi phối và cấp máu cho các răng ở hàm dưới.",
+			"clinic": "Nha sĩ gây tê các răng ở hàm dưới bằng cách tiêm thuốc tê cạnh lỗ này (gây tê thần kinh huyệt răng dưới)."
+		},
+		"mandible_mental_foramen": {
+			"what": "Lỗ ở mặt ngoài thân xương, dưới răng tiền hàm thứ hai, khoảng giữa bờ trên và bờ dưới.",
+			"does": "Thần kinh và mạch cằm rời ống hàm dưới ở đây để chi phối và cấp máu cho cằm và môi dưới."
+		},
+		"mandible_mandibular_notch": {
+			"what": "Chỗ lõm cong ở bờ trên của ngành, giữa mỏm vẹt ở phía trước và mỏm lồi cầu ở phía sau.",
+			"does": "Thần kinh và mạch của cơ cắn (thần kinh và mạch cơ cắn) bắt chéo qua khuyết này để tới cơ."
+		},
+		"mandible_mylohyoid_line": {
+			"what": "Một gờ ở mặt trong thân xương, chạy từ đường giữa gần bờ dưới lên trên và ra sau tới ngay sau răng hàm lớn cuối cùng.",
+			"does": "Cơ hàm móng, cơ tạo nên sàn miệng, xuất phát dọc theo gờ này. Nó ngăn cách hõm chứa tuyến dưới lưỡi ở trên với hõm chứa tuyến dưới hàm ở dưới."
+		},
+		"mandible_oblique_line": {
+			"what": "Một gờ mờ ở mặt ngoài thân xương, chạy từ bờ trước của ngành xuống dưới và ra trước, dưới lỗ cằm, về phía củ cằm. Mô hình này chỉ thể hiện phần sau của nó, dưới các răng hàm lớn, nơi gờ nổi rõ; xa hơn về phía trước, nó mờ dần vào phần xương nhẵn.",
+			"does": "Cơ hạ góc miệng và cơ hạ môi dưới xuất phát từ đây."
+		},
+		"mandible_alveolar_process": {
+			"what": "Phần trên của thân xương: gờ xương chứa các ổ răng (huyệt răng) của các răng ở hàm dưới.",
+			"does": "Nó giữ mười sáu răng ở hàm dưới. Cơ mút xuất phát từ mặt ngoài của nó, cạnh các răng hàm lớn.",
+			"clinic": "Khi mất răng, phần huyệt răng bị tiêu dần và thân xương hàm mất chiều cao."
+		},
+		"mandible_mental_protuberance": {
+			"what": "Vùng nhô cao hình tam giác ở đường giữa phía trước xương hàm dưới; các góc ở đáy của nó là các củ cằm.",
+			"does": "Nó tạo nên cằm. Các cơ cằm xuất phát ngay phía trên và hai bên nó."
+		},
+		"mandible_condylar_process": {
+			"what": "Mỏm phía sau trong hai mỏm ở đỉnh ngành: một chỏm tròn (lồi cầu) trên một cổ hẹp hơn.",
+			"does": "Chỏm nằm trong hố hàm dưới của xương thái dương để tạo thành khớp thái dương hàm (TMJ). Cơ chân bướm ngoài bám tận vào mặt trước của cổ.",
+			"clinic": "Cổ lồi cầu là một trong những vị trí gãy thường gặp nhất của xương hàm dưới."
+		},
+		"mandible_coronoid_process": {
+			"what": "Mỏm mỏng hình tam giác ở phía trước đỉnh ngành, phía trước khuyết hàm dưới.",
+			"does": "Cơ thái dương, cơ làm khép hàm, bám tận vào đỉnh, các bờ và mặt trong của mỏm này."
+		},
+		"mandible_angle": {
+			"what": "Góc nơi bờ dưới của thân gặp bờ sau của ngành.",
+			"does": "Cơ cắn bám vào mặt ngoài của nó và cơ chân bướm trong bám vào mặt trong; dây chằng trâm hàm bám ở giữa hai cơ."
+		},
+		"mandible_ramus": {
+			"what": "Tấm xương dẹt, dựng đứng ở phía sau xương hàm dưới ở mỗi bên, nhô lên từ thân tới hai mỏm.",
+			"does": "Cơ cắn bám tận vào phần lớn mặt ngoài của nó và cơ chân bướm trong vào phần dưới mặt trong; lỗ hàm dưới mở ra ở mặt trong."
+		},
+		"mandible_body": {
+			"what": "Phần nằm ngang, hình móng ngựa của xương hàm dưới, dưới phần huyệt răng và phía trước hai ngành.",
+			"does": "Bờ dưới (nền) của nó có thể sờ thấy dọc theo đường viền hàm. Các cơ của cằm và môi dưới cùng bụng trước cơ hai bụng bám vào nó."
+		},
+		"hyoid_bone_lesser_horn": {
+			"what": "Mỏm nhỏ hình nón hướng lên trên và ra sau từ chỗ thân gặp mỗi sừng lớn.",
+			"does": "Dây chằng trâm móng, chạy xuống từ mỏm trâm của xương thái dương, bám vào đỉnh của nó."
+		},
+		"hyoid_bone_greater_horn": {
+			"what": "Thanh dài, mảnh chạy ra sau (và hơi lên trên) từ mỗi đầu của thân, kết thúc bằng một u nhỏ (củ).",
+			"does": "Cơ móng lưỡi và cơ khít hầu giữa xuất phát từ nó; củ ở đầu nó là chỗ bám của dây chằng giáp móng bên."
+		},
+		"hyoid_bone_body": {
+			"what": "Thanh trung tâm, gần hình chữ nhật của xương móng hình chữ U; mặt trước lồi của nó hướng ra trước và hơi lên trên.",
+			"does": "Cơ cằm móng và cơ hàm móng bám vào mặt trước của nó từ phía trên, cơ ức móng và cơ vai móng từ phía dưới; màng giáp móng treo từ thân xương.",
+			"clinic": "Xương móng không khớp với xương nào khác: nó được treo bởi các cơ và dây chằng. Gãy xương móng ở người lớn gợi ý bị bóp cổ."
+		},
+		"hip_bone_ilium": {
+			"what": "Xương lớn nhất trong ba xương dính liền thành xương chậu: gồm cánh chậu (ala) rộng ở trên và một thân dày tạo nên hai phần năm trên của ổ cối.",
+			"does": "Các cơ mông xuất phát từ mặt ngoài của nó, cơ chậu từ mặt trong; ở phía sau, nó gặp xương cùng ở khớp cùng chậu.",
+			"clinic": "Ở trẻ em, ba xương được nối với nhau bằng sụn (sụn ba chạc hình chữ Y trong ổ cối) và bắt đầu dính liền thành một vào giữa tuổi thiếu niên."
+		},
+		"hip_bone_pubis": {
+			"what": "Phần trước của xương chậu: gồm một thân gặp thân bên kia ở khớp mu, một ngành trên chạy lên tới ổ cối (tạo nên một phần năm trước của ổ cối) và một ngành dưới chạy xuống tới xương ngồi.",
+			"does": "Các cơ khép đùi xuất phát từ nó; dây chằng bẹn kết thúc ở củ mu của nó."
+		},
+		"hip_bone_ischium": {
+			"what": "Phần dưới sau của xương chậu: gồm một thân tạo nên hai phần năm dưới sau của ổ cối, và một ngành cong ra trước dưới lỗ bịt để gặp xương mu.",
+			"does": "Khi ngồi, sức nặng cơ thể dồn lên ụ ngồi của nó, nơi nhóm cơ đùi sau xuất phát. Gai ngồi của nó ngăn cách khuyết ngồi lớn và khuyết ngồi bé."
+		},
+		"hip_bone_acetabulum": {
+			"what": "Ổ sâu hình chén ở mặt ngoài xương chậu, hướng sang bên, ra trước và xuống dưới. Cả ba xương gặp nhau tại đây: xương cánh chậu ở trên, xương ngồi ở sau và dưới, xương mu ở trước.",
+			"does": "Nó chứa chỏm xương đùi: khớp hông. Chỉ diện nguyệt hình móng ngựa của nó có sụn phủ; hố ở giữa chứa mỡ và dây chằng chỏm đùi."
+		},
+		"vertebra_pedicle": {
+			"what": "Thanh ngắn ở mỗi bên nối cung với phía sau thân đốt. Nó tạo nên thành bên của lỗ đốt sống, và các khuyết ở trên và dưới nó tạo nên các lỗ gian đốt sống."
+		},
+		"vertebra_vertebral_foramen": {
+			"what": "Lỗ phía sau thân đốt, được thân, các cuống và các mảnh bao quanh: hình tam giác ở cổ và thắt lưng, nhỏ và tròn ở vùng ngực. Lỗ đốt sống của tất cả các đốt sống xếp thẳng hàng tạo thành ống sống."
+		},
+		"vertebra_spinous_process": {
+			"what": "Mỏm nhô ra sau ở đường giữa từ chỗ hai mảnh gặp nhau. Ở cổ, nó ngắn với đỉnh chẻ đôi; ở vùng ngực, nó dài và dốc mạnh xuống dưới; ở thắt lưng, nó dày và đầu vuông."
+		},
+		"vertebra_superior_articular_process": {
+			"what": "Mỏm ở mỗi bên nhô lên từ chỗ nối giữa cuống và mảnh. Mặt khớp (diện khớp) của nó tiếp khớp với mỏm khớp dưới của đốt sống phía trên, tạo thành một khớp mỏm khớp."
+		},
+		"vertebra_inferior_articular_process": {
+			"what": "Mỏm ở mỗi bên nhô xuống từ phần ngoài dưới của cung. Mặt khớp (diện khớp) của nó tiếp khớp với mỏm khớp trên của đốt sống phía dưới, tạo thành một khớp mỏm khớp."
+		},
+		"vertebra_transverse_process": {
+			"what": "Mỏm nhô sang bên ở mỗi bên đốt sống. Ở cổ, nó có lỗ ngang xuyên qua; ở phần lớn các đốt sống ngực, đỉnh của nó tiếp khớp với một xương sườn; ở thắt lưng, nó dài và mảnh."
+		},
+		"vertebra_lamina": {
+			"what": "Tấm dẹt ở mỗi bên phía sau cung, chạy từ các mỏm khớp tới mỏm gai. Hai mảnh gặp nhau ở đường giữa và khép kín lỗ đốt sống ở phía sau."
+		},
+		"vertebra_body": {
+			"what": "Khối xương ở phía trước một đốt sống, dính với các đĩa gian đốt sống ở trên và dưới. Thân đốt lớn dần từ cổ xuống thắt lưng, theo mức tăng của sức nặng mà chúng chịu."
+		}
+	}
+}

@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "Hjärtat och blodkärlen i 3D. Dra för att vrida, scrolla eller nyp för att zooma, klicka på ett kärl för att välja det.",
+		"loading_name": "Hjärta och kärl",
+		"sub": "Lär dig hjärtat och dess kärl",
+		"review_hint": "Klicka på valfritt kärl för att se dess namn.",
+		"voice_title": "Röstkommandon (V), bara på engelska. Säg ett område, till exempel ”heart”, ”left arm”, ”head” eller ”whole body”.",
+		"layer_2": "Artärer",
+		"layer_3": "Klaffar",
+		"layer_1_title": "Artärer, vener och hjärtat",
+		"layer_2_title": "Dölj venerna: artärerna och hjärtväggen",
+		"layer_3_title": "Dölj kärlen och hjärtväggen: klaffarna och papillarmusklerna inuti",
+		"xray_title": "Se genom allt och klicka på kärlet under (X)",
+		"peel_title": "Klicka på ett kärl för att dölja det och se vad som löper under. Skift-klick gör samma sak.",
+		"bones_title": "Visa eller dölj skelettet och hjärnan som kärlen löper genom (B)",
+		"view_hint_narrow": "Zoom flyttar bara kameran; förhöret fortsätter. Röntgen låter dig trycka på ett kärl genom allt framför. Dölj-läge döljer kärlet du trycker på.",
+		"bones": "Kärl",
+		"set_names": "Viktigaste 81",
+		"set_all": "Alla 250",
+		"set_hint_names": "De 81 delar som anatomikurser lär ut vid namn: förmaken, kamrarna och klaffarna, de stora kärlen och huvudets, bålens och extremiteternas viktigaste artärer och vener. Varje gren av ett kärl räknas för det.",
+		"set_hint_all": "Varje kärl, gren och klaffflik i modellen, 250 i allt, en i taget.",
+		"find_bone": "Hitta ett kärl",
+		"search_ph": "t.ex. aorta, jugularis, femoralis",
+		"what_all": "Att byta till alla 250",
+		"what_names": "Att byta till de viktigaste 81",
+		"ctx_cns": "Det är {name}. Brain Atlas har dess delar.",
+		"ctx_organ": "Det är {name}. Det är inte ett av kärlen.",
+		"ctx_other": "Det där är inte ett av kärlen.",
+		"thats_the_reveal": "Det är {name}. Klicka på den lysande delen.",
+		"zoom_heart": "Hjärta",
+		"zoom_brain": "Hjärna",
+		"zoom_thigh": "Lår",
+		"zoom_face": "Ansikte",
+		"one_hand": [
+			"Vänster underarm och hand",
+			"Höger underarm och hand"
+		],
+		"voice_listening": "Lyssnar… säg ”heart”, ”left arm”, ”head”, ”whole body”",
+		"study_meta": "{i} av {n} · ← → för att bläddra, klicka på valfritt kärl, Esc för att avmarkera",
+		"peek_meta": "Inte bland de viktigaste: sätt Kärl till Alla 250 för att få frågor om det · ← → tillbaka till listan",
+		"no_bones": "Inga kärl i det här urvalet",
+		"reveal_eyebrow": "Här är den. Klicka på den lysande delen",
+		"hint_study": "Gå igenom kärlen med pilarna eller klicka på ett för att se namnet, var det kommer ifrån och vad det försörjer eller dränerar. Esc avmarkerar. Ingen poäng.",
+		"hint_practice": "Hitta varje kärl. Missar kommer tillbaka några frågor senare tills du får dem rätt. Små kärl är tunna: ett klick strax bredvid träffar också. Klaffarna sitter inne i hjärtat: använd röntgen eller lagret Klaffar.",
+		"hint_test": "Varje kärl en gång, på tid, utan hjälp. Ditt bästa resultat sparas i den här webbläsaren.",
+		"hints_hint_on": "Namnen säger vad kärlet gör, som ”Arteria radialis (handledspulsen)” och ”Vena mediana cubiti (blodprovsvenen i armvecket)”.",
+		"hints_hint_off": "Bara de anatomiska namnen, som ”Arteria radialis” och ”Vena mediana cubiti”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zooma (igen för vänster, sedan höger) · <kbd>Esc</kbd> avmarkera, sedan zooma ut · <kbd>V</kbd> röstkommandon · <kbd>L</kbd> lager · <kbd>H</kbd> ledtrådar · <kbd>X</kbd> röntgen · <kbd>B</kbd> ben · <kbd>C</kbd> ren vy · <kbd>R</kbd> återställ vy",
+		"peel_on": "Dölj-läge på: ett klick på ett kärl döljer det.",
+		"layer_toast": [
+			"Allt: artärer, vener och hjärtat",
+			"Artärer och hjärtat: venerna dolda",
+			"Klaffar: bara hjärtats insida"
+		],
+		"drains": "Dränerar:",
+		"receives": "Tar emot:",
+		"sends": "Pumpar till:",
+		"between": "Mellan:"
+	},
+	"units": {
+		"ra": [
+			"Höger förmak (tar emot blått blod från kroppen)",
+			"Höger förmak"
+		],
+		"rv": [
+			"Höger kammare (pumpar till lungorna)",
+			"Höger kammare"
+		],
+		"la": [
+			"Vänster förmak (tar emot rött blod från lungorna)",
+			"Vänster förmak"
+		],
+		"lv": [
+			"Vänster kammare (pumpar ut i hela kroppen; tjockast vägg)",
+			"Vänster kammare"
+		],
+		"pap_ant_rv": [
+			"Höger kammares främre papillarmuskel",
+			"Höger kammares främre papillarmuskel"
+		],
+		"pap_inf_rv": [
+			"Höger kammares nedre papillarmuskel",
+			"Höger kammares nedre papillarmuskel"
+		],
+		"pap_sept_rv": [
+			"Höger kammares septala papillarmuskel",
+			"Höger kammares septala papillarmuskel"
+		],
+		"pap_inf_lv": [
+			"Vänster kammares nedre papillarmuskel",
+			"Vänster kammares nedre papillarmuskel"
+		],
+		"leaflet_lc": [
+			"Aortaklaffens vänstra koronarflik",
+			"Vänster koronarflik"
+		],
+		"leaflet_rc": [
+			"Aortaklaffens högra koronarflik",
+			"Höger koronarflik"
+		],
+		"leaflet_nc": [
+			"Aortaklaffens icke-koronara flik (den bakre fickan)",
+			"Icke-koronar flik"
+		],
+		"pv_ant": [
+			"Pulmonalisklaffens främre flik",
+			"Pulmonalisklaffens främre flik"
+		],
+		"pv_left": [
+			"Pulmonalisklaffens vänstra flik",
+			"Pulmonalisklaffens vänstra flik"
+		],
+		"pv_right": [
+			"Pulmonalisklaffens högra flik",
+			"Pulmonalisklaffens högra flik"
+		],
+		"tri_septal": [
+			"Trikuspidalisklaffens septala flik",
+			"Trikuspidalisklaffens septala flik"
+		],
+		"tri_inf": [
+			"Trikuspidalisklaffens nedre (bakre) flik",
+			"Trikuspidalisklaffens nedre flik"
+		],
+		"mitral_post": [
+			"Mitralisklaffens bakre flik",
+			"Mitralisklaffens bakre flik"
+		],
+		"lca_main": [
+			"Arteria coronaria sinistra (vänster huvudstam)",
+			"Arteria coronaria sinistra"
+		],
+		"lad": [
+			"Ramus interventricularis anterior (LAD, ”änkemakaren”)",
+			"Ramus interventricularis anterior (LAD)"
+		],
+		"cx": [
+			"Ramus circumflexus arteriae coronariae sinistrae (slingrar sig runt hjärtats vänstra sida)",
+			"Ramus circumflexus arteriae coronariae sinistrae"
+		],
+		"rca": [
+			"Arteria coronaria dextra (höger sida och undersidan; hjärtats pacemaker)",
+			"Arteria coronaria dextra"
+		],
+		"coronary_sinus": [
+			"Sinus coronarius (samlar hjärtats eget venblod till höger förmak)",
+			"Sinus coronarius"
+		],
+		"great_cardiac_v": [
+			"Vena cardiaca magna (går med LAD och sedan runt till baksidan)",
+			"Vena cardiaca magna"
+		],
+		"middle_cardiac_v": [
+			"Vena cardiaca media (den bakre fåran mellan kamrarna)",
+			"Vena cardiaca media"
+		],
+		"inf_lv_v": [
+			"Vena ventriculi sinistri inferior (bakre venen)",
+			"Vena ventriculi sinistri inferior"
+		],
+		"asc_aorta": [
+			"Uppåtgående aorta (första delen; ger kranskärlen)",
+			"Uppåtgående aorta"
+		],
+		"aortic_arch": [
+			"Aortabågen (ger de tre grenarna till huvudet och armarna)",
+			"Aortabågen"
+		],
+		"pulmonary_trunk": [
+			"Lungartärstammen (blått blod från höger kammare; delar sig åt vänster och höger)",
+			"Lungartärstammen"
+		],
+		"pulm_artery": [
+			"Lungartär (en till varje lunga)",
+			"Lungartär"
+		],
+		"lobar_pa": [
+			"Arteriae lobares pulmonis dextri (övre, mellersta, nedre)",
+			"Arteriae lobares pulmonis dextri"
+		],
+		"segmental_pa": [
+			"Arteriae segmentales pulmonis (en per lungsegment)",
+			"Arteriae segmentales pulmonis"
+		],
+		"sup_pv": [
+			"Vena pulmonalis superior"
+		],
+		"inf_pv": [
+			"Vena pulmonalis inferior"
+		],
+		"segmental_pv": [
+			"Lungvenernas grenar (en per lungsegment)",
+			"Venae segmentales pulmonis"
+		],
+		"svc": [
+			"Övre hålvenen (för tillbaka blod från huvudet och armarna)",
+			"Övre hålvenen"
+		],
+		"ivc": [
+			"Nedre hålvenen (för tillbaka blod från nedanför diafragman)",
+			"Nedre hålvenen"
+		],
+		"common_carotid": [
+			"Arteria carotis communis (halspulsen)",
+			"Arteria carotis communis"
+		],
+		"ext_carotid": [
+			"Arteria carotis externa (ansiktet, skalpen, käken)",
+			"Arteria carotis externa"
+		],
+		"int_carotid": [
+			"Arteria carotis interna (till hjärnan och ögat; inga grenar på halsen)",
+			"Arteria carotis interna"
+		],
+		"vertebral_a": [
+			"Arteria vertebralis (upp genom hålen i halskotorna till hjärnan)",
+			"Arteria vertebralis"
+		],
+		"asc_pharyngeal": [
+			"Arteria pharyngea ascendens (svalget; halspulsådern tunnaste gren)",
+			"Arteria pharyngea ascendens"
+		],
+		"thyrocervical_trunk": [
+			"Truncus thyrocervicalis (kort stam från arteria subclavia)",
+			"Truncus thyrocervicalis"
+		],
+		"inferior_thyroid": [
+			"Arteria thyroidea inferior (sköldkörteln och bisköldkörtlarna)",
+			"Arteria thyroidea inferior"
+		],
+		"transverse_cervical": [
+			"Arteria transversa colli (tvärs över halsen till trapezius)",
+			"Arteria transversa colli"
+		],
+		"costocervical": [
+			"Truncus costocervicalis (djupa halsmuskler och de två översta revbensmellanrummen)",
+			"Truncus costocervicalis"
+		],
+		"int_jugular": [
+			"Vena jugularis interna (hjärnans huvudsakliga avflöde, bredvid halspulsådern)",
+			"Vena jugularis interna"
+		],
+		"ext_jugular": [
+			"Vena jugularis externa (den man ser på halsens sida)",
+			"Vena jugularis externa"
+		],
+		"ant_jugular": [
+			"Vena jugularis anterior (halsens framsida)",
+			"Vena jugularis anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebralis (med arteria vertebralis)",
+			"Vena vertebralis"
+		],
+		"sup_thyroid_v": [
+			"Vena thyroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingualis (tungan)",
+			"Vena lingualis"
+		],
+		"facial_a_trunk": [
+			"Arteria facialis (känns på käken framför masseter)",
+			"Arteria facialis"
+		],
+		"labial_a": [
+			"Arteriae labiales (läpparna)",
+			"Arteriae labiales"
+		],
+		"angular_a": [
+			"Arteria angularis (ansiktsartärens slut, vid näsan och ögat)",
+			"Arteria angularis"
+		],
+		"submental_a": [
+			"Arteria submentalis (under hakan)",
+			"Arteria submentalis"
+		],
+		"stemporal_trunk": [
+			"Arteria temporalis superficialis (över tinningen; känns framför örat)",
+			"Arteria temporalis superficialis"
+		],
+		"frontal_branch": [
+			"Ramus frontalis arteriae temporalis superficialis (pannan)",
+			"Ramus frontalis arteriae temporalis superficialis"
+		],
+		"transverse_facial": [
+			"Arteria transversa faciei (tvärs över kinden, under kindbenet)",
+			"Arteria transversa faciei"
+		],
+		"occipital_a": [
+			"Arteria occipitalis (skalpens baksida)",
+			"Arteria occipitalis"
+		],
+		"maxillary_trunk": [
+			"Arteria maxillaris (bakom käkleden, in i djupa ansiktet)",
+			"Arteria maxillaris"
+		],
+		"inferior_alveolar": [
+			"Arteria alveolaris inferior (genom käken till nedre tänderna och hakan)",
+			"Arteria alveolaris inferior"
+		],
+		"deep_temporal": [
+			"Arteriae temporales profundae (temporalismuskeln)",
+			"Arteriae temporales profundae"
+		],
+		"buccal_a": [
+			"Arteria buccalis (kinden)",
+			"Arteria buccalis"
+		],
+		"post_sup_alveolar": [
+			"Arteria alveolaris superior posterior (övre bakre tänderna)",
+			"Arteria alveolaris superior posterior"
+		],
+		"infraorbital": [
+			"Arteria infraorbitalis (kinden och övre framtänderna)",
+			"Arteria infraorbitalis"
+		],
+		"palatine_a": [
+			"Arteriae palatinae (gommen)",
+			"Arteriae palatinae"
+		],
+		"sphenopalatine": [
+			"Arteria sphenopalatina (näsan; näsblodsartären)",
+			"Arteria sphenopalatina"
+		],
+		"pterygoid_canal_a": [
+			"Arteria canalis pterygoidei",
+			"Arteria canalis pterygoidei"
+		],
+		"middle_meningeal": [
+			"Arteria meningea media (dura; slits sönder vid skallfrakturer vid tinningen)",
+			"Arteria meningea media"
+		],
+		"ophthalmic_trunk": [
+			"Arteria ophthalmica (carotis internas första gren, in i ögonhålan)",
+			"Arteria ophthalmica"
+		],
+		"central_retinal": [
+			"Arteria centralis retinae (näthinnans enda blodförsörjning)",
+			"Arteria centralis retinae"
+		],
+		"ciliary_a": [
+			"Arteriae ciliares (ögonglobens vägg)",
+			"Arteriae ciliares"
+		],
+		"lacrimal_a": [
+			"Arteria lacrimalis (tårkörteln)",
+			"Arteria lacrimalis"
+		],
+		"ethmoidal_a": [
+			"Arteriae ethmoidales (näsans tak)",
+			"Arteriae ethmoidales"
+		],
+		"supraorbital_a": [
+			"Arteria supraorbitalis (pannan, ut över ögonhålan)",
+			"Arteria supraorbitalis"
+		],
+		"supratrochlear_a": [
+			"Arteria supratrochlearis (pannan, nära mittlinjen)",
+			"Arteria supratrochlearis"
+		],
+		"facial_v_trunk": [
+			"Vena facialis (följer ansiktsartären, utan klaffar)",
+			"Vena facialis"
+		],
+		"angular_v": [
+			"Vena angularis (inre ögonvrån; förbunden med sinus cavernosus)",
+			"Vena angularis"
+		],
+		"labial_v": [
+			"Venae labiales (läpparna)",
+			"Venae labiales"
+		],
+		"submental_v": [
+			"Vena submentalis (under hakan)",
+			"Vena submentalis"
+		],
+		"retromandibular_v": [
+			"Vena retromandibularis (bakom käken, inne i öronspottkörteln)",
+			"Vena retromandibularis"
+		],
+		"stemporal_v": [
+			"Venae temporales superficiales (tinningen)",
+			"Venae temporales superficiales"
+		],
+		"maxillary_v": [
+			"Venae maxillares (djupa ansiktet)",
+			"Venae maxillares"
+		],
+		"occipital_v": [
+			"Vena occipitalis (skalpens baksida)",
+			"Vena occipitalis"
+		],
+		"post_auricular_v": [
+			"Vena auricularis posterior (bakom örat)",
+			"Vena auricularis posterior"
+		],
+		"ophthalmic_v": [
+			"Venae ophthalmicae (från ögonhålan till sinus cavernosus)",
+			"Venae ophthalmicae"
+		],
+		"basilar": [
+			"Arteria basilaris (de två vertebralartärerna förenade, under pons)",
+			"Arteria basilaris"
+		],
+		"pontine_branches": [
+			"Arteriae pontis (små grenar in i pons)",
+			"Arteriae pontis"
+		],
+		"aca_trunk": [
+			"Arteria cerebri anterior (framåt och uppåt mellan hemisfärerna)",
+			"Arteria cerebri anterior"
+		],
+		"pericallosal": [
+			"Arteria pericallosa (längs hjärnbalkens översida)",
+			"Arteria pericallosa"
+		],
+		"callosomarginal": [
+			"Arteria callosomarginalis (pannlobens insida)",
+			"Arteria callosomarginalis"
+		],
+		"orbitofrontal_a": [
+			"Rami orbitofrontales (pannlobens undersida)",
+			"Rami orbitofrontales arteriae cerebri anterioris"
+		],
+		"acom": [
+			"Arteria communicans anterior (kort förbindelse mellan de två främre hjärnartärerna; vanligaste platsen för aneurysm)",
+			"Arteria communicans anterior"
+		],
+		"mca_m1": [
+			"Arteria cerebri media, M1-segmentet (stammen, ut till Sylvius fåra)",
+			"Arteria cerebri media (M1)"
+		],
+		"mca_m2": [
+			"Arteria cerebri media, M2-segmentet (insulagrenar, djupt i Sylvius fåra)",
+			"Arteria cerebri media (M2)"
+		],
+		"mca_m3": [
+			"Arteria cerebri media, M3-segmentet (ut ur fåran till ytan)",
+			"Arteria cerebri media (M3)"
+		],
+		"mca_cortical": [
+			"Rami corticales arteriae cerebri mediae (frontala, parietala och temporala)",
+			"Rami corticales arteriae cerebri mediae"
+		],
+		"striate": [
+			"Lentikulostriata artärer (små djupa grenar; de som blöder vid högt blodtryck)",
+			"Arteriae centrales anterolaterales"
+		],
+		"pca_trunk": [
+			"Arteria cerebri posterior (runt mitthjärnan till hjärnans baksida)",
+			"Arteria cerebri posterior"
+		],
+		"pca_branches": [
+			"Rami occipitales arteriae cerebri posterioris (synbarken)",
+			"Rami occipitales arteriae cerebri posterioris"
+		],
+		"pcom": [
+			"Arteria communicans posterior (förbinder karotis- och basilarissystemen)",
+			"Arteria communicans posterior"
+		],
+		"sca": [
+			"Arteria superior cerebelli (lillhjärnans översida)",
+			"Arteria superior cerebelli"
+		],
+		"aica": [
+			"Arteria inferior anterior cerebelli (AICA; lillhjärnans främre undersida, innerörat)",
+			"Arteria inferior anterior cerebelli"
+		],
+		"pica": [
+			"Arteria inferior posterior cerebelli (PICA; lillhjärnans baksida och sidan av förlängda märgen)",
+			"Arteria inferior posterior cerebelli"
+		],
+		"ant_spinal": [
+			"Arteria spinalis anterior (nedför ryggmärgens framsida)",
+			"Arteria spinalis anterior"
+		],
+		"sss": [
+			"Sinus sagittalis superior (längs skallens topp, framifrån och bakåt)",
+			"Sinus sagittalis superior"
+		],
+		"iss": [
+			"Sinus sagittalis inferior (falx nedre kant)",
+			"Sinus sagittalis inferior"
+		],
+		"straight_sinus": [
+			"Sinus rectus (förenar sinus sagittalis inferior med skallens baksida)",
+			"Sinus rectus"
+		],
+		"transverse_sinus": [
+			"Sinus transversus (i sidled längs skallens baksida)",
+			"Sinus transversus"
+		],
+		"sigmoid_sinus": [
+			"Sinus sigmoideus (S-böj ned till vena jugularis interna)",
+			"Sinus sigmoideus"
+		],
+		"cavernous_sinus": [
+			"Sinus cavernosus (bredvid hypofysen; karotis och ögonnerverna går genom den)",
+			"Sinus cavernosus"
+		],
+		"intercavernous": [
+			"Sinus intercavernosi (förbinder de två sinus cavernosus runt hypofysen)",
+			"Sinus intercavernosi"
+		],
+		"petrosal_sinuses": [
+			"Sinus petrosi (längs klippbenet)",
+			"Sinus petrosi"
+		],
+		"occipital_sinus": [
+			"Sinus occipitalis (liten, längst bak i skallbasen)",
+			"Sinus occipitalis"
+		],
+		"basilar_plexus": [
+			"Plexus basilaris (nätverk på clivus)",
+			"Plexus basilaris"
+		],
+		"brachiocephalic_trunk": [
+			"Truncus brachiocephalicus (bågens första gren; till höger arm och huvudets högra sida)",
+			"Truncus brachiocephalicus"
+		],
+		"subclavian_a": [
+			"Arteria subclavia (under nyckelbenet, på väg till armen)",
+			"Arteria subclavia"
+		],
+		"thoracic_aorta": [
+			"Bröstaorta (nedåtgående aorta i bröstkorgen, till vänster om ryggraden)",
+			"Bröstaorta"
+		],
+		"post_intercostal_a": [
+			"Arteriae intercostales posteriores (från aorta, en under varje revben)",
+			"Arteriae intercostales posteriores"
+		],
+		"sup_phrenic_a": [
+			"Arteriae phrenicae superiores (diafragmans översida)",
+			"Arteriae phrenicae superiores"
+		],
+		"int_thoracic_trunk": [
+			"Arteria thoracica interna (nedför bröstväggens insida bredvid bröstbenet)",
+			"Arteria thoracica interna"
+		],
+		"sup_epigastric_a": [
+			"Arteria epigastrica superior (in i rectusskidan)",
+			"Arteria epigastrica superior"
+		],
+		"musculophrenic_a": [
+			"Arteria musculophrenica (längs revbensbågen till diafragman)",
+			"Arteria musculophrenica"
+		],
+		"brachiocephalic_v": [
+			"Vena brachiocephalica (jugularis plus subclavia; de två förenas till övre hålvenen)",
+			"Vena brachiocephalica"
+		],
+		"subclavian_v": [
+			"Vena subclavia (armens blod, under nyckelbenet)",
+			"Vena subclavia"
+		],
+		"azygos_v": [
+			"Vena azygos (uppför ryggradens högra sida till övre hålvenen)",
+			"Vena azygos"
+		],
+		"hemiazygos_v": [
+			"Vena hemiazygos (vänster sida, nedre bröstkorgen)",
+			"Vena hemiazygos"
+		],
+		"acc_hemiazygos_v": [
+			"Vena hemiazygos accessoria (vänster sida, övre bröstkorgen)",
+			"Vena hemiazygos accessoria"
+		],
+		"sup_intercostal_v": [
+			"Vena intercostalis superior (de översta revbensmellanrummen)",
+			"Vena intercostalis superior"
+		],
+		"subcostal_v": [
+			"Vena subcostalis (under sista revbenet)",
+			"Vena subcostalis"
+		],
+		"asc_lumbar_v": [
+			"Vena lumbalis ascendens (förbinder lumbalvenerna med azygossystemet)",
+			"Vena lumbalis ascendens"
+		],
+		"int_thoracic_v": [
+			"Venae thoracicae internae (med artären, till vena brachiocephalica)",
+			"Venae thoracicae internae"
+		],
+		"sup_phrenic_v": [
+			"Vena phrenica superior dextra"
+		],
+		"abdominal_aorta": [
+			"Bukaorta (från diafragman till delningen vid L4)",
+			"Bukaorta"
+		],
+		"celiac_trunk": [
+			"Truncus coeliacus (kort och bred; första oparade grenen, vid T12)",
+			"Truncus coeliacus"
+		],
+		"left_gastric": [
+			"Arteria gastrica sinistra (magsäckens lilla kurvatur)",
+			"Arteria gastrica sinistra"
+		],
+		"splenic_a": [
+			"Arteria splenica (slingrar sig längs bukspottkörteln till mjälten)",
+			"Arteria splenica"
+		],
+		"hepatic_a": [
+			"Arteria hepatica communis och propria (levern)",
+			"Arteriae hepaticae"
+		],
+		"gastroduodenal": [
+			"Arteria gastroduodenalis (bakom tolvfingertarmen; urholkas av magsår)",
+			"Arteria gastroduodenalis"
+		],
+		"sma_trunk": [
+			"Arteria mesenterica superior (vid L1, solfjäderformigt in i mesenteriet)",
+			"Arteria mesenterica superior"
+		],
+		"ileocolic": [
+			"Arteria ileocolica (caecum, appendix, slutet av ileum)",
+			"Arteria ileocolica"
+		],
+		"right_colic": [
+			"Arteria colica dextra (uppåtgående kolon)",
+			"Arteria colica dextra"
+		],
+		"middle_colic": [
+			"Arteria colica media (tvärgående kolon)",
+			"Arteria colica media"
+		],
+		"inf_pancreaticoduodenal": [
+			"Arteriae pancreaticoduodenales inferiores (pankreashuvudet och tolvfingertarmen)",
+			"Arteriae pancreaticoduodenales inferiores"
+		],
+		"ima_trunk": [
+			"Arteria mesenterica inferior (vid L3, till vänstra kolon)",
+			"Arteria mesenterica inferior"
+		],
+		"left_colic": [
+			"Arteria colica sinistra (nedåtgående kolon)",
+			"Arteria colica sinistra"
+		],
+		"sigmoid_a": [
+			"Arteriae sigmoideae (sigmoideum)",
+			"Arteriae sigmoideae"
+		],
+		"sup_rectal": [
+			"Arteria rectalis superior (IMA:s slut; ändtarmen)",
+			"Arteria rectalis superior"
+		],
+		"marginal_a": [
+			"Arteria marginalis coli (Drummonds; förbinder alla kolikaartärer längs kolon)",
+			"Arteria marginalis coli"
+		],
+		"renal_a_trunk": [
+			"Arteria renalis (den högra går bakom nedre hålvenen)",
+			"Arteria renalis"
+		],
+		"renal_divisions": [
+			"Arteria renalis främre och bakre grenar",
+			"Rami arteriae renalis"
+		],
+		"intrarenal_a": [
+			"Arteriae intrarenales (segmentella och interlobära, inne i njuren)",
+			"Arteriae intrarenales"
+		],
+		"gonadal_a": [
+			"Arteria testicularis (gonadartär; lång, direkt från aorta)",
+			"Arteria testicularis"
+		],
+		"inf_suprarenal": [
+			"Arteria suprarenalis inferior (binjuren, från njurartären)",
+			"Arteria suprarenalis inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteria phrenica inferior (diafragmans undersida)",
+			"Arteria phrenica inferior"
+		],
+		"lumbar_a": [
+			"Arteriae lumbales (fyra par från aortas baksida)",
+			"Arteriae lumbales"
+		],
+		"renal_v": [
+			"Vena renalis (den vänstra är lång och går under arteria mesenterica superior)",
+			"Vena renalis"
+		],
+		"intrarenal_v": [
+			"Venae intrarenales (inne i njuren)",
+			"Venae intrarenales"
+		],
+		"hepatic_v": [
+			"Venae hepaticae (levern till nedre hålvenen, precis under diafragman)",
+			"Venae hepaticae"
+		],
+		"gonadal_v": [
+			"Vena testicularis (gonadven; den vänstra mynnar i njurvenen)",
+			"Vena testicularis"
+		],
+		"lumbar_v": [
+			"Venae lumbales (till nedre hålvenen)",
+			"Venae lumbales"
+		],
+		"portal_v": [
+			"Vena portae hepatis (allt tarmens blod, in i levern)",
+			"Vena portae hepatis"
+		],
+		"smv": [
+			"Vena mesenterica superior (tunntarmen och högra kolon)",
+			"Vena mesenterica superior"
+		],
+		"splenic_v": [
+			"Vena splenica (bakom bukspottkörteln, förenas med SMV till portavenen)",
+			"Vena splenica"
+		],
+		"imv": [
+			"Vena mesenterica inferior (vänstra kolon, till vena splenica)",
+			"Vena mesenterica inferior"
+		],
+		"portal_tribs": [
+			"Portasystemets tillflöden (koliska, sigmoidala och gastroomentala vener)",
+			"Radices venae portae hepatis"
+		],
+		"common_iliac_a": [
+			"Arteria iliaca communis (aortas två slutgrenar)",
+			"Arteria iliaca communis"
+		],
+		"external_iliac_a": [
+			"Arteria iliaca externa (längs bäckenranden; blir arteria femoralis)",
+			"Arteria iliaca externa"
+		],
+		"int_iliac_trunk": [
+			"Arteria iliaca interna (in i bäckenet; främre och bakre delningar)",
+			"Arteria iliaca interna"
+		],
+		"sup_gluteal_a": [
+			"Arteria glutea superior (ut genom incisura ischiadica major till skinkan)",
+			"Arteria glutea superior"
+		],
+		"inf_gluteal_a": [
+			"Arteria glutea inferior (nedre skinkan)",
+			"Arteria glutea inferior"
+		],
+		"obturator_a": [
+			"Arteria obturatoria (genom canalis obturatorius till lårets insida)",
+			"Arteria obturatoria"
+		],
+		"int_pudendal_a": [
+			"Arteria pudenda interna (mellangården och könsorganen)",
+			"Arteria pudenda interna"
+		],
+		"iliolumbar_a": [
+			"Arteria iliolumbalis (tillbaka upp till fossa iliaca och ländryggen)",
+			"Arteria iliolumbalis"
+		],
+		"penile_a": [
+			"Arteriae penis (dorsala och djupa)",
+			"Arteriae penis"
+		],
+		"inf_epigastric_a": [
+			"Arteria epigastrica inferior (upp bakom rectus; bråckets landmärke)",
+			"Arteria epigastrica inferior"
+		],
+		"median_sacral": [
+			"Arteria sacralis mediana (aortas svans, nedför korsbenet)",
+			"Arteria sacralis mediana"
+		],
+		"common_iliac_v": [
+			"Vena iliaca communis (de två förenas vid L5 till nedre hålvenen)",
+			"Vena iliaca communis"
+		],
+		"external_iliac_v": [
+			"Vena iliaca externa (vena femoralis, fortsatt in i bäckenet)",
+			"Vena iliaca externa"
+		],
+		"int_iliac_v_trunk": [
+			"Vena iliaca interna (dränerar bäckenet)",
+			"Vena iliaca interna"
+		],
+		"gluteal_v": [
+			"Venae gluteae (skinkan)",
+			"Venae gluteae"
+		],
+		"int_pudendal_v": [
+			"Vena pudenda interna (mellangården)",
+			"Vena pudenda interna"
+		],
+		"lateral_sacral_v": [
+			"Venae sacrales laterales (korsbenets framsida)",
+			"Venae sacrales laterales"
+		],
+		"iliolumbar_v": [
+			"Vena iliolumbalis"
+		],
+		"penile_v": [
+			"Venae dorsales penis (djupa och ytliga)",
+			"Venae dorsales penis"
+		],
+		"inf_epigastric_v": [
+			"Vena epigastrica inferior"
+		],
+		"axillary_trunk": [
+			"Arteria axillaris (arteria subclavia omdöpt vid första revbenet, genom armhålan)",
+			"Arteria axillaris"
+		],
+		"thoracoacromial": [
+			"Arteria thoracoacromialis (kort stam till bröst- och axelmusklerna)",
+			"Arteria thoracoacromialis"
+		],
+		"lateral_thoracic_a": [
+			"Arteria thoracica lateralis (nedför bröstkorgens sida; bröstet)",
+			"Arteria thoracica lateralis"
+		],
+		"subscapular_a": [
+			"Arteria subscapularis (med sina grenar circumflexa scapulae och thoracodorsalis)",
+			"Arteria subscapularis"
+		],
+		"circumflex_humeral": [
+			"Arteriae circumflexae humeri (runt överarmsbenets hals)",
+			"Arteriae circumflexae humeri"
+		],
+		"suprascapular_a": [
+			"Arteria suprascapularis (över incisura scapulae till skulderbladsmusklerna)",
+			"Arteria suprascapularis"
+		],
+		"brachial_trunk": [
+			"Arteria brachialis (överarmens insida, känns i armvecket)",
+			"Arteria brachialis"
+		],
+		"deep_brachial": [
+			"Arteria profunda brachii (profunda brachii; spiralar runt baksidan med nervus radialis)",
+			"Arteria profunda brachii"
+		],
+		"collateral_a": [
+			"Armbågens kollateralartärer (nätverket runt leden)",
+			"Arteriae collaterales brachii"
+		],
+		"cephalic_v": [
+			"Vena cephalica (armens utsida, upp i fåran till axeln)",
+			"Vena cephalica"
+		],
+		"basilic_v": [
+			"Vena basilica (armens insida; blir vena axillaris)",
+			"Vena basilica"
+		],
+		"median_cubital": [
+			"Vena mediana cubiti (blodprovsvenen i armvecket)",
+			"Vena mediana cubiti"
+		],
+		"axillary_v": [
+			"Vena axillaris (armhålan; blir vena subclavia)",
+			"Vena axillaris"
+		],
+		"brachial_v": [
+			"Venae brachiales (parvisa, på var sida om artären)",
+			"Venae brachiales"
+		],
+		"circumflex_humeral_v": [
+			"Venae circumflexae humeri"
+		],
+		"subscapular_v": [
+			"Vena subscapularis (med vena circumflexa scapulae och thoracodorsalis)",
+			"Vena subscapularis"
+		],
+		"lateral_thoracic_v": [
+			"Vena thoracica lateralis"
+		],
+		"suprascapular_v": [
+			"Vena suprascapularis (över skulderbladet)",
+			"Vena suprascapularis"
+		],
+		"radial_trunk": [
+			"Arteria radialis (underarmens tumsida; känns vid handleden)",
+			"Arteria radialis"
+		],
+		"palmar_carpal_r": [
+			"Ramus carpalis palmaris arteriae radialis",
+			"Ramus carpalis palmaris arteriae radialis"
+		],
+		"dorsal_carpal_arch": [
+			"Rete carpale dorsale (nätverk på handledens baksida)",
+			"Rete carpale dorsale"
+		],
+		"deep_palmar_arch": [
+			"Arcus palmaris profundus (främst från arteria radialis, under senorna)",
+			"Arcus palmaris profundus"
+		],
+		"ulnar_trunk": [
+			"Arteria ulnaris (underarmens lillfingersida)",
+			"Arteria ulnaris"
+		],
+		"ulnar_recurrent": [
+			"Arteriae recurrentes ulnares (tillbaka upp till armbågen)",
+			"Arteria recurrens ulnaris"
+		],
+		"common_interosseous": [
+			"Arteria interossea communis (kort, från arteria ulnaris)",
+			"Arteria interossea communis"
+		],
+		"post_interosseous": [
+			"Arteria interossea posterior (underarmens baksida)",
+			"Arteria interossea posterior"
+		],
+		"dorsal_carpal_u": [
+			"Ramus carpalis dorsalis arteriae ulnaris",
+			"Ramus carpalis dorsalis arteriae ulnaris"
+		],
+		"superficial_palmar_arch": [
+			"Arcus palmaris superficialis (främst från arteria ulnaris, precis under handflatan)",
+			"Arcus palmaris superficialis"
+		],
+		"digital_a_hand": [
+			"Arteriae digitales manus (längs varje sida av varje finger)",
+			"Arteriae digitales manus"
+		],
+		"forearm_deep_v": [
+			"Venae radiales et ulnares (djupa, parvisa, med artärerna)",
+			"Venae radiales et ulnares"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana antebrachii (mitt på underarmens framsida)",
+			"Vena mediana antebrachii"
+		],
+		"dorsal_venous_network": [
+			"Rete venosum dorsale manus (där vena cephalica och basilica börjar)",
+			"Rete venosum dorsale manus"
+		],
+		"palmar_venous": [
+			"Arcus venosi palmares (med artärbågarna)",
+			"Arcus venosi palmares"
+		],
+		"femoral_trunk": [
+			"Arteria femoralis (arteria iliaca externa omdöpt under ljumskligamentet)",
+			"Arteria femoralis"
+		],
+		"deep_femoral": [
+			"Arteria profunda femoris (profunda femoris; större delen av lårmusklerna)",
+			"Arteria profunda femoris"
+		],
+		"circumflex_femoral": [
+			"Arteriae circumflexae femoris (runt lårbenshalsen; den mediala försörjer lårbenshuvudet)",
+			"Arteriae circumflexae femoris"
+		],
+		"perforating_a": [
+			"Arteriae perforantes (genom adductor magnus till hamstrings)",
+			"Arteriae perforantes"
+		],
+		"superficial_femoral_br": [
+			"Rami superficiales arteriae femoralis (epigastrica och pudenda externa)",
+			"Rami superficiales arteriae femoralis"
+		],
+		"femoral_v": [
+			"Vena femoralis (innanför arteria femoralis i ljumsken)",
+			"Vena femoralis"
+		],
+		"deep_femoral_v": [
+			"Vena profunda femoris (lårets djupa ven)",
+			"Vena profunda femoris"
+		],
+		"great_saphenous": [
+			"Vena saphena magna (benets insida, från fotleden till ljumsken; den längsta venen, används till graft)",
+			"Vena saphena magna"
+		],
+		"circumflex_femoral_v": [
+			"Venae circumflexae femoris"
+		],
+		"external_pudendal_v": [
+			"Venae pudendae externae (till vena saphena magna)",
+			"Venae pudendae externae"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigastrica superficialis (nedre bukhuden, till vena saphena magna)",
+			"Vena epigastrica superficialis"
+		],
+		"perforating_v": [
+			"Venae perforantes (förbinder de ytliga venerna med de djupa)",
+			"Venae perforantes"
+		],
+		"popliteal_a": [
+			"Arteria poplitea (bakom knät; det djupaste i knävecket)",
+			"Arteria poplitea"
+		],
+		"genicular_a": [
+			"Arteriae geniculares (nätverket runt knät)",
+			"Arteriae geniculares"
+		],
+		"anterior_tibial": [
+			"Arteria tibialis anterior (genom membrana interossea, nedför skenbenets framsida)",
+			"Arteria tibialis anterior"
+		],
+		"post_tibial_trunk": [
+			"Arteria tibialis posterior (nedför vadens baksida, bakom inre fotknölen)",
+			"Arteria tibialis posterior"
+		],
+		"calcaneal_pt": [
+			"Rami calcanei arteriae tibialis posterioris (hälen)",
+			"Rami calcanei arteriae tibialis posterioris"
+		],
+		"fibular_a": [
+			"Arteria fibularis (peroneal; nedför vadens utsida bredvid vadbenet)",
+			"Arteria fibularis"
+		],
+		"dp_trunk": [
+			"Arteria dorsalis pedis (arteria tibialis anterior fortsatt över fotryggen)",
+			"Arteria dorsalis pedis"
+		],
+		"lateral_tarsal": [
+			"Arteria tarsalis lateralis (tvärs över fotryggen)",
+			"Arteria tarsalis lateralis"
+		],
+		"arcuate_a": [
+			"Arteria arcuata och arteriae metatarsales dorsales (fotryggen till tårna)",
+			"Arteria arcuata et arteriae metatarsales dorsales"
+		],
+		"deep_plantar_a": [
+			"Arteria plantaris profunda (dyker mellan de två första mellanfotsbenen och sluter plantarbågen)",
+			"Arteria plantaris profunda"
+		],
+		"medial_plantar_a": [
+			"Arteria plantaris medialis (fotsulans insida)",
+			"Arteria plantaris medialis"
+		],
+		"lateral_plantar_a": [
+			"Arteria plantaris lateralis (fotsulans utsida, böjer sedan över som plantarbågen)",
+			"Arteria plantaris lateralis"
+		],
+		"plantar_arch": [
+			"Arcus plantaris och digitalartärer (djupt i fotsulan, ut till tårna)",
+			"Arcus plantaris et arteriae digitales plantares"
+		],
+		"popliteal_v": [
+			"Vena poplitea (bakom knät, mellan artären och nerven)",
+			"Vena poplitea"
+		],
+		"small_saphenous": [
+			"Vena saphena parva (uppför vadens baksida till vena poplitea)",
+			"Vena saphena parva"
+		],
+		"deep_leg_v": [
+			"Venae profundae cruris (tibiala och fibulära, parvisa med artärerna; där DVT börjar)",
+			"Venae profundae cruris"
+		],
+		"genicular_v": [
+			"Venae geniculares (runt knät)",
+			"Venae geniculares"
+		],
+		"dorsal_venous_arch": [
+			"Arcus venosus dorsalis pedis (där vena saphena magna och parva börjar)",
+			"Arcus venosus dorsalis pedis"
+		],
+		"plantar_v": [
+			"Venae plantares (fotsulans pump, som kläms vid varje steg)",
+			"Venae plantares"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Höger förmak (tar emot blått blod från kroppen)",
+			"Höger förmak"
+		],
+		"rv": [
+			"Höger kammare (pumpar till lungorna)",
+			"Höger kammare"
+		],
+		"la": [
+			"Vänster förmak (tar emot rött blod från lungorna)",
+			"Vänster förmak"
+		],
+		"lv": [
+			"Vänster kammare (pumpar ut i hela kroppen; tjockast vägg)",
+			"Vänster kammare"
+		],
+		"papillary": [
+			"Papillarmuskler (håller klaffsnibbarna stängda med sina senor)",
+			"Papillarmuskler"
+		],
+		"aortic_valve": [
+			"Aortaklaffen (tre fickor, från vänster kammare till aorta)",
+			"Aortaklaffen"
+		],
+		"pulmonary_valve": [
+			"Pulmonalisklaffen (tre fickor, från höger kammare till lungartärstammen)",
+			"Pulmonalisklaffen"
+		],
+		"tricuspid": [
+			"Trikuspidalisklaffen (högra AV-klaffen)",
+			"Trikuspidalisklaffen"
+		],
+		"mitral": [
+			"Mitralisklaffen (vänstra AV-klaffen, bikuspid)",
+			"Mitralisklaffen"
+		],
+		"lca": [
+			"Arteria coronaria sinistra (större delen av vänster kammare)",
+			"Arteria coronaria sinistra"
+		],
+		"rca": [
+			"Arteria coronaria dextra (höger sida och undersidan; hjärtats pacemaker)",
+			"Arteria coronaria dextra"
+		],
+		"coronary_sinus": [
+			"Sinus coronarius (samlar hjärtats eget venblod till höger förmak)",
+			"Sinus coronarius"
+		],
+		"cardiac_veins": [
+			"Hjärtats vener (stora, mellersta och nedre)",
+			"Hjärtats vener"
+		],
+		"asc_aorta": [
+			"Uppåtgående aorta (första delen; ger kranskärlen)",
+			"Uppåtgående aorta"
+		],
+		"aortic_arch": [
+			"Aortabågen (ger de tre grenarna till huvudet och armarna)",
+			"Aortabågen"
+		],
+		"pulmonary_trunk": [
+			"Lungartärstammen (blått blod från höger kammare; delar sig åt vänster och höger)",
+			"Lungartärstammen"
+		],
+		"pulmonary_arteries": [
+			"Lungartärer (blått blod till lungorna)",
+			"Lungartärer"
+		],
+		"pulmonary_veins": [
+			"Lungvener (fyra, rött blod tillbaka till vänster förmak)",
+			"Lungvener"
+		],
+		"svc": [
+			"Övre hålvenen (för tillbaka blod från huvudet och armarna)",
+			"Övre hålvenen"
+		],
+		"ivc": [
+			"Nedre hålvenen (för tillbaka blod från nedanför diafragman)",
+			"Nedre hålvenen"
+		],
+		"common_carotid": [
+			"Arteria carotis communis (halspulsen)",
+			"Arteria carotis communis"
+		],
+		"ext_carotid": [
+			"Arteria carotis externa (ansiktet, skalpen, käken)",
+			"Arteria carotis externa"
+		],
+		"int_carotid": [
+			"Arteria carotis interna (till hjärnan och ögat; inga grenar på halsen)",
+			"Arteria carotis interna"
+		],
+		"vertebral_a": [
+			"Arteria vertebralis (upp genom hålen i halskotorna till hjärnan)",
+			"Arteria vertebralis"
+		],
+		"asc_pharyngeal": [
+			"Arteria pharyngea ascendens (svalget; halspulsådern tunnaste gren)",
+			"Arteria pharyngea ascendens"
+		],
+		"thyrocervical": [
+			"Truncus thyrocervicalis med grenar",
+			"Truncus thyrocervicalis"
+		],
+		"costocervical": [
+			"Truncus costocervicalis (djupa halsmuskler och de två översta revbensmellanrummen)",
+			"Truncus costocervicalis"
+		],
+		"int_jugular": [
+			"Vena jugularis interna (hjärnans huvudsakliga avflöde, bredvid halspulsådern)",
+			"Vena jugularis interna"
+		],
+		"ext_jugular": [
+			"Vena jugularis externa (den man ser på halsens sida)",
+			"Vena jugularis externa"
+		],
+		"ant_jugular": [
+			"Vena jugularis anterior (halsens framsida)",
+			"Vena jugularis anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebralis (med arteria vertebralis)",
+			"Vena vertebralis"
+		],
+		"sup_thyroid_v": [
+			"Vena thyroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingualis (tungan)",
+			"Vena lingualis"
+		],
+		"facial_a": [
+			"Arteria facialis (slingrar sig över käken till ögonvrån)",
+			"Arteria facialis"
+		],
+		"sup_temporal": [
+			"Arteria temporalis superficialis (pulsen framför örat)",
+			"Arteria temporalis superficialis"
+		],
+		"occipital_a": [
+			"Arteria occipitalis (skalpens baksida)",
+			"Arteria occipitalis"
+		],
+		"maxillary": [
+			"Arteria maxillaris (djupa ansiktet: käke, tänder, näsa, gom)",
+			"Arteria maxillaris"
+		],
+		"middle_meningeal": [
+			"Arteria meningea media (dura; slits sönder vid skallfrakturer vid tinningen)",
+			"Arteria meningea media"
+		],
+		"ophthalmic": [
+			"Arteria ophthalmica (ögat och pannan)",
+			"Arteria ophthalmica"
+		],
+		"facial_v": [
+			"Vena facialis (dränerar ansiktet till vena jugularis interna)",
+			"Vena facialis"
+		],
+		"retromandibular_v": [
+			"Vena retromandibularis (bakom käken, inne i öronspottkörteln)",
+			"Vena retromandibularis"
+		],
+		"stemporal_v": [
+			"Venae temporales superficiales (tinningen)",
+			"Venae temporales superficiales"
+		],
+		"maxillary_v": [
+			"Venae maxillares (djupa ansiktet)",
+			"Venae maxillares"
+		],
+		"occipital_v": [
+			"Vena occipitalis (skalpens baksida)",
+			"Vena occipitalis"
+		],
+		"post_auricular_v": [
+			"Vena auricularis posterior (bakom örat)",
+			"Vena auricularis posterior"
+		],
+		"ophthalmic_v": [
+			"Venae ophthalmicae (från ögonhålan till sinus cavernosus)",
+			"Venae ophthalmicae"
+		],
+		"basilar": [
+			"Arteria basilaris (de två vertebralartärerna förenade, under pons)",
+			"Arteria basilaris"
+		],
+		"pontine_branches": [
+			"Arteriae pontis (små grenar in i pons)",
+			"Arteriae pontis"
+		],
+		"aca": [
+			"Arteria cerebri anterior (pannlobens insida; benen)",
+			"Arteria cerebri anterior"
+		],
+		"acom": [
+			"Arteria communicans anterior (kort förbindelse mellan de två främre hjärnartärerna; vanligaste platsen för aneurysm)",
+			"Arteria communicans anterior"
+		],
+		"mca": [
+			"Arteria cerebri media (hjärnans utsida; den vanliga strokeartären)",
+			"Arteria cerebri media"
+		],
+		"pca": [
+			"Arteria cerebri posterior (nackloben; synen)",
+			"Arteria cerebri posterior"
+		],
+		"pcom": [
+			"Arteria communicans posterior (förbinder karotis- och basilarissystemen)",
+			"Arteria communicans posterior"
+		],
+		"cerebellar": [
+			"Arteriae cerebelli (övre, främre nedre och bakre nedre)",
+			"Arteriae cerebelli"
+		],
+		"ant_spinal": [
+			"Arteria spinalis anterior (nedför ryggmärgens framsida)",
+			"Arteria spinalis anterior"
+		],
+		"dural_sinuses": [
+			"Durans venösa sinus (hjärnans dräneringskanaler)",
+			"Durans venösa sinus"
+		],
+		"brachiocephalic_trunk": [
+			"Truncus brachiocephalicus (bågens första gren; till höger arm och huvudets högra sida)",
+			"Truncus brachiocephalicus"
+		],
+		"subclavian_a": [
+			"Arteria subclavia (under nyckelbenet, på väg till armen)",
+			"Arteria subclavia"
+		],
+		"thoracic_aorta": [
+			"Bröstaorta (nedåtgående aorta i bröstkorgen, till vänster om ryggraden)",
+			"Bröstaorta"
+		],
+		"post_intercostal_a": [
+			"Arteriae intercostales posteriores (från aorta, en under varje revben)",
+			"Arteriae intercostales posteriores"
+		],
+		"sup_phrenic_a": [
+			"Arteriae phrenicae superiores (diafragmans översida)",
+			"Arteriae phrenicae superiores"
+		],
+		"internal_thoracic": [
+			"Arteria thoracica interna (bakom bröstbenet; bypassartären)",
+			"Arteria thoracica interna"
+		],
+		"brachiocephalic_v": [
+			"Vena brachiocephalica (jugularis plus subclavia; de två förenas till övre hålvenen)",
+			"Vena brachiocephalica"
+		],
+		"subclavian_v": [
+			"Vena subclavia (armens blod, under nyckelbenet)",
+			"Vena subclavia"
+		],
+		"azygos": [
+			"Azygossystemet (dränerar bröstväggen till övre hålvenen)",
+			"Azygossystemet"
+		],
+		"int_thoracic_v": [
+			"Venae thoracicae internae (med artären, till vena brachiocephalica)",
+			"Venae thoracicae internae"
+		],
+		"sup_phrenic_v": [
+			"Vena phrenica superior dextra"
+		],
+		"abdominal_aorta": [
+			"Bukaorta (från diafragman till delningen vid L4)",
+			"Bukaorta"
+		],
+		"celiac": [
+			"Truncus coeliacus (magsäck, lever, mjälte, bukspottkörtel)",
+			"Truncus coeliacus"
+		],
+		"sma": [
+			"Arteria mesenterica superior (tunntarmen och högra kolon)",
+			"Arteria mesenterica superior"
+		],
+		"ima": [
+			"Arteria mesenterica inferior (vänstra kolon och ändtarmen)",
+			"Arteria mesenterica inferior"
+		],
+		"renal_a": [
+			"Arteria renalis (en per njure; en femtedel av hjärtats minutvolym var)",
+			"Arteria renalis"
+		],
+		"gonadal_a": [
+			"Arteria testicularis (gonadartär; lång, direkt från aorta)",
+			"Arteria testicularis"
+		],
+		"inf_suprarenal": [
+			"Arteria suprarenalis inferior (binjuren, från njurartären)",
+			"Arteria suprarenalis inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteria phrenica inferior (diafragmans undersida)",
+			"Arteria phrenica inferior"
+		],
+		"lumbar_a": [
+			"Arteriae lumbales (fyra par från aortas baksida)",
+			"Arteriae lumbales"
+		],
+		"renal_v": [
+			"Vena renalis (den vänstra är lång och går under arteria mesenterica superior)",
+			"Vena renalis"
+		],
+		"intrarenal_v": [
+			"Venae intrarenales (inne i njuren)",
+			"Venae intrarenales"
+		],
+		"hepatic_v": [
+			"Venae hepaticae (levern till nedre hålvenen, precis under diafragman)",
+			"Venae hepaticae"
+		],
+		"gonadal_v": [
+			"Vena testicularis (gonadven; den vänstra mynnar i njurvenen)",
+			"Vena testicularis"
+		],
+		"lumbar_v": [
+			"Venae lumbales (till nedre hålvenen)",
+			"Venae lumbales"
+		],
+		"portal": [
+			"Portasystemet (tarmens blod till levern)",
+			"Portasystemet"
+		],
+		"common_iliac_a": [
+			"Arteria iliaca communis (aortas två slutgrenar)",
+			"Arteria iliaca communis"
+		],
+		"external_iliac_a": [
+			"Arteria iliaca externa (längs bäckenranden; blir arteria femoralis)",
+			"Arteria iliaca externa"
+		],
+		"internal_iliac": [
+			"Arteria iliaca interna (bäckenorganen och skinkan)",
+			"Arteria iliaca interna"
+		],
+		"inf_epigastric_a": [
+			"Arteria epigastrica inferior (upp bakom rectus; bråckets landmärke)",
+			"Arteria epigastrica inferior"
+		],
+		"median_sacral": [
+			"Arteria sacralis mediana (aortas svans, nedför korsbenet)",
+			"Arteria sacralis mediana"
+		],
+		"common_iliac_v": [
+			"Vena iliaca communis (de två förenas vid L5 till nedre hålvenen)",
+			"Vena iliaca communis"
+		],
+		"external_iliac_v": [
+			"Vena iliaca externa (vena femoralis, fortsatt in i bäckenet)",
+			"Vena iliaca externa"
+		],
+		"internal_iliac_v": [
+			"Vena iliaca interna (och dess tillflöden)",
+			"Vena iliaca interna"
+		],
+		"penile_v": [
+			"Venae dorsales penis (djupa och ytliga)",
+			"Venae dorsales penis"
+		],
+		"inf_epigastric_v": [
+			"Vena epigastrica inferior"
+		],
+		"axillary": [
+			"Arteria axillaris (genom armhålan)",
+			"Arteria axillaris"
+		],
+		"brachial": [
+			"Arteria brachialis (blodtrycksmanschettens artär)",
+			"Arteria brachialis"
+		],
+		"cephalic_v": [
+			"Vena cephalica (armens utsida, upp i fåran till axeln)",
+			"Vena cephalica"
+		],
+		"basilic_v": [
+			"Vena basilica (armens insida; blir vena axillaris)",
+			"Vena basilica"
+		],
+		"median_cubital": [
+			"Vena mediana cubiti (blodprovsvenen i armvecket)",
+			"Vena mediana cubiti"
+		],
+		"axillary_v": [
+			"Vena axillaris (armhålan; blir vena subclavia)",
+			"Vena axillaris"
+		],
+		"brachial_v": [
+			"Venae brachiales (parvisa, på var sida om artären)",
+			"Venae brachiales"
+		],
+		"circumflex_humeral_v": [
+			"Venae circumflexae humeri"
+		],
+		"subscapular_v": [
+			"Vena subscapularis (med vena circumflexa scapulae och thoracodorsalis)",
+			"Vena subscapularis"
+		],
+		"lateral_thoracic_v": [
+			"Vena thoracica lateralis"
+		],
+		"suprascapular_v": [
+			"Vena suprascapularis (över skulderbladet)",
+			"Vena suprascapularis"
+		],
+		"radial": [
+			"Arteria radialis (handledspulsen)",
+			"Arteria radialis"
+		],
+		"ulnar": [
+			"Arteria ulnaris (underarmens insida; större delen av handflatan)",
+			"Arteria ulnaris"
+		],
+		"digital_a_hand": [
+			"Arteriae digitales manus (längs varje sida av varje finger)",
+			"Arteriae digitales manus"
+		],
+		"forearm_deep_v": [
+			"Venae radiales et ulnares (djupa, parvisa, med artärerna)",
+			"Venae radiales et ulnares"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana antebrachii (mitt på underarmens framsida)",
+			"Vena mediana antebrachii"
+		],
+		"dorsal_venous_network": [
+			"Rete venosum dorsale manus (där vena cephalica och basilica börjar)",
+			"Rete venosum dorsale manus"
+		],
+		"palmar_venous": [
+			"Arcus venosi palmares (med artärbågarna)",
+			"Arcus venosi palmares"
+		],
+		"femoral": [
+			"Arteria femoralis (ljumskpulsen)",
+			"Arteria femoralis"
+		],
+		"femoral_v": [
+			"Vena femoralis (innanför arteria femoralis i ljumsken)",
+			"Vena femoralis"
+		],
+		"deep_femoral_v": [
+			"Vena profunda femoris (lårets djupa ven)",
+			"Vena profunda femoris"
+		],
+		"great_saphenous": [
+			"Vena saphena magna (benets insida, från fotleden till ljumsken; den längsta venen, används till graft)",
+			"Vena saphena magna"
+		],
+		"circumflex_femoral_v": [
+			"Venae circumflexae femoris"
+		],
+		"external_pudendal_v": [
+			"Venae pudendae externae (till vena saphena magna)",
+			"Venae pudendae externae"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigastrica superficialis (nedre bukhuden, till vena saphena magna)",
+			"Vena epigastrica superficialis"
+		],
+		"perforating_v": [
+			"Venae perforantes (förbinder de ytliga venerna med de djupa)",
+			"Venae perforantes"
+		],
+		"popliteal_a": [
+			"Arteria poplitea (bakom knät; det djupaste i knävecket)",
+			"Arteria poplitea"
+		],
+		"genicular_a": [
+			"Arteriae geniculares (nätverket runt knät)",
+			"Arteriae geniculares"
+		],
+		"anterior_tibial": [
+			"Arteria tibialis anterior (genom membrana interossea, nedför skenbenets framsida)",
+			"Arteria tibialis anterior"
+		],
+		"post_tibial": [
+			"Arteria tibialis posterior (bakom inre fotknölen)",
+			"Arteria tibialis posterior"
+		],
+		"fibular_a": [
+			"Arteria fibularis (peroneal; nedför vadens utsida bredvid vadbenet)",
+			"Arteria fibularis"
+		],
+		"dorsalis_pedis": [
+			"Arteria dorsalis pedis (pulsen på fotryggen)",
+			"Arteria dorsalis pedis"
+		],
+		"plantar": [
+			"Arteriae plantares (fotsulan: mediala och laterala plantarartärerna, plantarbågen)",
+			"Arteriae plantares"
+		],
+		"popliteal_v": [
+			"Vena poplitea (bakom knät, mellan artären och nerven)",
+			"Vena poplitea"
+		],
+		"small_saphenous": [
+			"Vena saphena parva (uppför vadens baksida till vena poplitea)",
+			"Vena saphena parva"
+		],
+		"deep_leg_v": [
+			"Venae profundae cruris (tibiala och fibulära, parvisa med artärerna; där DVT börjar)",
+			"Venae profundae cruris"
+		],
+		"genicular_v": [
+			"Venae geniculares (runt knät)",
+			"Venae geniculares"
+		],
+		"dorsal_venous_arch": [
+			"Arcus venosus dorsalis pedis (där vena saphena magna och parva börjar)",
+			"Arcus venosus dorsalis pedis"
+		],
+		"plantar_v": [
+			"Venae plantares (fotsulans pump, som kläms vid varje steg)",
+			"Venae plantares"
+		]
+	},
+	"regions": {
+		"heart": "Hjärtat",
+		"head": "Huvud och hals",
+		"torso": "Bål",
+		"arm": "Arm",
+		"leg": "Ben"
+	},
+	"subs": {
+		"chambers": "Förmak och kammare",
+		"valves": "Klaffar",
+		"coronary": "Kranskärl",
+		"great": "Stora kärl",
+		"neck": "Hals",
+		"face": "Ansikte",
+		"brain": "Hjärna",
+		"chest": "Bröstkorg",
+		"abdomen": "Buk",
+		"pelvis": "Bäcken",
+		"shoulder": "Axel och överarm",
+		"forearm": "Underarm och hand",
+		"thigh": "Höft och lår",
+		"lowerleg": "Underben och fot"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Höger hjässben",
+		"b_parietal_bone_l": "Vänster hjässben",
+		"b_frontal_bone": "Pannben",
+		"b_occipital_bone": "Nackben",
+		"b_sphenoid_bone": "Kilben",
+		"b_temporal_bone_r": "Höger tinningben",
+		"b_ethmoid_bone": "Silben",
+		"b_inferior_nasal_concha_bone_r": "Höger nedre näsmussla",
+		"b_lacrimal_bone_r": "Höger tårben",
+		"b_nasal_bone_r": "Höger näsben",
+		"b_maxilla_r": "Höger överkäksben",
+		"b_palatine_bone_r": "Höger gomben",
+		"b_zygomatic_bone_r": "Höger okben",
+		"b_mandible": "Underkäke",
+		"b_hyoid_bone": "Tungben",
+		"b_malleus_r": "Höger hammare",
+		"b_incus_r": "Höger städ",
+		"b_stapes_r": "Höger stigbygel",
+		"b_atlas_c1": "Atlas (C1)",
+		"b_vertebra_c6": "Halskota C6",
+		"b_vertebra_c3": "Halskota C3",
+		"b_vertebra_c5": "Halskota C5",
+		"b_vertebra_c7": "Halskota C7",
+		"b_vertebra_c4": "Halskota C4",
+		"b_vertebra_t2": "Bröstkota T2",
+		"b_vertebra_t3": "Bröstkota T3",
+		"b_vertebra_t4": "Bröstkota T4",
+		"b_vertebra_t5": "Bröstkota T5",
+		"b_vertebra_t6": "Bröstkota T6",
+		"b_vertebra_t7": "Bröstkota T7",
+		"b_vertebra_t9": "Bröstkota T9",
+		"b_vertebra_t10": "Bröstkota T10",
+		"b_vertebra_t11": "Bröstkota T11",
+		"b_vertebra_t12": "Bröstkota T12",
+		"b_vertebra_t8": "Bröstkota T8",
+		"b_vertebra_t1": "Bröstkota T1",
+		"b_vertebra_l1": "Ländkota L1",
+		"b_vertebra_l2": "Ländkota L2",
+		"b_vertebra_l4": "Ländkota L4",
+		"b_vertebra_l5": "Ländkota L5",
+		"b_vertebra_l3": "Ländkota L3",
+		"b_coccyx": "Svanskota",
+		"b_fifth_rib_r": "Höger revben 5",
+		"b_first_rib_r": "Höger revben 1",
+		"b_fourth_rib_r": "Höger revben 4",
+		"b_second_rib_r": "Höger revben 2",
+		"b_seventh_rib_r": "Höger revben 7",
+		"b_sixth_rib_r": "Höger revben 6",
+		"b_third_rib_r": "Höger revben 3",
+		"b_eleventh_rib_r": "Höger revben 11",
+		"b_twelfth_rib_r": "Höger revben 12",
+		"b_eighth_rib_r": "Höger revben 8",
+		"b_ninth_rib_r": "Höger revben 9",
+		"b_tenth_rib_r": "Höger revben 10",
+		"b_manubrium_of_sternum": "Bröstbenshandtaget",
+		"b_xiphoid_process": "Svärdsutskottet",
+		"b_body_of_sternum": "Bröstbenets kropp",
+		"b_clavicle_r": "Höger nyckelben",
+		"b_humerus_r": "Höger överarmsben",
+		"b_patella_r": "Höger knäskål",
+		"b_talus_r": "Höger språngben",
+		"b_calcaneus_r": "Höger hälben",
+		"b_navicular_bone_r": "Höger båtben (fot)",
+		"b_cuboid_bone_r": "Höger tärningsben",
+		"b_intermediate_cuneiform_bone_r": "Höger mellersta kilben",
+		"b_lateral_cuneiform_bone_r": "Höger yttre kilben",
+		"b_medial_cuneiform_bone_r": "Höger inre kilben",
+		"b_first_metatarsal_bone_r": "Höger mellanfotsben 1",
+		"b_fifth_metatarsal_bone_r": "Höger mellanfotsben 5",
+		"b_second_metatarsal_bone_r": "Höger mellanfotsben 2",
+		"b_third_metatarsal_bone_r": "Höger mellanfotsben 3",
+		"b_fourth_metatarsal_bone_r": "Höger mellanfotsben 4",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Höger distal falang i tå 5",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Höger distal falang i tå 1",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Höger distal falang i tå 4",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Höger distal falang i tå 2",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Höger distal falang i tå 3",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Höger mellersta falang i tå 2",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Höger mellersta falang i tå 3",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Höger mellersta falang i tå 4",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Höger mellersta falang i tå 5",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Höger proximal falang i tå 1",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Höger proximal falang i tå 2",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Höger proximal falang i tå 3",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Höger proximal falang i tå 4",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Höger proximal falang i tå 5",
+		"b_sesamoid_bones_of_foot_r": "Höger sesamben i foten",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Höger distal falang i finger 1",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Höger distal falang i finger 2",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Höger distal falang i finger 3",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Höger distal falang i finger 4",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Höger distal falang i finger 5",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Höger mellersta falang i finger 2",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Höger mellersta falang i finger 3",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Höger mellersta falang i finger 4",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Höger mellersta falang i finger 5",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Höger proximal falang i finger 1",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Höger proximal falang i finger 2",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Höger proximal falang i finger 3",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Höger proximal falang i finger 4",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Höger proximal falang i finger 5",
+		"b_first_metacarpal_bone_r": "Höger mellanhandsben 1",
+		"b_second_metacarpal_bone_r": "Höger mellanhandsben 2",
+		"b_third_metacarpal_bone_r": "Höger mellanhandsben 3",
+		"b_fourth_metacarpal_bone_r": "Höger mellanhandsben 4",
+		"b_fifth_metacarpal_bone_r": "Höger mellanhandsben 5",
+		"b_capitate_bone_r": "Höger huvudben",
+		"b_hamate_bone_r": "Höger hakben",
+		"b_lunate_bone_r": "Höger månben",
+		"b_pisiform_bone_r": "Höger ärtben",
+		"b_scaphoid_bone_r": "Höger båtben (hand)",
+		"b_trapezium_bone_r": "Höger stort mångkantsben",
+		"b_trapezoid_bone_r": "Höger litet mångkantsben",
+		"b_triquetrum_bone_r": "Höger trekantsben",
+		"b_axis_c2": "Axis (C2)",
+		"b_scapula_r": "Höger skulderblad",
+		"b_radius_r": "Höger strålben",
+		"b_ulna_r": "Höger armbågsben",
+		"b_femur_r": "Höger lårben",
+		"b_hip_bone_r": "Höger höftben",
+		"b_tibia_r": "Höger skenben",
+		"b_fibula_r": "Höger vadben",
+		"b_sacrum": "Korsben",
+		"b_temporal_bone_l": "Vänster tinningben",
+		"b_inferior_nasal_concha_bone_l": "Vänster nedre näsmussla",
+		"b_lacrimal_bone_l": "Vänster tårben",
+		"b_nasal_bone_l": "Vänster näsben",
+		"b_vomer": "Plogben",
+		"b_maxilla_l": "Vänster överkäksben",
+		"b_palatine_bone_l": "Vänster gomben",
+		"b_zygomatic_bone_l": "Vänster okben",
+		"b_malleus_l": "Vänster hammare",
+		"b_incus_l": "Vänster städ",
+		"b_stapes_l": "Vänster stigbygel",
+		"b_fifth_rib_l": "Vänster revben 5",
+		"b_first_rib_l": "Vänster revben 1",
+		"b_fourth_rib_l": "Vänster revben 4",
+		"b_second_rib_l": "Vänster revben 2",
+		"b_seventh_rib_l": "Vänster revben 7",
+		"b_sixth_rib_l": "Vänster revben 6",
+		"b_third_rib_l": "Vänster revben 3",
+		"b_eleventh_rib_l": "Vänster revben 11",
+		"b_twelfth_rib_l": "Vänster revben 12",
+		"b_ninth_rib_l": "Vänster revben 9",
+		"b_tenth_rib_l": "Vänster revben 10",
+		"b_clavicle_l": "Vänster nyckelben",
+		"b_humerus_l": "Vänster överarmsben",
+		"b_patella_l": "Vänster knäskål",
+		"b_talus_l": "Vänster språngben",
+		"b_calcaneus_l": "Vänster hälben",
+		"b_navicular_bone_l": "Vänster båtben (fot)",
+		"b_cuboid_bone_l": "Vänster tärningsben",
+		"b_intermediate_cuneiform_bone_l": "Vänster mellersta kilben",
+		"b_lateral_cuneiform_bone_l": "Vänster yttre kilben",
+		"b_medial_cuneiform_bone_l": "Vänster inre kilben",
+		"b_first_metatarsal_bone_l": "Vänster mellanfotsben 1",
+		"b_fifth_metatarsal_bone_l": "Vänster mellanfotsben 5",
+		"b_second_metatarsal_bone_l": "Vänster mellanfotsben 2",
+		"b_third_metatarsal_bone_l": "Vänster mellanfotsben 3",
+		"b_fourth_metatarsal_bone_l": "Vänster mellanfotsben 4",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Vänster distal falang i tå 5",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Vänster distal falang i tå 1",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Vänster distal falang i tå 4",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Vänster distal falang i tå 2",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Vänster distal falang i tå 3",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Vänster mellersta falang i tå 2",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Vänster mellersta falang i tå 3",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Vänster mellersta falang i tå 4",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Vänster mellersta falang i tå 5",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Vänster proximal falang i tå 1",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Vänster proximal falang i tå 2",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Vänster proximal falang i tå 3",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Vänster proximal falang i tå 4",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Vänster proximal falang i tå 5",
+		"b_sesamoid_bones_of_foot_l": "Vänster sesamben i foten",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Vänster distal falang i finger 1",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Vänster distal falang i finger 2",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Vänster distal falang i finger 3",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Vänster distal falang i finger 4",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Vänster distal falang i finger 5",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Vänster mellersta falang i finger 2",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Vänster mellersta falang i finger 3",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Vänster mellersta falang i finger 4",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Vänster mellersta falang i finger 5",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Vänster proximal falang i finger 1",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Vänster proximal falang i finger 2",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Vänster proximal falang i finger 3",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Vänster proximal falang i finger 4",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Vänster proximal falang i finger 5",
+		"b_first_metacarpal_bone_l": "Vänster mellanhandsben 1",
+		"b_second_metacarpal_bone_l": "Vänster mellanhandsben 2",
+		"b_third_metacarpal_bone_l": "Vänster mellanhandsben 3",
+		"b_fourth_metacarpal_bone_l": "Vänster mellanhandsben 4",
+		"b_fifth_metacarpal_bone_l": "Vänster mellanhandsben 5",
+		"b_capitate_bone_l": "Vänster huvudben",
+		"b_hamate_bone_l": "Vänster hakben",
+		"b_lunate_bone_l": "Vänster månben",
+		"b_pisiform_bone_l": "Vänster ärtben",
+		"b_scaphoid_bone_l": "Vänster båtben (hand)",
+		"b_trapezium_bone_l": "Vänster stort mångkantsben",
+		"b_trapezoid_bone_l": "Vänster litet mångkantsben",
+		"b_triquetrum_bone_l": "Vänster trekantsben",
+		"b_scapula_l": "Vänster skulderblad",
+		"b_radius_l": "Vänster strålben",
+		"b_ulna_l": "Vänster armbågsben",
+		"b_femur_l": "Vänster lårben",
+		"b_hip_bone_l": "Vänster höftben",
+		"b_tibia_l": "Vänster skenben",
+		"b_fibula_l": "Vänster vadben",
+		"b_eighth_rib_l": "Vänster revben 8",
+		"brain": "Hjärna",
+		"t_lower_canine_l": "Vänster hörntand i underkäken",
+		"t_lower_canine_r": "Höger hörntand i underkäken",
+		"t_lower_first_molar_tooth_l": "Vänster första molar i underkäken",
+		"t_lower_first_molar_tooth_r": "Höger första molar i underkäken",
+		"t_lower_first_premolar_l": "Vänster första premolar i underkäken",
+		"t_lower_first_premolar_r": "Höger första premolar i underkäken",
+		"t_lower_lateral_incisor_l": "Vänster lateral framtand i underkäken",
+		"t_lower_lateral_incisor_r": "Höger lateral framtand i underkäken",
+		"t_lower_medial_incisor_l": "Vänster mittre framtand i underkäken",
+		"t_lower_medial_incisor_r": "Höger mittre framtand i underkäken",
+		"t_lower_second_molar_tooth_l": "Vänster andra molar i underkäken",
+		"t_lower_second_molar_tooth_r": "Höger andra molar i underkäken",
+		"t_lower_second_premolar_l": "Vänster andra premolar i underkäken",
+		"t_lower_second_premolar_r": "Höger andra premolar i underkäken",
+		"t_upper_canine_l": "Vänster hörntand i överkäken",
+		"t_upper_canine_r": "Höger hörntand i överkäken",
+		"t_upper_first_molar_tooth_l": "Vänster första molar i överkäken",
+		"t_upper_first_molar_tooth_r": "Höger första molar i överkäken",
+		"t_upper_first_premolar_l": "Vänster första premolar i överkäken",
+		"t_upper_first_premolar_r": "Höger första premolar i överkäken",
+		"t_upper_lateral_incisor_l": "Vänster lateral framtand i överkäken",
+		"t_upper_lateral_incisor_r": "Höger lateral framtand i överkäken",
+		"t_upper_medial_incisor_l": "Vänster mittre framtand i överkäken",
+		"t_upper_medial_incisor_r": "Höger mittre framtand i överkäken",
+		"t_upper_second_molar_tooth_l": "Vänster andra molar i överkäken",
+		"t_upper_second_molar_tooth_r": "Höger andra molar i överkäken",
+		"t_upper_second_premolar_l": "Vänster andra premolar i överkäken",
+		"t_upper_second_premolar_r": "Höger andra premolar i överkäken"
+	},
+	"notes": {
+		"ra": {
+			"receives": "Syrefattigt blod från hela kroppen via övre och nedre hålvenen, och från själva hjärtmuskeln via sinus coronarius.",
+			"sends": "Genom trikuspidalisklaffen in i höger kammare. I förmakets vägg sitter sinusknutan, hjärtats pacemaker.",
+			"injury": "Förmaksflimmer: förmaken darrar i stället för att dra ihop sig; blodproppar kan bildas i vänster förmaksöra och orsaka stroke."
+		},
+		"rv": {
+			"receives": "Syrefattigt blod från höger förmak, genom trikuspidalisklaffen.",
+			"sends": "Genom pulmonalisklaffen in i lungartärstammen och vidare till lungorna. Väggen är tunnare än vänster kammares: lungorna är ett lågtryckskretslopp.",
+			"injury": "Sviktar vid högt tryck i lungartärerna (pulmonell hypertension; cor pulmonale när en lungsjukdom är orsaken) eller efter en stor blodpropp i lungorna: halsvenerna buktar ut och benen svullnar."
+		},
+		"la": {
+			"receives": "Syrerikt blod från lungorna via de fyra lungvenerna. Förmaket utgör större delen av hjärtats baksida.",
+			"sends": "Genom mitralisklaffen in i vänster kammare.",
+			"injury": "Förstoras när mitralisklaffen läcker eller blir trång; i förmaksörat bildas blodproppar vid förmaksflimmer."
+		},
+		"lv": {
+			"receives": "Syrerikt blod från vänster förmak, genom mitralisklaffen.",
+			"sends": "Genom aortaklaffen in i aorta och runt hela kroppen. Väggen är ungefär tre gånger så tjock som höger kammares, och kammaren bildar hjärtats spets, där hjärtslaget känns.",
+			"injury": "Hjärtinfarkter skadar främst dess vägg. Den mesta hjärtsvikten är svikt i vänster kammare: den pumpar svagt (låg ejektionsfraktion) eller fylls dåligt."
+		},
+		"papillary": {
+			"receives": "Fingerlika muskler som reser sig från kammarväggarna och är fästa vid klaffarnas flikar med tunna senor, chordae tendineae.",
+			"sends": "De spänns när kammaren drar ihop sig, så att flikarna inte slår tillbaka in i förmaket.",
+			"injury": "En papillarmuskel kan brista under dagarna efter en hjärtinfarkt: klaffen börjar plötsligt läcka och hjärtat sviktar inom några timmar."
+		},
+		"pap_ant_rv": {
+			"receives": "Från höger kammares främre vägg; den största av de tre.",
+			"sends": "Senor till trikuspidalisklaffens främre och nedre flik."
+		},
+		"pap_inf_rv": {
+			"receives": "Från höger kammares golv.",
+			"sends": "Senor till trikuspidalisklaffens nedre och septala flik."
+		},
+		"pap_sept_rv": {
+			"receives": "En liten muskel från skiljeväggen, nära utflödet till lungartärstammen.",
+			"sends": "Senor till trikuspidalisklaffens septala och främre flik."
+		},
+		"pap_inf_lv": {
+			"receives": "En av vänster kammares två stora papillarmuskler (den främre finns inte i den här modellen).",
+			"sends": "Senor till båda mitralisflikarna.",
+			"injury": "Den har bara en enda blodförsörjning, hos de flesta från arteria coronaria dextra, så en inferior hjärtinfarkt kan få den att brista."
+		},
+		"aortic_valve": {
+			"between": "Vänster kammare och uppåtgående aorta.",
+			"supplies": "Tre halvmåneformade flikar (vänster koronar, höger koronar och icke-koronar) som fylls och slår igen när kammaren slappnar av: andra hjärttonen. Kranskärlen avgår strax ovanför två av dem.",
+			"injury": "Blir trång med åldern (aortastenos): ett strävt blåsljud, bröstsmärta, andfåddhet, svimning; byts ut genom kirurgi eller via kateter (TAVI)."
+		},
+		"leaflet_lc": {
+			"between": "Vänster kammare och aorta; den vänstra fliken.",
+			"supplies": "I dess ficka (sinus) börjar arteria coronaria sinistra."
+		},
+		"leaflet_rc": {
+			"between": "Vänster kammare och aorta; den främre fliken.",
+			"supplies": "I dess ficka börjar arteria coronaria dextra."
+		},
+		"leaflet_nc": {
+			"between": "Vänster kammare och aorta; den bakre fliken, utan kranskärl ovanför.",
+			"supplies": "Ligger an mot förmaksskiljeväggen, nära AV-knutan och His bunt."
+		},
+		"pulmonary_valve": {
+			"between": "Höger kammare och lungartärstammen.",
+			"supplies": "Tre halvmåneformade flikar (främre, vänster och höger). Klaffen sluter sig lite efter aortaklaffen, och ännu senare vid inandning, så att andra hjärttonen delas i två.",
+			"injury": "Trång från födseln hos vissa barn (pulmonalisstenos), ensamt eller som del av Fallots tetrad; vidgas ofta med en ballong."
+		},
+		"tricuspid": {
+			"between": "Höger förmak och höger kammare.",
+			"supplies": "Tre flikar (främre, septal och nedre; den främre finns inte i den här modellen), som hålls av senor från papillarmusklerna. Sluter sig när kammaren drar ihop sig: en del av första hjärttonen.",
+			"injury": "Läcker när höger kammare tänjs ut (som vid pulmonell hypertension) och när en infektion slår sig ner på klaffen (endokardit) hos personer som injicerar droger."
+		},
+		"tri_septal": {
+			"between": "Höger förmak och kammare; fliken mot skiljeväggen.",
+			"supplies": "Hjärtats retledningsbunt (His bunt) passerar nära flikens fäste."
+		},
+		"tri_inf": {
+			"between": "Höger förmak och kammare; den nedre, bakre fliken (nedre eller bakre flik).",
+			"supplies": "Hålls främst av senor från den nedre papillarmuskeln."
+		},
+		"mitral": {
+			"between": "Vänster förmak och vänster kammare.",
+			"supplies": "Två flikar, en stor främre och en mindre bakre (bara den bakre finns i den här modellen): den bikuspida klaffen, formad som en biskopsmitra. Sluter sig med första hjärttonen.",
+			"injury": "Prolaps (en slapp flik) är vanligt och oftast ofarligt; reumatisk feber ger ärr som gör klaffen trång (mitralisstenos); läckage följer på hjärtinfarkter och förekommer i förstorade hjärtan."
+		},
+		"mitral_post": {
+			"between": "Vänster förmak och kammare; den mindre, bakre fliken, i tre bågformade segment.",
+			"supplies": "Den flik som oftast prolaberar."
+		},
+		"lca": {
+			"from": "Aorta, från vänster aortasinus strax ovanför aortaklaffen. En kort vänster huvudstam som delar sig i ramus interventricularis anterior (left anterior descending, LAD) och ramus circumflexus.",
+			"supplies": "Hjärtats framsida och vänstra sida: större delen av vänster kammare, skiljeväggens främre två tredjedelar, vänster förmak och större delen av retledningssystemets skänklar.",
+			"injury": "Ett stopp i vänster huvudstam är den farligaste hjärtinfarkten; sjukdom här behandlas ofta med bypassoperation."
+		},
+		"lca_main": {
+			"from": "Vänster aortasinus; 1–2 cm lång, bakom lungartärstammen.",
+			"supplies": "Delar sig i ramus interventricularis anterior (LAD) och ramus circumflexus."
+		},
+		"lad": {
+			"from": "Vänster huvudstam, nedför den främre fåran mellan kamrarna till spetsen.",
+			"supplies": "Vänster kammares framvägg och skiljeväggens främre två tredjedelar (septala grenar), inklusive höger skänkel.",
+			"injury": "Den artär som oftast täpps till vid hjärtinfarkt; ett stopp nära dess början är ”änkemakaren”. Framväggen dör, och AV-block kan följa."
+		},
+		"cx": {
+			"from": "Vänster huvudstam, runt vänster sida i fåran mellan förmak och kammare.",
+			"supplies": "Vänster kammares sida och baksida samt vänster förmak. Hos ungefär en person av tio avger den också ramus interventricularis posterior, som försörjer skiljeväggens baksida och AV-knutan (vänsterdominans)."
+		},
+		"rca": {
+			"from": "Aorta, från höger aortasinus; runt höger sida i fåran mellan förmak och kammare, sedan hos de flesta nedför den bakre fåran som ramus interventricularis posterior (högerdominans).",
+			"supplies": "Höger förmak och kammare och, hos de flesta, vänster kammares undersida, skiljeväggens bakre tredjedel samt sinusknutan och AV-knutan.",
+			"injury": "Ett stopp ger en inferior hjärtinfarkt, ofta med långsam puls och AV-block, eftersom knutorna förlorar sin blodförsörjning."
+		},
+		"coronary_sinus": {
+			"from": "Vena cardiaca magna, som vidgas i den bakre fåran mellan förmak och kammare; mynnar i höger förmak bredvid nedre hålvenens mynning.",
+			"drains": "Det mesta av hjärtats eget venblod: vena cardiaca magna, media och parva samt vena ventriculi sinistri inferior.",
+			"injury": "Vid resynkroniseringsbehandling av hjärtsvikt förs en pacemakerelektrod genom den ut i en hjärtven för att stimulera vänster kammare utifrån."
+		},
+		"cardiac_veins": {
+			"from": "Vener på hjärtats yta, som löper med kranskärlen, till sinus coronarius.",
+			"drains": "Själva hjärtmuskeln.",
+			"injury": "Vid hjärtkirurgi kan kardioplegi (en lösning som stoppar och skyddar hjärtat) ges baklänges genom sinus coronarius in i dessa vener."
+		},
+		"great_cardiac_v": {
+			"from": "Börjar vid spetsen och stiger bredvid ramus interventricularis anterior (LAD), viker sedan runt vänster sida i AV-fåran och blir sinus coronarius.",
+			"drains": "Båda kamrarnas framsida och skiljeväggen."
+		},
+		"middle_cardiac_v": {
+			"from": "Uppför den bakre fåran mellan kamrarna bredvid ramus interventricularis posterior, till sinus coronarius.",
+			"drains": "Båda kamrarnas baksida."
+		},
+		"inf_lv_v": {
+			"from": "Uppför vänster kammares baksida till sinus coronarius.",
+			"drains": "Vänster kammares undersida."
+		},
+		"asc_aorta": {
+			"from": "Vänster kammare, genom aortaklaffen; omkring 5 cm, inne i hjärtsäcken, uppåt och åt höger bakom lungartärstammen.",
+			"supplies": "Bara de två kranskärlen, som avgår från två av de tre utbuktningarna (aortasinus) vid aortaroten.",
+			"injury": "Vidgas till ett aneurysm vid Marfans syndrom och vid en aortaklaff med två flikar (bikuspid aortaklaff); en bristning i väggen (dissektion) är ett kirurgiskt akutfall, med plötslig, slitande bröstsmärta."
+		},
+		"aortic_arch": {
+			"from": "Uppåtgående aorta, som böjer sig bakåt och åt vänster över vänster huvudbronk och vänster lungartär, till vänster om luftstrupen; blir bröstaorta vid T4.",
+			"supplies": "Tre grenar från dess översida, i ordning: truncus brachiocephalicus, vänster arteria carotis communis och vänster arteria subclavia. Ligamentum arteriosum (resten av fostrets ductus arteriosus) förankrar dess undersida vid vänster lungartär.",
+			"injury": "Koarktation: en förträngning strax efter vänster arteria subclavia; högt blodtryck i armarna, svaga pulsar i benen. En plötslig inbromsning, som vid en bilolycka, ger en bristning i aorta där bågen slutar, bredvid ligamentum arteriosum."
+		},
+		"pulmonary_trunk": {
+			"from": "Höger kammare, genom pulmonalisklaffen; omkring 5 cm, framför uppåtgående aorta, och delar sig sedan under bågen i höger och vänster lungartär.",
+			"supplies": "Syrefattigt blod till båda lungorna. Tillsammans med sina grenar den enda artären hos vuxna som för syrefattigt blod.",
+			"injury": "En stor blodpropp som fastnar i delningen (sadelembolus) kan stoppa cirkulationen; förhöjt tryck i stammen är pulmonell hypertension."
+		},
+		"pulmonary_arteries": {
+			"from": "Lungartärstammen, en till varje lunga, som går in i lunghilus bredvid huvudbronken och delar sig lob för lob, sedan segment för segment.",
+			"supplies": "Kapillärerna runt alveolerna, där blodet tar upp syre; själva lungvävnaden försörjs av bronkialartärerna. Ritas blå, den vanliga färgen för kärl med syrefattigt blod.",
+			"injury": "Lungemboli: en blodpropp från en ven i benet färdas upp genom höger hjärthalva och fastnar i en lob- eller segmentartär, vilket ger plötslig andnöd, bröstsmärta och låg syrehalt."
+		},
+		"pulm_artery": {
+			"from": "Lungartärstammens delning; den högra är längre och går bakom uppåtgående aorta och övre hålvenen.",
+			"supplies": "En hel lunga var."
+		},
+		"lobar_pa": {
+			"from": "Höger lungartär, en till var och en av höger lungas tre lober.",
+			"supplies": "Höger lungas över-, mellan- och underlob (vänster lungas två lobartärer är ritade tillsammans med dess segmentartärer)."
+		},
+		"segmental_pa": {
+			"from": "Lobartärerna, en för varje bronkopulmonellt segment, längs segmentets bronk.",
+			"supplies": "De bronkopulmonella segmenten: tio i höger lunga, åtta till tio i vänster."
+		},
+		"pulmonary_veins": {
+			"from": "Två från varje lunga (en övre och en nedre), från lunghilus raka vägen in i vänster förmaks baksida.",
+			"drains": "Syrerikt blod från lungorna. De enda venerna hos vuxna som för syrerikt blod, och därför ritas de röda.",
+			"injury": "Förmaksflimmer startar oftast från vilsekomna elektriska fokus där dessa vener mynnar i vänster förmak; vid ablation isoleras de med en ring av ärrvävnad."
+		},
+		"sup_pv": {
+			"from": "Från överloben (och på höger sida mellanloben) in i vänster förmaks översida.",
+			"drains": "Varje lungas överlob och höger lungas mellanlob."
+		},
+		"inf_pv": {
+			"from": "Från underloben in i nedre delen av vänster förmaks baksida.",
+			"drains": "Varje lungas underlob."
+		},
+		"segmental_pv": {
+			"from": "Mellan segmenten, inte längs bronkerna, och förenas till vena pulmonalis superior och inferior.",
+			"drains": "Segmenten i varje lunga."
+		},
+		"svc": {
+			"from": "De två venae brachiocephalicae förenas bakom höger första revbensbrosk; 7 cm nedåt in i höger förmaks översida. Vena azygos går i en båge in i dess baksida.",
+			"drains": "Allt ovanför diafragman utom hjärtat och lungorna: huvud, hals, armar och bröstvägg.",
+			"injury": "En lungcancer som trycker på den ger ett svullet, lilarött ansikte och svullna armar med utbuktande halsvener (vena cava superior-syndrom). Spetsen på centrala venkatetrar ligger i dess nedre ände."
+		},
+		"ivc": {
+			"from": "De två venae iliacae communes förenas vid L5; uppåt längs aortas högra sida, i en fåra på leverns baksida, och genom diafragman vid T8 in i höger förmaks golv.",
+			"drains": "Allt nedanför diafragman: ben, bäcken, njurar, könskörtlar och levern (som för tarmens blod vidare via venae hepaticae).",
+			"injury": "Sent i graviditeten trycker livmodern på den när kvinnan ligger på rygg, och hon känner sig svimfärdig. Ett filter kan placeras i den för att fånga blodproppar från benen."
+		},
+		"common_carotid": {
+			"from": "Den högra från truncus brachiocephalicus, den vänstra direkt från aortabågen; uppför halsen bredvid luftstrupen i karotisskidan tillsammans med vena jugularis interna och nervus vagus.",
+			"supplies": "Delar sig i höjd med sköldbroskets övre kant (C4) i arteria carotis externa och interna; inga egna grenar. I delningen sitter sinus caroticus (blodtryckssensor) och glomus caroticum (syresensor).",
+			"injury": "Pulsen som känns bredvid struphuvudet; tryck på sinus caroticus kan sakta ner hjärtat. Plack i delningen kan skicka blodproppar till hjärnan."
+		},
+		"ext_carotid": {
+			"from": "Arteria carotis communis vid C4, uppåt genom öronspottkörteln till bakom underkäkens hals.",
+			"supplies": "Ansiktet, skalpen, käkarna, tungan, svalget och sköldkörteln, genom åtta grenar: arteria thyroidea superior, pharyngea ascendens, lingualis, facialis, occipitalis, auricularis posterior och dess två ändgrenar, arteria maxillaris och temporalis superficialis (arteria thyroidea superior, lingualis och auricularis posterior finns inte i den här modellen).",
+			"injury": "Dess grenar blöder kraftigt vid sår i ansiktet och skalpen, men artären kan underbindas: den andra sidan tar över."
+		},
+		"int_carotid": {
+			"from": "Arteria carotis communis vid C4, rakt uppför halsen utan att grena sig, genom canalis caroticus i tinningbenet och genom sinus cavernosus in i skallen.",
+			"supplies": "Hjärnans främre två tredjedelar (som arteria cerebri anterior och media) och ögat (arteria ophthalmica).",
+			"injury": "En vanlig orsak till stroke: plack vid dess avgång, eller en bristning i väggen (dissektion), skickar blodproppar upp till hjärnan. Vid karotisendarterektomi tas placket bort."
+		},
+		"vertebral_a": {
+			"from": "Första delen av arteria subclavia, uppåt genom hålen i tvärutskotten på C6 till C1, runt atlas baksida och genom foramen magnum.",
+			"supplies": "Ryggmärgen (arteria spinalis anterior) och lillhjärnans undersida (arteria inferior posterior cerebelli). De två artärerna förenas sedan till arteria basilaris, som försörjer hjärnstammen, lillhjärnan och hjärnans baksida.",
+			"injury": "En plötslig vridning av nacken, ibland nackmanipulation, kan ge en bristning i väggen (dissektion): stroke i hjärnstammen eller lillhjärnan hos en ung person."
+		},
+		"asc_pharyngeal": {
+			"from": "Insidan av arteria carotis externa, nära dess början; den minsta grenen.",
+			"supplies": "Svalget, mjuka gommen, mellanörat och en del av dura."
+		},
+		"thyrocervical": {
+			"from": "Första delen av arteria subclavia, en kort, tjock stam vid den inre kanten av musculus scalenus anterior.",
+			"supplies": "Sköldkörteln, halsmusklerna och skulderbladsmusklerna, via arteria thyroidea inferior, transversa colli och suprascapularis."
+		},
+		"thyrocervical_trunk": {
+			"from": "Arteria subclavia, bredvid arteria vertebralis.",
+			"supplies": "Delar sig genast i arteria thyroidea inferior, transversa colli och suprascapularis."
+		},
+		"inferior_thyroid": {
+			"from": "Truncus thyrocervicalis, böjer sig uppåt och inåt bakom karotisskidan.",
+			"supplies": "Nedre delen av sköldkörteln, bisköldkörtlarna, struphuvudet och matstrupen.",
+			"injury": "Nervus laryngeus recurrens slingrar sig mellan dess grenar: en risk vid sköldkörtelkirurgi."
+		},
+		"transverse_cervical": {
+			"from": "Truncus thyrocervicalis, tvärs över halsens bas framför skalenusmusklerna och plexus brachialis.",
+			"supplies": "Trapezius (ytlig gren) och musklerna längs skulderbladets inre kant (djup gren)."
+		},
+		"costocervical": {
+			"from": "Baksidan av arteria subclavia, i en båge bakåt över lungkupolen.",
+			"supplies": "De djupa halsmusklerna (arteria cervicalis profunda) och de två översta revbensmellanrummen (arteria intercostalis suprema)."
+		},
+		"int_jugular": {
+			"from": "Sinus sigmoideus, ut ur skallen genom foramen jugulare; nedför halsen i karotisskidan, där den förenas med vena subclavia bakom nyckelbenets inre ände till vena brachiocephalica.",
+			"drains": "Hjärnan, ansiktet (via vena facialis och vena retromandibularis) och halsen.",
+			"injury": "Dess puls (jugularisvenpulsen) visar trycket i höger hjärthalva. Ett standardställe för centrala venkatetrar och dialyskatetrar."
+		},
+		"ext_jugular": {
+			"from": "Vena retromandibularis och vena auricularis posterior förenas bakom käkvinkeln; snett nedåt över sternocleidomastoideus till vena subclavia.",
+			"drains": "Skalpen och ansiktets sida.",
+			"injury": "Venen som träder fram på halsen när någon tar i eller skriker; den svullnar vid högersidig hjärtsvikt."
+		},
+		"ant_jugular": {
+			"from": "Små vener under hakan, nedåt på var sida om halsens mittlinje till vena jugularis externa eller vena subclavia.",
+			"drains": "Halsens framsida."
+		},
+		"vertebral_v": {
+			"from": "En venplexus runt arteria vertebralis på halsen, nedåt genom foramina transversaria till vena brachiocephalica.",
+			"drains": "De djupa halsmusklerna och ryggradens venplexus."
+		},
+		"sup_thyroid_v": {
+			"from": "Sköldkörtelns övre del, till vena jugularis interna.",
+			"drains": "Övre delen av sköldkörteln och struphuvudet."
+		},
+		"lingual_v": {
+			"from": "Tungan, till vena jugularis interna.",
+			"drains": "Tungan och munbotten."
+		},
+		"facial_a": {
+			"from": "Arteria carotis externa, strax ovanför arteria lingualis; slingrar sig under käken, över dess nedre kant framför masseter, och vindlar sedan uppåt förbi munnen till ögats inre vrå.",
+			"supplies": "Halsmandeln (ramus tonsillaris), underkäksspottkörteln, läpparna (arteriae labiales), näsan och ögats inre vrå (arteria angularis) och hakan (arteria submentalis).",
+			"injury": "Dess puls känns på käkens nedre kant, framför masseter. Ansiktets rika blodförsörjning gör att sår där blöder rikligt och läker bra."
+		},
+		"facial_a_trunk": {
+			"from": "Arteria carotis externa, i en krok över underkäken framför masseter.",
+			"supplies": "Ansiktet, via sina labiala, laterala nasala och angulära grenar."
+		},
+		"labial_a": {
+			"from": "Arteria facialis vid mungiporna, en artär in i varje läpp.",
+			"supplies": "Läpparna; artärerna från de två sidorna förenas i mittlinjen, så ett skärsår i läppen blöder från båda sidor av såret."
+		},
+		"angular_a": {
+			"from": "Slutet av arteria facialis, uppåt bredvid näsan.",
+			"supplies": "Näsans sida och ögats inre vrå, där den står i förbindelse med arteria ophthalmica."
+		},
+		"submental_a": {
+			"from": "Arteria facialis under käken, framåt längs musculus mylohyoideus.",
+			"supplies": "Munbotten och hakan."
+		},
+		"sup_temporal": {
+			"from": "Den mindre ändgrenen av arteria carotis externa, ut ur öronspottkörtelns övre del framför örat och upp över tinningen.",
+			"supplies": "Skalpen över tinningen och pannan (ramus frontalis) och ovanför örat (ramus parietalis), ansiktets sida (arteria transversa faciei) och örat.",
+			"injury": "Dess puls känns strax framför örat. Inflammerad och öm vid jättecellsarterit hos äldre (huvudvärk, käksmärta vid tuggning, risk för blindhet): en biopsi av artären ställer diagnosen."
+		},
+		"stemporal_trunk": {
+			"from": "Arteria carotis externa i öronspottkörteln, uppåt framför örat.",
+			"supplies": "Skalpen över tinningen."
+		},
+		"frontal_branch": {
+			"from": "Arteria temporalis superficialis ovanför örat, framåt över pannan.",
+			"supplies": "Pannan och skalpens främre del; den slingrande artär som ofta syns på tinningen."
+		},
+		"transverse_facial": {
+			"from": "Arteria temporalis superficialis i öronspottkörteln, framåt tvärs över kinden mellan kindbenet och öronspottkörtelns utförsgång.",
+			"supplies": "Öronspottkörteln, masseter och kindens hud."
+		},
+		"occipital_a": {
+			"from": "Baksidan av arteria carotis externa, längs den nedre kanten av musculus digastricus, i en fåra på skallen innanför processus mastoideus, och sedan upp över bakhuvudet.",
+			"supplies": "Skalpens baksida, sternocleidomastoideus och de djupa halsmusklerna."
+		},
+		"maxillary": {
+			"from": "Den större ändgrenen av arteria carotis externa, bakom underkäkens hals, framåt genom fossa infratemporalis till fossa pterygopalatina bakom överkäken.",
+			"supplies": "Det djupa ansiktet: de nedre tänderna och hakan (arteria alveolaris inferior), dura (arteria meningea media), tuggmusklerna (arteriae temporales profundae och masseteriska och pterygoida grenar), kinden (arteria buccalis), de övre tänderna (arteria alveolaris superior posterior, arteria infraorbitalis), gommen (arteriae palatinae) och näsan (arteria sphenopalatina).",
+			"injury": "Grenen arteria sphenopalatina är den vanliga källan till svåra näsblödningar från näsans bakre del; grenen arteria meningea media slits sönder vid skallfrakturer vid tinningen."
+		},
+		"maxillary_trunk": {
+			"from": "Arteria carotis externa bakom käken, mellan underkäkens hals och ligamentum sphenomandibulare.",
+			"supplies": "Löper genom fossa infratemporalis in i fossa pterygopalatina och avger alla det djupa ansiktets grenar på vägen."
+		},
+		"inferior_alveolar": {
+			"from": "Arteria maxillaris, ned i foramen mandibulae tillsammans med nervus alveolaris inferior.",
+			"supplies": "De nedre tänderna och underkäken, och kommer ut vid hakan som ramus mentalis; dess ramus mylohyoideus försörjer musculus mylohyoideus, munbottens muskel."
+		},
+		"deep_temporal": {
+			"from": "Arteria maxillaris, uppåt på skallen under temporalis.",
+			"supplies": "Temporalismuskeln."
+		},
+		"buccal_a": {
+			"from": "Arteria maxillaris, framåt ut på buccinator.",
+			"supplies": "Buccinator samt kindens hud och slemhinna."
+		},
+		"post_sup_alveolar": {
+			"from": "Arteria maxillaris, nedför överkäkens baksida.",
+			"supplies": "De övre molarerna och premolarerna, deras tandkött och käkhålan."
+		},
+		"infraorbital": {
+			"from": "Arteria maxillaris, genom ögonhålans golv och ut nedanför ögat.",
+			"supplies": "De övre framtänderna, nedre ögonlocket, näsans sida och överläppen."
+		},
+		"palatine_a": {
+			"from": "Arteria maxillaris i fossa pterygopalatina, nedåt genom canalis palatinus.",
+			"supplies": "Hårda gommen (arteria palatina major) och mjuka gommen (arteriae palatinae minores).",
+			"injury": "Arteria palatina major måste undvikas när vävnad tas från gommen till ett tandköttstransplantat."
+		},
+		"sphenopalatine": {
+			"from": "Slutet av arteria maxillaris, genom foramen sphenopalatinum in i näsans bakre del.",
+			"supplies": "Näsans slemhinna: sidoväggen (rami nasales posteriores laterales) och nässkiljeväggen (rami septales posteriores).",
+			"injury": "De flesta näsblödningar från näsans bakre del kommer från den; när tryck inte räcker för att stoppa en blödning underbinds artären eller blockeras via kateter (emboliseras)."
+		},
+		"pterygoid_canal_a": {
+			"from": "Arteria maxillaris i fossa pterygopalatina, bakåt genom canalis pterygoideus.",
+			"supplies": "Svalgets översta del, örontrumpeten och trumhålan."
+		},
+		"middle_meningeal": {
+			"from": "Arteria maxillaris bakom käken, upp genom foramen spinosum in i skallen; breder ut sig i fåror på insidan av tinningbenet och hjässbenet.",
+			"supplies": "Dura och skallbenen; inte själva hjärnan.",
+			"injury": "Ett slag mot tinningen (pterion) kan slita sönder den: ett epiduralhematom, ett blodkoagel mellan skallen och dura som kan döda efter ett fritt intervall. Ett kirurgiskt akutfall."
+		},
+		"ophthalmic": {
+			"from": "Arteria carotis interna precis när den lämnar sinus cavernosus, framåt genom canalis opticus under synnerven in i ögonhålan.",
+			"supplies": "Ögat (arteria centralis retinae och arteriae ciliares), tårkörteln, ögonmusklerna, ögonlocken, näsans tak (arteriae ethmoidales) och pannan (arteria supraorbitalis och supratrochlearis).",
+			"injury": "En blodpropp i den, eller i dess gren arteria centralis retinae, ger plötslig synförlust på ena ögat (amaurosis fugax när förlusten går över, en retinal artärocklusion när den inte gör det)."
+		},
+		"ophthalmic_trunk": {
+			"from": "Arteria carotis interna, genom canalis opticus.",
+			"supplies": "Allt i ögonhålan, och pannan."
+		},
+		"central_retinal": {
+			"from": "Arteria ophthalmica, in i synnerven och längs dess mitt till ögonglobens baksida.",
+			"supplies": "Näthinnans inre lager; den enda blodförsörjning de har.",
+			"injury": "En blodpropp i den ger plötslig, smärtfri blindhet på ena ögat. Dess grenar är de artärer man ser med ett oftalmoskop."
+		},
+		"ciliary_a": {
+			"from": "Arteria ophthalmica, genom ögonglobens baksida runt synnerven.",
+			"supplies": "Åderhinnan, näthinnans yttre del, strålkroppen och regnbågshinnan."
+		},
+		"lacrimal_a": {
+			"from": "Arteria ophthalmica, längs ögonhålans yttre vägg.",
+			"supplies": "Tårkörteln, ögonlockens yttre delar och bindhinnan."
+		},
+		"ethmoidal_a": {
+			"from": "Arteria ophthalmica, genom foramen ethmoidale anterius och posterius i ögonhålans inre vägg.",
+			"supplies": "Silbenscellerna, näsans tak och skiljevägg samt dura i skallens främre del.",
+			"injury": "Arteria ethmoidalis anterior bidrar till försörjningen av nässkiljeväggens främre del, där de flesta vanliga näsblödningar börjar."
+		},
+		"supraorbital_a": {
+			"from": "Arteria ophthalmica, ut genom inskärningen i ögonhålans övre kant.",
+			"supplies": "Pannan och skalpens främre del."
+		},
+		"supratrochlear_a": {
+			"from": "Arteria ophthalmica, ut vid ögonhålans inre, övre hörn.",
+			"supplies": "Mitten av pannan."
+		},
+		"facial_v": {
+			"from": "Börjar som vena angularis vid ögats inre vrå och löper nedåt bakom arteria facialis till käken. Där förenas den med den främre grenen av vena retromandibularis (som vena facialis communis) och mynnar i vena jugularis interna.",
+			"drains": "Ansiktet: ögonlock, näsa, läppar, kind och haka.",
+			"injury": "Blodet i den kan flöda åt båda hållen, och den står i förbindelse med sinus cavernosus via vena angularis och venae ophthalmicae, så en infektion nära näsan (”den farliga triangeln”) kan sprida sig in i skallen."
+		},
+		"facial_v_trunk": {
+			"from": "Vena angularis, nedför ansiktet bakom arteria facialis, till vena jugularis interna.",
+			"drains": "Ansiktet."
+		},
+		"angular_v": {
+			"from": "Vena supratrochlearis och vena supraorbitalis förenas vid ögats inre vrå; blir vena facialis.",
+			"drains": "Pannan och ögonlocken; den står i förbindelse med vena ophthalmica superior och därmed med sinus cavernosus."
+		},
+		"labial_v": {
+			"from": "Läpparna, till vena facialis.",
+			"drains": "Läpparna."
+		},
+		"submental_v": {
+			"from": "Under hakan, till vena facialis.",
+			"drains": "Hakan och munbotten."
+		},
+		"retromandibular_v": {
+			"from": "Vena temporalis superficialis och vena maxillaris förenas i öronspottkörteln, nedåt bakom käken; delar sig i en främre gren (till vena facialis) och en bakre (till vena jugularis externa).",
+			"drains": "Tinningen, det djupa ansiktet och öronspottkörteln.",
+			"injury": "Ett landmärke vid öronspottkörtelkirurgi: grenarna av nervus facialis ligger strax ytligare än venen."
+		},
+		"stemporal_v": {
+			"from": "Skalpen över tinningen, nedåt framför örat till vena retromandibularis.",
+			"drains": "Skalpens sida."
+		},
+		"maxillary_v": {
+			"from": "Plexus pterygoideus i fossa infratemporalis, bakåt för att förenas med vena temporalis superficialis i öronspottkörteln.",
+			"drains": "Det djupa ansiktet, tuggmusklerna och näsan."
+		},
+		"occipital_v": {
+			"from": "Skalpens baksida, nedåt till de djupa halsvenerna och vena vertebralis.",
+			"drains": "Skalpens baksida."
+		},
+		"post_auricular_v": {
+			"from": "Bakom örat, nedåt för att förenas med vena retromandibularis och bilda vena jugularis externa.",
+			"drains": "Skalpen bakom örat."
+		},
+		"ophthalmic_v": {
+			"from": "Ögonhålan, bakåt genom fissura orbitalis superior in i sinus cavernosus.",
+			"drains": "Ögongloben, ögonmusklerna och ögonlocken; den övre venen står i förbindelse med vena angularis i ansiktet.",
+			"injury": "Vägen som infektioner i ansiktet tar till sinus cavernosus."
+		},
+		"basilar": {
+			"from": "De två arteriae vertebrales förenas vid nedre kanten av pons; uppåt i mittfåran på pons framsida, där den delar sig i de två arteriae cerebri posteriores.",
+			"supplies": "Pons (arteriae pontis), innerörat och lillhjärnans främre del (arteria inferior anterior cerebelli), lillhjärnans översida (arteria superior cerebelli) och, via arteriae cerebri posteriores, hjärnans baksida.",
+			"injury": "En blodpropp som täpper till den kan orsaka locked-in-syndrom: vaken men oförmögen att röra något utom ögonen."
+		},
+		"pontine_branches": {
+			"from": "Sidorna av arteria basilaris, många små kvistar.",
+			"supplies": "Pons.",
+			"injury": "Ett stopp i en av dem ger en småkärlsstroke (lakunär infarkt)."
+		},
+		"aca": {
+			"from": "Den mindre ändgrenen av arteria carotis interna, framåt och inåt ovanför synnerven, förbunden med sin tvilling genom arteria communicans anterior, sedan uppåt och bakåt i mittlinjen över hjärnbalken.",
+			"supplies": "Pannlobens och hjässlobens insida, inklusive benets område i motoriska och sensoriska barken.",
+			"injury": "En stroke här försvagar det motsatta benet mer än armen och kan ge apati och inkontinens."
+		},
+		"aca_trunk": {
+			"from": "Arteria carotis interna, framåt över synnerven till mittlinjen.",
+			"supplies": "Främre delen av hjärnans insida."
+		},
+		"pericallosal": {
+			"from": "Arteria cerebri anterior, som löper bakåt längs hjärnbalkens översida.",
+			"supplies": "Hjärnbalken och hjässlobens insida."
+		},
+		"callosomarginal": {
+			"from": "Arteria cerebri anterior, uppåt och bakåt i sulcus cinguli.",
+			"supplies": "Pannlobens insida och lobulus paracentralis (benets område)."
+		},
+		"orbitofrontal_a": {
+			"from": "Arteria cerebri anterior nära dess början, framåt under pannloben.",
+			"supplies": "Pannlobens orbitala yta."
+		},
+		"acom": {
+			"from": "En kort förbindelse mellan de två arteriae cerebri anteriores, framför synnervskorsningen; den främre delen av Willis cirkel.",
+			"supplies": "Låter den ena arteria carotis försörja båda halvorna av hjärnans främre del om den andra är tilltäppt.",
+			"injury": "Den vanligaste platsen för ett bäraneurysm. När det brister blir det den klassiska subaraknoidalblödningen: en plötslig, svår huvudvärk, ”den värsta någonsin”."
+		},
+		"mca": {
+			"from": "Den större ändgrenen av arteria carotis interna, i sidled längs Sylvius fåra, sedan över insula och ut på hemisfärens sida.",
+			"supplies": "Större delen av pannlobens, hjässlobens och tinninglobens yttre yta (områdena för ansikte, arm, tal och hörsel) och, via sina djupa striata grenar, capsula interna och basala ganglierna.",
+			"injury": "Den vanligaste typen av stroke: ansiktet och armen på motsatt sida blir svaga och domnar, med språkförlust (afasi) om skadan är på vänster sida, eller neglekt av ena sidan om den är på höger. Blodproppar i dess M1-stam kan dras ut med en kateter (trombektomi)."
+		},
+		"mca_m1": {
+			"from": "Arteria carotis interna, i sidled till Sylvius fåra; M1-segmentet (pars sphenoidalis).",
+			"supplies": "Avger de lentikulostriata artärerna; ett stopp här ger de största infarkterna i arteria cerebri medias område."
+		},
+		"mca_m2": {
+			"from": "M1-stammen delar sig i Sylvius fåra och löper över insula; M2-segmentet (pars insularis).",
+			"supplies": "Insula."
+		},
+		"mca_m3": {
+			"from": "M2-grenarna viker utåt genom Sylvius fåras läppar; M3-segmentet (pars opercularis).",
+			"supplies": "Opercula, de delar av loberna som täcker insula."
+		},
+		"mca_cortical": {
+			"from": "M3-segmenten, som breder ut sig över hemisfärens sida (M4).",
+			"supplies": "Pannlobens (prefrontala, precentrala, centrala), hjässlobens (postcentrala, bakre parietala, angulära) och tinninglobens (främre, mellersta och bakre temporala, temporo-occipitala) bark."
+		},
+		"striate": {
+			"from": "M1-segmentet, rakt uppåt genom substantia perforata anterior.",
+			"supplies": "Capsula interna, putamen och nucleus caudatus.",
+			"injury": "De kan brista vid högt blodtryck (en djup hjärnblödning) eller täppas till vid lakunära infarkter (ren motorisk svaghet)."
+		},
+		"pca": {
+			"from": "Slutet av arteria basilaris, runt mitthjärnan strax ovanför nervus oculomotorius, bakåt under tinningloben till nackloben.",
+			"supplies": "Nackloben (synbarken), tinninglobens undersida, thalamus och mitthjärnan.",
+			"injury": "En stroke här ger blindhet i halva synfältet på motsatt sida (homonym hemianopsi), ibland utan att patienten är medveten om det."
+		},
+		"pca_trunk": {
+			"from": "Delningen av arteria basilaris, runt mitthjärnan.",
+			"supplies": "Mitthjärnan, thalamus och tinninglobens undersida."
+		},
+		"pca_branches": {
+			"from": "Arteria cerebri posterior under nackloben.",
+			"supplies": "Synbarken (ramus calcarinus från arteria occipitalis medialis) och hjässlobens bakre del."
+		},
+		"pcom": {
+			"from": "Arteria carotis interna, bakåt för att förenas med arteria cerebri posterior; Willis cirkels sidor.",
+			"supplies": "Förbinder den främre cirkulationen (karotis) med den bakre (basilaris); små grenar till thalamus och tractus opticus.",
+			"injury": "Ett aneurysm på den kan trycka på nervus oculomotorius: ett hängande ögonlock, en vidgad pupill och ett öga som är vridet nedåt och utåt."
+		},
+		"cerebellar": {
+			"from": "Tre par: den bakre nedre från arteriae vertebrales, den främre nedre och den övre från arteria basilaris.",
+			"supplies": "Lillhjärnan, och hjärnstammen intill var och en av dem.",
+			"injury": "Ett stopp ger yrsel, kräkningar och klumpighet på samma sida; ett stopp i den bakre nedre artären ger lateralt medullärt syndrom (Wallenbergs syndrom)."
+		},
+		"sca": {
+			"from": "Översta delen av arteria basilaris, strax nedanför arteria cerebri posterior, bakåt runt mitthjärnan.",
+			"supplies": "Lillhjärnans översida och övre delen av pons; ofta det kärl som trycker på nervus trigeminus vid trigeminusneuralgi."
+		},
+		"aica": {
+			"from": "Nedre delen av arteria basilaris, i sidled runt pons mot meatus acusticus internus.",
+			"supplies": "Lillhjärnans främre undersida, nedre delen av pons och, via arteria labyrinthi, innerörat.",
+			"injury": "En stroke i den kan ge plötslig dövhet tillsammans med yrsel."
+		},
+		"pica": {
+			"from": "Arteria vertebralis strax innan den förenas med arteria basilaris, slingrar sig runt förlängda märgen.",
+			"supplies": "Lillhjärnans bakre undersida och förlängda märgens sida.",
+			"injury": "Lateralt medullärt syndrom (Wallenbergs syndrom): yrsel, heshet, sväljsvårigheter, Horners syndrom, och förlust av smärt- och temperatursinne i ansiktet på samma sida och i kroppens motsatta sida."
+		},
+		"ant_spinal": {
+			"from": "Två kvistar från arteriae vertebrales som förenas till ett kärl, nedför ryggmärgens framsida.",
+			"supplies": "Ryggmärgens främre två tredjedelar längs hela dess längd, förstärkt längs vägen av segmentella artärer.",
+			"injury": "Arteria spinalis anterior-syndrom: förlamning och förlust av smärt- och temperatursinne nedanför nivån, medan ledsinnet är bevarat."
+		},
+		"dural_sinuses": {
+			"from": "Kanaler mellan durans två lager, utan klaffar: sinus sagittalis superior längs toppen, sinus sagittalis inferior och sinus rectus i mittlinjen, sinus transversus och sinus sigmoideus runt baksidan och sinus cavernosus bredvid hypofysen. De mynnar i venae jugulares internae.",
+			"drains": "Hjärnan (via hjärnans vener), hjärnhinnorna och, genom venae emissariae, skalpen; sinus sagittalis superior tar också upp cerebrospinalvätskan.",
+			"injury": "Kan få blodproppar (sinustrombos), särskilt kring graviditet och förlossning och vid p-pillerbruk: huvudvärk, kramper, förhöjt tryck i skallen. Infektioner sprider sig till sinus cavernosus från ansiktet."
+		},
+		"sss": {
+			"from": "Skallens främre del, bakåt längs falx övre kant till skallens baksida (confluens sinuum), där den oftast övergår i höger sinus transversus.",
+			"drains": "Hjärnans översida och cerebrospinalvätskan (genom araknoidalgranulationerna).",
+			"injury": "Trombos här är den vanligaste sinustrombosen."
+		},
+		"iss": {
+			"from": "Falx nedre fria kant, bakåt för att förenas med vena cerebri magna och bilda sinus rectus.",
+			"drains": "Hemisfärernas insida."
+		},
+		"straight_sinus": {
+			"from": "Sinus sagittalis inferior och vena cerebri magna (Galeni), bakåt längs gränsen mellan falx och tentorium till confluens sinuum.",
+			"drains": "Hjärnans djupa delar: thalamus och basala ganglierna."
+		},
+		"transverse_sinus": {
+			"from": "Confluens sinuum vid skallens baksida, i sidled i en fåra på nackbenet längs tentoriums kant.",
+			"drains": "De sagittala sinus och sinus rectus, och hjärnans baksida."
+		},
+		"sigmoid_sinus": {
+			"from": "Sinus transversus, som böjer sig nedåt i en S-formad fåra på insidan av tinningbenets pars mastoidea till foramen jugulare, där den blir vena jugularis interna.",
+			"drains": "Alla övriga sinus på samma sida.",
+			"injury": "En mellanöreinflammation kan sprida sig genom processus mastoideus till den (trombos i sinus sigmoideus)."
+		},
+		"cavernous_sinus": {
+			"from": "På var sida om hypofysen och kilbenskroppen, och dräneras bakåt via sinus petrosi. Arteria carotis interna och nervus abducens löper genom den; nerverna III, IV, V1 och V2 ligger i dess vägg.",
+			"drains": "Ögonhålan (venae ophthalmicae), ansiktet (via vena angularis) och hjärnans undersida.",
+			"injury": "Infektion eller blodpropp här: ett svullet, utstående öga med förlamade ögonmuskler. En bristning i arteria carotis inne i den ger ett pulserande, rött öga (karotis-kavernosusfistel)."
+		},
+		"intercavernous": {
+			"from": "Tvärs över mittlinjen framför och bakom hypofysstjälken, och förenar de två sinus cavernosus till en ring.",
+			"drains": "Hypofysen.",
+			"injury": "I vägen vid transsfenoidal hypofyskirurgi."
+		},
+		"petrosal_sinuses": {
+			"from": "Baksidan av sinus cavernosus, längs den övre (superior) och nedre (inferior) kanten av tinningbenets klippbensdel till sinus transversus och sigmoideus och bulbus venae jugularis.",
+			"drains": "Sinus cavernosus och innerörat.",
+			"injury": "Blodprov tas från sinus petrosi inferiores för att hitta en hypofystumör som driver fram för mycket kortisol genom att bilda ACTH (Cushings sjukdom)."
+		},
+		"occipital_sinus": {
+			"from": "Bakre kanten av foramen magnum, uppåt längs falx cerebelli till confluens sinuum.",
+			"drains": "Lillhjärnans baksida och ryggradens venplexus."
+		},
+		"basilar_plexus": {
+			"from": "Ett nätverk på clivus (sluttningen bakom hypofysen), som förbinder de två sinus petrosi inferiores.",
+			"drains": "De två sinus cavernosus, nedåt till ryggradens venplexus."
+		},
+		"brachiocephalic_trunk": {
+			"from": "Aortabågens första och största gren, uppåt och åt höger bakom bröstbenshandtaget, och delar sig bakom höger sternoklavikularled.",
+			"supplies": "Höger arteria subclavia (höger arm) och höger arteria carotis communis (huvudets och halsens högra sida). Det finns ingen vänster: vänster arteria carotis communis och subclavia utgår direkt från bågen.",
+			"injury": "Kan nötas sönder av en trakeostomitub: en massiv blödning in i luftstrupen."
+		},
+		"subclavian_a": {
+			"from": "Den högra från truncus brachiocephalicus, den vänstra direkt från bågen; i en båge över lungkupolen och första revbenet bakom musculus scalenus anterior, och blir arteria axillaris vid första revbenets yttre kant.",
+			"supplies": "Armen (som arteria axillaris), hjärnan (arteria vertebralis), bröstväggen (arteria thoracica interna), sköldkörteln och axeln (truncus thyrocervicalis) och halsens djupa delar (truncus costocervicalis).",
+			"injury": "Kläms mellan första revbenet och nyckelbenet vid thoracic outlet-syndrom. En förträngning nära dess början kan få armen att suga blod baklänges nedför arteria vertebralis (subclavian steal)."
+		},
+		"thoracic_aorta": {
+			"from": "Bågen vid T4, nedåt till vänster om kotkropparna bakom hjärtat och matstrupen, genom diafragman vid T12.",
+			"supplies": "Bröstväggen (nio par arteriae intercostales posteriores och arteriae subcostales), bronkerna, matstrupen, hjärtsäcken och diafragmans översida (arteriae phrenicae superiores).",
+			"injury": "Kan få en bristning i väggen (dissektion) eller bukta ut (aneurysm); en dissektion kan stänga av grenarna till ryggmärgen och förlama benen."
+		},
+		"post_intercostal_a": {
+			"from": "Bröstaortas baksida, en för vart och ett av de nedre nio revbensmellanrummen (de två översta kommer från truncus costocervicalis); längs fåran under varje revben med venen ovanför och nerven nedanför.",
+			"supplies": "Bröstväggens muskler och hud, revbenen, ryggmärgen (spinala grenar) och bröstet.",
+			"injury": "Ett thoraxdrän sätts strax ovanför ett revben för att undvika dem. Förstorade vid koarktation, så att de ger urgröpningar i revbenen på röntgen."
+		},
+		"sup_phrenic_a": {
+			"from": "Nedre delen av bröstaorta, små kvistar nedåt till diafragman.",
+			"supplies": "Diafragmans översida."
+		},
+		"internal_thoracic": {
+			"from": "Arteria subclavia, nedåt bakom revbensbrosken en fingerbredd från bröstbenets kant, och delar sig vid sjätte mellanrummet i arteria epigastrica superior och arteria musculophrenica.",
+			"supplies": "Främre bröstväggen (främre interkostala grenar), bröstet, hjärtsäcken, övre bukväggen (arteria epigastrica superior) och diafragman (arteria musculophrenica).",
+			"injury": "Den vänstra är förstahandsvalet som graft vid kranskärlsbypass: den sitter kvar i sin övre ände, svängs ned och sys fast vid ramus interventricularis anterior (LAD), och förblir ofta öppen i årtionden."
+		},
+		"int_thoracic_trunk": {
+			"from": "Arteria subclavia, nedåt på insidan av bröstväggens främre del.",
+			"supplies": "Främre interkostala grenar till de främre revbensmellanrummen och bröstet."
+		},
+		"sup_epigastric_a": {
+			"from": "Arteria thoracica interna vid sjätte revbensmellanrummet, nedåt in i rectusskidan.",
+			"supplies": "Övre delen av rectus abdominis, och möter arteria epigastrica inferior runt naveln."
+		},
+		"musculophrenic_a": {
+			"from": "Arteria thoracica interna, längs insidan av revbensbågen.",
+			"supplies": "De nedre revbensmellanrummen och diafragman."
+		},
+		"brachiocephalic_v": {
+			"from": "Vena jugularis interna och vena subclavia förenas bakom sternoklavikularleden; den vänstra är längre och korsar bakom bröstbenshandtaget för att förenas med den högra och bilda övre hålvenen.",
+			"drains": "Huvudets, halsens och armens ena sida var, samt sköldkörteln (venae thyroideae inferiores), bröstväggen (venae thoracicae internae) och venae vertebrales.",
+			"injury": "Den vänstra kan klämmas mellan bröstbenet och aortabågen; centrala venkatetrar passerar genom båda."
+		},
+		"subclavian_v": {
+			"from": "Vena axillaris, som byter namn vid första revbenet, framför musculus scalenus anterior (artären löper bakom muskeln), och förenas med vena jugularis interna till vena brachiocephalica.",
+			"drains": "Armen, axeln och bröstväggen; den tar emot vena jugularis externa och, på vänster sida, ductus thoracicus.",
+			"injury": "Ett klassiskt ställe för centrala venkatetrar (under nyckelbenet); blodproppar bildas i den efter hård belastning av armen (Paget–Schroetters syndrom) eller runt en pacemakerelektrod."
+		},
+		"azygos": {
+			"from": "Höger sida: vena azygos, från vena lumbalis ascendens och vena subcostalis uppåt till höger om ryggraden, i en båge över höger lungrot in i övre hålvenen. Vänster sida: vena hemiazygos (nedre) och vena hemiazygos accessoria (övre), som korsar ryggraden för att förenas med vena azygos.",
+			"drains": "Venae intercostales posteriores på båda sidor, matstrupen, bronkerna och hjärtsäcken; en förbifart mellan nedre och övre hålvenen.",
+			"injury": "Om nedre hålvenen är tilltäppt för azygossystemet den nedre kroppens blod till hjärtat. Dess förbindelser med magsäckens vener vid nedre delen av matstrupen svullnar till varicer vid leversjukdom."
+		},
+		"azygos_v": {
+			"from": "Höger vena lumbalis ascendens och vena subcostalis, uppåt genom diafragman bredvid aorta, i en båge in i övre hålvenens baksida vid T4.",
+			"drains": "Höger venae intercostales posteriores, venae hemiazygos, matstrupen och bronkerna.",
+			"injury": "Bågen är ett landmärke på lungröntgen; venen svullnar när någon av hålvenerna är tilltäppt."
+		},
+		"hemiazygos_v": {
+			"from": "Vänster vena lumbalis ascendens och vena subcostalis, uppåt till vänster om ryggraden, korsar bakom aorta vid T9 och förenas med vena azygos.",
+			"drains": "De nedre vänstra venae intercostales posteriores."
+		},
+		"acc_hemiazygos_v": {
+			"from": "De övre vänstra interkostalvenerna, nedåt till vänster om ryggraden, och korsar över till vena azygos vid T7–T8.",
+			"drains": "Fjärde till åttonde vänstra revbensmellanrummet."
+		},
+		"sup_intercostal_v": {
+			"from": "Andra till fjärde revbensmellanrummet; den högra till vena azygos, den vänstra över bågen till vänster vena brachiocephalica.",
+			"drains": "De övre revbensmellanrummen."
+		},
+		"subcostal_v": {
+			"from": "Mellanrummet under tolfte revbenet, till vena azygos (höger) eller vena hemiazygos (vänster).",
+			"drains": "Bröstväggens nedersta del."
+		},
+		"asc_lumbar_v": {
+			"from": "Vena iliaca communis, uppåt framför ländkotornas tvärutskott, och blir vena azygos (höger) och vena hemiazygos (vänster).",
+			"drains": "Venae lumbales; en lång förbifart när nedre hålvenen är tilltäppt."
+		},
+		"int_thoracic_v": {
+			"from": "Med arteria thoracica interna, från vena musculophrenica och vena epigastrica superior, uppåt till vena brachiocephalica.",
+			"drains": "Bröstväggens främre del, bröstet och övre bukväggen."
+		},
+		"sup_phrenic_v": {
+			"from": "Diafragmans översida, till vena azygos.",
+			"drains": "Diafragman."
+		},
+		"abdominal_aorta": {
+			"from": "Bröstaorta, genom diafragman vid T12, nedåt till vänster om mittlinjen framför ryggraden, och delar sig vid L4 (i höjd med naveln) i de två arteriae iliacae communes.",
+			"supplies": "Tre oparade grenar till tarmen (truncus coeliacus vid T12, arteria mesenterica superior vid L1, arteria mesenterica inferior vid L3), parvisa grenar till binjurarna, njurarna (L1–2) och könskörtlarna, diafragman (arteriae phrenicae inferiores), bakre bukväggen (arteriae lumbales) och korsbenet (arteria sacralis mediana).",
+			"injury": "Buktar med åldern ut till ett aneurysm, som känns som en pulserande knöl ovanför naveln; en bristning är oftast dödlig, så många länder screenar män från 65 års ålder."
+		},
+		"celiac": {
+			"from": "Aortas framsida strax nedanför diafragman (T12), en stam på omkring 1 cm som genast delar sig i tre.",
+			"supplies": "Framtarmen (nedre delen av matstrupen, magsäcken, första halvan av tolvfingertarmen, levern, gallblåsan och bukspottkörteln) och mjälten, via arteria gastrica sinistra, splenica och hepatica communis.",
+			"injury": "Kan klämmas av diafragmans ligamentum arcuatum medianum; dess grenar blöder vid peptiska sår."
+		},
+		"celiac_trunk": {
+			"from": "Aorta vid T12.",
+			"supplies": "Delar sig i arteria gastrica sinistra, splenica och hepatica communis."
+		},
+		"left_gastric": {
+			"from": "Truncus coeliacus, uppåt till övergången mellan matstrupe och magsäck, sedan längs magsäckens lilla kurvatur.",
+			"supplies": "Nedre delen av matstrupen och magsäckens lilla kurvatur, där den möter arteria gastrica dextra."
+		},
+		"splenic_a": {
+			"from": "Truncus coeliacus, slingrar sig åt vänster längs bukspottkörtelns övre kant till mjälten.",
+			"supplies": "Mjälten, bukspottkörtelns kropp och svans, och magsäckens stora kurvatur (arteriae gastricae breves och arteria gastroomentalis sinistra).",
+			"injury": "Kroppens mest slingrande artär. Dess aneurysm är de vanligaste bland tarmens artärer och kan brista, särskilt under graviditet."
+		},
+		"hepatic_a": {
+			"from": "Truncus coeliacus, åt höger längs bukspottkörtelns övre kant (arteria hepatica communis), sedan uppåt i lilla omentets fria kant (arteria hepatica propria) tillsammans med gallgången och portavenen, in i levern.",
+			"supplies": "Levern (en fjärdedel av dess blod men ungefär hälften av dess syre; portavenen står för resten), gallblåsan (arteria cystica), magsäcken (arteria gastrica dextra) samt tolvfingertarmen och bukspottkörteln (arteria gastroduodenalis).",
+			"injury": "Kläms av tillsammans med portavenen för att stoppa blödning från levern (Pringles manöver)."
+		},
+		"gastroduodenal": {
+			"from": "Arteria hepatica communis, nedåt bakom tolvfingertarmens första del.",
+			"supplies": "Tolvfingertarmen och bukspottkörtelns huvud (arteria pancreaticoduodenalis superior) och magsäckens stora kurvatur (arteria gastroomentalis dextra).",
+			"injury": "Ett sår i tolvfingertarmens bakvägg kan fräta sig in i den: en våldsam blödning."
+		},
+		"sma": {
+			"from": "Aortas framsida vid L1, strax nedanför truncus coeliacus, nedåt bakom bukspottkörteln och över tolvfingertarmens tredje del in i mesenteriets rot.",
+			"supplies": "Mellantarmen: resten av tolvfingertarmen, hela tunntarmen, appendix, caecum, uppåtgående kolon och två tredjedelar av tvärgående kolon.",
+			"injury": "En blodpropp i den får tunntarmen att dö inom några timmar (mesenteriell ischemi: svår smärta, men lite att hitta vid undersökning). Den kan också klämma tolvfingertarmen eller vänster vena renalis mot aorta."
+		},
+		"sma_trunk": {
+			"from": "Aorta vid L1, solfjäderformigt ut i mesenteriet.",
+			"supplies": "Omkring 15 jejunal- och ilealgrenar (inte i den här modellen), plus arteria ileocolica, colica dextra och colica media."
+		},
+		"ileocolic": {
+			"from": "Den nedersta högra grenen av arteria mesenterica superior, nedåt till höger fossa iliaca.",
+			"supplies": "Slutet av ileum, caecum, appendix (arteria appendicularis) och början av uppåtgående kolon.",
+			"injury": "Arteria appendicularis underbinds vid appendektomi. Den är en ändartär, så en svullen appendix kan förlora sin blodförsörjning, dö och brista."
+		},
+		"right_colic": {
+			"from": "Högra sidan av arteria mesenterica superior (ofta från arteria ileocolica), tvärs över till uppåtgående kolon.",
+			"supplies": "Uppåtgående kolon."
+		},
+		"middle_colic": {
+			"from": "Framsidan av arteria mesenterica superior strax nedanför bukspottkörteln, in i mesocolon transversum.",
+			"supplies": "Tvärgående kolon; dess vänstra gren möter arteria colica sinistra i arteria marginalis coli."
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "Första grenen av arteria mesenterica superior, bakåt och uppåt till bukspottkörtelns huvud.",
+			"supplies": "Bukspottkörtelns huvud och nedre delen av tolvfingertarmen, och förenas med arteria pancreaticoduodenalis superior från truncus coeliacus: förbindelsen mellan framtarmens och mellantarmens blodförsörjning."
+		},
+		"ima": {
+			"from": "Aortas framsida vid L3, några centimeter ovanför delningen, nedåt och åt vänster bakom bukhinnan.",
+			"supplies": "Baktarmen: sista tredjedelen av tvärgående kolon, nedåtgående kolon och sigmoideum och övre delen av ändtarmen, via arteria colica sinistra, arteriae sigmoideae och arteria rectalis superior.",
+			"injury": "Kolon vid vänstra kolonflexuren, där försörjningsområdena för arteria mesenterica superior och inferior möts, drabbas först när blodtrycket faller (ischemisk kolit)."
+		},
+		"ima_trunk": {
+			"from": "Aorta vid L3.",
+			"supplies": "Avger arteria colica sinistra, arteriae sigmoideae och arteria rectalis superior."
+		},
+		"left_colic": {
+			"from": "Arteria mesenterica inferior, uppåt och åt vänster; delar sig i en uppåtgående gren till vänstra kolonflexuren och en nedåtgående.",
+			"supplies": "Nedåtgående kolon och vänstra änden av tvärgående kolon."
+		},
+		"sigmoid_a": {
+			"from": "Arteria mesenterica inferior, två till fyra grenar in i mesocolon sigmoideum.",
+			"supplies": "Sigmoideum."
+		},
+		"sup_rectal": {
+			"from": "Fortsättningen av arteria mesenterica inferior, över vänstra arteria och vena iliaca communis ned i bäckenet.",
+			"supplies": "Övre delen av ändtarmen, där den möter arteria rectalis media och inferior; dess grenar försörjer hemorrojdalkuddarna."
+		},
+		"marginal_a": {
+			"from": "En sammanhängande arkad längs kolons inre kant, bildad av kolikaartärerna.",
+			"supplies": "Hela kolon, och förbinder arteria mesenterica superior och inferior så att den ena kan ta över för den andra.",
+			"injury": "Tunn eller saknas vid vänstra kolonflexuren, den del av kolon som är mest utsatt när blodtrycket faller."
+		},
+		"renal_a": {
+			"from": "Aortas sidor vid L1–2, strax nedanför arteria mesenterica superior; den högra är längre och går bakom nedre hålvenen. Var och en delar sig i njurhilus i främre och bakre grenar, sedan i segmentartärer.",
+			"supplies": "Njuren och binjuren (arteria suprarenalis inferior) och urinledaren. Tillsammans tar de emot en femtedel av hjärtminutvolymen.",
+			"injury": "Förträngning (ateroskleros, eller fibromuskulär dysplasi hos unga kvinnor) ger högt blodtryck och en liten njure."
+		},
+		"renal_a_trunk": {
+			"from": "Aorta vid L1–2, bakom vena renalis.",
+			"supplies": "Delar sig i njurhilus i främre och bakre grenar."
+		},
+		"renal_divisions": {
+			"from": "Arteria renalis i njurhilus.",
+			"supplies": "Den främre grenen försörjer fyra av njurens fem segment, den bakre grenen det bakre; mellan dem ligger ett nästan blodfritt plan."
+		},
+		"intrarenal_a": {
+			"from": "Den främre och den bakre grenen, som segmentartärer och sedan interlobära artärer mellan pyramiderna.",
+			"supplies": "Varje segmentartär försörjer ett segment av njuren, utan överlappning: en tilltäppt artär dödar sitt segment."
+		},
+		"gonadal_a": {
+			"from": "Aortas framsida strax nedanför arteriae renales; lång och tunn, nedför bakre bukväggen över urinledaren till inre ljumskringen och nedför sädessträngen till testikeln (hos kvinnor löper arteria ovarica till äggstocken i bäckenet).",
+			"supplies": "Testikeln och bitestikeln (hos kvinnor äggstocken och äggledaren).",
+			"injury": "Testikeln dräneras till lymfkörtlar bredvid aorta, längs artärens väg, så en testikeltumör sprider sig dit, inte till ljumsken."
+		},
+		"inf_suprarenal": {
+			"from": "Arteria renalis, uppåt till binjuren.",
+			"supplies": "Binjuren (glandula suprarenalis), tillsammans med arteria suprarenalis superior och media."
+		},
+		"inf_phrenic_a": {
+			"from": "Aorta strax under diafragman (eller truncus coeliacus).",
+			"supplies": "Diafragmans undersida och binjuren (arteria suprarenalis superior)."
+		},
+		"lumbar_a": {
+			"from": "Aortas baksida, fyra par, runt ländkotornas sidor som interkostalartärerna.",
+			"supplies": "Ryggmusklerna, ryggmärgen och dess hinnor samt bukväggen.",
+			"injury": "Kan fortsätta att fylla en aneurysmsäck efter en stentgraft (typ II-endoläckage)."
+		},
+		"renal_v": {
+			"from": "Hilus på varje njure, framför arteria renalis, till nedre hålvenen vid L1–2. Den vänstra är tre gånger längre, korsar framför aorta, mellan den och arteria mesenterica superior, och tar emot vänster gonadven och vänster vena suprarenalis.",
+			"drains": "Njuren; på vänster sida även könskörteln och binjuren.",
+			"injury": "Den vänstra kan klämmas mellan aorta och arteria mesenterica superior (nötknäpparsyndrom); en njurtumör kan växa längs den in i nedre hålvenen."
+		},
+		"intrarenal_v": {
+			"from": "Mellan njurens pyramider, och förenas i njurhilus till vena renalis.",
+			"drains": "Njuren."
+		},
+		"hepatic_v": {
+			"from": "Tre stora vener (höger, mellersta, vänster) från leverns översida, raka vägen in i nedre hålvenen strax under diafragman; ingen del ligger utanför levern.",
+			"drains": "Levern: allt blod som portavenen och arteria hepatica för dit.",
+			"injury": "Tilltäppta vid Budd–Chiaris syndrom: en svullen, öm lever och vätska i buken."
+		},
+		"gonadal_v": {
+			"from": "Testikeln, uppför sädessträngen som plexus pampiniformis, sedan längs bakre bukväggen: den högra till nedre hålvenen, den vänstra till vänster vena renalis.",
+			"drains": "Testikeln (hos kvinnor dränerar vena ovarica äggstocken).",
+			"injury": "Den vänstra mynnar i rät vinkel i en ven med högre tryck, så de flesta varikoceler sitter på vänster sida."
+		},
+		"lumbar_v": {
+			"from": "Bakre bukväggen, fyra par, till nedre hålvenens baksida och venae lumbales ascendentes.",
+			"drains": "Ryggmusklerna och ryggradens venplexus."
+		},
+		"portal": {
+			"from": "Vena mesenterica superior och vena splenica förenas bakom bukspottkörtelns hals. Portavenen löper uppåt i lilla omentets fria kant, bakom gallgången och arteria hepatica, och dess grenar slutar i leverns sinusoider. Den förbinder två kapillärbäddar (tarmens och leverns) och saknar klaffar.",
+			"drains": "Hela tarmen från nedre delen av matstrupen till övre delen av ändtarmen, plus mjälten, bukspottkörteln och gallblåsan: näringsrikt blod till levern för bearbetning.",
+			"injury": "Levercirros höjer trycket i portavenen (portal hypertension): blodet tar omvägar genom varicer i matstrupen (som kan ge dödliga blödningar), runt naveln och i ändtarmen, och vätska fyller buken (ascites)."
+		},
+		"portal_v": {
+			"from": "Bakom bukspottkörtelns hals, 8 cm uppåt till leverporten, där den delar sig i en höger och en vänster gren.",
+			"drains": "Tarmen, mjälten och bukspottkörteln, vars blod förs till levern för bearbetning. Ritas lila, den vanliga färgen för portasystemet.",
+			"injury": "En shunt genom levern (TIPS) förbinder den med en vena hepatica för att sänka portatrycket. Den kan få blodproppar vid levercirros och pankreatit."
+		},
+		"smv": {
+			"from": "Tunntarmen och högra kolon, uppför mesenteriets rot till höger om arteria mesenterica superior, och förenas med vena splenica bakom bukspottkörteln.",
+			"drains": "Jejunum, ileum, caecum, appendix, uppåtgående och tvärgående kolon, och bukspottkörtelns huvud."
+		},
+		"splenic_v": {
+			"from": "Mjälten, bakom bukspottkörteln (rakare än artären), för att förenas med vena mesenterica superior; den tar oftast emot vena mesenterica inferior.",
+			"drains": "Mjälten, bukspottkörtelns kropp och svans, och magsäcken.",
+			"injury": "Pankreatit eller bukspottkörtelcancer kan ge en blodpropp i den: en förstorad mjälte och varicer enbart i magsäcken."
+		},
+		"imv": {
+			"from": "Övre delen av ändtarmen och vänstra kolon, uppåt på vänster sida bakom bukhinnan till vena splenica (ibland vena mesenterica superior).",
+			"drains": "Övre delen av ändtarmen, sigmoideum och nedåtgående kolon."
+		},
+		"portal_tribs": {
+			"from": "Tillsammans med motsvarande artärer: kolika- och sigmoideavenerna till venae mesentericae, venae gastroomentales längs magsäckens stora kurvatur till vena splenica och vena mesenterica superior.",
+			"drains": "Kolon och magsäcken."
+		},
+		"common_iliac_a": {
+			"from": "Aortas delning vid L4, nedåt och utåt omkring 5 cm till bäckenranden, där den delar sig framför sakroiliakaleden i arteria iliaca externa och interna. Urinledaren korsar delningen.",
+			"supplies": "Inget eget utöver de två iliacaartärerna: benet (externa) och bäckenet (interna).",
+			"injury": "Plack här ger smärta i skinkan och låret vid gång; stentar kan sättas in i den via ljumsken."
+		},
+		"external_iliac_a": {
+			"from": "Arteria iliaca communis, längs bäckenranden på psoas för att passera under ljumskligamentet, där den blir arteria femoralis.",
+			"supplies": "Benet (som arteria femoralis), plus arteria epigastrica inferior (bukväggen) och arteria circumflexa ilium profunda (höftbenet).",
+			"injury": "Förträngning ger smärta i låret vid gång (claudicatio) och svag puls i ljumsken."
+		},
+		"internal_iliac": {
+			"from": "Arteria iliaca communis, nedåt in i bäckenet framför sakroiliakaleden; delar sig i en främre stam (organen, skinkan och mellangården) och en bakre (skinkan och bakre bukväggen).",
+			"supplies": "Urinblåsan, ändtarmen och könsorganen (livmodern och slidan hos kvinnor), skinkan (arteriae gluteae), lårets insida (arteria obturatoria) och mellangården (arteria pudenda interna).",
+			"injury": "Underbinds eller pluggas med coils för att stoppa svår blödning i bäckenet, efter en bäckenfraktur eller efter förlossning."
+		},
+		"int_iliac_trunk": {
+			"from": "Arteria iliaca communis vid bäckenranden, 4 cm in i bäckenet.",
+			"supplies": "Främre stammen: bäckenorganen, arteria obturatoria, pudenda interna och glutea inferior. Bakre stammen: arteria iliolumbalis, sacralis lateralis och glutea superior."
+		},
+		"sup_gluteal_a": {
+			"from": "Den bakre stammen av arteria iliaca interna, ut ur bäckenet genom foramen ischiadicum majus ovanför piriformis.",
+			"supplies": "Gluteus medius och minimus, tensor fasciae latae och höftleden.",
+			"injury": "Slits sönder vid bäckenfrakturer. Injektioner ges i skinkans övre, yttre del för att hålla avstånd till den och till nervus ischiadicus."
+		},
+		"inf_gluteal_a": {
+			"from": "Den främre stammen av arteria iliaca interna, ut genom foramen ischiadicum majus nedanför piriformis tillsammans med nervus ischiadicus.",
+			"supplies": "Gluteus maximus, höftens baksida och hamstringsmusklernas övre del."
+		},
+		"obturator_a": {
+			"from": "Den främre stammen av arteria iliaca interna, längs bäckenets sidovägg och ut genom canalis obturatorius.",
+			"supplies": "Adduktorerna på lårets insida och lårbenshuvudet (genom ligamentum capitis femoris).",
+			"injury": "Hos upp till en tredjedel av alla människor utgår den i stället från arteria epigastrica inferior och korsar blygdbenet (”corona mortis”), en risk vid bråck- och bäckenkirurgi."
+		},
+		"int_pudendal_a": {
+			"from": "Den främre stammen av arteria iliaca interna, ut ur bäckenet nedanför piriformis, runt spina ischiadica och in i mellangården genom foramen ischiadicum minus.",
+			"supplies": "Mellangården: analkanalen, mellangårdens muskler och hud, och svällkropparna i penis eller klitoris."
+		},
+		"iliolumbar_a": {
+			"from": "Den bakre stammen av arteria iliaca interna, bakåt och uppåt ur bäckenet bakom psoas.",
+			"supplies": "Iliacus och fossa iliaca (ramus iliacus), psoas och quadratus lumborum (ramus lumbalis) och ryggmärgskanalen (ramus spinalis)."
+		},
+		"penile_a": {
+			"from": "Arteria pudenda interna i mellangården: den djupa artären in i mitten av varje corpus cavernosum, den dorsala artären längs penis ovansida.",
+			"supplies": "Svällkropparna (de djupa artärerna, som vidgas och ger erektion) och huden och ollonet (de dorsala artärerna).",
+			"injury": "Läkemedel mot erektil dysfunktion får den glatta muskulaturen i dessa artärer att slappna av; förträngda artärer är en vanlig orsak till erektil dysfunktion."
+		},
+		"inf_epigastric_a": {
+			"from": "Arteria iliaca externa strax ovanför ljumskligamentet, uppåt och inåt bakom rectus abdominis för att möta arteria epigastrica superior.",
+			"supplies": "Nedre delen av rectus abdominis och bukväggen.",
+			"injury": "Landmärket som skiljer ljumskbråcken åt: ett direkt bråck buktar ut på dess inre (mediala) sida, ett indirekt på dess yttre (laterala) sida. Kan skadas av en felplacerad laparoskopisk port."
+		},
+		"median_sacral": {
+			"from": "Aortas baksida strax ovanför delningen, nedåt i mittlinjen över korsbenet.",
+			"supplies": "Korsbenet, svanskotan och ändtarmens baksida."
+		},
+		"common_iliac_v": {
+			"from": "Vena iliaca externa och interna förenas framför sakroiliakaleden; de två venae iliacae communes förenas vid L5, bakom höger arteria iliaca communis, och bildar nedre hålvenen.",
+			"drains": "Ena sidans ben och bäcken.",
+			"injury": "Den vänstra kläms av höger arteria iliaca communis mot ryggraden (May–Thurners syndrom), en anledning till att djup ventrombos är vanligare i vänster ben."
+		},
+		"external_iliac_v": {
+			"from": "Vena femoralis, som byter namn under ljumskligamentet, längs bäckenranden på artärens insida.",
+			"drains": "Benet och nedre bukväggen (vena epigastrica inferior)."
+		},
+		"internal_iliac_v": {
+			"from": "Tillflöden från bäckenorganen, skinkan och mellangården förenas bakom arteria iliaca interna till en kort stam som mynnar i vena iliaca externa.",
+			"drains": "Urinblåsan, ändtarmen, prostata eller livmodern och slidan, skinkan (venae gluteae) och mellangården (vena pudenda interna). Dess venplexus står i förbindelse med venae vertebrales.",
+			"injury": "Prostatacancer kan nå ryggraden via dess klaffösa förbindelser med venae vertebrales."
+		},
+		"int_iliac_v_trunk": {
+			"from": "Bäckenets venplexus, som förenas med vena iliaca externa vid bäckenranden.",
+			"drains": "Bäckenet."
+		},
+		"gluteal_v": {
+			"from": "Skinkan, tillbaka in genom foramen ischiadicum majus tillsammans med arteriae gluteae.",
+			"drains": "Sätesmusklerna och lårets baksida."
+		},
+		"int_pudendal_v": {
+			"from": "Mellangården, tillbaka längs arteria pudenda interna in i bäckenet.",
+			"drains": "Analkanalen, mellangården och de djupa venerna i penis eller klitoris."
+		},
+		"lateral_sacral_v": {
+			"from": "Korsbenets framsida, tillsammans med arteriae sacrales laterales.",
+			"drains": "Korsbenskanalen och dess venplexus."
+		},
+		"iliolumbar_v": {
+			"from": "Fossa iliaca och ländryggen, till vena iliaca communis.",
+			"drains": "Iliacus, psoas och quadratus lumborum."
+		},
+		"penile_v": {
+			"from": "Längs penis ovansida: den djupa dorsalvenen under den djupa fascian till plexus prostaticus, de ytliga dorsalvenerna i huden till venae pudendae externae.",
+			"drains": "Svällkropparna (den djupa) och huden (de ytliga).",
+			"injury": "Den djupa dorsalvenen är det som en penisring blockerar för att bibehålla en erektion."
+		},
+		"inf_epigastric_v": {
+			"from": "Tillsammans med arteria epigastrica inferior bakom rectus, till vena iliaca externa.",
+			"drains": "Nedre bukväggen."
+		},
+		"axillary": {
+			"from": "Arteria subclavia, som byter namn vid första revbenets yttre kant, genom armhålan bakom pectoralis minor (som delar den i tre delar), till nedre kanten av teres major, där den blir arteria brachialis. Omsluten av plexus brachialis fasciklar.",
+			"supplies": "Axelregionen: bröstväggen och bröstet (arteria thoracoacromialis och thoracica lateralis), skulderbladet (arteria subscapularis) och axelleden och deltamuskeln (arteriae circumflexae humeri).",
+			"injury": "Slits sönder eller töjs vid axelluxationer och frakturer på överarmsbenets hals; skulderbladsanastomosen låter blodet flöda runt ett stopp."
+		},
+		"axillary_trunk": {
+			"from": "Arteria subclavia vid första revbenet, nedför armhålan till teres major.",
+			"supplies": "Sex grenar, sedan arteria brachialis."
+		},
+		"thoracoacromial": {
+			"from": "Andra delen av arteria axillaris, genom fascia clavipectoralis, och delar sig genast i fyra.",
+			"supplies": "Bröstmusklerna (rami pectorales), deltamuskeln, acromion och nyckelbenet."
+		},
+		"lateral_thoracic_a": {
+			"from": "Andra delen av arteria axillaris, nedför bröstkorgens sida längs pectoralis minor.",
+			"supplies": "Serratus anterior, bröstmusklerna och bröstets sida."
+		},
+		"subscapular_a": {
+			"from": "Tredje delen av arteria axillaris, den största grenen, nedåt längs subscapularis.",
+			"supplies": "Subscapularis, skulderbladets baksida (arteria circumflexa scapulae, genom det triangulära rummet) och latissimus dorsi (arteria thoracodorsalis).",
+			"injury": "Arteria thoracodorsalis försörjer den latissimus dorsi-lambå som används vid bröstrekonstruktion."
+		},
+		"circumflex_humeral": {
+			"from": "Tredje delen av arteria axillaris, runt överarmsbenets collum chirurgicum; den bakre är större och löper med nervus axillaris.",
+			"supplies": "Deltamuskeln, axelleden och överarmsbenets huvud.",
+			"injury": "Slits sönder tillsammans med nervus axillaris vid frakturer på collum chirurgicum."
+		},
+		"suprascapular_a": {
+			"from": "Truncus thyrocervicalis, bakåt tvärs över halsen över ligamentum transversum scapulae superius (nerven går under det) till skulderbladets baksida.",
+			"supplies": "Supraspinatus, infraspinatus och axelleden; en del av skulderbladsanastomosen."
+		},
+		"brachial": {
+			"from": "Arteria axillaris, som byter namn vid teres major, nedför överarmens insida tillsammans med nervus medianus, framför armbågen under aponeurosis bicipitalis, och delar sig vid strålbenets hals i arteria radialis och ulnaris.",
+			"supplies": "Överarmen: triceps och överarmens baksida (arteria profunda brachii), biceps och brachialis, överarmsbenet och armbågen (kollateralartärerna).",
+			"injury": "Blodtrycksmanschetten trycker ihop den; dess puls känns i armvecket. Skadas vid suprakondylära frakturer hos barn: en kall hand, och Volkmanns kontraktur om skadan missas."
+		},
+		"brachial_trunk": {
+			"from": "Arteria axillaris, nedför överarmens insida till armvecket.",
+			"supplies": "Överarmen, sedan arteria radialis och ulnaris."
+		},
+		"deep_brachial": {
+			"from": "Arteria brachialis nära dess början, i en spiral runt överarmsbenets baksida i sulcus nervi radialis tillsammans med nervus radialis.",
+			"supplies": "Triceps och överarmens baksida; slutar som arteria collateralis radialis och media vid armbågen."
+		},
+		"collateral_a": {
+			"from": "Arteria brachialis och profunda brachii ovanför armbågen, och möter de rekurrenta grenarna nedifrån.",
+			"supplies": "Armbågsleden och en förbifart runt den, så att underarmen behåller sin blodförsörjning när armbågen är böjd."
+		},
+		"cephalic_v": {
+			"from": "Den yttre änden av handryggens vennätverk, uppför underarmens tumsida, överarmens utsida och fåran mellan deltamuskeln och pectoralis major, och dyker in nedanför nyckelbenet till vena axillaris.",
+			"drains": "Handens, underarmens och överarmens utsida.",
+			"injury": "Används för venkatetrar i underarmen och för dialysfistlar vid handleden; sulcus deltoideopectoralis är där pacemakerelektroder förs in."
+		},
+		"basilic_v": {
+			"from": "Den inre änden av handryggens vennätverk, uppför underarmens lillfingersida och överarmens insida, genom den djupa fascian halvvägs upp för att förenas med venae brachiales och bilda vena axillaris.",
+			"drains": "Handens, underarmens och överarmens insida.",
+			"injury": "Den större och rakare av de två venerna: används för PICC-lines (perifert insatta centrala katetrar) och fistlar i överarmen."
+		},
+		"median_cubital": {
+			"from": "En kort förbindelse tvärs över armbågens framsida från vena cephalica till vena basilica, som ligger på aponeurosis bicipitalis.",
+			"drains": "Förenar de två ytliga systemen.",
+			"injury": "Venen för blodprov och blodgivning: stor, fixerad och skild från arteria brachialis av aponeurosen."
+		},
+		"axillary_v": {
+			"from": "Vena basilica och venae brachiales förenas vid teres major, uppåt genom armhålan på artärens insida, och blir vena subclavia vid första revbenet.",
+			"drains": "Hela armen (den tar emot vena cephalica nära sin ände) och bröstkorgens sida.",
+			"injury": "Markerar den övre gränsen för utrymning av lymfkörtlar i armhålan vid bröstcancerkirurgi. Kan få blodproppar runt katetrar och pacemakerelektroder."
+		},
+		"brachial_v": {
+			"from": "Venae radiales och ulnares förenas vid armbågen, två vener, en på var sida om arteria brachialis, till vena axillaris.",
+			"drains": "Överarmens djupa delar."
+		},
+		"circumflex_humeral_v": {
+			"from": "Runt överarmsbenets hals tillsammans med artärerna, till vena axillaris.",
+			"drains": "Axeln."
+		},
+		"subscapular_v": {
+			"from": "Tillsammans med arteria subscapularis och dess grenar, till vena axillaris.",
+			"drains": "Skulderbladets baksida och latissimus."
+		},
+		"lateral_thoracic_v": {
+			"from": "Nedför bröstkorgens sida, till vena axillaris.",
+			"drains": "Bröstkorgens sida och bröstet."
+		},
+		"suprascapular_v": {
+			"from": "Tillsammans med arteria suprascapularis, till vena jugularis externa eller vena subclavia.",
+			"drains": "Skulderbladets baksida."
+		},
+		"radial": {
+			"from": "Den mindre ändgrenen av arteria brachialis, nedför underarmens tumsida under brachioradialis, över handleden (där pulsen känns), runt baksidan under tumsenorna genom anatomiska snusdosan, och mellan de två första mellanhandsbenen in i handflatan, där den bildar arcus palmaris profundus.",
+			"supplies": "Underarmens tumsida, handleden (karpala grenar), handryggen (rete carpale dorsale) och handflatans djupa delar (arcus palmaris profundus, med arteriae metacarpales palmares).",
+			"injury": "Den vanliga pulsen, som känns vid handleden; artären som används för blodgaser, hjärtkateterisering och dialysfistlar. Allens test kontrollerar att arteria ulnaris ensam kan försörja handen innan arteria radialis används."
+		},
+		"radial_trunk": {
+			"from": "Arteria brachialis vid armbågen, nedför underarmens tumsida.",
+			"supplies": "Underarmens tumsida, sedan handflatan som arcus palmaris profundus."
+		},
+		"palmar_carpal_r": {
+			"from": "Arteria radialis vid handleden, tvärs över handlovens framsida.",
+			"supplies": "Handleden, där den möter ramus carpalis palmaris från arteria ulnaris."
+		},
+		"dorsal_carpal_arch": {
+			"from": "Arteria radialis i anatomiska snusdosan, med grenar från arteria ulnaris och arteriae interosseae, tvärs över handledens baksida.",
+			"supplies": "Handledens baksida och, via arteriae metacarpales dorsales, fingrarnas baksidor."
+		},
+		"deep_palmar_arch": {
+			"from": "Arteria radialis när den går in i handflatan, tillsammans med den djupa grenen av arteria ulnaris; en fingerbredd närmare handleden än arcus palmaris superficialis, på mellanhandsbenen under böjsenorna.",
+			"supplies": "Arteriae metacarpales palmares, som förenas med arteriae digitales palmares communes, samt tummen och pekfingret (arteria princeps pollicis och arteria radialis indicis)."
+		},
+		"ulnar": {
+			"from": "Den större ändgrenen av arteria brachialis, djupt nedför underarmens lillfingersida tillsammans med nervus ulnaris, över handleden bredvid ärtbenet (Guyons kanal) in i handflatan som arcus palmaris superficialis.",
+			"supplies": "Underarmens djupa delar (arteria interossea communis), handleden och de flesta fingrarna (arcus palmaris superficialis och arteriae digitales palmares communes och propriae).",
+			"injury": "Skadas när handens nedre kant används som hammare (hypotenar hammarsyndrom): artären får en blodpropp, och ring- och lillfingret blir kalla, bleka och smärtsamma."
+		},
+		"ulnar_trunk": {
+			"from": "Arteria brachialis vid armbågen, nedför underarmens insida.",
+			"supplies": "Underarmen, sedan arcus palmaris superficialis."
+		},
+		"ulnar_recurrent": {
+			"from": "Arteria ulnaris strax nedanför armbågen, tillbaka upp till ledens insida.",
+			"supplies": "Armbågen, där den möter arteriae collaterales ulnares."
+		},
+		"common_interosseous": {
+			"from": "Arteria ulnaris strax nedanför armbågen, en kort stam som delar sig i arteria interossea anterior och posterior.",
+			"supplies": "Underarmens djupa delar på båda sidor om membrana interossea."
+		},
+		"post_interosseous": {
+			"from": "Arteria interossea communis, bakåt över membrana interosseas övre kant; den rekurrenta grenen går tillbaka upp till armbågen.",
+			"supplies": "Underarmens extensorer."
+		},
+		"dorsal_carpal_u": {
+			"from": "Arteria ulnaris vid handleden, runt baksidan till rete carpale dorsale.",
+			"supplies": "Handledens baksida och lillfingret."
+		},
+		"superficial_palmar_arch": {
+			"from": "Arteria ulnaris i handflatan, kompletterad av en gren från arteria radialis; strax under palmaraponeurosen, i höjd med hudvecket mellan tummen och pekfingret när tummen är utsträckt.",
+			"supplies": "Tre arteriae digitales palmares communes till hudvecken mellan fingrarna, där de delar sig i arteriae digitales palmares propriae längs fingrarna.",
+			"injury": "Skärs av vid sår i handflatan: en avskuren båge blöder från båda ändarna, eftersom den försörjs från båda hållen."
+		},
+		"digital_a_hand": {
+			"from": "Handflatans artärbågar (arteriae digitales palmares, en längs varje sida av varje finger) och rete carpale dorsale (arteriae metacarpales dorsales och digitales dorsales).",
+			"supplies": "Fingrarna: de palmara artärerna är den huvudsakliga försörjningen och löper bredvid digitalnerverna.",
+			"injury": "En av fingrets två palmara digitalartärer räcker för att hålla det vid liv, så kirurger som syr fast ett avskuret finger (replantation) kopplar ihop minst en."
+		},
+		"forearm_deep_v": {
+			"from": "Venpar (venae comitantes) längs arteria radialis och ulnaris, från arcus venosi palmares upp till armbågen, där de förenas till venae brachiales.",
+			"drains": "Underarmens djupa delar och handen."
+		},
+		"median_antebrachial_v": {
+			"from": "Handflatans venplexus, uppför mitten av underarmens framsida till vena basilica eller vena mediana cubiti.",
+			"drains": "Handflatan och underarmens framsida."
+		},
+		"dorsal_venous_network": {
+			"from": "Venae digitales dorsales förenas på handryggen till ett nätverk som blir vena cephalica på tumsidan och vena basilica på lillfingersidan.",
+			"drains": "Fingrarna och handryggen.",
+			"injury": "Ett vanligt ställe för en venkateter: venerna är lätta att se, men de rör sig och får lätt blåmärken."
+		},
+		"palmar_venous": {
+			"from": "Tillsammans med handflatans artärbågar, från venae digitales palmares, till venae radiales och ulnares.",
+			"drains": "Handflatan och fingrarna."
+		},
+		"femoral": {
+			"from": "Arteria iliaca externa, som byter namn när den passerar under ljumskligamentet, vid ljumskens mittpunkt (mitt emellan blygdbensfogen och höftbenets främre spets); nedför trigonum femorale (nerv, artär, ven, utifrån och in) och canalis adductorius, och genom hiatus adductorius, där den blir arteria poplitea.",
+			"supplies": "Låret: arteria profunda femoris (de flesta av lårmusklerna och lårbenet), arteriae circumflexae femoris (höften) och små grenar till huden i ljumsken och nedre delen av buken.",
+			"injury": "Ljumskpulsen; artären som punkteras vid angiografi och hjärtkateterisering. Täpps ofta till i canalis adductorius, särskilt hos rökare: smärta i vaden vid gång (claudicatio)."
+		},
+		"femoral_trunk": {
+			"from": "Arteria iliaca externa under ljumskligamentet, nedför låret till hiatus adductorius.",
+			"supplies": "Arteria profunda femoris och låret; sedan arteria poplitea."
+		},
+		"deep_femoral": {
+			"from": "Baksidan av arteria femoralis 4 cm nedanför ligamentet, nedåt bakom den mellan pectineus och adductor longus.",
+			"supplies": "Större delen av låret: adduktorerna, hamstringsmusklerna (arteriae perforantes) och lårbenet, samt arteriae circumflexae femoris.",
+			"injury": "Håller benet vid liv när arteria femoralis täpps till längre ned; blöder kraftigt vid frakturer på lårbensskaftet."
+		},
+		"circumflex_femoral": {
+			"from": "Arteria profunda femoris (ibland arteria femoralis), runt lårbenshalsen: den mediala bakåt mellan pectineus och iliopsoas, den laterala utåt under sartorius.",
+			"supplies": "Höftleden samt lårbenets huvud och hals (främst den mediala, via retinakulära artärer uppför halsen); den laterala försörjer quadriceps och knät (ramus descendens).",
+			"injury": "En dislocerad fraktur på lårbenshalsen sliter sönder de retinakulära artärerna, och huvudet kan dö (avaskulär nekros), så hos äldre byts huvudet ofta ut i stället för att fixeras med skruvar."
+		},
+		"perforating_a": {
+			"from": "Arteria profunda femoris, tre eller fyra grenar som tränger igenom adductor magnus nära lårbenet.",
+			"supplies": "Hamstringsmusklerna och lårets baksida, samt lårbensskaftet."
+		},
+		"superficial_femoral_br": {
+			"from": "Arteria femoralis strax nedanför ljumskligamentet, små grenar uppåt över ligamentet och inåt.",
+			"supplies": "Huden på nedre delen av buken (arteria epigastrica superficialis) och i ljumsken och på könsorganen (arteriae pudendae externae)."
+		},
+		"femoral_v": {
+			"from": "Vena poplitea, som byter namn vid hiatus adductorius, uppåt genom canalis adductorius bakom artären och genom trigonum femorale på dess insida, och blir vena iliaca externa under ljumskligamentet. Den tar emot vena profunda femoris och vena saphena magna.",
+			"drains": "Hela benet.",
+			"injury": "En djup ventrombos som når hit är den typ som med störst sannolikhet färdas till lungorna. Används för centrala venkatetrar i akuta lägen, strax innanför femoralispulsen."
+		},
+		"deep_femoral_v": {
+			"from": "Lårets venae perforantes och circumflexae, till vena femoralis strax nedanför ljumsken.",
+			"drains": "Lårets djupa delar."
+		},
+		"great_saphenous": {
+			"from": "Den inre änden av fotryggens venbåge, framför inre fotknölen, uppför underbenets insida en handsbredd bakom knäskålen och uppför lårets insida, genom hiatus saphenus i fascian till vena femoralis 4 cm nedanför ljumskligamentet.",
+			"drains": "Huden på underbenets och lårets insida, nedre delen av buken och könsorganen (via dess tillflöden i ljumsken).",
+			"injury": "Kroppens längsta ven, som tas som graft vid kranskärlsbypass. Sviktande klaffar i den ger åderbråck. Vid fotleden kan den friläggas för akut åtkomst; nervus saphenus löper bredvid den."
+		},
+		"circumflex_femoral_v": {
+			"from": "Runt lårbenshalsen tillsammans med artärerna, till vena profunda femoris eller vena femoralis.",
+			"drains": "Höftregionen."
+		},
+		"external_pudendal_v": {
+			"from": "Könsorganen och ljumsken, till vena saphena magna nära dess ände.",
+			"drains": "Huden på könsorganen och nedre delen av buken."
+		},
+		"superficial_epigastric_v": {
+			"from": "Nedre bukväggen, till vena saphena magna vid hiatus saphenus.",
+			"drains": "Huden på nedre delen av buken; står i förbindelse med bröstkorgens vener och, via naveln, med portasystemet."
+		},
+		"perforating_v": {
+			"from": "Korta vener som går genom den djupa fascian från de ytliga venerna (vena saphena magnas och parvas system) till de djupa venerna, med klaffar som bara släpper igenom flöde inåt.",
+			"drains": "Blod från de ytliga venerna till de djupa venerna.",
+			"injury": "Otäta perforantvener pressar blodet utåt och ger åderbråck och bensår."
+		},
+		"popliteal_a": {
+			"from": "Arteria femoralis, som byter namn vid hiatus adductorius, rakt nedför knäts baksida som den djupaste strukturen i knävecket (artär, ven, nerv från djupt till ytligt), och delar sig vid popliteus nedre kant i arteria tibialis anterior och posterior.",
+			"supplies": "Knäleden (fem arteriae geniculares) och vadmusklerna (arteriae surales).",
+			"injury": "Dess puls är svår att känna. Aneurysm här är de vanligaste i extremiteterna och kan få blodproppar som stänger av blodflödet till underbenet. Slits sönder vid knäluxationer."
+		},
+		"genicular_a": {
+			"from": "Arteria poplitea: övre och nedre par (mediala och laterala) som slingrar sig runt knät, och den mellersta in i leden; de möts i ett nätverk över knäskålen (rete patellae), tillsammans med arteria descendens genus från arteria femoralis.",
+			"supplies": "Knäleden, korsbanden (den mellersta) och knäskålen; en förbifart runt arteria poplitea när knät är böjt."
+		},
+		"anterior_tibial": {
+			"from": "Den mindre ändgrenen av arteria poplitea, framåt genom en öppning i membrana interosseas övre del, nedför dess framsida mellan tibialis anterior och extensor hallucis longus, och över fotleden, där den blir arteria dorsalis pedis.",
+			"supplies": "Skenbenets framsida (extensorkompartmentet) och fotleden.",
+			"injury": "Dess kompartment (skenbenets framsida) är det som oftast drabbas av kompartmentsyndrom efter en skenbensfraktur. Det tidiga tecknet är svår smärta som förvärras när tårna sträcks ut; pulsen känns oftast fortfarande."
+		},
+		"post_tibial": {
+			"from": "Den större ändgrenen av arteria poplitea, nedför vadens baksida under soleus tillsammans med nervus tibialis, bakom inre fotknölen mellan böjsenorna (nerven strax bakom den), och delar sig under retinaculum flexorum i arteria plantaris medialis och lateralis.",
+			"supplies": "Vadens baksida (och, via arteria fibularis, vadens utsida), hälen (rami calcanei) och fotsulan.",
+			"injury": "Känns mitt emellan inre fotknölen och akillessenan; en av de två fotpulsar som kontrolleras hos personer med diabetes och hos rökare."
+		},
+		"post_tibial_trunk": {
+			"from": "Arteria poplitea nedanför popliteus, nedför vaden till bakom inre fotknölen.",
+			"supplies": "Vaden, sedan arteriae plantares."
+		},
+		"calcaneal_pt": {
+			"from": "Arteria tibialis posterior strax ovanför fotleden, bakåt till hälen.",
+			"supplies": "Häldynan och hälens hud.",
+			"injury": "När arteria tibialis posterior är sjuk läker ett sår på hälen dåligt."
+		},
+		"fibular_a": {
+			"from": "Arteria tibialis posterior strax nedanför knät, nedför vadens baksida nära vadbenet under flexor hallucis longus, och slutar i rami calcanei till hälens utsida.",
+			"supplies": "Vadens utsida (fibularismusklerna, genom septum), vadbenet och hälens utsida; en perforerande gren försörjer fotledens framsida.",
+			"injury": "Ofta den sista öppna artären i benet hos en person med diabetes; den fibulalambå som används vid käkrekonstruktion tas med den som kärlstjälk."
+		},
+		"dorsalis_pedis": {
+			"from": "Arteria tibialis anterior, som byter namn vid fotleden, över fotryggen strax utanför senan till extensor hallucis longus, och mellan de två första mellanfotsbenen (arteria plantaris profunda) för att sluta arcus plantaris.",
+			"supplies": "Fotryggen (arteria tarsalis lateralis och arteria arcuata, arteriae metatarsales dorsales och digitales dorsales) och arcus plantaris.",
+			"injury": "Den andra fotpulsen, som känns på fotryggen bredvid stortåns sena; hos en del friska personer går den inte att känna alls."
+		},
+		"dp_trunk": {
+			"from": "Arteria tibialis anterior vid fotleden, över fotryggen.",
+			"supplies": "Avger arteria tarsalis lateralis och arteria arcuata, och dyker sedan ned i fotsulan."
+		},
+		"lateral_tarsal": {
+			"from": "Arteria dorsalis pedis nära fotleden, utåt under extensor digitorum brevis.",
+			"supplies": "De yttre fotrotsbenen och extensor digitorum brevis."
+		},
+		"arcuate_a": {
+			"from": "Arteria dorsalis pedis vid mellanfotsbenens bas, i en båge utåt över dem; dess arteriae metatarsales dorsales löper till hudvecken mellan tårna och delar sig i arteriae digitales dorsales.",
+			"supplies": "Fotryggen och tårnas ovansidor."
+		},
+		"deep_plantar_a": {
+			"from": "Änden av arteria dorsalis pedis, rakt ned mellan första och andra mellanfotsbenet in i fotsulan.",
+			"supplies": "Sluter arcus plantaris genom att förenas med arteria plantaris lateralis, och försörjer stortån."
+		},
+		"plantar": {
+			"from": "Arteria tibialis posterior, som delar sig under retinaculum flexorum bakom inre fotknölen: arteria plantaris medialis längs fotsulans insida, arteria plantaris lateralis tvärs över till utsidan och sedan i en båge tillbaka inåt som arcus plantaris, dit arteria plantaris profunda från fotryggen ansluter.",
+			"supplies": "Fotsulan och tårna: arcus plantaris avger arteriae metatarsales plantares, som delar sig i tårnas digitalartärer.",
+			"injury": "Fotsulan försörjs från arteria tibialis posterior, så när den artären är tilltäppt (som ofta vid diabetes) läker sår i fotsulan dåligt."
+		},
+		"medial_plantar_a": {
+			"from": "Arteria tibialis posterior under retinaculum flexorum, den mindre grenen, längs fotsulans insida under abductor hallucis.",
+			"supplies": "Fotsulans insida och stortån."
+		},
+		"lateral_plantar_a": {
+			"from": "Arteria tibialis posterior, den större grenen, snett över fotsulan till basen av femte mellanfotsbenet, och böjer sedan inåt som arcus plantaris.",
+			"supplies": "Fotsulans utsida och de små tårna; arcus plantaris."
+		},
+		"plantar_arch": {
+			"from": "Arteria plantaris lateralis i en båge tvärs över mellanfotsbenens baser, sluten av arteria plantaris profunda; fyra arteriae metatarsales plantares löper framåt, står i förbindelse med de dorsala (rami perforantes) och delar sig i arteriae digitales plantares communes och propriae.",
+			"supplies": "Tårna och fotsulans främre del."
+		},
+		"popliteal_v": {
+			"from": "Venae tibiales anteriores och posteriores förenas vid popliteus nedre kant, uppåt genom knävecket mellan artären (djupt) och nervus tibialis (ytligt), och blir vena femoralis vid hiatus adductorius. Den tar emot vena saphena parva.",
+			"drains": "Hela benet nedanför knät.",
+			"injury": "En av de djupa vener som undersöks med ultraljud för att hitta en blodpropp (djup ventrombos); en Bakercysta kan trycka på den."
+		},
+		"small_saphenous": {
+			"from": "Den yttre änden av fotryggens venbåge, bakom yttre fotknölen, uppför vadens mittlinje tillsammans med nervus suralis, och genom fascian för att sluta i vena poplitea bakom knät.",
+			"drains": "Huden på fotens utsida och vadens baksida.",
+			"injury": "Sviktande klaffar i den ger åderbråck på vadens baksida; nervus suralis bredvid den riskerar att skadas när venen strippas."
+		},
+		"deep_leg_v": {
+			"from": "Venpar längs arteria tibialis anterior, arteria tibialis posterior och arteria fibularis, från foten och uppåt för att förenas till vena poplitea; de har klaffar och pressas tomma av vadmuskelpumpen vid varje steg.",
+			"drains": "Vadens djupa delar och foten.",
+			"injury": "Där djup ventrombos oftast börjar (i vaden, efter immobilisering, kirurgi eller långa flygresor, eller vid p-pillerbruk); proppar som växer upp förbi knät kan färdas till lungorna."
+		},
+		"genicular_v": {
+			"from": "Runt knät tillsammans med arteriae geniculares, till vena poplitea.",
+			"drains": "Knäleden."
+		},
+		"dorsal_venous_arch": {
+			"from": "Tårnas venae digitales dorsales och metatarsales dorsales förenas i en båge över mellanfotsbenen på fotryggen; dess inre ände blir vena saphena magna, dess yttre ände vena saphena parva.",
+			"drains": "Tårna och fotryggen.",
+			"injury": "Syns på fotryggen och används för venkatetrar när armvenerna inte går att använda."
+		},
+		"plantar_v": {
+			"from": "Venae digitales plantares och metatarsales plantares till en djup venbåge i fotsulan, sedan venae plantares mediales och laterales bakom inre fotknölen till venae tibiales posteriores.",
+			"drains": "Fotsulan.",
+			"injury": "Fotsulans venplexus är en pump: den kläms vid varje steg och pressar blodet uppåt i benet, en anledning till att gång hjälper till att förebygga djup ventrombos."
+		}
+	}
+}

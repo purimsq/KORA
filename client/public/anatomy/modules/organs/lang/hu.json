@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "Szervek 3D-ben. Húzd a forgatáshoz, görgess vagy csippents a nagyításhoz, kattints egy szervre a kiválasztásához.",
+		"rail_aria": "Szervrendszerek",
+		"loading_name": "Szervek",
+		"sub": "Tanuld meg a test minden szervét",
+		"review_hint": "Kattints bármelyik szervre, és látod a nevét.",
+		"voice_title": "Hangvezérlés (V), csak angolul. Mondj egy területet, például „head”, „chest”, „abdomen”, „pelvis” vagy „whole body”.",
+		"body": "Test",
+		"body_m": "Férfi",
+		"body_f": "Nő",
+		"body_m_title": "Férfi nemi szervek és húgycső (G)",
+		"body_f_title": "Női nemi szervek (G)",
+		"layer_2": "Mély",
+		"layer_1_title": "Minden szerv (L)",
+		"layer_2_title": "Rejtsd el a külső szerveket (tüdő, máj, gyomor, vékonybél, vastagbél), és nézd meg, mi van mögöttük (L)",
+		"xray_title": "Láss át a szerveken, és kattints a mögöttük lévőkre (X)",
+		"peel_title": "Kattints egy szervre, hogy elrejtsd, és lásd, mi van mögötte. A Shift-kattintás ugyanezt teszi.",
+		"bones_title": "A szervek körüli csontváz mutatása vagy elrejtése (B)",
+		"view_hint_narrow": "A nagyítás csak a kamerát mozgatja, a kvíz megy tovább. A Mély elrejti a külső szerveket. A Röntgennel a többi mögötti szervekre is koppinthatsz. A Rejtés elrejti a megkoppintott szervet.",
+		"bones": "Szervek",
+		"set_names": "Fő {n}",
+		"set_all": "Mind a {n}",
+		"set_hint_names": "Öt szervrendszer {n} szerve, amelyet egy bevezető anatómiakurzus megkövetel.",
+		"set_hint_all": "A modell minden része, összesen {n}: a tüdő és a máj lebenyei, a garat, az agyalapi mirigy és a hímvessző részei, a méhnyak és még sok más.",
+		"find_bone": "Szerv keresése",
+		"search_ph": "pl. máj, légcső, mellékvese",
+		"credit": "3D-modellek: {za}, a {bp} alapján © The Database Center for Life Science, {cc}; a női medence szervei: {hra}, {ccby}. Készítette: @samplesize_1.",
+		"what_all": "A váltás erre: Mind",
+		"what_names": "A váltás erre: Fő szervek",
+		"what_body": "A váltás erre a testre: {body}",
+		"ctx_bone": "Ez a csontváz része, nem szerv. A Bone Atlasban mind a 206 csont megvan.",
+		"ctx_heart": "Ez a szív. Nincs ebben az atlaszban; a Heart Atlasban megvan.",
+		"ctx_muscle": "Ez a rekeszizom, a légzőizom a mellkas és a has között. A Muscle Atlasban megvan.",
+		"ctx_other": "Ez nem tartozik a szervek közé.",
+		"thats_the_reveal": "Ez: {name}. Kattints a világító szervre.",
+		"show_hidden": {
+			"one": "{n} rejtett szerv mutatása",
+			"other": "{n} rejtett szerv mutatása"
+		},
+		"voice_listening": "Figyelek… mondd: „head”, „chest”, „abdomen”, „pelvis”, „whole body”",
+		"study_meta": "{i}/{n} · ← → a lépkedéshez, vagy kattints bármelyik szervre",
+		"no_bones": "Ebben a választásban nincs szerv",
+		"reveal_eyebrow": "Itt van. Kattints a világító szervre",
+		"whole_body": "Minden szervrendszer",
+		"hint_study": "Lépkedj végig a szerveken a nyilakkal, vagy kattints bármelyikre, és látod a nevét és a feladatát. Pontozás nélkül.",
+		"hint_practice": "Találd meg az összes szervet. A hibák néhány kérdéssel később visszajönnek, amíg el nem találod őket.",
+		"hint_test": "Minden szerv egyszer, időre, segítség nélkül. A legjobb eredményed ebben a böngészőben mentődik.",
+		"hints_hint_on": "A nevek mellett a latin is, például „Légcső (trachea)” és „Méh (uterus)”.",
+		"hints_hint_off": "Csak a nevek, például „Légcső” és „Méh”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> nagyítás (újra: bal, majd jobb) · <kbd>Esc</kbd> kijelölés törlése, majd kicsinyítés · <kbd>L</kbd> mély szervek · <kbd>G</kbd> férfi / nő · <kbd>V</kbd> hang · <kbd>H</kbd> tippek · <kbd>X</kbd> röntgen · <kbd>B</kbd> csontok · <kbd>C</kbd> tiszta nézet · <kbd>R</kbd> nézet visszaállítása",
+		"peel_on": "Rejtés bekapcsolva: a szerv, amelyre kattintasz, eltűnik.",
+		"layer_toast": [
+			"Rétegek: minden szerv",
+			"Rétegek: csak a mély szervek"
+		],
+		"body_toast": [
+			"Férfi test",
+			"Női test"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Orrüreg"
+		],
+		"nasal_septum": [
+			"Orrsövény (a két orrnyílás közötti fal)",
+			"Orrsövény"
+		],
+		"conchae": [
+			"Alsó orrkagylók",
+			"Alsó orrkagylók"
+		],
+		"frontal_sinus": [
+			"Homloküreg"
+		],
+		"sphenoid_sinus": [
+			"Ékcsonti üreg"
+		],
+		"ethmoid_cells": [
+			"Rostasejtek",
+			"Rostasejtek"
+		],
+		"nasopharynx": [
+			"Orrgarat"
+		],
+		"oropharynx": [
+			"Szájgarat"
+		],
+		"laryngopharynx": [
+			"Gégegarat (hypopharynx)",
+			"Gégegarat"
+		],
+		"epiglottis": [
+			"Gégefedő"
+		],
+		"thyroid_cartilage": [
+			"Pajzsporc (ádámcsutka)",
+			"Pajzsporc"
+		],
+		"cricoid_cartilage": [
+			"Gyűrűporc"
+		],
+		"arytenoid_cartilages": [
+			"Kannaporcok"
+		],
+		"trachea": [
+			"Légcső (trachea)",
+			"Légcső"
+		],
+		"main_bronchus_r": [
+			"Jobb főhörgő"
+		],
+		"main_bronchus_l": [
+			"Bal főhörgő"
+		],
+		"lobar_bronchi": [
+			"Lebenyhörgők (másodlagos hörgők)",
+			"Lebenyhörgők"
+		],
+		"segmental_bronchi": [
+			"Szegmenthörgők (harmadlagos hörgők)",
+			"Szegmenthörgők"
+		],
+		"lung_r_sup": [
+			"Jobb tüdő felső lebenye"
+		],
+		"lung_r_mid": [
+			"Jobb tüdő középső lebenye"
+		],
+		"lung_r_inf": [
+			"Jobb tüdő alsó lebenye"
+		],
+		"lung_l_sup": [
+			"Bal tüdő felső lebenye"
+		],
+		"lung_l_inf": [
+			"Bal tüdő alsó lebenye"
+		],
+		"tongue": [
+			"Nyelv"
+		],
+		"soft_palate": [
+			"Lágy szájpad"
+		],
+		"uvula": [
+			"Nyelvcsap"
+		],
+		"oesophagus": [
+			"Nyelőcső (oesophagus)",
+			"Nyelőcső"
+		],
+		"stomach": [
+			"Gyomor"
+		],
+		"duodenum": [
+			"Patkóbél"
+		],
+		"jejunum": [
+			"Éhbél"
+		],
+		"ileum": [
+			"Csípőbél"
+		],
+		"appendix": [
+			"Féregnyúlvány (appendix)",
+			"Féregnyúlvány"
+		],
+		"ascending_colon": [
+			"Felszálló vastagbél (a vakbéllel)",
+			"Felszálló vastagbél"
+		],
+		"transverse_colon": [
+			"Haránt vastagbél"
+		],
+		"descending_colon": [
+			"Leszálló vastagbél"
+		],
+		"sigmoid_colon": [
+			"Szigmabél"
+		],
+		"rectum": [
+			"Végbél"
+		],
+		"parotid": [
+			"Fültőmirigyek"
+		],
+		"submandibular": [
+			"Állkapocs alatti mirigyek"
+		],
+		"sublingual": [
+			"Nyelv alatti mirigyek"
+		],
+		"liver_right": [
+			"Máj jobb lebenye"
+		],
+		"liver_left": [
+			"Máj bal lebenye"
+		],
+		"liver_quadrate": [
+			"Máj négyszögletű lebenye"
+		],
+		"liver_caudate": [
+			"Máj farki lebenye"
+		],
+		"gallbladder": [
+			"Epehólyag"
+		],
+		"bile_duct": [
+			"Közös epevezeték (ductus choledochus)",
+			"Közös epevezeték"
+		],
+		"pancreas": [
+			"Hasnyálmirigy"
+		],
+		"kidney_r": [
+			"Jobb vese"
+		],
+		"renal_pelvis_r": [
+			"Jobb vesemedence"
+		],
+		"kidney_l": [
+			"Bal vese"
+		],
+		"renal_pelvis_l": [
+			"Bal vesemedence"
+		],
+		"ureters": [
+			"Húgyvezetékek"
+		],
+		"bladder": [
+			"Húgyhólyag"
+		],
+		"urethra": [
+			"Húgycső"
+		],
+		"testes": [
+			"Herék (testes)",
+			"Herék"
+		],
+		"epididymis": [
+			"Mellékhere"
+		],
+		"ductus_deferens": [
+			"Ondóvezeték (ductus deferens)",
+			"Ondóvezeték"
+		],
+		"seminal_vesicles": [
+			"Ondóhólyagok",
+			"Ondóhólyagok"
+		],
+		"prostate": [
+			"Prosztata"
+		],
+		"corpus_cavernosum": [
+			"Barlangos test"
+		],
+		"corpus_spongiosum": [
+			"Szivacsos test"
+		],
+		"glans": [
+			"Makk"
+		],
+		"ovaries": [
+			"Petefészkek"
+		],
+		"uterine_tubes": [
+			"Méhkürtök (petevezetékek)",
+			"Méhkürtök"
+		],
+		"uterus_body": [
+			"Méhtest"
+		],
+		"cervix": [
+			"Méhnyak (cervix)",
+			"Méhnyak"
+		],
+		"vagina": [
+			"Hüvely"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"adenohypophysis": [
+			"Adenohypophysis (elülső lebeny)",
+			"Adenohypophysis"
+		],
+		"neurohypophysis": [
+			"Neurohypophysis (hátulsó lebeny)",
+			"Neurohypophysis"
+		],
+		"pineal": [
+			"Tobozmirigy"
+		],
+		"thyroid": [
+			"Pajzsmirigy"
+		],
+		"parathyroid_sup": [
+			"Felső mellékpajzsmirigyek"
+		],
+		"parathyroid_inf": [
+			"Alsó mellékpajzsmirigyek"
+		],
+		"thymus": [
+			"Csecsemőmirigy"
+		],
+		"adrenals": [
+			"Mellékvesék (glandulae suprarenales)",
+			"Mellékvesék"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Orrüreg"
+		],
+		"nasal_septum": [
+			"Orrsövény (a két orrnyílás közötti fal)",
+			"Orrsövény"
+		],
+		"conchae": [
+			"Alsó orrkagylók",
+			"Alsó orrkagylók"
+		],
+		"frontal_sinus": [
+			"Homloküreg"
+		],
+		"sphenoid_sinus": [
+			"Ékcsonti üreg"
+		],
+		"ethmoid_cells": [
+			"Rostasejtek",
+			"Rostasejtek"
+		],
+		"pharynx": [
+			"Garat (torok)",
+			"Garat"
+		],
+		"epiglottis": [
+			"Gégefedő"
+		],
+		"thyroid_cartilage": [
+			"Pajzsporc (ádámcsutka)",
+			"Pajzsporc"
+		],
+		"cricoid_cartilage": [
+			"Gyűrűporc"
+		],
+		"arytenoid_cartilages": [
+			"Kannaporcok"
+		],
+		"trachea": [
+			"Légcső (trachea)",
+			"Légcső"
+		],
+		"bronchi": [
+			"Hörgők (hörgőfa)",
+			"Hörgők"
+		],
+		"lung_r": [
+			"Jobb tüdő"
+		],
+		"lung_l": [
+			"Bal tüdő"
+		],
+		"tongue": [
+			"Nyelv"
+		],
+		"soft_palate": [
+			"Lágy szájpad"
+		],
+		"uvula": [
+			"Nyelvcsap"
+		],
+		"oesophagus": [
+			"Nyelőcső (oesophagus)",
+			"Nyelőcső"
+		],
+		"stomach": [
+			"Gyomor"
+		],
+		"duodenum": [
+			"Patkóbél"
+		],
+		"jejunum": [
+			"Éhbél"
+		],
+		"ileum": [
+			"Csípőbél"
+		],
+		"appendix": [
+			"Féregnyúlvány (appendix)",
+			"Féregnyúlvány"
+		],
+		"ascending_colon": [
+			"Felszálló vastagbél (a vakbéllel)",
+			"Felszálló vastagbél"
+		],
+		"transverse_colon": [
+			"Haránt vastagbél"
+		],
+		"descending_colon": [
+			"Leszálló vastagbél"
+		],
+		"sigmoid_colon": [
+			"Szigmabél"
+		],
+		"rectum": [
+			"Végbél"
+		],
+		"parotid": [
+			"Fültőmirigyek"
+		],
+		"submandibular": [
+			"Állkapocs alatti mirigyek"
+		],
+		"sublingual": [
+			"Nyelv alatti mirigyek"
+		],
+		"liver": [
+			"Máj"
+		],
+		"gallbladder": [
+			"Epehólyag"
+		],
+		"bile_duct": [
+			"Közös epevezeték (ductus choledochus)",
+			"Közös epevezeték"
+		],
+		"pancreas": [
+			"Hasnyálmirigy"
+		],
+		"kidney_r": [
+			"Jobb vese"
+		],
+		"kidney_l": [
+			"Bal vese"
+		],
+		"ureters": [
+			"Húgyvezetékek"
+		],
+		"bladder": [
+			"Húgyhólyag"
+		],
+		"urethra": [
+			"Húgycső"
+		],
+		"testes": [
+			"Herék (testes)",
+			"Herék"
+		],
+		"epididymis": [
+			"Mellékhere"
+		],
+		"ductus_deferens": [
+			"Ondóvezeték (ductus deferens)",
+			"Ondóvezeték"
+		],
+		"seminal_vesicles": [
+			"Ondóhólyagok",
+			"Ondóhólyagok"
+		],
+		"prostate": [
+			"Prosztata"
+		],
+		"penis": [
+			"Hímvessző"
+		],
+		"ovaries": [
+			"Petefészkek"
+		],
+		"uterine_tubes": [
+			"Méhkürtök (petevezetékek)",
+			"Méhkürtök"
+		],
+		"uterus": [
+			"Méh (uterus)",
+			"Méh"
+		],
+		"vagina": [
+			"Hüvely"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"pituitary": [
+			"Agyalapi mirigy (hypophysis)",
+			"Agyalapi mirigy"
+		],
+		"pineal": [
+			"Tobozmirigy"
+		],
+		"thyroid": [
+			"Pajzsmirigy"
+		],
+		"parathyroids": [
+			"Mellékpajzsmirigyek"
+		],
+		"thymus": [
+			"Csecsemőmirigy"
+		],
+		"adrenals": [
+			"Mellékvesék (glandulae suprarenales)",
+			"Mellékvesék"
+		]
+	},
+	"regions": {
+		"respiratory": "Légzőrendszer",
+		"digestive": "Emésztőrendszer",
+		"urinary": "Húgyrendszer",
+		"reproductive": "Nemi szervek",
+		"endocrine": "Belső elválasztású mirigyek"
+	},
+	"subs": {
+		"nose": "Orr és melléküregek",
+		"pharynx": "Garat",
+		"larynx": "Gége",
+		"airways": "Légcső és hörgők",
+		"lungs": "Tüdő",
+		"mouth": "Száj",
+		"oesophagus": "Garat és nyelőcső",
+		"stomach": "Gyomor",
+		"small": "Vékonybél",
+		"large": "Vastagbél",
+		"accessory": "Járulékos szervek",
+		"kidneys": "Vesék",
+		"ureters": "Húgyvezetékek",
+		"bladder": "Húgyhólyag és húgycső",
+		"testes": "Herék és vezetékek",
+		"male_glands": "Prosztata és ondóhólyagok",
+		"penis": "Hímvessző",
+		"ovaries": "Petefészkek és méhkürtök",
+		"uterus": "Méh és hüvely",
+		"brain_glands": "Agy",
+		"neck_glands": "Nyak és mellkas",
+		"abdominal_glands": "Has és medence"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "Felmelegíti, nedvesíti és megszűri a belélegzett levegőt, a tetejében pedig a szaglóreceptorok ülnek."
+		},
+		"nasal_septum": {
+			"does": "Bal és jobb félre osztja az orrüreget; elöl porcból, hátrébb csontból áll."
+		},
+		"conchae": {
+			"does": "Felcsavarodó csontpolcok, amelyek megörvényítik a beáramló levegőt, így az a meleg, nedves nyálkahártya nagyobb részével érintkezik."
+		},
+		"frontal_sinus": {
+			"does": "Légüreg a homlokcsontban, amely könnyebbé teszi a koponyát; az orrüregbe ürül."
+		},
+		"sphenoid_sinus": {
+			"does": "Légüreg mélyen az orr mögött, közvetlenül az agyalapi mirigy alatt; az orrüregbe ürül."
+		},
+		"ethmoid_cells": {
+			"does": "Kis légüregek méhsejtszerű rendszere a két szem között, amelyek az orrüregbe ürülnek."
+		},
+		"pharynx": {
+			"does": "Izmos cső, amely a levegőt a gégébe, a táplálékot a nyelőcsőbe vezeti."
+		},
+		"nasopharynx": {
+			"does": "A garat felső része, az orr mögött; csak levegő halad át rajta. Itt nyílnak a középfülbe vezető csövek (Eustach-kürtök)."
+		},
+		"oropharynx": {
+			"does": "A garat középső része, a száj mögött; levegő és táplálék is áthalad rajta."
+		},
+		"laryngopharynx": {
+			"does": "A garat alsó része, ahol a levegő a gégébe, a táplálék pedig a nyelőcsőbe jut."
+		},
+		"epiglottis": {
+			"does": "Levél alakú lemez, amely nyeléskor ráhajlik a légútra, így a táplálék a nyelőcsőbe kerül."
+		},
+		"thyroid_cartilage": {
+			"does": "A gége legnagyobb porca; védi a hangszalagokat, elülső kiemelkedése pedig az ádámcsutka."
+		},
+		"cricoid_cartilage": {
+			"does": "Porcgyűrű a gége alapjánál; a légutak egyetlen teljesen zárt porcgyűrűje."
+		},
+		"arytenoid_cartilages": {
+			"does": "Két kis piramis alakú porc a gyűrűporcon; ezekhez tapadnak a hangszalagok, és elfordulva nyitják és zárják a hangszalagok közötti rést."
+		},
+		"trachea": {
+			"does": "A levegőt a gégéből a hörgőkbe vezeti; C alakú porcgyűrűk tartják nyitva."
+		},
+		"bronchi": {
+			"does": "Elágazó légutak, amelyek a levegőt a tüdőbe vezetik: két főhörgő, majd lebeny- és szegmenthörgők, egészen az apró hörgőcskékig."
+		},
+		"main_bronchus_r": {
+			"does": "A jobb tüdőbe vezeti a levegőt. Tágabb, rövidebb és függőlegesebb, mint a bal, ezért a belélegzett tárgyak gyakrabban akadnak el itt."
+		},
+		"main_bronchus_l": {
+			"does": "A bal tüdőbe vezeti a levegőt. Hosszabb, szűkebb és vízszintesebb, mint a jobb, és az aortaív alatt halad el."
+		},
+		"lobar_bronchi": {
+			"does": "Minden tüdőlebenynek egy hörgő: jobb oldalon három, bal oldalon kettő."
+		},
+		"segmental_bronchi": {
+			"does": "Minden tüdőszegmentumnak egy hörgő: a jobb tüdőben tíz, a balban nyolc-tíz."
+		},
+		"bile_duct": {
+			"does": "Az epét a májból és az epehólyagból a patkóbélbe vezeti; a vége közelében általában egyesül a hasnyálmirigy-vezetékkel."
+		},
+		"ductus_deferens": {
+			"does": "Izmos cső, amely a hímivarsejteket a mellékherétől felfelé, a lágyékon át, majd lefelé, a húgyhólyag mögött az ondókilövellő vezetékig szállítja."
+		},
+		"lung_r": {
+			"does": "Oxigént juttat a vérbe, és eltávolítja a szén-dioxidot (gázcsere). A jobb tüdő háromlebenyes, és nagyobb a balnál."
+		},
+		"lung_l": {
+			"does": "Oxigént juttat a vérbe, és eltávolítja a szén-dioxidot (gázcsere). A bal tüdő kétlebenyes, és van rajta egy bevágás, amely helyet ad a szívnek."
+		},
+		"lung_r_sup": {
+			"does": "A jobb tüdő felső lebenye."
+		},
+		"lung_r_mid": {
+			"does": "A kis középső lebeny, csak jobb oldalon van; a bal tüdőnek nincs ilyen lebenye."
+		},
+		"lung_r_inf": {
+			"does": "A jobb tüdő legalsó és legnagyobb lebenye, a rekeszizmon nyugszik."
+		},
+		"lung_l_sup": {
+			"does": "A bal tüdő felső lebenye; nyelv alakú alsó csúcsa (a lingula) a szívnek helyet adó bevágás alatt ível."
+		},
+		"lung_l_inf": {
+			"does": "A bal tüdő legalsó lebenye, a rekeszizmon nyugszik."
+		},
+		"tongue": {
+			"does": "Mozgatja a falatot a rágáshoz és a nyeléshez, segít formálni a beszédet, és rajta van az ízlelőbimbók többsége."
+		},
+		"soft_palate": {
+			"does": "A szájpadlás lágy, hátsó része; nyeléskor felemelkedik, és elzárja az orr felé vezető utat."
+		},
+		"uvula": {
+			"does": "A lágy szájpadról lelógó kis nyúlvány; nyeléskor segít elzárni az orr felé vezető utat."
+		},
+		"oesophagus": {
+			"does": "Izmos cső, amely a lenyelt falatot körülbelül tíz másodperc alatt lepréseli a garatból a gyomorba."
+		},
+		"stomach": {
+			"does": "Tágulékony zsák, amely savval és enzimekkel keveri a táplálékot, és az ételt híg péppé (chymus) alakítja."
+		},
+		"duodenum": {
+			"does": "A vékonybél első, C alakú szakasza; ide ömlik az epe és a hasnyál."
+		},
+		"jejunum": {
+			"does": "A vékonybél középső szakasza, ahol a tápanyagok többsége felszívódik."
+		},
+		"ileum": {
+			"does": "A vékonybél utolsó és leghosszabb szakasza; felszívja a B12-vitamint és az epesavas sókat, majd a vakbélbe ürül."
+		},
+		"appendix": {
+			"does": "Ujjnyi zsákszerű nyúlvány a vakbélen, gazdag immunszövetben; gyulladását vakbélgyulladásnak (appendicitis) nevezik."
+		},
+		"ascending_colon": {
+			"does": "A has jobb oldalán felfelé szállítja a béltartalmat a vakbéltől, a vastagbél első részétől, ahová a vékonybél beleürül."
+		},
+		"transverse_colon": {
+			"does": "A gyomor alatt jobbról balra halad át a hason; vizet és sót von ki a béltartalomból."
+		},
+		"descending_colon": {
+			"does": "A has bal oldalán fut lefelé, és tárolja a székletet, miközben az besűrűsödik."
+		},
+		"sigmoid_colon": {
+			"does": "A vastagbél utolsó, S alakú kanyarulata, amely a végbélbe vezet."
+		},
+		"rectum": {
+			"does": "Székletürítésig tárolja a székletet; amikor kitágul, ürítési ingert érzel."
+		},
+		"parotid": {
+			"does": "A legnagyobb nyálmirigyek, a fülek előtt; híg, amilázban gazdag nyálat termelnek."
+		},
+		"submandibular": {
+			"does": "Nyálmirigyek az állkapocs alatt; nyugalomban ezek termelik a nyál nagy részét."
+		},
+		"sublingual": {
+			"does": "A nagy nyálmirigyek közül a legkisebbek, a nyelv alatt; nyáluk főként nyálka."
+		},
+		"liver": {
+			"does": "Feldolgozza a felszívott tápanyagokat, eltávolítja a méreganyagokat a vérből, glikogént raktároz és epét termel."
+		},
+		"liver_right": {
+			"does": "A nagy jobb lebeny; a máj tömegének nagy része."
+		},
+		"liver_left": {
+			"does": "A kisebb bal lebeny, amely átnyúlik a gyomor fölé."
+		},
+		"liver_quadrate": {
+			"does": "Kis négyszögletű lebeny az alsó felszínen, az epehólyag mellett."
+		},
+		"liver_caudate": {
+			"does": "Kis lebeny a máj hátsó felszínén, az alsó üres véna mellett."
+		},
+		"gallbladder": {
+			"does": "Tárolja és sűríti a májból érkező epét, és zsíros étkezés után a patkóbélbe üríti."
+		},
+		"pancreas": {
+			"does": "Emésztőenzimeket termel a vékonybél számára, valamint inzulint és glukagont a vércukorszint szabályozásához."
+		},
+		"kidney_r": {
+			"does": "A vér szűrésével vizeletet képez, és egyensúlyban tartja a víz-, a só- és a savháztartást; hormonokat is termel a vérnyomás szabályozásához és a vörösvértestek képzéséhez. Kissé lejjebb van, mint a bal, a máj alatt."
+		},
+		"kidney_l": {
+			"does": "A vér szűrésével vizeletet képez, és egyensúlyban tartja a víz-, a só- és a savháztartást; hormonokat is termel a vérnyomás szabályozásához és a vörösvértestek képzéséhez. Kissé feljebb van, mint a jobb, a lép közelében."
+		},
+		"renal_pelvis_r": {
+			"does": "A vese belsejében lévő tölcsér, amely összegyűjti a vizeletet, és a húgyvezetékbe vezeti."
+		},
+		"renal_pelvis_l": {
+			"does": "A vese belsejében lévő tölcsér, amely összegyűjti a vizeletet, és a húgyvezetékbe vezeti."
+		},
+		"ureters": {
+			"does": "Izmos csövek, amelyek a vizeletet mindkét vesétől lepréselik a húgyhólyagba."
+		},
+		"bladder": {
+			"does": "Tágulékony, izmos zsák, amely a vizeletet, körülbelül fél litert, addig tárolja, amíg ki nem üríted."
+		},
+		"urethra": {
+			"does": "Kivezeti a vizeletet a húgyhólyagból; férfiaknál az ondót is."
+		},
+		"testes": {
+			"does": "Hímivarsejteket és tesztoszteron hormont termelnek. A herezacskóban lógnak, hogy kissé hűvösebbek maradjanak, mint a test."
+		},
+		"epididymis": {
+			"does": "Feltekeredett cső mindkét here hátsó oldalán, ahol a hímivarsejtek megérnek és tárolódnak."
+		},
+		"seminal_vesicles": {
+			"does": "Ezek termelik az ondófolyadék nagy részét, amely fruktózban gazdag, hogy táplálja a hímivarsejteket."
+		},
+		"prostate": {
+			"does": "Dió nagyságú mirigy a húgyhólyag alatt, amely tejszerű folyadékot ad az ondóhoz; a húgycső áthalad rajta."
+		},
+		"penis": {
+			"does": "Az ondó és a vizelet kivezetésére szolgál; merevedéskor három szivacsos szövetből álló henger telik meg vérrel."
+		},
+		"corpus_cavernosum": {
+			"does": "Két szivacsos henger a hímvessző felső oldala mentén, amelyek merevedéskor megtelnek vérrel."
+		},
+		"corpus_spongiosum": {
+			"does": "A szivacsos henger a hímvessző alsó oldala mentén, a húgycső körül; merevedéskor nyitva tartja a húgycsövet."
+		},
+		"glans": {
+			"does": "A hímvessző érzékeny feje, a szivacsos test kiszélesedett vége."
+		},
+		"ovaries": {
+			"does": "Petesejteket tárolnak, nagyjából havonta egyszer kibocsátanak egyet, és ösztrogént és progeszteront termelnek."
+		},
+		"uterine_tubes": {
+			"does": "Felfogják a petefészekből kiszabaduló petesejtet, és a méhbe szállítják; a megtermékenyítés általában a méhkürtben történik."
+		},
+		"uterus": {
+			"does": "Itt ágyazódik be a megtermékenyített petesejt, és itt fejlődik a magzat; izmos fala szüléskor összehúzódik."
+		},
+		"uterus_body": {
+			"does": "A méh fő része, a tetején a kupola alakú méhfenékkel (fundus); nyálkahártyája minden menstruációkor leválik."
+		},
+		"cervix": {
+			"does": "A méh keskeny nyaka, amely a hüvelybe nyílik; szüléskor kitágul."
+		},
+		"vagina": {
+			"does": "Izmos csatorna a méhnyaktól a külvilágig: a szülőcsatorna, és a menstruációs vér útja."
+		},
+		"hypothalamus": {
+			"does": "Az agy irányítóközpontja a hormonok, az éhség, a szomjúság és a hőmérséklet szabályozásához; ez irányítja az agyalapi mirigyet."
+		},
+		"pituitary": {
+			"does": "A „mestermirigy” az agy alatt; hormonjai szabályozzák a pajzsmirigyet, a mellékveséket, a heréket vagy a petefészkeket, a növekedést és a vízháztartást."
+		},
+		"adenohypophysis": {
+			"does": "Az elülső lebeny: növekedési hormont, prolaktint, valamint a pajzsmirigyet, a mellékveséket és a heréket vagy a petefészkeket szabályozó hormonokat termel."
+		},
+		"neurohypophysis": {
+			"does": "A hátulsó lebeny: oxitocint és antidiuretikus hormont (vazopresszint) bocsát ki; mindkettő a hypothalamusban termelődik."
+		},
+		"pineal": {
+			"does": "Melatonint termel, amely segít beállítani az alvás–ébrenlét ciklust; mélyen az agyban helyezkedik el."
+		},
+		"thyroid": {
+			"does": "Pillangó alakú mirigy a légcső elülső felszínén; hormonjai határozzák meg a szervezet anyagcseréjének sebességét."
+		},
+		"parathyroids": {
+			"does": "Általában négy borsónyi mirigy a pajzsmirigy hátsó felszínén; hormonjuk emeli a vér kalciumszintjét."
+		},
+		"parathyroid_sup": {
+			"does": "A felső pár, a pajzsmirigylebenyek hátsó felszínén."
+		},
+		"parathyroid_inf": {
+			"does": "Az alsó pár, a pajzsmirigylebenyek alsó része közelében."
+		},
+		"thymus": {
+			"does": "Itt érnek meg az immunrendszer T-sejtjei, a szegycsont mögött. Gyermekekben nagy, a pubertás után összezsugorodik."
+		},
+		"adrenals": {
+			"does": "Kortizolt, aldoszteront és adrenalint termelnek; mindkét vese tetején ül egy-egy."
+		}
+	}
+}

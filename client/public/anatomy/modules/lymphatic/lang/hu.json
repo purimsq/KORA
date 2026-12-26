@@ -1,0 +1,1598 @@
+{
+	"ui": {
+		"canvas_aria": "A nyirokrendszer 3D-ben. Húzd a forgatáshoz, görgess vagy csippents a nagyításhoz, kattints egy nyirokcsomó-csoportra a kiválasztásához.",
+		"loading_name": "Nyirokrendszer",
+		"sub": "Tanuld meg a test nyirokcsomóit",
+		"review_hint": "Kattints bármelyik csomóra vagy szervre, és látod a nevét.",
+		"voice_title": "Hangvezérlés (V), csak angolul. Mondj egy területet, például „neck”, „left armpit”, „abdomen” vagy „whole body”.",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "Minden",
+		"layer_2_title": "",
+		"xray_title": "Láss át mindenen, és kattints az alatta lévő csomóra (X)",
+		"peel_title": "Kattints egy csomócsoportra, hogy elrejtsd, és lásd, mi van alatta. A Shift-kattintás ugyanezt teszi.",
+		"bones_btn": "Váz",
+		"bones_title": "A csontváz, a szervek és az erek mutatása vagy elrejtése, amelyek között a csomók ülnek (B)",
+		"view_hint_narrow": "A nagyítás csak a kamerát mozgatja, a kvíz megy tovább. A Röntgennel bármin át rákoppinthatsz egy csomóra. A Rejtés elrejti a megkoppintott csomót.",
+		"bones": "Nyirok",
+		"set_names": "Fő 37",
+		"set_all": "Mind a 109",
+		"set_hint_names": "Az a 37 rész, amelyet az anatómiakurzusok név szerint tanítanak: a lép, a csecsemőmirigy és a mandulák, a ductus thoracicus és a cisterna chyli, valamint a nyak, a hónalj, a mellkas, a has, a medence és a lágyék csomócsoportjai. Egy csoport bármelyik tagja a csoportnak számít.",
+		"set_hint_all": "A modell minden csomócsoportja, szerve és vezetéke, összesen 109, egyenként kérdezve.",
+		"find_bone": "Csomócsoport keresése",
+		"search_ph": "pl. axillaris, inguinalis, lép",
+		"what_all": "A váltás erre: Mind a 109",
+		"what_names": "A váltás erre: Fő 37",
+		"ctx_organ": "Ez: {name}, a váz része. A mellette lévő csomók a nyirokrendszerhez tartoznak.",
+		"ctx_other": "Ez nem része a nyirokrendszernek.",
+		"thats_the_reveal": "Ez: {name}. Kattints a világító részre.",
+		"zoom_axilla": "Hónalj",
+		"zoom_elbow": "Kar",
+		"zoom_groin": "Lágyék",
+		"zoom_knee": "Térd",
+		"zoom_face": "Fej",
+		"zoom_organs": "Szervek és vezetékek",
+		"one_axilla": [
+			"Bal hónalj",
+			"Jobb hónalj"
+		],
+		"one_elbow": [
+			"Bal kar és könyök",
+			"Jobb kar és könyök"
+		],
+		"one_groin": [
+			"Bal lágyék",
+			"Jobb lágyék"
+		],
+		"one_knee": [
+			"Bal térd és lábszár",
+			"Jobb térd és lábszár"
+		],
+		"voice_listening": "Figyelek… mondd: „neck”, „left armpit”, „abdomen”, „whole body”",
+		"study_meta": "{i}/{n} · ← → a lépkedéshez, kattints bármelyik csomóra, Esc a törléshez",
+		"peek_meta": "Nincs a fő sorban: állítsd a Nyirkot Mind a 109-re, ha ezt is kérdezze · ← → vissza a listához",
+		"no_bones": "Ebben a választásban nincs semmi",
+		"reveal_eyebrow": "Itt van. Kattints a világító részre",
+		"hint_study": "Lépkedj végig a csomócsoportokon a nyilakkal, vagy kattints bármelyikre, és látod a nevét, honnan gyűjt és hová viszi tovább a nyirkot. Az Esc törli a kijelölést. Pontozás nélkül.",
+		"hint_practice": "Találd meg az összes csomócsoportot. A hibák néhány kérdéssel később visszajönnek, amíg el nem találod őket. A csomók kicsik: ha kicsit mellé kattintasz, az is számít. A mély csomók a váz mögött vannak: használd a Röntgent, vagy rejtsd el a vázat (B).",
+		"hint_test": "Minden csomócsoport egyszer, időre, segítség nélkül. A legjobb eredményed ebben a böngészőben mentődik.",
+		"hints_hint_on": "A nevek megmondják, hol vannak a csomók és honnan gyűjtenek, például „Nodus jugulodigastricus (a mandulák nyirokcsomója, az állkapocsszöglet alatt)”.",
+		"hints_hint_off": "Csak anatómiai nevek, például „Nodus jugulodigastricus” és „Nodi inguinales superficiales”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> nagyítás (újra: bal, majd jobb) · <kbd>Esc</kbd> kijelölés törlése, majd kicsinyítés · <kbd>V</kbd> hangvezérlés · <kbd>H</kbd> tippek · <kbd>X</kbd> röntgen · <kbd>B</kbd> csontok · <kbd>C</kbd> tiszta nézet · <kbd>R</kbd> nézet visszaállítása",
+		"peel_on": "Rejtés bekapcsolva: a csomócsoport, amelyre kattintasz, eltűnik.",
+		"layer_toast": [
+			"Mind",
+			"",
+			""
+		],
+		"receives": "Innen gyűjt:",
+		"to": "Ide viszi:",
+		"role": "Szerepe:"
+	},
+	"units": {
+		"spleen": [
+			"Splen (lép; a vér szűrője, a bal bordák alatt)",
+			"Splen"
+		],
+		"thymus": [
+			"Thymus (csecsemőmirigy; a szegycsont mögött, itt érnek a T-sejtek, gyerekekben nagy)",
+			"Thymus"
+		],
+		"tonsil": [
+			"Tonsillae palatinae (torokmandulák, a torok hátsó részén)",
+			"Tonsillae palatinae"
+		],
+		"cisterna": [
+			"Cisterna chyli (a zsák, ahol a lábak és a belek nyirka gyűlik)",
+			"Cisterna chyli"
+		],
+		"thoracic_duct": [
+			"Ductus thoracicus (a test fő nyirokvezetéke, a bal vénaszögletbe)",
+			"Ductus thoracicus"
+		],
+		"right_duct": [
+			"Ductus lymphaticus dexter (a fej, a kar és a mellkas jobb oldala, a jobb vénaszögletbe)",
+			"Ductus lymphaticus dexter"
+		],
+		"lumbar_trunk": [
+			"Truncus lumbalis (az ágyéki csomóktól a cisterna chyliig)",
+			"Truncus lumbalis"
+		],
+		"intestinal_trunk": [
+			"Truncus intestinalis (tejszerű, zsíros nyirok a belekből a cisterna chyliig)",
+			"Truncus intestinalis"
+		],
+		"occipital": [
+			"Nodi occipitales (a tarkón, a hajvonalnál)",
+			"Nodi occipitales"
+		],
+		"mastoid": [
+			"Nodi mastoidei (a fül mögött, a csecsnyúlványon)",
+			"Nodi mastoidei"
+		],
+		"sup_parotid": [
+			"Nodi parotidei superficiales (a fültőmirigyen, a fül előtt)",
+			"Nodi parotidei superficiales"
+		],
+		"preauricular": [
+			"Nodi preauriculares (közvetlenül a fül előtt)",
+			"Nodi preauriculares"
+		],
+		"infraauricular": [
+			"Nodi infraauriculares (a fülcimpa alatt)",
+			"Nodi infraauriculares"
+		],
+		"intraparotid": [
+			"Nodi intraglandulares (a fültőmirigyben)",
+			"Nodi intraglandulares"
+		],
+		"nasolabial": [
+			"Nodus nasolabialis (az orr mellett)",
+			"Nodus nasolabialis"
+		],
+		"buccinator": [
+			"Nodus buccinatorius (az arcban, a trombitásizmon)",
+			"Nodus buccinatorius"
+		],
+		"mandibular": [
+			"Nodus mandibularis (ahol az arteria facialis keresztezi az állkapcsot)",
+			"Nodus mandibularis"
+		],
+		"submental": [
+			"Nodi submentales (az áll alatt: az alsó ajak, az áll és a nyelvhegy)",
+			"Nodi submentales"
+		],
+		"submandibular": [
+			"Nodi submandibulares (az állkapocs alatt: az arc, a száj és a fogak)",
+			"Nodi submandibulares"
+		],
+		"sup_ant_cervical": [
+			"Nodi cervicales anteriores superficiales (a vena jugularis anterior mentén, a nyak elülső oldalán)",
+			"Nodi cervicales anteriores superficiales"
+		],
+		"sup_lat_cervical": [
+			"Nodi cervicales laterales superficiales (a külső torkolati véna mentén)",
+			"Nodi cervicales laterales superficiales"
+		],
+		"pretracheal": [
+			"Nodi pretracheales (a légcső előtt)",
+			"Nodi pretracheales"
+		],
+		"thyroid_nodes": [
+			"Nodi thyroidei (a pajzsmirigyen)",
+			"Nodi thyroidei"
+		],
+		"paratracheal_c": [
+			"Nodi paratracheales cervicales (a légcső mellett, a nervus laryngeus recurrens mentén)",
+			"Nodi paratracheales cervicales"
+		],
+		"jugulodigastric": [
+			"Nodus jugulodigastricus (a mandulák nyirokcsomója, az állkapocsszöglet alatt)",
+			"Nodus jugulodigastricus"
+		],
+		"lat_sup_jugular": [
+			"Nodi jugulares laterales superiores (felső mély nyaki lánc)",
+			"Nodi jugulares laterales superiores"
+		],
+		"inf_deep_lat_cervical": [
+			"Nodi cervicales laterales profundi inferiores (alsó mély lánc, a jugulo-omohyoid csomóval)",
+			"Nodi cervicales laterales profundi inferiores"
+		],
+		"ant_inf_jugular": [
+			"Nodi jugulares anteriores inferiores (alsó mély lánc, a véna előtt)",
+			"Nodi jugulares anteriores inferiores"
+		],
+		"supraclavicular": [
+			"Nodi supraclaviculares (a kulcscsont fölött; a bal oldali a Virchow-nyirokcsomó)",
+			"Nodi supraclaviculares"
+		],
+		"retropharyngeal": [
+			"Nodi retropharyngeales (a garat mögött, a gerinc előtt)",
+			"Nodi retropharyngeales"
+		],
+		"parasternal": [
+			"Nodi parasternales (a szegycsont mellett, a belső mellkasi erek mentén; az emlő belső fele)",
+			"Nodi parasternales"
+		],
+		"intercostal": [
+			"Nodi intercostales (minden bordaköz hátsó részén)",
+			"Nodi intercostales"
+		],
+		"prevertebral": [
+			"Nodi prevertebrales (a háti gerinc előtt)",
+			"Nodi prevertebrales"
+		],
+		"sup_diaphragmatic": [
+			"Nodi phrenici superiores (a rekeszizom felső felszínén)",
+			"Nodi phrenici superiores"
+		],
+		"inf_diaphragmatic": [
+			"Nodi phrenici inferiores (a rekeszizom alatt, az arteriae phrenicae mentén)",
+			"Nodi phrenici inferiores"
+		],
+		"brachiocephalic_n": [
+			"Nodi brachiocephalici (a szív fölötti nagy vénák előtt)",
+			"Nodi brachiocephalici"
+		],
+		"prepericardial": [
+			"Nodi prepericardiaci (a szívburok előtt, a szegycsont mögött)",
+			"Nodi prepericardiaci"
+		],
+		"lat_pericardial": [
+			"Nodi pericardiaci laterales (a szívburok mellett, a nervus phrenicus mentén)",
+			"Nodi pericardiaci laterales"
+		],
+		"paratracheal_t": [
+			"Nodi paratracheales thoracis (a légcső két oldalán, az elágazása fölött)",
+			"Nodi paratracheales thoracis"
+		],
+		"juxtaoesophageal": [
+			"Nodi juxtaoesophageales (a nyelőcső mentén)",
+			"Nodi juxtaoesophageales"
+		],
+		"lig_arteriosum_n": [
+			"Nodus ligamenti arteriosi (az aortaív alatt)",
+			"Nodus ligamenti arteriosi"
+		],
+		"azygos_arch_n": [
+			"Nodus arcus venae azygos (ahol a vena azygos ívben a vena cavába ömlik)",
+			"Nodus arcus venae azygos"
+		],
+		"sup_tracheobronchial": [
+			"Nodi tracheobronchiales superiores (a légcső és a két főhörgő közötti szögletben)",
+			"Nodi tracheobronchiales superiores"
+		],
+		"inf_tracheobronchial": [
+			"Nodi tracheobronchiales inferiores (a carina csomói, a légcső elágazása alatt)",
+			"Nodi tracheobronchiales inferiores"
+		],
+		"intrapulmonary": [
+			"Nodi intrapulmonales (a tüdőben, a hörgők mentén; felnőttekben feketék a városi portól)",
+			"Nodi intrapulmonales"
+		],
+		"precaval": [
+			"Nodi precavales (a vena cava inferior előtt)",
+			"Nodi precavales"
+		],
+		"lat_caval": [
+			"Nodi cavales laterales (a vena cava inferiortól jobbra)",
+			"Nodi cavales laterales"
+		],
+		"retrocaval": [
+			"Nodi postcavales (a vena cava inferior mögött)",
+			"Nodi postcavales"
+		],
+		"intermediate_lumbar": [
+			"Nodi lumbales intermedii (az aorta és a vena cava között)",
+			"Nodi lumbales intermedii"
+		],
+		"preaortic": [
+			"Nodi preaortici (az aorta előtt, a beleket ellátó ágai körül)",
+			"Nodi preaortici"
+		],
+		"lat_aortic": [
+			"Nodi aortici laterales (az aortától balra; a bal here és vese)",
+			"Nodi aortici laterales"
+		],
+		"retroaortic": [
+			"Nodi postaortici (az aorta mögött)",
+			"Nodi postaortici"
+		],
+		"inf_epigastric_n": [
+			"Nodi epigastrici inferiores (az alsó hasfalban, az arteria epigastrica inferior mentén)",
+			"Nodi epigastrici inferiores"
+		],
+		"coeliac": [
+			"Nodi coeliaci (a truncus coeliacus körül; a gyomor, a máj, a lép és a hasnyálmirigy utolsó szűrője)",
+			"Nodi coeliaci"
+		],
+		"right_gastric_n": [
+			"Nodi gastrici dextri (a gyomor kis görbülete mentén)",
+			"Nodi gastrici dextri"
+		],
+		"right_gastroomental_n": [
+			"Nodi gastroomentales dextri (a gyomor nagy görbülete mentén)",
+			"Nodi gastroomentales dextri"
+		],
+		"pyloric": [
+			"Nodi pylorici (a gyomorkapu körül: suprapyloricus, subpyloricus, retropyloricus)",
+			"Nodi pylorici"
+		],
+		"sup_pancreatic": [
+			"Nodi pancreatici superiores (a hasnyálmirigy felső széle mentén, az arteria splenicával)",
+			"Nodi pancreatici superiores"
+		],
+		"inf_pancreatic": [
+			"Nodi pancreatici inferiores (a hasnyálmirigy alsó széle mentén)",
+			"Nodi pancreatici inferiores"
+		],
+		"sup_pancreaticoduodenal": [
+			"Nodi pancreaticoduodenales superiores (a hasnyálmirigyfej és a patkóbél között)",
+			"Nodi pancreaticoduodenales superiores"
+		],
+		"splenic_n": [
+			"Nodi splenici (a lépkapuban)",
+			"Nodi splenici"
+		],
+		"cystic": [
+			"Nodus cysticus (az epehólyag nyakánál; a sebész tájékozódási pontja, a Lund-csomó)",
+			"Nodus cysticus"
+		],
+		"central_sma": [
+			"Nodi mesenterici superiores centrales (a bélfodor gyökerénél, az artéria eredése körül)",
+			"Nodi mesenterici superiores centrales"
+		],
+		"juxtaintestinal": [
+			"Nodi juxtaintestinales (szétszórva a bélfodorban, a vékonybél közelében)",
+			"Nodi juxtaintestinales"
+		],
+		"ileocolic": [
+			"Nodi ileocolici (az arteria ileocolica mentén a vakbélig)",
+			"Nodi ileocolici"
+		],
+		"precaecal": [
+			"Nodi precaecales (a vakbél előtt)",
+			"Nodi precaecales"
+		],
+		"retrocaecal": [
+			"Nodi retrocaecales (a vakbél mögött)",
+			"Nodi retrocaecales"
+		],
+		"appendicular": [
+			"Nodi appendiculares (a féregnyúlvány fodrában)",
+			"Nodi appendiculares"
+		],
+		"right_colic_n": [
+			"Nodi colici dextri (az arteria colica dextra mentén; a felszálló vastagbél)",
+			"Nodi colici dextri"
+		],
+		"middle_colic_n": [
+			"Nodi colici medii (az arteria colica media mentén; a haránt vastagbél)",
+			"Nodi colici medii"
+		],
+		"paracolic_sma": [
+			"Nodi paracolici (a jobb és a haránt vastagbél belső széle mentén)",
+			"Nodi paracolici"
+		],
+		"left_colic_n": [
+			"Nodi colici sinistri (az arteria colica sinistra mentén; a leszálló vastagbél)",
+			"Nodi colici sinistri"
+		],
+		"sigmoid_n": [
+			"Nodi sigmoidei (a szigmabél fodrában)",
+			"Nodi sigmoidei"
+		],
+		"medial_common_iliac": [
+			"Nodi iliaci communes mediales (a két arteria iliaca communis közötti szögletben)",
+			"Nodi iliaci communes mediales"
+		],
+		"lateral_common_iliac": [
+			"Nodi iliaci communes laterales (az arteria iliaca communis mellett kívül, a psoason)",
+			"Nodi iliaci communes laterales"
+		],
+		"intermediate_common_iliac": [
+			"Nodi iliaci communes intermedii (a közös csípőerek mögött)",
+			"Nodi iliaci communes intermedii"
+		],
+		"subaortic": [
+			"Nodi subaortici (közvetlenül az aorta oszlása alatt, a promontoriumnál)",
+			"Nodi subaortici"
+		],
+		"median_sacral_n": [
+			"Nodi sacrales mediani (a keresztcsont elülső felszínén, az arteria sacralis mediana mentén)",
+			"Nodi sacrales mediani"
+		],
+		"medial_external_iliac": [
+			"Nodi iliaci externi mediales (a vena iliaca externa belső oldalán)",
+			"Nodi iliaci externi mediales"
+		],
+		"intermediate_external_iliac": [
+			"Nodi iliaci externi intermedii (az arteria és a vena iliaca externa között)",
+			"Nodi iliaci externi intermedii"
+		],
+		"lacunar": [
+			"Nodi lacunares (közvetlenül a lágyékszalag mögött; a belső a Cloquet-csomó)",
+			"Nodi lacunares"
+		],
+		"obturator": [
+			"Nodi obturatorii (a medence oldalfalán, a nervus obturatorius mentén)",
+			"Nodi obturatorii"
+		],
+		"sup_gluteal_n": [
+			"Nodi glutei superiores (az arteria glutea superiornál, a nagy ülőcsonti bevágásban)",
+			"Nodi glutei superiores"
+		],
+		"inf_gluteal_n": [
+			"Nodi glutei inferiores (az arteria glutea inferiornál)",
+			"Nodi glutei inferiores"
+		],
+		"lat_sacral_n": [
+			"Nodi sacrales laterales (az arteriae sacrales laterales mentén, a keresztcsonti lyukak mellett)",
+			"Nodi sacrales laterales"
+		],
+		"prevesical": [
+			"Nodi prevesicales (a húgyhólyag előtt)",
+			"Nodi prevesicales"
+		],
+		"postvesical": [
+			"Nodi retrovesicales (a húgyhólyag mögött)",
+			"Nodi retrovesicales"
+		],
+		"lat_vesical": [
+			"Nodi vesicales laterales (a húgyhólyag mellett)",
+			"Nodi vesicales laterales"
+		],
+		"pararectal": [
+			"Nodi pararectales (a végbél mellett, a fodrában)",
+			"Nodi pararectales"
+		],
+		"apical_axillary": [
+			"Nodi axillares apicales (a hónalj csúcsa; minden rajtuk át folyik el)",
+			"Nodi axillares apicales"
+		],
+		"central_axillary": [
+			"Nodi axillares centrales (a hónalji zsírban; ezeket lehet kitapintani)",
+			"Nodi axillares centrales"
+		],
+		"lateral_axillary": [
+			"Nodi axillares laterales (a vena axillaris mentén; a kar)",
+			"Nodi axillares laterales"
+		],
+		"anterior_axillary": [
+			"Nodi axillares anteriores (a nagy mellizom mögött; az emlő nagy része)",
+			"Nodi axillares anteriores"
+		],
+		"posterior_axillary": [
+			"Nodi axillares posteriores (a subscapularis erek mentén; a hát)",
+			"Nodi axillares posteriores"
+		],
+		"interpectoral": [
+			"Nodi interpectorales (Rotter-csomók, a két mellizom között)",
+			"Nodi interpectorales"
+		],
+		"infraclavicular": [
+			"Nodi infraclaviculares (deltopectoralis csomók, a vena cephalica mentén a kulcscsont alatt)",
+			"Nodi infraclaviculares"
+		],
+		"brachial": [
+			"Nodi brachiales (a felkar arteria brachialisa mentén)",
+			"Nodi brachiales"
+		],
+		"cubital_n": [
+			"Nodi cubitales (mélyen, a könyöknél az arteria brachialis mellett)",
+			"Nodi cubitales"
+		],
+		"supratrochlear": [
+			"Nodi supratrochleares (a könyök belső oldala fölött, a vena basilica mentén; a kéz és az alkar)",
+			"Nodi supratrochleares"
+		],
+		"superomedial_inguinal": [
+			"Nodi inguinales superficiales superomediales (a nemi szervek, a gát és az alsó hasfal)",
+			"Nodi inguinales superficiales superomediales"
+		],
+		"superolateral_inguinal": [
+			"Nodi inguinales superficiales superolaterales (a far és az alsó hasfal oldala)",
+			"Nodi inguinales superficiales superolaterales"
+		],
+		"inferior_inguinal": [
+			"Nodi inguinales superficiales inferiores (a vena saphena magna mentén; az egész láb bőre)",
+			"Nodi inguinales superficiales inferiores"
+		],
+		"proximal_deep_inguinal": [
+			"Nodus inguinalis profundus proximalis (a legfelső, a combcsatornában: a Cloquet-csomó)",
+			"Nodus inguinalis profundus proximalis"
+		],
+		"intermediate_deep_inguinal": [
+			"Nodus inguinalis profundus intermedius (a vena femoralis mellett)",
+			"Nodus inguinalis profundus intermedius"
+		],
+		"sup_popliteal": [
+			"Nodi poplitei superficiales (ahol a vena saphena parva végződik; a sarok és a lábfej külső oldala)",
+			"Nodi poplitei superficiales"
+		],
+		"deep_popliteal": [
+			"Nodi poplitei profundi (a térdhajlati erek körül; a láb mély része)",
+			"Nodi poplitei profundi"
+		],
+		"ant_tibial_n": [
+			"Nodus tibialis anterior (a csontközti hártyán, az elülső sípcsonti erekkel)",
+			"Nodus tibialis anterior"
+		],
+		"post_tibial_n": [
+			"Nodus tibialis posterior (a vádliban, a hátsó sípcsonti erek mentén)",
+			"Nodus tibialis posterior"
+		],
+		"fibular_n": [
+			"Nodus fibularis (a szárkapcsi erek mentén)",
+			"Nodus fibularis"
+		]
+	},
+	"groups": {
+		"spleen": [
+			"Splen (lép; a vér szűrője, a bal bordák alatt)",
+			"Splen"
+		],
+		"thymus": [
+			"Thymus (csecsemőmirigy; a szegycsont mögött, itt érnek a T-sejtek, gyerekekben nagy)",
+			"Thymus"
+		],
+		"tonsil": [
+			"Tonsillae palatinae (torokmandulák, a torok hátsó részén)",
+			"Tonsillae palatinae"
+		],
+		"cisterna": [
+			"Cisterna chyli (a zsák, ahol a lábak és a belek nyirka gyűlik)",
+			"Cisterna chyli"
+		],
+		"thoracic_duct": [
+			"Ductus thoracicus (a test fő nyirokvezetéke, a bal vénaszögletbe)",
+			"Ductus thoracicus"
+		],
+		"right_duct": [
+			"Ductus lymphaticus dexter (a fej, a kar és a mellkas jobb oldala, a jobb vénaszögletbe)",
+			"Ductus lymphaticus dexter"
+		],
+		"lumbar_trunks": [
+			"Trunci lumbales (a lábak, a medence és a vesék nyirka a cisterna chyliig)",
+			"Trunci lumbales"
+		],
+		"intestinal_trunk": [
+			"Truncus intestinalis (tejszerű, zsíros nyirok a belekből a cisterna chyliig)",
+			"Truncus intestinalis"
+		],
+		"occipital": [
+			"Nodi occipitales (a tarkón, a hajvonalnál)",
+			"Nodi occipitales"
+		],
+		"mastoid": [
+			"Nodi mastoidei (a fül mögött, a csecsnyúlványon)",
+			"Nodi mastoidei"
+		],
+		"parotid": [
+			"Nodi parotidei (a fül előtti fültőmirigyben és rajta)",
+			"Nodi parotidei"
+		],
+		"facial": [
+			"Nodi faciales (az arcon át futó vena facialis mentén)",
+			"Nodi faciales"
+		],
+		"submental": [
+			"Nodi submentales (az áll alatt: az alsó ajak, az áll és a nyelvhegy)",
+			"Nodi submentales"
+		],
+		"submandibular": [
+			"Nodi submandibulares (az állkapocs alatt: az arc, a száj és a fogak)",
+			"Nodi submandibulares"
+		],
+		"superficial_cervical": [
+			"Nodi cervicales superficiales (a külső torkolati véna mentén és a nyak elülső oldalán)",
+			"Nodi cervicales superficiales"
+		],
+		"deep_ant_cervical": [
+			"Nodi cervicales anteriores profundi (a gége, a pajzsmirigy és a légcső körül)",
+			"Nodi cervicales anteriores profundi"
+		],
+		"deep_cervical": [
+			"Nodi cervicales laterales profundi (lánc a belső torkolati véna mentén; a nyak fő elvezetése)",
+			"Nodi cervicales laterales profundi"
+		],
+		"supraclavicular": [
+			"Nodi supraclaviculares (a kulcscsont fölött; a bal oldali a Virchow-nyirokcsomó)",
+			"Nodi supraclaviculares"
+		],
+		"retropharyngeal": [
+			"Nodi retropharyngeales (a garat mögött, a gerinc előtt)",
+			"Nodi retropharyngeales"
+		],
+		"parasternal": [
+			"Nodi parasternales (a szegycsont mellett, a belső mellkasi erek mentén; az emlő belső fele)",
+			"Nodi parasternales"
+		],
+		"intercostal": [
+			"Nodi intercostales (minden bordaköz hátsó részén)",
+			"Nodi intercostales"
+		],
+		"parietal_thoracic": [
+			"Nodi parietales thoracis (parasternalis, intercostalis, prevertebralis, rekeszizmi)",
+			"Nodi parietales thoracis"
+		],
+		"diaphragmatic": [
+			"Nodi phrenici (a rekeszizom mindkét felszínén)",
+			"Nodi phrenici"
+		],
+		"mediastinal": [
+			"Nodi mediastinales (a szív, a nagyerek és a nyelőcső körül)",
+			"Nodi mediastinales"
+		],
+		"tracheobronchial": [
+			"Nodi tracheobronchiales (a légcső elágazásánál; a hilusi nyirokcsomók)",
+			"Nodi tracheobronchiales"
+		],
+		"intrapulmonary": [
+			"Nodi intrapulmonales (a tüdőben, a hörgők mentén; felnőttekben feketék a városi portól)",
+			"Nodi intrapulmonales"
+		],
+		"lumbar": [
+			"Nodi lumbales (paraaorticus: az aorta és a vena cava mentén)",
+			"Nodi lumbales"
+		],
+		"inf_epigastric_n": [
+			"Nodi epigastrici inferiores (az alsó hasfalban, az arteria epigastrica inferior mentén)",
+			"Nodi epigastrici inferiores"
+		],
+		"coeliac": [
+			"Nodi coeliaci (a truncus coeliacus körül; a gyomor, a máj, a lép és a hasnyálmirigy utolsó szűrője)",
+			"Nodi coeliaci"
+		],
+		"gastric": [
+			"Nodi gastrici (a gyomor görbületei és a gyomorkapu mentén)",
+			"Nodi gastrici"
+		],
+		"pancreatic": [
+			"Nodi pancreatici (a hasnyálmirigy és a patkóbél íve mentén)",
+			"Nodi pancreatici"
+		],
+		"splenic_n": [
+			"Nodi splenici (a lépkapuban)",
+			"Nodi splenici"
+		],
+		"cystic": [
+			"Nodus cysticus (az epehólyag nyakánál; a sebész tájékozódási pontja, a Lund-csomó)",
+			"Nodus cysticus"
+		],
+		"sma_nodes": [
+			"Nodi mesenterici superiores (a vékonybél és a jobb vastagbél)",
+			"Nodi mesenterici superiores"
+		],
+		"ima_nodes": [
+			"Nodi mesenterici inferiores (a bal vastagbél és a szigmabél)",
+			"Nodi mesenterici inferiores"
+		],
+		"common_iliac": [
+			"Nodi iliaci communes (ahol a láb és a medence nyirka összefut az ágyéki csomók előtt)",
+			"Nodi iliaci communes"
+		],
+		"external_iliac": [
+			"Nodi iliaci externi (a mély lágyéki nyirok felfelé menet)",
+			"Nodi iliaci externi"
+		],
+		"internal_iliac": [
+			"Nodi iliaci interni (a medence szervei és a far)",
+			"Nodi iliaci interni"
+		],
+		"visceral_pelvic": [
+			"Nodi viscerales pelvis (a húgyhólyag és a végbél mellett)",
+			"Nodi viscerales pelvis"
+		],
+		"axillary": [
+			"Nodi axillares (a hónalj: öt csoport, amely a kart, az emlőt és a mellkasfalat gyűjti)",
+			"Nodi axillares"
+		],
+		"interpectoral": [
+			"Nodi interpectorales (Rotter-csomók, a két mellizom között)",
+			"Nodi interpectorales"
+		],
+		"infraclavicular": [
+			"Nodi infraclaviculares (deltopectoralis csomók, a vena cephalica mentén a kulcscsont alatt)",
+			"Nodi infraclaviculares"
+		],
+		"brachial": [
+			"Nodi brachiales (a felkar arteria brachialisa mentén)",
+			"Nodi brachiales"
+		],
+		"cubital": [
+			"Nodi cubitales (a könyök belső oldala fölött)",
+			"Nodi cubitales"
+		],
+		"superficial_inguinal": [
+			"Nodi inguinales superficiales (közvetlenül a lágyék bőre alatt)",
+			"Nodi inguinales superficiales"
+		],
+		"deep_inguinal": [
+			"Nodi inguinales profundi (a vena femoralis mellett a lágyékszalag alatt)",
+			"Nodi inguinales profundi"
+		],
+		"popliteal": [
+			"Nodi poplitei (a térd mögött)",
+			"Nodi poplitei"
+		],
+		"leg_nodes": [
+			"Nodi tibiales anteriores, tibiales posteriores et fibulares (kicsi, nem állandó csomók a lábszár erei mentén)",
+			"Nodi tibiales anteriores, tibiales posteriores et fibulares"
+		]
+	},
+	"regions": {
+		"organs": "Szervek és vezetékek",
+		"head": "Fej és nyak",
+		"torso": "Törzs",
+		"arm": "Kar",
+		"leg": "Láb"
+	},
+	"subs": {
+		"lymphoid": "Nyirokszervek",
+		"ducts": "Törzsek és vezetékek",
+		"headnodes": "Fej",
+		"neck": "Nyak",
+		"chest": "Mellkas",
+		"abdomen": "Has",
+		"pelvis": "Medence",
+		"axilla": "Hónalj",
+		"armnodes": "Kar és könyök",
+		"groin": "Lágyék",
+		"legnodes": "Térd és lábszár"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Os parietale dextrum",
+		"b_parietal_bone_l": "Os parietale sinistrum",
+		"b_frontal_bone": "Os frontale",
+		"b_occipital_bone": "Os occipitale",
+		"b_sphenoid_bone": "Os sphenoidale",
+		"b_temporal_bone_r": "Os temporale dextrum",
+		"b_ethmoid_bone": "Os ethmoidale",
+		"b_inferior_nasal_concha_bone_r": "Concha nasalis inferior dextra",
+		"b_lacrimal_bone_r": "Os lacrimale dextrum",
+		"b_nasal_bone_r": "Os nasale dextrum",
+		"b_maxilla_r": "Maxilla dextra",
+		"b_palatine_bone_r": "Os palatinum dextrum",
+		"b_zygomatic_bone_r": "Os zygomaticum dextrum",
+		"b_mandible": "Mandibula",
+		"b_hyoid_bone": "Os hyoideum",
+		"b_malleus_r": "Malleus dexter",
+		"b_incus_r": "Incus dextra",
+		"b_stapes_r": "Stapes dexter",
+		"b_atlas_c1": "Atlas",
+		"b_vertebra_c6": "Vertebra cervicalis VI",
+		"b_vertebra_c3": "Vertebra cervicalis III",
+		"b_vertebra_c5": "Vertebra cervicalis V",
+		"b_vertebra_c7": "Vertebra cervicalis VII",
+		"b_vertebra_c4": "Vertebra cervicalis IV",
+		"b_vertebra_t2": "Vertebra thoracica II",
+		"b_vertebra_t3": "Vertebra thoracica III",
+		"b_vertebra_t4": "Vertebra thoracica IV",
+		"b_vertebra_t5": "Vertebra thoracica V",
+		"b_vertebra_t6": "Vertebra thoracica VI",
+		"b_vertebra_t7": "Vertebra thoracica VII",
+		"b_vertebra_t9": "Vertebra thoracica IX",
+		"b_vertebra_t10": "Vertebra thoracica X",
+		"b_vertebra_t11": "Vertebra thoracica XI",
+		"b_vertebra_t12": "Vertebra thoracica XII",
+		"b_vertebra_t8": "Vertebra thoracica VIII",
+		"b_vertebra_t1": "Vertebra thoracica I",
+		"b_vertebra_l1": "Vertebra lumbalis I",
+		"b_vertebra_l2": "Vertebra lumbalis II",
+		"b_vertebra_l4": "Vertebra lumbalis IV",
+		"b_vertebra_l5": "Vertebra lumbalis V",
+		"b_vertebra_l3": "Vertebra lumbalis III",
+		"b_coccyx": "Os coccygis",
+		"b_fifth_rib_r": "Costa V dextra",
+		"b_first_rib_r": "Costa I dextra",
+		"b_fourth_rib_r": "Costa IV dextra",
+		"b_second_rib_r": "Costa II dextra",
+		"b_seventh_rib_r": "Costa VII dextra",
+		"b_sixth_rib_r": "Costa VI dextra",
+		"b_third_rib_r": "Costa III dextra",
+		"b_eleventh_rib_r": "Costa XI dextra",
+		"b_twelfth_rib_r": "Costa XII dextra",
+		"b_eighth_rib_r": "Costa VIII dextra",
+		"b_ninth_rib_r": "Costa IX dextra",
+		"b_tenth_rib_r": "Costa X dextra",
+		"b_manubrium_of_sternum": "Manubrium sterni",
+		"b_xiphoid_process": "Processus xiphoideus",
+		"b_body_of_sternum": "Corpus sterni",
+		"b_clavicle_r": "Clavicula dextra",
+		"b_humerus_r": "Humerus dexter",
+		"b_patella_r": "Patella dextra",
+		"b_talus_r": "Talus dexter",
+		"b_calcaneus_r": "Calcaneus dexter",
+		"b_navicular_bone_r": "Os naviculare dextrum",
+		"b_cuboid_bone_r": "Os cuboideum dextrum",
+		"b_intermediate_cuneiform_bone_r": "Os cuneiforme intermedium dextrum",
+		"b_lateral_cuneiform_bone_r": "Os cuneiforme laterale dextrum",
+		"b_medial_cuneiform_bone_r": "Os cuneiforme mediale dextrum",
+		"b_first_metatarsal_bone_r": "Os metatarsi I dextrum",
+		"b_fifth_metatarsal_bone_r": "Os metatarsi V dextrum",
+		"b_second_metatarsal_bone_r": "Os metatarsi II dextrum",
+		"b_third_metatarsal_bone_r": "Os metatarsi III dextrum",
+		"b_fourth_metatarsal_bone_r": "Os metatarsi IV dextrum",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Phalanx distalis digiti minimi pedis dextri",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Phalanx distalis hallucis dextri",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Phalanx distalis digiti quarti pedis dextri",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Phalanx distalis digiti secundi pedis dextri",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Phalanx distalis digiti tertii pedis dextri",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Phalanx media digiti secundi pedis dextri",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Phalanx media digiti tertii pedis dextri",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Phalanx media digiti quarti pedis dextri",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Phalanx media digiti minimi pedis dextri",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Phalanx proximalis hallucis dextri",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Phalanx proximalis digiti secundi pedis dextri",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Phalanx proximalis digiti tertii pedis dextri",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Phalanx proximalis digiti quarti pedis dextri",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Phalanx proximalis digiti minimi pedis dextri",
+		"b_sesamoid_bones_of_foot_r": "Ossa sesamoidea pedis dextri",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Phalanx distalis pollicis dextri",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Phalanx distalis indicis dextri",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Phalanx distalis digiti medii dextri",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Phalanx distalis digiti anularis dextri",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Phalanx distalis digiti minimi manus dextrae",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Phalanx media indicis dextri",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Phalanx media digiti medii dextri",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Phalanx media digiti anularis dextri",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Phalanx media digiti minimi manus dextrae",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Phalanx proximalis pollicis dextri",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Phalanx proximalis indicis dextri",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Phalanx proximalis digiti medii dextri",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Phalanx proximalis digiti anularis dextri",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Phalanx proximalis digiti minimi manus dextrae",
+		"b_first_metacarpal_bone_r": "Os metacarpi I dextrum",
+		"b_second_metacarpal_bone_r": "Os metacarpi II dextrum",
+		"b_third_metacarpal_bone_r": "Os metacarpi III dextrum",
+		"b_fourth_metacarpal_bone_r": "Os metacarpi IV dextrum",
+		"b_fifth_metacarpal_bone_r": "Os metacarpi V dextrum",
+		"b_capitate_bone_r": "Os capitatum dextrum",
+		"b_hamate_bone_r": "Os hamatum dextrum",
+		"b_lunate_bone_r": "Os lunatum dextrum",
+		"b_pisiform_bone_r": "Os pisiforme dextrum",
+		"b_scaphoid_bone_r": "Os scaphoideum dextrum",
+		"b_trapezium_bone_r": "Os trapezium dextrum",
+		"b_trapezoid_bone_r": "Os trapezoideum dextrum",
+		"b_triquetrum_bone_r": "Os triquetrum dextrum",
+		"b_axis_c2": "Axis",
+		"b_scapula_r": "Scapula dextra",
+		"b_radius_r": "Radius dexter",
+		"b_ulna_r": "Ulna dextra",
+		"b_femur_r": "Femur dextrum",
+		"b_hip_bone_r": "Os coxae dextrum",
+		"b_tibia_r": "Tibia dextra",
+		"b_fibula_r": "Fibula dextra",
+		"b_sacrum": "Os sacrum",
+		"b_temporal_bone_l": "Os temporale sinistrum",
+		"b_inferior_nasal_concha_bone_l": "Concha nasalis inferior sinistra",
+		"b_lacrimal_bone_l": "Os lacrimale sinistrum",
+		"b_nasal_bone_l": "Os nasale sinistrum",
+		"b_vomer": "Vomer",
+		"b_maxilla_l": "Maxilla sinistra",
+		"b_palatine_bone_l": "Os palatinum sinistrum",
+		"b_zygomatic_bone_l": "Os zygomaticum sinistrum",
+		"b_malleus_l": "Malleus sinister",
+		"b_incus_l": "Incus sinistra",
+		"b_stapes_l": "Stapes sinister",
+		"b_fifth_rib_l": "Costa V sinistra",
+		"b_first_rib_l": "Costa I sinistra",
+		"b_fourth_rib_l": "Costa IV sinistra",
+		"b_second_rib_l": "Costa II sinistra",
+		"b_seventh_rib_l": "Costa VII sinistra",
+		"b_sixth_rib_l": "Costa VI sinistra",
+		"b_third_rib_l": "Costa III sinistra",
+		"b_eleventh_rib_l": "Costa XI sinistra",
+		"b_twelfth_rib_l": "Costa XII sinistra",
+		"b_ninth_rib_l": "Costa IX sinistra",
+		"b_tenth_rib_l": "Costa X sinistra",
+		"b_clavicle_l": "Clavicula sinistra",
+		"b_humerus_l": "Humerus sinister",
+		"b_patella_l": "Patella sinistra",
+		"b_talus_l": "Talus sinister",
+		"b_calcaneus_l": "Calcaneus sinister",
+		"b_navicular_bone_l": "Os naviculare sinistrum",
+		"b_cuboid_bone_l": "Os cuboideum sinistrum",
+		"b_intermediate_cuneiform_bone_l": "Os cuneiforme intermedium sinistrum",
+		"b_lateral_cuneiform_bone_l": "Os cuneiforme laterale sinistrum",
+		"b_medial_cuneiform_bone_l": "Os cuneiforme mediale sinistrum",
+		"b_first_metatarsal_bone_l": "Os metatarsi I sinistrum",
+		"b_fifth_metatarsal_bone_l": "Os metatarsi V sinistrum",
+		"b_second_metatarsal_bone_l": "Os metatarsi II sinistrum",
+		"b_third_metatarsal_bone_l": "Os metatarsi III sinistrum",
+		"b_fourth_metatarsal_bone_l": "Os metatarsi IV sinistrum",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Phalanx distalis digiti minimi pedis sinistri",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Phalanx distalis hallucis sinistri",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Phalanx distalis digiti quarti pedis sinistri",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Phalanx distalis digiti secundi pedis sinistri",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Phalanx distalis digiti tertii pedis sinistri",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Phalanx media digiti secundi pedis sinistri",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Phalanx media digiti tertii pedis sinistri",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Phalanx media digiti quarti pedis sinistri",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Phalanx media digiti minimi pedis sinistri",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Phalanx proximalis hallucis sinistri",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Phalanx proximalis digiti secundi pedis sinistri",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Phalanx proximalis digiti tertii pedis sinistri",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Phalanx proximalis digiti quarti pedis sinistri",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Phalanx proximalis digiti minimi pedis sinistri",
+		"b_sesamoid_bones_of_foot_l": "Ossa sesamoidea pedis sinistri",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Phalanx distalis pollicis sinistri",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Phalanx distalis indicis sinistri",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Phalanx distalis digiti medii sinistri",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Phalanx distalis digiti anularis sinistri",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Phalanx distalis digiti minimi manus sinistrae",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Phalanx media indicis sinistri",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Phalanx media digiti medii sinistri",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Phalanx media digiti anularis sinistri",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Phalanx media digiti minimi manus sinistrae",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Phalanx proximalis pollicis sinistri",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Phalanx proximalis indicis sinistri",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Phalanx proximalis digiti medii sinistri",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Phalanx proximalis digiti anularis sinistri",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Phalanx proximalis digiti minimi manus sinistrae",
+		"b_first_metacarpal_bone_l": "Os metacarpi I sinistrum",
+		"b_second_metacarpal_bone_l": "Os metacarpi II sinistrum",
+		"b_third_metacarpal_bone_l": "Os metacarpi III sinistrum",
+		"b_fourth_metacarpal_bone_l": "Os metacarpi IV sinistrum",
+		"b_fifth_metacarpal_bone_l": "Os metacarpi V sinistrum",
+		"b_capitate_bone_l": "Os capitatum sinistrum",
+		"b_hamate_bone_l": "Os hamatum sinistrum",
+		"b_lunate_bone_l": "Os lunatum sinistrum",
+		"b_pisiform_bone_l": "Os pisiforme sinistrum",
+		"b_scaphoid_bone_l": "Os scaphoideum sinistrum",
+		"b_trapezium_bone_l": "Os trapezium sinistrum",
+		"b_trapezoid_bone_l": "Os trapezoideum sinistrum",
+		"b_triquetrum_bone_l": "Os triquetrum sinistrum",
+		"b_scapula_l": "Scapula sinistra",
+		"b_radius_l": "Radius sinister",
+		"b_ulna_l": "Ulna sinistra",
+		"b_femur_l": "Femur sinistrum",
+		"b_hip_bone_l": "Os coxae sinistrum",
+		"b_tibia_l": "Tibia sinistra",
+		"b_fibula_l": "Fibula sinistra",
+		"b_eighth_rib_l": "Costa VIII sinistra",
+		"lung_r": "Pulmo dexter",
+		"lung_l": "Pulmo sinister",
+		"trachea": "Trachea",
+		"oesophagus": "Oesophagus",
+		"stomach": "Gaster",
+		"duodenum": "Duodenum",
+		"jejunum": "Intestinum tenue",
+		"colon": "Colon",
+		"liver": "Hepar",
+		"gallbladder": "Vesica biliaris",
+		"pancreas": "Pancreas",
+		"kidney_l": "Ren sinister",
+		"kidney_r": "Ren dexter",
+		"bladder": "Vesica urinaria",
+		"thyroid": "Glandula thyroidea",
+		"parotid_gland_l": "Glandula parotidea sinistra",
+		"parotid_gland_r": "Glandula parotidea dextra",
+		"submandibular_gland_l": "Glandula submandibularis sinistra",
+		"submandibular_gland_r": "Glandula submandibularis dextra",
+		"aorta": "Aorta",
+		"vena_cava": "Vena cava",
+		"brachiocephalic_v": "Vena brachiocephalica",
+		"ijv_l": "Vena jugularis interna sinistra",
+		"ijv_r": "Vena jugularis interna dextra",
+		"carotid": "Arteria carotis communis",
+		"subclavian_a": "Arteria subclavia",
+		"axillary_v_l": "Vasa axillaria sinistra",
+		"axillary_v_r": "Vasa axillaria dextra",
+		"azygos": "Vena azygos",
+		"iliac_l": "Vasa iliaca sinistra",
+		"iliac_r": "Vasa iliaca dextra",
+		"femoral_l": "Vasa femoralia sinistra",
+		"femoral_r": "Vasa femoralia dextra",
+		"popliteal_l": "Arteria poplitea sinistra",
+		"popliteal_r": "Arteria poplitea dextra",
+		"t_lower_canine_l": "Dens caninus inferior sinister",
+		"t_lower_canine_r": "Dens caninus inferior dexter",
+		"t_lower_first_molar_tooth_l": "Dens molaris primus inferior sinister",
+		"t_lower_first_molar_tooth_r": "Dens molaris primus inferior dexter",
+		"t_lower_first_premolar_l": "Dens premolaris primus inferior sinister",
+		"t_lower_first_premolar_r": "Dens premolaris primus inferior dexter",
+		"t_lower_lateral_incisor_l": "Dens incisivus lateralis inferior sinister",
+		"t_lower_lateral_incisor_r": "Dens incisivus lateralis inferior dexter",
+		"t_lower_medial_incisor_l": "Dens incisivus medialis inferior sinister",
+		"t_lower_medial_incisor_r": "Dens incisivus medialis inferior dexter",
+		"t_lower_second_molar_tooth_l": "Dens molaris secundus inferior sinister",
+		"t_lower_second_molar_tooth_r": "Dens molaris secundus inferior dexter",
+		"t_lower_second_premolar_l": "Dens premolaris secundus inferior sinister",
+		"t_lower_second_premolar_r": "Dens premolaris secundus inferior dexter",
+		"t_upper_canine_l": "Dens caninus superior sinister",
+		"t_upper_canine_r": "Dens caninus superior dexter",
+		"t_upper_first_molar_tooth_l": "Dens molaris primus superior sinister",
+		"t_upper_first_molar_tooth_r": "Dens molaris primus superior dexter",
+		"t_upper_first_premolar_l": "Dens premolaris primus superior sinister",
+		"t_upper_first_premolar_r": "Dens premolaris primus superior dexter",
+		"t_upper_lateral_incisor_l": "Dens incisivus lateralis superior sinister",
+		"t_upper_lateral_incisor_r": "Dens incisivus lateralis superior dexter",
+		"t_upper_medial_incisor_l": "Dens incisivus medialis superior sinister",
+		"t_upper_medial_incisor_r": "Dens incisivus medialis superior dexter",
+		"t_upper_second_molar_tooth_l": "Dens molaris secundus superior sinister",
+		"t_upper_second_molar_tooth_r": "Dens molaris secundus superior dexter",
+		"t_upper_second_premolar_l": "Dens premolaris secundus superior sinister",
+		"t_upper_second_premolar_r": "Dens premolaris secundus superior dexter"
+	},
+	"notes": {
+		"spleen": {
+			"role": "A legnagyobb nyirokszerv, ököl nagyságú, a bal oldali 9–11. borda alatt, a gyomor mögött. Vörös pulpája szűri a vért: eltávolítja az elöregedett vörösvértesteket és a baktériumokat; fehér pulpája immunválaszt indít a vérben lévő kórokozók ellen. A nyirok nem halad át rajta: nincsenek bevezető (afferens) nyirokerei.",
+			"injury": "Megnagyobbodik fertőző mononucleosisban (csókbetegségben), maláriában, leukémiában és portális hipertóniában, és ilyenkor a bal bordaív alatt kitapintható. Törékeny és vérbő; tompa hasi sérülésekben ez a leggyakrabban megrepedő szerv. Eltávolítása után egész életen át fennáll a tokos baktériumok (pneumococcus, meningococcus) okozta fulmináns fertőzés veszélye, ezért védőoltásokat adnak."
+		},
+		"thymus": {
+			"role": "Kétlebenyű mirigy a szegycsont felső része mögött, a nagyerek előtt. A csontvelőből érkező éretlen limfociták itt érnek T-sejtekké, és itt szűrődnek ki azok, amelyek a test saját szöveteit támadnák. A pubertáskor a legnagyobb; utána összezsugorodik és elzsírosodik.",
+			"injury": "DiGeorge-szindrómában hiányzik vagy kicsi (túl kevés a T-sejt). A thymomák (a thymus daganatai) és a thymushyperplasia összefüggnek a myasthenia gravisszal, amelyen a thymus eltávolítása javíthat. Csecsemőknél a mellkasröntgenen normális „vitorla”-árnyékot adhat."
+		},
+		"tonsil": {
+			"role": "Két nyirokszövet-tömeg, egy-egy a szájüreg hátsó részének két oldalán, a szájpadívek között. A Waldeyer-féle garatgyűrű legnagyobb részei; a gyűrűhöz tartozik még a garatmandula (adenoid), a tubamandulák és a nyelvmandula. Mintát vesznek a belélegzett és lenyelt anyagokból, és immunválaszt indítanak ellenük.",
+			"injury": "Mandulagyulladás: torokfájás, láz és megduzzadt, nyomásérzékeny jugulodigastricus nyirokcsomó. A peritonsillaris tályog genny a mandula mellett. Mandulaműtétet (tonsillectomiát) ismétlődő fertőzés vagy alvási apnoe miatt végeznek; az utána jelentkező vérzés többnyire az arteria facialis ramus tonsillarisából vagy a vena palatina externából ered."
+		},
+		"cisterna": {
+			"receives": "A két truncus lumbalis (mindkét láb, a medence, a vesék, valamint a hasfal hátsó és oldalsó része) és a truncus intestinalis (a bélrendszer, a máj, a lép és a hasnyálmirigy; étkezés után tejszerű, zsírban gazdag chylust szállít).",
+			"to": "Ductus thoracicusszá keskenyedik, amely a nyirkát felfelé, a rekeszizom aortanyílásán át viszi tovább.",
+			"injury": "Az L1–L2 előtt, az aortától jobbra és a rekeszizom jobb szára mögött fekszik; gyakran inkább erek fonata, mint egyetlen zsák. Műtét közbeni sérülésekor chylus szivárog a hasüregbe (chylosus ascites). A rajz itt tankönyvi leírásokon alapul; a Z-Anatomy modell nem tartalmazza."
+		},
+		"thoracic_duct": {
+			"receives": "A cisterna chyli (minden, ami a rekeszizom alatt van), majd felfelé menet a hátsó bordaközi nyirokcsomók és a bal truncus bronchomediastinalis, a végén pedig a bal truncus jugularis és subclavius: a test nyirkának háromnegyede.",
+			"to": "A bal vénaszögletbe ömlik, ahol a bal vena jugularis interna és a vena subclavia egyesülve a bal vena brachiocephalicát alkotja.",
+			"injury": "Az aorta és a vena azygos között halad felfelé a nyelőcső mögött, körülbelül a T5 magasságában balra húzódik át, és a nyak tövénél ívben a bal arteria subclavia fölött fut át. Mellkasi műtét vagy szúrt seb okozta sérülésekor chylus szivárog a mellhártyaüregbe (chylothorax). A megrajzolt lefutás a modell aortáján, vena azygosán és nyelőcsövén kijelölt tankönyvi tájékozódási pontokat követi."
+		},
+		"right_duct": {
+			"receives": "A jobb truncus jugularis, subclavius és bronchomediastinalis: a fej és a nyak jobb oldala, a jobb kar, a jobb mellkasfal és a jobb tüdő, valamint a máj felső felszíne. A test nyirkának körülbelül negyede.",
+			"to": "A jobb vénaszögletbe ömlik, ahol a jobb vena jugularis interna és a vena subclavia egyesül. A három törzs gyakran külön-külön nyílik a vénákba, és a vezeték csak körülbelül egy centiméter hosszú, vagy hiányzik.",
+			"injury": "Itt rövid csőként van megrajzolva a jobb vénaszögletnél; a Z-Anatomy modell nem tartalmazza."
+		},
+		"lumbar_trunks": {
+			"receives": "A nodi aortici laterales és a nodi cavales laterales (ágyéki nyirokcsomók): a lábak, a medence, a vesék, a mellékvesék, a herék vagy a petefészkek és a mély hasfal, amelyek nyirkát már megszűrték az inguinalis, iliacalis és ágyéki láncok.",
+			"to": "A cisterna chyli; a bal törzs az aorta mögött átkeresztezve éri el.",
+			"injury": "Itt a legalsó ágyéki nyirokcsomóktól a cisterna chyliig van megrajzolva; a Z-Anatomy modellben nincsenek nyirokerek."
+		},
+		"intestinal_trunk": {
+			"receives": "A preaorticus nyirokcsomók (coeliacus, mesenterialis superior és inferior): a gyomor, a belek, a máj, a lép és a hasnyálmirigy. Zsíros étkezés után fehéren folyik benne a chylus (a vékonybél bolyhainak központi nyirokerei által felszívott zsír).",
+			"to": "A cisterna chyli.",
+			"injury": "Általában egy törzs, néha több. Itt a coeliacus nyirokcsomóktól a cisterna chyliig van megrajzolva; a Z-Anatomy modellben nincsenek nyirokerek."
+		},
+		"occipital": {
+			"receives": "A fejbőr hátsó része.",
+			"to": "A mély nyaki lánc (felső része, a nervus accessorius menti nyirokcsomókon át).",
+			"injury": "Megduzzadnak a fejbőr fertőzéseiben (fejtetű, impetigo) és rubeolában (rózsahimlőben), amelynek klasszikus jelei."
+		},
+		"mastoid": {
+			"receives": "A fül mögötti és feletti fejbőr, a fülkagyló hátsó oldala és a hallójárat.",
+			"to": "A mély nyaki lánc.",
+			"injury": "Retroauricularis nyirokcsomóknak is nevezik őket; rubeolában (rózsahimlőben) és a fejbőr fertőzéseiben a fül mögött megduzzadnak."
+		},
+		"parotid": {
+			"receives": "A homlok és a halánték, a szemhéjak és a kötőhártya, a fülkagyló, az orrgyök és az orcák; a mélyek a hallójáratot, a középfület és magát a fültőmirigyet is.",
+			"to": "A mély nyaki lánc, főleg a jugulodigastricus régió.",
+			"injury": "Ha egy preauricularis nyirokcsomó megduzzad, és mellette a szem vörös, az vírusos vagy chlamydia okozta kötőhártya-gyulladásra utal. A parotis-nyirokcsomókban talált daganat gyakran a fejbőr vagy az arc bőrrákjából szóródott."
+		},
+		"sup_parotid": {
+			"receives": "A homlok, a halánték, a szemhéjak, a fülkagyló és az orr oldala.",
+			"to": "A mély parotis-nyirokcsomók és a mély nyaki lánc."
+		},
+		"preauricular": {
+			"receives": "A szemhéjak, a kötőhártya, a halánték és a fülkagyló elülső része.",
+			"to": "A mély nyaki lánc."
+		},
+		"infraauricular": {
+			"receives": "A fülcimpa, a fültőmirigy és az orca.",
+			"to": "A mély nyaki lánc."
+		},
+		"intraparotid": {
+			"receives": "A fültőmirigy, a hallójárat, a középfül és a szemhéjak.",
+			"to": "A mély nyaki lánc."
+		},
+		"facial": {
+			"receives": "A szemhéjak, az orr, az orcák, az ajkak, valamint az orca és az íny nyálkahártyája.",
+			"to": "A submandibularis nyirokcsomók.",
+			"injury": "Kicsi, nem állandó nyirokcsomók a vena facialis mentén; a buccinatorius és a mandibularis csomó kitapintható, ha egy fog- vagy bőrfertőzés miatt begyullad."
+		},
+		"nasolabial": {
+			"receives": "Az orr oldala és a felső ajak.",
+			"to": "A submandibularis nyirokcsomók."
+		},
+		"buccinator": {
+			"receives": "Az orca és a belsejét borító nyálkahártya.",
+			"to": "A submandibularis nyirokcsomók."
+		},
+		"mandibular": {
+			"receives": "Az orca, az ajkak és az íny.",
+			"to": "A submandibularis nyirokcsomók."
+		},
+		"submental": {
+			"receives": "Az áll, az alsó ajak közepe, a nyelvhegy, a szájfenék és az alsó metszőfogak.",
+			"to": "A submandibularis nyirokcsomók és a mély nyaki lánc jugulo-omohyoideus nyirokcsomója.",
+			"injury": "A nyak IA régiója. Az ajak és a nyelvhegy daganatainál vizsgálják őket; fertőzött alsó elülső fogak esetén megduzzadnak."
+		},
+		"submandibular": {
+			"receives": "Az arc a facialis nyirokcsomókon át, az orr és az orrmelléküregek, az orcák, a felső ajak és az alsó ajak oldalsó részei, az íny és a fogak többsége, a nyelv elülső kétharmadának oldalai, a szájfenék és maga a glandula submandibularis.",
+			"to": "A mély nyaki lánc (a jugulodigastricus és a jugulo-omohyoideus nyirokcsomó).",
+			"injury": "IB régió. Fogfertőzésnél ezek a nyirokcsomók duzzadnak meg a leggyakrabban; egy kemény csomó szájüregi daganat jele lehet."
+		},
+		"superficial_cervical": {
+			"receives": "A nyak bőre, a fülcimpa és a fültőmirigy tája.",
+			"to": "A mély nyaki lánc.",
+			"injury": "Közvetlenül a bőr alatt: az elülsők a vena jugularis anterior mentén, az oldalsók a vena jugularis externa mentén a sternocleidomastoideuson, ahol könnyen kitapinthatók."
+		},
+		"sup_ant_cervical": {
+			"receives": "A nyak elülső oldalának bőre.",
+			"to": "A mély nyaki lánc és a mély elülső nyaki nyirokcsomók."
+		},
+		"sup_lat_cervical": {
+			"receives": "A fülcimpa, a fültőmirigy tája és a sternocleidomastoideus feletti bőr.",
+			"to": "A mély nyaki lánc."
+		},
+		"deep_ant_cervical": {
+			"receives": "A gége, a pajzsmirigy, a légcső és a nyelőcső felső része.",
+			"to": "A mély nyaki lánc; a legalsók a mediastinalis nyirokcsomókba is.",
+			"injury": "A VI. régió, a centrális kompartment. A pretrachealis és a paratrachealis (nervus laryngeus recurrens menti) nyirokcsomók a pajzsmirigyrák első állomásai, és gyakran a pajzsmiriggyel együtt eltávolítják őket; a gyűrű- és pajzsporc közötti hártyán fekvő Delphi- (prelaryngealis) nyirokcsomó megnagyobbodása pajzsmirigy- vagy gégerák jele lehet."
+		},
+		"pretracheal": {
+			"receives": "A pajzsmirigy, a gége és a légcső.",
+			"to": "A mély nyaki lánc és a mediastinalis nyirokcsomók."
+		},
+		"thyroid_nodes": {
+			"receives": "A pajzsmirigy.",
+			"to": "A mély nyaki lánc."
+		},
+		"paratracheal_c": {
+			"receives": "A pajzsmirigy, a légcső, a gége és a nyelőcső.",
+			"to": "A mély nyaki lánc és a mediastinalis nyirokcsomók."
+		},
+		"deep_cervical": {
+			"receives": "A fej és a nyak összes többi nyirokcsomója. Egyes szervek közvetlenül ide is vezetnek: a mandula, a nyelv, a garat és az orr a felső csoportba; a pajzsmirigy, a gége, a légcső és a fejbőr hátsó része az alsó csoportba.",
+			"to": "A truncus jugularis, amely bal oldalon a ductus thoracicusba, jobb oldalon a ductus lymphaticus dexterbe (vagy közvetlenül a vénaszögletbe) torkollik.",
+			"injury": "A II–IV. régió, a vena jugularis interna mentén, a sternocleidomastoideus alatt: ezt a láncot távolítják el nyaki blokkdisszekcióban. A jugulodigastricus nyirokcsomó (II. régió) mandulagyulladásban és nyelvrákban duzzad meg; a jugulo-omohyoideus nyirokcsomó (III/IV. régió) a nyelvhegy daganatánál."
+		},
+		"jugulodigastric": {
+			"receives": "A torokmandula, a nyelv hátsó része és a garat, valamint az arc és a száj nyirka, amelyet a submandibularis nyirokcsomók adnak tovább.",
+			"to": "Lefelé a mély nyaki láncon a truncus jugularisig.",
+			"injury": "A „mandulacsomó”, közvetlenül az állkapocsszöglet alatt, ahol a digastricus hátsó hasa keresztezi a vena jugularis internát: a nyak egyik legnagyobb nyirokcsomója, és ez duzzad meg torokfájáskor."
+		},
+		"lat_sup_jugular": {
+			"receives": "A parotis-, occipitalis, mastoideus és retropharyngealis nyirokcsomók; az orr, a garat és a fül.",
+			"to": "Az alsó mély nyaki nyirokcsomók."
+		},
+		"inf_deep_lat_cervical": {
+			"receives": "A felső mély nyaki nyirokcsomók, a gége, a pajzsmirigy és a légcső, valamint a jugulo-omohyoideus nyirokcsomón át a nyelv.",
+			"to": "A truncus jugularis.",
+			"injury": "A supraclavicularis (scalenus) nyirokcsomók is ehhez a csoporthoz tartoznak. A jugulo-omohyoideus nyirokcsomó ott fekszik, ahol az omohyoideus keresztezi a vena jugularis internát."
+		},
+		"ant_inf_jugular": {
+			"receives": "A pajzsmirigy, a gége és a felső mély nyaki nyirokcsomók.",
+			"to": "A truncus jugularis."
+		},
+		"supraclavicular": {
+			"receives": "Az alsó mély nyaki lánc és az apicalis axillaris nyirokcsomók. A bal oldaliak a ductus thoracicus végénél fekszenek, így a has és a mellkas nyirka is eljuthat hozzájuk.",
+			"to": "A truncus jugularis és subclavius, a vénaszögletekbe.",
+			"injury": "A IV. és V. régió. A megnagyobbodott bal supraclavicularis nyirokcsomó (Virchow-nyirokcsomó; Troisier-jel) lehet egy gyomor- vagy más hasi daganat első jele, amely a ductus thoracicuson át jutott fel; a megnagyobbodott jobb oldali inkább tüdő- vagy nyelőcsőrákra utal."
+		},
+		"retropharyngeal": {
+			"receives": "Az orrgarat, az orr hátsó része és az orrmelléküregek, a fülkürt és a középfül, a lágy szájpad és a garat felső része.",
+			"to": "A felső mély nyaki lánc.",
+			"injury": "A garat és a prevertebralis fascia között, a C1–C3 előtt. Kisgyermekeknél torokfertőzés után tályog alakulhat ki bennük (retropharyngealis tályog: nyakmerevség, nyáladzás, előboltosulás a garat hátsó falán); az életkorral visszafejlődnek, ezért felnőtteknél ritka."
+		},
+		"parasternal": {
+			"receives": "Az emlő belső része, az elülső mellkasfal és a felső hasfal, a máj felső felszíne és a rekeszizom.",
+			"to": "A truncus bronchomediastinalis, majd a ductus thoracicus vagy a ductus lymphaticus dexter.",
+			"injury": "Mammaria interna nyirokcsomóknak is nevezik őket: bordaközönként egy-kettő a szegycsont mellett, a belső mellkasi erek mentén. A belső kvadránsok emlőrákja ide is szóródhat, ahol a nyirokcsomók vizsgálattal nem tapinthatók."
+		},
+		"intercostal": {
+			"receives": "A mellkasfal hátsó és oldalsó része és a fali mellhártya.",
+			"to": "A felsők a ductus thoracicusba (bal oldalon) vagy a ductus lymphaticus dexterbe (jobb oldalon); az alsók lefelé, a cisterna chyliba.",
+			"injury": "A bordafejeknél, a csigolyák mellett."
+		},
+		"parietal_thoracic": {
+			"receives": "A mellkasfal, a rekeszizom és a fali mellhártya.",
+			"to": "A trunci bronchomediastinales és a ductus thoracicus."
+		},
+		"prevertebral": {
+			"receives": "A gerincoszlop és a mellkasfal hátsó része.",
+			"to": "A ductus thoracicus."
+		},
+		"diaphragmatic": {
+			"receives": "A rekeszizom, a szívburok, a máj felső felszíne és a mellhártya alsó része.",
+			"to": "A parasternalis, a mediastinalis és az ágyéki nyirokcsomók.",
+			"injury": "A felső (phrenicus) nyirokcsomók három csoportban a mellkasi felszínen; az alsók lent, az arteriae phrenicae inferiores mentén."
+		},
+		"sup_diaphragmatic": {
+			"receives": "A rekeszizom, a szívburok és a máj felső felszíne.",
+			"to": "A parasternalis és a mediastinalis nyirokcsomók."
+		},
+		"inf_diaphragmatic": {
+			"receives": "A rekeszizom alsó felszíne és a máj hátsó része.",
+			"to": "Az ágyéki nyirokcsomók (nodi aortici laterales)."
+		},
+		"mediastinal": {
+			"receives": "A szív és a szívburok, a thymus, a nyelőcső, a légcső, valamint a tracheobronchialis nyirokcsomókon át a tüdők.",
+			"to": "A trunci bronchomediastinales: bal oldalon a ductus thoracicusba, jobb oldalon a ductus lymphaticus dexterbe.",
+			"injury": "Ezeket a nyirokcsomókat a stádiumbeosztáskor a mellkas-CT-n értékelik (a nemzetközi tüdőrák-nyirokcsomótérkép 1–9. állomása). Tüdőrákban, limfómában, sarcoidosisban és tuberkulózisban megnagyobbodnak; nyomhatják a nervus laryngeus recurrenst (rekedtség) vagy a vena cava superiort."
+		},
+		"brachiocephalic_n": {
+			"receives": "A thymus, a pajzsmirigy, a szívburok és a szív elülső része.",
+			"to": "A trunci bronchomediastinales."
+		},
+		"prepericardial": {
+			"receives": "A szívburok elülső része és a rekeszizom.",
+			"to": "A brachiocephalicus és a parasternalis nyirokcsomók."
+		},
+		"lat_pericardial": {
+			"receives": "A szívburok oldalai és a rekeszizom.",
+			"to": "A brachiocephalicus és a tracheobronchialis nyirokcsomók."
+		},
+		"paratracheal_t": {
+			"receives": "A tracheobronchialis nyirokcsomók, a légcső és a nyelőcső.",
+			"to": "A trunci bronchomediastinales.",
+			"injury": "A tüdőráktérkép 2. és 4. állomása; endobronchialis ultrahangos (EBUS) bronchoszkópia során a légúti falon át tűvel vesznek belőlük mintát."
+		},
+		"juxtaoesophageal": {
+			"receives": "A nyelőcső és a szívburok hátsó része.",
+			"to": "A ductus thoracicus és a tracheobronchialis nyirokcsomók.",
+			"injury": "A nyelőcsőrák e lánc mentén mindkét irányba terjed: a nyak és a coeliacus nyirokcsomók felé."
+		},
+		"lig_arteriosum_n": {
+			"receives": "Az aortaív tája és a bal tüdő.",
+			"to": "A bal paratrachealis nyirokcsomók.",
+			"injury": "A tüdőráktérkép 5. állomása (aortopulmonalis ablak); az itt lévő daganat károsíthatja a bal nervus laryngeus recurrenst, amely az aortaív alatt kanyarodik vissza (rekedtség)."
+		},
+		"azygos_arch_n": {
+			"receives": "A jobb tüdő és a légcső.",
+			"to": "A jobb paratrachealis nyirokcsomók.",
+			"injury": "Jobb paratrachealis (4R állomás) nyirokcsomó a vena azygos ívénél; az az „azygos-nyirokcsomó”, amely megnagyobbodva a röntgenképen a jobb tracheobronchialis szögletben látszik."
+		},
+		"tracheobronchial": {
+			"receives": "A tüdők az intrapulmonalis és a bronchopulmonalis (hilusi) nyirokcsomókon át, a hörgők, a légcső, a szív és a nyelőcső.",
+			"to": "A paratrachealis nyirokcsomók és a trunci bronchomediastinales.",
+			"injury": "A mellkasröntgenen és a CT-n látható hilusi és carinalis nyirokcsomók: sarcoidosisban és limfómában mindkét oldalon, tüdőrákban és tuberkulózisban egy oldalon nagyobbodnak meg. Városlakókban és dohányosokban a széntől feketék."
+		},
+		"sup_tracheobronchial": {
+			"receives": "A bronchopulmonalis (hilusi) nyirokcsomók és a hörgők.",
+			"to": "A paratrachealis nyirokcsomók.",
+			"injury": "A tüdőráktérkép 10. és 4. állomása: a légcső és mindkét főhörgő közötti szögletben."
+		},
+		"inf_tracheobronchial": {
+			"receives": "Mindkét tüdő, a légcső alsó része, a nyelőcső és a szív.",
+			"to": "Főleg a jobb paratrachealis nyirokcsomók, így a bal tüdő alsó részének nyirka átkerül a jobb oldalra.",
+			"injury": "A subcarinalis (7. állomás) nyirokcsomók a légcső elágazása alatt; bronchoszkópia során tűvel vesznek belőlük mintát; megnagyobbodva a röntgenképen kiszélesítik az elágazás szögét."
+		},
+		"intrapulmonary": {
+			"receives": "A tüdőszövet és a szegmentális hörgők.",
+			"to": "A tüdőgyöknél lévő bronchopulmonalis (hilusi) nyirokcsomók, majd a tracheobronchialis nyirokcsomók.",
+			"injury": "A hörgők mentén a tüdőn belül (11–14. állomás). A városi levegőből és a füstből belélegzett szén ide kerül, ezért a felnőttek tüdejében boncoláskor fekete nyirokcsomók látszanak."
+		},
+		"lumbar": {
+			"receives": "A közös iliacalis nyirokcsomók (így mindkét láb és a medence), a vesék, a mellékvesék, a herék vagy a petefészkek, a méhkürtök és a méhfenék, valamint a hasfal hátsó és oldalsó része.",
+			"to": "A jobb és a bal truncus lumbalis, a cisterna chyliba.",
+			"injury": "A paraaorticus és paracavalis nyirokcsomók, amelyeket hererákban a stádiumbeosztáskor CT-vel vizsgálnak: a hererák ide szóródik, nem a lágyékba, mert a here az ereivel együtt az ágyéki tájékról szállt le. Három lánc: jobb (cavalis), intermedier és bal (aorticus)."
+		},
+		"precaval": {
+			"receives": "A medence jobb oldala, a jobb vese és a jobb here vagy petefészek.",
+			"to": "A jobb truncus lumbalis."
+		},
+		"lat_caval": {
+			"receives": "A jobb közös iliacalis nyirokcsomók, a jobb vese, mellékvese és here vagy petefészek.",
+			"to": "A jobb truncus lumbalis."
+		},
+		"retrocaval": {
+			"receives": "A hasfal hátsó részének jobb oldala és a jobb közös iliacalis nyirokcsomók.",
+			"to": "A jobb truncus lumbalis."
+		},
+		"intermediate_lumbar": {
+			"receives": "Mindkét oldal nyirka, amely a jobb (cavalis) és a bal (aorticus) lánc között átkerül.",
+			"to": "Mindkét truncus lumbalis.",
+			"injury": "Az „interaortocavalis” nyirokcsomók, a jobb oldali hererák első állomása."
+		},
+		"preaortic": {
+			"receives": "A coeliacus, a mesenterialis superior és inferior nyirokcsomók: a bélrendszer a gyomortól a végbél felső részéig, valamint a máj, a lép és a hasnyálmirigy.",
+			"to": "A truncus intestinalis."
+		},
+		"lat_aortic": {
+			"receives": "A bal közös iliacalis nyirokcsomók, a bal vese, mellékvese és here vagy petefészek, valamint a hasfal hátsó részének bal oldala.",
+			"to": "A bal truncus lumbalis.",
+			"injury": "A bal oldali hererák első állomása, a bal vena renalis magasságában, ahol a vena testicularis végződik."
+		},
+		"retroaortic": {
+			"receives": "A hasfal hátsó része.",
+			"to": "A bal truncus lumbalis."
+		},
+		"inf_epigastric_n": {
+			"receives": "Az alsó elülső hasfal az alsó epigastricus erek körül.",
+			"to": "A külső iliacalis nyirokcsomók."
+		},
+		"coeliac": {
+			"receives": "A gyomor (a gastricus nyirokcsomókon át), a máj és az epehólyag (hepaticus nyirokcsomók), a lép és a hasnyálmirigy (splenicus és pancreaticus nyirokcsomók), valamint a patkóbél első szakasza.",
+			"to": "A truncus intestinalis, a cisterna chyliba.",
+			"injury": "A truncus coeliacus körül, a T12 magasságában: az előbél utolsó szűrője, amelyet a gyomor- és a hasnyálmirigyrák stádiumbeosztásakor vizsgálnak. Nyirkuk a ductus thoracicusba jut; így jelenhet meg a gyomorrák a bal supraclavicularis (Virchow-) nyirokcsomóban."
+		},
+		"gastric": {
+			"receives": "A gyomor: a kis görbület a jobb és bal gastricus nyirokcsomókba, a nagy görbület a gastroomentalis nyirokcsomókba, a gyomorkapu a pyloricus nyirokcsomókba.",
+			"to": "A coeliacus nyirokcsomók.",
+			"injury": "A gyomorrák először ezekbe szóródik. A sebészek „állomásokként” számozzák őket (japán rendszer), és a gyomorral együtt eltávolítják."
+		},
+		"right_gastric_n": {
+			"receives": "A kis görbület gyomorkapuhoz közeli része.",
+			"to": "A hepaticus és a coeliacus nyirokcsomók."
+		},
+		"right_gastroomental_n": {
+			"receives": "A nagy görbület jobb fele és a nagycseplesz.",
+			"to": "A pyloricus és a coeliacus nyirokcsomók."
+		},
+		"pyloric": {
+			"receives": "A gyomorkapu, a patkóbél első szakasza és a hasnyálmirigy feje.",
+			"to": "A hepaticus és a coeliacus nyirokcsomók."
+		},
+		"pancreatic": {
+			"receives": "A hasnyálmirigy, valamint a pancreaticoduodenalis nyirokcsomókon át a patkóbél.",
+			"to": "A coeliacus és a mesenterialis superior nyirokcsomók.",
+			"injury": "Mire a hasnyálmirigyrákot felfedezik, gyakran már elérte őket; ez az egyik oka annak, hogy olyan nehéz meggyógyítani."
+		},
+		"sup_pancreatic": {
+			"receives": "A hasnyálmirigy teste és farka, valamint a gyomor felső része.",
+			"to": "A coeliacus nyirokcsomók."
+		},
+		"inf_pancreatic": {
+			"receives": "A hasnyálmirigy alsó része és a patkóbél.",
+			"to": "A mesenterialis superior nyirokcsomók."
+		},
+		"sup_pancreaticoduodenal": {
+			"receives": "A hasnyálmirigy feje és a patkóbél.",
+			"to": "A hepaticus és a coeliacus nyirokcsomók."
+		},
+		"splenic_n": {
+			"receives": "A lép, a hasnyálmirigy farka és a gyomorfenék.",
+			"to": "A coeliacus nyirokcsomók, az arteria splenica mentén."
+		},
+		"cystic": {
+			"receives": "Az epehólyag.",
+			"to": "A hepaticus és a coeliacus nyirokcsomók.",
+			"injury": "Tájékozódási pont a Calot-háromszögben: közvetlenül mellette fut az arteria cystica, ezért a sebészek epehólyag-eltávolításkor megkeresik. Lund- vagy Mascagni-csomónak is nevezik."
+		},
+		"sma_nodes": {
+			"receives": "Az éhbél, a csípőbél, a vakbél, a féregnyúlvány, a felszálló vastagbél és a harántvastagbél nagy része, három szinten: a bél mellett a juxtaintestinalis, az artériák mentén az intermedier, az artéria eredésénél a centrális nyirokcsomók.",
+			"to": "A coeliacus és a preaorticus nyirokcsomók és a truncus intestinalis.",
+			"injury": "Körülbelül 100–200 nyirokcsomó a bélfodorban. A mesenterialis lymphadenitis (gyerekeknél vírusfertőzés után megduzzadó ileocolicus nyirokcsomók) vakbélgyulladásnak tűnhet. A vastagbélrák stádiumát az határozza meg, hány ilyen nyirokcsomóban van daganat, ezért a daganatos műtét a béllel együtt a bélfodrot is eltávolítja."
+		},
+		"central_sma": {
+			"receives": "Az összes többi mesenterialis superior nyirokcsomó.",
+			"to": "A preaorticus nyirokcsomók és a truncus intestinalis."
+		},
+		"juxtaintestinal": {
+			"receives": "Az éhbél és a csípőbél.",
+			"to": "Az artériák menti intermedier nyirokcsomók, majd a centrális nyirokcsomók."
+		},
+		"ileocolic": {
+			"receives": "A csípőbél vége, a vakbél és a féregnyúlvány.",
+			"to": "A centrális mesenterialis superior nyirokcsomók.",
+			"injury": "Ez a csoport duzzad meg mesenterialis lymphadenitisben és a terminális ileum Crohn-betegségében."
+		},
+		"precaecal": {
+			"receives": "A vakbél.",
+			"to": "Az ileocolicus nyirokcsomók."
+		},
+		"retrocaecal": {
+			"receives": "A vakbél és a vakbél mögött fekvő (retrocaecalis) féregnyúlvány.",
+			"to": "Az ileocolicus nyirokcsomók."
+		},
+		"appendicular": {
+			"receives": "A féregnyúlvány.",
+			"to": "Az ileocolicus nyirokcsomók."
+		},
+		"right_colic_n": {
+			"receives": "A felszálló vastagbél.",
+			"to": "A centrális mesenterialis superior nyirokcsomók."
+		},
+		"middle_colic_n": {
+			"receives": "A harántvastagbél.",
+			"to": "A centrális mesenterialis superior nyirokcsomók."
+		},
+		"paracolic_sma": {
+			"receives": "A felszálló és a harántvastagbél, a belső szélük mentén.",
+			"to": "A jobb és a középső colicus nyirokcsomók."
+		},
+		"ima_nodes": {
+			"receives": "A harántvastagbél bal harmada, a leszálló vastagbél, a szigmabél és a végbél felső része.",
+			"to": "Az arteria mesenterica inferior eredésénél lévő preaorticus nyirokcsomók, majd a truncus intestinalis.",
+			"injury": "A bal oldali vastagbél és a végbél daganata ezek mentén terjed. Az apicalis nyirokcsomó, az artéria eredésénél, a legmagasabban fekvő; ha daganat van benne, rosszabb a prognózis."
+		},
+		"left_colic_n": {
+			"receives": "A leszálló vastagbél és a harántvastagbél bal része.",
+			"to": "Az artéria eredésénél lévő mesenterialis inferior nyirokcsomók."
+		},
+		"sigmoid_n": {
+			"receives": "A szigmabél.",
+			"to": "Az artéria eredésénél lévő mesenterialis inferior nyirokcsomók."
+		},
+		"common_iliac": {
+			"receives": "A külső és a belső iliacalis nyirokcsomók: mindkét láb, a medence szervei, a gát és az alsó hasfal.",
+			"to": "Az ágyéki (lateralis aorticus és cavalis) nyirokcsomók.",
+			"injury": "Az utolsó medencei állomás az ágyéki (paraaorticus) lánc előtt; méhnyak-, hólyag- vagy prosztatarák miatti műtétekben gyakran eltávolítják."
+		},
+		"medial_common_iliac": {
+			"receives": "A belső iliacalis nyirokcsomók és a medence szervei.",
+			"to": "Az ágyéki nyirokcsomók."
+		},
+		"lateral_common_iliac": {
+			"receives": "A külső iliacalis nyirokcsomók, így a láb és az alsó hasfal.",
+			"to": "Az ágyéki nyirokcsomók."
+		},
+		"intermediate_common_iliac": {
+			"receives": "A külső és a belső iliacalis nyirokcsomók.",
+			"to": "Az ágyéki nyirokcsomók."
+		},
+		"subaortic": {
+			"receives": "Mindkét oldal medialis közös iliacalis lánca és a végbél.",
+			"to": "Az ágyéki nyirokcsomók.",
+			"injury": "A promontoriumon fekvő nyirokcsomók, az aorta oszlása alatt."
+		},
+		"median_sacral_n": {
+			"receives": "A medence hátsó fala és a végbél.",
+			"to": "A subaorticus és a közös iliacalis nyirokcsomók."
+		},
+		"external_iliac": {
+			"receives": "A mély inguinalis nyirokcsomók (így az egész láb), az alsó hasfal, a húgyhólyag, a prosztata vagy a méhnyak és a hüvely felső része, valamint a pénisz vagy a csikló makkja.",
+			"to": "A közös iliacalis nyirokcsomók.",
+			"injury": "Három lánc a külső csípőerek mentén: medialis, intermedier és lateralis. A hólyag-, a prosztata- és a méhnyakrák ide szóródik; az obturatorius nyirokcsomókat a prosztata- és a hólyagrák az elsők között éri el."
+		},
+		"medial_external_iliac": {
+			"receives": "A mély inguinalis nyirokcsomók, a húgyhólyag, a prosztata, a méhnyak és a pénisz vagy a csikló makkja.",
+			"to": "A közös iliacalis nyirokcsomók."
+		},
+		"intermediate_external_iliac": {
+			"receives": "A mély inguinalis nyirokcsomók és az alsó hasfal.",
+			"to": "A közös iliacalis nyirokcsomók."
+		},
+		"lacunar": {
+			"receives": "A mély inguinalis nyirokcsomók nyirka, amint áthalad a lágyékszalag alatt.",
+			"to": "A külső iliacalis láncok.",
+			"injury": "A combcsatornában fekvő medialis lacunaris nyirokcsomót gyakran a Cloquet- (Rosenmüller-) csomónak tekintik; ha megduzzad, combsérvnek nézhetik."
+		},
+		"obturator": {
+			"receives": "A húgyhólyag, a prosztata, a méhnyak és a hüvely felső része.",
+			"to": "A külső és a belső iliacalis nyirokcsomók.",
+			"injury": "A nervus obturatorius mentén, a medence oldalfalán: a prosztata- és a hólyagrák őrszem-régiója, amelyet kismedencei nyirokcsomó-disszekcióban eltávolítanak."
+		},
+		"internal_iliac": {
+			"receives": "A medence szervei (húgyhólyag, prosztata vagy méh és hüvely, végbél), a mély gát, a glutealis nyirokcsomókon át a far, valamint a comb hátsó oldala.",
+			"to": "A közös iliacalis nyirokcsomók.",
+			"injury": "Az arteria iliaca interna és ágai körül. A végbél-, a méhnyak- és a prosztatarák ide szóródik."
+		},
+		"sup_gluteal_n": {
+			"receives": "A far és a csípő hátsó része, a felső glutealis erek mentén.",
+			"to": "A belső és a közös iliacalis nyirokcsomók."
+		},
+		"inf_gluteal_n": {
+			"receives": "A far alsó része, a comb hátsó oldala és a mély gát.",
+			"to": "A belső iliacalis nyirokcsomók."
+		},
+		"lat_sacral_n": {
+			"receives": "A medence hátsó fala, a végbél és a prosztata vagy a méhnyak.",
+			"to": "A belső és a közös iliacalis nyirokcsomók."
+		},
+		"visceral_pelvic": {
+			"receives": "A húgyhólyag (paravesicalis nyirokcsomók) és a végbél (pararectalis nyirokcsomók).",
+			"to": "A belső és a külső iliacalis nyirokcsomók.",
+			"injury": "Kis nyirokcsomók a szervek melletti zsírban; ezeket éri el elsőként a hólyag- és a végbélrák."
+		},
+		"prevesical": {
+			"receives": "A húgyhólyag elülső része.",
+			"to": "A külső iliacalis nyirokcsomók."
+		},
+		"postvesical": {
+			"receives": "A húgyhólyag hátsó része, az ondóhólyagok és a prosztata.",
+			"to": "A belső iliacalis nyirokcsomók."
+		},
+		"lat_vesical": {
+			"receives": "A húgyhólyag oldalai.",
+			"to": "A külső és a belső iliacalis nyirokcsomók."
+		},
+		"pararectal": {
+			"receives": "A végbél és az anális csatorna felső része.",
+			"to": "A mesenterialis inferior nyirokcsomók (a végbél felső része) és a belső iliacalis nyirokcsomók (a végbél alsó része).",
+			"injury": "A mesorectumban fekszenek, ezért a végbélrák műtétekor a teljes mesorectumot eltávolítják, hogy ezeket is kivegyék (teljes mesorectalis excisio)."
+		},
+		"axillary": {
+			"receives": "A kar és a kéz (lateralis csoport), az emlő és az elülső mellkasfal (elülső csoport), a hát és a váll (hátsó csoport); a centrális és az apicalis csoport a másik háromtól gyűjt.",
+			"to": "A truncus subclavius: bal oldalon a ductus thoracicusba, jobb oldalon a ductus lymphaticus dexterbe vagy a vénaszögletbe.",
+			"injury": "Húsz-harminc nyirokcsomó a hónaljban, amelyeket emlőrákban megvizsgálnak, és biopsziás mintát vesznek belőlük. A sebészek három szintbe sorolják őket: I. a pectoralis minortól lateralisan, II. mögötte, III. (apicalis) tőle medialisan. Eltávolításuk után a kar megduzzadhat (nyiroködéma)."
+		},
+		"apical_axillary": {
+			"receives": "Az összes többi axillaris csoport, az infraclavicularis nyirokcsomók és az emlő felső része.",
+			"to": "A truncus subclavius.",
+			"injury": "III. szint, a pectoralis minortól medialisan, a hónalj csúcsán."
+		},
+		"central_axillary": {
+			"receives": "A lateralis, az elülső és a hátsó csoport.",
+			"to": "Az apicalis nyirokcsomók.",
+			"injury": "A hónalji zsírban, a mellkasfalhoz simulva: vizsgálatkor ezek tapinthatók a legkönnyebben; ha a pectoralis minor mögött vannak, II. szint."
+		},
+		"lateral_axillary": {
+			"receives": "Szinte az egész kar (mély nyirka és a vena basilica felőli oldala), kivéve a vena cephalica menti sávot.",
+			"to": "A centrális és az apicalis nyirokcsomók.",
+			"injury": "Humeralis csoportnak is nevezik, a vena axillaris mögött; I. szint."
+		},
+		"anterior_axillary": {
+			"receives": "Az emlő (nyirkának nagy része), valamint a törzs elülső és oldalsó részének bőre és izmai a köldökig.",
+			"to": "A centrális és az apicalis nyirokcsomók.",
+			"injury": "A pectoralis csoport az oldalsó mellkasi erek mentén, a pectoralis minor alsó szélénél: a legtöbb emlőrák első (őrszem-) nyirokcsomói; I. szint."
+		},
+		"posterior_axillary": {
+			"receives": "A hát bőre és izmai a csípőtaréjig, valamint a váll hátsó része.",
+			"to": "A centrális és az apicalis nyirokcsomók.",
+			"injury": "A subscapularis csoport a subscapularis erek mentén, a hónalj hátsó részén; köztük fut a nervus thoracodorsalis, amely eltávolításukkor veszélyben van."
+		},
+		"interpectoral": {
+			"receives": "Az emlő és a mellizmok.",
+			"to": "Az apicalis axillaris nyirokcsomók.",
+			"injury": "Rotter-csomók, a pectoralis major és minor között: egy-négy kis nyirokcsomó, amelyeket emlőrák-műtétben eltávolíthatnak."
+		},
+		"infraclavicular": {
+			"receives": "A kéz és az alkar hüvelykujj felőli oldala a vena cephalica mentén, valamint az emlő felső része.",
+			"to": "Az apicalis axillaris nyirokcsomók és a truncus subclavius.",
+			"injury": "A deltopectoralis nyirokcsomók a deltoideus és a pectoralis major közötti barázdában, ahol a vena cephalica a mélybe hatol; a hüvelykujj felőli oldalról érkező nyirok útja, amely kihagyja az alsó hónalji nyirokcsomókat."
+		},
+		"brachial": {
+			"receives": "Az alkar és a felkar mély része a brachialis erek mentén.",
+			"to": "A lateralis axillaris nyirokcsomók."
+		},
+		"cubital": {
+			"receives": "A kéz és az alkar kisujj felőli oldala a vena basilica mentén (supratrochlearis), valamint az alkar mély része az arteria brachialis mentén (cubitalis).",
+			"to": "A lateralis és a centrális axillaris nyirokcsomók.",
+			"injury": "Az epicondylus medialis fölött tapinthatók a kéz fertőzéseiben, valamint sarcoidosisban, szifiliszben és limfómában („epitrochlearis nyirokcsomók”)."
+		},
+		"cubital_n": {
+			"receives": "Az alkar mély része, a brachialis erek mentén.",
+			"to": "A lateralis axillaris nyirokcsomók."
+		},
+		"supratrochlear": {
+			"receives": "A kéz és az alkar kisujj felőli oldala, a vena basilica mentén.",
+			"to": "A lateralis axillaris nyirokcsomók.",
+			"injury": "Az epitrochlearis nyirokcsomók, néhány centiméterrel az epicondylus medialis fölött: kézfertőzésekben és egyes szisztémás betegségekben megduzzadnak."
+		},
+		"superficial_inguinal": {
+			"receives": "Az egész láb bőre (a sarok és a lábfej külső oldala kivételével), a far, az alsó hasfal a köldök alatt, a gát és a végbélnyílás, a herezacskó vagy a vulva, a pénisz (a makk kivételével) és a hüvely alsó része; a méhfenék egy része, a méh kerek szalagja mentén.",
+			"to": "A mély inguinalis és a külső iliacalis nyirokcsomók.",
+			"injury": "Tíz-húsz nyirokcsomó közvetlenül a lágyék bőre alatt: egy vízszintes csoport a lágyékszalag alatt és egy függőleges a vena saphena magna mentén. A láb, a lábfej és a nemi szervek fertőzéseiben, valamint a vulva, a végbélnyílás és a pénisz daganataiban megduzzadnak; a kemény nyirokcsomók a láb melanomájának áttétei lehetnek."
+		},
+		"superomedial_inguinal": {
+			"receives": "A külső nemi szervek, a gát, a végbélnyílás és az alsó hasfal.",
+			"to": "A mély inguinalis és a külső iliacalis nyirokcsomók."
+		},
+		"superolateral_inguinal": {
+			"receives": "A far és az alsó hasfal oldala.",
+			"to": "A mély inguinalis és a külső iliacalis nyirokcsomók."
+		},
+		"inferior_inguinal": {
+			"receives": "A láb bőre, a vena saphena magna mentén.",
+			"to": "A mély inguinalis nyirokcsomók."
+		},
+		"deep_inguinal": {
+			"receives": "A felületes inguinalis nyirokcsomók, a láb mély nyirka a femoralis erek mentén (a poplitealis nyirokcsomókból), valamint a pénisz vagy a csikló makkja.",
+			"to": "A külső iliacalis nyirokcsomók.",
+			"injury": "Egy-három nyirokcsomó a vena femoralis belső oldalán. A legfelső (Cloquet-csomó) a combcsatornában fekszik; ha megduzzad, combsérvnek nézhetik, és fordítva."
+		},
+		"proximal_deep_inguinal": {
+			"receives": "A többi mély inguinalis nyirokcsomó és a felületes inguinalis nyirokcsomók.",
+			"to": "A külső iliacalis nyirokcsomók.",
+			"injury": "A Cloquet- (Rosenmüller-) csomó, a combcsatornában, közvetlenül a lágyékszalag alatt."
+		},
+		"intermediate_deep_inguinal": {
+			"receives": "A poplitealis nyirokcsomók (a láb mély része, a vena femoralis mentén) és a felületes inguinalis nyirokcsomók.",
+			"to": "A proximalis mély inguinalis nyirokcsomó és a külső iliacalis nyirokcsomók."
+		},
+		"popliteal": {
+			"receives": "A sarok és a lábfej külső oldala a vena saphena parva mentén (felületes nyirokcsomók), a térdízület, valamint a lábszár mély nyirka a sípcsonti erek mentén (mély nyirokcsomók).",
+			"to": "A femoralis erek mentén a mély inguinalis nyirokcsomók.",
+			"injury": "Nagyjából hat kis nyirokcsomó a térd mögötti zsírban, ritkán tapinthatók. A sarok vagy a lábfej külső oldalának fertőzése előbb éri el őket, mint a lágyékot."
+		},
+		"sup_popliteal": {
+			"receives": "A sarok és a lábfej külső oldala, a vena saphena parva mentén.",
+			"to": "A mély poplitealis nyirokcsomók."
+		},
+		"deep_popliteal": {
+			"receives": "A lábszár mély része az elülső és a hátsó sípcsonti erek mentén, a térdízület és a felületes poplitealis nyirokcsomók.",
+			"to": "A mély inguinalis nyirokcsomók, a vena femoralis mentén."
+		},
+		"leg_nodes": {
+			"receives": "A lábszár mély izmai és csontjai, az elülső és a hátsó sípcsonti, valamint a szárkapcsi erek mentén.",
+			"to": "A mély poplitealis nyirokcsomók.",
+			"injury": "Egyes, kicsi, nem állandó nyirokcsomók."
+		},
+		"ant_tibial_n": {
+			"receives": "A lábszár elülső izomrekesze.",
+			"to": "A mély poplitealis nyirokcsomók.",
+			"injury": "A membrana interosseán, az elülső sípcsonti erek mellett; gyakran hiányzik."
+		},
+		"post_tibial_n": {
+			"receives": "A lábszár hátsó része.",
+			"to": "A mély poplitealis nyirokcsomók."
+		},
+		"fibular_n": {
+			"receives": "A lábszár külső oldala, a szárkapcsi erek mentén.",
+			"to": "A mély poplitealis nyirokcsomók."
+		}
+	}
+}

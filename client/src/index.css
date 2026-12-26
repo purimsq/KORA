@@ -15,55 +15,55 @@
   --elevate-1: rgba(0, 0, 0, .03);
   --elevate-2: rgba(0, 0, 0, .08);
 
-  --background: 38 3% 92%;
+  --background: 215 28% 97%;
 
-  --foreground: 0 0% 15%;
+  --foreground: 222 25% 14%;
 
-  --border: 38 3% 82%;
+  --border: 215 20% 89%;
 
-  --card: 35 4% 88%;
+  --card: 0 0% 100%;
 
-  --card-foreground: 0 0% 15%;
+  --card-foreground: 222 25% 14%;
 
-  --card-border: 35 4% 80%;
+  --card-border: 215 20% 88%;
 
-  --sidebar: 38 3% 85%;
+  --sidebar: 215 25% 95%;
 
-  --sidebar-foreground: 0 0% 15%;
+  --sidebar-foreground: 222 25% 14%;
 
-  --sidebar-border: 38 3% 77%;
+  --sidebar-border: 215 20% 88%;
 
-  --sidebar-primary: 185 65% 25%;
+  --sidebar-primary: 178 65% 27%;
 
-  --sidebar-primary-foreground: 185 50% 98%;
+  --sidebar-primary-foreground: 180 50% 98%;
 
-  --sidebar-accent: 38 6% 80%;
+  --sidebar-accent: 210 25% 91%;
 
-  --sidebar-accent-foreground: 0 0% 15%;
+  --sidebar-accent-foreground: 222 25% 14%;
 
-  --sidebar-ring: 185 65% 25%;
+  --sidebar-ring: 178 65% 27%;
 
-  --popover: 35 5% 84%;
+  --popover: 0 0% 100%;
 
-  --popover-foreground: 0 0% 15%;
+  --popover-foreground: 222 25% 14%;
 
-  --popover-border: 35 5% 76%;
+  --popover-border: 215 20% 88%;
 
-  --primary: 185 65% 25%;
+  --primary: 178 65% 27%;
 
-  --primary-foreground: 185 50% 98%;
+  --primary-foreground: 180 50% 98%;
 
-  --secondary: 35 6% 78%;
+  --secondary: 210 20% 93%;
 
-  --secondary-foreground: 0 0% 15%;
+  --secondary-foreground: 222 25% 18%;
 
-  --muted: 38 8% 81%;
+  --muted: 215 20% 94%;
 
-  --muted-foreground: 0 0% 40%;
+  --muted-foreground: 215 15% 44%;
 
-  --accent: 38 12% 83%;
+  --accent: 185 35% 93%;
 
-  --accent-foreground: 0 0% 20%;
+  --accent-foreground: 185 55% 20%;
 
   --destructive: 0 70% 32%;
 
@@ -77,7 +77,7 @@
   --chart-4: 280 60% 35%;
   --chart-5: 15 75% 35%;
 
-  --font-sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-sans: "Plus Jakarta Sans", Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-serif: "Crimson Text", Georgia, serif;
   --font-display: "Playfair Display", Georgia, serif;
   --font-script: "Dancing Script", cursive;
@@ -218,6 +218,30 @@
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
+/* Obsidian Dark / Glass theme (placed alongside :root so cascade specificity overrides light variables cleanly) */
+.glass-theme {
+  color-scheme: dark;
+  --background: 214 32% 6%;
+  --foreground: 210 25% 95%;
+  --card: 214 28% 10%;
+  --card-foreground: 210 25% 95%;
+  --card-border: 214 22% 16%;
+  --popover: 214 28% 10%;
+  --popover-foreground: 210 25% 95%;
+  --popover-border: 214 22% 16%;
+  --primary: 173 72% 42%;
+  --primary-foreground: 175 60% 8%;
+  --secondary: 214 24% 13%;
+  --secondary-foreground: 210 20% 92%;
+  --muted: 214 22% 14%;
+  --muted-foreground: 214 16% 62%;
+  --accent: 175 35% 16%;
+  --accent-foreground: 173 70% 78%;
+  --border: 214 22% 16%;
+  --input: 214 20% 24%;
+  --ring: 173 72% 42%;
+}
+
 @layer base {
   * {
     @apply border-border;
@@ -228,31 +252,19 @@
   }
 
   h1 {
-    @apply scroll-m-20 text-4xl font-extrabold tracking-tight lg:text-5xl;
+    @apply scroll-m-20 text-4xl font-bold tracking-tight;
   }
 
   h2 {
-    @apply scroll-m-20 border-b pb-2 text-3xl font-semibold tracking-tight first:mt-0;
+    @apply scroll-m-20 font-semibold tracking-tight;
   }
 
   h3 {
-    @apply scroll-m-20 text-2xl font-semibold tracking-tight;
+    @apply scroll-m-20 text-xl font-semibold tracking-tight;
   }
 
   h4 {
     @apply scroll-m-20 text-xl font-semibold tracking-tight;
-  }
-
-  p {
-    @apply leading-7 [&:not(:first-child)]:mt-6;
-  }
-
-  blockquote {
-    @apply mt-6 border-l-2 pl-6 italic;
-  }
-
-  ul {
-    @apply my-6 ml-6 list-disc [&>li]:mt-2;
   }
 }
 
@@ -363,13 +375,6 @@
     inset: -1px;
   }
 
-  /* Glassmorphism theme styles */
-  .glass-theme {
-    --background: 210 100% 97%;
-    --card: 210 100% 95%;
-    --border: 210 50% 85%;
-  }
-
   .glass-theme .backdrop-glass {
     backdrop-filter: blur(12px);
     background: rgba(255, 255, 255, 0.2);
@@ -447,6 +452,296 @@
   .underline-annotation {
     border-bottom: 2px solid hsl(var(--primary));
     cursor: pointer;
+  }
+
+  /* Deterministic Smart Auto-Highlight styles */
+  .smart-hl {
+    padding: 1px 3px;
+    border-radius: 3px;
+    transition: filter 0.15s ease;
+  }
+  .smart-hl-clinical {
+    background-color: rgba(14, 165, 233, 0.18);
+    border-bottom: 1.5px solid rgba(2, 132, 199, 0.55);
+  }
+  .smart-hl-definition {
+    background-color: rgba(16, 185, 129, 0.18);
+    border-bottom: 1.5px solid rgba(5, 150, 105, 0.55);
+  }
+  .smart-hl-warning {
+    background-color: rgba(244, 63, 94, 0.16);
+    border-bottom: 1.5px solid rgba(225, 29, 72, 0.55);
+  }
+
+  /* Rich Structured Content Styles (Figures, Callouts, Tables, Infoboxes) */
+  .kora-figure {
+    margin: 1.5rem auto;
+    padding: 0.75rem;
+    border-radius: 0.75rem;
+    border: 1px solid hsl(var(--border));
+    background: hsl(var(--muted) / 0.4);
+    break-inside: avoid;
+    column-span: all;
+  }
+  @media (min-width: 768px) {
+    .kora-figure.mw-halign-right {
+      float: right;
+      width: 21rem;
+      max-width: 45%;
+      margin: 0.25rem 0 1.25rem 1.5rem;
+      clear: right;
+    }
+    .kora-figure.mw-halign-left {
+      float: left;
+      width: 21rem;
+      max-width: 45%;
+      margin: 0.25rem 1.5rem 1.25rem 0;
+      clear: left;
+    }
+  }
+  .kora-figure img {
+    display: block;
+    max-width: 100%;
+    max-height: 440px;
+    margin: 0 auto;
+    border-radius: 0.5rem;
+    object-fit: contain;
+    cursor: zoom-in;
+    background: white;
+  }
+  .kora-figure figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.8125rem;
+    line-height: 1.45;
+    color: hsl(var(--muted-foreground));
+    text-align: center;
+  }
+
+  .kora-callout {
+    margin: 1.25rem 0;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid hsl(var(--primary));
+    border-radius: 0.65rem;
+    background: hsl(var(--primary) / 0.05);
+    break-inside: avoid;
+  }
+
+  .kora-table-wrap {
+    margin: 1.5rem 0;
+    overflow-x: auto;
+    border: 1px solid hsl(var(--border));
+    border-radius: 0.65rem;
+    background: hsl(var(--card));
+    break-inside: avoid;
+    column-span: all;
+    box-shadow: var(--shadow-2xs);
+  }
+  .kora-table-caption {
+    padding: 0.65rem 0.9rem;
+    font-size: 0.85rem;
+    background: hsl(var(--muted) / 0.65);
+    border-bottom: 1px solid hsl(var(--border));
+  }
+  .kora-table-wrap table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.875rem;
+  }
+  .kora-table-wrap th,
+  .kora-table-wrap td {
+    padding: 0.55rem 0.8rem;
+    border-bottom: 1px solid hsl(var(--border));
+    text-align: left;
+    vertical-align: top;
+  }
+  .kora-table-wrap tbody tr:nth-child(even) {
+    background: hsl(var(--muted) / 0.25);
+  }
+  .kora-table-wrap th {
+    font-weight: 600;
+    background: hsl(var(--muted) / 0.55);
+  }
+
+  /* Definition lists & blockquotes matching textbooks & Wikipedia */
+  [data-kora-body="true"] dl {
+    margin: 0.75rem 0 1.25rem 0;
+  }
+  [data-kora-body="true"] dt {
+    font-weight: 700;
+    color: hsl(var(--foreground));
+    margin-top: 0.65rem;
+  }
+  [data-kora-body="true"] dd {
+    margin-left: 1.25rem;
+    color: hsl(var(--muted-foreground));
+    margin-top: 0.15rem;
+  }
+  [data-kora-body="true"] blockquote {
+    margin: 1rem 0;
+    padding: 0.75rem 1.15rem;
+    border-left: 3px solid hsl(var(--primary) / 0.6);
+    background: hsl(var(--muted) / 0.4);
+    border-radius: 0 0.5rem 0.5rem 0;
+    font-style: italic;
+  }
+
+  /* Clean textbook typography & link styling inside KORA reader */
+  [data-kora-body="true"] p {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    line-height: 1.75;
+  }
+  [data-kora-body="true"] ul,
+  [data-kora-body="true"] ol {
+    margin-top: 0.4rem;
+    margin-bottom: 1rem;
+    padding-left: 1.5rem;
+  }
+  [data-kora-body="true"] li {
+    margin-top: 0.25rem;
+    margin-bottom: 0.25rem;
+    line-height: 1.65;
+  }
+  [data-kora-body="true"] h2 {
+    margin-top: 1.75rem;
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 1px solid hsl(var(--border));
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  [data-kora-body="true"] h3 {
+    margin-top: 1.35rem;
+    margin-bottom: 0.5rem;
+    font-size: 1.2rem;
+    font-weight: 600;
+  }
+  [data-kora-body="true"] h4 {
+    margin-top: 1rem;
+    margin-bottom: 0.4rem;
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+  /* Remove noisy underlines from encyclopedia/book cross-links; show subtle dotted underline on hover */
+  [data-kora-body="true"] a {
+    color: inherit;
+    font-weight: inherit;
+    text-decoration: none;
+    border-bottom: 1px dotted hsl(var(--primary) / 0.35);
+    transition: border-color 0.15s ease, color 0.15s ease;
+  }
+  [data-kora-body="true"] a:hover {
+    color: hsl(var(--primary));
+    border-bottom-color: hsl(var(--primary));
+  }
+  /* Authentic right-floated source infobox card on desktop */
+  .kora-infobox {
+    margin: 1rem 0 1.25rem 0;
+    padding: 0.85rem;
+    border: 1px solid hsl(var(--border));
+    border-radius: 0.75rem;
+    background: hsl(var(--muted) / 0.45);
+    font-size: 0.825rem;
+    overflow-x: auto;
+    break-inside: avoid;
+    box-shadow: var(--shadow-xs);
+  }
+  @media (min-width: 768px) {
+    .kora-infobox {
+      float: right;
+      width: 20.5rem;
+      margin: 0.25rem 0 1.25rem 1.5rem;
+      clear: right;
+    }
+  }
+  .kora-infobox img {
+    display: block;
+    max-width: 100%;
+    max-height: 220px;
+    margin: 0.35rem auto;
+    border-radius: 0.45rem;
+    object-fit: contain;
+  }
+  .kora-infobox table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  .kora-infobox caption,
+  .kora-infobox .infobox-title {
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding-bottom: 0.45rem;
+    margin-bottom: 0.35rem;
+    border-bottom: 2px solid hsl(var(--primary) / 0.35);
+    text-align: center;
+  }
+  .kora-infobox th,
+  .kora-infobox td {
+    padding: 0.35rem 0.55rem;
+    border-bottom: 1px solid hsl(var(--border) / 0.55);
+    text-align: left;
+    vertical-align: top;
+  }
+  .kora-infobox th {
+    font-weight: 600;
+    color: hsl(var(--muted-foreground));
+    width: 36%;
+  }
+
+  /* Reader Layouts */
+  .reader-layout-standard {
+    max-width: 48rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  @media (min-width: 1024px) {
+    .reader-layout-academic {
+      max-width: 72rem;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .reader-layout-academic .reader-columns {
+      column-count: 2;
+      column-gap: 2.5rem;
+      column-rule: 1px solid hsl(var(--border));
+      text-align: justify;
+      hyphens: auto;
+    }
+    .reader-layout-academic .reader-columns h1,
+    .reader-layout-academic .reader-columns h2,
+    .reader-layout-academic .reader-columns .kora-callout {
+      column-span: all;
+    }
+  }
+
+  .reader-layout-clinical {
+    max-width: 56rem;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .reader-layout-clinical .kora-section-heading {
+    background: hsl(var(--primary) / 0.08);
+    border-left: 4px solid hsl(var(--primary));
+    padding: 0.5rem 0.9rem;
+    border-radius: 0.375rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .reader-layout-study {
+    max-width: 54rem;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.85;
+  }
+  .reader-layout-study p {
+    padding-left: 0.75rem;
+    border-left: 2px solid transparent;
+    transition: border-color 0.2s;
+  }
+  .reader-layout-study p:hover {
+    border-left-color: hsl(var(--primary) / 0.35);
   }
 
   /* Sticky note highlight colors */
@@ -582,8 +877,21 @@
     max-width: none !important;
   }
 
+  .kora-figure,
+  .kora-callout,
+  .kora-table-wrap {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-color: #d1d5db !important;
+  }
+
+  .reader-columns {
+    column-count: 1 !important;
+  }
+
   /* CLEAN MODE: Hide all annotations */
   body.printing-clean mark,
+  body.printing-clean .smart-hl,
   body.printing-clean .highlight-yellow,
   body.printing-clean .highlight-green,
   body.printing-clean .highlight-pink,
@@ -628,4 +936,275 @@
     font-weight: bold;
     color: #f59e0b;
   }
+}
+
+/* KORA Details Clinical Reader & Blue 3D Anatomy Links */
+.kora-prose {
+  font-size: 0.96rem;
+  line-height: 1.72;
+  color: hsl(var(--foreground) / 0.92);
+}
+.kora-prose p + p,
+.kora-prose ul + p,
+.kora-prose table + p {
+  margin-top: 0.85rem;
+}
+.kora-prose ul,
+.kora-prose ol {
+  margin: 0.65rem 0 0.85rem 1.25rem;
+  display: grid;
+  gap: 0.35rem;
+}
+.kora-prose ul { list-style: disc; }
+.kora-prose ol { list-style: decimal; }
+.kora-prose h2,
+.kora-prose h3,
+.kora-prose h4 {
+  font-weight: 650;
+  color: hsl(var(--foreground));
+  margin: 1.15rem 0 0.4rem;
+}
+.kora-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+  font-size: 0.88rem;
+  border: 1px solid hsl(var(--border));
+  border-radius: 10px;
+  overflow: hidden;
+}
+.kora-prose th,
+.kora-prose td {
+  padding: 0.55rem 0.75rem;
+  border: 1px solid hsl(var(--border));
+  text-align: left;
+  vertical-align: top;
+}
+.kora-prose th {
+  background: hsl(var(--muted));
+  font-weight: 600;
+}
+.kora-prose figure {
+  margin: 1rem 0;
+  padding: 0.75rem;
+  border: 1px solid hsl(var(--border));
+  border-radius: 12px;
+  background: #ffffff;
+}
+.kora-prose figure img {
+  max-width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  margin: 0 auto;
+  display: block;
+}
+.kora-prose figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #475569;
+  text-align: center;
+}
+.kora-prose blockquote {
+  margin: 0.85rem 0;
+  padding: 0.6rem 1rem;
+  border-left: 3px solid hsl(var(--primary));
+  background: hsl(var(--muted) / 0.55);
+  border-radius: 0 10px 10px 0;
+}
+.kora-3d-link {
+  color: #2563eb;
+  font-weight: 550;
+  text-decoration: underline;
+  text-decoration-color: rgba(37, 99, 235, 0.35);
+  text-underline-offset: 2px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: color 0.15s, background-color 0.15s;
+}
+.kora-3d-link:hover {
+  color: #1d4ed8;
+  background-color: rgba(37, 99, 235, 0.10);
+  text-decoration-color: rgba(29, 78, 216, 0.75);
+}
+.dark .kora-3d-link {
+  color: #60a5fa;
+  text-decoration-color: rgba(96, 165, 250, 0.4);
+}
+.dark .kora-3d-link:hover {
+  color: #93c5fd;
+  background-color: rgba(96, 165, 250, 0.14);
+}
+.kora-no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.kora-no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Custom KORA Smooth Spinner -> Normal-Green Logo Transition */
+.kora-loader-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kora-loader-wrap.is-fading {
+  opacity: 0;
+  transform: scale(1.03);
+}
+.kora-loader-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.kora-spinner-shell {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1), transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.kora-spinner-shell.is-settling {
+  opacity: 0;
+  transform: scale(1.22);
+}
+.kora-spin-orbit {
+  animation: kora-orbit 1.4s linear infinite;
+}
+.kora-spinner-arc {
+  stroke-dasharray: 28 72;
+  stroke-dashoffset: 0;
+  animation: kora-arc-breathe 1.6s ease-in-out infinite;
+  transition: stroke-dasharray 0.65s ease;
+}
+.kora-spinner-arc.is-settling {
+  animation: none;
+  stroke-dasharray: 6 94;
+}
+.kora-loader-logo {
+  position: relative;
+  z-index: 1;
+  overflow: visible;
+}
+.kora-form-hemisphere {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: kora-draw-once 1.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.kora-form-fold {
+  stroke-dasharray: 100;
+  stroke-dashoffset: 100;
+  animation: kora-draw-once 0.65s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes kora-orbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes kora-arc-breathe {
+  0% {
+    stroke-dasharray: 10 90;
+    stroke-dashoffset: 0;
+  }
+  50% {
+    stroke-dasharray: 62 38;
+    stroke-dashoffset: -22;
+  }
+  100% {
+    stroke-dasharray: 10 90;
+    stroke-dashoffset: -100;
+  }
+}
+
+@keyframes kora-draw-once {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.kora-markdown .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0.35rem 0;
+  margin: 0.5rem 0;
+}
+
+.kora-markdown .katex {
+  font-size: 1.02em;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes kora-gpt-pulse {
+  0%, 100% {
+    transform: scale(0.84);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.16);
+    opacity: 1;
+  }
+}
+
+@keyframes kora-shimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes kora-msg-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.kora-gpt-circle {
+  animation: kora-gpt-pulse 1.15s ease-in-out infinite;
+}
+
+.kora-gpt-shimmer {
+  background: linear-gradient(
+    90deg,
+    hsl(var(--muted-foreground) / 0.65) 0%,
+    hsl(var(--foreground)) 48%,
+    hsl(var(--muted-foreground) / 0.65) 100%
+  );
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: kora-shimmer 1.8s linear infinite;
+}
+
+.kora-msg-enter {
+  animation: kora-msg-fade 0.22s ease-out both;
 }

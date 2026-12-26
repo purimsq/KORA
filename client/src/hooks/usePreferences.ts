@@ -8,19 +8,16 @@ export function usePreferences() {
     queryKey: ['/api/preferences'],
   });
 
-  // Apply preferences to document when loaded
   useEffect(() => {
     if (query.data?.preferences) {
       const { theme, fontFamily } = query.data.preferences;
-      
-      // Apply theme
+
       if (theme === 'glass') {
         document.documentElement.classList.add('glass-theme');
       } else {
         document.documentElement.classList.remove('glass-theme');
       }
 
-      // Apply font
       const fontMap: Record<string, string> = {
         sans: 'Inter, sans-serif',
         serif: 'Crimson Text, serif',
@@ -30,9 +27,9 @@ export function usePreferences() {
         elegant: 'Cormorant Garamond, serif',
         reading: 'Merriweather, serif',
       };
-      
+
       document.documentElement.style.setProperty(
-        '--selected-font', 
+        '--selected-font',
         fontMap[fontFamily] || fontMap.sans
       );
     }
@@ -43,7 +40,7 @@ export function usePreferences() {
 
 export function useUpdatePreferences() {
   return useMutation({
-    mutationFn: async (data: InsertUserPreferences) => {
+    mutationFn: async (data: Partial<InsertUserPreferences>) => {
       return apiRequest('POST', '/api/preferences', data);
     },
     onSuccess: () => {

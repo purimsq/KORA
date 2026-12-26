@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "Szív és erek 3D-ben. Húzd a forgatáshoz, görgess vagy csippents a nagyításhoz, kattints egy érre a kiválasztásához.",
+		"loading_name": "Szív és erek",
+		"sub": "Tanuld meg a szívet és az ereit",
+		"review_hint": "Kattints bármelyik érre, és látod a nevét.",
+		"voice_title": "Hangvezérlés (V), csak angolul. Mondj egy területet, például „heart”, „left arm”, „head” vagy „whole body”.",
+		"layer_2": "Artériák",
+		"layer_3": "Billentyűk",
+		"layer_1_title": "Artériák, vénák és a szív",
+		"layer_2_title": "A vénák elrejtése: az artériák és a szív fala",
+		"layer_3_title": "Az erek és a szívfal elrejtése: a billentyűk és a szemölcsizmok belül",
+		"xray_title": "Láss át mindenen, és kattints az alatta lévő érre (X)",
+		"peel_title": "Kattints egy érre, hogy elrejtsd, és lásd, mi fut alatta. A Shift-kattintás ugyanezt teszi.",
+		"bones_title": "A csontváz és az agy mutatása vagy elrejtése, amelyeken az erek áthaladnak (B)",
+		"view_hint_narrow": "A nagyítás csak a kamerát mozgatja, a kvíz megy tovább. A Röntgennel bármin át rákoppinthatsz egy érre. A Rejtés elrejti a megkoppintott eret.",
+		"bones": "Erek",
+		"set_names": "Fő 81",
+		"set_all": "Mind a 250",
+		"set_hint_names": "Az a 81 rész, amelyet az anatómiakurzusok név szerint tanítanak: az üregek és a billentyűk, a nagyerek, valamint a fej, a törzs és a végtagok fő artériái és vénái. Egy ér bármelyik ága az érnek számít.",
+		"set_hint_all": "A modell minden ere, ága és billentyűvitorlája, összesen 250, egyenként kérdezve.",
+		"find_bone": "Ér keresése",
+		"search_ph": "pl. aorta, jugularis, femoralis",
+		"what_all": "A váltás erre: Mind a 250",
+		"what_names": "A váltás erre: Fő 81",
+		"ctx_cns": "Ez: {name}. A Brain Atlasban megvannak a részei.",
+		"ctx_organ": "Ez: {name}. Nem tartozik az erek közé.",
+		"ctx_other": "Ez nem tartozik az erek közé.",
+		"thats_the_reveal": "Ez: {name}. Kattints a világító részre.",
+		"zoom_heart": "Szív",
+		"zoom_brain": "Agy",
+		"zoom_thigh": "Comb",
+		"zoom_face": "Arc",
+		"one_hand": [
+			"Bal alkar és kéz",
+			"Jobb alkar és kéz"
+		],
+		"voice_listening": "Figyelek… mondd: „heart”, „left arm”, „head”, „whole body”",
+		"study_meta": "{i}/{n} · ← → a lépkedéshez, kattints bármelyik érre, Esc a törléshez",
+		"peek_meta": "Nincs a fő sorban: állítsd az Ereket Mind a 250-re, ha ezt is kérdezze · ← → vissza a listához",
+		"no_bones": "Ebben a választásban nincs ér",
+		"reveal_eyebrow": "Itt van. Kattints a világító részre",
+		"hint_study": "Lépkedj végig az ereken a nyilakkal, vagy kattints bármelyikre, és látod a nevét, honnan ered és mit lát el vagy honnan gyűjt. Az Esc törli a kijelölést. Pontozás nélkül.",
+		"hint_practice": "Találd meg az összes eret. A hibák néhány kérdéssel később visszajönnek, amíg el nem találod őket. A kis erek vékonyak: ha kicsit mellé kattintasz, az is számít. A billentyűk a szívben vannak: használd a Röntgent vagy a Billentyűk réteget.",
+		"hint_test": "Minden ér egyszer, időre, segítség nélkül. A legjobb eredményed ebben a böngészőben mentődik.",
+		"hints_hint_on": "A nevek megmondják, mit csinál az ér, például „Arteria radialis (a csuklói pulzus)” és „Vena mediana cubiti (a vérvételi véna a könyökhajlatban)”.",
+		"hints_hint_off": "Csak anatómiai nevek, például „Arteria radialis” és „Vena mediana cubiti”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> nagyítás (újra: bal, majd jobb) · <kbd>Esc</kbd> kijelölés törlése, majd kicsinyítés · <kbd>V</kbd> hangvezérlés · <kbd>L</kbd> rétegek · <kbd>H</kbd> tippek · <kbd>X</kbd> röntgen · <kbd>B</kbd> csontok · <kbd>C</kbd> tiszta nézet · <kbd>R</kbd> nézet visszaállítása",
+		"peel_on": "Rejtés bekapcsolva: az ér, amelyre kattintasz, eltűnik.",
+		"layer_toast": [
+			"Mind: artériák, vénák és a szív",
+			"Artériák és a szív: vénák elrejtve",
+			"Billentyűk: csak a szív belseje"
+		],
+		"drains": "Innen gyűjt:",
+		"receives": "Ide érkezik:",
+		"sends": "Ide pumpál:",
+		"between": "Között:"
+	},
+	"units": {
+		"ra": [
+			"Atrium dextrum (jobb pitvar; a testből érkező kék vért fogadja)",
+			"Atrium dextrum"
+		],
+		"rv": [
+			"Ventriculus dexter (jobb kamra; a tüdőbe pumpál)",
+			"Ventriculus dexter"
+		],
+		"la": [
+			"Atrium sinistrum (bal pitvar; a tüdőből érkező piros vért fogadja)",
+			"Atrium sinistrum"
+		],
+		"lv": [
+			"Ventriculus sinister (bal kamra; az egész testbe pumpál, a legvastagabb fal)",
+			"Ventriculus sinister"
+		],
+		"pap_ant_rv": [
+			"Musculus papillaris anterior ventriculi dextri",
+			"Musculus papillaris anterior ventriculi dextri"
+		],
+		"pap_inf_rv": [
+			"Musculus papillaris inferior ventriculi dextri",
+			"Musculus papillaris inferior ventriculi dextri"
+		],
+		"pap_sept_rv": [
+			"Musculus papillaris septalis ventriculi dextri",
+			"Musculus papillaris septalis ventriculi dextri"
+		],
+		"pap_inf_lv": [
+			"Musculus papillaris inferior ventriculi sinistri",
+			"Musculus papillaris inferior ventriculi sinistri"
+		],
+		"leaflet_lc": [
+			"Valvula coronaria sinistra valvae aortae",
+			"Valvula coronaria sinistra valvae aortae"
+		],
+		"leaflet_rc": [
+			"Valvula coronaria dextra valvae aortae",
+			"Valvula coronaria dextra valvae aortae"
+		],
+		"leaflet_nc": [
+			"Valvula non coronaria valvae aortae (a hátsó)",
+			"Valvula non coronaria valvae aortae"
+		],
+		"pv_ant": [
+			"Valvula semilunaris anterior valvae trunci pulmonalis",
+			"Valvula semilunaris anterior valvae trunci pulmonalis"
+		],
+		"pv_left": [
+			"Valvula semilunaris sinistra valvae trunci pulmonalis",
+			"Valvula semilunaris sinistra valvae trunci pulmonalis"
+		],
+		"pv_right": [
+			"Valvula semilunaris dextra valvae trunci pulmonalis",
+			"Valvula semilunaris dextra valvae trunci pulmonalis"
+		],
+		"tri_septal": [
+			"Cuspis septalis valvae tricuspidalis",
+			"Cuspis septalis valvae tricuspidalis"
+		],
+		"tri_inf": [
+			"Cuspis inferior valvae tricuspidalis",
+			"Cuspis inferior valvae tricuspidalis"
+		],
+		"mitral_post": [
+			"Cuspis posterior valvae mitralis",
+			"Cuspis posterior valvae mitralis"
+		],
+		"lca_main": [
+			"Arteria coronaria sinistra (a bal főtörzs)",
+			"Arteria coronaria sinistra"
+		],
+		"lad": [
+			"Ramus interventricularis anterior (LAD, az „özvegycsináló”)",
+			"Ramus interventricularis anterior"
+		],
+		"cx": [
+			"Ramus circumflexus arteriae coronariae sinistrae (a szív bal oldala körül fut)",
+			"Ramus circumflexus arteriae coronariae sinistrae"
+		],
+		"rca": [
+			"Arteria coronaria dextra (jobb oldal és alsó felszín; a szív ingerképzője)",
+			"Arteria coronaria dextra"
+		],
+		"coronary_sinus": [
+			"Sinus coronarius (a szív saját vénás vérét gyűjti a jobb pitvarba)",
+			"Sinus coronarius"
+		],
+		"great_cardiac_v": [
+			"Vena cardiaca magna (a LAD-dal fut, majd hátra kanyarodik)",
+			"Vena cardiaca magna"
+		],
+		"middle_cardiac_v": [
+			"Vena cardiaca media (a kamrák közötti hátsó barázda)",
+			"Vena cardiaca media"
+		],
+		"inf_lv_v": [
+			"Vena ventriculi sinistri inferior (hátsó véna)",
+			"Vena ventriculi sinistri inferior"
+		],
+		"asc_aorta": [
+			"Pars ascendens aortae (az első szakasz; itt erednek a koszorúerek)",
+			"Pars ascendens aortae"
+		],
+		"aortic_arch": [
+			"Arcus aortae (aortaív; itt ered a fejhez és a karokhoz menő három ág)",
+			"Arcus aortae"
+		],
+		"pulmonary_trunk": [
+			"Truncus pulmonalis (tüdőverőértörzs; kék vér a jobb kamrából, jobbra és balra oszlik)",
+			"Truncus pulmonalis"
+		],
+		"pulm_artery": [
+			"Arteria pulmonalis (tüdőnként egy)",
+			"Arteria pulmonalis"
+		],
+		"lobar_pa": [
+			"Arteriae lobares pulmonis dextri (felső, középső, alsó)",
+			"Arteriae lobares pulmonis dextri"
+		],
+		"segmental_pa": [
+			"Arteriae segmentales pulmonis (tüdőszegmentumonként egy)",
+			"Arteriae segmentales pulmonis"
+		],
+		"sup_pv": [
+			"Vena pulmonalis superior"
+		],
+		"inf_pv": [
+			"Vena pulmonalis inferior"
+		],
+		"segmental_pv": [
+			"Venae segmentales pulmonis (tüdőszegmentumonként egy)",
+			"Venae segmentales pulmonis"
+		],
+		"svc": [
+			"Vena cava superior (felső üres véna; a fejből és a karokból hozza vissza a vért)",
+			"Vena cava superior"
+		],
+		"ivc": [
+			"Vena cava inferior (alsó üres véna; a rekeszizom alól hozza vissza a vért)",
+			"Vena cava inferior"
+		],
+		"common_carotid": [
+			"Arteria carotis communis (a nyaki pulzus)",
+			"Arteria carotis communis"
+		],
+		"ext_carotid": [
+			"Arteria carotis externa (arc, fejbőr, állkapocs)",
+			"Arteria carotis externa"
+		],
+		"int_carotid": [
+			"Arteria carotis interna (az agyhoz és a szemhez; a nyakon nincs ága)",
+			"Arteria carotis interna"
+		],
+		"vertebral_a": [
+			"Arteria vertebralis (a nyakcsigolyák lyukain át fel az agyhoz)",
+			"Arteria vertebralis"
+		],
+		"asc_pharyngeal": [
+			"Arteria pharyngea ascendens (garat; a fejverőér legvékonyabb ága)",
+			"Arteria pharyngea ascendens"
+		],
+		"thyrocervical_trunk": [
+			"Truncus thyrocervicalis (rövid törzs a kulcscsont alatti artériából)",
+			"Truncus thyrocervicalis"
+		],
+		"inferior_thyroid": [
+			"Arteria thyroidea inferior (pajzsmirigy és mellékpajzsmirigyek)",
+			"Arteria thyroidea inferior"
+		],
+		"transverse_cervical": [
+			"Arteria transversa colli (át a nyakon a csuklyásizomhoz)",
+			"Arteria transversa colli"
+		],
+		"costocervical": [
+			"Truncus costocervicalis (a mély nyakizmok és a felső két bordaköz)",
+			"Truncus costocervicalis"
+		],
+		"int_jugular": [
+			"Vena jugularis interna (belső torkolati véna; az agy fő elvezetése, a fejverőér mellett)",
+			"Vena jugularis interna"
+		],
+		"ext_jugular": [
+			"Vena jugularis externa (külső torkolati véna; ami a nyak oldalán látszik)",
+			"Vena jugularis externa"
+		],
+		"ant_jugular": [
+			"Vena jugularis anterior (a nyak elülső oldala)",
+			"Vena jugularis anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebralis (az arteria vertebralisszal)",
+			"Vena vertebralis"
+		],
+		"sup_thyroid_v": [
+			"Vena thyroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingualis (a nyelv)",
+			"Vena lingualis"
+		],
+		"facial_a_trunk": [
+			"Arteria facialis (az állkapcson tapintható, a rágóizom előtt)",
+			"Arteria facialis"
+		],
+		"labial_a": [
+			"Arteriae labiales (az ajkak)",
+			"Arteriae labiales"
+		],
+		"angular_a": [
+			"Arteria angularis (az arteria facialis vége, az orr és a szem mellett)",
+			"Arteria angularis"
+		],
+		"submental_a": [
+			"Arteria submentalis (az áll alatt)",
+			"Arteria submentalis"
+		],
+		"stemporal_trunk": [
+			"Arteria temporalis superficialis (a halánték fölött; a fül előtt tapintható)",
+			"Arteria temporalis superficialis"
+		],
+		"frontal_branch": [
+			"Ramus frontalis arteriae temporalis superficialis (homlok)",
+			"Ramus frontalis arteriae temporalis superficialis"
+		],
+		"transverse_facial": [
+			"Arteria transversa faciei (az arcon át, a járomcsont alatt)",
+			"Arteria transversa faciei"
+		],
+		"occipital_a": [
+			"Arteria occipitalis (a fejbőr hátsó része)",
+			"Arteria occipitalis"
+		],
+		"maxillary_trunk": [
+			"Arteria maxillaris (az állkapocsízület mögött, a mély arcba)",
+			"Arteria maxillaris"
+		],
+		"inferior_alveolar": [
+			"Arteria alveolaris inferior (az állkapcson át az alsó fogakhoz és az állhoz)",
+			"Arteria alveolaris inferior"
+		],
+		"deep_temporal": [
+			"Arteriae temporales profundae (a halántékizom)",
+			"Arteriae temporales profundae"
+		],
+		"buccal_a": [
+			"Arteria buccalis (az arc)",
+			"Arteria buccalis"
+		],
+		"post_sup_alveolar": [
+			"Arteria alveolaris superior posterior (felső hátsó fogak)",
+			"Arteria alveolaris superior posterior"
+		],
+		"infraorbital": [
+			"Arteria infraorbitalis (arc és felső elülső fogak)",
+			"Arteria infraorbitalis"
+		],
+		"palatine_a": [
+			"Arteriae palatinae (a szájpad)",
+			"Arteriae palatinae"
+		],
+		"sphenopalatine": [
+			"Arteria sphenopalatina (az orr; az orrvérzés artériája)",
+			"Arteria sphenopalatina"
+		],
+		"pterygoid_canal_a": [
+			"Arteria canalis pterygoidei",
+			"Arteria canalis pterygoidei"
+		],
+		"middle_meningeal": [
+			"Arteria meningea media (a kemény agyhártya; halántéktáji koponyatörésben szakad)",
+			"Arteria meningea media"
+		],
+		"ophthalmic_trunk": [
+			"Arteria ophthalmica (az arteria carotis interna első ága, a szemüregbe)",
+			"Arteria ophthalmica"
+		],
+		"central_retinal": [
+			"Arteria centralis retinae (a recehártya egyetlen ellátója)",
+			"Arteria centralis retinae"
+		],
+		"ciliary_a": [
+			"Arteriae ciliares (a szemgolyó fala)",
+			"Arteriae ciliares"
+		],
+		"lacrimal_a": [
+			"Arteria lacrimalis (a könnymirigy)",
+			"Arteria lacrimalis"
+		],
+		"ethmoidal_a": [
+			"Arteriae ethmoidales (az orr teteje)",
+			"Arteriae ethmoidales"
+		],
+		"supraorbital_a": [
+			"Arteria supraorbitalis (homlok, a szemüreg fölött kilépve)",
+			"Arteria supraorbitalis"
+		],
+		"supratrochlear_a": [
+			"Arteria supratrochlearis (homlok, a középvonal közelében)",
+			"Arteria supratrochlearis"
+		],
+		"facial_v_trunk": [
+			"Vena facialis (az arteria facialist követi, billentyűk nélkül)",
+			"Vena facialis"
+		],
+		"angular_v": [
+			"Vena angularis (a belső szemzug; összeköttetés a sinus cavernosusszal)",
+			"Vena angularis"
+		],
+		"labial_v": [
+			"Venae labiales (az ajkak)",
+			"Venae labiales"
+		],
+		"submental_v": [
+			"Vena submentalis (az áll alatt)",
+			"Vena submentalis"
+		],
+		"retromandibular_v": [
+			"Vena retromandibularis (az állkapocs mögött, a fültőmirigyben)",
+			"Vena retromandibularis"
+		],
+		"stemporal_v": [
+			"Venae temporales superficiales (a halánték)",
+			"Venae temporales superficiales"
+		],
+		"maxillary_v": [
+			"Venae maxillares (a mély arc)",
+			"Venae maxillares"
+		],
+		"occipital_v": [
+			"Vena occipitalis (a fejbőr hátsó része)",
+			"Vena occipitalis"
+		],
+		"post_auricular_v": [
+			"Vena auricularis posterior (a fül mögött)",
+			"Vena auricularis posterior"
+		],
+		"ophthalmic_v": [
+			"Venae ophthalmicae (a szemüregből a sinus cavernosusba)",
+			"Venae ophthalmicae"
+		],
+		"basilar": [
+			"Arteria basilaris (a két arteria vertebralis egyesülése, a híd alatt fut)",
+			"Arteria basilaris"
+		],
+		"pontine_branches": [
+			"Arteriae pontis (apró ágak a hídba)",
+			"Arteriae pontis"
+		],
+		"aca_trunk": [
+			"Arteria cerebri anterior (előre és fel a féltekék között)",
+			"Arteria cerebri anterior"
+		],
+		"pericallosal": [
+			"Arteria pericallosa (a kérgestest tetején végig)",
+			"Arteria pericallosa"
+		],
+		"callosomarginal": [
+			"Arteria callosomarginalis (a homloklebeny belső felszíne)",
+			"Arteria callosomarginalis"
+		],
+		"orbitofrontal_a": [
+			"Rami orbitofrontales arteriae cerebri anterioris (a homloklebeny alsó felszíne)",
+			"Rami orbitofrontales arteriae cerebri anterioris"
+		],
+		"acom": [
+			"Arteria communicans anterior (rövid összeköttetés a két elülső agyi artéria között; az aneurizma leggyakoribb helye)",
+			"Arteria communicans anterior"
+		],
+		"mca_m1": [
+			"Pars sphenoidalis arteriae cerebri mediae (M1, a törzs, ki a Sylvius-árokig)",
+			"Pars sphenoidalis arteriae cerebri mediae (M1)"
+		],
+		"mca_m2": [
+			"Pars insularis arteriae cerebri mediae (M2, az insula ágai, mélyen a Sylvius-árokban)",
+			"Pars insularis arteriae cerebri mediae (M2)"
+		],
+		"mca_m3": [
+			"Pars terminalis arteriae cerebri mediae (M3, az árokból ki a felszínre)",
+			"Pars terminalis arteriae cerebri mediae (M3)"
+		],
+		"mca_cortical": [
+			"Rami corticales arteriae cerebri mediae (homlok-, fali és halántéki)",
+			"Rami corticales arteriae cerebri mediae"
+		],
+		"striate": [
+			"Arteriae centrales anterolaterales (apró mély ágak; magas vérnyomásban ezek véreznek)",
+			"Arteriae centrales anterolaterales"
+		],
+		"pca_trunk": [
+			"Arteria cerebri posterior (a középagy körül az agy hátsó részéhez)",
+			"Arteria cerebri posterior"
+		],
+		"pca_branches": [
+			"Rami occipitales arteriae cerebri posterioris (a látókéreg)",
+			"Rami occipitales arteriae cerebri posterioris"
+		],
+		"pcom": [
+			"Arteria communicans posterior (összeköti a carotis- és a basilaris-rendszert)",
+			"Arteria communicans posterior"
+		],
+		"sca": [
+			"Arteria superior cerebelli (a kisagy teteje)",
+			"Arteria superior cerebelli"
+		],
+		"aica": [
+			"Arteria inferior anterior cerebelli (AICA; a kisagy elülső alsó része, a belső fül)",
+			"Arteria inferior anterior cerebelli"
+		],
+		"pica": [
+			"Arteria inferior posterior cerebelli (PICA; a kisagy hátsó része és a nyúltvelő oldala)",
+			"Arteria inferior posterior cerebelli"
+		],
+		"ant_spinal": [
+			"Arteria spinalis anterior (végig a gerincvelő elülső oldalán)",
+			"Arteria spinalis anterior"
+		],
+		"sss": [
+			"Sinus sagittalis superior (a koponyatetőn végig, elölről hátra)",
+			"Sinus sagittalis superior"
+		],
+		"iss": [
+			"Sinus sagittalis inferior (a falx alsó széle)",
+			"Sinus sagittalis inferior"
+		],
+		"straight_sinus": [
+			"Sinus rectus (az alsó sagittalis sinust köti össze a koponya hátsó részével)",
+			"Sinus rectus"
+		],
+		"transverse_sinus": [
+			"Sinus transversus (oldalirányban a koponya hátsó részén)",
+			"Sinus transversus"
+		],
+		"sigmoid_sinus": [
+			"Sinus sigmoideus (S alakú kanyar le a belső torkolati vénáig)",
+			"Sinus sigmoideus"
+		],
+		"cavernous_sinus": [
+			"Sinus cavernosus (az agyalapi mirigy mellett; a fejverőér és a szem idegei futnak át rajta)",
+			"Sinus cavernosus"
+		],
+		"intercavernous": [
+			"Sinus intercavernosi (a két sinus cavernosust kötik össze az agyalapi mirigy körül)",
+			"Sinus intercavernosi"
+		],
+		"petrosal_sinuses": [
+			"Sinus petrosi (a sziklacsont mentén)",
+			"Sinus petrosi"
+		],
+		"occipital_sinus": [
+			"Sinus occipitalis (kicsi, a koponyaalap hátsó részén)",
+			"Sinus occipitalis"
+		],
+		"basilar_plexus": [
+			"Plexus basilaris (hálózat a cliviuson)",
+			"Plexus basilaris"
+		],
+		"brachiocephalic_trunk": [
+			"Truncus brachiocephalicus (az aortaív első ága; a jobb karhoz és a fej jobb oldalához)",
+			"Truncus brachiocephalicus"
+		],
+		"subclavian_a": [
+			"Arteria subclavia (a kulcscsont alatt, a kar felé)",
+			"Arteria subclavia"
+		],
+		"thoracic_aorta": [
+			"Pars thoracica aortae (a mellkasi leszálló aorta, a gerinctől balra)",
+			"Pars thoracica aortae"
+		],
+		"post_intercostal_a": [
+			"Arteriae intercostales posteriores (az aortából, minden borda alatt egy)",
+			"Arteriae intercostales posteriores"
+		],
+		"sup_phrenic_a": [
+			"Arteriae phrenicae superiores (a rekeszizom felső felszíne)",
+			"Arteriae phrenicae superiores"
+		],
+		"int_thoracic_trunk": [
+			"Arteria thoracica interna (le a mellkasfal belső oldalán, a szegycsont mellett)",
+			"Arteria thoracica interna"
+		],
+		"sup_epigastric_a": [
+			"Arteria epigastrica superior (az egyenes hasizom hüvelyébe)",
+			"Arteria epigastrica superior"
+		],
+		"musculophrenic_a": [
+			"Arteria musculophrenica (a bordaív mentén a rekeszizomhoz)",
+			"Arteria musculophrenica"
+		],
+		"brachiocephalic_v": [
+			"Vena brachiocephalica (torkolati és kulcscsont alatti véna; ketten együtt adják a felső üres vénát)",
+			"Vena brachiocephalica"
+		],
+		"subclavian_v": [
+			"Vena subclavia (a kar vére, a kulcscsont alatt)",
+			"Vena subclavia"
+		],
+		"azygos_v": [
+			"Vena azygos (fel a gerinc jobb oldalán a felső üres vénába)",
+			"Vena azygos"
+		],
+		"hemiazygos_v": [
+			"Vena hemiazygos (bal oldal, alsó mellkas)",
+			"Vena hemiazygos"
+		],
+		"acc_hemiazygos_v": [
+			"Vena hemiazygos accessoria (bal oldal, felső mellkas)",
+			"Vena hemiazygos accessoria"
+		],
+		"sup_intercostal_v": [
+			"Vena intercostalis superior (a felső bordaközök)",
+			"Vena intercostalis superior"
+		],
+		"subcostal_v": [
+			"Vena subcostalis (az utolsó borda alatt)",
+			"Vena subcostalis"
+		],
+		"asc_lumbar_v": [
+			"Vena lumbalis ascendens (az ágyéki vénákat köti össze az azygos-rendszerrel)",
+			"Vena lumbalis ascendens"
+		],
+		"int_thoracic_v": [
+			"Venae thoracicae internae (az artériával, a vena brachiocephalicába)",
+			"Venae thoracicae internae"
+		],
+		"sup_phrenic_v": [
+			"Vena phrenica superior dextra"
+		],
+		"abdominal_aorta": [
+			"Pars abdominalis aortae (hasi aorta; a rekeszizomtól az L4-nél lévő oszlásáig)",
+			"Pars abdominalis aortae"
+		],
+		"celiac_trunk": [
+			"Truncus coeliacus (rövid, széles; az első páratlan ág, a T12-nél)",
+			"Truncus coeliacus"
+		],
+		"left_gastric": [
+			"Arteria gastrica sinistra (a gyomor kis görbülete)",
+			"Arteria gastrica sinistra"
+		],
+		"splenic_a": [
+			"Arteria splenica (a hasnyálmirigy mentén kanyarog a lépig)",
+			"Arteria splenica"
+		],
+		"hepatic_a": [
+			"Arteriae hepaticae (a máj)",
+			"Arteriae hepaticae"
+		],
+		"gastroduodenal": [
+			"Arteria gastroduodenalis (a patkóbél mögött; a fekély kimarhatja)",
+			"Arteria gastroduodenalis"
+		],
+		"sma_trunk": [
+			"Arteria mesenterica superior (az L1-nél, legyezőként szétterül a bélfodorban)",
+			"Arteria mesenterica superior"
+		],
+		"ileocolic": [
+			"Arteria ileocolica (vakbél, féregnyúlvány, a csípőbél vége)",
+			"Arteria ileocolica"
+		],
+		"right_colic": [
+			"Arteria colica dextra (felszálló vastagbél)",
+			"Arteria colica dextra"
+		],
+		"middle_colic": [
+			"Arteria colica media (haránt vastagbél)",
+			"Arteria colica media"
+		],
+		"inf_pancreaticoduodenal": [
+			"Arteriae pancreaticoduodenales inferiores (a hasnyálmirigy feje és a patkóbél)",
+			"Arteriae pancreaticoduodenales inferiores"
+		],
+		"ima_trunk": [
+			"Arteria mesenterica inferior (az L3-nál, a bal vastagbélhez)",
+			"Arteria mesenterica inferior"
+		],
+		"left_colic": [
+			"Arteria colica sinistra (leszálló vastagbél)",
+			"Arteria colica sinistra"
+		],
+		"sigmoid_a": [
+			"Arteriae sigmoideae (szigmabél)",
+			"Arteriae sigmoideae"
+		],
+		"sup_rectal": [
+			"Arteria rectalis superior (az arteria mesenterica inferior vége; a végbél)",
+			"Arteria rectalis superior"
+		],
+		"marginal_a": [
+			"Arteria marginalis coli (Drummond-féle; a vastagbél mentén összeköti az összes colica artériát)",
+			"Arteria marginalis coli"
+		],
+		"renal_a_trunk": [
+			"Arteria renalis (a jobb az alsó üres véna mögött halad)",
+			"Arteria renalis"
+		],
+		"renal_divisions": [
+			"Rami arteriae renalis",
+			"Rami arteriae renalis"
+		],
+		"intrarenal_a": [
+			"Arteriae intrarenales (szegmentális és interlobaris, a vesében)",
+			"Arteriae intrarenales"
+		],
+		"gonadal_a": [
+			"Arteria testicularis (ivarmirigy-artéria; hosszú, közvetlenül az aortából)",
+			"Arteria testicularis"
+		],
+		"inf_suprarenal": [
+			"Arteria suprarenalis inferior (mellékvese, a veseartériából)",
+			"Arteria suprarenalis inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteria phrenica inferior (a rekeszizom alsó felszíne)",
+			"Arteria phrenica inferior"
+		],
+		"lumbar_a": [
+			"Arteriae lumbales (négy pár az aorta hátsó faláról)",
+			"Arteriae lumbales"
+		],
+		"renal_v": [
+			"Vena renalis (a bal hosszú, és az arteria mesenterica superior alatt keresztez)",
+			"Vena renalis"
+		],
+		"intrarenal_v": [
+			"Venae intrarenales (a vesében)",
+			"Venae intrarenales"
+		],
+		"hepatic_v": [
+			"Venae hepaticae (a májat az alsó üres vénába vezeti, közvetlenül a rekeszizom alatt)",
+			"Venae hepaticae"
+		],
+		"gonadal_v": [
+			"Vena testicularis (ivarmirigy-véna; a bal a vesevénába ömlik)",
+			"Vena testicularis"
+		],
+		"lumbar_v": [
+			"Venae lumbales (az alsó üres vénába)",
+			"Venae lumbales"
+		],
+		"portal_v": [
+			"Vena portae hepatis (a belek összes vére, a májba)",
+			"Vena portae hepatis"
+		],
+		"smv": [
+			"Vena mesenterica superior (vékonybél és jobb vastagbél)",
+			"Vena mesenterica superior"
+		],
+		"splenic_v": [
+			"Vena splenica (a hasnyálmirigy mögött, a vena mesenterica superiorral egyesülve adja a kapuvénát)",
+			"Vena splenica"
+		],
+		"imv": [
+			"Vena mesenterica inferior (bal vastagbél, a lépvénába)",
+			"Vena mesenterica inferior"
+		],
+		"portal_tribs": [
+			"Radices venae portae hepatis (colica, sigmoidea és gastroomentalis vénák)",
+			"Radices venae portae hepatis"
+		],
+		"common_iliac_a": [
+			"Arteria iliaca communis (az aorta két végága)",
+			"Arteria iliaca communis"
+		],
+		"external_iliac_a": [
+			"Arteria iliaca externa (a medencebemenet mentén; combartériaként folytatódik)",
+			"Arteria iliaca externa"
+		],
+		"int_iliac_trunk": [
+			"Arteria iliaca interna (a medencébe; elülső és hátsó törzs)",
+			"Arteria iliaca interna"
+		],
+		"sup_gluteal_a": [
+			"Arteria glutea superior (ki a nagy ülőcsonti bevágáson át a farhoz)",
+			"Arteria glutea superior"
+		],
+		"inf_gluteal_a": [
+			"Arteria glutea inferior (a far alsó része)",
+			"Arteria glutea inferior"
+		],
+		"obturator_a": [
+			"Arteria obturatoria (a canalis obturatoriuson át a comb belső oldalához)",
+			"Arteria obturatoria"
+		],
+		"int_pudendal_a": [
+			"Arteria pudenda interna (a gát és a nemi szervek)",
+			"Arteria pudenda interna"
+		],
+		"iliolumbar_a": [
+			"Arteria iliolumbalis (vissza fel a csípőárokhoz és a derékhoz)",
+			"Arteria iliolumbalis"
+		],
+		"penile_a": [
+			"Arteriae penis (dorsalis és mély)",
+			"Arteriae penis"
+		],
+		"inf_epigastric_a": [
+			"Arteria epigastrica inferior (fel az egyenes hasizom mögött; a sérv tájékozódási pontja)",
+			"Arteria epigastrica inferior"
+		],
+		"median_sacral": [
+			"Arteria sacralis mediana (az aorta „farka”, le a keresztcsonton)",
+			"Arteria sacralis mediana"
+		],
+		"common_iliac_v": [
+			"Vena iliaca communis (ketten az L5-nél egyesülve adják az alsó üres vénát)",
+			"Vena iliaca communis"
+		],
+		"external_iliac_v": [
+			"Vena iliaca externa (a combvéna folytatása a medencében)",
+			"Vena iliaca externa"
+		],
+		"int_iliac_v_trunk": [
+			"Vena iliaca interna (a medencét vezeti el)",
+			"Vena iliaca interna"
+		],
+		"gluteal_v": [
+			"Venae gluteae (a far)",
+			"Venae gluteae"
+		],
+		"int_pudendal_v": [
+			"Vena pudenda interna (a gát)",
+			"Vena pudenda interna"
+		],
+		"lateral_sacral_v": [
+			"Venae sacrales laterales (a keresztcsont elülső felszíne)",
+			"Venae sacrales laterales"
+		],
+		"iliolumbar_v": [
+			"Vena iliolumbalis"
+		],
+		"penile_v": [
+			"Venae dorsales penis (mély és felületes)",
+			"Venae dorsales penis"
+		],
+		"inf_epigastric_v": [
+			"Vena epigastrica inferior"
+		],
+		"axillary_trunk": [
+			"Arteria axillaris (a kulcscsont alatti artéria új neve az első bordánál, át a hónaljon)",
+			"Arteria axillaris"
+		],
+		"thoracoacromial": [
+			"Arteria thoracoacromialis (rövid törzs a mell- és vállizmokhoz)",
+			"Arteria thoracoacromialis"
+		],
+		"lateral_thoracic_a": [
+			"Arteria thoracica lateralis (le a mellkas oldalán; az emlő)",
+			"Arteria thoracica lateralis"
+		],
+		"subscapular_a": [
+			"Arteria subscapularis (circumflexa scapulae és thoracodorsalis ágaival)",
+			"Arteria subscapularis"
+		],
+		"circumflex_humeral": [
+			"Arteriae circumflexae humeri (a felkarcsont nyaka körül)",
+			"Arteriae circumflexae humeri"
+		],
+		"suprascapular_a": [
+			"Arteria suprascapularis (a lapockai bevágás fölött a lapocka izmaihoz)",
+			"Arteria suprascapularis"
+		],
+		"brachial_trunk": [
+			"Arteria brachialis (a felkar belső oldala, a könyökhajlatban tapintható)",
+			"Arteria brachialis"
+		],
+		"deep_brachial": [
+			"Arteria profunda brachii (profunda brachii; a nervus radialisszal csavarodik hátra)",
+			"Arteria profunda brachii"
+		],
+		"collateral_a": [
+			"Arteriae collaterales brachii (az ízület körüli érhálózat)",
+			"Arteriae collaterales brachii"
+		],
+		"cephalic_v": [
+			"Vena cephalica (a kar külső oldala, a barázdában fel a vállig)",
+			"Vena cephalica"
+		],
+		"basilic_v": [
+			"Vena basilica (a kar belső oldala; hónaljvénaként folytatódik)",
+			"Vena basilica"
+		],
+		"median_cubital": [
+			"Vena mediana cubiti (a vérvételi véna a könyökhajlatban)",
+			"Vena mediana cubiti"
+		],
+		"axillary_v": [
+			"Vena axillaris (a hónalj; kulcscsont alatti vénaként folytatódik)",
+			"Vena axillaris"
+		],
+		"brachial_v": [
+			"Venae brachiales (páros, az artéria két oldalán)",
+			"Venae brachiales"
+		],
+		"circumflex_humeral_v": [
+			"Venae circumflexae humeri"
+		],
+		"subscapular_v": [
+			"Vena subscapularis (az arteria circumflexa scapulae-vel és a thoracodorsalisszal)",
+			"Vena subscapularis"
+		],
+		"lateral_thoracic_v": [
+			"Vena thoracica lateralis"
+		],
+		"suprascapular_v": [
+			"Vena suprascapularis (a lapocka fölött)",
+			"Vena suprascapularis"
+		],
+		"radial_trunk": [
+			"Arteria radialis (az alkar hüvelykujj felőli oldala; a csuklón tapintható)",
+			"Arteria radialis"
+		],
+		"palmar_carpal_r": [
+			"Ramus carpalis palmaris arteriae radialis",
+			"Ramus carpalis palmaris arteriae radialis"
+		],
+		"dorsal_carpal_arch": [
+			"Rete carpale dorsale (érhálózat a kézháton, a csuklónál)",
+			"Rete carpale dorsale"
+		],
+		"deep_palmar_arch": [
+			"Arcus palmaris profundus (főleg az arteria radialisból, az inak alatt)",
+			"Arcus palmaris profundus"
+		],
+		"ulnar_trunk": [
+			"Arteria ulnaris (az alkar kisujj felőli oldala)",
+			"Arteria ulnaris"
+		],
+		"ulnar_recurrent": [
+			"Arteria recurrens ulnaris (vissza fel a könyökhöz)",
+			"Arteria recurrens ulnaris"
+		],
+		"common_interosseous": [
+			"Arteria interossea communis (rövid, az ulnarisból)",
+			"Arteria interossea communis"
+		],
+		"post_interosseous": [
+			"Arteria interossea posterior (az alkar hátsó oldala)",
+			"Arteria interossea posterior"
+		],
+		"dorsal_carpal_u": [
+			"Ramus carpalis dorsalis arteriae ulnaris",
+			"Ramus carpalis dorsalis arteriae ulnaris"
+		],
+		"superficial_palmar_arch": [
+			"Arcus palmaris superficialis (főleg az arteria ulnarisból, közvetlenül a tenyér alatt)",
+			"Arcus palmaris superficialis"
+		],
+		"digital_a_hand": [
+			"Arteriae digitales manus (minden ujj mindkét oldalán)",
+			"Arteriae digitales manus"
+		],
+		"forearm_deep_v": [
+			"Venae radiales et ulnares (mély, páros, az artériákkal)",
+			"Venae radiales et ulnares"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana antebrachii (az alkar elülső oldalának közepe)",
+			"Vena mediana antebrachii"
+		],
+		"dorsal_venous_network": [
+			"Rete venosum dorsale manus (ahol a vena cephalica és basilica kezdődik)",
+			"Rete venosum dorsale manus"
+		],
+		"palmar_venous": [
+			"Arcus venosi palmares (az artériás ívekkel)",
+			"Arcus venosi palmares"
+		],
+		"femoral_trunk": [
+			"Arteria femoralis (az arteria iliaca externa új neve a lágyékszalag alatt)",
+			"Arteria femoralis"
+		],
+		"deep_femoral": [
+			"Arteria profunda femoris (profunda femoris; a combizmok nagy része)",
+			"Arteria profunda femoris"
+		],
+		"circumflex_femoral": [
+			"Arteriae circumflexae femoris (a combnyak körül; a belső táplálja a combfejet)",
+			"Arteriae circumflexae femoris"
+		],
+		"perforating_a": [
+			"Arteriae perforantes (az adductor magnuson át a combhajlítókhoz)",
+			"Arteriae perforantes"
+		],
+		"superficial_femoral_br": [
+			"Rami superficiales arteriae femoralis (epigastrica és pudenda externa)",
+			"Rami superficiales arteriae femoralis"
+		],
+		"femoral_v": [
+			"Vena femoralis (a lágyékban, a combartéria belső oldalán)",
+			"Vena femoralis"
+		],
+		"deep_femoral_v": [
+			"Vena profunda femoris",
+			"Vena profunda femoris"
+		],
+		"great_saphenous": [
+			"Vena saphena magna (a láb belső oldala, a bokától a lágyékig; a leghosszabb véna, graftként használják)",
+			"Vena saphena magna"
+		],
+		"circumflex_femoral_v": [
+			"Venae circumflexae femoris"
+		],
+		"external_pudendal_v": [
+			"Venae pudendae externae (a vena saphena magnába)",
+			"Venae pudendae externae"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigastrica superficialis (az alhas bőre, a vena saphena magnába)",
+			"Vena epigastrica superficialis"
+		],
+		"perforating_v": [
+			"Venae perforantes (a felületes vénákat a mélyekkel kötik össze)",
+			"Venae perforantes"
+		],
+		"popliteal_a": [
+			"Arteria poplitea (a térd mögött; a térdhajlat legmélyebb képlete)",
+			"Arteria poplitea"
+		],
+		"genicular_a": [
+			"Arteriae geniculares (a térd körüli érhálózat)",
+			"Arteriae geniculares"
+		],
+		"anterior_tibial": [
+			"Arteria tibialis anterior (a csontközti hártyán át, le a lábszár elülső oldalán)",
+			"Arteria tibialis anterior"
+		],
+		"post_tibial_trunk": [
+			"Arteria tibialis posterior (le a vádli hátsó oldalán, a belső boka mögött)",
+			"Arteria tibialis posterior"
+		],
+		"calcaneal_pt": [
+			"Rami calcanei arteriae tibialis posterioris (a sarok)",
+			"Rami calcanei arteriae tibialis posterioris"
+		],
+		"fibular_a": [
+			"Arteria fibularis (peronealis; a vádli külső oldalán, a szárkapocscsont mellett)",
+			"Arteria fibularis"
+		],
+		"dp_trunk": [
+			"Arteria dorsalis pedis (az arteria tibialis anterior folytatása a lábháton)",
+			"Arteria dorsalis pedis"
+		],
+		"lateral_tarsal": [
+			"Arteria tarsalis lateralis (keresztben a lábháton)",
+			"Arteria tarsalis lateralis"
+		],
+		"arcuate_a": [
+			"Arteria arcuata et arteriae metatarsales dorsales (a lábháttól a lábujjakig)",
+			"Arteria arcuata et arteriae metatarsales dorsales"
+		],
+		"deep_plantar_a": [
+			"Arteria plantaris profunda (az első két lábközépcsont között lebukva zárja a talpi ívet)",
+			"Arteria plantaris profunda"
+		],
+		"medial_plantar_a": [
+			"Arteria plantaris medialis (a talp belső része)",
+			"Arteria plantaris medialis"
+		],
+		"lateral_plantar_a": [
+			"Arteria plantaris lateralis (a talp külső része, majd talpi ívként kanyarodik át)",
+			"Arteria plantaris lateralis"
+		],
+		"plantar_arch": [
+			"Arcus plantaris et arteriae digitales plantares (mélyen a talpban, ki a lábujjakig)",
+			"Arcus plantaris et arteriae digitales plantares"
+		],
+		"popliteal_v": [
+			"Vena poplitea (a térd mögött, az artéria és az ideg között)",
+			"Vena poplitea"
+		],
+		"small_saphenous": [
+			"Vena saphena parva (fel a vádli hátsó oldalán a térdhajlati vénába)",
+			"Vena saphena parva"
+		],
+		"deep_leg_v": [
+			"Venae profundae cruris (tibialis és fibularis, párosan az artériákkal; itt kezdődik a mélyvénás trombózis)",
+			"Venae profundae cruris"
+		],
+		"genicular_v": [
+			"Venae geniculares (a térd körül)",
+			"Venae geniculares"
+		],
+		"dorsal_venous_arch": [
+			"Arcus venosus dorsalis pedis (ahol a vena saphena magna és parva kezdődik)",
+			"Arcus venosus dorsalis pedis"
+		],
+		"plantar_v": [
+			"Venae plantares (a talp pumpája, minden lépésnél összenyomódik)",
+			"Venae plantares"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Atrium dextrum (jobb pitvar; a testből érkező kék vért fogadja)",
+			"Atrium dextrum"
+		],
+		"rv": [
+			"Ventriculus dexter (jobb kamra; a tüdőbe pumpál)",
+			"Ventriculus dexter"
+		],
+		"la": [
+			"Atrium sinistrum (bal pitvar; a tüdőből érkező piros vért fogadja)",
+			"Atrium sinistrum"
+		],
+		"lv": [
+			"Ventriculus sinister (bal kamra; az egész testbe pumpál, a legvastagabb fal)",
+			"Ventriculus sinister"
+		],
+		"papillary": [
+			"Musculi papillares (szemölcsizmok; ínhúrjaikkal zárva tartják a vitorlákat)",
+			"Musculi papillares"
+		],
+		"aortic_valve": [
+			"Valva aortae (aortabillentyű; három zseb, a bal kamrából az aortába)",
+			"Valva aortae"
+		],
+		"pulmonary_valve": [
+			"Valva trunci pulmonalis (pulmonalis billentyű; három zseb, a jobb kamrából a tüdőverőértörzsbe)",
+			"Valva trunci pulmonalis"
+		],
+		"tricuspid": [
+			"Valva tricuspidalis (tricuspidalis billentyű; a jobb pitvar-kamrai billentyű)",
+			"Valva tricuspidalis"
+		],
+		"mitral": [
+			"Valva mitralis (mitralis billentyű; a bal pitvar-kamrai, kéthegyű billentyű)",
+			"Valva mitralis"
+		],
+		"lca": [
+			"Arteria coronaria sinistra (a bal kamra nagy része)",
+			"Arteria coronaria sinistra"
+		],
+		"rca": [
+			"Arteria coronaria dextra (jobb oldal és alsó felszín; a szív ingerképzője)",
+			"Arteria coronaria dextra"
+		],
+		"coronary_sinus": [
+			"Sinus coronarius (a szív saját vénás vérét gyűjti a jobb pitvarba)",
+			"Sinus coronarius"
+		],
+		"cardiac_veins": [
+			"Venae cordis (nagy, középső és alsó)",
+			"Venae cordis"
+		],
+		"asc_aorta": [
+			"Pars ascendens aortae (az első szakasz; itt erednek a koszorúerek)",
+			"Pars ascendens aortae"
+		],
+		"aortic_arch": [
+			"Arcus aortae (aortaív; itt ered a fejhez és a karokhoz menő három ág)",
+			"Arcus aortae"
+		],
+		"pulmonary_trunk": [
+			"Truncus pulmonalis (tüdőverőértörzs; kék vér a jobb kamrából, jobbra és balra oszlik)",
+			"Truncus pulmonalis"
+		],
+		"pulmonary_arteries": [
+			"Arteriae pulmonales (kék vér a tüdőbe)",
+			"Arteriae pulmonales"
+		],
+		"pulmonary_veins": [
+			"Venae pulmonales (tüdővénák; négy, piros vér vissza a bal pitvarba)",
+			"Venae pulmonales"
+		],
+		"svc": [
+			"Vena cava superior (felső üres véna; a fejből és a karokból hozza vissza a vért)",
+			"Vena cava superior"
+		],
+		"ivc": [
+			"Vena cava inferior (alsó üres véna; a rekeszizom alól hozza vissza a vért)",
+			"Vena cava inferior"
+		],
+		"common_carotid": [
+			"Arteria carotis communis (a nyaki pulzus)",
+			"Arteria carotis communis"
+		],
+		"ext_carotid": [
+			"Arteria carotis externa (arc, fejbőr, állkapocs)",
+			"Arteria carotis externa"
+		],
+		"int_carotid": [
+			"Arteria carotis interna (az agyhoz és a szemhez; a nyakon nincs ága)",
+			"Arteria carotis interna"
+		],
+		"vertebral_a": [
+			"Arteria vertebralis (a nyakcsigolyák lyukain át fel az agyhoz)",
+			"Arteria vertebralis"
+		],
+		"asc_pharyngeal": [
+			"Arteria pharyngea ascendens (garat; a fejverőér legvékonyabb ága)",
+			"Arteria pharyngea ascendens"
+		],
+		"thyrocervical": [
+			"Truncus thyrocervicalis",
+			"Truncus thyrocervicalis"
+		],
+		"costocervical": [
+			"Truncus costocervicalis (a mély nyakizmok és a felső két bordaköz)",
+			"Truncus costocervicalis"
+		],
+		"int_jugular": [
+			"Vena jugularis interna (belső torkolati véna; az agy fő elvezetése, a fejverőér mellett)",
+			"Vena jugularis interna"
+		],
+		"ext_jugular": [
+			"Vena jugularis externa (külső torkolati véna; ami a nyak oldalán látszik)",
+			"Vena jugularis externa"
+		],
+		"ant_jugular": [
+			"Vena jugularis anterior (a nyak elülső oldala)",
+			"Vena jugularis anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebralis (az arteria vertebralisszal)",
+			"Vena vertebralis"
+		],
+		"sup_thyroid_v": [
+			"Vena thyroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingualis (a nyelv)",
+			"Vena lingualis"
+		],
+		"facial_a": [
+			"Arteria facialis (az állkapcson át a szemzugig kanyarog)",
+			"Arteria facialis"
+		],
+		"sup_temporal": [
+			"Arteria temporalis superficialis (a fül előtti pulzus)",
+			"Arteria temporalis superficialis"
+		],
+		"occipital_a": [
+			"Arteria occipitalis (a fejbőr hátsó része)",
+			"Arteria occipitalis"
+		],
+		"maxillary": [
+			"Arteria maxillaris (mély arc: állkapocs, fogak, orr, szájpad)",
+			"Arteria maxillaris"
+		],
+		"middle_meningeal": [
+			"Arteria meningea media (a kemény agyhártya; halántéktáji koponyatörésben szakad)",
+			"Arteria meningea media"
+		],
+		"ophthalmic": [
+			"Arteria ophthalmica (a szem és a homlok)",
+			"Arteria ophthalmica"
+		],
+		"facial_v": [
+			"Vena facialis (az arcot a belső torkolati vénába vezeti)",
+			"Vena facialis"
+		],
+		"retromandibular_v": [
+			"Vena retromandibularis (az állkapocs mögött, a fültőmirigyben)",
+			"Vena retromandibularis"
+		],
+		"stemporal_v": [
+			"Venae temporales superficiales (a halánték)",
+			"Venae temporales superficiales"
+		],
+		"maxillary_v": [
+			"Venae maxillares (a mély arc)",
+			"Venae maxillares"
+		],
+		"occipital_v": [
+			"Vena occipitalis (a fejbőr hátsó része)",
+			"Vena occipitalis"
+		],
+		"post_auricular_v": [
+			"Vena auricularis posterior (a fül mögött)",
+			"Vena auricularis posterior"
+		],
+		"ophthalmic_v": [
+			"Venae ophthalmicae (a szemüregből a sinus cavernosusba)",
+			"Venae ophthalmicae"
+		],
+		"basilar": [
+			"Arteria basilaris (a két arteria vertebralis egyesülése, a híd alatt fut)",
+			"Arteria basilaris"
+		],
+		"pontine_branches": [
+			"Arteriae pontis (apró ágak a hídba)",
+			"Arteriae pontis"
+		],
+		"aca": [
+			"Arteria cerebri anterior (a homloklebeny belső oldala; a lábak)",
+			"Arteria cerebri anterior"
+		],
+		"acom": [
+			"Arteria communicans anterior (rövid összeköttetés a két elülső agyi artéria között; az aneurizma leggyakoribb helye)",
+			"Arteria communicans anterior"
+		],
+		"mca": [
+			"Arteria cerebri media (az agy külső felszíne; a stroke gyakori artériája)",
+			"Arteria cerebri media"
+		],
+		"pca": [
+			"Arteria cerebri posterior (nyakszirti lebeny; látás)",
+			"Arteria cerebri posterior"
+		],
+		"pcom": [
+			"Arteria communicans posterior (összeköti a carotis- és a basilaris-rendszert)",
+			"Arteria communicans posterior"
+		],
+		"cerebellar": [
+			"Arteriae cerebelli (felső, elülső alsó, hátsó alsó)",
+			"Arteriae cerebelli"
+		],
+		"ant_spinal": [
+			"Arteria spinalis anterior (végig a gerincvelő elülső oldalán)",
+			"Arteria spinalis anterior"
+		],
+		"dural_sinuses": [
+			"Sinus durae matris (az agy elvezető csatornái)",
+			"Sinus durae matris"
+		],
+		"brachiocephalic_trunk": [
+			"Truncus brachiocephalicus (az aortaív első ága; a jobb karhoz és a fej jobb oldalához)",
+			"Truncus brachiocephalicus"
+		],
+		"subclavian_a": [
+			"Arteria subclavia (a kulcscsont alatt, a kar felé)",
+			"Arteria subclavia"
+		],
+		"thoracic_aorta": [
+			"Pars thoracica aortae (a mellkasi leszálló aorta, a gerinctől balra)",
+			"Pars thoracica aortae"
+		],
+		"post_intercostal_a": [
+			"Arteriae intercostales posteriores (az aortából, minden borda alatt egy)",
+			"Arteriae intercostales posteriores"
+		],
+		"sup_phrenic_a": [
+			"Arteriae phrenicae superiores (a rekeszizom felső felszíne)",
+			"Arteriae phrenicae superiores"
+		],
+		"internal_thoracic": [
+			"Arteria thoracica interna (a szegycsont mögött; a bypass-graft artériája)",
+			"Arteria thoracica interna"
+		],
+		"brachiocephalic_v": [
+			"Vena brachiocephalica (torkolati és kulcscsont alatti véna; ketten együtt adják a felső üres vénát)",
+			"Vena brachiocephalica"
+		],
+		"subclavian_v": [
+			"Vena subclavia (a kar vére, a kulcscsont alatt)",
+			"Vena subclavia"
+		],
+		"azygos": [
+			"Systema azygos (a mellkasfalat a felső üres vénába vezeti)",
+			"Systema azygos"
+		],
+		"int_thoracic_v": [
+			"Venae thoracicae internae (az artériával, a vena brachiocephalicába)",
+			"Venae thoracicae internae"
+		],
+		"sup_phrenic_v": [
+			"Vena phrenica superior dextra"
+		],
+		"abdominal_aorta": [
+			"Pars abdominalis aortae (hasi aorta; a rekeszizomtól az L4-nél lévő oszlásáig)",
+			"Pars abdominalis aortae"
+		],
+		"celiac": [
+			"Truncus coeliacus (gyomor, máj, lép, hasnyálmirigy)",
+			"Truncus coeliacus"
+		],
+		"sma": [
+			"Arteria mesenterica superior (vékonybél és jobb vastagbél)",
+			"Arteria mesenterica superior"
+		],
+		"ima": [
+			"Arteria mesenterica inferior (bal vastagbél és végbél)",
+			"Arteria mesenterica inferior"
+		],
+		"renal_a": [
+			"Arteria renalis (vesénként egy; mindegyik a perctérfogat ötödét kapja)",
+			"Arteria renalis"
+		],
+		"gonadal_a": [
+			"Arteria testicularis (ivarmirigy-artéria; hosszú, közvetlenül az aortából)",
+			"Arteria testicularis"
+		],
+		"inf_suprarenal": [
+			"Arteria suprarenalis inferior (mellékvese, a veseartériából)",
+			"Arteria suprarenalis inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteria phrenica inferior (a rekeszizom alsó felszíne)",
+			"Arteria phrenica inferior"
+		],
+		"lumbar_a": [
+			"Arteriae lumbales (négy pár az aorta hátsó faláról)",
+			"Arteriae lumbales"
+		],
+		"renal_v": [
+			"Vena renalis (a bal hosszú, és az arteria mesenterica superior alatt keresztez)",
+			"Vena renalis"
+		],
+		"intrarenal_v": [
+			"Venae intrarenales (a vesében)",
+			"Venae intrarenales"
+		],
+		"hepatic_v": [
+			"Venae hepaticae (a májat az alsó üres vénába vezeti, közvetlenül a rekeszizom alatt)",
+			"Venae hepaticae"
+		],
+		"gonadal_v": [
+			"Vena testicularis (ivarmirigy-véna; a bal a vesevénába ömlik)",
+			"Vena testicularis"
+		],
+		"lumbar_v": [
+			"Venae lumbales (az alsó üres vénába)",
+			"Venae lumbales"
+		],
+		"portal": [
+			"Systema portale hepaticum (kapuvéna; a belek vére a májba)",
+			"Systema portale hepaticum"
+		],
+		"common_iliac_a": [
+			"Arteria iliaca communis (az aorta két végága)",
+			"Arteria iliaca communis"
+		],
+		"external_iliac_a": [
+			"Arteria iliaca externa (a medencebemenet mentén; combartériaként folytatódik)",
+			"Arteria iliaca externa"
+		],
+		"internal_iliac": [
+			"Arteria iliaca interna (a medence szervei és a far)",
+			"Arteria iliaca interna"
+		],
+		"inf_epigastric_a": [
+			"Arteria epigastrica inferior (fel az egyenes hasizom mögött; a sérv tájékozódási pontja)",
+			"Arteria epigastrica inferior"
+		],
+		"median_sacral": [
+			"Arteria sacralis mediana (az aorta „farka”, le a keresztcsonton)",
+			"Arteria sacralis mediana"
+		],
+		"common_iliac_v": [
+			"Vena iliaca communis (ketten az L5-nél egyesülve adják az alsó üres vénát)",
+			"Vena iliaca communis"
+		],
+		"external_iliac_v": [
+			"Vena iliaca externa (a combvéna folytatása a medencében)",
+			"Vena iliaca externa"
+		],
+		"internal_iliac_v": [
+			"Vena iliaca interna (és mellékágai)",
+			"Vena iliaca interna"
+		],
+		"penile_v": [
+			"Venae dorsales penis (mély és felületes)",
+			"Venae dorsales penis"
+		],
+		"inf_epigastric_v": [
+			"Vena epigastrica inferior"
+		],
+		"axillary": [
+			"Arteria axillaris (hónaljartéria; a hónaljon át)",
+			"Arteria axillaris"
+		],
+		"brachial": [
+			"Arteria brachialis (a vérnyomásmérő mandzsetta artériája)",
+			"Arteria brachialis"
+		],
+		"cephalic_v": [
+			"Vena cephalica (a kar külső oldala, a barázdában fel a vállig)",
+			"Vena cephalica"
+		],
+		"basilic_v": [
+			"Vena basilica (a kar belső oldala; hónaljvénaként folytatódik)",
+			"Vena basilica"
+		],
+		"median_cubital": [
+			"Vena mediana cubiti (a vérvételi véna a könyökhajlatban)",
+			"Vena mediana cubiti"
+		],
+		"axillary_v": [
+			"Vena axillaris (a hónalj; kulcscsont alatti vénaként folytatódik)",
+			"Vena axillaris"
+		],
+		"brachial_v": [
+			"Venae brachiales (páros, az artéria két oldalán)",
+			"Venae brachiales"
+		],
+		"circumflex_humeral_v": [
+			"Venae circumflexae humeri"
+		],
+		"subscapular_v": [
+			"Vena subscapularis (az arteria circumflexa scapulae-vel és a thoracodorsalisszal)",
+			"Vena subscapularis"
+		],
+		"lateral_thoracic_v": [
+			"Vena thoracica lateralis"
+		],
+		"suprascapular_v": [
+			"Vena suprascapularis (a lapocka fölött)",
+			"Vena suprascapularis"
+		],
+		"radial": [
+			"Arteria radialis (a csuklói pulzus)",
+			"Arteria radialis"
+		],
+		"ulnar": [
+			"Arteria ulnaris (az alkar belső oldala; a tenyér nagy része)",
+			"Arteria ulnaris"
+		],
+		"digital_a_hand": [
+			"Arteriae digitales manus (minden ujj mindkét oldalán)",
+			"Arteriae digitales manus"
+		],
+		"forearm_deep_v": [
+			"Venae radiales et ulnares (mély, páros, az artériákkal)",
+			"Venae radiales et ulnares"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana antebrachii (az alkar elülső oldalának közepe)",
+			"Vena mediana antebrachii"
+		],
+		"dorsal_venous_network": [
+			"Rete venosum dorsale manus (ahol a vena cephalica és basilica kezdődik)",
+			"Rete venosum dorsale manus"
+		],
+		"palmar_venous": [
+			"Arcus venosi palmares (az artériás ívekkel)",
+			"Arcus venosi palmares"
+		],
+		"femoral": [
+			"Arteria femoralis (a lágyéki pulzus)",
+			"Arteria femoralis"
+		],
+		"femoral_v": [
+			"Vena femoralis (a lágyékban, a combartéria belső oldalán)",
+			"Vena femoralis"
+		],
+		"deep_femoral_v": [
+			"Vena profunda femoris",
+			"Vena profunda femoris"
+		],
+		"great_saphenous": [
+			"Vena saphena magna (a láb belső oldala, a bokától a lágyékig; a leghosszabb véna, graftként használják)",
+			"Vena saphena magna"
+		],
+		"circumflex_femoral_v": [
+			"Venae circumflexae femoris"
+		],
+		"external_pudendal_v": [
+			"Venae pudendae externae (a vena saphena magnába)",
+			"Venae pudendae externae"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigastrica superficialis (az alhas bőre, a vena saphena magnába)",
+			"Vena epigastrica superficialis"
+		],
+		"perforating_v": [
+			"Venae perforantes (a felületes vénákat a mélyekkel kötik össze)",
+			"Venae perforantes"
+		],
+		"popliteal_a": [
+			"Arteria poplitea (a térd mögött; a térdhajlat legmélyebb képlete)",
+			"Arteria poplitea"
+		],
+		"genicular_a": [
+			"Arteriae geniculares (a térd körüli érhálózat)",
+			"Arteriae geniculares"
+		],
+		"anterior_tibial": [
+			"Arteria tibialis anterior (a csontközti hártyán át, le a lábszár elülső oldalán)",
+			"Arteria tibialis anterior"
+		],
+		"post_tibial": [
+			"Arteria tibialis posterior (a belső boka mögött)",
+			"Arteria tibialis posterior"
+		],
+		"fibular_a": [
+			"Arteria fibularis (peronealis; a vádli külső oldalán, a szárkapocscsont mellett)",
+			"Arteria fibularis"
+		],
+		"dorsalis_pedis": [
+			"Arteria dorsalis pedis (a lábháti pulzus)",
+			"Arteria dorsalis pedis"
+		],
+		"plantar": [
+			"Arteriae plantares (a talp: medialis és lateralis plantaris, talpi ív)",
+			"Arteriae plantares"
+		],
+		"popliteal_v": [
+			"Vena poplitea (a térd mögött, az artéria és az ideg között)",
+			"Vena poplitea"
+		],
+		"small_saphenous": [
+			"Vena saphena parva (fel a vádli hátsó oldalán a térdhajlati vénába)",
+			"Vena saphena parva"
+		],
+		"deep_leg_v": [
+			"Venae profundae cruris (tibialis és fibularis, párosan az artériákkal; itt kezdődik a mélyvénás trombózis)",
+			"Venae profundae cruris"
+		],
+		"genicular_v": [
+			"Venae geniculares (a térd körül)",
+			"Venae geniculares"
+		],
+		"dorsal_venous_arch": [
+			"Arcus venosus dorsalis pedis (ahol a vena saphena magna és parva kezdődik)",
+			"Arcus venosus dorsalis pedis"
+		],
+		"plantar_v": [
+			"Venae plantares (a talp pumpája, minden lépésnél összenyomódik)",
+			"Venae plantares"
+		]
+	},
+	"regions": {
+		"heart": "Szív",
+		"head": "Fej és nyak",
+		"torso": "Törzs",
+		"arm": "Kar",
+		"leg": "Láb"
+	},
+	"subs": {
+		"chambers": "Üregek",
+		"valves": "Billentyűk",
+		"coronary": "Koszorúerek",
+		"great": "Nagyerek",
+		"neck": "Nyak",
+		"face": "Arc és fejbőr",
+		"brain": "Agy",
+		"chest": "Mellkas",
+		"abdomen": "Has",
+		"pelvis": "Medence",
+		"shoulder": "Váll és felkar",
+		"forearm": "Alkar és kéz",
+		"thigh": "Csípő és comb",
+		"lowerleg": "Lábszár és lábfej"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Os parietale dextrum",
+		"b_parietal_bone_l": "Os parietale sinistrum",
+		"b_frontal_bone": "Os frontale",
+		"b_occipital_bone": "Os occipitale",
+		"b_sphenoid_bone": "Os sphenoidale",
+		"b_temporal_bone_r": "Os temporale dextrum",
+		"b_ethmoid_bone": "Os ethmoidale",
+		"b_inferior_nasal_concha_bone_r": "Concha nasalis inferior dextra",
+		"b_lacrimal_bone_r": "Os lacrimale dextrum",
+		"b_nasal_bone_r": "Os nasale dextrum",
+		"b_maxilla_r": "Maxilla dextra",
+		"b_palatine_bone_r": "Os palatinum dextrum",
+		"b_zygomatic_bone_r": "Os zygomaticum dextrum",
+		"b_mandible": "Mandibula",
+		"b_hyoid_bone": "Os hyoideum",
+		"b_malleus_r": "Malleus dexter",
+		"b_incus_r": "Incus dextra",
+		"b_stapes_r": "Stapes dexter",
+		"b_atlas_c1": "Atlas",
+		"b_vertebra_c6": "Vertebra cervicalis VI",
+		"b_vertebra_c3": "Vertebra cervicalis III",
+		"b_vertebra_c5": "Vertebra cervicalis V",
+		"b_vertebra_c7": "Vertebra cervicalis VII",
+		"b_vertebra_c4": "Vertebra cervicalis IV",
+		"b_vertebra_t2": "Vertebra thoracica II",
+		"b_vertebra_t3": "Vertebra thoracica III",
+		"b_vertebra_t4": "Vertebra thoracica IV",
+		"b_vertebra_t5": "Vertebra thoracica V",
+		"b_vertebra_t6": "Vertebra thoracica VI",
+		"b_vertebra_t7": "Vertebra thoracica VII",
+		"b_vertebra_t9": "Vertebra thoracica IX",
+		"b_vertebra_t10": "Vertebra thoracica X",
+		"b_vertebra_t11": "Vertebra thoracica XI",
+		"b_vertebra_t12": "Vertebra thoracica XII",
+		"b_vertebra_t8": "Vertebra thoracica VIII",
+		"b_vertebra_t1": "Vertebra thoracica I",
+		"b_vertebra_l1": "Vertebra lumbalis I",
+		"b_vertebra_l2": "Vertebra lumbalis II",
+		"b_vertebra_l4": "Vertebra lumbalis IV",
+		"b_vertebra_l5": "Vertebra lumbalis V",
+		"b_vertebra_l3": "Vertebra lumbalis III",
+		"b_coccyx": "Os coccygis",
+		"b_fifth_rib_r": "Costa V dextra",
+		"b_first_rib_r": "Costa I dextra",
+		"b_fourth_rib_r": "Costa IV dextra",
+		"b_second_rib_r": "Costa II dextra",
+		"b_seventh_rib_r": "Costa VII dextra",
+		"b_sixth_rib_r": "Costa VI dextra",
+		"b_third_rib_r": "Costa III dextra",
+		"b_eleventh_rib_r": "Costa XI dextra",
+		"b_twelfth_rib_r": "Costa XII dextra",
+		"b_eighth_rib_r": "Costa VIII dextra",
+		"b_ninth_rib_r": "Costa IX dextra",
+		"b_tenth_rib_r": "Costa X dextra",
+		"b_manubrium_of_sternum": "Manubrium sterni",
+		"b_xiphoid_process": "Processus xiphoideus",
+		"b_body_of_sternum": "Corpus sterni",
+		"b_clavicle_r": "Clavicula dextra",
+		"b_humerus_r": "Humerus dexter",
+		"b_patella_r": "Patella dextra",
+		"b_talus_r": "Talus dexter",
+		"b_calcaneus_r": "Calcaneus dexter",
+		"b_navicular_bone_r": "Os naviculare dextrum",
+		"b_cuboid_bone_r": "Os cuboideum dextrum",
+		"b_intermediate_cuneiform_bone_r": "Os cuneiforme intermedium dextrum",
+		"b_lateral_cuneiform_bone_r": "Os cuneiforme laterale dextrum",
+		"b_medial_cuneiform_bone_r": "Os cuneiforme mediale dextrum",
+		"b_first_metatarsal_bone_r": "Os metatarsi I dextrum",
+		"b_fifth_metatarsal_bone_r": "Os metatarsi V dextrum",
+		"b_second_metatarsal_bone_r": "Os metatarsi II dextrum",
+		"b_third_metatarsal_bone_r": "Os metatarsi III dextrum",
+		"b_fourth_metatarsal_bone_r": "Os metatarsi IV dextrum",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Phalanx distalis digiti minimi pedis dextri",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Phalanx distalis hallucis dextri",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Phalanx distalis digiti quarti pedis dextri",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Phalanx distalis digiti secundi pedis dextri",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Phalanx distalis digiti tertii pedis dextri",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Phalanx media digiti secundi pedis dextri",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Phalanx media digiti tertii pedis dextri",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Phalanx media digiti quarti pedis dextri",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Phalanx media digiti minimi pedis dextri",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Phalanx proximalis hallucis dextri",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Phalanx proximalis digiti secundi pedis dextri",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Phalanx proximalis digiti tertii pedis dextri",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Phalanx proximalis digiti quarti pedis dextri",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Phalanx proximalis digiti minimi pedis dextri",
+		"b_sesamoid_bones_of_foot_r": "Ossa sesamoidea pedis dextri",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Phalanx distalis pollicis dextri",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Phalanx distalis indicis dextri",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Phalanx distalis digiti medii dextri",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Phalanx distalis digiti anularis dextri",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Phalanx distalis digiti minimi manus dextrae",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Phalanx media indicis dextri",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Phalanx media digiti medii dextri",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Phalanx media digiti anularis dextri",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Phalanx media digiti minimi manus dextrae",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Phalanx proximalis pollicis dextri",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Phalanx proximalis indicis dextri",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Phalanx proximalis digiti medii dextri",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Phalanx proximalis digiti anularis dextri",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Phalanx proximalis digiti minimi manus dextrae",
+		"b_first_metacarpal_bone_r": "Os metacarpi I dextrum",
+		"b_second_metacarpal_bone_r": "Os metacarpi II dextrum",
+		"b_third_metacarpal_bone_r": "Os metacarpi III dextrum",
+		"b_fourth_metacarpal_bone_r": "Os metacarpi IV dextrum",
+		"b_fifth_metacarpal_bone_r": "Os metacarpi V dextrum",
+		"b_capitate_bone_r": "Os capitatum dextrum",
+		"b_hamate_bone_r": "Os hamatum dextrum",
+		"b_lunate_bone_r": "Os lunatum dextrum",
+		"b_pisiform_bone_r": "Os pisiforme dextrum",
+		"b_scaphoid_bone_r": "Os scaphoideum dextrum",
+		"b_trapezium_bone_r": "Os trapezium dextrum",
+		"b_trapezoid_bone_r": "Os trapezoideum dextrum",
+		"b_triquetrum_bone_r": "Os triquetrum dextrum",
+		"b_axis_c2": "Axis",
+		"b_scapula_r": "Scapula dextra",
+		"b_radius_r": "Radius dexter",
+		"b_ulna_r": "Ulna dextra",
+		"b_femur_r": "Femur dextrum",
+		"b_hip_bone_r": "Os coxae dextrum",
+		"b_tibia_r": "Tibia dextra",
+		"b_fibula_r": "Fibula dextra",
+		"b_sacrum": "Os sacrum",
+		"b_temporal_bone_l": "Os temporale sinistrum",
+		"b_inferior_nasal_concha_bone_l": "Concha nasalis inferior sinistra",
+		"b_lacrimal_bone_l": "Os lacrimale sinistrum",
+		"b_nasal_bone_l": "Os nasale sinistrum",
+		"b_vomer": "Vomer",
+		"b_maxilla_l": "Maxilla sinistra",
+		"b_palatine_bone_l": "Os palatinum sinistrum",
+		"b_zygomatic_bone_l": "Os zygomaticum sinistrum",
+		"b_malleus_l": "Malleus sinister",
+		"b_incus_l": "Incus sinistra",
+		"b_stapes_l": "Stapes sinister",
+		"b_fifth_rib_l": "Costa V sinistra",
+		"b_first_rib_l": "Costa I sinistra",
+		"b_fourth_rib_l": "Costa IV sinistra",
+		"b_second_rib_l": "Costa II sinistra",
+		"b_seventh_rib_l": "Costa VII sinistra",
+		"b_sixth_rib_l": "Costa VI sinistra",
+		"b_third_rib_l": "Costa III sinistra",
+		"b_eleventh_rib_l": "Costa XI sinistra",
+		"b_twelfth_rib_l": "Costa XII sinistra",
+		"b_ninth_rib_l": "Costa IX sinistra",
+		"b_tenth_rib_l": "Costa X sinistra",
+		"b_clavicle_l": "Clavicula sinistra",
+		"b_humerus_l": "Humerus sinister",
+		"b_patella_l": "Patella sinistra",
+		"b_talus_l": "Talus sinister",
+		"b_calcaneus_l": "Calcaneus sinister",
+		"b_navicular_bone_l": "Os naviculare sinistrum",
+		"b_cuboid_bone_l": "Os cuboideum sinistrum",
+		"b_intermediate_cuneiform_bone_l": "Os cuneiforme intermedium sinistrum",
+		"b_lateral_cuneiform_bone_l": "Os cuneiforme laterale sinistrum",
+		"b_medial_cuneiform_bone_l": "Os cuneiforme mediale sinistrum",
+		"b_first_metatarsal_bone_l": "Os metatarsi I sinistrum",
+		"b_fifth_metatarsal_bone_l": "Os metatarsi V sinistrum",
+		"b_second_metatarsal_bone_l": "Os metatarsi II sinistrum",
+		"b_third_metatarsal_bone_l": "Os metatarsi III sinistrum",
+		"b_fourth_metatarsal_bone_l": "Os metatarsi IV sinistrum",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Phalanx distalis digiti minimi pedis sinistri",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Phalanx distalis hallucis sinistri",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Phalanx distalis digiti quarti pedis sinistri",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Phalanx distalis digiti secundi pedis sinistri",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Phalanx distalis digiti tertii pedis sinistri",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Phalanx media digiti secundi pedis sinistri",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Phalanx media digiti tertii pedis sinistri",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Phalanx media digiti quarti pedis sinistri",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Phalanx media digiti minimi pedis sinistri",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Phalanx proximalis hallucis sinistri",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Phalanx proximalis digiti secundi pedis sinistri",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Phalanx proximalis digiti tertii pedis sinistri",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Phalanx proximalis digiti quarti pedis sinistri",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Phalanx proximalis digiti minimi pedis sinistri",
+		"b_sesamoid_bones_of_foot_l": "Ossa sesamoidea pedis sinistri",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Phalanx distalis pollicis sinistri",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Phalanx distalis indicis sinistri",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Phalanx distalis digiti medii sinistri",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Phalanx distalis digiti anularis sinistri",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Phalanx distalis digiti minimi manus sinistrae",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Phalanx media indicis sinistri",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Phalanx media digiti medii sinistri",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Phalanx media digiti anularis sinistri",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Phalanx media digiti minimi manus sinistrae",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Phalanx proximalis pollicis sinistri",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Phalanx proximalis indicis sinistri",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Phalanx proximalis digiti medii sinistri",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Phalanx proximalis digiti anularis sinistri",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Phalanx proximalis digiti minimi manus sinistrae",
+		"b_first_metacarpal_bone_l": "Os metacarpi I sinistrum",
+		"b_second_metacarpal_bone_l": "Os metacarpi II sinistrum",
+		"b_third_metacarpal_bone_l": "Os metacarpi III sinistrum",
+		"b_fourth_metacarpal_bone_l": "Os metacarpi IV sinistrum",
+		"b_fifth_metacarpal_bone_l": "Os metacarpi V sinistrum",
+		"b_capitate_bone_l": "Os capitatum sinistrum",
+		"b_hamate_bone_l": "Os hamatum sinistrum",
+		"b_lunate_bone_l": "Os lunatum sinistrum",
+		"b_pisiform_bone_l": "Os pisiforme sinistrum",
+		"b_scaphoid_bone_l": "Os scaphoideum sinistrum",
+		"b_trapezium_bone_l": "Os trapezium sinistrum",
+		"b_trapezoid_bone_l": "Os trapezoideum sinistrum",
+		"b_triquetrum_bone_l": "Os triquetrum sinistrum",
+		"b_scapula_l": "Scapula sinistra",
+		"b_radius_l": "Radius sinister",
+		"b_ulna_l": "Ulna sinistra",
+		"b_femur_l": "Femur sinistrum",
+		"b_hip_bone_l": "Os coxae sinistrum",
+		"b_tibia_l": "Tibia sinistra",
+		"b_fibula_l": "Fibula sinistra",
+		"b_eighth_rib_l": "Costa VIII sinistra",
+		"brain": "Encephalon",
+		"t_lower_canine_l": "Dens caninus inferior sinister",
+		"t_lower_canine_r": "Dens caninus inferior dexter",
+		"t_lower_first_molar_tooth_l": "Dens molaris primus inferior sinister",
+		"t_lower_first_molar_tooth_r": "Dens molaris primus inferior dexter",
+		"t_lower_first_premolar_l": "Dens premolaris primus inferior sinister",
+		"t_lower_first_premolar_r": "Dens premolaris primus inferior dexter",
+		"t_lower_lateral_incisor_l": "Dens incisivus lateralis inferior sinister",
+		"t_lower_lateral_incisor_r": "Dens incisivus lateralis inferior dexter",
+		"t_lower_medial_incisor_l": "Dens incisivus medialis inferior sinister",
+		"t_lower_medial_incisor_r": "Dens incisivus medialis inferior dexter",
+		"t_lower_second_molar_tooth_l": "Dens molaris secundus inferior sinister",
+		"t_lower_second_molar_tooth_r": "Dens molaris secundus inferior dexter",
+		"t_lower_second_premolar_l": "Dens premolaris secundus inferior sinister",
+		"t_lower_second_premolar_r": "Dens premolaris secundus inferior dexter",
+		"t_upper_canine_l": "Dens caninus superior sinister",
+		"t_upper_canine_r": "Dens caninus superior dexter",
+		"t_upper_first_molar_tooth_l": "Dens molaris primus superior sinister",
+		"t_upper_first_molar_tooth_r": "Dens molaris primus superior dexter",
+		"t_upper_first_premolar_l": "Dens premolaris primus superior sinister",
+		"t_upper_first_premolar_r": "Dens premolaris primus superior dexter",
+		"t_upper_lateral_incisor_l": "Dens incisivus lateralis superior sinister",
+		"t_upper_lateral_incisor_r": "Dens incisivus lateralis superior dexter",
+		"t_upper_medial_incisor_l": "Dens incisivus medialis superior sinister",
+		"t_upper_medial_incisor_r": "Dens incisivus medialis superior dexter",
+		"t_upper_second_molar_tooth_l": "Dens molaris secundus superior sinister",
+		"t_upper_second_molar_tooth_r": "Dens molaris secundus superior dexter",
+		"t_upper_second_premolar_l": "Dens premolaris secundus superior sinister",
+		"t_upper_second_premolar_r": "Dens premolaris secundus superior dexter"
+	},
+	"notes": {
+		"ra": {
+			"receives": "Oxigénszegény vér az egész testből a vena cava superioron és inferioron át, valamint magából a szívizomból a sinus coronariuson át.",
+			"sends": "A tricuspidalis billentyűn át a jobb kamrába. A falában van a sinoatrialis csomó, a szív ingerképzője.",
+			"injury": "Pitvarfibrilláció: a pitvarok összehúzódás helyett remegnek; a bal fülcsében vérrögök képződhetnek, és stroke-ot okozhatnak."
+		},
+		"rv": {
+			"receives": "Oxigénszegény vér a jobb pitvarból, a tricuspidalis billentyűn át.",
+			"sends": "A pulmonalis billentyűn át a truncus pulmonalisba, onnan tovább a tüdőbe. A fala vékonyabb, mint a bal kamráé: a tüdőkeringés alacsony nyomású kör.",
+			"injury": "Elégtelenné válik, ha a tüdőartériákban magas a nyomás (pulmonális hipertónia; cor pulmonale, ha tüdőbetegség okozza), vagy ha nagy vérrög jut a tüdőbe: a nyaki vénák kidagadnak, a lábak megduzzadnak."
+		},
+		"la": {
+			"receives": "Oxigéndús vér a tüdőből, a négy vena pulmonalison át. Ez alkotja a szív hátsó felszínének nagy részét.",
+			"sends": "A mitralis billentyűn át a bal kamrába.",
+			"injury": "Megnagyobbodik, ha a mitralis billentyű ereszt vagy beszűkül; pitvarfibrillációban a fülcséjében képződnek a vérrögök."
+		},
+		"lv": {
+			"receives": "Oxigéndús vér a bal pitvarból, a mitralis billentyűn át.",
+			"sends": "Az aortabillentyűn át az aortába, és onnan az egész testbe. A fala körülbelül háromszor olyan vastag, mint a jobb kamráé, és ez alkotja a szívcsúcsot, ahol a szívverés tapintható.",
+			"injury": "A szívinfarktus többnyire ennek a kamrának a falát károsítja. A szívelégtelenség legtöbbször a bal kamra elégtelensége: gyengén pumpál (alacsony ejekciós frakció), vagy rosszul telődik."
+		},
+		"papillary": {
+			"receives": "Ujjszerű izmok, amelyek a kamrák falából emelkednek ki, és vékony húrokkal, az ínhúrokkal (chordae tendineae) kapcsolódnak a billentyűvitorlákhoz.",
+			"sends": "A kamra összehúzódásakor megfeszülnek, így a vitorlák nem csapódnak vissza a pitvarba.",
+			"injury": "Egy szívinfarktus utáni napokban elszakadhat: a billentyű hirtelen ereszteni kezd, és órákon belül szívelégtelenség alakul ki."
+		},
+		"pap_ant_rv": {
+			"receives": "A jobb kamra elülső falából; a három közül a legnagyobb.",
+			"sends": "Ínhúrok a tricuspidalis billentyű elülső és alsó vitorlájához."
+		},
+		"pap_inf_rv": {
+			"receives": "A jobb kamra aljából.",
+			"sends": "Ínhúrok a tricuspidalis billentyű alsó és septalis vitorlájához."
+		},
+		"pap_sept_rv": {
+			"receives": "Kicsi izom a kamrasövényből, a truncus pulmonalis felé vezető kiáramlási pálya közelében.",
+			"sends": "Ínhúrok a tricuspidalis billentyű septalis és elülső vitorlájához."
+		},
+		"pap_inf_lv": {
+			"receives": "A bal kamra két nagy szemölcsizmának egyike (az elülső nincs benne ebben a modellben).",
+			"sends": "Ínhúrok mindkét mitralis vitorlához.",
+			"injury": "Egyetlen ér látja el, a legtöbb embernél az arteria coronaria dextra, ezért egy alsó fali infarktus elszakíthatja."
+		},
+		"aortic_valve": {
+			"between": "A bal kamra és a felszálló aorta.",
+			"supplies": "Három félhold alakú zseb (bal coronariás, jobb coronariás és non-coronariás), amelyek a kamra elernyedésekor megtelnek és becsapódnak: ez a második szívhang. A koszorúerek közvetlenül kettőjük fölött nyílnak.",
+			"injury": "Az életkorral beszűkül (aortastenosis): durva zörej, mellkasi fájdalom, nehézlégzés, ájulás; műtéttel vagy katéteren át (TAVI) cserélik."
+		},
+		"leaflet_lc": {
+			"between": "A bal kamra és az aorta; a bal oldali zseb.",
+			"supplies": "A mögötte lévő tágulatból (sinus) ered az arteria coronaria sinistra."
+		},
+		"leaflet_rc": {
+			"between": "A bal kamra és az aorta; az elülső zseb.",
+			"supplies": "A mögötte lévő tágulatból ered az arteria coronaria dextra."
+		},
+		"leaflet_nc": {
+			"between": "A bal kamra és az aorta; a hátsó zseb, fölötte nem ered koszorúér.",
+			"supplies": "A pitvari sövényhez simul, közel az atrioventricularis csomóhoz és köteghez."
+		},
+		"pulmonary_valve": {
+			"between": "A jobb kamra és a truncus pulmonalis.",
+			"supplies": "Három félhold alakú zseb (elülső, bal és jobb). Kicsivel az aortabillentyű után záródik, belégzéskor még később, ezért a második szívhang kettéhasad.",
+			"injury": "Egyes gyermekeknél születéstől fogva szűk (pulmonalis stenosis), önmagában vagy a Fallot-tetralógia részeként; gyakran ballonnal tágítják."
+		},
+		"tricuspid": {
+			"between": "A jobb pitvar és a jobb kamra.",
+			"supplies": "Három vitorla (elülső, septalis és alsó; az elülső nincs benne ebben a modellben), amelyeket a szemölcsizmok ínhúrjai tartanak. A kamra összehúzódásakor záródik: ez az első szívhang része.",
+			"injury": "Ereszt, ha a jobb kamra kitágul (például pulmonális hipertóniában), és ha intravénás droghasználóknál fertőzés telepszik meg a billentyűn (endocarditis)."
+		},
+		"tri_septal": {
+			"between": "A jobb pitvar és kamra; a sövényhez simuló vitorla.",
+			"supplies": "A szív ingerületvezető kötege (His-köteg) a tapadása közelében halad."
+		},
+		"tri_inf": {
+			"between": "A jobb pitvar és kamra; a lent és hátul fekvő vitorla (cuspis inferior vagy posterior).",
+			"supplies": "Főleg az alsó szemölcsizom ínhúrjai tartják."
+		},
+		"mitral": {
+			"between": "A bal pitvar és a bal kamra.",
+			"supplies": "Két vitorla, egy nagy elülső és egy kisebb hátsó (ebben a modellben csak a hátsó van meg): a kéthegyű billentyű, amely püspöksüveg (mitra) alakú. Az első szívhanggal záródik.",
+			"injury": "A prolapsus (petyhüdt vitorla) gyakori és többnyire ártalmatlan; a reumás láz hegesen beszűkíti (mitralis stenosis); eresztés követi a szívinfarktusokat, és megnagyobbodott szívben is előfordul."
+		},
+		"mitral_post": {
+			"between": "A bal pitvar és kamra; a kisebb, hátsó vitorla, három karéjjal.",
+			"supplies": "Ez a vitorla esik leggyakrabban prolapsusba."
+		},
+		"lca": {
+			"from": "Az aorta, az aortabillentyű fölötti bal coronariás sinusból. Rövid bal főtörzs, amely a ramus interventricularis anteriorra (left anterior descending, LAD) és a ramus circumflexusra oszlik.",
+			"supplies": "A szív elülső és bal oldala: a bal kamra nagy része, a kamrasövény elülső kétharmada, a bal pitvar és az ingerületvezető rendszer Tawara-szárainak nagy része.",
+			"injury": "A bal főtörzs elzáródása a legveszélyesebb szívinfarktus; az itteni betegséget gyakran bypassműtéttel kezelik."
+		},
+		"lca_main": {
+			"from": "Az aorta bal coronariás sinusa; 1–2 cm hosszú, a truncus pulmonalis mögött.",
+			"supplies": "A ramus interventricularis anteriorra (LAD) és a ramus circumflexusra oszlik."
+		},
+		"lad": {
+			"from": "A bal főtörzs; az elülső kamraközti barázdában fut le a szívcsúcsig.",
+			"supplies": "A bal kamra elülső fala és a kamrasövény elülső kétharmada (septalis ágak), benne a jobb Tawara-szárral.",
+			"injury": "A szívinfarktusban leggyakrabban elzáródó artéria; az eredéséhez közeli elzáródás az „özvegycsináló”. Az elülső fal elhal, és AV-blokk is kialakulhat."
+		},
+		"cx": {
+			"from": "A bal főtörzs; a bal oldal körül fut a pitvar-kamrai barázdában.",
+			"supplies": "A bal kamra oldalsó és hátsó fala, valamint a bal pitvar. Körülbelül minden tizedik embernél ebből ered a ramus interventricularis posterior is, amely a kamrasövény hátsó részét és az atrioventricularis csomót látja el (baldomináns keringés)."
+		},
+		"rca": {
+			"from": "Az aorta, a jobb coronariás sinusból; a jobb oldal körül fut a pitvar-kamrai barázdában, majd a legtöbb embernél ramus interventricularis posteriorként halad le a hátsó barázdában (jobbdomináns keringés).",
+			"supplies": "A jobb pitvar és kamra, valamint a legtöbb embernél a bal kamra alsó felszíne, a kamrasövény hátsó harmada, a sinoatrialis és az atrioventricularis csomó.",
+			"injury": "Elzáródása alsó fali infarktust okoz, gyakran lassú szívveréssel és AV-blokkal, mert a csomók elveszítik a vérellátásukat."
+		},
+		"coronary_sinus": {
+			"from": "A vena cardiaca magna, amely a hátsó pitvar-kamrai barázdában kiszélesedik; a jobb pitvarba nyílik, a vena cava inferior nyílása mellett.",
+			"drains": "A szív saját vénás vérének nagy része: a vena cardiaca magna, media és parva, valamint a vena ventriculi sinistri inferior.",
+			"injury": "A szívelégtelenség reszinkronizációs kezelésében egy ingerlőelektródát vezetnek át rajta egy szívvénába, hogy kívülről ingereljék a bal kamrát."
+		},
+		"cardiac_veins": {
+			"from": "A szív felszínén futó vénák, amelyek a koszorúerekkel együtt haladnak, és a sinus coronariusba ömlenek.",
+			"drains": "Maga a szívizom.",
+			"injury": "Szívműtétben a kardioplégiás oldat (amely megállítja és védi a szívet) visszafelé is átáramoltatható a sinus coronariuson át ezekbe a vénákba."
+		},
+		"great_cardiac_v": {
+			"from": "A szívcsúcsnál kezdődik, és a ramus interventricularis anterior (LAD) mellett halad felfelé, majd a pitvar-kamrai barázdában balra kanyarodva sinus coronariusszá válik.",
+			"drains": "Mindkét kamra elülső része és a kamrasövény."
+		},
+		"middle_cardiac_v": {
+			"from": "Felfelé a hátsó kamraközti barázdában, a ramus interventricularis posterior mellett, a sinus coronariusba.",
+			"drains": "Mindkét kamra hátsó része."
+		},
+		"inf_lv_v": {
+			"from": "Felfelé a bal kamra hátsó felszínén, a sinus coronariusba.",
+			"drains": "A bal kamra alsó felszíne."
+		},
+		"asc_aorta": {
+			"from": "A bal kamra, az aortabillentyűn át; körülbelül 5 cm hosszú, a szívburkon belül, felfelé és jobbra halad a truncus pulmonalis mögött.",
+			"supplies": "Csak a két koszorúér, amelyek a gyökénél lévő három tágulat (sinus aortae) közül kettőből erednek.",
+			"injury": "Marfan-szindrómában és kétzsebes (bicuspidalis) aortabillentyű mellett aneurizmává tágul; a falának szakadása (disszekció) sebészi sürgősség, hirtelen, tépő mellkasi fájdalommal."
+		},
+		"aortic_arch": {
+			"from": "A felszálló aorta, amely hátra és balra ível a bal főhörgő és a bal arteria pulmonalis fölött, a légcsőtől balra; a T4 magasságában mellkasi aortává válik.",
+			"supplies": "A tetejéből sorrendben három ág ered: a truncus brachiocephalicus, a bal arteria carotis communis és a bal arteria subclavia. A ligamentum arteriosum (a magzati ductus arteriosus maradványa) köti az alsó felszínét a bal arteria pulmonalishoz.",
+			"injury": "Coarctatio: szűkület közvetlenül a bal arteria subclavia eredése után; magas vérnyomás a karokban, gyenge pulzus a lábakon. A hirtelen lassulás, például autóbalesetben, ott szakítja el az aortát, ahol az ív véget ér, a ligamentum arteriosum mellett."
+		},
+		"pulmonary_trunk": {
+			"from": "A jobb kamra, a pulmonalis billentyűn át; körülbelül 5 cm hosszú, a felszálló aorta előtt halad, majd az ív alatt jobb és bal arteria pulmonalisra oszlik.",
+			"supplies": "Oxigénszegény vér mindkét tüdőbe. Ágaival együtt ez az egyetlen artéria a felnőttben, amely oxigénszegény vért szállít.",
+			"injury": "Az oszlásánál megakadó nagy vérrög (nyeregembolus) leállíthatja a keringést; a benne megemelkedett nyomás a pulmonális hipertónia."
+		},
+		"pulmonary_arteries": {
+			"from": "A truncus pulmonalis, tüdőnként egy; a tüdőkapuban a főhörgő mellett lép be, és lebenyenként, majd szegmentumonként oszlik.",
+			"supplies": "A léghólyagocskák (alveolusok) körüli hajszálerek, ahol a vér oxigént vesz fel; magát a tüdőszövetet a hörgőartériák táplálják. Kékkel ábrázolva, az oxigénszegény vért szállító erek szokásos színével.",
+			"injury": "Tüdőembólia: egy lábvénából származó vérrög a jobb szívfélen át felvándorol, és egy lebeny- vagy szegmentumartériában akad meg; hirtelen nehézlégzést, mellkasi fájdalmat és alacsony oxigénszintet okoz."
+		},
+		"pulm_artery": {
+			"from": "A truncus pulmonalis oszlása; a jobb oldali a hosszabb, a felszálló aorta és a vena cava superior mögött halad.",
+			"supplies": "Egy-egy teljes tüdő."
+		},
+		"lobar_pa": {
+			"from": "A jobb arteria pulmonalis, egy-egy a jobb tüdő mindhárom lebenyéhez.",
+			"supplies": "A jobb tüdő felső, középső és alsó lebenye (a bal tüdő két lebenyartériája a szegmentumartériáival együtt van ábrázolva)."
+		},
+		"segmental_pa": {
+			"from": "A lebenyartériák, bronchopulmonalis szegmentumonként egy, a szegmentum hörgőjével együtt haladva.",
+			"supplies": "A bronchopulmonalis szegmentumok: tíz a jobb tüdőben, nyolc-tíz a balban."
+		},
+		"pulmonary_veins": {
+			"from": "Tüdőnként kettő (egy felső és egy alsó), a tüdőkapuból egyenesen a bal pitvar hátsó falába.",
+			"drains": "Oxigéndús vér a tüdőből. A felnőttben ezek az egyetlen vénák, amelyek oxigéndús vért szállítanak, ezért pirossal vannak ábrázolva.",
+			"injury": "A pitvarfibrilláció többnyire kóbor elektromos gócokból indul ott, ahol ezek a vénák a bal pitvarba torkollnak; az abláció hegből álló gyűrűvel izolálja őket."
+		},
+		"sup_pv": {
+			"from": "A felső lebenyből (jobb oldalon a középső lebenyből is) a bal pitvar tetejébe.",
+			"drains": "Mindkét tüdő felső lebenye, valamint a jobb tüdő középső lebenye."
+		},
+		"inf_pv": {
+			"from": "Az alsó lebenyből a bal pitvar alsó, hátsó részébe.",
+			"drains": "Mindkét tüdő alsó lebenye."
+		},
+		"segmental_pv": {
+			"from": "A szegmentumok között, nem a hörgőkkel együtt haladnak, és a vena pulmonalis superiorba és inferiorba egyesülnek.",
+			"drains": "Mindkét tüdő szegmentumai."
+		},
+		"svc": {
+			"from": "A két vena brachiocephalica egyesülése a jobb első bordaporc mögött; 7 cm-en át halad lefelé a jobb pitvar tetejébe. Hátulról a vena azygos íve torkollik bele.",
+			"drains": "Minden a rekeszizom fölött, a szív és a tüdő kivételével: a fej, a nyak, a karok és a mellkasfal.",
+			"injury": "Ha egy tüdőrák nyomja, az arc és a karok duzzadtak, lilásvörösek lesznek, és kidagadnak a nyaki vénák (vena cava superior szindróma). A centrális vénás katéterek csúcsa az alsó végénél helyezkedik el."
+		},
+		"ivc": {
+			"from": "A két vena iliaca communis egyesülése az L5 magasságában; felfelé halad az aorta jobb oldalán, a máj hátsó felszínének barázdájában, majd a T8 magasságában átlépi a rekeszizmot, és a jobb pitvar aljába nyílik.",
+			"drains": "Minden a rekeszizom alatt: a lábak, a medence, a vesék, az ivarmirigyek és a máj (amely a venae hepaticae útján hozza a belek vérét).",
+			"injury": "A terhesség késői szakaszában a méh ránehezedik, amikor a nő a hátán fekszik, és ájulásérzése támad. Szűrő helyezhető bele, amely felfogja a lábból származó vérrögöket."
+		},
+		"common_carotid": {
+			"from": "A jobb oldali a truncus brachiocephalicusból, a bal oldali közvetlenül az aortaívből ered; a nyakon a légcső mellett halad felfelé a carotishüvelyben, a vena jugularis internával és a nervus vagusszal együtt.",
+			"supplies": "A pajzsporc felső szélének magasságában (C4) oszlik arteria carotis externára és internára; saját ága nincs. Az oszlásnál van a sinus caroticus (vérnyomás-érzékelő) és a glomus caroticum (oxigénérzékelő).",
+			"injury": "A gége mellett tapintható pulzus; a sinus nyomása lassíthatja a szívet. Az oszlásnál lévő plakkból vérrögök juthatnak az agyba."
+		},
+		"ext_carotid": {
+			"from": "Az arteria carotis communis a C4 magasságában; felfelé halad a fültőmirigyen át az állkapocs nyaka mögé.",
+			"supplies": "Az arc, a fejbőr, az állcsontok, a nyelv, a torok és a pajzsmirigy, nyolc ágon át: arteria thyroidea superior, pharyngea ascendens, lingualis, facialis, occipitalis, auricularis posterior, valamint a két végág, az arteria maxillaris és a temporalis superficialis (az arteria thyroidea superior, a lingualis és az auricularis posterior nincs benne ebben a modellben).",
+			"injury": "Ágai erősen véreznek arc- és fejbőrsérülésekben, de maga az artéria leköthető: a másik oldal átveszi a szerepét."
+		},
+		"int_carotid": {
+			"from": "Az arteria carotis communis a C4 magasságában; elágazás nélkül egyenesen felfelé halad a nyakon, majd a halántékcsont canalis caroticusán és a sinus cavernosuson át jut a koponyába.",
+			"supplies": "Az agy elülső kétharmada (arteria cerebri anteriorként és mediaként) és a szem (arteria ophthalmica).",
+			"injury": "Gyakori stroke-forrás: az eredésénél lévő plakk vagy a falának szakadása (disszekció) miatt vérrögök jutnak fel az agyba. A carotis-endarterectomia eltávolítja a plakkot."
+		},
+		"vertebral_a": {
+			"from": "Az arteria subclavia első szakasza; felfelé halad a C6-tól a C1-ig terjedő csigolyák harántnyúlványainak lyukain át, megkerüli hátul az atlast, és a foramen magnumon át jut a koponyába.",
+			"supplies": "A gerincvelő (arteria spinalis anterior) és a kisagy alsó felszíne (arteria inferior posterior cerebelli). A két artéria ezután egyesülve létrehozza az arteria basilarist, amely az agytörzset, a kisagyat és az agy hátsó részét látja el.",
+			"injury": "Hirtelen nyakcsavarodás, néha nyakmanipuláció is elszakíthatja a falát (disszekció): fiatal embernél agytörzsi vagy kisagyi stroke-ot okoz."
+		},
+		"asc_pharyngeal": {
+			"from": "Az arteria carotis externa belső oldala, az eredéséhez közel; a legkisebb ága.",
+			"supplies": "A garat, a lágy szájpad, a középfül és a kemény agyhártya egy része."
+		},
+		"thyrocervical": {
+			"from": "Az arteria subclavia első szakasza; rövid, vastag törzs a musculus scalenus anterior belső szélénél.",
+			"supplies": "A pajzsmirigy, a nyakizmok és a lapockaizmok, az arteria thyroidea inferior, a transversa colli és a suprascapularis útján."
+		},
+		"thyrocervical_trunk": {
+			"from": "Az arteria subclavia, az arteria vertebralis mellett.",
+			"supplies": "Azonnal arteria thyroidea inferiorra, transversa collira és suprascapularisra oszlik."
+		},
+		"inferior_thyroid": {
+			"from": "A truncus thyrocervicalis; felfelé és befelé kanyarodik a carotishüvely mögött.",
+			"supplies": "A pajzsmirigy alsó része, a mellékpajzsmirigyek, a gége és a nyelőcső.",
+			"injury": "A nervus laryngeus recurrens az ágai között kanyarog: veszélyforrás a pajzsmirigyműtétben."
+		},
+		"transverse_cervical": {
+			"from": "A truncus thyrocervicalis; a nyak tövén halad át a scalenus izmok és a plexus brachialis előtt.",
+			"supplies": "A csuklyásizom (felületes ág) és a lapocka belső széle mentén fekvő izmok (mély ág)."
+		},
+		"costocervical": {
+			"from": "Az arteria subclavia hátsó oldala; hátrafelé ível a tüdőcsúcs fölött.",
+			"supplies": "A mély nyakizmok (arteria cervicalis profunda) és az első két bordaköz (arteria intercostalis suprema)."
+		},
+		"int_jugular": {
+			"from": "A sinus sigmoideus; a foramen jugularén át lép ki a koponyából, a nyakon a carotishüvelyben halad lefelé, és a kulcscsont belső vége mögött a vena subclaviával egyesülve vena brachiocephalicát alkot.",
+			"drains": "Az agy, az arc (a vena facialis és a vena retromandibularis útján) és a nyak.",
+			"injury": "A pulzusa (a jugularis vénás pulzus) a jobb szívfél nyomását mutatja. A centrális vénás katéterek és a dialíziskatéterek szokásos behelyezési helye."
+		},
+		"ext_jugular": {
+			"from": "A vena retromandibularis és a vena auricularis posterior egyesülése az állkapocsszöglet mögött; ferdén halad lefelé a fejbiccentő izom fölött a vena subclaviába.",
+			"drains": "A fejbőr és az arc oldala.",
+			"injury": "Ez a véna dagad ki a nyakon, amikor valaki erőlködik vagy kiabál; jobbszívfél-elégtelenségben kitágul."
+		},
+		"ant_jugular": {
+			"from": "Kis vénák az áll alatt; a nyak középvonalának két oldalán haladnak lefelé a vena jugularis externába vagy a vena subclaviába.",
+			"drains": "A nyak elülső része."
+		},
+		"vertebral_v": {
+			"from": "Fonat az arteria vertebralis körül a nyakon; lefelé halad a harántnyúlványok lyukain át a vena brachiocephalicába.",
+			"drains": "A mély nyakizmok és a gerinc vénás fonatai."
+		},
+		"sup_thyroid_v": {
+			"from": "A pajzsmirigy felső része, a vena jugularis internába.",
+			"drains": "A pajzsmirigy felső része és a gége."
+		},
+		"lingual_v": {
+			"from": "A nyelv, a vena jugularis internába.",
+			"drains": "A nyelv és a szájfenék."
+		},
+		"facial_a": {
+			"from": "Az arteria carotis externa, közvetlenül az arteria lingualis fölött; hurkot vet az állkapocs alatt, a rágóizom előtt átfordul az alsó szélén, majd a száj mellett kanyarogva felfelé halad a belső szemzugig.",
+			"supplies": "A mandula (ramus tonsillaris), az állkapocs alatti nyálmirigy, az ajkak (arteriae labiales), az orr és a belső szemzug (arteria angularis), valamint az áll (arteria submentalis).",
+			"injury": "A pulzusa az állkapocs alsó szélén, a rágóizom előtt tapintható. Az arc gazdag vérellátása miatt az arcsebek erősen véreznek és jól gyógyulnak."
+		},
+		"facial_a_trunk": {
+			"from": "Az arteria carotis externa; a rágóizom előtt kampószerűen átfordul az állkapocs alsó szélén.",
+			"supplies": "Az arc, a labialis, a nasalis lateralis és az angularis ágain át."
+		},
+		"labial_a": {
+			"from": "Az arteria facialis a szájzugoknál; ajkanként egy artéria.",
+			"supplies": "Az ajkak; a két oldal artériái a középvonalban egyesülnek, ezért egy ajaksérülés a seb mindkét széléből vérzik."
+		},
+		"angular_a": {
+			"from": "Az arteria facialis vége; felfelé halad az orr mellett.",
+			"supplies": "Az orr oldala és a belső szemzug, ahol összeköttetésben áll az arteria ophthalmicával."
+		},
+		"submental_a": {
+			"from": "Az arteria facialis az állkapocs alatt; előre halad a musculus mylohyoideus mentén.",
+			"supplies": "A szájfenék és az áll."
+		},
+		"sup_temporal": {
+			"from": "Az arteria carotis externa kisebbik végága; a fül előtt lép ki a fültőmirigy felső részéből, és felfelé halad a halánték fölött.",
+			"supplies": "A halánték és a homlok fejbőre (ramus frontalis), a fül fölötti fejbőr (ramus parietalis), az arc oldala (arteria transversa faciei) és a fül.",
+			"injury": "A pulzusa közvetlenül a fül előtt tapintható. Idősebb embereknél óriássejtes arteritisben gyulladt és nyomásérzékeny (fejfájás, rágáskor jelentkező állkapocsfájdalom, a vakság veszélye): a belőle vett biopszia adja a diagnózist."
+		},
+		"stemporal_trunk": {
+			"from": "Az arteria carotis externa a fültőmirigyben; felfelé halad a fül előtt.",
+			"supplies": "A halánték fejbőre."
+		},
+		"frontal_branch": {
+			"from": "Az arteria temporalis superficialis a fül fölött; előre halad a homlok fölé.",
+			"supplies": "A homlok és a fejbőr elülső része; ez az a kanyargós artéria, amely gyakran látható a halántékon."
+		},
+		"transverse_facial": {
+			"from": "Az arteria temporalis superficialis a fültőmirigyben; előre halad az arcon át a járomcsont és a fültőmirigy kivezetőcsöve között.",
+			"supplies": "A fültőmirigy, a rágóizom és az arc bőre."
+		},
+		"occipital_a": {
+			"from": "Az arteria carotis externa hátsó oldala; a musculus digastricus alsó széle mentén halad, a csecsnyúlvány belső oldalán a koponya egyik barázdájában, majd felfelé a fej hátsó része fölött.",
+			"supplies": "A fejbőr hátsó része, a fejbiccentő izom és a mély nyakizmok."
+		},
+		"maxillary": {
+			"from": "Az arteria carotis externa nagyobbik végága, az állkapocs nyaka mögött; előre halad a fossa infratemporalison át a felső állcsont mögötti fossa pterygopalatinába.",
+			"supplies": "A mély arc: az alsó fogak és az áll (arteria alveolaris inferior), a kemény agyhártya (arteria meningea media), a rágóizmok (arteriae temporales profundae, massetericus és pterygoideus ágak), az arc (arteria buccalis), a felső fogak (arteria alveolaris superior posterior, arteria infraorbitalis), a szájpad (arteriae palatinae) és az orr (arteria sphenopalatina).",
+			"injury": "Ága, az arteria sphenopalatina, a súlyos, az orr hátsó részéből induló orrvérzések szokásos forrása; az arteria meningea media nevű ága halántéktáji koponyatörésben szakad el."
+		},
+		"maxillary_trunk": {
+			"from": "Az arteria carotis externa az állkapocs mögött, az állkapocs nyaka és a ligamentum sphenomandibulare között.",
+			"supplies": "A fossa infratemporalison át a fossa pterygopalatinába halad, és útközben leadja a mély arc összes ágát."
+		},
+		"inferior_alveolar": {
+			"from": "Az arteria maxillaris; lefelé halad a foramen mandibulae-be a nervus alveolaris inferiorral együtt.",
+			"supplies": "Az alsó fogak és az állkapocs; az állnál ramus mentalisként lép ki; ramus mylohyoideusa a musculus mylohyoideust, a szájfenék izmát táplálja."
+		},
+		"deep_temporal": {
+			"from": "Az arteria maxillaris; felfelé halad a koponyán a halántékizom alatt.",
+			"supplies": "A halántékizom."
+		},
+		"buccal_a": {
+			"from": "Az arteria maxillaris; előre halad a trombitásizomra.",
+			"supplies": "A trombitásizom, valamint az arc bőre és nyálkahártyája."
+		},
+		"post_sup_alveolar": {
+			"from": "Az arteria maxillaris; lefelé halad a felső állcsont hátsó felszínén.",
+			"supplies": "A felső nagyőrlők és kisőrlők, ínyük és az arcüreg."
+		},
+		"infraorbital": {
+			"from": "Az arteria maxillaris; a szemüreg alján át halad, és a szem alatt lép ki.",
+			"supplies": "A felső elülső fogak, az alsó szemhéj, az orr oldala és a felső ajak."
+		},
+		"palatine_a": {
+			"from": "Az arteria maxillaris a fossa pterygopalatinában; lefelé halad a canalis palatinusban.",
+			"supplies": "A kemény szájpad (arteria palatina major) és a lágy szájpad (arteriae palatinae minores).",
+			"injury": "Az arteria palatina majort el kell kerülni, amikor ínyátültetéshez szövetet vesznek a szájpadról."
+		},
+		"sphenopalatine": {
+			"from": "Az arteria maxillaris vége; a foramen sphenopalatinumon át jut az orrüreg hátsó részébe.",
+			"supplies": "Az orr nyálkahártyája: az oldalfal (arteriae nasales posteriores laterales) és az orrsövény (rami septales posteriores).",
+			"injury": "Az orr hátsó részéből induló orrvérzések többsége ebből az artériából származik; ha a nyomás nem állítja el a vérzést, az artériát lekötik vagy katéteren át elzárják (embolizálják)."
+		},
+		"pterygoid_canal_a": {
+			"from": "Az arteria maxillaris a fossa pterygopalatinában; hátrafelé halad a canalis pterygoideuson át.",
+			"supplies": "A garat felső része, a fülkürt és a dobüreg."
+		},
+		"middle_meningeal": {
+			"from": "Az arteria maxillaris az állkapocs mögött; a foramen spinosumon át jut fel a koponyába, és a halántékcsont és a falcsont belső felszínének barázdáiban legyezőszerűen szétágazik.",
+			"supplies": "A kemény agyhártya és a koponyacsontok; magát az agyat nem.",
+			"injury": "A halántékot (a pteriont) érő ütés elszakíthatja: epiduralis haematoma, a koponya és a kemény agyhártya közötti vérgyülem, amely egy tünetmentes szakasz (lucidum intervallum) után halált okozhat. Sebészi sürgősség."
+		},
+		"ophthalmic": {
+			"from": "Az arteria carotis interna, éppen amikor kilép a sinus cavernosusból; előre halad a canalis opticuson át, a látóideg alatt a szemüregbe.",
+			"supplies": "A szem (arteria centralis retinae és arteriae ciliares), a könnymirigy, a szemizmok, a szemhéjak, az orrüreg teteje (arteriae ethmoidales) és a homlok (arteria supraorbitalis és supratrochlearis).",
+			"injury": "A benne vagy az arteria centralis retinae nevű ágában elakadó vérrög hirtelen látásvesztést okoz az egyik szemen (amaurosis fugax, ha a látásvesztés elmúlik, és retinaartéria-elzáródás, ha nem)."
+		},
+		"ophthalmic_trunk": {
+			"from": "Az arteria carotis interna; a canalis opticuson át halad.",
+			"supplies": "A szemüreg teljes tartalma és a homlok."
+		},
+		"central_retinal": {
+			"from": "Az arteria ophthalmica; belép a látóidegbe, és annak közepén halad a szemgolyó hátsó részéig.",
+			"supplies": "A recehártya belső rétegei; ez az egyetlen vérellátásuk.",
+			"injury": "Ha vérrög zárja el, az egyik szem hirtelen, fájdalmatlanul megvakul. Ágai azok az artériák, amelyek szemtükörrel láthatók."
+		},
+		"ciliary_a": {
+			"from": "Az arteria ophthalmica; a látóideg körül fúródik át a szemgolyó hátsó falán.",
+			"supplies": "Az érhártya, a recehártya külső rétegei, a sugártest és a szivárványhártya."
+		},
+		"lacrimal_a": {
+			"from": "Az arteria ophthalmica; a szemüreg külső fala mentén halad.",
+			"supplies": "A könnymirigy, a szemhéjak külső része és a kötőhártya."
+		},
+		"ethmoidal_a": {
+			"from": "Az arteria ophthalmica; a szemüreg belső falában lévő elülső és hátsó canalis ethmoidalison át.",
+			"supplies": "A rostasejtek, az orrüreg teteje és az orrsövény, valamint a koponya elülső részének kemény agyhártyája.",
+			"injury": "Az arteria ethmoidalis anterior részt vesz az orrsövény elülső részének ellátásában, ahol a legtöbb közönséges orrvérzés kezdődik."
+		},
+		"supraorbital_a": {
+			"from": "Az arteria ophthalmica; a szemüreg felső szélén lévő bevágáson át lép ki.",
+			"supplies": "A homlok és a fejbőr elülső része."
+		},
+		"supratrochlear_a": {
+			"from": "Az arteria ophthalmica; a szemüreg belső felső sarkánál lép ki.",
+			"supplies": "A homlok középső része."
+		},
+		"facial_v": {
+			"from": "A belső szemzugnál vena angularisként kezdődik, és az arteria facialis mögött halad le az állkapocsig. Ott egyesül a vena retromandibularis elülső ágával (vena facialis communisként), és a vena jugularis internába ömlik.",
+			"drains": "Az arc: a szemhéjak, az orr, az ajkak, az orca és az áll.",
+			"injury": "A benne lévő vér mindkét irányba áramolhat, és a vena angularis és a venae ophthalmicae útján összeköttetésben áll a sinus cavernosusszal, így egy orr közelében lévő fertőzés (a „veszélyes háromszög”) a koponyába terjedhet."
+		},
+		"facial_v_trunk": {
+			"from": "A vena angularis; az arcon lefelé halad az arteria facialis mögött, a vena jugularis internába.",
+			"drains": "Az arc."
+		},
+		"angular_v": {
+			"from": "A vena supratrochlearis és a vena supraorbitalis egyesülése a belső szemzugnál; vena facialisként folytatódik.",
+			"drains": "A homlok és a szemhéjak; összeköttetésben áll a vena ophthalmica superiorral, és így a sinus cavernosusszal."
+		},
+		"labial_v": {
+			"from": "Az ajkak, a vena facialisba.",
+			"drains": "Az ajkak."
+		},
+		"submental_v": {
+			"from": "Az áll alatt, a vena facialisba.",
+			"drains": "Az áll és a szájfenék."
+		},
+		"retromandibular_v": {
+			"from": "A vena temporalis superficialis és a vena maxillaris egyesülése a fültőmirigyben; lefelé halad az állkapocs mögött, és elülső ágra (a vena facialis felé) és hátsó ágra (a vena jugularis externa felé) oszlik.",
+			"drains": "A halánték, a mély arc és a fültőmirigy.",
+			"injury": "Tájékozódási pont a fültőmirigyműtétben: a nervus facialis ágai közvetlenül felületesebben fekszenek nála."
+		},
+		"stemporal_v": {
+			"from": "A halánték fejbőre; lefelé halad a fül előtt a vena retromandibularisba.",
+			"drains": "A fejbőr oldalsó része."
+		},
+		"maxillary_v": {
+			"from": "A plexus pterygoideus a fossa infratemporalisban; hátrafelé halad, és a fültőmirigyben egyesül a vena temporalis superficialisszal.",
+			"drains": "A mély arc, a rágóizmok és az orr."
+		},
+		"occipital_v": {
+			"from": "A fejbőr hátsó része; lefelé halad a mély nyaki vénákba és a vena vertebralisba.",
+			"drains": "A fejbőr hátsó része."
+		},
+		"post_auricular_v": {
+			"from": "A fül mögött; lefelé halad, és a vena retromandibularisszal egyesülve vena jugularis externát alkot.",
+			"drains": "A fül mögötti fejbőr."
+		},
+		"ophthalmic_v": {
+			"from": "A szemüreg; hátrafelé halad a fissura orbitalis superioron át a sinus cavernosusba.",
+			"drains": "A szemgolyó, a szemizmok és a szemhéjak; a felső összeköttetésben áll az arcon lévő vena angularisszal.",
+			"injury": "Ezen az úton jutnak el az arci fertőzések a sinus cavernosusba."
+		},
+		"basilar": {
+			"from": "A két arteria vertebralis egyesülése a híd alsó szélénél; felfelé halad a híd elülső felszínének középvonali barázdájában, és két arteria cerebri posteriorra oszlik.",
+			"supplies": "A híd (arteriae pontis), a belső fül és a kisagy elülső része (arteria inferior anterior cerebelli), a kisagy teteje (arteria superior cerebelli), valamint az arteriae cerebri posteriores útján az agy hátsó része.",
+			"injury": "Ha vérrög zárja el, locked-in szindróma alakulhat ki: a beteg ébren van, de a szemén kívül semmit sem tud mozgatni."
+		},
+		"pontine_branches": {
+			"from": "Az arteria basilaris oldalai; sok apró ágacska.",
+			"supplies": "A híd.",
+			"injury": "Egyikük elzáródása a kiserek okozta (lacunaris) stroke-ot idéz elő."
+		},
+		"aca": {
+			"from": "Az arteria carotis interna kisebbik végága; előre és befelé halad a látóideg fölött, párjával az arteria communicans anterior köti össze, majd a középvonalban felfelé és hátra halad a kérgestest fölött.",
+			"supplies": "A homlok- és a falilebeny belső felszíne, benne a motoros és az érző kéregsáv lábterületével.",
+			"injury": "Az itteni stroke az ellenoldali lábat jobban gyengíti, mint a kart, és apátiát és inkontinenciát okozhat."
+		},
+		"aca_trunk": {
+			"from": "Az arteria carotis interna; előre halad a látóideg fölött a középvonalig.",
+			"supplies": "Az agy belső felszínének elülső része."
+		},
+		"pericallosal": {
+			"from": "Az arteria cerebri anterior; hátrafelé halad a kérgestest tetején.",
+			"supplies": "A kérgestest és a falilebeny belső felszíne."
+		},
+		"callosomarginal": {
+			"from": "Az arteria cerebri anterior; felfelé és hátra halad a sulcus cinguliban.",
+			"supplies": "A homloklebeny belső része és a lobulus paracentralis (a lábterület)."
+		},
+		"orbitofrontal_a": {
+			"from": "Az arteria cerebri anterior az eredése közelében; előre halad a homloklebeny alatt.",
+			"supplies": "A homloklebeny orbitalis felszíne."
+		},
+		"acom": {
+			"from": "Rövid összeköttetés a két arteria cerebri anterior között, a chiasma opticum előtt; a Willis-kör elülső része.",
+			"supplies": "Lehetővé teszi, hogy az egyik carotis az agy elülső részének mindkét felét ellássa, ha a másik elzáródott.",
+			"injury": "A bogyóaneurizma leggyakoribb helye. Ennek megrepedése a klasszikus subarachnoidealis vérzés: hirtelen, súlyos, „valaha volt legrosszabb” fejfájás."
+		},
+		"mca": {
+			"from": "Az arteria carotis interna nagyobbik végága; oldalra halad a Sylvius-árok mentén, majd az insula fölött kifordul a félteke oldalsó felszínére.",
+			"supplies": "A homlok-, a fali és a halántéklebeny külső felszínének nagy része (az arc, a kar, a beszéd és a hallás területei), valamint mély striatalis ágaival a capsula interna és a törzsdúcok.",
+			"injury": "A leggyakoribb stroke: az ellenoldali arc és kar gyenge és zsibbadt, bal oldali elváltozásnál a nyelvi képesség elvesztésével (afázia), jobb oldalinál az egyik testfél figyelmen kívül hagyásával (neglect). Az M1 törzsében elakadt vérrögök katéterrel eltávolíthatók (trombektómia)."
+		},
+		"mca_m1": {
+			"from": "Az arteria carotis interna; oldalra halad a Sylvius-árokig; ez az M1 (sphenoidalis) szakasz.",
+			"supplies": "Leadja a lenticulostriatalis artériákat; az itteni elzáródás okozza a legkiterjedtebb stroke-okat az arteria cerebri media ellátási területén."
+		},
+		"mca_m2": {
+			"from": "Az M1 törzs oszlása a Sylvius-árokban; ágai az insula fölött haladnak; ez az M2 (insularis) szakasz.",
+			"supplies": "Az insula."
+		},
+		"mca_m3": {
+			"from": "Az M2 ágak, amelyek a Sylvius-árok ajkai között kifordulnak; ez az M3 (opercularis) szakasz.",
+			"supplies": "Az operculumok, vagyis a lebenyeknek az insulát fedő részei."
+		},
+		"mca_cortical": {
+			"from": "Az M3 szakaszok, amelyek szétterülnek a félteke oldalsó felszínén (M4).",
+			"supplies": "A homloki (prefrontalis, precentralis, centralis), a fali (postcentralis, hátsó parietalis, angularis) és a halántéki (elülső, középső, hátsó temporalis, temporooccipitalis) kéreg."
+		},
+		"striate": {
+			"from": "Az M1 szakasz; egyenesen felfelé halad a substantia perforata anterioron át.",
+			"supplies": "A capsula interna, a putamen és a nucleus caudatus.",
+			"injury": "Magas vérnyomásban megrepedhetnek (mély agyállományi vérzés), vagy lacunaris stroke-ban elzáródhatnak (tisztán motoros gyengeség)."
+		},
+		"pca": {
+			"from": "Az arteria basilaris vége; közvetlenül a nervus oculomotorius fölött megkerüli a középagyat, majd a halántéklebeny alatt hátrafelé halad a nyakszirti lebenyig.",
+			"supplies": "A nyakszirti lebeny (a látókéreg), a halántéklebeny alsó felszíne, a thalamus és a középagy.",
+			"injury": "Az itteni stroke az ellenoldali látótér felére vakságot okoz (homonim hemianopia), és a beteg néha nem is tud róla."
+		},
+		"pca_trunk": {
+			"from": "Az arteria basilaris oszlása; megkerüli a középagyat.",
+			"supplies": "A középagy, a thalamus és a halántéklebeny alsó felszíne."
+		},
+		"pca_branches": {
+			"from": "Az arteria cerebri posterior a nyakszirti lebeny alatt.",
+			"supplies": "A látókéreg (az arteria occipitalis medialis ramus calcarinusa) és a falilebeny hátsó része."
+		},
+		"pcom": {
+			"from": "Az arteria carotis interna; hátrafelé halad, és az arteria cerebri posteriorral egyesül; a Willis-kör oldalsó részei.",
+			"supplies": "Összeköti az elülső (carotis-) és a hátsó (basilaris-) keringést; kis ágakat ad a thalamushoz és a tractus opticushoz.",
+			"injury": "A rajta lévő aneurizma nyomhatja a nervus oculomotoriust: lecsüngő szemhéj, tág pupilla, és lefelé-kifelé forduló szem."
+		},
+		"cerebellar": {
+			"from": "Három pár: a hátsó alsó a két arteria vertebralisból, az elülső alsó és a felső az arteria basilarisból.",
+			"supplies": "A kisagy, mindegyik az agytörzs mellette fekvő részével együtt.",
+			"injury": "Elzáródásuk forgó szédülést, hányást és azonos oldali ügyetlenséget okoz; a hátsó alsó artéria elzáródása laterális medulláris (Wallenberg-) szindrómát okoz."
+		},
+		"sca": {
+			"from": "Az arteria basilaris teteje, közvetlenül az arteria cerebri posterior alatt; hátrafelé megkerüli a középagyat.",
+			"supplies": "A kisagy teteje és a híd felső része; trigeminus-neuralgiában gyakran ez az ér nyomja a nervus trigeminust."
+		},
+		"aica": {
+			"from": "Az arteria basilaris alsó része; oldalra megkerüli a hidat a meatus acusticus internus felé.",
+			"supplies": "A kisagy elülső alsó felszíne, a híd alsó része, és az arteria labyrinthi útján a belső fül.",
+			"injury": "Az itteni stroke hirtelen süketséget okozhat forgó szédüléssel együtt."
+		},
+		"pica": {
+			"from": "Az arteria vertebralis, közvetlenül azelőtt, hogy az arteria basilarisba egyesül; körbekanyarog a nyúltvelő körül.",
+			"supplies": "A kisagy hátsó alsó felszíne és a nyúltvelő oldala.",
+			"injury": "Laterális medulláris (Wallenberg-) szindróma: forgó szédülés, rekedtség, nyelési nehezítettség, Horner-szindróma, valamint a fájdalom- és hőérzés kiesése az azonos oldali arcon és az ellenoldali testfélen."
+		},
+		"ant_spinal": {
+			"from": "A két arteria vertebralisból eredő két ágacska egyetlen érré egyesül, és a gerincvelő elülső felszínén halad lefelé.",
+			"supplies": "A gerincvelő elülső kétharmada teljes hosszában; útközben szegmentális artériák erősítik.",
+			"injury": "Arteria spinalis anterior szindróma: bénulás, valamint a fájdalom- és hőérzés kiesése az elváltozás szintje alatt, megtartott helyzetérzéssel."
+		},
+		"dural_sinuses": {
+			"from": "Billentyű nélküli csatornák a kemény agyhártya két lemeze között: a sinus sagittalis superior a koponyatetőn, a sinus sagittalis inferior és a sinus rectus a középvonalban, a sinus transversus és a sinus sigmoideus a koponya hátsó része körül, a két sinus cavernosus pedig az agyalapi mirigy mellett. A vena jugularis internákba ömlenek.",
+			"drains": "Az agy (az agyi vénák útján), az agyhártyák, és az emissarius vénákon át a fejbőr; a sinus sagittalis superior az agy-gerincvelői folyadékot is felszívja.",
+			"injury": "Bennük vérrög képződhet (vénás sinusthrombosis), főleg a terhesség és a szülés körül, valamint fogamzásgátló tabletta mellett: fejfájás, görcsrohamok, megemelkedett koponyaűri nyomás. Az arcról fertőzés terjedhet a sinus cavernosusba."
+		},
+		"sss": {
+			"from": "A koponya elülső része; hátrafelé halad a falx felső széle mentén a koponya hátsó részéig (confluens sinuum), és többnyire a jobb sinus transversusba fordul.",
+			"drains": "Az agy felső része és az agy-gerincvelői folyadék (az arachnoidea-granulációkon át).",
+			"injury": "Ez a vénás sinusthrombosis leggyakoribb helye."
+		},
+		"iss": {
+			"from": "A falx alsó, szabad széle; hátrafelé halad, és a vena cerebri magnával egyesülve sinus rectust alkot.",
+			"drains": "A féltekék belső felszíne."
+		},
+		"straight_sinus": {
+			"from": "A sinus sagittalis inferior és a Galen-féle vena cerebri magna; hátrafelé halad a falx és a tentorium találkozása mentén a confluens sinuumig.",
+			"drains": "Az agy mély részei: a thalamus és a törzsdúcok."
+		},
+		"transverse_sinus": {
+			"from": "A confluens sinuum a koponya hátsó részén; oldalra halad a nyakszirtcsont egyik barázdájában, a tentorium széle mentén.",
+			"drains": "A sinus sagittalisok és a sinus rectus, valamint az agy hátsó része."
+		},
+		"sigmoid_sinus": {
+			"from": "A sinus transversus; S alakú barázdában kanyarodik lefelé a halántékcsont csecsnyúlványi részének belső felszínén a foramen jugularéig, ahol vena jugularis internává válik.",
+			"drains": "A saját oldalán az összes többi sinus.",
+			"injury": "A középfülgyulladás a csecsnyúlványon át ráterjedhet (sinus sigmoideus thrombosis)."
+		},
+		"cavernous_sinus": {
+			"from": "Az agyalapi mirigy és az ékcsonttest két oldalán; hátrafelé a sinus petrosusokon át ürül. Az arteria carotis interna és a nervus abducens halad át rajta; a III., IV., V1 és V2 agyideg a falában fekszik.",
+			"drains": "A szemüreg (venae ophthalmicae), az arc (a vena angularis útján) és az agy alsó felszíne.",
+			"injury": "Az itteni fertőzés vagy vérrög: duzzadt, kidülledő szem, bénult szemizmokkal. A benne bekövetkező carotisszakadás lüktető, vörös szemet okoz (carotis-cavernosus fistula)."
+		},
+		"intercavernous": {
+			"from": "A középvonalon át az agyalapi mirigy nyele előtt és mögött; a két sinus cavernosust gyűrűvé köti össze.",
+			"drains": "Az agyalapi mirigy.",
+			"injury": "Útban van a transsphenoidalis agyalapimirigy-műtétben."
+		},
+		"petrosal_sinuses": {
+			"from": "A sinus cavernosus hátsó része; a sziklacsont felső (superior) és alsó (inferior) széle mentén halad a sinus transversusig és sigmoideusig, valamint a bulbus venae jugularisig.",
+			"drains": "A sinus cavernosus és a belső fül.",
+			"injury": "A sinus petrosus inferiorokból vett vérmintával keresik meg azt az agyalapimirigy-daganatot, amely ACTH-termelésével túl sok kortizolt termeltet (Cushing-kór)."
+		},
+		"occipital_sinus": {
+			"from": "A foramen magnum hátsó része; felfelé halad a falx cerebelli mentén a confluens sinuumig.",
+			"drains": "A kisagy hátsó része és a gerinc vénás fonata."
+		},
+		"basilar_plexus": {
+			"from": "Hálózat a cliviuson (az agyalapi mirigy mögötti lejtőn), amely a két sinus petrosus inferiort köti össze.",
+			"drains": "A sinus cavernosusok, lefelé a gerinc vénás fonata felé."
+		},
+		"brachiocephalic_trunk": {
+			"from": "Az aortaív első és legnagyobb ága; felfelé és jobbra halad a szegycsont markolata mögött, és a jobb szegy-kulcscsonti ízület mögött oszlik.",
+			"supplies": "A jobb arteria subclavia (jobb kar) és a jobb arteria carotis communis (a fej és a nyak jobb oldala). Bal oldali párja nincs: a bal carotis és subclavia közvetlenül az ívből ered.",
+			"injury": "Egy tracheostomiás kanül kimarhatja: hatalmas vérzés a légcsőbe."
+		},
+		"subclavian_a": {
+			"from": "A jobb oldali a truncus brachiocephalicusból, a bal oldali közvetlenül az ívből ered; a musculus scalenus anterior mögött ível át a tüdőcsúcs és az első borda fölött, és az első borda külső szélénél arteria axillarisszá válik.",
+			"supplies": "A kar (arteria axillarisként), az agy (arteria vertebralis), a mellkasfal (arteria thoracica interna), a pajzsmirigy és a váll (truncus thyrocervicalis), valamint a mély nyaki terület (truncus costocervicalis).",
+			"injury": "Thoracic outlet szindrómában az első borda és a kulcscsont közé szorul. Az eredéséhez közeli szűkület miatt a kar visszafelé, az arteria vertebralison lefelé szívhat vért (subclavian steal)."
+		},
+		"thoracic_aorta": {
+			"from": "Az ív a T4 magasságában; lefelé halad a csigolyatestektől balra, a szív és a nyelőcső mögött, és a T12 magasságában átlépi a rekeszizmot.",
+			"supplies": "A mellkasfal (kilenc pár arteria intercostalis posterior és az arteriae subcostales), a hörgők, a nyelőcső, a szívburok és a rekeszizom felső felszíne (arteriae phrenicae superiores).",
+			"injury": "Elszakadhat (disszekció) vagy kitágulhat (aneurizma); a disszekció elzárhatja a gerincvelőhöz menő ágakat, és megbéníthatja a lábakat."
+		},
+		"post_intercostal_a": {
+			"from": "A mellkasi aorta hátsó fala, az alsó kilenc bordaköz mindegyikébe egy (a felső kettő a truncus costocervicalisból ered); minden borda alatt a barázdában fut, fölötte a véna, alatta az ideg.",
+			"supplies": "A mellkasfal izmai és bőre, a bordák, a gerincvelő (rami spinales) és az emlő.",
+			"injury": "A mellkasi drént közvetlenül a borda fölött vezetik be, hogy elkerüljék őket. Coarctatióban kitágulnak, és a röntgenképen látható bevájásokat okoznak a bordákon (bordausura)."
+		},
+		"sup_phrenic_a": {
+			"from": "A mellkasi aorta alsó része; apró ágacskák le a rekeszizomra.",
+			"supplies": "A rekeszizom felső felszíne."
+		},
+		"internal_thoracic": {
+			"from": "Az arteria subclavia; lefelé halad a bordaporcok mögött, egy ujjnyira a szegycsont szélétől, és a hatodik bordaközben arteria epigastrica superiorra és musculophrenicára oszlik.",
+			"supplies": "Az elülső mellkasfal (rami intercostales anteriores), az emlő, a szívburok, a felső hasfal (arteria epigastrica superior) és a rekeszizom (arteria musculophrenica).",
+			"injury": "A bal oldali a koszorúér-bypass legkedveltebb graftja: a felső végén a helyén marad, lefelé fordítják, és a ramus interventricularis anteriorhoz (LAD) varrják; gyakran évtizedekig nyitva marad."
+		},
+		"int_thoracic_trunk": {
+			"from": "Az arteria subclavia; lefelé halad az elülső mellkasfal belső oldalán.",
+			"supplies": "Rami intercostales anteriores az elülső bordaközökhöz és az emlőhöz."
+		},
+		"sup_epigastric_a": {
+			"from": "Az arteria thoracica interna a hatodik bordaközben; lefelé halad az egyenes hasizom hüvelyébe.",
+			"supplies": "Az egyenes hasizom felső része; a köldök táján találkozik az arteria epigastrica inferiorral."
+		},
+		"musculophrenic_a": {
+			"from": "Az arteria thoracica interna; a bordaív belső oldala mentén halad.",
+			"supplies": "Az alsó bordaközök és a rekeszizom."
+		},
+		"brachiocephalic_v": {
+			"from": "A vena jugularis interna és a vena subclavia egyesülése a szegy-kulcscsonti ízület mögött; a bal oldali hosszabb, a szegycsont markolata mögött áthaladva egyesül a jobb oldalival, és létrehozza a vena cava superiort.",
+			"drains": "Egy-egy oldalon a fej, a nyak és a kar, továbbá a pajzsmirigy (venae thyroideae inferiores), a mellkasfal (venae thoracicae internae) és a vena vertebralis.",
+			"injury": "A bal oldali a szegycsont és az aortaív közé szorulhat; mindkettőn centrális vénás katéterek haladnak át."
+		},
+		"subclavian_v": {
+			"from": "A vena axillaris új neve az első bordánál; a musculus scalenus anterior előtt halad (az artéria mögötte fut), és a vena jugularis internával egyesülve vena brachiocephalicát alkot.",
+			"drains": "A kar, a váll és a mellkasfal; beleömlik a vena jugularis externa, bal oldalon pedig a ductus thoracicus.",
+			"injury": "A centrális vénás katéterek klasszikus behelyezési helye (a kulcscsont alatt); megerőltető karhasználat után (Paget–Schroetter-szindróma) vagy pacemakerelektróda körül vérrög képződhet benne."
+		},
+		"azygos": {
+			"from": "Jobb oldal: a vena azygos, amely a vena lumbalis ascendensből és a vena subcostalisból ered, felfelé halad a gerinc jobb oldalán, és a jobb tüdőgyök fölött ívelve a vena cava superiorba ömlik. Bal oldal: a vena hemiazygos (alsó) és a vena hemiazygos accessoria (felső), amelyek a gerincen átkelve a vena azygosba ömlenek.",
+			"drains": "Mindkét oldal hátsó bordaközi vénái (venae intercostales posteriores), a nyelőcső, a hörgők és a szívburok; kerülőút a vena cava inferior és superior között.",
+			"injury": "Ha a vena cava inferior elzáródik, az azygos-rendszer szállítja az alsó testfél vérét a szívhez. A nyelőcső alsó részén a gyomor vénáival való összeköttetései májbetegségben varixokká tágulnak."
+		},
+		"azygos_v": {
+			"from": "A jobb vena lumbalis ascendens és vena subcostalis; az aorta mellett halad fel a rekeszizmon át, és a T4 magasságában ívelve a vena cava superior hátsó falába ömlik.",
+			"drains": "A jobb oldali hátsó bordaközi vénák, a hemiazygos vénák, a nyelőcső és a hörgők.",
+			"injury": "Íve tájékozódási pont a mellkasröntgenen; kitágul, ha bármelyik vena cava elzáródik."
+		},
+		"hemiazygos_v": {
+			"from": "A bal vena lumbalis ascendens és vena subcostalis; felfelé halad a gerinc bal oldalán, és a T9 magasságában az aorta mögött átkelve a vena azygosba ömlik.",
+			"drains": "A bal oldali alsó hátsó bordaközi vénák."
+		},
+		"acc_hemiazygos_v": {
+			"from": "A bal oldali felső bordaközi vénák; lefelé halad a gerinc bal oldalán, és a T7–T8 magasságában átkel a vena azygoshoz.",
+			"drains": "A bal oldali bordaközök a negyediktől a nyolcadikig."
+		},
+		"sup_intercostal_v": {
+			"from": "A második–negyedik bordaköz; a jobb oldali a vena azygosba, a bal oldali az aortaív fölött a bal vena brachiocephalicába ömlik.",
+			"drains": "A felső bordaközök."
+		},
+		"subcostal_v": {
+			"from": "A tizenkettedik borda alatti köz; a vena azygosba (jobb oldalon) vagy a vena hemiazygosba (bal oldalon) ömlik.",
+			"drains": "A mellkasfal legalsó része."
+		},
+		"asc_lumbar_v": {
+			"from": "A vena iliaca communis; felfelé halad az ágyéki harántnyúlványok előtt, és vena azygosként (jobb oldalon), illetve vena hemiazygosként (bal oldalon) folytatódik.",
+			"drains": "Az ágyéki vénák; hosszú kerülőút, ha a vena cava inferior elzáródik."
+		},
+		"int_thoracic_v": {
+			"from": "Az arteria thoracica internával együtt; a vena musculophrenicából és a vena epigastrica superiorból ered, és felfelé a vena brachiocephalicába ömlik.",
+			"drains": "Az elülső mellkasfal, az emlő és a felső hasfal."
+		},
+		"sup_phrenic_v": {
+			"from": "A rekeszizom felső felszíne, a vena azygosba.",
+			"drains": "A rekeszizom."
+		},
+		"abdominal_aorta": {
+			"from": "A mellkasi aorta; a T12 magasságában átlépi a rekeszizmot, a középvonaltól balra, a gerinc előtt halad lefelé, és az L4 magasságában (a köldök szintjén) két arteria iliaca communisra oszlik.",
+			"supplies": "Három páratlan ág a bélcsatornához (truncus coeliacus a T12, arteria mesenterica superior az L1, arteria mesenterica inferior az L3 magasságában), páros ágak a mellékvesékhez, a vesékhez (L1–2) és az ivarmirigyekhez, valamint a rekeszizomhoz (arteriae phrenicae inferiores), a hátsó hasfalhoz (arteriae lumbales) és a keresztcsonthoz (arteria sacralis mediana).",
+			"injury": "Az életkorral aneurizmává tágul, amely a köldök fölött lüktető terimeként tapintható; megrepedése többnyire halálos, ezért sok országban 65 éves kortól szűrik a férfiakat."
+		},
+		"celiac": {
+			"from": "Az aorta elülső fala közvetlenül a rekeszizom alatt (T12); körülbelül 1 cm hosszú törzs, amely azonnal három ágra oszlik.",
+			"supplies": "Az előbél (a nyelőcső alsó része, a gyomor, a patkóbél első fele, a máj, az epehólyag és a hasnyálmirigy) és a lép, az arteria gastrica sinistra, a splenica és a hepatica communis útján.",
+			"injury": "A rekeszizom ligamentum arcuatum medianuma összenyomhatja; ágai peptikus fekélyben véreznek."
+		},
+		"celiac_trunk": {
+			"from": "Az aorta a T12 magasságában.",
+			"supplies": "Arteria gastrica sinistrára, splenicára és hepatica communisra oszlik."
+		},
+		"left_gastric": {
+			"from": "A truncus coeliacus; felfelé halad a nyelőcső–gyomor átmenetig, majd a gyomor kis görbülete mentén fut.",
+			"supplies": "A nyelőcső alsó része és a gyomor kis görbülete; az arteria gastrica dextrával találkozik."
+		},
+		"splenic_a": {
+			"from": "A truncus coeliacus; balra kanyarog a hasnyálmirigy felső széle mentén a lépig.",
+			"supplies": "A lép, a hasnyálmirigy teste és farka, valamint a gyomor nagy görbülete (arteriae gastricae breves és arteria gastroomentalis sinistra).",
+			"injury": "A test legkanyargósabb artériája. Aneurizmái a leggyakoribbak a bélcsatorna artériái között, és megrepedhetnek, főleg terhességben."
+		},
+		"hepatic_a": {
+			"from": "A truncus coeliacus; jobbra halad a hasnyálmirigy felső széle mentén (arteria hepatica communis), majd felfelé a kis cseplesz szabad szélében (arteria hepatica propria), az epevezetékkel és a vena portae hepatisszal együtt a májba.",
+			"supplies": "A máj (vérének negyede, de oxigénjének körülbelül fele; a többit a vena portae hepatis hozza), az epehólyag (arteria cystica), a gyomor (arteria gastrica dextra), valamint a patkóbél és a hasnyálmirigy (arteria gastroduodenalis).",
+			"injury": "A vena portae hepatisszal együtt leszorítják, hogy uralják a májvérzést (Pringle-manőver)."
+		},
+		"gastroduodenal": {
+			"from": "Az arteria hepatica communis; lefelé halad a patkóbél első szakasza mögött.",
+			"supplies": "A patkóbél és a hasnyálmirigy feje (arteria pancreaticoduodenalis superior), valamint a gyomor nagy görbülete (arteria gastroomentalis dextra).",
+			"injury": "A patkóbél hátsó falán lévő fekély kimarhatja: zuhatagszerű vérzés."
+		},
+		"sma": {
+			"from": "Az aorta elülső fala az L1 magasságában, közvetlenül a truncus coeliacus alatt; lefelé halad a hasnyálmirigy mögött, majd a patkóbél harmadik szakasza fölött a bélfodor gyökébe.",
+			"supplies": "A középbél: a patkóbél többi része, a teljes vékonybél, a féregnyúlvány, a vakbél, a felszálló vastagbél és a haránt vastagbél kétharmada.",
+			"injury": "Ha vérrög zárja el, a vékonybél órákon belül elhal (mesenterialis ischaemia: heves fájdalom, de a fizikális vizsgálat alig talál eltérést). A patkóbelet vagy a bal vena renalist is az aortához szoríthatja."
+		},
+		"sma_trunk": {
+			"from": "Az aorta az L1 magasságában; legyezőszerűen szétterül a bélfodorban.",
+			"supplies": "Mintegy 15 éhbél- és csípőbélág (nincsenek benne ebben a modellben), valamint az arteria ileocolica, a colica dextra és a colica media."
+		},
+		"ileocolic": {
+			"from": "Az arteria mesenterica superior legalsó jobb oldali ága; lefelé halad a jobb csípőárokba.",
+			"supplies": "A csípőbél vége, a vakbél, a féregnyúlvány (arteria appendicularis) és a felszálló vastagbél kezdete.",
+			"injury": "Az arteria appendicularist a féregnyúlvány eltávolításakor (appendectomia) lekötik. Végartéria, ezért egy duzzadt féregnyúlvány elveszítheti a vérellátását, elhalhat és kilyukadhat."
+		},
+		"right_colic": {
+			"from": "Az arteria mesenterica superior jobb oldala (gyakran az arteria ileocolicából); átmegy a felszálló vastagbélhez.",
+			"supplies": "A felszálló vastagbél."
+		},
+		"middle_colic": {
+			"from": "Az arteria mesenterica superior elülső oldala, közvetlenül a hasnyálmirigy alatt; a mesocolon transversumba halad.",
+			"supplies": "A haránt vastagbél; bal ága az arteria marginalis coliban találkozik az arteria colica sinistrával."
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "Az arteria mesenterica superior első ága; visszafelé és felfelé halad a hasnyálmirigy fejéhez.",
+			"supplies": "A hasnyálmirigy feje és a patkóbél alsó része; a truncus coeliacusból eredő arteria pancreaticoduodenalis superiorral egyesül: ez a kapcsolat az előbél és a középbél ellátása között."
+		},
+		"ima": {
+			"from": "Az aorta elülső fala az L3 magasságában, néhány centiméterrel az oszlása fölött; lefelé és balra halad a hashártya mögött.",
+			"supplies": "Az utóbél: a haránt vastagbél utolsó harmada, a leszálló vastagbél, a szigmabél és a végbél felső része, az arteria colica sinistra, az arteriae sigmoideae és az arteria rectalis superior útján.",
+			"injury": "A vastagbél lépi hajlata, ahol az arteria mesenterica superior és inferior ellátási területe találkozik, szenved elsőként, ha a vérnyomás leesik (ischaemiás colitis)."
+		},
+		"ima_trunk": {
+			"from": "Az aorta az L3 magasságában.",
+			"supplies": "Ágai: az arteria colica sinistra, az arteriae sigmoideae és az arteria rectalis superior."
+		},
+		"left_colic": {
+			"from": "Az arteria mesenterica inferior; felfelé és balra halad, és egy felszálló ágra (a lépi hajlathoz) és egy leszálló ágra oszlik.",
+			"supplies": "A leszálló vastagbél és a haránt vastagbél bal vége."
+		},
+		"sigmoid_a": {
+			"from": "Az arteria mesenterica inferior; két-négy ág a mesocolon sigmoideumba.",
+			"supplies": "A szigmabél."
+		},
+		"sup_rectal": {
+			"from": "Az arteria mesenterica inferior folytatása; a bal oldali iliaca communis erek fölött halad le a medencébe.",
+			"supplies": "A végbél felső része; az arteria rectalis mediával és inferiorral találkozik; ágai az aranyérpárnákat táplálják."
+		},
+		"marginal_a": {
+			"from": "Folyamatos érív a vastagbél belső széle mentén, amelyet a colica artériák alkotnak.",
+			"supplies": "A teljes vastagbél; összeköti az arteria mesenterica superiort és inferiort, így az egyik átveheti a másik szerepét.",
+			"injury": "A lépi hajlatnál vékony vagy hiányzik; ez a vastagbél leginkább veszélyeztetett része, ha a vérnyomás leesik."
+		},
+		"renal_a": {
+			"from": "Az aorta két oldala az L1–2 magasságában, közvetlenül az arteria mesenterica superior alatt; a jobb oldali hosszabb, és a vena cava inferior mögött halad. Mindegyik a vesekapuban elülső és hátsó ágra, majd szegmentális artériákra oszlik.",
+			"supplies": "A vese, a mellékvese (arteria suprarenalis inferior) és a húgyvezeték. Együtt a perctérfogat ötödét kapják.",
+			"injury": "Szűkülete (atheroma, fiatal nőknél fibromuscularis dysplasia) magas vérnyomást és kis vesét okoz."
+		},
+		"renal_a_trunk": {
+			"from": "Az aorta az L1–2 magasságában, a vena renalis mögött.",
+			"supplies": "A vesekapuban elülső és hátsó ágra oszlik."
+		},
+		"renal_divisions": {
+			"from": "Az arteria renalis a vesekapuban.",
+			"supplies": "Az elülső ág a vese öt szegmentuma közül négyet lát el, a hátsó ág a hátsót; köztük szinte vértelen sík húzódik."
+		},
+		"intrarenal_a": {
+			"from": "Az elülső és a hátsó ág; szegmentális, majd a piramisok között interlobaris artériákként.",
+			"supplies": "Mindegyik szegmentális artéria a vese egy-egy szegmentumát látja el, átfedés nélkül: ha egy elzáródik, a szegmentuma elhal."
+		},
+		"gonadal_a": {
+			"from": "Az aorta elülső fala közvetlenül a két arteria renalis alatt; hosszú és vékony, a hátsó hasfalon a húgyvezeték fölött halad le a belső lágyékgyűrűig, majd az ondózsinórban a heréig (nőkben az arteria ovarica a medencében fekvő petefészekhez fut).",
+			"supplies": "A here és a mellékhere (nőkben a petefészek és a méhkürt).",
+			"injury": "A here nyirokelvezetése ennek az artériának a mentén az aorta melletti nyirokcsomókba történik, ezért a heredaganat oda terjed, nem a lágyékba."
+		},
+		"inf_suprarenal": {
+			"from": "Az arteria renalis; felfelé halad a mellékveséhez.",
+			"supplies": "A mellékvese (glandula suprarenalis), az arteria suprarenalis superiorral és mediával együtt."
+		},
+		"inf_phrenic_a": {
+			"from": "Az aorta közvetlenül a rekeszizom alatt (vagy a truncus coeliacus).",
+			"supplies": "A rekeszizom alsó felszíne és a mellékvese (arteria suprarenalis superior)."
+		},
+		"lumbar_a": {
+			"from": "Az aorta hátsó fala; négy pár, amelyek a bordaközi artériákhoz hasonlóan megkerülik az ágyéki csigolyák oldalát.",
+			"supplies": "A hátizmok, a gerincvelő és burkai, valamint a hasfal.",
+			"injury": "Stentgraft beültetése után tovább tölthetik az aneurizmazsákot (II-es típusú endoleak)."
+		},
+		"renal_v": {
+			"from": "Mindkét vese kapuja, az arteria renalis előtt; az L1–2 magasságában a vena cava inferiorba ömlik. A bal oldali háromszor hosszabb, az aorta előtt halad át, az aorta és az arteria mesenterica superior között, és beleömlik a bal ivarmirigy-véna és a bal vena suprarenalis.",
+			"drains": "A vese; bal oldalon az ivarmirigy és a mellékvese is.",
+			"injury": "A bal oldali az aorta és az arteria mesenterica superior közé szorulhat (diótörő-szindróma); a vesedaganat a véna mentén a vena cava inferiorba nőhet."
+		},
+		"intrarenal_v": {
+			"from": "A vese piramisai között; a vesekapuban a vena renalisba egyesülnek.",
+			"drains": "A vese."
+		},
+		"hepatic_v": {
+			"from": "Három nagy véna (jobb, középső, bal) a máj felső részéből, közvetlenül a rekeszizom alatt, egyenesen a vena cava inferiorba; egyetlen szakaszuk sincs a májon kívül.",
+			"drains": "A máj: mindaz a vér, amelyet a vena portae hepatis és az arteria hepatica hoz.",
+			"injury": "Budd–Chiari-szindrómában elzáródnak: duzzadt, fájdalmas máj és folyadék a hasüregben."
+		},
+		"gonadal_v": {
+			"from": "A here; az ondózsinórban plexus pampiniformisként halad felfelé, majd a hátsó hasfalon: a jobb oldali a vena cava inferiorba, a bal oldali a bal vena renalisba ömlik.",
+			"drains": "A here (nőkben a vena ovarica a petefészket gyűjti).",
+			"injury": "A bal oldali derékszögben ömlik egy nagyobb nyomású vénába, ezért a legtöbb varicokele bal oldali."
+		},
+		"lumbar_v": {
+			"from": "A hátsó hasfal; négy pár, a vena cava inferior hátsó falába és a két vena lumbalis ascendensbe.",
+			"drains": "A hátizmok és a gerinc vénás fonatai."
+		},
+		"portal": {
+			"from": "A vena mesenterica superior és a vena splenica a hasnyálmirigy nyaka mögött egyesül. A vena portae hepatis a kis cseplesz szabad szélében halad felfelé, az epevezeték és az arteria hepatica mögött, és ágai a máj szinuszoidjaiban végződnek. Két hajszálér-hálózatot (a bélét és a májét) köt össze, és nincsenek billentyűi.",
+			"drains": "A teljes bélcsatorna a nyelőcső alsó részétől a végbél felső részéig, továbbá a lép, a hasnyálmirigy és az epehólyag: tápanyagdús vér a májba, feldolgozásra.",
+			"injury": "A cirrózis megemeli benne a nyomást (portális hipertónia): a vér kerülőutakon, varixokon át folyik a nyelőcsőben (ezek halálosan vérezhetnek), a köldök körül és a végbélben, a hasüreget pedig folyadék tölti ki (ascites)."
+		},
+		"portal_v": {
+			"from": "A hasnyálmirigy nyaka mögött; 8 cm-en át halad felfelé a májkapuig, ahol jobb és bal ágra oszlik.",
+			"drains": "A bélcsatorna, a lép és a hasnyálmirigy; a vért feldolgozásra a májba szállítja. Lilával ábrázolva, a portális rendszer szokásos színével.",
+			"injury": "A májon át kialakított sönt (TIPS) egy vena hepaticával köti össze, hogy csökkentse a portális nyomást. Cirrózisban és hasnyálmirigy-gyulladásban vérrög képződhet benne."
+		},
+		"smv": {
+			"from": "A vékonybél és a jobb vastagbél; felfelé halad a bélfodor gyökében az arteria mesenterica superiortól jobbra, és a hasnyálmirigy mögött egyesül a vena splenicával.",
+			"drains": "Az éhbél, a csípőbél, a vakbél, a féregnyúlvány, a felszálló és a haránt vastagbél, valamint a hasnyálmirigy feje."
+		},
+		"splenic_v": {
+			"from": "A lép; a hasnyálmirigy mögött halad (egyenesebben, mint az artéria), és a vena mesenterica superiorral egyesül; többnyire beleömlik a vena mesenterica inferior.",
+			"drains": "A lép, a hasnyálmirigy teste és farka, valamint a gyomor.",
+			"injury": "Hasnyálmirigy-gyulladás vagy hasnyálmirigyrák miatt vérrög képződhet benne: megnagyobbodott lép és csak a gyomorban kialakuló varixok."
+		},
+		"imv": {
+			"from": "A végbél felső része és a bal vastagbél; a bal oldalon, a hashártya mögött halad felfelé a vena splenicába (néha a vena mesenterica superiorba).",
+			"drains": "A végbél felső része, a szigmabél és a leszálló vastagbél."
+		},
+		"portal_tribs": {
+			"from": "A megfelelő artériákkal együtt: a colica és sigmoidea vénák a mesenterica vénákba, a gastroomentalis vénák a gyomor nagy görbülete mentén a vena splenicába és a vena mesenterica superiorba.",
+			"drains": "A vastagbél és a gyomor."
+		},
+		"common_iliac_a": {
+			"from": "Az aorta oszlása az L4 magasságában; lefelé és kifelé halad körülbelül 5 cm-en át a medencebemenet széléig, és a keresztcsont-csípőcsonti ízület előtt arteria iliaca externára és internára oszlik. Az oszlást a húgyvezeték keresztezi.",
+			"supplies": "A két iliaca artérián kívül nincs saját ága: a láb (externa) és a medence (interna).",
+			"injury": "Az itteni plakk járáskor far- és combfájdalmat okoz; a lágyékon át stentek helyezhetők bele."
+		},
+		"external_iliac_a": {
+			"from": "Az arteria iliaca communis; a medencebemenet széle mentén, a musculus psoason halad, és a lágyékszalag alatt áthaladva arteria femoralisszá válik.",
+			"supplies": "A láb (arteria femoralisként), továbbá az arteria epigastrica inferior (hasfal) és az arteria circumflexa ilium profunda (medencecsont).",
+			"injury": "Szűkülete járáskor combfájdalmat (claudicatio) és gyenge lágyéki pulzust okoz."
+		},
+		"internal_iliac": {
+			"from": "Az arteria iliaca communis; a keresztcsont-csípőcsonti ízület előtt halad le a medencébe; elülső törzsre (a szervek, a far és a gát) és hátsó törzsre (a far és a hátsó fal) oszlik.",
+			"supplies": "A húgyhólyag, a végbél és a nemi szervek (nőkben a méh és a hüvely), a far (arteriae gluteae), a comb belső oldala (arteria obturatoria) és a gát (arteria pudenda interna).",
+			"injury": "Lekötik vagy fémspirálokkal (coilokkal) elzárják, hogy elállítsák a súlyos medencei vérzést medencetörésben vagy szülés után."
+		},
+		"int_iliac_trunk": {
+			"from": "Az arteria iliaca communis a medencebemenet szélénél; 4 cm-en át halad be a medencébe.",
+			"supplies": "Elülső törzs: a medence szervei, arteria obturatoria, pudenda interna és glutea inferior. Hátsó törzs: arteria iliolumbalis, sacralis lateralis és glutea superior."
+		},
+		"sup_gluteal_a": {
+			"from": "Az arteria iliaca interna hátsó törzse; a foramen ischiadicum majuson át, a musculus piriformis fölött lép ki a medencéből.",
+			"supplies": "A musculus gluteus medius és minimus, a musculus tensor fasciae latae és a csípőízület.",
+			"injury": "Medencetörésben elszakad. Az injekciókat a far felső külső részébe adják, hogy elkerüljék ezt az artériát és a nervus ischiadicust."
+		},
+		"inf_gluteal_a": {
+			"from": "Az arteria iliaca interna elülső törzse; a foramen ischiadicum majuson át, a musculus piriformis alatt lép ki, a nervus ischiadicusszal együtt.",
+			"supplies": "A musculus gluteus maximus, a csípő hátsó része és a combhajlítók felső része."
+		},
+		"obturator_a": {
+			"from": "Az arteria iliaca interna elülső törzse; a medence oldalfala mentén halad, és a canalis obturatoriuson át lép ki.",
+			"supplies": "A comb belső oldalának közelítő izmai és a combfej (a combfejszalagon át).",
+			"injury": "Az emberek legfeljebb egyharmadánál ehelyett az arteria epigastrica inferiorból ered, és átkel a szeméremcsonton (a „corona mortis”); veszélyforrás a sérv- és medenceműtétekben."
+		},
+		"int_pudendal_a": {
+			"from": "Az arteria iliaca interna elülső törzse; a musculus piriformis alatt lép ki a medencéből, megkerüli a spina ischiadicát, és a foramen ischiadicum minuson át jut a gátba.",
+			"supplies": "A gát: a végbélcsatorna, a gát izmai és bőre, valamint a hímvessző vagy a csikló merevedőszövete."
+		},
+		"iliolumbar_a": {
+			"from": "Az arteria iliaca interna hátsó törzse; a musculus psoas mögött visszafelé és felfelé halad ki a medencéből.",
+			"supplies": "A musculus iliacus és a csípőárok (ramus iliacus), a musculus psoas és a quadratus lumborum (ramus lumbalis), valamint a gerinccsatorna (ramus spinalis)."
+		},
+		"penile_a": {
+			"from": "Az arteria pudenda interna a gátban: az arteria profunda penis mindkét corpus cavernosum közepébe, az arteria dorsalis penis a hímvessző háta mentén fut.",
+			"supplies": "A merevedőszövet (arteriae profundae penis, amelyek kitágulva merevedést okoznak), valamint a bőr és a makk (arteriae dorsales penis).",
+			"injury": "A merevedési zavar gyógyszerei ellazítják ezeknek az artériáknak a simaizomzatát; a beszűkült artériák a merevedési zavar gyakori okai."
+		},
+		"inf_epigastric_a": {
+			"from": "Az arteria iliaca externa közvetlenül a lágyékszalag fölött; felfelé és befelé halad az egyenes hasizom mögött, és az arteria epigastrica superiorral találkozik.",
+			"supplies": "Az egyenes hasizom alsó része és a hasfal.",
+			"injury": "Ez a tájékozódási pont választja szét a lágyéksérveket: a direkt sérv a belső (medialis), az indirekt a külső (lateralis) oldalán türemkedik elő. Egy rosszul elhelyezett laparoszkópos port megsértheti."
+		},
+		"median_sacral": {
+			"from": "Az aorta hátsó fala közvetlenül az oszlása fölött; a középvonalban halad le a keresztcsonton.",
+			"supplies": "A keresztcsont, a farokcsont és a végbél hátsó fala."
+		},
+		"common_iliac_v": {
+			"from": "A vena iliaca externa és interna egyesülése a keresztcsont-csípőcsonti ízület előtt; a két vena iliaca communis az L5 magasságában, a jobb arteria iliaca communis mögött egyesülve létrehozza a vena cava inferiort.",
+			"drains": "Az egyik oldal lába és medencéje.",
+			"injury": "A bal oldalit a jobb arteria iliaca communis a gerinchez nyomja (May–Thurner-szindróma); ez az egyik oka annak, hogy a mélyvénás trombózis gyakoribb a bal lábban."
+		},
+		"external_iliac_v": {
+			"from": "A vena femoralis új neve a lágyékszalag alatt; a medencebemenet széle mentén halad, az artéria belső oldalán.",
+			"drains": "A láb és az alsó hasfal (vena epigastrica inferior)."
+		},
+		"internal_iliac_v": {
+			"from": "A medence szerveiből, a farból és a gátból érkező mellékágak az arteria iliaca interna mögött egyesülnek egy rövid törzzsé, amely a vena iliaca externához csatlakozik.",
+			"drains": "A húgyhólyag, a végbél, a prosztata, illetve a méh és a hüvely, a far (venae gluteae) és a gát (vena pudenda interna). Fonatai összeköttetésben állnak a gerinc vénáival.",
+			"injury": "A prosztatarák a gerinc vénáival való billentyű nélküli összeköttetésein át eljuthat a gerincbe."
+		},
+		"int_iliac_v_trunk": {
+			"from": "A medencei fonatok; a medencebemenet szélénél a vena iliaca externával egyesül.",
+			"drains": "A medence."
+		},
+		"gluteal_v": {
+			"from": "A far; a foramen ischiadicum majuson át tér vissza a medencébe, a farartériákkal (arteriae gluteae) együtt.",
+			"drains": "A farizmok és a comb hátsó oldala."
+		},
+		"int_pudendal_v": {
+			"from": "A gát; az arteria pudenda interna mentén tér vissza a medencébe.",
+			"drains": "A végbélcsatorna, a gát, valamint a hímvessző vagy a csikló mély vénái."
+		},
+		"lateral_sacral_v": {
+			"from": "A keresztcsont elülső felszíne, a hasonló nevű artériákkal (arteriae sacrales laterales) együtt.",
+			"drains": "A keresztcsonti csatorna és vénás fonata."
+		},
+		"iliolumbar_v": {
+			"from": "A csípőárok és a derék, a vena iliaca communisba.",
+			"drains": "A musculus iliacus, a psoas és a quadratus lumborum."
+		},
+		"penile_v": {
+			"from": "A hímvessző háta mentén: a vena dorsalis profunda penis a mély pólya alatt a prosztata vénás fonatába, a felületes háti vénák (venae dorsales superficiales penis) a bőrben a külső szeméremvénákba (venae pudendae externae).",
+			"drains": "A merevedőszövet (mély) és a bőr (felületes).",
+			"injury": "A merevedés fenntartására használt szorítógyűrű a vena dorsalis profunda penist zárja el."
+		},
+		"inf_epigastric_v": {
+			"from": "Az arteria epigastrica inferiorral együtt az egyenes hasizom mögött; a vena iliaca externába.",
+			"drains": "Az alsó hasfal."
+		},
+		"axillary": {
+			"from": "Az arteria subclavia új neve az első borda külső szélénél; a hónaljon át halad a kis mellizom mögött (amely három szakaszra osztja), a musculus teres major alsó széléig, ahol arteria brachialisszá válik. A plexus brachialis kötegei veszik körül.",
+			"supplies": "A váll tája: a mellkasfal és az emlő (arteria thoracoacromialis és thoracica lateralis), a lapocka (arteria subscapularis), valamint a vállízület és a deltaizom (arteriae circumflexae humeri).",
+			"injury": "Vállficamban és felkarcsontnyak-törésben elszakad vagy megnyúlik; a lapocka körüli anastomosis lehetővé teszi, hogy a vér megkerülje az elzáródást."
+		},
+		"axillary_trunk": {
+			"from": "Az arteria subclavia az első bordánál; lefelé halad a hónaljon át a musculus teres majorig.",
+			"supplies": "Hat ág, majd az arteria brachialis."
+		},
+		"thoracoacromial": {
+			"from": "Az arteria axillaris második szakasza; átfúrja a fascia clavipectoralist, és azonnal négy ágra oszlik.",
+			"supplies": "A mellizmok (rami pectorales), a deltaizom, az acromion és a kulcscsont."
+		},
+		"lateral_thoracic_a": {
+			"from": "Az arteria axillaris második szakasza; lefelé halad a mellkas oldalán a kis mellizom mentén.",
+			"supplies": "A musculus serratus anterior, a mellizmok és az emlő oldalsó része."
+		},
+		"subscapular_a": {
+			"from": "Az arteria axillaris harmadik szakasza; a legnagyobb ág, lefelé halad a musculus subscapularis mentén.",
+			"supplies": "A musculus subscapularis, a lapocka hátsó felszíne (arteria circumflexa scapulae, a háromszögű résen át) és a musculus latissimus dorsi (arteria thoracodorsalis).",
+			"injury": "Az arteria thoracodorsalis látja el az emlőrekonstrukcióhoz használt latissimus dorsi lebenyt."
+		},
+		"circumflex_humeral": {
+			"from": "Az arteria axillaris harmadik szakasza; a felkarcsont sebészi nyaka körül halad; a hátsó a nagyobb, és a nervus axillarisszal együtt fut.",
+			"supplies": "A deltaizom, a vállízület és a felkarcsont feje.",
+			"injury": "A sebészi nyak törésében a nervus axillarisszal együtt elszakad."
+		},
+		"suprascapular_a": {
+			"from": "A truncus thyrocervicalis; hátrafelé halad a nyakon át, a ligamentum transversum scapulae superius fölött (az ideg alatta halad), a lapocka hátsó felszínére.",
+			"supplies": "A musculus supraspinatus, az infraspinatus és a vállízület; a lapocka körüli anastomosis része."
+		},
+		"brachial": {
+			"from": "Az arteria axillaris új neve a musculus teres majornál; a felkar belső oldalán halad lefelé a nervus medianusszal, a könyök előtt az aponeurosis bicipitalis alatt, és az orsócsont nyakának magasságában arteria radialisra és ulnarisra oszlik.",
+			"supplies": "A felkar: a háromfejű karizom és a felkar hátsó része (arteria profunda brachii), a kétfejű karizom és a musculus brachialis, a felkarcsont és a könyök (arteriae collaterales).",
+			"injury": "A vérnyomásmérő mandzsetta ezt szorítja össze; pulzusa a könyökhajlat belső oldalán tapintható. Gyermekeknél supracondylaris törésben sérül: hideg kéz, és ha nem veszik észre, Volkmann-kontraktúra."
+		},
+		"brachial_trunk": {
+			"from": "Az arteria axillaris; lefelé halad a felkar belső oldalán a könyökhajlatig.",
+			"supplies": "A felkar, majd az arteria radialis és ulnaris."
+		},
+		"deep_brachial": {
+			"from": "Az arteria brachialis az eredése közelében; a nervus radialisszal együtt spirálisan megkerüli a felkarcsont hátsó felszínét a sulcus nervi radialisban.",
+			"supplies": "A háromfejű karizom és a felkar hátsó része; a könyöknél arteria collateralis radialisként és mediaként végződik."
+		},
+		"collateral_a": {
+			"from": "Az arteria brachialis és a profunda brachii a könyök fölött; alulról a visszatérő ágakkal találkoznak.",
+			"supplies": "A könyökízület és egy kerülőút körülötte, hogy az alkar behajlított könyöknél is megkapja a vérét."
+		},
+		"cephalic_v": {
+			"from": "A kézhát vénás hálózatának külső vége; felfelé halad az alkar hüvelykujj felőli oldalán, a felkar külső oldalán és a deltaizom és a nagy mellizom közötti barázdában, majd a kulcscsont alatt a mélybe merülve a vena axillarisba ömlik.",
+			"drains": "A kéz, az alkar és a felkar külső oldala.",
+			"injury": "Az alkaron kanülök, a csuklónál dialízisfisztulák helye; a deltaizom és a nagy mellizom közötti barázdán át vezetik be a pacemakerelektródákat."
+		},
+		"basilic_v": {
+			"from": "A kézhát vénás hálózatának belső vége; felfelé halad az alkar kisujj felőli oldalán és a felkar belső oldalán, félúton átfúrja a mély pólyát, és a venae brachialesszel egyesülve vena axillarist alkot.",
+			"drains": "A kéz, az alkar és a felkar belső oldala.",
+			"injury": "A kettő közül a nagyobb, egyenesebb véna: PICC-katéterekhez (perifériásan bevezetett centrális katéter) és felkari fisztulákhoz használják."
+		},
+		"median_cubital": {
+			"from": "Rövid összekötő véna a könyök elülső oldalán a vena cephalicától a vena basilicáig; az aponeurosis bicipitalison fekszik.",
+			"drains": "Összeköti a két felületes rendszert.",
+			"injury": "A vérvétel és a véradás vénája: nagy, rögzített, és az aponeurosis elválasztja az arteria brachialistól."
+		},
+		"axillary_v": {
+			"from": "A vena basilica és a venae brachiales egyesülése a musculus teres majornál; felfelé halad a hónaljon át az artéria belső oldalán, és az első bordánál vena subclaviává válik.",
+			"drains": "Az egész kar (a vége közelében beleömlik a vena cephalica) és a mellkas oldala.",
+			"injury": "Ez jelzi a hónalji nyirokcsomó-eltávolítás felső határát az emlőrákműtétben. Katéterek és pacemakerelektródák körül vérrög képződhet benne."
+		},
+		"brachial_v": {
+			"from": "A radialis és az ulnaris vénák egyesülése a könyöknél; két véna az arteria brachialis két oldalán, a vena axillarisba.",
+			"drains": "A felkar mély részei."
+		},
+		"circumflex_humeral_v": {
+			"from": "A felkarcsont nyaka körül, az artériákkal együtt; a vena axillarisba.",
+			"drains": "A váll."
+		},
+		"subscapular_v": {
+			"from": "Az arteria subscapularisszal és ágaival együtt; a vena axillarisba.",
+			"drains": "A lapocka hátsó felszíne és a musculus latissimus dorsi."
+		},
+		"lateral_thoracic_v": {
+			"from": "Lefelé a mellkas oldalán, a vena axillarisba.",
+			"drains": "A mellkas oldala és az emlő."
+		},
+		"suprascapular_v": {
+			"from": "Az arteria suprascapularisszal együtt; a vena jugularis externába vagy a vena subclaviába.",
+			"drains": "A lapocka hátsó felszíne."
+		},
+		"radial": {
+			"from": "Az arteria brachialis kisebbik végága; lefelé halad az alkar hüvelykujj felőli oldalán a musculus brachioradialis alatt, át a csuklón (itt tapintható a pulzus), a hüvelykujj inai alatt hátrafelé kanyarodik a foveola radialison (tabatière) át, és az első két kézközépcsont között a tenyérbe lépve létrehozza az arcus palmaris profundust.",
+			"supplies": "Az alkar hüvelykujj felőli oldala, a csukló (rami carpales), a kézhát (rete carpale dorsale) és a tenyér mély része (arcus palmaris profundus, arteriae metacarpales palmares).",
+			"injury": "A szokásos pulzus, amelyet a csuklón tapintanak; vérgázvizsgálathoz, szívkatéterezéshez és dialízisfisztulához ezt az artériát használják. Az Allen-teszt ellenőrzi, hogy az arteria ulnaris egyedül is el tudja-e látni a kezet, mielőtt az arteria radialist felhasználnák."
+		},
+		"radial_trunk": {
+			"from": "Az arteria brachialis a könyöknél; lefelé halad az alkar hüvelykujj felőli oldalán.",
+			"supplies": "Az alkar hüvelykujj felőli oldala, majd arcus palmaris profundusként a tenyér."
+		},
+		"palmar_carpal_r": {
+			"from": "Az arteria radialis a csuklónál; átmegy a kéztő elülső felszínén.",
+			"supplies": "A csuklóízület; az arteria ulnaris ramus carpalis palmarisával találkozik."
+		},
+		"dorsal_carpal_arch": {
+			"from": "Az arteria radialis a foveola radialisban, az arteria ulnaris és az interosseus artériák ágaival együtt; átmegy a csukló hátsó felszínén.",
+			"supplies": "A csukló hátsó oldala, és az arteriae metacarpales dorsales útján az ujjak háta."
+		},
+		"deep_palmar_arch": {
+			"from": "A tenyérbe lépő arteria radialis, az arteria ulnaris mély ágával együtt; egy ujjnyival közelebb a csuklóhoz, mint a felületes ív, a kézközépcsontokon, a hajlítóinak alatt.",
+			"supplies": "Az arteriae metacarpales palmares, amelyek az arteriae digitales palmares communesbe torkollnak, valamint a hüvelykujj és a mutatóujj (arteria princeps pollicis és radialis indicis)."
+		},
+		"ulnar": {
+			"from": "Az arteria brachialis nagyobbik végága; mélyen halad lefelé az alkar kisujj felőli oldalán a nervus ulnarisszal, a borsócsont mellett átmegy a csuklón (Guyon-csatorna), és a tenyérben arcus palmaris superficialisként folytatódik.",
+			"supplies": "Az alkar mély része (arteria interossea communis), a csukló és az ujjak nagy része (arcus palmaris superficialis, valamint az arteriae digitales palmares communes és propriae).",
+			"injury": "Akkor sérül, ha valaki a tenyere tövét kalapácsként használja (hypothenar-kalapács szindróma): az artériában vérrög képződik, a gyűrűs- és a kisujj hideg, sápadt és fájdalmas lesz."
+		},
+		"ulnar_trunk": {
+			"from": "Az arteria brachialis a könyöknél; lefelé halad az alkar belső oldalán.",
+			"supplies": "Az alkar, majd az arcus palmaris superficialis."
+		},
+		"ulnar_recurrent": {
+			"from": "Az arteria ulnaris közvetlenül a könyök alatt; visszafelé, felfelé halad az ízület belső oldalához.",
+			"supplies": "A könyök; az ulnaris collateralis artériákkal találkozik."
+		},
+		"common_interosseous": {
+			"from": "Az arteria ulnaris közvetlenül a könyök alatt; rövid törzs, amely arteria interossea anteriorra és posteriorra oszlik.",
+			"supplies": "Az alkar mély része a csontközti hártya két oldalán."
+		},
+		"post_interosseous": {
+			"from": "Az arteria interossea communis; a csontközti hártya felső széle fölött hátrafelé halad; visszatérő ága felfelé fut a könyökhöz.",
+			"supplies": "Az alkar feszítőizmai."
+		},
+		"dorsal_carpal_u": {
+			"from": "Az arteria ulnaris a csuklónál; hátrafelé megkerülve a rete carpale dorsaléhoz fut.",
+			"supplies": "A csukló hátsó oldala és a kisujj."
+		},
+		"superficial_palmar_arch": {
+			"from": "Az arteria ulnaris a tenyérben, amelyet az arteria radialis egyik ága egészít ki; közvetlenül a tenyéri bőnye alatt, a kinyújtott hüvelykujj ujjközének magasságában.",
+			"supplies": "Három arteria digitalis palmaris communis az ujjközökhöz, amelyek az ujjak mentén futó saját ujjartériákra (arteriae digitales palmares propriae) oszlanak.",
+			"injury": "Tenyérsérülésekben átvágódik: az átvágott ív mindkét végéből vérzik, mert mindkét oldalról kap vért."
+		},
+		"digital_a_hand": {
+			"from": "A tenyéri ívek (arteriae digitales palmares, minden ujj mindkét oldalán egy-egy) és a rete carpale dorsale (arteriae metacarpales dorsales és arteriae digitales dorsales).",
+			"supplies": "Az ujjak: a tenyéri artériák adják a fő ellátást, az ujjidegek mellett futva.",
+			"injury": "A két tenyéri ujjartéria közül egy is elég ahhoz, hogy egy ujj életben maradjon, ezért a levágott ujjat visszavarró sebészek (replantáció) legalább egyet összevarrnak."
+		},
+		"forearm_deep_v": {
+			"from": "Az arteria radialis és ulnaris mellett futó vénapárok (venae comitantes), a tenyéri vénás ívektől a könyökig, ahol a venae brachialesbe egyesülnek.",
+			"drains": "Az alkar mély része és a kéz."
+		},
+		"median_antebrachial_v": {
+			"from": "A tenyéri vénás fonat; felfelé halad az alkar elülső oldalának közepén a vena basilicába vagy a vena mediana cubitiba.",
+			"drains": "A tenyér és az alkar elülső oldala."
+		},
+		"dorsal_venous_network": {
+			"from": "A háti ujjvénák a kézháton hálózattá egyesülnek, amely a hüvelykujj felőli oldalon vena cephalicaként, a kisujj felőli oldalon vena basilicaként folytatódik.",
+			"drains": "Az ujjak és a kézhát.",
+			"injury": "Gyakori kanülözési hely: vénái jól láthatók, de könnyen elmozdulnak és bevérzenek."
+		},
+		"palmar_venous": {
+			"from": "A tenyéri artériás ívekkel együtt; a tenyéri ujjvénákból ered, és a radialis és ulnaris vénákba ömlik.",
+			"drains": "A tenyér és az ujjak."
+		},
+		"femoral": {
+			"from": "Az arteria iliaca externa új neve, amint a lágyékszalag alatt áthalad, a mid-inguinalis ponton (félúton a symphysis pubica és a medencecsont elülső csúcsa között); lefelé halad a Scarpa-háromszögön (kívülről befelé: ideg, artéria, véna) és a canalis adductoriuson át, majd a hiatus adductoriuson átlépve arteria popliteává válik.",
+			"supplies": "A comb: az arteria profunda femoris (a combizmok nagy része és a combcsont), az arteriae circumflexae femoris (csípő), valamint kis ágak a lágyék bőréhez és az alhashoz.",
+			"injury": "A lágyéki pulzus; ezt az artériát szúrják meg angiográfiához és szívkatéterezéshez. Gyakran elzáródik a canalis adductoriusban, főleg dohányosoknál: járáskor jelentkező vádlifájdalom (claudicatio)."
+		},
+		"femoral_trunk": {
+			"from": "Az arteria iliaca externa a lágyékszalag alatt; lefelé halad a combon a hiatus adductoriusig.",
+			"supplies": "Az arteria profunda femoris és a comb; majd az arteria poplitea."
+		},
+		"deep_femoral": {
+			"from": "Az arteria femoralis hátsó fala, 4 cm-rel a szalag alatt; mögötte halad lefelé a musculus pectineus és az adductor longus között.",
+			"supplies": "A comb nagy része: a közelítő izmok, a combhajlítók (arteriae perforantes) és a combcsont, továbbá az arteriae circumflexae femoris.",
+			"injury": "Életben tartja a lábat, ha az arteria femoralis lejjebb elzáródik; combcsonttest-törésben erősen vérzik."
+		},
+		"circumflex_femoral": {
+			"from": "Az arteria profunda femoris (néha az arteria femoralis); a combnyak körül halad: a medialis hátrafelé a musculus pectineus és az iliopsoas között, a lateralis kifelé a szabóizom alatt.",
+			"supplies": "A csípőízület, a combfej és a combnyak (főleg a medialis, a combnyakon felfutó retinacularis artériák útján); a lateralis a négyfejű combizmot és a térdet táplálja (ramus descendens).",
+			"injury": "Az elmozdult combnyaktörés elszakítja a retinacularis artériákat, és a combfej elhalhat (avascularis necrosis), ezért idősebbeknél a combfejet gyakran inkább pótolják, mint csavarokkal rögzítik."
+		},
+		"perforating_a": {
+			"from": "Az arteria profunda femoris; három-négy ág, amely a combcsont közelében átfúrja a musculus adductor magnust.",
+			"supplies": "A combhajlítók és a comb hátsó oldala, valamint a combcsont teste."
+		},
+		"superficial_femoral_br": {
+			"from": "Az arteria femoralis közvetlenül a lágyékszalag alatt; kis ágak felfelé a szalag fölé és befelé.",
+			"supplies": "Az alhas bőre (arteria epigastrica superficialis), valamint a lágyék és a nemi szervek bőre (arteriae pudendae externae)."
+		},
+		"femoral_v": {
+			"from": "A vena poplitea új neve a hiatus adductoriusnál; felfelé halad a canalis adductoriusban az artéria mögött, majd a Scarpa-háromszögön át annak belső oldalán, és a lágyékszalag alatt vena iliaca externává válik. Beleömlik a vena profunda femoris és a vena saphena magna.",
+			"drains": "Az egész láb.",
+			"injury": "Az a mélyvénás trombózis, amely eléri, vándorol a legnagyobb valószínűséggel a tüdőbe. Sürgősségi helyzetben centrális vénás katétert vezetnek be rajta, közvetlenül a femoralis pulzus belső oldalán."
+		},
+		"deep_femoral_v": {
+			"from": "A comb perforans és circumflexa vénái; közvetlenül a lágyék alatt a vena femoralisba ömlik.",
+			"drains": "A comb mély részei."
+		},
+		"great_saphenous": {
+			"from": "A lábhát vénás ívének belső vége, a belső boka előtt; felfelé halad a lábszár belső oldalán, egy tenyérnyivel a térdkalács mögött, majd a comb belső oldalán, és a pólya hiatus saphenusán át 4 cm-rel a lágyékszalag alatt a vena femoralisba ömlik.",
+			"drains": "A lábszár és a comb belső oldalának bőre, az alhas és a nemi szervek (a lágyéki mellékágain át).",
+			"injury": "A test leghosszabb vénája; szív-bypass graftnak használják. Elégtelen billentyűi visszértágulatot okoznak. A bokánál sürgős vénás hozzáférés céljából feltárható; a nervus saphenus fut mellette."
+		},
+		"circumflex_femoral_v": {
+			"from": "A combnyak körül, az artériákkal együtt; a vena profunda femorisba vagy a vena femoralisba.",
+			"drains": "A csípő tája."
+		},
+		"external_pudendal_v": {
+			"from": "A nemi szervek és a lágyék; a vena saphena magnába, annak vége közelében.",
+			"drains": "A nemi szervek és az alhas bőre."
+		},
+		"superficial_epigastric_v": {
+			"from": "Az alsó hasfal; a hiatus saphenusnál a vena saphena magnába.",
+			"drains": "Az alhas bőre; összeköttetésben áll a mellkas vénáival, és a köldökön át a portális rendszerrel."
+		},
+		"perforating_v": {
+			"from": "Rövid vénák, amelyek a mély pólyán át a felületes vénákat (a vena saphena magna és parva rendszerét) a mély vénákkal kötik össze; billentyűik csak befelé engedik az áramlást.",
+			"drains": "Vér a felületes vénákból a mély vénákba.",
+			"injury": "Az elégtelen perforáns vénák kifelé nyomják a vért, és visszértágulatot és lábszárfekélyt okoznak."
+		},
+		"popliteal_a": {
+			"from": "Az arteria femoralis új neve a hiatus adductoriusnál; egyenesen lefelé halad a térd mögött, a térdhajlat legmélyebb képleteként (mélyről a felszín felé: artéria, véna, ideg), és a musculus popliteus alsó szélénél arteria tibialis anteriorra és posteriorra oszlik.",
+			"supplies": "A térdízület (öt térdartéria, arteriae geniculares) és a vádli izmai (arteriae surales).",
+			"injury": "A pulzusa nehezen tapintható. Az itteni aneurizmák a leggyakoribbak a végtagokban, és vérrög képződhet bennük, ami elzárja a lábszár vérellátását. Térdficamban elszakad."
+		},
+		"genicular_a": {
+			"from": "Az arteria poplitea: egy felső és egy alsó pár (medialis és lateralis), amelyek körbekanyarognak a térd körül, valamint a középső, amely az ízületbe hatol; a térdkalács fölött hálózatban találkoznak (rete patellae), az arteria femoralisból eredő arteria descendens genusszal együtt.",
+			"supplies": "A térdízület, a keresztszalagok (arteria media genus) és a térdkalács; kerülőút az arteria poplitea körül, amikor a térd hajlított."
+		},
+		"anterior_tibial": {
+			"from": "Az arteria poplitea kisebbik végága; előre halad a csontközti hártya felső részén lévő résen át, lefelé annak elülső felszínén a musculus tibialis anterior és az extensor hallucis longus között, majd a bokán át arteria dorsalis pedisszé válik.",
+			"supplies": "A lábszár elülső része (a feszítő rekesz) és a boka.",
+			"injury": "A rekesze (a lábszár elülső része) a leggyakrabban érintett kompartmentszindrómában lábszártörés után. A korai jel a heves fájdalom, amely fokozódik, ha a lábujjakat megnyújtják; a pulzus általában még tapintható."
+		},
+		"post_tibial": {
+			"from": "Az arteria poplitea nagyobbik végága; lefelé halad a vádli hátsó oldalán a musculus soleus alatt a nervus tibialisszal, a belső boka mögött a hajlítóinak között (az ideg közvetlenül mögötte), és a retinaculum musculorum flexorum alatt arteria plantaris medialisra és lateralisra oszlik.",
+			"supplies": "A vádli hátsó része (és az arteria fibularis útján a vádli külső oldala), a sarok (rami calcanei) és a talp.",
+			"injury": "A belső boka és az Achilles-ín között félúton tapintható; egyike a két lábpulzusnak, amelyet cukorbetegeknél és dohányosoknál ellenőriznek."
+		},
+		"post_tibial_trunk": {
+			"from": "Az arteria poplitea a musculus popliteus alatt; lefelé halad a vádliban a belső boka mögé.",
+			"supplies": "A vádli, majd az arteriae plantares."
+		},
+		"calcaneal_pt": {
+			"from": "Az arteria tibialis posterior közvetlenül a boka fölött; hátrafelé halad a sarokhoz.",
+			"supplies": "A sarokpárna és a sarok bőre.",
+			"injury": "Ha az arteria tibialis posterior beteg, a sarokfekély rosszul gyógyul."
+		},
+		"fibular_a": {
+			"from": "Az arteria tibialis posterior közvetlenül a térd alatt; lefelé halad a vádli hátsó oldalán a szárkapocscsont közelében, a musculus flexor hallucis longus alatt, és a sarok külső oldalához futó rami calcaneiként végződik.",
+			"supplies": "A vádli külső oldala (a fibularis izmok, a septumon át), a szárkapocscsont és a sarok külső oldala; egy perforáló ága a boka elülső oldalát táplálja.",
+			"injury": "Cukorbetegeknél gyakran ez marad utolsóként átjárható a lábban; az állkapocs helyreállításához használt fibulalebenyt ezen az artérián emelik ki."
+		},
+		"dorsalis_pedis": {
+			"from": "Az arteria tibialis anterior új neve a bokánál; a lábháton halad, közvetlenül a musculus extensor hallucis longus inától kifelé, majd az első két lábközépcsont között (arteria plantaris profunda) zárja a talpi ívet.",
+			"supplies": "A lábhát (arteria tarsalis lateralis és arteria arcuata, arteriae metatarsales dorsales és arteriae digitales dorsales) és a talpi ív.",
+			"injury": "A másik lábpulzus, a lábháton, a nagylábujj inja mellett tapintható; egyes egészséges embereknél egyáltalán nem tapintható."
+		},
+		"dp_trunk": {
+			"from": "Az arteria tibialis anterior a bokánál; a lábháton halad.",
+			"supplies": "Leadja az arteria tarsalis lateralist és az arteria arcuatát, majd lebukik a talpba."
+		},
+		"lateral_tarsal": {
+			"from": "Az arteria dorsalis pedis a boka közelében; kifelé halad a rövid ujjfeszítő alatt.",
+			"supplies": "A külső lábtőcsontok és a musculus extensor digitorum brevis."
+		},
+		"arcuate_a": {
+			"from": "Az arteria dorsalis pedis a lábközépcsontok alapjánál; ívben kifelé kanyarodik fölöttük; háti lábközépartériái (arteriae metatarsales dorsales) a lábujjközökhöz futnak, és háti ujjartériákra (arteriae digitales dorsales) oszlanak.",
+			"supplies": "A lábhát és a lábujjak háta."
+		},
+		"deep_plantar_a": {
+			"from": "Az arteria dorsalis pedis vége; egyenesen lefelé halad az első és a második lábközépcsont között a talpba.",
+			"supplies": "Az arteria plantaris lateralisszal egyesülve zárja a talpi ívet, és a nagylábujjat táplálja."
+		},
+		"plantar": {
+			"from": "Az arteria tibialis posterior oszlása a retinaculum musculorum flexorum alatt, a belső boka mögött: az arteria plantaris medialis a talp belső oldalán halad, az arteria plantaris lateralis átmegy a külső oldalra, majd talpi ívként visszakanyarodik befelé, ahol a lábhátról érkező arteria plantaris profunda csatlakozik hozzá.",
+			"supplies": "A talp és a lábujjak: a talpi ívből arteriae metatarsales plantares erednek, amelyek a lábujjak ujjartériáira oszlanak.",
+			"injury": "A talpat az arteria tibialis posterior táplálja, ezért ha ez az artéria elzáródik (ahogy cukorbetegségben gyakran), a talpi fekélyek rosszul gyógyulnak."
+		},
+		"medial_plantar_a": {
+			"from": "Az arteria tibialis posterior a retinaculum musculorum flexorum alatt; a kisebbik ág, a talp belső oldalán halad a musculus abductor hallucis alatt.",
+			"supplies": "A talp belső része és a nagylábujj."
+		},
+		"lateral_plantar_a": {
+			"from": "Az arteria tibialis posterior; a nagyobbik ág, ferdén átmegy a talpon az ötödik lábközépcsont alapjáig, majd talpi ívként befelé kanyarodik.",
+			"supplies": "A talp külső része és a kis lábujjak; a talpi ív."
+		},
+		"plantar_arch": {
+			"from": "Az arteria plantaris lateralis, amely ívben átmegy a lábközépcsontok alapjain, és amelyet az arteria plantaris profunda zár; négy arteria metatarsalis plantaris fut előre, amelyek összeköttetésben állnak a hátiakkal (rami perforantes), és a lábujjak közös és saját talpi ujjartériáira (arteriae digitales plantares communes et propriae) oszlanak.",
+			"supplies": "A lábujjak és a talp elülső része."
+		},
+		"popliteal_v": {
+			"from": "Az elülső és a hátsó tibialis vénák egyesülése a musculus popliteus alsó szélénél; felfelé halad a térdhajlatban az artéria (mélyen) és a nervus tibialis (felületesen) között, és a hiatus adductoriusnál vena femoralisszá válik. Beleömlik a vena saphena parva.",
+			"drains": "Az egész láb a térd alatt.",
+			"injury": "Az egyik mély véna, amelyet ultrahanggal vizsgálnak vérrög (mélyvénás trombózis) keresésekor; egy Baker-ciszta nyomhatja."
+		},
+		"small_saphenous": {
+			"from": "A lábhát vénás ívének külső vége; a külső boka mögött felfelé halad a vádli középvonalában a nervus suralisszal, átfúrja a pólyát, és a térd mögött a vena popliteába ömlik.",
+			"drains": "A lábfej külső oldalának és a vádli hátsó oldalának bőre.",
+			"injury": "Elégtelen billentyűi visszértágulatot okoznak a vádli hátsó oldalán; a mellette futó nervus suralis veszélyben van, amikor a vénát kihúzzák (stripping)."
+		},
+		"deep_leg_v": {
+			"from": "Az arteria tibialis anterior, a tibialis posterior és a fibularis mellett futó vénapárok, a lábfejtől felfelé, ahol a vena popliteába egyesülnek; billentyűsek, és a vádliizom-pumpa minden lépéssel kiüríti őket.",
+			"drains": "A vádli mély része és a lábfej.",
+			"injury": "Általában itt kezdődik a mélyvénás trombózis (a vádliban, mozdulatlanság, műtét, hosszú repülőutak után vagy fogamzásgátló tabletta mellett); a térd fölé növő vérrögök a tüdőbe vándorolhatnak."
+		},
+		"genicular_v": {
+			"from": "A térd körül, a térdartériákkal (arteriae geniculares) együtt; a vena popliteába.",
+			"drains": "A térdízület."
+		},
+		"dorsal_venous_arch": {
+			"from": "A lábujjak háti ujj- és lábközépvénái a lábháton, a lábközépcsontok fölött ívvé egyesülnek; belső vége vena saphena magnaként, külső vége vena saphena parvaként folytatódik.",
+			"drains": "A lábujjak és a lábhát.",
+			"injury": "Látható a lábháton, és kanülözésre használják, ha a karvénák nem használhatók."
+		},
+		"plantar_v": {
+			"from": "A talpi ujj- és lábközépvénák egy mély talpi ívbe ömlenek, majd a vena plantaris medialis és lateralis a belső boka mögött a hátsó tibialis vénákba (venae tibiales posteriores) ömlik.",
+			"drains": "A talp.",
+			"injury": "A talpi vénás fonat pumpa: minden lépésnél összenyomódik, és felfelé nyomja a vért a lábban; ez az egyik oka annak, hogy a járás segít megelőzni a mélyvénás trombózist."
+		}
+	}
+}

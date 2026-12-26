@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "اندام‌های سه‌بعدی. برای چرخاندن بکشید، برای بزرگ‌نمایی پیمایش کنید یا دو انگشت را باز کنید، برای انتخاب روی یک اندام کلیک کنید.",
+		"rail_aria": "دستگاه‌های بدن",
+		"loading_name": "اندام‌ها",
+		"sub": "همهٔ اندام‌های بدن را یاد بگیرید",
+		"review_hint": "روی هر اندامی کلیک کنید تا نامش را ببینید.",
+		"voice_title": "فرمان‌های صوتی (V)، فقط به انگلیسی. یک ناحیه را بگویید، مثل «head»، «chest»، «abdomen»، «pelvis» یا «whole body».",
+		"body": "بدن",
+		"body_m": "مرد",
+		"body_f": "زن",
+		"body_m_title": "اندام‌های تناسلی مرد و پیشابراه (G)",
+		"body_f_title": "اندام‌های تناسلی زن (G)",
+		"layer_2": "عمقی",
+		"layer_1_title": "همهٔ اندام‌ها (L)",
+		"layer_2_title": "پنهان کردن اندام‌های بیرونی (ریه‌ها، کبد، معده، رودهٔ باریک، کولون) برای دیدن پشت آن‌ها (L)",
+		"xray_title": "از میان اندام‌ها ببینید و روی اندام‌های پشتی کلیک کنید (X)",
+		"peel_title": "روی یک اندام کلیک کنید تا پنهان شود و پشتش را ببینید. Shift با کلیک هم همین کار را می‌کند.",
+		"bones_title": "نشان دادن یا پنهان کردن اسکلت دور اندام‌ها (B)",
+		"view_hint_narrow": "بزرگ‌نمایی فقط دوربین را جابه‌جا می‌کند؛ پرسش‌ها ادامه دارند. «عمقی» اندام‌های بیرونی را پنهان می‌کند. با اشعهٔ ایکس می‌توانید روی اندام‌های پشت دیگران بزنید. حالت لایه‌برداری اندامی را که لمس می‌کنید پنهان می‌کند.",
+		"bones": "اندام‌ها",
+		"set_names": "اصلی {n}",
+		"set_all": "همه {n}",
+		"set_hint_names": "{n} اندامی که درس مقدماتی آناتومی از شما می‌خواهد بشناسید، در پنج دستگاه.",
+		"set_hint_all": "همهٔ بخش‌های مدل، روی‌هم {n}: لوب‌های ریه و کبد، بخش‌های حلق، هیپوفیز و آلت، دهانهٔ رحم و بیشتر.",
+		"find_bone": "یافتن اندام",
+		"search_ph": "مثلاً liver، trachea، adrenal",
+		"credit": "مدل‌های سه‌بعدی: {za}، بر پایهٔ {bp} © The Database Center for Life Science، {cc}؛ اندام‌های لگن زن از {hra}، {ccby}. ساختهٔ @samplesize_1.",
+		"what_all": "رفتن به مجموعهٔ «همه»",
+		"what_names": "رفتن به مجموعهٔ «اصلی»",
+		"what_body": "رفتن به بدن {body}",
+		"ctx_bone": "این بخشی از اسکلت است، نه اندام. Bone Atlas همهٔ 206 استخوان را دارد.",
+		"ctx_heart": "این قلب است. در این اطلس نیست؛ Heart Atlas جداگانه دارد.",
+		"ctx_muscle": "این دیافراگم است، عضلهٔ تنفس میان سینه و شکم. در Muscle Atlas هست.",
+		"ctx_other": "این جزو اندام‌ها نیست.",
+		"thats_the_reveal": "این: {name}. روی اندام روشن کلیک کنید.",
+		"show_hidden": {
+			"one": "نشان دادن {n} اندام پنهان",
+			"other": "نشان دادن {n} اندام پنهان"
+		},
+		"voice_listening": "گوش می‌دهم… بگویید «head»، «chest»، «abdomen»، «pelvis»، «whole body» (به انگلیسی)",
+		"study_meta": "{i} از {n} · ← → برای جابه‌جایی، یا روی هر اندامی کلیک کنید",
+		"no_bones": "در این انتخاب اندامی نیست",
+		"reveal_eyebrow": "اینجاست. روی اندام روشن کلیک کنید",
+		"whole_body": "همهٔ دستگاه‌ها",
+		"hint_study": "با پیکان‌ها میان اندام‌ها بروید یا روی هر اندامی کلیک کنید تا نام و کارش را ببینید. بدون امتیاز.",
+		"hint_practice": "هر اندام را پیدا کنید. اشتباه‌ها چند پرسش بعد برمی‌گردند تا درستشان کنید.",
+		"hint_test": "هر اندام یک بار، زمان‌دار، بدون کمک. بهترین امتیاز شما در همین مرورگر ذخیره می‌شود.",
+		"hints_hint_on": "نام‌ها نام‌های روزمره را هم دارند، مثل «Trachea (نای)» و «Uterus (رحم)».",
+		"hints_hint_off": "فقط نام‌های آناتومیک، مثل «Trachea» و «Uterus».",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> بزرگ‌نمایی (دوباره برای چپ، سپس راست) · <kbd>Esc</kbd> لغو انتخاب، بعد کوچک‌نمایی · <kbd>L</kbd> اندام‌های عمقی · <kbd>G</kbd> مرد / زن · <kbd>V</kbd> صدا · <kbd>H</kbd> راهنما · <kbd>X</kbd> اشعهٔ ایکس · <kbd>B</kbd> استخوان‌ها · <kbd>C</kbd> نمای خلوت · <kbd>R</kbd> بازنشانی نما",
+		"peel_on": "حالت لایه‌برداری روشن: کلیک روی یک اندام آن را پنهان می‌کند.",
+		"layer_toast": [
+			"لایه‌ها: همهٔ اندام‌ها",
+			"لایه‌ها: فقط اندام‌های عمقی"
+		],
+		"body_toast": [
+			"بدن مرد",
+			"بدن زن"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (دیوارهٔ میان دو سوراخ بینی)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (شاخک‌های بینی)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (سلول‌های هوایی اتموئید)",
+			"Ethmoid cells"
+		],
+		"nasopharynx": [
+			"Nasopharynx"
+		],
+		"oropharynx": [
+			"Oropharynx"
+		],
+		"laryngopharynx": [
+			"Laryngopharynx (حلق تحتانی)",
+			"Laryngopharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (سیب آدم)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (نای)",
+			"Trachea"
+		],
+		"main_bronchus_r": [
+			"Right main bronchus"
+		],
+		"main_bronchus_l": [
+			"Left main bronchus"
+		],
+		"lobar_bronchi": [
+			"Lobar bronchi (نایژه‌های ثانویه)",
+			"Lobar bronchi"
+		],
+		"segmental_bronchi": [
+			"Segmental bronchi (نایژه‌های سوم)",
+			"Segmental bronchi"
+		],
+		"lung_r_sup": [
+			"Superior lobe of right lung"
+		],
+		"lung_r_mid": [
+			"Middle lobe of right lung"
+		],
+		"lung_r_inf": [
+			"Inferior lobe of right lung"
+		],
+		"lung_l_sup": [
+			"Superior lobe of left lung"
+		],
+		"lung_l_inf": [
+			"Inferior lobe of left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (مری)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (آپاندیس)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (همراه روده کور)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver_right": [
+			"Right lobe of liver"
+		],
+		"liver_left": [
+			"Left lobe of liver"
+		],
+		"liver_quadrate": [
+			"Quadrate lobe of liver"
+		],
+		"liver_caudate": [
+			"Caudate lobe of liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (مجرای صفراوی مشترک)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"renal_pelvis_r": [
+			"Right renal pelvis"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"renal_pelvis_l": [
+			"Left renal pelvis"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (بیضه‌ها)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (مجرای دفران)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (کیسه‌های منی)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"corpus_cavernosum": [
+			"Corpus cavernosum"
+		],
+		"corpus_spongiosum": [
+			"Corpus spongiosum"
+		],
+		"glans": [
+			"Glans penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (لوله‌های رحمی)",
+			"Uterine tubes"
+		],
+		"uterus_body": [
+			"Body of uterus"
+		],
+		"cervix": [
+			"Cervix (دهانهٔ رحم)",
+			"Cervix of uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"adenohypophysis": [
+			"Anterior pituitary (بخش قدامی هیپوفیز)",
+			"Adenohypophysis"
+		],
+		"neurohypophysis": [
+			"Posterior pituitary (بخش خلفی هیپوفیز)",
+			"Neurohypophysis"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroid_sup": [
+			"Superior parathyroid glands"
+		],
+		"parathyroid_inf": [
+			"Inferior parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (غدد فوق کلیوی)",
+			"Suprarenal glands"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (دیوارهٔ میان دو سوراخ بینی)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (شاخک‌های بینی)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (سلول‌های هوایی اتموئید)",
+			"Ethmoid cells"
+		],
+		"pharynx": [
+			"Pharynx (گلو)",
+			"Pharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (سیب آدم)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (نای)",
+			"Trachea"
+		],
+		"bronchi": [
+			"Bronchi (درخت نایژه‌ای)",
+			"Bronchi"
+		],
+		"lung_r": [
+			"Right lung"
+		],
+		"lung_l": [
+			"Left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (مری)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (آپاندیس)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (همراه روده کور)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver": [
+			"Liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (مجرای صفراوی مشترک)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (بیضه‌ها)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (مجرای دفران)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (کیسه‌های منی)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (لوله‌های رحمی)",
+			"Uterine tubes"
+		],
+		"uterus": [
+			"Uterus (رحم)",
+			"Uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"pituitary": [
+			"Pituitary gland (غدهٔ هیپوفیز)",
+			"Pituitary gland"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroids": [
+			"Parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (غدد فوق کلیوی)",
+			"Suprarenal glands"
+		]
+	},
+	"regions": {
+		"respiratory": "دستگاه تنفس",
+		"digestive": "دستگاه گوارش",
+		"urinary": "دستگاه ادراری",
+		"reproductive": "دستگاه تناسلی",
+		"endocrine": "دستگاه درون‌ریز"
+	},
+	"subs": {
+		"nose": "بینی و سینوس‌ها",
+		"pharynx": "حلق",
+		"larynx": "حنجره",
+		"airways": "نای و نایژه‌ها",
+		"lungs": "ریه‌ها",
+		"mouth": "دهان",
+		"oesophagus": "حلق و مری",
+		"stomach": "معده",
+		"small": "رودهٔ باریک",
+		"large": "رودهٔ بزرگ",
+		"accessory": "اندام‌های جانبی",
+		"kidneys": "کلیه‌ها",
+		"ureters": "میزنای‌ها",
+		"bladder": "مثانه و پیشابراه",
+		"testes": "بیضه‌ها و مجاری",
+		"male_glands": "پروستات و کیسه‌های منی",
+		"penis": "آلت تناسلی",
+		"ovaries": "تخمدان‌ها و لوله‌های رحمی",
+		"uterus": "رحم و واژن",
+		"brain_glands": "مغز",
+		"neck_glands": "گردن و سینه",
+		"abdominal_glands": "شکم و لگن"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "هوای دم را گرم، مرطوب و صاف می‌کند، و گیرنده‌های بویایی را در سقف خود دارد."
+		},
+		"nasal_septum": {
+			"does": "‏nasal cavity را به دو نیمهٔ چپ و راست تقسیم می‌کند؛ در جلو غضروف است و عقب‌تر استخوان."
+		},
+		"conchae": {
+			"does": "تاقچه‌هایی پیچ‌خورده از استخوان که هوای ورودی را به چرخش درمی‌آورند تا با سطح بیشتری از پوشش داخلی گرم و مرطوب تماس پیدا کند."
+		},
+		"frontal_sinus": {
+			"does": "حفره‌ای هوایی در استخوان پیشانی که به سبک‌تر شدن جمجمه کمک می‌کند؛ به nasal cavity تخلیه می‌شود."
+		},
+		"sphenoid_sinus": {
+			"does": "حفره‌ای هوایی در عمق پشت بینی، درست زیر pituitary gland؛ به nasal cavity تخلیه می‌شود."
+		},
+		"ethmoid_cells": {
+			"does": "مجموعه‌ای لانه‌زنبوری از حفره‌های هوایی کوچک میان دو چشم، که به nasal cavity تخلیه می‌شوند."
+		},
+		"pharynx": {
+			"does": "لوله‌ای عضلانی که هوا را به larynx و غذا را به esophagus می‌رساند."
+		},
+		"nasopharynx": {
+			"does": "بخش بالایی گلو، پشت بینی؛ فقط هوا از آن می‌گذرد. لوله‌هایی که به گوش میانی می‌روند (Eustachian tubes) اینجا باز می‌شوند."
+		},
+		"oropharynx": {
+			"does": "بخش میانی گلو، پشت دهان؛ هم هوا و هم غذا از آن می‌گذرند."
+		},
+		"laryngopharynx": {
+			"does": "بخش پایینی گلو، جایی که هوا وارد larynx و غذا وارد esophagus می‌شود."
+		},
+		"epiglottis": {
+			"does": "زبانه‌ای برگ‌مانند که هنگام بلع روی راه هوایی تا می‌شود تا غذا به esophagus برود."
+		},
+		"thyroid_cartilage": {
+			"does": "بزرگ‌ترین غضروف larynx (حنجره)؛ از تارهای صوتی محافظت می‌کند، و برآمدگی جلویی‌اش سیب آدم است."
+		},
+		"cricoid_cartilage": {
+			"does": "حلقه‌ای غضروفی در پایهٔ larynx؛ تنها حلقهٔ کامل غضروفی در راه هوایی."
+		},
+		"arytenoid_cartilages": {
+			"does": "دو هرم کوچک غضروفی روی cricoid؛ تارهای صوتی به آن‌ها متصل‌اند، و با چرخیدنشان فاصلهٔ میان تارها باز و بسته می‌شود."
+		},
+		"trachea": {
+			"does": "هوا را از larynx به bronchi می‌رساند؛ حلقه‌های غضروفی C شکل آن را باز نگه می‌دارند."
+		},
+		"bronchi": {
+			"does": "راه‌های هوایی منشعبی که هوا را به درون ریه‌ها می‌برند: دو main bronchus، سپس lobar bronchi و segmental bronchi، تا bronchioles بسیار ریز."
+		},
+		"main_bronchus_r": {
+			"does": "هوا را به ریهٔ راست می‌رساند. پهن‌تر، کوتاه‌تر و عمودی‌تر از نایژهٔ اصلی چپ است، برای همین اجسامی که با نفس فرو رفته‌اند بیشتر اینجا گیر می‌کنند."
+		},
+		"main_bronchus_l": {
+			"does": "هوا را به ریهٔ چپ می‌رساند. بلندتر، باریک‌تر و افقی‌تر از نایژهٔ اصلی راست است و از زیر قوس aorta می‌گذرد."
+		},
+		"lobar_bronchi": {
+			"does": "یک bronchus برای هر لوب ریه: سه در سمت راست، دو در سمت چپ."
+		},
+		"segmental_bronchi": {
+			"does": "یک bronchus برای هر bronchopulmonary segment: ده در ریهٔ راست، هشت تا ده در ریهٔ چپ."
+		},
+		"bile_duct": {
+			"does": "صفرا را از کبد و کیسهٔ صفرا به duodenum می‌برد؛ نزدیک انتهایش معمولاً به pancreatic duct می‌پیوندد."
+		},
+		"ductus_deferens": {
+			"does": "لوله‌ای عضلانی که اسپرم را از epididymis به بالا از راه کشالهٔ ران و سپس به پایین، پشت مثانه، تا ejaculatory duct می‌برد."
+		},
+		"lung_r": {
+			"does": "اکسیژن را وارد خون می‌کند و دی‌اکسید کربن را از آن خارج می‌کند (تبادل گازها). ریهٔ راست سه لوب دارد و از ریهٔ چپ بزرگ‌تر است."
+		},
+		"lung_l": {
+			"does": "اکسیژن را وارد خون می‌کند و دی‌اکسید کربن را از آن خارج می‌کند (تبادل گازها). ریهٔ چپ دو لوب دارد و فرورفتگی‌ای که برای قلب جا باز می‌کند."
+		},
+		"lung_r_sup": {
+			"does": "لوب بالایی ریهٔ راست."
+		},
+		"lung_r_mid": {
+			"does": "لوب میانی کوچک، فقط در سمت راست؛ ریهٔ چپ چنین لوبی ندارد."
+		},
+		"lung_r_inf": {
+			"does": "پایین‌ترین و بزرگ‌ترین لوب ریهٔ راست، که روی diaphragm قرار دارد."
+		},
+		"lung_l_sup": {
+			"does": "لوب بالایی ریهٔ چپ؛ نوک پایینی زبانه‌مانند آن (lingula) زیر فرورفتگی قلب خم می‌شود."
+		},
+		"lung_l_inf": {
+			"does": "پایین‌ترین لوب ریهٔ چپ، که روی diaphragm قرار دارد."
+		},
+		"tongue": {
+			"does": "غذا را برای جویدن و بلعیدن جابه‌جا می‌کند، به شکل دادن گفتار کمک می‌کند و بیشتر جوانه‌های چشایی را در خود دارد."
+		},
+		"soft_palate": {
+			"does": "بخش نرم و عقبی سقف دهان؛ هنگام بلع بالا می‌رود تا راه بینی را ببندد."
+		},
+		"uvula": {
+			"does": "زائدهٔ کوچکی که از soft palate آویزان است؛ هنگام بلع به بستن راه بینی کمک می‌کند."
+		},
+		"oesophagus": {
+			"does": "لوله‌ای عضلانی که غذای بلعیده‌شده را در حدود ده ثانیه با فشردن از گلو به معده می‌رساند."
+		},
+		"stomach": {
+			"does": "کیسه‌ای کش‌سان که غذا را با اسید و آنزیم‌ها به هم می‌زند و یک وعدهٔ غذا را به کیموس مایع تبدیل می‌کند."
+		},
+		"duodenum": {
+			"does": "نخستین بخش رودهٔ باریک، C شکل؛ صفرا و شیرهٔ لوزالمعده به اینجا می‌ریزند."
+		},
+		"jejunum": {
+			"does": "بخش میانی رودهٔ باریک، جایی که بیشتر مواد مغذی جذب می‌شوند."
+		},
+		"ileum": {
+			"does": "آخرین و بلندترین بخش رودهٔ باریک؛ ویتامین B12 و نمک‌های صفراوی را جذب می‌کند و سپس به cecum تخلیه می‌شود."
+		},
+		"appendix": {
+			"does": "کیسه‌ای به اندازهٔ یک انگشت که از cecum بیرون زده و سرشار از بافت ایمنی است؛ التهاب آن را آپاندیسیت می‌نامند."
+		},
+		"ascending_colon": {
+			"does": "مواد زائد را از cecum، نخستین بخش رودهٔ بزرگ که رودهٔ باریک در آن تخلیه می‌شود، در سمت راست شکم به بالا می‌برد."
+		},
+		"transverse_colon": {
+			"does": "زیر معده، از راست به چپ از عرض شکم می‌گذرد؛ آب و نمک را از مواد زائد جذب می‌کند."
+		},
+		"descending_colon": {
+			"does": "در سمت چپ شکم به پایین می‌رود و مدفوع را در حالی که سفت‌تر می‌شود ذخیره می‌کند."
+		},
+		"sigmoid_colon": {
+			"does": "آخرین پیچ S شکل colon، که به rectum می‌رسد."
+		},
+		"rectum": {
+			"does": "مدفوع را تا هنگام اجابت مزاج نگه می‌دارد؛ وقتی کشیده می‌شود، نیاز به تخلیه را حس می‌کنید."
+		},
+		"parotid": {
+			"does": "بزرگ‌ترین غدد بزاقی، جلوی گوش‌ها؛ بزاقی آبکی و سرشار از آمیلاز می‌سازند."
+		},
+		"submandibular": {
+			"does": "غدد بزاقی زیر فک؛ بیشتر بزاق را در حالت استراحت تولید می‌کنند."
+		},
+		"sublingual": {
+			"does": "کوچک‌ترین غدد بزاقی اصلی، زیر زبان؛ بزاقشان بیشتر مخاطی است."
+		},
+		"liver": {
+			"does": "مواد مغذی جذب‌شده را پردازش می‌کند، سموم را از خون پاک می‌کند، گلیکوژن ذخیره می‌کند و صفرا می‌سازد."
+		},
+		"liver_right": {
+			"does": "لوب راست بزرگ؛ بیشتر حجم کبد."
+		},
+		"liver_left": {
+			"does": "لوب چپ کوچک‌تر، که تا روی معده امتداد می‌یابد."
+		},
+		"liver_quadrate": {
+			"does": "لوب چهارگوش کوچکی روی سطح زیرین، کنار کیسهٔ صفرا."
+		},
+		"liver_caudate": {
+			"does": "لوب کوچکی در پشت کبد، کنار inferior vena cava."
+		},
+		"gallbladder": {
+			"does": "صفرای کبد را ذخیره و غلیظ می‌کند و پس از یک وعدهٔ چرب آن را به duodenum آزاد می‌کند."
+		},
+		"pancreas": {
+			"does": "آنزیم‌های گوارشی برای رودهٔ باریک، و انسولین و گلوکاگون برای کنترل قند خون می‌سازد."
+		},
+		"kidney_r": {
+			"does": "خون را تصفیه می‌کند تا ادرار بسازد و آب، نمک‌ها و اسید را در تعادل نگه می‌دارد؛ همچنین هورمون‌هایی برای فشار خون و گلبول‌های قرمز می‌سازد. کمی پایین‌تر از کلیهٔ چپ، زیر کبد قرار دارد."
+		},
+		"kidney_l": {
+			"does": "خون را تصفیه می‌کند تا ادرار بسازد و آب، نمک‌ها و اسید را در تعادل نگه می‌دارد؛ همچنین هورمون‌هایی برای فشار خون و گلبول‌های قرمز می‌سازد. کمی بالاتر از کلیهٔ راست، نزدیک طحال قرار دارد."
+		},
+		"renal_pelvis_r": {
+			"does": "قیفی درون کلیه که ادرار را جمع می‌کند و به ureter می‌رساند."
+		},
+		"renal_pelvis_l": {
+			"does": "قیفی درون کلیه که ادرار را جمع می‌کند و به ureter می‌رساند."
+		},
+		"ureters": {
+			"does": "لوله‌هایی عضلانی که ادرار را با فشردن از هر کلیه به پایین، به مثانه می‌رسانند."
+		},
+		"bladder": {
+			"does": "کیسه‌ای عضلانی و کش‌سان که ادرار را، در حدود نیم لیتر، ذخیره می‌کند تا وقتی آن را تخلیه کنید."
+		},
+		"urethra": {
+			"does": "ادرار را از مثانه بیرون می‌برد؛ در مردان مایع منی را هم می‌برد."
+		},
+		"testes": {
+			"does": "اسپرم و هورمون تستوسترون می‌سازند. در کیسهٔ بیضه آویزان‌اند تا کمی خنک‌تر از بدن بمانند."
+		},
+		"epididymis": {
+			"does": "لوله‌ای پیچ‌خورده در پشت هر بیضه که اسپرم‌ها در آن بالغ و ذخیره می‌شوند."
+		},
+		"seminal_vesicles": {
+			"does": "بیشتر مایع منی را می‌سازند، که سرشار از فروکتوز برای تغذیهٔ اسپرم‌هاست."
+		},
+		"prostate": {
+			"does": "غده‌ای به اندازهٔ یک گردو زیر مثانه که مایعی شیری‌رنگ به مایع منی می‌افزاید؛ urethra از میان آن می‌گذرد."
+		},
+		"penis": {
+			"does": "مایع منی و ادرار را خارج می‌کند؛ سه استوانه از بافت اسفنجی برای نعوظ از خون پر می‌شوند."
+		},
+		"corpus_cavernosum": {
+			"does": "دو استوانهٔ اسفنجی در امتداد بخش بالایی آلت تناسلی که هنگام نعوظ از خون پر می‌شوند."
+		},
+		"corpus_spongiosum": {
+			"does": "استوانهٔ اسفنجی در امتداد سطح زیرین آلت تناسلی، دور urethra؛ هنگام نعوظ urethra را باز نگه می‌دارد."
+		},
+		"glans": {
+			"does": "سر حساس آلت تناسلی، انتهای پهن‌شدهٔ corpus spongiosum."
+		},
+		"ovaries": {
+			"does": "تخمک‌ها را ذخیره می‌کنند، تقریباً ماهی یک بار یکی را آزاد می‌کنند، و استروژن و پروژسترون می‌سازند."
+		},
+		"uterine_tubes": {
+			"does": "تخمکی را که تخمدان آزاد کرده می‌گیرند و به رحم می‌برند؛ لقاح معمولاً در همین لوله رخ می‌دهد."
+		},
+		"uterus": {
+			"does": "جایی که تخمک بارورشده لانه‌گزینی می‌کند و بچه رشد می‌کند؛ دیوارهٔ عضلانی‌اش هنگام زایمان منقبض می‌شود."
+		},
+		"uterus_body": {
+			"does": "بخش اصلی رحم، با fundus گنبدی‌شکل در بالا؛ پوشش داخلی آن در هر قاعدگی ریزش می‌کند."
+		},
+		"cervix": {
+			"does": "گردن باریک رحم که به واژن باز می‌شود؛ هنگام زایمان گشاد می‌شود."
+		},
+		"vagina": {
+			"does": "مجرای عضلانی از cervix تا بیرون بدن: کانال زایمان، و راه خروج خون قاعدگی."
+		},
+		"hypothalamus": {
+			"does": "مرکز کنترل مغز برای هورمون‌ها، گرسنگی، تشنگی و دما؛ pituitary gland را هدایت می‌کند."
+		},
+		"pituitary": {
+			"does": "«غدهٔ فرمانروا» در زیر مغز؛ هورمون‌هایش تیروئید، غدد فوق‌کلیوی، بیضه‌ها یا تخمدان‌ها، رشد و تعادل آب را کنترل می‌کنند."
+		},
+		"adenohypophysis": {
+			"does": "لوب جلویی: هورمون رشد، پرولاکتین و هورمون‌هایی را می‌سازد که تیروئید، غدد فوق‌کلیوی، و بیضه‌ها یا تخمدان‌ها را کنترل می‌کنند."
+		},
+		"neurohypophysis": {
+			"does": "لوب پشتی: اکسی‌توسین و هورمون ضدادراری (وازوپرسین) را آزاد می‌کند، که هر دو در hypothalamus ساخته می‌شوند."
+		},
+		"pineal": {
+			"does": "ملاتونین می‌سازد، که به تنظیم چرخهٔ خواب و بیداری کمک می‌کند؛ در عمق مغز قرار دارد."
+		},
+		"thyroid": {
+			"does": "غده‌ای پروانه‌ای‌شکل روی جلوی trachea؛ هورمون‌هایش سرعت سوخت‌وساز بدن را تعیین می‌کنند."
+		},
+		"parathyroids": {
+			"does": "معمولاً چهار غدهٔ نخودی‌شکل در پشت تیروئید؛ هورمونشان کلسیم خون را بالا می‌برد."
+		},
+		"parathyroid_sup": {
+			"does": "جفت بالایی، در پشت لوب‌های تیروئید."
+		},
+		"parathyroid_inf": {
+			"does": "جفت پایینی، نزدیک پایین لوب‌های تیروئید."
+		},
+		"thymus": {
+			"does": "جایی که سلول‌های T دستگاه ایمنی بالغ می‌شوند، پشت جناغ سینه. در کودکان بزرگ است و پس از بلوغ کوچک می‌شود."
+		},
+		"adrenals": {
+			"does": "کورتیزول، آلدوسترون و آدرنالین می‌سازند؛ یکی روی هر کلیه قرار دارد."
+		}
+	}
+}

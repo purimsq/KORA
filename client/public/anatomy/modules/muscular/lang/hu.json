@@ -1,0 +1,2364 @@
+{
+	"ui": {
+		"canvas_aria": "Izmok 3D-ben. Húzd a forgatáshoz, görgess vagy csippents a nagyításhoz, kattints egy izomra a kiválasztásához.",
+		"loading_name": "Izmok",
+		"sub": "Tanuld meg a test minden izmát",
+		"review_hint": "Kattints bármelyik izomra, és látod a nevét.",
+		"voice_title": "Hangvezérlés (V), csak angolul. Mondj egy területet, például „left leg”, „back”, „glutes” vagy „whole body”.",
+		"layer_2": "Középső",
+		"layer_3": "Mély",
+		"layer_4": "Legbelső",
+		"layer_1_title": "Minden izom (L)",
+		"layer_2_title": "A külső izmok lehántása (L)",
+		"layer_3_title": "Csak a mély izmok (L)",
+		"layer_4_title": "Csak a legbelső izmok, a mélyek alatt, mint a psoas (L)",
+		"xray_title": "Láss át az izmokon, és kattints az alattuk lévőkre (X)",
+		"peel_title": "Kattints egy izomra, hogy elrejtsd, és lásd, mi van alatta. A Shift-kattintás ugyanezt teszi.",
+		"bones_title": "Az izmok alatti csontváz mutatása vagy elrejtése (B)",
+		"view_hint_narrow": "A nagyítás csak a kamerát mozgatja, a kvíz megy tovább. A rétegek lehántják a külső izmokat. A Röntgennel az alattuk lévő izmokra is koppinthatsz. A Rejtés elrejti a megkoppintott izmot.",
+		"bones": "Izmok",
+		"set_names": "Fő 112",
+		"set_all": "Mind a 208",
+		"set_hint_names": "Az a 112 izom, amelyet egy bevezető anatómiakurzus megkövetel.",
+		"set_hint_all": "A modell minden izma, összesen 208; a deltaizom, a tricepsz, a combhajlítók és mások fejeit külön kérdezi.",
+		"find_bone": "Izom keresése",
+		"search_ph": "pl. latissimus, soleus, rotátorköpeny",
+		"what_all": "A váltás erre: Mind a 208",
+		"what_names": "A váltás erre: Fő 112",
+		"ctx_tooth": "Ez egy fog, nem izom.",
+		"ctx_cartilage": "Ez bordaporc, amely a bordát a szegycsonthoz köti. Nem izom.",
+		"ctx_disc": "Ez a csigolyák közötti porckorong, nem izom.",
+		"ctx_other": "Ez nem tartozik az izmok közé.",
+		"thats_the_reveal": "Ez: {name}. Kattints a világító izomra.",
+		"show_hidden": {
+			"one": "{n} rejtett izom mutatása",
+			"other": "{n} rejtett izom mutatása"
+		},
+		"zoom_head": "Fej",
+		"zoom_abs": "Has",
+		"zoom_back": "Hát",
+		"zoom_shoulders": "Vállak",
+		"zoom_glutes": "Far",
+		"zoom_thighs": "Combok",
+		"zoom_calves": "Vádlik",
+		"zoom_face": "Arc",
+		"one_thigh": [
+			"Bal comb",
+			"Jobb comb"
+		],
+		"one_calf": [
+			"Bal vádli",
+			"Jobb vádli"
+		],
+		"voice_listening": "Figyelek… mondd: „left leg”, „back”, „glutes”, „whole body”",
+		"study_meta": "{i}/{n} · ← → a lépkedéshez, vagy kattints bármelyik izomra",
+		"no_bones": "Ebben a választásban nincs izom",
+		"reveal_eyebrow": "Itt van. Kattints a világító izomra",
+		"hint_study": "Lépkedj végig az izmokon a nyilakkal, vagy kattints bármelyikre, és látod a nevét és a feladatát. Pontozás nélkül.",
+		"hint_practice": "Találd meg az összes izmot. A hibák néhány kérdéssel később visszajönnek, amíg el nem találod őket.",
+		"hint_test": "Minden izom egyszer, időre, segítség nélkül. A legjobb eredményed ebben a böngészőben mentődik.",
+		"hints_hint_on": "A nevek mellett a magyar és az edzőtermi név is, például „Latissimus dorsi (széles hátizom)” és „Gastrocnemius (vádli)”.",
+		"hints_hint_off": "Csak anatómiai nevek, például „Latissimus dorsi” és „Gastrocnemius”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> nagyítás (újra: bal, majd jobb) · <kbd>Esc</kbd> kijelölés törlése, majd kicsinyítés · <kbd>L</kbd> egy réteg lehántása · <kbd>V</kbd> hangvezérlés · <kbd>H</kbd> tippek · <kbd>X</kbd> röntgen · <kbd>B</kbd> csontok · <kbd>C</kbd> tiszta nézet · <kbd>R</kbd> nézet visszaállítása",
+		"peel_on": "Rejtés bekapcsolva: az izom, amelyre kattintasz, eltűnik.",
+		"layer_toast": [
+			"Rétegek: minden izom",
+			"Rétegek: a külső izmok lehántva",
+			"Rétegek: csak a mély izmok",
+			"Rétegek: csak a legbelső izmok"
+		],
+		"trained": "Edzi:"
+	},
+	"units": {
+		"frontalis": [
+			"Frontalis (homlokizom)",
+			"Frontalis"
+		],
+		"occipitalis": [
+			"Occipitalis"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi (szemzáró izom)",
+			"Orbicularis oculi"
+		],
+		"corrugator": [
+			"Corrugator supercilii (szemöldökráncoló izom)",
+			"Corrugator supercilii"
+		],
+		"procerus": [
+			"Procerus"
+		],
+		"nasalis": [
+			"Nasalis"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi"
+		],
+		"lls": [
+			"Levator labii superioris"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor"
+		],
+		"zyg_major": [
+			"Zygomaticus major (nevetőizom)",
+			"Zygomaticus major"
+		],
+		"lao": [
+			"Levator anguli oris"
+		],
+		"risorius": [
+			"Risorius"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris (szájzáró izom)",
+			"Orbicularis oris"
+		],
+		"buccinator": [
+			"Buccinator (trombitásizom)",
+			"Buccinator"
+		],
+		"dao": [
+			"Depressor anguli oris"
+		],
+		"dli": [
+			"Depressor labii inferioris"
+		],
+		"mentalis": [
+			"Mentalis (állizom)",
+			"Mentalis"
+		],
+		"lps": [
+			"Levator palpebrae superioris (szemhéjemelő izom)",
+			"Levator palpebrae superioris"
+		],
+		"sup_rectus": [
+			"Rectus superior"
+		],
+		"inf_rectus": [
+			"Rectus inferior"
+		],
+		"med_rectus": [
+			"Rectus medialis"
+		],
+		"lat_rectus": [
+			"Rectus lateralis"
+		],
+		"sup_oblique": [
+			"Obliquus superior"
+		],
+		"inf_oblique": [
+			"Obliquus inferior"
+		],
+		"masseter": [
+			"Masseter (rágóizom)",
+			"Masseter"
+		],
+		"temporalis": [
+			"Temporalis"
+		],
+		"med_pterygoid": [
+			"Pterygoideus medialis"
+		],
+		"lat_pterygoid": [
+			"Pterygoideus lateralis"
+		],
+		"genioglossus": [
+			"Genioglossus (nyelvizom)",
+			"Genioglossus"
+		],
+		"hyoglossus": [
+			"Hyoglossus (nyelvizom)",
+			"Hyoglossus"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoideus"
+		],
+		"digastric": [
+			"Digastricus"
+		],
+		"mylohyoid": [
+			"Mylohyoideus"
+		],
+		"stylohyoid": [
+			"Stylohyoideus"
+		],
+		"geniohyoid": [
+			"Geniohyoideus"
+		],
+		"sternohyoid": [
+			"Sternohyoideus"
+		],
+		"omohyoid": [
+			"Omohyoideus"
+		],
+		"sternothyroid": [
+			"Sternothyroideus"
+		],
+		"thyrohyoid": [
+			"Thyrohyoideus"
+		],
+		"scalene_ant": [
+			"Scalenus anterior"
+		],
+		"scalene_mid": [
+			"Scalenus medius"
+		],
+		"scalene_post": [
+			"Scalenus posterior"
+		],
+		"longus_colli": [
+			"Longus colli"
+		],
+		"longus_capitis": [
+			"Longus capitis"
+		],
+		"rca": [
+			"Rectus capitis anterior"
+		],
+		"rcl": [
+			"Rectus capitis lateralis"
+		],
+		"sup_constrictor": [
+			"Constrictor pharyngis superior"
+		],
+		"mid_constrictor": [
+			"Constrictor pharyngis medius"
+		],
+		"inf_constrictor": [
+			"Constrictor pharyngis inferior"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus"
+		],
+		"cricothyroid": [
+			"Cricothyroideus"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoideus"
+		],
+		"oblique_arytenoid": [
+			"Pars aryepiglottica musculi arytenoidei obliqui"
+		],
+		"transverse_arytenoid": [
+			"Arytenoideus transversus"
+		],
+		"lat_cricoarytenoid": [
+			"Cricoarytenoideus lateralis"
+		],
+		"post_cricoarytenoid": [
+			"Cricoarytenoideus posterior"
+		],
+		"pec_major_clav": [
+			"Pars clavicularis musculi pectoralis majoris (felső mellkas)",
+			"Pars clavicularis musculi pectoralis majoris"
+		],
+		"pec_major_stern": [
+			"Pars sternocostalis musculi pectoralis majoris (nagy mellizom)",
+			"Pars sternocostalis musculi pectoralis majoris"
+		],
+		"pec_minor": [
+			"Pectoralis minor"
+		],
+		"subclavius": [
+			"Subclavius"
+		],
+		"serratus_ant": [
+			"Serratus anterior (elülső fűrészizom, a „bokszolóizom”)",
+			"Serratus anterior"
+		],
+		"ext_intercostals": [
+			"Intercostales externi"
+		],
+		"int_intercostals": [
+			"Intercostales interni"
+		],
+		"innermost_intercostals": [
+			"Intercostales intimi"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis"
+		],
+		"levatores_costarum": [
+			"Levatores costarum"
+		],
+		"diaphragm": [
+			"Diaphragma (rekeszizom, a légzőizom)",
+			"Diaphragma"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis (egyenes hasizom, a „kockás has”)",
+			"Rectus abdominis"
+		],
+		"ext_oblique": [
+			"Obliquus externus abdominis (ferde hasizom)",
+			"Obliquus externus abdominis"
+		],
+		"int_oblique": [
+			"Obliquus internus abdominis (ferde hasizom)",
+			"Obliquus internus abdominis"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis (haránt hasizom, a mély törzsizom)",
+			"Transversus abdominis"
+		],
+		"pyramidalis": [
+			"Pyramidalis"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum"
+		],
+		"trap_upper": [
+			"Pars descendens musculi trapezii (felső csuklyásizom)",
+			"Pars descendens musculi trapezii"
+		],
+		"trap_middle": [
+			"Pars transversa musculi trapezii (középső csuklyásizom)",
+			"Pars transversa musculi trapezii"
+		],
+		"trap_lower": [
+			"Pars ascendens musculi trapezii (alsó csuklyásizom)",
+			"Pars ascendens musculi trapezii"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi (széles hátizom)",
+			"Latissimus dorsi"
+		],
+		"rhomboid_major": [
+			"Rhomboideus major (rombuszizom)",
+			"Rhomboideus major"
+		],
+		"rhomboid_minor": [
+			"Rhomboideus minor (rombuszizom)",
+			"Rhomboideus minor"
+		],
+		"levator_scapulae": [
+			"Levator scapulae"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior"
+		],
+		"splenius_capitis": [
+			"Splenius capitis"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis"
+		],
+		"iliocostalis_lumb": [
+			"Iliocostalis lumborum (gerincfeszítő)",
+			"Iliocostalis lumborum"
+		],
+		"iliocostalis_thor": [
+			"Iliocostalis thoracis (gerincfeszítő)",
+			"Iliocostalis thoracis"
+		],
+		"iliocostalis_cerv": [
+			"Iliocostalis cervicis (gerincfeszítő)",
+			"Iliocostalis cervicis"
+		],
+		"longissimus_thor": [
+			"Longissimus thoracis (gerincfeszítő)",
+			"Longissimus thoracis"
+		],
+		"longissimus_cerv": [
+			"Longissimus cervicis (gerincfeszítő)",
+			"Longissimus cervicis"
+		],
+		"longissimus_cap": [
+			"Longissimus capitis (gerincfeszítő)",
+			"Longissimus capitis"
+		],
+		"spinalis_thor": [
+			"Spinalis thoracis (gerincfeszítő)",
+			"Spinalis thoracis"
+		],
+		"spinalis_cerv": [
+			"Spinalis cervicis (gerincfeszítő)",
+			"Spinalis cervicis"
+		],
+		"semispinalis_thor": [
+			"Semispinalis thoracis"
+		],
+		"semispinalis_cerv": [
+			"Semispinalis cervicis"
+		],
+		"semispinalis_cap": [
+			"Semispinalis capitis"
+		],
+		"multifidus": [
+			"Multifidus"
+		],
+		"rotatores": [
+			"Rotatores"
+		],
+		"interspinales": [
+			"Interspinales"
+		],
+		"intertransversarii": [
+			"Intertransversarii"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior"
+		],
+		"levator_ani": [
+			"Levator ani"
+		],
+		"coccygeus": [
+			"Coccygeus"
+		],
+		"ext_anal_sphincter": [
+			"Sphincter ani externus"
+		],
+		"delt_ant": [
+			"Pars clavicularis musculi deltoidei (elülső deltaizom)",
+			"Pars clavicularis musculi deltoidei"
+		],
+		"delt_mid": [
+			"Pars acromialis musculi deltoidei (oldalsó deltaizom)",
+			"Pars acromialis musculi deltoidei"
+		],
+		"delt_post": [
+			"Pars spinalis musculi deltoidei (hátsó deltaizom)",
+			"Pars spinalis musculi deltoidei"
+		],
+		"supraspinatus": [
+			"Supraspinatus (rotátorköpeny)",
+			"Supraspinatus"
+		],
+		"infraspinatus": [
+			"Infraspinatus (rotátorköpeny)",
+			"Infraspinatus"
+		],
+		"teres_minor": [
+			"Teres minor (rotátorköpeny)",
+			"Teres minor"
+		],
+		"subscapularis": [
+			"Subscapularis (rotátorköpeny)",
+			"Subscapularis"
+		],
+		"teres_major": [
+			"Teres major"
+		],
+		"biceps_long": [
+			"Caput longum musculi bicipitis brachii (bicepsz)",
+			"Caput longum musculi bicipitis brachii"
+		],
+		"biceps_short": [
+			"Caput breve musculi bicipitis brachii (bicepsz)",
+			"Caput breve musculi bicipitis brachii"
+		],
+		"brachialis": [
+			"Brachialis"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis"
+		],
+		"triceps_long": [
+			"Caput longum musculi tricipitis brachii (tricepsz)",
+			"Caput longum musculi tricipitis brachii"
+		],
+		"triceps_lat": [
+			"Caput laterale musculi tricipitis brachii (tricepsz)",
+			"Caput laterale musculi tricipitis brachii"
+		],
+		"triceps_med": [
+			"Caput mediale musculi tricipitis brachii (tricepsz)",
+			"Caput mediale musculi tricipitis brachii"
+		],
+		"pronator_teres": [
+			"Pronator teres"
+		],
+		"fcr": [
+			"Flexor carpi radialis (csuklóhajlító)",
+			"Flexor carpi radialis"
+		],
+		"palmaris_longus": [
+			"Palmaris longus"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris (csuklóhajlító)",
+			"Flexor carpi ulnaris"
+		],
+		"fds": [
+			"Flexor digitorum superficialis (ujjhajlító)",
+			"Flexor digitorum superficialis"
+		],
+		"fdp": [
+			"Flexor digitorum profundus (ujjhajlító)",
+			"Flexor digitorum profundus"
+		],
+		"fpl": [
+			"Flexor pollicis longus"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus"
+		],
+		"brachioradialis": [
+			"Brachioradialis"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus (csuklófeszítő)",
+			"Extensor carpi radialis longus"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis (csuklófeszítő)",
+			"Extensor carpi radialis brevis"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum (ujjfeszítő)",
+			"Extensor digitorum"
+		],
+		"edm": [
+			"Extensor digiti minimi"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris (csuklófeszítő)",
+			"Extensor carpi ulnaris"
+		],
+		"anconeus": [
+			"Anconeus"
+		],
+		"supinator": [
+			"Supinator"
+		],
+		"apl": [
+			"Abductor pollicis longus"
+		],
+		"epb": [
+			"Extensor pollicis brevis"
+		],
+		"epl": [
+			"Extensor pollicis longus"
+		],
+		"extensor_indicis": [
+			"Extensor indicis"
+		],
+		"apb": [
+			"Abductor pollicis brevis (hüvelykpárna)",
+			"Abductor pollicis brevis"
+		],
+		"fpb": [
+			"Flexor pollicis brevis (hüvelykpárna)",
+			"Flexor pollicis brevis"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis (hüvelykpárna)",
+			"Opponens pollicis"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis"
+		],
+		"adm_hand": [
+			"Musculus abductor digiti minimi manus (kisujjpárna)",
+			"Musculus abductor digiti minimi manus"
+		],
+		"fdm_hand": [
+			"Musculus flexor digiti minimi brevis manus (kisujjpárna)",
+			"Musculus flexor digiti minimi brevis manus"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi (kisujjpárna)",
+			"Opponens digiti minimi"
+		],
+		"lumbricals_hand": [
+			"lumbricales manus"
+		],
+		"dorsal_interossei_hand": [
+			"interossei dorsales manus"
+		],
+		"palmar_interossei": [
+			"Interossei palmares"
+		],
+		"glute_max": [
+			"Gluteus maximus (farizom)",
+			"Gluteus maximus"
+		],
+		"glute_med": [
+			"Gluteus medius (farizom)",
+			"Gluteus medius"
+		],
+		"glute_min": [
+			"Gluteus minimus (farizom)",
+			"Gluteus minimus"
+		],
+		"tfl": [
+			"Tensor fasciae latae"
+		],
+		"piriformis": [
+			"Piriformis"
+		],
+		"sup_gemellus": [
+			"Gemellus superior"
+		],
+		"obturator_internus": [
+			"Obturator internus"
+		],
+		"inf_gemellus": [
+			"Gemellus inferior"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris"
+		],
+		"obturator_externus": [
+			"Obturator externus"
+		],
+		"iliacus": [
+			"Iliacus (csípőhajlító)",
+			"Iliacus"
+		],
+		"psoas_major": [
+			"Psoas major (csípőhajlító)",
+			"Psoas major"
+		],
+		"rectus_femoris": [
+			"Rectus femoris (négyfejű combizom)",
+			"Rectus femoris"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis (négyfejű combizom)",
+			"Vastus lateralis"
+		],
+		"vastus_medialis": [
+			"Vastus medialis (négyfejű combizom)",
+			"Vastus medialis"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius (négyfejű combizom)",
+			"Vastus intermedius"
+		],
+		"sartorius": [
+			"Sartorius"
+		],
+		"gracilis": [
+			"Gracilis (comb belső oldala, közelítők)",
+			"Gracilis"
+		],
+		"pectineus": [
+			"Pectineus (comb belső oldala, közelítők)",
+			"Pectineus"
+		],
+		"adductor_longus": [
+			"Adductor longus (comb belső oldala, közelítők)",
+			"Adductor longus"
+		],
+		"adductor_brevis": [
+			"Adductor brevis (comb belső oldala, közelítők)",
+			"Adductor brevis"
+		],
+		"adductor_magnus": [
+			"Adductor magnus (comb belső oldala, közelítők)",
+			"Adductor magnus"
+		],
+		"biceps_femoris_long": [
+			"Caput longum musculi bicipitis femoris (combhajlítók)",
+			"Caput longum musculi bicipitis femoris"
+		],
+		"biceps_femoris_short": [
+			"Caput breve musculi bicipitis femoris (combhajlítók)",
+			"Caput breve musculi bicipitis femoris"
+		],
+		"semitendinosus": [
+			"Semitendinosus (combhajlítók)",
+			"Semitendinosus"
+		],
+		"semimembranosus": [
+			"Semimembranosus (combhajlítók)",
+			"Semimembranosus"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior (elülső sípcsontizom)",
+			"Tibialis anterior"
+		],
+		"edl": [
+			"Extensor digitorum longus"
+		],
+		"ehl": [
+			"Extensor hallucis longus"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius"
+		],
+		"fibularis_longus": [
+			"Fibularis longus (peroneus longus, hosszú szárkapcsi izom)",
+			"Fibularis longus"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis (peroneus brevis, rövid szárkapcsi izom)",
+			"Fibularis brevis"
+		],
+		"gastroc_med": [
+			"Caput mediale musculi gastrocnemii (vádli)",
+			"Caput mediale musculi gastrocnemii"
+		],
+		"gastroc_lat": [
+			"Caput laterale musculi gastrocnemii (vádli)",
+			"Caput laterale musculi gastrocnemii"
+		],
+		"soleus": [
+			"Soleus (vádli)",
+			"Soleus"
+		],
+		"plantaris": [
+			"Plantaris"
+		],
+		"popliteus": [
+			"Popliteus"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior"
+		],
+		"fdl": [
+			"Flexor digitorum longus"
+		],
+		"fhl": [
+			"Flexor hallucis longus"
+		],
+		"edb": [
+			"Extensor digitorum brevis"
+		],
+		"ehb": [
+			"Extensor hallucis brevis"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis"
+		],
+		"fdb": [
+			"Flexor digitorum brevis"
+		],
+		"adm_foot": [
+			"Musculus abductor digiti minimi pedis"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae"
+		],
+		"lumbricals_foot": [
+			"lumbricales pedis"
+		],
+		"fhb": [
+			"Flexor hallucis brevis"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis"
+		],
+		"fdm_foot": [
+			"Musculus flexor digiti minimi brevis pedis"
+		],
+		"odm_foot": [
+			"Musculus opponens digiti minimi pedis"
+		],
+		"dorsal_interossei_foot": [
+			"interossei dorsales pedis"
+		],
+		"plantar_interossei": [
+			"Interossei plantares"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"Frontalis (homlokizom)",
+			"Frontalis"
+		],
+		"occipitalis": [
+			"Occipitalis"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi (szemzáró izom)",
+			"Orbicularis oculi"
+		],
+		"corrugator": [
+			"Corrugator supercilii (szemöldökráncoló izom)",
+			"Corrugator supercilii"
+		],
+		"procerus": [
+			"Procerus"
+		],
+		"nasalis": [
+			"Nasalis"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi"
+		],
+		"lls": [
+			"Levator labii superioris"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor"
+		],
+		"zyg_major": [
+			"Zygomaticus major (nevetőizom)",
+			"Zygomaticus major"
+		],
+		"lao": [
+			"Levator anguli oris"
+		],
+		"risorius": [
+			"Risorius"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris (szájzáró izom)",
+			"Orbicularis oris"
+		],
+		"buccinator": [
+			"Buccinator (trombitásizom)",
+			"Buccinator"
+		],
+		"dao": [
+			"Depressor anguli oris"
+		],
+		"dli": [
+			"Depressor labii inferioris"
+		],
+		"mentalis": [
+			"Mentalis (állizom)",
+			"Mentalis"
+		],
+		"lps": [
+			"Levator palpebrae superioris (szemhéjemelő izom)",
+			"Levator palpebrae superioris"
+		],
+		"sup_rectus": [
+			"Rectus superior"
+		],
+		"inf_rectus": [
+			"Rectus inferior"
+		],
+		"med_rectus": [
+			"Rectus medialis"
+		],
+		"lat_rectus": [
+			"Rectus lateralis"
+		],
+		"sup_oblique": [
+			"Obliquus superior"
+		],
+		"inf_oblique": [
+			"Obliquus inferior"
+		],
+		"masseter": [
+			"Masseter (rágóizom)",
+			"Masseter"
+		],
+		"temporalis": [
+			"Temporalis"
+		],
+		"med_pterygoid": [
+			"Pterygoideus medialis"
+		],
+		"lat_pterygoid": [
+			"Pterygoideus lateralis"
+		],
+		"genioglossus": [
+			"Genioglossus (nyelvizom)",
+			"Genioglossus"
+		],
+		"hyoglossus": [
+			"Hyoglossus (nyelvizom)",
+			"Hyoglossus"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoideus"
+		],
+		"digastric": [
+			"Digastricus"
+		],
+		"mylohyoid": [
+			"Mylohyoideus"
+		],
+		"stylohyoid": [
+			"Stylohyoideus"
+		],
+		"geniohyoid": [
+			"Geniohyoideus"
+		],
+		"sternohyoid": [
+			"Sternohyoideus"
+		],
+		"omohyoid": [
+			"Omohyoideus"
+		],
+		"sternothyroid": [
+			"Sternothyroideus"
+		],
+		"thyrohyoid": [
+			"Thyrohyoideus"
+		],
+		"scalene_ant": [
+			"Scalenus anterior"
+		],
+		"scalene_mid": [
+			"Scalenus medius"
+		],
+		"scalene_post": [
+			"Scalenus posterior"
+		],
+		"longus_colli": [
+			"Longus colli"
+		],
+		"longus_capitis": [
+			"Longus capitis"
+		],
+		"rca": [
+			"Rectus capitis anterior"
+		],
+		"rcl": [
+			"Rectus capitis lateralis"
+		],
+		"sup_constrictor": [
+			"Constrictor pharyngis superior"
+		],
+		"mid_constrictor": [
+			"Constrictor pharyngis medius"
+		],
+		"inf_constrictor": [
+			"Constrictor pharyngis inferior"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus"
+		],
+		"cricothyroid": [
+			"Cricothyroideus"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoideus"
+		],
+		"oblique_arytenoid": [
+			"Pars aryepiglottica musculi arytenoidei obliqui"
+		],
+		"transverse_arytenoid": [
+			"Arytenoideus transversus"
+		],
+		"lat_cricoarytenoid": [
+			"Cricoarytenoideus lateralis"
+		],
+		"post_cricoarytenoid": [
+			"Cricoarytenoideus posterior"
+		],
+		"pec_major": [
+			"Pectoralis major (nagy mellizom)",
+			"Pectoralis major"
+		],
+		"pec_minor": [
+			"Pectoralis minor"
+		],
+		"subclavius": [
+			"Subclavius"
+		],
+		"serratus_ant": [
+			"Serratus anterior (elülső fűrészizom, a „bokszolóizom”)",
+			"Serratus anterior"
+		],
+		"ext_intercostals": [
+			"Intercostales externi"
+		],
+		"int_intercostals": [
+			"Intercostales interni"
+		],
+		"innermost_intercostals": [
+			"Intercostales intimi"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis"
+		],
+		"levatores_costarum": [
+			"Levatores costarum"
+		],
+		"diaphragm": [
+			"Diaphragma (rekeszizom, a légzőizom)",
+			"Diaphragma"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis (egyenes hasizom, a „kockás has”)",
+			"Rectus abdominis"
+		],
+		"ext_oblique": [
+			"Obliquus externus abdominis (ferde hasizom)",
+			"Obliquus externus abdominis"
+		],
+		"int_oblique": [
+			"Obliquus internus abdominis (ferde hasizom)",
+			"Obliquus internus abdominis"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis (haránt hasizom, a mély törzsizom)",
+			"Transversus abdominis"
+		],
+		"pyramidalis": [
+			"Pyramidalis"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum"
+		],
+		"trapezius": [
+			"Trapezius (csuklyásizom)",
+			"Trapezius"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi (széles hátizom)",
+			"Latissimus dorsi"
+		],
+		"rhomboid_major": [
+			"Rhomboideus major (rombuszizom)",
+			"Rhomboideus major"
+		],
+		"rhomboid_minor": [
+			"Rhomboideus minor (rombuszizom)",
+			"Rhomboideus minor"
+		],
+		"levator_scapulae": [
+			"Levator scapulae"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior"
+		],
+		"splenius_capitis": [
+			"Splenius capitis"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis"
+		],
+		"iliocostalis": [
+			"Iliocostalis (gerincfeszítő)",
+			"Iliocostalis"
+		],
+		"longissimus": [
+			"Longissimus (gerincfeszítő)",
+			"Longissimus"
+		],
+		"spinalis": [
+			"Spinalis (gerincfeszítő)",
+			"Spinalis"
+		],
+		"semispinalis": [
+			"Semispinalis"
+		],
+		"multifidus": [
+			"Multifidus"
+		],
+		"rotatores": [
+			"Rotatores"
+		],
+		"interspinales": [
+			"Interspinales"
+		],
+		"intertransversarii": [
+			"Intertransversarii"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior"
+		],
+		"levator_ani": [
+			"Levator ani"
+		],
+		"coccygeus": [
+			"Coccygeus"
+		],
+		"ext_anal_sphincter": [
+			"Sphincter ani externus"
+		],
+		"deltoid": [
+			"Deltoideus (deltaizom)",
+			"Deltoideus"
+		],
+		"supraspinatus": [
+			"Supraspinatus (rotátorköpeny)",
+			"Supraspinatus"
+		],
+		"infraspinatus": [
+			"Infraspinatus (rotátorköpeny)",
+			"Infraspinatus"
+		],
+		"teres_minor": [
+			"Teres minor (rotátorköpeny)",
+			"Teres minor"
+		],
+		"subscapularis": [
+			"Subscapularis (rotátorköpeny)",
+			"Subscapularis"
+		],
+		"teres_major": [
+			"Teres major"
+		],
+		"biceps": [
+			"Biceps brachii (bicepsz)",
+			"Biceps brachii"
+		],
+		"brachialis": [
+			"Brachialis"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis"
+		],
+		"triceps": [
+			"Triceps brachii (tricepsz)",
+			"Triceps brachii"
+		],
+		"pronator_teres": [
+			"Pronator teres"
+		],
+		"fcr": [
+			"Flexor carpi radialis (csuklóhajlító)",
+			"Flexor carpi radialis"
+		],
+		"palmaris_longus": [
+			"Palmaris longus"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris (csuklóhajlító)",
+			"Flexor carpi ulnaris"
+		],
+		"fds": [
+			"Flexor digitorum superficialis (ujjhajlító)",
+			"Flexor digitorum superficialis"
+		],
+		"fdp": [
+			"Flexor digitorum profundus (ujjhajlító)",
+			"Flexor digitorum profundus"
+		],
+		"fpl": [
+			"Flexor pollicis longus"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus"
+		],
+		"brachioradialis": [
+			"Brachioradialis"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus (csuklófeszítő)",
+			"Extensor carpi radialis longus"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis (csuklófeszítő)",
+			"Extensor carpi radialis brevis"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum (ujjfeszítő)",
+			"Extensor digitorum"
+		],
+		"edm": [
+			"Extensor digiti minimi"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris (csuklófeszítő)",
+			"Extensor carpi ulnaris"
+		],
+		"anconeus": [
+			"Anconeus"
+		],
+		"supinator": [
+			"Supinator"
+		],
+		"apl": [
+			"Abductor pollicis longus"
+		],
+		"epb": [
+			"Extensor pollicis brevis"
+		],
+		"epl": [
+			"Extensor pollicis longus"
+		],
+		"extensor_indicis": [
+			"Extensor indicis"
+		],
+		"apb": [
+			"Abductor pollicis brevis (hüvelykpárna)",
+			"Abductor pollicis brevis"
+		],
+		"fpb": [
+			"Flexor pollicis brevis (hüvelykpárna)",
+			"Flexor pollicis brevis"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis (hüvelykpárna)",
+			"Opponens pollicis"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis"
+		],
+		"adm_hand": [
+			"Musculus abductor digiti minimi manus (kisujjpárna)",
+			"Musculus abductor digiti minimi manus"
+		],
+		"fdm_hand": [
+			"Musculus flexor digiti minimi brevis manus (kisujjpárna)",
+			"Musculus flexor digiti minimi brevis manus"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi (kisujjpárna)",
+			"Opponens digiti minimi"
+		],
+		"lumbricals_hand": [
+			"lumbricales manus"
+		],
+		"dorsal_interossei_hand": [
+			"interossei dorsales manus"
+		],
+		"palmar_interossei": [
+			"Interossei palmares"
+		],
+		"glute_max": [
+			"Gluteus maximus (farizom)",
+			"Gluteus maximus"
+		],
+		"glute_med": [
+			"Gluteus medius (farizom)",
+			"Gluteus medius"
+		],
+		"glute_min": [
+			"Gluteus minimus (farizom)",
+			"Gluteus minimus"
+		],
+		"tfl": [
+			"Tensor fasciae latae"
+		],
+		"piriformis": [
+			"Piriformis"
+		],
+		"sup_gemellus": [
+			"Gemellus superior"
+		],
+		"obturator_internus": [
+			"Obturator internus"
+		],
+		"inf_gemellus": [
+			"Gemellus inferior"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris"
+		],
+		"obturator_externus": [
+			"Obturator externus"
+		],
+		"iliacus": [
+			"Iliacus (csípőhajlító)",
+			"Iliacus"
+		],
+		"psoas_major": [
+			"Psoas major (csípőhajlító)",
+			"Psoas major"
+		],
+		"rectus_femoris": [
+			"Rectus femoris (négyfejű combizom)",
+			"Rectus femoris"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis (négyfejű combizom)",
+			"Vastus lateralis"
+		],
+		"vastus_medialis": [
+			"Vastus medialis (négyfejű combizom)",
+			"Vastus medialis"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius (négyfejű combizom)",
+			"Vastus intermedius"
+		],
+		"sartorius": [
+			"Sartorius"
+		],
+		"gracilis": [
+			"Gracilis (comb belső oldala, közelítők)",
+			"Gracilis"
+		],
+		"pectineus": [
+			"Pectineus (comb belső oldala, közelítők)",
+			"Pectineus"
+		],
+		"adductor_longus": [
+			"Adductor longus (comb belső oldala, közelítők)",
+			"Adductor longus"
+		],
+		"adductor_brevis": [
+			"Adductor brevis (comb belső oldala, közelítők)",
+			"Adductor brevis"
+		],
+		"adductor_magnus": [
+			"Adductor magnus (comb belső oldala, közelítők)",
+			"Adductor magnus"
+		],
+		"biceps_femoris": [
+			"Biceps femoris (combhajlítók)",
+			"Biceps femoris"
+		],
+		"semitendinosus": [
+			"Semitendinosus (combhajlítók)",
+			"Semitendinosus"
+		],
+		"semimembranosus": [
+			"Semimembranosus (combhajlítók)",
+			"Semimembranosus"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior (elülső sípcsontizom)",
+			"Tibialis anterior"
+		],
+		"edl": [
+			"Extensor digitorum longus"
+		],
+		"ehl": [
+			"Extensor hallucis longus"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius"
+		],
+		"fibularis_longus": [
+			"Fibularis longus (peroneus longus, hosszú szárkapcsi izom)",
+			"Fibularis longus"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis (peroneus brevis, rövid szárkapcsi izom)",
+			"Fibularis brevis"
+		],
+		"gastrocnemius": [
+			"Gastrocnemius (vádli)",
+			"Gastrocnemius"
+		],
+		"soleus": [
+			"Soleus (vádli)",
+			"Soleus"
+		],
+		"plantaris": [
+			"Plantaris"
+		],
+		"popliteus": [
+			"Popliteus"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior"
+		],
+		"fdl": [
+			"Flexor digitorum longus"
+		],
+		"fhl": [
+			"Flexor hallucis longus"
+		],
+		"edb": [
+			"Extensor digitorum brevis"
+		],
+		"ehb": [
+			"Extensor hallucis brevis"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis"
+		],
+		"fdb": [
+			"Flexor digitorum brevis"
+		],
+		"adm_foot": [
+			"Musculus abductor digiti minimi pedis"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae"
+		],
+		"lumbricals_foot": [
+			"lumbricales pedis"
+		],
+		"fhb": [
+			"Flexor hallucis brevis"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis"
+		],
+		"fdm_foot": [
+			"Musculus flexor digiti minimi brevis pedis"
+		],
+		"odm_foot": [
+			"Musculus opponens digiti minimi pedis"
+		],
+		"dorsal_interossei_foot": [
+			"interossei dorsales pedis"
+		],
+		"plantar_interossei": [
+			"Interossei plantares"
+		]
+	},
+	"regions": {
+		"head": "Fej",
+		"neck": "Nyak",
+		"torso": "Törzs",
+		"arm": "Kar",
+		"leg": "Láb"
+	},
+	"subs": {
+		"face": "Arc",
+		"eye": "Szem",
+		"jaw": "Állkapocs és nyelv",
+		"neck": "Nyak",
+		"throat": "Torok",
+		"chest": "Mellkas",
+		"abs": "Has",
+		"back": "Felső hát",
+		"deepback": "Mély hátizmok",
+		"pelvicfloor": "Medencefenék",
+		"shoulder": "Váll",
+		"upperarm": "Felkar",
+		"forearm": "Alkar",
+		"hand": "Kéz",
+		"hip": "Csípő és far",
+		"thigh": "Comb",
+		"lowerleg": "Lábszár",
+		"foot": "Lábfej"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "Os frontale",
+		"b_parietal_l": "Os parietale sinistrum",
+		"b_parietal_r": "Os parietale dextrum",
+		"b_temporal_l": "Os temporale sinistrum",
+		"b_temporal_r": "Os temporale dextrum",
+		"b_occipital": "Os occipitale",
+		"b_sphenoid": "Os sphenoidale",
+		"b_ethmoid": "Os ethmoidale",
+		"b_nasal_l": "Os nasale sinistrum",
+		"b_nasal_r": "Os nasale dextrum",
+		"b_lacrimal_l": "Os lacrimale sinistrum",
+		"b_lacrimal_r": "Os lacrimale dextrum",
+		"b_zygomatic_l": "Os zygomaticum sinistrum",
+		"b_zygomatic_r": "Os zygomaticum dextrum",
+		"b_maxilla_l": "Maxilla sinistra",
+		"b_maxilla_r": "Maxilla dextra",
+		"b_palatine_l": "Os palatinum sinistrum",
+		"b_palatine_r": "Os palatinum dextrum",
+		"b_inf_concha_l": "Concha nasalis inferior sinistra",
+		"b_inf_concha_r": "Concha nasalis inferior dextra",
+		"b_vomer": "Vomer",
+		"b_mandible": "Mandibula",
+		"b_hyoid": "Os hyoideum",
+		"b_malleus_l": "Malleus sinister",
+		"b_malleus_r": "Malleus dexter",
+		"b_incus_l": "Incus sinistra",
+		"b_incus_r": "Incus dextra",
+		"b_stapes_l": "Stapes sinister",
+		"b_stapes_r": "Stapes dexter",
+		"b_c1": "Atlas",
+		"b_c2": "Axis",
+		"b_c3": "Vertebra cervicalis III",
+		"b_c4": "Vertebra cervicalis IV",
+		"b_c5": "Vertebra cervicalis V",
+		"b_c6": "Vertebra cervicalis VI",
+		"b_c7": "Vertebra cervicalis VII",
+		"b_t1": "Vertebra thoracica I",
+		"b_t2": "Vertebra thoracica II",
+		"b_t3": "Vertebra thoracica III",
+		"b_t4": "Vertebra thoracica IV",
+		"b_t5": "Vertebra thoracica V",
+		"b_t6": "Vertebra thoracica VI",
+		"b_t7": "Vertebra thoracica VII",
+		"b_t8": "Vertebra thoracica VIII",
+		"b_t9": "Vertebra thoracica IX",
+		"b_t10": "Vertebra thoracica X",
+		"b_t11": "Vertebra thoracica XI",
+		"b_t12": "Vertebra thoracica XII",
+		"b_l1": "Vertebra lumbalis I",
+		"b_l2": "Vertebra lumbalis II",
+		"b_l3": "Vertebra lumbalis III",
+		"b_l4": "Vertebra lumbalis IV",
+		"b_l5": "Vertebra lumbalis V",
+		"b_sternum": "Sternum",
+		"b_rib1_l": "Costa I sinistra",
+		"b_rib1_r": "Costa I dextra",
+		"b_rib2_l": "Costa II sinistra",
+		"b_rib2_r": "Costa II dextra",
+		"b_rib3_l": "Costa III sinistra",
+		"b_rib3_r": "Costa III dextra",
+		"b_rib4_l": "Costa IV sinistra",
+		"b_rib4_r": "Costa IV dextra",
+		"b_rib5_l": "Costa V sinistra",
+		"b_rib5_r": "Costa V dextra",
+		"b_rib6_l": "Costa VI sinistra",
+		"b_rib6_r": "Costa VI dextra",
+		"b_rib7_l": "Costa VII sinistra",
+		"b_rib7_r": "Costa VII dextra",
+		"b_rib8_l": "Costa VIII sinistra",
+		"b_rib8_r": "Costa VIII dextra",
+		"b_rib9_l": "Costa IX sinistra",
+		"b_rib9_r": "Costa IX dextra",
+		"b_rib10_l": "Costa X sinistra",
+		"b_rib10_r": "Costa X dextra",
+		"b_rib11_l": "Costa XI sinistra",
+		"b_rib11_r": "Costa XI dextra",
+		"b_rib12_l": "Costa XII sinistra",
+		"b_rib12_r": "Costa XII dextra",
+		"b_hip_l": "Os coxae sinistrum",
+		"b_hip_r": "Os coxae dextrum",
+		"b_sacrum": "Os sacrum",
+		"b_coccyx": "Os coccygis",
+		"b_clavicle_l": "Clavicula sinistra",
+		"b_clavicle_r": "Clavicula dextra",
+		"b_scapula_l": "Scapula sinistra",
+		"b_scapula_r": "Scapula dextra",
+		"b_humerus_l": "Humerus sinister",
+		"b_humerus_r": "Humerus dexter",
+		"b_radius_l": "Radius sinister",
+		"b_radius_r": "Radius dexter",
+		"b_ulna_l": "Ulna sinistra",
+		"b_ulna_r": "Ulna dextra",
+		"b_scaphoid_l": "Os scaphoideum sinistrum",
+		"b_scaphoid_r": "Os scaphoideum dextrum",
+		"b_lunate_l": "Os lunatum sinistrum",
+		"b_lunate_r": "Os lunatum dextrum",
+		"b_triquetrum_l": "Os triquetrum sinistrum",
+		"b_triquetrum_r": "Os triquetrum dextrum",
+		"b_pisiform_l": "Os pisiforme sinistrum",
+		"b_pisiform_r": "Os pisiforme dextrum",
+		"b_hamate_l": "Os hamatum sinistrum",
+		"b_hamate_r": "Os hamatum dextrum",
+		"b_capitate_l": "Os capitatum sinistrum",
+		"b_capitate_r": "Os capitatum dextrum",
+		"b_trapezoid_l": "Os trapezoideum sinistrum",
+		"b_trapezoid_r": "Os trapezoideum dextrum",
+		"b_trapezium_l": "Os trapezium sinistrum",
+		"b_trapezium_r": "Os trapezium dextrum",
+		"b_mc1_l": "Os metacarpi I sinistrum",
+		"b_mc1_r": "Os metacarpi I dextrum",
+		"b_mc2_l": "Os metacarpi II sinistrum",
+		"b_mc2_r": "Os metacarpi II dextrum",
+		"b_mc3_l": "Os metacarpi III sinistrum",
+		"b_mc3_r": "Os metacarpi III dextrum",
+		"b_mc4_l": "Os metacarpi IV sinistrum",
+		"b_mc4_r": "Os metacarpi IV dextrum",
+		"b_mc5_l": "Os metacarpi V sinistrum",
+		"b_mc5_r": "Os metacarpi V dextrum",
+		"b_pph1_hand_l": "Phalanx proximalis pollicis sinistri",
+		"b_pph1_hand_r": "Phalanx proximalis pollicis dextri",
+		"b_pph2_hand_l": "Phalanx proximalis indicis sinistri",
+		"b_pph2_hand_r": "Phalanx proximalis indicis dextri",
+		"b_pph3_hand_l": "Phalanx proximalis digiti medii sinistri",
+		"b_pph3_hand_r": "Phalanx proximalis digiti medii dextri",
+		"b_pph4_hand_l": "Phalanx proximalis digiti anularis sinistri",
+		"b_pph4_hand_r": "Phalanx proximalis digiti anularis dextri",
+		"b_pph5_hand_l": "Phalanx proximalis digiti minimi manus sinistrae",
+		"b_pph5_hand_r": "Phalanx proximalis digiti minimi manus dextrae",
+		"b_mph2_hand_l": "Phalanx media indicis sinistri",
+		"b_mph2_hand_r": "Phalanx media indicis dextri",
+		"b_mph3_hand_l": "Phalanx media digiti medii sinistri",
+		"b_mph3_hand_r": "Phalanx media digiti medii dextri",
+		"b_mph4_hand_l": "Phalanx media digiti anularis sinistri",
+		"b_mph4_hand_r": "Phalanx media digiti anularis dextri",
+		"b_mph5_hand_l": "Phalanx media digiti minimi manus sinistrae",
+		"b_mph5_hand_r": "Phalanx media digiti minimi manus dextrae",
+		"b_dph1_hand_l": "Phalanx distalis pollicis sinistri",
+		"b_dph1_hand_r": "Phalanx distalis pollicis dextri",
+		"b_dph2_hand_l": "Phalanx distalis indicis sinistri",
+		"b_dph2_hand_r": "Phalanx distalis indicis dextri",
+		"b_dph3_hand_l": "Phalanx distalis digiti medii sinistri",
+		"b_dph3_hand_r": "Phalanx distalis digiti medii dextri",
+		"b_dph4_hand_l": "Phalanx distalis digiti anularis sinistri",
+		"b_dph4_hand_r": "Phalanx distalis digiti anularis dextri",
+		"b_dph5_hand_l": "Phalanx distalis digiti minimi manus sinistrae",
+		"b_dph5_hand_r": "Phalanx distalis digiti minimi manus dextrae",
+		"b_femur_l": "Femur sinistrum",
+		"b_femur_r": "Femur dextrum",
+		"b_patella_l": "Patella sinistra",
+		"b_patella_r": "Patella dextra",
+		"b_tibia_l": "Tibia sinistra",
+		"b_tibia_r": "Tibia dextra",
+		"b_fibula_l": "Fibula sinistra",
+		"b_fibula_r": "Fibula dextra",
+		"b_talus_l": "Talus sinister",
+		"b_talus_r": "Talus dexter",
+		"b_calcaneus_l": "Calcaneus sinister",
+		"b_calcaneus_r": "Calcaneus dexter",
+		"b_navicular_l": "Os naviculare sinistrum",
+		"b_navicular_r": "Os naviculare dextrum",
+		"b_med_cuneiform_l": "Os cuneiforme mediale sinistrum",
+		"b_med_cuneiform_r": "Os cuneiforme mediale dextrum",
+		"b_int_cuneiform_l": "Os cuneiforme intermedium sinistrum",
+		"b_int_cuneiform_r": "Os cuneiforme intermedium dextrum",
+		"b_lat_cuneiform_l": "Os cuneiforme laterale sinistrum",
+		"b_lat_cuneiform_r": "Os cuneiforme laterale dextrum",
+		"b_cuboid_l": "Os cuboideum sinistrum",
+		"b_cuboid_r": "Os cuboideum dextrum",
+		"b_mt1_l": "Os metatarsi I sinistrum",
+		"b_mt1_r": "Os metatarsi I dextrum",
+		"b_mt2_l": "Os metatarsi II sinistrum",
+		"b_mt2_r": "Os metatarsi II dextrum",
+		"b_mt3_l": "Os metatarsi III sinistrum",
+		"b_mt3_r": "Os metatarsi III dextrum",
+		"b_mt4_l": "Os metatarsi IV sinistrum",
+		"b_mt4_r": "Os metatarsi IV dextrum",
+		"b_mt5_l": "Os metatarsi V sinistrum",
+		"b_mt5_r": "Os metatarsi V dextrum",
+		"b_pph1_foot_l": "Phalanx proximalis hallucis sinistri",
+		"b_pph1_foot_r": "Phalanx proximalis hallucis dextri",
+		"b_pph2_foot_l": "Phalanx proximalis digiti secundi pedis sinistri",
+		"b_pph2_foot_r": "Phalanx proximalis digiti secundi pedis dextri",
+		"b_pph3_foot_l": "Phalanx proximalis digiti tertii pedis sinistri",
+		"b_pph3_foot_r": "Phalanx proximalis digiti tertii pedis dextri",
+		"b_pph4_foot_l": "Phalanx proximalis digiti quarti pedis sinistri",
+		"b_pph4_foot_r": "Phalanx proximalis digiti quarti pedis dextri",
+		"b_pph5_foot_l": "Phalanx proximalis digiti minimi pedis sinistri",
+		"b_pph5_foot_r": "Phalanx proximalis digiti minimi pedis dextri",
+		"b_mph2_foot_l": "Phalanx media digiti secundi pedis sinistri",
+		"b_mph2_foot_r": "Phalanx media digiti secundi pedis dextri",
+		"b_mph3_foot_l": "Phalanx media digiti tertii pedis sinistri",
+		"b_mph3_foot_r": "Phalanx media digiti tertii pedis dextri",
+		"b_mph4_foot_l": "Phalanx media digiti quarti pedis sinistri",
+		"b_mph4_foot_r": "Phalanx media digiti quarti pedis dextri",
+		"b_mph5_foot_l": "Phalanx media digiti minimi pedis sinistri",
+		"b_mph5_foot_r": "Phalanx media digiti minimi pedis dextri",
+		"b_dph1_foot_l": "Phalanx distalis hallucis sinistri",
+		"b_dph1_foot_r": "Phalanx distalis hallucis dextri",
+		"b_dph2_foot_l": "Phalanx distalis digiti secundi pedis sinistri",
+		"b_dph2_foot_r": "Phalanx distalis digiti secundi pedis dextri",
+		"b_dph3_foot_l": "Phalanx distalis digiti tertii pedis sinistri",
+		"b_dph3_foot_r": "Phalanx distalis digiti tertii pedis dextri",
+		"b_dph4_foot_l": "Phalanx distalis digiti quarti pedis sinistri",
+		"b_dph4_foot_r": "Phalanx distalis digiti quarti pedis dextri",
+		"b_dph5_foot_l": "Phalanx distalis digiti minimi pedis sinistri",
+		"b_dph5_foot_r": "Phalanx distalis digiti minimi pedis dextri"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "Felhúzza a szemöldököt és ráncolja a homlokot, mint meglepetéskor."
+		},
+		"occipitalis": {
+			"does": "Hátrahúzza a fejbőrt, a frontalisszal együtt dolgozva."
+		},
+		"temporoparietalis": {
+			"does": "Megfeszíti a fejbőrt; vékony izomlemez a fül fölött."
+		},
+		"orbicularis_oculi": {
+			"does": "Zárja a szemhéjakat: finoman pislogáskor, erősen a szem szoros összeszorításakor."
+		},
+		"corrugator": {
+			"does": "Lefelé és egymás felé húzza a szemöldököt, mint homlokráncoláskor."
+		},
+		"procerus": {
+			"does": "Lehúzza a szemöldök belső végét, ráncot vetve az orrnyergen."
+		},
+		"nasalis": {
+			"does": "Szűkíti és tágítja az orrlyukakat."
+		},
+		"depressor_septi": {
+			"does": "Lehúzza az orr hegyét."
+		},
+		"llsan": {
+			"does": "Emeli a felső ajkat és tágítja az orrlyukat, mint vicsorgáskor."
+		},
+		"lls": {
+			"does": "Emeli a felső ajkat."
+		},
+		"zyg_minor": {
+			"does": "Emeli a felső ajkat, kivillantva a felső fogakat."
+		},
+		"zyg_major": {
+			"does": "Felfelé és kifelé húzza a szájzugokat; a fő mosolygóizom."
+		},
+		"lao": {
+			"does": "Emeli a szájzugokat."
+		},
+		"risorius": {
+			"does": "Oldalra húzza a szájzugokat, mint grimaszoláskor."
+		},
+		"orbicularis_oris": {
+			"does": "Zárja és csücsöríti az ajkakat, mint csókoláskor."
+		},
+		"buccinator": {
+			"does": "A fogakhoz szorítja az orcát rágáskor vagy fújáskor."
+		},
+		"dao": {
+			"does": "Lehúzza a szájzugokat, mint a szomorú arcnál."
+		},
+		"dli": {
+			"does": "Lehúzza az alsó ajkat."
+		},
+		"mentalis": {
+			"does": "Megemeli és ráncolja az áll bőrét, és előretolja az alsó ajkat, mint duzzogáskor."
+		},
+		"lps": {
+			"does": "Emeli a felső szemhéjat."
+		},
+		"sup_rectus": {
+			"does": "Felfelé (és kissé befelé) fordítja a szemet."
+		},
+		"inf_rectus": {
+			"does": "Lefelé (és kissé befelé) fordítja a szemet."
+		},
+		"med_rectus": {
+			"does": "Befelé, az orr felé fordítja a szemet."
+		},
+		"lat_rectus": {
+			"does": "Kifelé, az orrtól elfelé fordítja a szemet."
+		},
+		"sup_oblique": {
+			"does": "Lefelé és kifelé fordítja a szemet. Az ina egy csigán, a trochleán fut át."
+		},
+		"inf_oblique": {
+			"does": "Felfelé és kifelé fordítja a szemet."
+		},
+		"masseter": {
+			"does": "Zárja az állkapcsot; a fő rágóizom, és a méretéhez képest nagyon erős."
+		},
+		"temporalis": {
+			"does": "Zárja és hátrahúzza az állkapcsot."
+		},
+		"med_pterygoid": {
+			"does": "Zárja az állkapcsot, és rágáskor oldalirányban mozgatja."
+		},
+		"lat_pterygoid": {
+			"does": "Nyitja az állkapcsot, és előre, valamint oldalirányban mozgatja."
+		},
+		"genioglossus": {
+			"does": "Kinyújtja a nyelvet; a nyelv nagy részét ez alkotja."
+		},
+		"hyoglossus": {
+			"does": "Lefelé és hátrafelé húzza a nyelvet."
+		},
+		"platysma": {
+			"does": "Megfeszíti a nyak bőrét, és lehúzza a szájzugokat."
+		},
+		"scm": {
+			"does": "Az ellenkező oldalra fordítja a fejet; a bal és a jobb oldali izom együtt előrehajlítja a nyakat."
+		},
+		"digastric": {
+			"does": "Nyitja az állkapcsot, és nyeléskor emeli a nyelvcsontot."
+		},
+		"mylohyoid": {
+			"does": "Nyeléskor emeli a szájfeneket és a nyelvcsontot."
+		},
+		"stylohyoid": {
+			"does": "Nyeléskor felfelé és hátrafelé húzza a nyelvcsontot."
+		},
+		"geniohyoid": {
+			"does": "Előre és felfelé húzza a nyelvcsontot."
+		},
+		"sternohyoid": {
+			"does": "Nyelés után lehúzza a nyelvcsontot."
+		},
+		"omohyoid": {
+			"does": "Lehúzza a nyelvcsontot. Két hasa van, amelyeket egy ín köt össze."
+		},
+		"sternothyroid": {
+			"does": "Lehúzza a gégét."
+		},
+		"thyrohyoid": {
+			"does": "Lehúzza a nyelvcsontot, vagy emeli a gégét."
+		},
+		"scalene_ant": {
+			"does": "Oldalra hajlítja a nyakat, és erőltetett légzéskor emeli az első bordát."
+		},
+		"scalene_mid": {
+			"does": "Oldalra hajlítja a nyakat, és emeli az első bordát."
+		},
+		"scalene_post": {
+			"does": "Oldalra hajlítja a nyakat, és emeli a második bordát."
+		},
+		"longus_colli": {
+			"does": "Előrehajlítja a nyakat."
+		},
+		"longus_capitis": {
+			"does": "Előrehajlítja a fejet és a nyakat."
+		},
+		"rca": {
+			"does": "Előrebiccenti a fejet."
+		},
+		"rcl": {
+			"does": "Oldalra billenti a fejet."
+		},
+		"sup_constrictor": {
+			"does": "Nyeléskor lefelé préseli a falatot a torokban; a három közül a legfelső."
+		},
+		"mid_constrictor": {
+			"does": "Nyeléskor lefelé préseli a falatot a torokban; a három közül a középső."
+		},
+		"inf_constrictor": {
+			"does": "Nyeléskor lefelé préseli a falatot a torokban; a három közül a legalsó."
+		},
+		"stylopharyngeus": {
+			"does": "Nyeléskor emeli és tágítja a torkot."
+		},
+		"palatopharyngeus": {
+			"does": "Nyeléskor emeli a torkot, és segít elzárni az orr felé vezető utat."
+		},
+		"cricothyroid": {
+			"does": "Megfeszíti a hangszalagokat, hogy magasabb legyen a hang."
+		},
+		"thyroarytenoid": {
+			"does": "Megrövidíti és ellazítja a hangszalagokat, mélyebbé téve a hangot."
+		},
+		"oblique_arytenoid": {
+			"does": "Nyeléskor szűkíti a gégebemenetet, hogy a falat ne kerüljön a légcsőbe."
+		},
+		"transverse_arytenoid": {
+			"does": "Közelíti egymáshoz a hangszalagokat."
+		},
+		"lat_cricoarytenoid": {
+			"does": "Közelíti egymáshoz a hangszalagokat a beszédhez."
+		},
+		"post_cricoarytenoid": {
+			"does": "Széthúzza a hangszalagokat, hogy megnyissa a légutat; ez az egyetlen izom, amely erre képes."
+		},
+		"pec_major": {
+			"does": "A test előtt keresztbe hozza a kart, és befelé forgatja.",
+			"trained": "fekvenyomás, fekvőtámasz, tárogatás."
+		},
+		"pec_major_clav": {
+			"does": "Előre és a test előtt keresztbe emeli a kart.",
+			"trained": "ferde pados fekvenyomás, fekvőtámasz."
+		},
+		"pec_major_stern": {
+			"does": "Lefelé és a test előtt keresztbe húzza a kart.",
+			"trained": "fekvenyomás, tolódzkodás."
+		},
+		"pec_minor": {
+			"does": "Előre és lefelé húzza a lapockát."
+		},
+		"subclavius": {
+			"does": "Stabilizálja a kulcscsontot, lefelé és befelé húzva."
+		},
+		"serratus_ant": {
+			"does": "Előre, a bordák körül húzza a lapockát, és segít a kart a fej fölé emelni.",
+			"trained": "fekvőtámasz, ütések."
+		},
+		"ext_intercostals": {
+			"does": "Emelik a bordákat a belégzéshez."
+		},
+		"int_intercostals": {
+			"does": "Lehúzzák a bordákat az erőltetett kilégzéshez."
+		},
+		"innermost_intercostals": {
+			"does": "Segítik az intercostales interni izmokat a bordák mozgatásában."
+		},
+		"transversus_thoracis": {
+			"does": "Lehúzza a bordák elülső részét, segítve a kilégzést."
+		},
+		"levatores_costarum": {
+			"does": "Emelik a bordákat."
+		},
+		"diaphragm": {
+			"does": "Ellapul, és ezzel levegőt szív a tüdőbe; a fő légzőizom."
+		},
+		"rectus_abdominis": {
+			"does": "Előrehajlítja a törzset, mint felüléskor.",
+			"trained": "hasprés, lábemelés, alkartámasz."
+		},
+		"ext_oblique": {
+			"does": "Oldalra hajlítja a törzset, és az ellenkező oldalra fordítja.",
+			"trained": "oldalsó alkartámasz, favágó mozdulat."
+		},
+		"int_oblique": {
+			"does": "Oldalra hajlítja a törzset, és ugyanarra az oldalra fordítja.",
+			"trained": "oldalsó alkartámasz, favágó mozdulat."
+		},
+		"transversus_abdominis": {
+			"does": "Behúzza a hasat, és merevíti a gerincet.",
+			"trained": "alkartámasz, hasbehúzás (vákuum)."
+		},
+		"pyramidalis": {
+			"does": "Megfeszíti a linea albát. Egyeseknél hiányzik."
+		},
+		"quadratus_lumborum": {
+			"does": "Oldalra hajlítja a törzset, és megemeli az azonos oldali csípőt.",
+			"trained": "oldalsó alkartámasz, egykezes bőröndcipelés."
+		},
+		"trapezius": {
+			"does": "Emeli, süllyeszti, hátrahúzza és forgatja a lapockákat.",
+			"trained": "vállvonogatás, evezés, face pull."
+		},
+		"trap_upper": {
+			"does": "Felhúzza a vállakat, és segít hátrabillenteni a fejet.",
+			"trained": "vállvonogatás."
+		},
+		"trap_middle": {
+			"does": "Összehúzza a lapockákat.",
+			"trained": "evezés, face pull."
+		},
+		"trap_lower": {
+			"does": "Lehúzza a lapockákat, és elforgatja őket, ahogy a kar felemelkedik.",
+			"trained": "Y-emelés, húzódzkodás."
+		},
+		"lat_dorsi": {
+			"does": "Lefelé és hátra, a test felé húzza a kart, és befelé forgatja.",
+			"trained": "húzódzkodás, lehúzás csigán, evezés."
+		},
+		"rhomboid_major": {
+			"does": "A gerinc felé húzza a lapockát.",
+			"trained": "evezés."
+		},
+		"rhomboid_minor": {
+			"does": "A gerinc felé húzza a lapockát.",
+			"trained": "evezés."
+		},
+		"levator_scapulae": {
+			"does": "Emeli a lapockát, és oldalra hajlítja a nyakat.",
+			"trained": "vállvonogatás."
+		},
+		"serratus_post_sup": {
+			"does": "Emeli a felső bordákat, segítve a belégzést."
+		},
+		"serratus_post_inf": {
+			"does": "Lefelé és hátrafelé húzza az alsó bordákat."
+		},
+		"splenius_capitis": {
+			"does": "Hátrabillenti a fejet, és ugyanarra az oldalra fordítja."
+		},
+		"splenius_cervicis": {
+			"does": "Kiegyenesíti a nyakat, és ugyanarra az oldalra fordítja."
+		},
+		"iliocostalis": {
+			"does": "Kiegyenesíti a hátat, és oldalra hajlítja; a gerincfeszítő (erector spinae) külső oszlopa.",
+			"trained": "felhúzás, hátemelés."
+		},
+		"longissimus": {
+			"does": "Kiegyenesíti a hátat és a nyakat; a gerincfeszítő (erector spinae) középső oszlopa.",
+			"trained": "felhúzás, hátemelés."
+		},
+		"spinalis": {
+			"does": "Kiegyenesíti a gerincet; a gerincfeszítő (erector spinae) belső oszlopa.",
+			"trained": "felhúzás, hátemelés."
+		},
+		"semispinalis": {
+			"does": "Kiegyenesíti a hát felső részét és a nyakat, és az ellenkező oldalra fordítja őket."
+		},
+		"semispinalis_cap": {
+			"does": "Hátrabillenti a fejet; a vastag izom a nyak hátsó részén, a splenius alatt."
+		},
+		"multifidus": {
+			"does": "Stabilizálja az egyes csigolyákat, és kiegyenesíti a gerincet; fontos a testtartáshoz."
+		},
+		"rotatores": {
+			"does": "Stabilizálják és forgatják a csigolyákat."
+		},
+		"interspinales": {
+			"does": "Segítenek kiegyenesíteni a gerincet."
+		},
+		"intertransversarii": {
+			"does": "Segítenek oldalra hajlítani a gerincet."
+		},
+		"rcp_major": {
+			"does": "Hátrabillenti a fejet, és ugyanarra az oldalra fordítja."
+		},
+		"rcp_minor": {
+			"does": "Hátrabillenti a fejet."
+		},
+		"oc_superior": {
+			"does": "Hátra és oldalra billenti a fejet."
+		},
+		"oc_inferior": {
+			"does": "Ugyanarra az oldalra fordítja a fejet úgy, hogy az első csigolyát (atlas) elforgatja a másodikon (axis)."
+		},
+		"levator_ani": {
+			"does": "Tartja a medencei szerveket, és segít szabályozni a vizelet- és a székletürítést.",
+			"trained": "Kegel-gyakorlatok."
+		},
+		"coccygeus": {
+			"does": "Támasztja a medencefeneket, és előrehúzza a farokcsontot."
+		},
+		"ext_anal_sphincter": {
+			"does": "Zárva tartja a végbélnyílást, amíg úgy nem döntesz, hogy kinyitod."
+		},
+		"deltoid": {
+			"does": "Előre, oldalra és hátra emeli a kart.",
+			"trained": "vállból nyomás, oldalemelés."
+		},
+		"delt_ant": {
+			"does": "Előre emeli a kart.",
+			"trained": "vállból nyomás, előreemelés."
+		},
+		"delt_mid": {
+			"does": "Oldalra emeli a kart.",
+			"trained": "oldalemelés."
+		},
+		"delt_post": {
+			"does": "Hátrahúzza a kart.",
+			"trained": "fordított tárogatás, face pull."
+		},
+		"supraspinatus": {
+			"does": "Megindítja a kar oldalra emelését, és stabilizálja a vállat.",
+			"trained": "emelés a lapocka síkjában (scaption)."
+		},
+		"infraspinatus": {
+			"does": "Kifelé forgatja a kart, és stabilizálja a vállat.",
+			"trained": "kifelé forgatás, face pull."
+		},
+		"teres_minor": {
+			"does": "Kifelé forgatja a kart, és stabilizálja a vállat.",
+			"trained": "kifelé forgatás."
+		},
+		"subscapularis": {
+			"does": "Befelé forgatja a kart, és stabilizálja a vállat.",
+			"trained": "befelé forgatás."
+		},
+		"teres_major": {
+			"does": "Lefelé és hátra húzza a kart, és befelé forgatja.",
+			"trained": "evezés, húzódzkodás."
+		},
+		"biceps": {
+			"does": "Hajlítja a könyököt, és felfelé fordítja a tenyeret.",
+			"trained": "karhajlítás, fordított fogású húzódzkodás."
+		},
+		"biceps_long": {
+			"does": "Hajlítja a könyököt, és felfelé fordítja a tenyeret. Az ina a vállízületen belül fut, a felkarcsont teteje fölött.",
+			"trained": "karhajlítás, fordított fogású húzódzkodás."
+		},
+		"biceps_short": {
+			"does": "Hajlítja a könyököt, és felfelé fordítja a tenyeret.",
+			"trained": "karhajlítás, fordított fogású húzódzkodás."
+		},
+		"brachialis": {
+			"does": "Hajlítja a könyököt, bármerre néz is a tenyér.",
+			"trained": "kalapácsfogású karhajlítás, fordított fogású karhajlítás."
+		},
+		"coracobrachialis": {
+			"does": "Előre és a test felé emeli a kart."
+		},
+		"triceps": {
+			"does": "Nyújtja a könyököt.",
+			"trained": "letolás csigán, tolódzkodás, szűk fogású fekvenyomás."
+		},
+		"triceps_long": {
+			"does": "Nyújtja a könyököt és hátrahúzza a kart; ez az egyetlen fej, amely átér a vállon.",
+			"trained": "tricepsznyújtás fej fölött."
+		},
+		"triceps_lat": {
+			"does": "Nyújtja a könyököt.",
+			"trained": "letolás csigán, tolódzkodás."
+		},
+		"triceps_med": {
+			"does": "Nyújtja a könyököt.",
+			"trained": "letolás csigán, tolódzkodás."
+		},
+		"pronator_teres": {
+			"does": "Lefelé fordítja a tenyeret, és segít hajlítani a könyököt."
+		},
+		"fcr": {
+			"does": "Hajlítja a csuklót, és a hüvelykujj felé dönti.",
+			"trained": "csuklóhajlítás."
+		},
+		"palmaris_longus": {
+			"does": "Hajlítja a csuklót. Körülbelül 7 emberből 1-nél hiányzik."
+		},
+		"fcu": {
+			"does": "Hajlítja a csuklót, és a kisujj felé dönti.",
+			"trained": "csuklóhajlítás."
+		},
+		"fds": {
+			"does": "Hajlítja az ujjakat a középső ízületeiknél.",
+			"trained": "farmerséta, passzív függés."
+		},
+		"fdp": {
+			"does": "Hajlítja az ujjhegyeket; ez az egyetlen izom, amely erre képes.",
+			"trained": "farmerséta, passzív függés."
+		},
+		"fpl": {
+			"does": "Hajlítja a hüvelykujj végét."
+		},
+		"pronator_quadratus": {
+			"does": "Lefelé fordítja a tenyeret; ez a fő izom, amely ezt végzi."
+		},
+		"brachioradialis": {
+			"does": "Hajlítja a könyököt, a legerősebben felfelé mutató hüvelykujjal.",
+			"trained": "kalapácsfogású karhajlítás."
+		},
+		"ecrl": {
+			"does": "Hátrafelé hajlítja a csuklót, és a hüvelykujj felé dönti.",
+			"trained": "fordított csuklóhajlítás."
+		},
+		"ecrb": {
+			"does": "Hátrafelé hajlítja a csuklót; teniszkönyöknél leggyakrabban ez az izom érintett."
+		},
+		"extensor_digitorum": {
+			"does": "Nyújtja az ujjakat, és hátrafelé hajlítja a csuklót.",
+			"trained": "ujjnyújtás gumiszalaggal, fordított csuklóhajlítás."
+		},
+		"edm": {
+			"does": "Nyújtja a kisujjat."
+		},
+		"ecu": {
+			"does": "Hátrafelé hajlítja a csuklót, és a kisujj felé dönti.",
+			"trained": "fordított csuklóhajlítás."
+		},
+		"anconeus": {
+			"does": "Segít nyújtani a könyököt, és stabilizálja."
+		},
+		"supinator": {
+			"does": "Felfelé fordítja a tenyeret."
+		},
+		"apl": {
+			"does": "Távolítja a hüvelykujjat a tenyértől, kifelé, oldalra."
+		},
+		"epb": {
+			"does": "Nyújtja a hüvelykujjat a tövénél."
+		},
+		"epl": {
+			"does": "Nyújtja a hüvelykujj végét, mint a felfelé tartott hüvelykujjnál."
+		},
+		"extensor_indicis": {
+			"does": "Nyújtja a mutatóujjat a mutatáshoz."
+		},
+		"apb": {
+			"does": "Távolítja a hüvelykujjat a tenyértől."
+		},
+		"fpb": {
+			"does": "Hajlítja a hüvelykujjat a tövénél."
+		},
+		"opponens_pollicis": {
+			"does": "Átviszi a hüvelykujjat a tenyér előtt, hogy találkozzon az ujjhegyekkel."
+		},
+		"adductor_pollicis": {
+			"does": "A tenyérhez húzza a hüvelykujjat, mint csípőfogásnál."
+		},
+		"adm_hand": {
+			"does": "Távolítja a kisujjat a többitől."
+		},
+		"fdm_hand": {
+			"does": "Hajlítja a kisujjat a tövénél."
+		},
+		"odm_hand": {
+			"does": "Homorúvá teszi a tenyeret, a kisujjat a hüvelykujj felé közelítve."
+		},
+		"lumbricals_hand": {
+			"does": "Hajlítják az ujjak alapízületeit, miközben az ujjak nyújtva maradnak, mint amikor tálcát tartasz."
+		},
+		"dorsal_interossei_hand": {
+			"does": "Széttárják az ujjakat."
+		},
+		"palmar_interossei": {
+			"does": "Összezárják az ujjakat. Három van belőlük, a mutató-, a gyűrűs- és a kisujjhoz; a modellben csak a kisujjé van meg, a másik kettőt ennek mintájára rajzoltuk."
+		},
+		"glute_max": {
+			"does": "Nyújtja a csípőt, mint felálláskor vagy mászáskor; a test legnagyobb izma.",
+			"trained": "guggolás, csípőemelés (hip thrust), felhúzás."
+		},
+		"glute_med": {
+			"does": "Oldalra emeli a combot, és járás közben egy szintben tartja a csípőt.",
+			"trained": "oldalazás gumiszalaggal, lábemelés oldalfekvésben."
+		},
+		"glute_min": {
+			"does": "Oldalra emeli a combot, és befelé forgatja.",
+			"trained": "oldalazás gumiszalaggal."
+		},
+		"tfl": {
+			"does": "Előre és kifelé emeli a combot, és megfeszíti a tractus iliotibialist (IT-szalag)."
+		},
+		"piriformis": {
+			"does": "Kifelé forgatja a combot."
+		},
+		"sup_gemellus": {
+			"does": "Segít kifelé forgatni a combot."
+		},
+		"obturator_internus": {
+			"does": "Kifelé forgatja a combot, és stabilizálja a csípőt."
+		},
+		"inf_gemellus": {
+			"does": "Segít kifelé forgatni a combot."
+		},
+		"quadratus_femoris": {
+			"does": "Kifelé forgatja a combot."
+		},
+		"obturator_externus": {
+			"does": "Kifelé forgatja a combot."
+		},
+		"iliacus": {
+			"does": "A mellkas felé emeli a combot.",
+			"trained": "térdemelés függésben."
+		},
+		"psoas_major": {
+			"does": "A mellkas felé emeli a combot, és segít előrehajlítani a törzset.",
+			"trained": "lábemelés függésben."
+		},
+		"rectus_femoris": {
+			"does": "Nyújtja a térdet és emeli a combot; a négyfejű combizom egyetlen feje, amely átér a csípőn.",
+			"trained": "guggolás, lábnyújtás gépen."
+		},
+		"vastus_lateralis": {
+			"does": "Nyújtja a térdet; a négyfejű combizom legnagyobb feje.",
+			"trained": "guggolás, lábtolás."
+		},
+		"vastus_medialis": {
+			"does": "Nyújtja a térdet; a térd belső oldala fölötti könnycsepp alakú domborulat.",
+			"trained": "guggolás, kitörés."
+		},
+		"vastus_intermedius": {
+			"does": "Nyújtja a térdet; a rectus femoris alatt fekszik.",
+			"trained": "guggolás, lábtolás."
+		},
+		"sartorius": {
+			"does": "Hajlítja a csípőt és a térdet, és kifelé forgatja a combot, mint törökülésben; a test leghosszabb izma."
+		},
+		"gracilis": {
+			"does": "Befelé húzza a combot, és segít hajlítani a térdet."
+		},
+		"pectineus": {
+			"does": "Befelé és előre húzza a combot."
+		},
+		"adductor_longus": {
+			"does": "Befelé húzza a combot.",
+			"trained": "koppenhágai alkartámasz, combközelítő gép."
+		},
+		"adductor_brevis": {
+			"does": "Befelé húzza a combot.",
+			"trained": "combközelítő gép."
+		},
+		"adductor_magnus": {
+			"does": "Befelé húzza a combot, és segít nyújtani a csípőt.",
+			"trained": "guggolás, combközelítő gép."
+		},
+		"biceps_femoris": {
+			"does": "Hajlítja a térdet, és nyújtja a csípőt.",
+			"trained": "román felhúzás, lábhajlítás gépen."
+		},
+		"biceps_femoris_long": {
+			"does": "Hajlítja a térdet, és nyújtja a csípőt.",
+			"trained": "román felhúzás, lábhajlítás gépen."
+		},
+		"biceps_femoris_short": {
+			"does": "Hajlítja a térdet; a combhajlítók egyetlen része, amely nem ér át a csípőn.",
+			"trained": "lábhajlítás gépen."
+		},
+		"semitendinosus": {
+			"does": "Hajlítja a térdet, és nyújtja a csípőt.",
+			"trained": "román felhúzás, lábhajlítás gépen."
+		},
+		"semimembranosus": {
+			"does": "Hajlítja a térdet, és nyújtja a csípőt.",
+			"trained": "román felhúzás, lábhajlítás gépen."
+		},
+		"tibialis_anterior": {
+			"does": "A sípcsont felé emeli a lábfejet, és befelé dönti a talpat.",
+			"trained": "lábfejemelés."
+		},
+		"edl": {
+			"does": "Emeli a négy kisebb lábujjat és a lábfejet."
+		},
+		"ehl": {
+			"does": "Emeli a nagylábujjat."
+		},
+		"fibularis_tertius": {
+			"does": "Emeli a lábfejet, és kifelé dönti a talpat."
+		},
+		"fibularis_longus": {
+			"does": "Lefelé nyújtja a lábfejet, kifelé dönti a talpat, és támasztja a lábboltozatot."
+		},
+		"fibularis_brevis": {
+			"does": "Lefelé nyújtja a lábfejet, és kifelé dönti a talpat."
+		},
+		"gastrocnemius": {
+			"does": "Lefelé nyújtja a lábfejet, megemelve a sarkat, és segít hajlítani a térdet.",
+			"trained": "vádliemelés állva, ugrálás."
+		},
+		"gastroc_med": {
+			"does": "Lefelé nyújtja a lábfejet, megemelve a sarkat, és segít hajlítani a térdet.",
+			"trained": "vádliemelés állva."
+		},
+		"gastroc_lat": {
+			"does": "Lefelé nyújtja a lábfejet, megemelve a sarkat, és segít hajlítani a térdet.",
+			"trained": "vádliemelés állva."
+		},
+		"soleus": {
+			"does": "Lefelé nyújtja a lábfejet, leginkább hajlított térdnél, és álláskor stabilan tart.",
+			"trained": "vádliemelés ülve."
+		},
+		"plantaris": {
+			"does": "Segít a vádli izmainak lefelé nyújtani a lábfejet. Kis izom nagyon hosszú inával; egyeseknél hiányzik."
+		},
+		"popliteus": {
+			"does": "Kioldja a nyújtott térd zárását, hogy a térd hajlítható legyen."
+		},
+		"tibialis_posterior": {
+			"does": "Lefelé nyújtja a lábfejet, befelé dönti a talpat, és támasztja a lábboltozatot."
+		},
+		"fdl": {
+			"does": "Behajlítja a négy kisebb lábujjat."
+		},
+		"fhl": {
+			"does": "Behajlítja a nagylábujjat, és járáskor segít az elrugaszkodásban."
+		},
+		"edb": {
+			"does": "Emeli a 2–4. lábujjat."
+		},
+		"ehb": {
+			"does": "Emeli a nagylábujjat a tövénél."
+		},
+		"abductor_hallucis": {
+			"does": "Távolítja a nagylábujjat a többitől, és támasztja a lábboltozatot."
+		},
+		"fdb": {
+			"does": "Hajlítja a négy kisebb lábujjat a középső ízületeiknél."
+		},
+		"adm_foot": {
+			"does": "Távolítja a kislábujjat a többitől."
+		},
+		"quadratus_plantae": {
+			"does": "Segít a flexor digitorum longusnak behajlítani a négy kisebb lábujjat."
+		},
+		"lumbricals_foot": {
+			"does": "Hajlítják a lábujjakat a tövüknél, miközben a végük nyújtva marad. Négy van belőlük, a második–ötödik lábujjhoz; a modellben csak az első van meg, a másik hármat ennek mintájára rajzoltuk."
+		},
+		"fhb": {
+			"does": "Hajlítja a nagylábujjat a tövénél."
+		},
+		"adductor_hallucis": {
+			"does": "A többi lábujj felé húzza a nagylábujjat."
+		},
+		"fdm_foot": {
+			"does": "Hajlítja a kislábujjat a tövénél."
+		},
+		"odm_foot": {
+			"does": "Lefelé és befelé húzza az ötödik lábközépcsontot. Egyeseknél hiányzik."
+		},
+		"dorsal_interossei_foot": {
+			"does": "Széttárják a lábujjakat."
+		},
+		"plantar_interossei": {
+			"does": "Összezárják a lábujjakat."
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "Ez az Achilles-ín (tendo calcaneus). A vádli izmait köti a sarokcsonthoz. Nem izom.",
+		"it_band": "Ez a tractus iliotibialis (IT-szalag), vastag pólyacsík a comb külső oldalán. Nem izom.",
+		"epicranial_aponeurosis": "Ez a galea aponeurotica (aponeurosis epicranialis), a koponyatetőt borító ínlemez, amely a frontalist és az occipitalist köti össze. Nem izom.",
+		"linea_alba": "Ez a linea alba, a has közepén lefutó ínas sáv. Nem izom.",
+		"inguinal_ligament": "Ez a lágyékszalag (ligamentum inguinale), amely a csípő elején lévő csontos kiemelkedéstől a szeméremcsontig fut. Nem izom."
+	}
+}

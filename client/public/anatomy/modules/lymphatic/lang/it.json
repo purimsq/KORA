@@ -1,0 +1,1598 @@
+{
+	"ui": {
+		"canvas_aria": "Sistema linfatico in 3D. Trascina per ruotare, scorri o pizzica per lo zoom, clicca un gruppo di linfonodi per selezionarlo.",
+		"loading_name": "Sistema linfatico",
+		"sub": "Impara i linfonodi del corpo",
+		"review_hint": "Clicca un linfonodo o un organo per vederne il nome.",
+		"voice_title": "Comandi vocali (V), solo in inglese. Di’ una zona, come “neck”, “left armpit”, “abdomen” o “whole body”.",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "Tutto",
+		"layer_2_title": "",
+		"xray_title": "Guarda attraverso tutto e clicca il linfonodo sotto (X)",
+		"peel_title": "Clicca un gruppo di linfonodi per nasconderlo e vedere cosa c’è sotto. Maiusc+clic fa lo stesso.",
+		"bones_btn": "Contesto",
+		"bones_title": "Mostra o nascondi lo scheletro, gli organi e i vasi tra cui si trovano i linfonodi (B)",
+		"view_hint_narrow": "Lo zoom sposta solo la telecamera; il quiz continua. Raggi X ti fa toccare un linfonodo attraverso ciò che ha davanti. La modalità nascondi nasconde il linfonodo che tocchi.",
+		"bones": "Linfa",
+		"set_names": "Principali 37",
+		"set_all": "Tutti 109",
+		"set_hint_names": "Le 37 parti che i corsi di anatomia insegnano per nome: la milza, il timo e le tonsille, il dotto toracico e la cisterna del chilo, e i gruppi di linfonodi di collo, ascella, torace, addome, pelvi e inguine. Qualsiasi membro di un gruppo conta per esso.",
+		"set_hint_all": "Ogni gruppo di linfonodi, organo e dotto del modello, 109 in tutto, chiesti uno alla volta.",
+		"find_bone": "Trova un gruppo di linfonodi",
+		"search_ph": "es. ascellari, inguinali, milza",
+		"what_all": "Passare a tutti i 109",
+		"what_names": "Passare ai 37 principali",
+		"ctx_organ": "È: {name}, parte del contesto. I linfonodi accanto sono il sistema linfatico.",
+		"ctx_other": "Non fa parte del sistema linfatico.",
+		"thats_the_reveal": "Hai cliccato: {name}. Clicca il pezzo che si illumina.",
+		"zoom_axilla": "Ascella",
+		"zoom_elbow": "Braccio",
+		"zoom_groin": "Inguine",
+		"zoom_knee": "Gamba",
+		"zoom_face": "Testa",
+		"zoom_organs": "Organi e dotti",
+		"one_axilla": [
+			"Ascella sinistra",
+			"Ascella destra"
+		],
+		"one_elbow": [
+			"Braccio e gomito sinistri",
+			"Braccio e gomito destri"
+		],
+		"one_groin": [
+			"Inguine sinistro",
+			"Inguine destro"
+		],
+		"one_knee": [
+			"Ginocchio e gamba sinistri",
+			"Ginocchio e gamba destri"
+		],
+		"voice_listening": "In ascolto… di’ “neck”, “left armpit”, “abdomen”, “whole body”",
+		"study_meta": "{i} di {n} · ← → per spostarti, clicca un linfonodo, Esc per togliere",
+		"peek_meta": "Non è nel set principale: passa Linfa a Tutti 109 per esserne interrogato · ← → torna alla lista",
+		"no_bones": "Niente in questa selezione",
+		"reveal_eyebrow": "Eccolo. Clicca il pezzo che si illumina",
+		"hint_study": "Scorri i gruppi di linfonodi con le frecce o clicca su uno per vederne il nome, cosa vi drena e dove va poi la sua linfa. Esc toglie la selezione. Senza punteggio.",
+		"hint_practice": "Trova ogni gruppo di linfonodi. Gli errori tornano qualche domanda dopo finché non rispondi giusto. I linfonodi sono piccoli: puoi cliccare poco accanto e colpirlo lo stesso. I linfonodi profondi sono dietro il contesto: usa i raggi X o nascondi il contesto (B).",
+		"hint_test": "Ogni gruppo di linfonodi una volta, a tempo, senza aiuti. Il tuo record è salvato in questo browser.",
+		"hints_hint_on": "I nomi dicono dove sono i linfonodi e cosa vi drena, come “Linfonodo giugulodigastrico (il linfonodo della tonsilla, sotto l’angolo della mandibola)”.",
+		"hints_hint_off": "Solo nomi anatomici, come “Linfonodo giugulodigastrico” e “Linfonodi inguinali superficiali”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (di nuovo per sinistra, poi destra) · <kbd>Esc</kbd> togli selezione, poi allontana · <kbd>V</kbd> comandi vocali · <kbd>H</kbd> suggerimenti · <kbd>X</kbd> raggi X · <kbd>B</kbd> ossa · <kbd>C</kbd> vista pulita · <kbd>R</kbd> reimposta vista",
+		"peel_on": "Modalità nascondi attiva: cliccando un gruppo di linfonodi lo nascondi.",
+		"layer_toast": [
+			"Tutto",
+			"",
+			""
+		],
+		"receives": "Drena:",
+		"to": "Invia a:",
+		"role": "Ruolo:"
+	},
+	"units": {
+		"spleen": [
+			"Milza (il filtro del sangue, sotto le costole di sinistra)",
+			"Milza"
+		],
+		"thymus": [
+			"Timo (dietro lo sterno; dove maturano i linfociti T, grande nei bambini)",
+			"Timo"
+		],
+		"tonsil": [
+			"Tonsille palatine (“le tonsille”, in fondo alla gola)",
+			"Tonsille palatine"
+		],
+		"cisterna": [
+			"Cisterna del chilo (il sacco dove si raccoglie la linfa delle gambe e dell’intestino)",
+			"Cisterna del chilo"
+		],
+		"thoracic_duct": [
+			"Dotto toracico (il principale canale linfatico del corpo, sbocca nell’angolo venoso sinistro)",
+			"Dotto toracico"
+		],
+		"right_duct": [
+			"Dotto linfatico destro (il lato destro di testa, braccio e torace, sbocca nell’angolo venoso destro)",
+			"Dotto linfatico destro"
+		],
+		"lumbar_trunk": [
+			"Tronco lombare (dai linfonodi lombari fino alla cisterna del chilo)",
+			"Tronco lombare"
+		],
+		"intestinal_trunk": [
+			"Tronco intestinale (linfa lattiginosa ricca di grassi, dall’intestino alla cisterna del chilo)",
+			"Tronco intestinale"
+		],
+		"occipital": [
+			"Linfonodi occipitali (dietro la testa, all’attaccatura dei capelli)",
+			"Linfonodi occipitali"
+		],
+		"mastoid": [
+			"Linfonodi mastoidei (dietro l’orecchio, sulla mastoide)",
+			"Linfonodi mastoidei"
+		],
+		"sup_parotid": [
+			"Linfonodi parotidei superficiali (sopra la ghiandola della guancia, davanti all’orecchio)",
+			"Linfonodi parotidei superficiali"
+		],
+		"preauricular": [
+			"Linfonodi preauricolari (proprio davanti all’orecchio)",
+			"Linfonodi preauricolari"
+		],
+		"infraauricular": [
+			"Linfonodi infraauricolari (sotto il lobo dell’orecchio)",
+			"Linfonodi infraauricolari"
+		],
+		"intraparotid": [
+			"Linfonodi parotidei intraghiandolari (dentro la ghiandola parotide)",
+			"Linfonodi parotidei intraghiandolari"
+		],
+		"nasolabial": [
+			"Linfonodo nasolabiale (accanto al naso)",
+			"Linfonodo nasolabiale"
+		],
+		"buccinator": [
+			"Linfonodo buccinatore (nella guancia, sul muscolo buccinatore)",
+			"Linfonodo buccinatore"
+		],
+		"mandibular": [
+			"Linfonodo mandibolare (dove l’arteria facciale incrocia la mandibola)",
+			"Linfonodo mandibolare"
+		],
+		"submental": [
+			"Linfonodi sottomentonieri (sotto il mento: il labbro inferiore, il mento e la punta della lingua)",
+			"Linfonodi sottomentonieri"
+		],
+		"submandibular": [
+			"Linfonodi sottomandibolari (sotto la mandibola: il viso, la bocca e i denti)",
+			"Linfonodi sottomandibolari"
+		],
+		"sup_ant_cervical": [
+			"Linfonodi cervicali anteriori superficiali (lungo la vena giugulare anteriore, sulla parte anteriore del collo)",
+			"Linfonodi cervicali anteriori superficiali"
+		],
+		"sup_lat_cervical": [
+			"Linfonodi cervicali laterali superficiali (lungo la vena giugulare esterna)",
+			"Linfonodi cervicali laterali superficiali"
+		],
+		"pretracheal": [
+			"Linfonodi pretracheali (davanti alla trachea)",
+			"Linfonodi pretracheali"
+		],
+		"thyroid_nodes": [
+			"Linfonodi tiroidei (sulla ghiandola tiroidea)",
+			"Linfonodi tiroidei"
+		],
+		"paratracheal_c": [
+			"Linfonodi paratracheali del collo (accanto alla trachea, lungo il nervo laringeo ricorrente)",
+			"Linfonodi paratracheali cervicali"
+		],
+		"jugulodigastric": [
+			"Linfonodo giugulodigastrico (il linfonodo della tonsilla, sotto l’angolo della mandibola)",
+			"Linfonodo giugulodigastrico"
+		],
+		"lat_sup_jugular": [
+			"Linfonodi giugulari laterali superiori (catena cervicale profonda superiore)",
+			"Linfonodi giugulari laterali superiori"
+		],
+		"inf_deep_lat_cervical": [
+			"Linfonodi cervicali laterali profondi inferiori (catena profonda inferiore, con il linfonodo giugulo-omoioideo)",
+			"Linfonodi cervicali laterali profondi inferiori"
+		],
+		"ant_inf_jugular": [
+			"Linfonodi giugulari anteriori inferiori (catena profonda inferiore, davanti alla vena)",
+			"Linfonodi giugulari anteriori inferiori"
+		],
+		"supraclavicular": [
+			"Linfonodi sovraclavicolari (sopra la clavicola; quello sinistro è il linfonodo di Virchow)",
+			"Linfonodi sovraclavicolari"
+		],
+		"retropharyngeal": [
+			"Linfonodi retrofaringei (dietro la faringe, davanti alla colonna)",
+			"Linfonodi retrofaringei"
+		],
+		"parasternal": [
+			"Linfonodi parasternali (accanto allo sterno, lungo i vasi toracici interni; la parte interna della mammella)",
+			"Linfonodi parasternali"
+		],
+		"intercostal": [
+			"Linfonodi intercostali (nella parte posteriore di ogni spazio intercostale)",
+			"Linfonodi intercostali"
+		],
+		"prevertebral": [
+			"Linfonodi prevertebrali (davanti alla colonna toracica)",
+			"Linfonodi prevertebrali"
+		],
+		"sup_diaphragmatic": [
+			"Linfonodi frenici superiori (sulla faccia superiore del diaframma)",
+			"Linfonodi frenici superiori"
+		],
+		"inf_diaphragmatic": [
+			"Linfonodi frenici inferiori (sotto il diaframma, lungo le arterie freniche)",
+			"Linfonodi frenici inferiori"
+		],
+		"brachiocephalic_n": [
+			"Linfonodi brachiocefalici (davanti alle grandi vene sopra il cuore)",
+			"Linfonodi brachiocefalici"
+		],
+		"prepericardial": [
+			"Linfonodi prepericardici (davanti al pericardio, dietro lo sterno)",
+			"Linfonodi prepericardici"
+		],
+		"lat_pericardial": [
+			"Linfonodi pericardici laterali (accanto al pericardio, lungo il nervo frenico)",
+			"Linfonodi pericardici laterali"
+		],
+		"paratracheal_t": [
+			"Linfonodi paratracheali del torace (ai due lati della trachea, sopra la biforcazione)",
+			"Linfonodi paratracheali toracici"
+		],
+		"juxtaoesophageal": [
+			"Linfonodi iuxtaesofagei (lungo l’esofago)",
+			"Linfonodi iuxtaesofagei"
+		],
+		"lig_arteriosum_n": [
+			"Linfonodo del legamento arterioso (sotto l’arco aortico)",
+			"Linfonodo del legamento arterioso"
+		],
+		"azygos_arch_n": [
+			"Linfonodo dell’arco della vena azygos (dove l’azygos si incurva nella vena cava)",
+			"Linfonodo dell’arco della vena azygos"
+		],
+		"sup_tracheobronchial": [
+			"Linfonodi tracheobronchiali superiori (nell’angolo tra la trachea e ciascun bronco)",
+			"Linfonodi tracheobronchiali superiori"
+		],
+		"inf_tracheobronchial": [
+			"Linfonodi tracheobronchiali inferiori (i linfonodi carenali, sotto la biforcazione della trachea)",
+			"Linfonodi tracheobronchiali inferiori"
+		],
+		"intrapulmonary": [
+			"Linfonodi intrapolmonari (dentro i polmoni, lungo i bronchi; neri per la polvere di città negli adulti)",
+			"Linfonodi intrapolmonari"
+		],
+		"precaval": [
+			"Linfonodi precavali (davanti alla vena cava inferiore)",
+			"Linfonodi precavali"
+		],
+		"lat_caval": [
+			"Linfonodi cavali laterali (a destra della vena cava inferiore)",
+			"Linfonodi cavali laterali"
+		],
+		"retrocaval": [
+			"Linfonodi retrocavali (dietro la vena cava inferiore)",
+			"Linfonodi retrocavali"
+		],
+		"intermediate_lumbar": [
+			"Linfonodi lombari intermedi (tra l’aorta e la vena cava)",
+			"Linfonodi lombari intermedi"
+		],
+		"preaortic": [
+			"Linfonodi preaortici (davanti all’aorta, attorno ai suoi rami intestinali)",
+			"Linfonodi preaortici"
+		],
+		"lat_aortic": [
+			"Linfonodi aortici laterali (a sinistra dell’aorta; il testicolo e il rene sinistri)",
+			"Linfonodi aortici laterali"
+		],
+		"retroaortic": [
+			"Linfonodi retroaortici (dietro l’aorta)",
+			"Linfonodi retroaortici"
+		],
+		"inf_epigastric_n": [
+			"Linfonodi epigastrici inferiori (lungo i vasi epigastrici inferiori, nella parte bassa della parete addominale)",
+			"Linfonodi epigastrici inferiori"
+		],
+		"coeliac": [
+			"Linfonodi celiaci (attorno al tronco celiaco; l’ultimo filtro di stomaco, fegato, milza e pancreas)",
+			"Linfonodi celiaci"
+		],
+		"right_gastric_n": [
+			"Linfonodi gastrici destri (lungo la piccola curvatura dello stomaco)",
+			"Linfonodi gastrici destri"
+		],
+		"right_gastroomental_n": [
+			"Linfonodi gastroomentali destri (lungo la grande curvatura dello stomaco)",
+			"Linfonodi gastroomentali destri"
+		],
+		"pyloric": [
+			"Linfonodi pilorici (attorno all’uscita dello stomaco: sovrapilorici, sottopilorici, retropilorici)",
+			"Linfonodi pilorici"
+		],
+		"sup_pancreatic": [
+			"Linfonodi pancreatici superiori (lungo il margine superiore del pancreas, con l’arteria splenica)",
+			"Linfonodi pancreatici superiori"
+		],
+		"inf_pancreatic": [
+			"Linfonodi pancreatici inferiori (lungo il margine inferiore del pancreas)",
+			"Linfonodi pancreatici inferiori"
+		],
+		"sup_pancreaticoduodenal": [
+			"Linfonodi pancreaticoduodenali superiori (tra la testa del pancreas e il duodeno)",
+			"Linfonodi pancreaticoduodenali superiori"
+		],
+		"splenic_n": [
+			"Linfonodi splenici (all’ilo della milza)",
+			"Linfonodi splenici"
+		],
+		"cystic": [
+			"Linfonodo cistico (al collo della colecisti; il punto di repere del chirurgo, il linfonodo di Lund)",
+			"Linfonodo cistico"
+		],
+		"central_sma": [
+			"Linfonodi mesenterici superiori centrali (alla radice del mesentere, attorno all’origine dell’arteria)",
+			"Linfonodi mesenterici superiori centrali"
+		],
+		"juxtaintestinal": [
+			"Linfonodi mesenterici iuxtaintestinali (sparsi nel mesentere vicino all’intestino tenue)",
+			"Linfonodi mesenterici iuxtaintestinali"
+		],
+		"ileocolic": [
+			"Linfonodi ileocolici (lungo l’arteria ileocolica fino al cieco)",
+			"Linfonodi ileocolici"
+		],
+		"precaecal": [
+			"Linfonodi prececali (davanti al cieco)",
+			"Linfonodi prececali"
+		],
+		"retrocaecal": [
+			"Linfonodi retrocecali (dietro il cieco)",
+			"Linfonodi retrocecali"
+		],
+		"appendicular": [
+			"Linfonodi appendicolari (nel mesoappendice)",
+			"Linfonodi appendicolari"
+		],
+		"right_colic_n": [
+			"Linfonodi colici destri (lungo l’arteria colica destra, il colon ascendente)",
+			"Linfonodi colici destri"
+		],
+		"middle_colic_n": [
+			"Linfonodi colici medi (lungo l’arteria colica media, il colon trasverso)",
+			"Linfonodi colici medi"
+		],
+		"paracolic_sma": [
+			"Linfonodi paracolici (lungo il margine interno del colon destro e trasverso)",
+			"Linfonodi paracolici"
+		],
+		"left_colic_n": [
+			"Linfonodi colici sinistri (lungo l’arteria colica sinistra, il colon discendente)",
+			"Linfonodi colici sinistri"
+		],
+		"sigmoid_n": [
+			"Linfonodi sigmoidei (nel mesocolon sigmoideo)",
+			"Linfonodi sigmoidei"
+		],
+		"medial_common_iliac": [
+			"Linfonodi iliaci comuni mediali (nell’angolo tra le due arterie iliache comuni)",
+			"Linfonodi iliaci comuni mediali"
+		],
+		"lateral_common_iliac": [
+			"Linfonodi iliaci comuni laterali (all’esterno delle arterie iliache comuni, sullo psoas)",
+			"Linfonodi iliaci comuni laterali"
+		],
+		"intermediate_common_iliac": [
+			"Linfonodi iliaci comuni intermedi (dietro i vasi iliaci comuni)",
+			"Linfonodi iliaci comuni intermedi"
+		],
+		"subaortic": [
+			"Linfonodi subaortici (appena sotto la biforcazione dell’aorta, al promontorio)",
+			"Linfonodi subaortici"
+		],
+		"median_sacral_n": [
+			"Linfonodi sacrali mediani (lungo l’arteria sacrale mediana, davanti all’osso sacro)",
+			"Linfonodi sacrali mediani"
+		],
+		"medial_external_iliac": [
+			"Linfonodi iliaci esterni mediali (all’interno della vena iliaca esterna)",
+			"Linfonodi iliaci esterni mediali"
+		],
+		"intermediate_external_iliac": [
+			"Linfonodi iliaci esterni intermedi (tra l’arteria e la vena iliaca esterna)",
+			"Linfonodi iliaci esterni intermedi"
+		],
+		"lacunar": [
+			"Linfonodi lacunari (appena all’interno del legamento inguinale; quello mediale è il linfonodo di Cloquet)",
+			"Linfonodi lacunari"
+		],
+		"obturator": [
+			"Linfonodi otturatori (lungo il nervo otturatore, sulla parete laterale della pelvi)",
+			"Linfonodi otturatori"
+		],
+		"sup_gluteal_n": [
+			"Linfonodi glutei superiori (presso l’arteria glutea superiore, nella grande incisura ischiatica)",
+			"Linfonodi glutei superiori"
+		],
+		"inf_gluteal_n": [
+			"Linfonodi glutei inferiori (presso l’arteria glutea inferiore)",
+			"Linfonodi glutei inferiori"
+		],
+		"lat_sacral_n": [
+			"Linfonodi sacrali laterali (lungo le arterie sacrali laterali, accanto ai forami sacrali)",
+			"Linfonodi sacrali laterali"
+		],
+		"prevesical": [
+			"Linfonodi prevescicali (davanti alla vescica)",
+			"Linfonodi prevescicali"
+		],
+		"postvesical": [
+			"Linfonodi retrovescicali (dietro la vescica)",
+			"Linfonodi retrovescicali"
+		],
+		"lat_vesical": [
+			"Linfonodi vescicali laterali (accanto alla vescica)",
+			"Linfonodi vescicali laterali"
+		],
+		"pararectal": [
+			"Linfonodi pararettali (accanto al retto, nel mesoretto)",
+			"Linfonodi pararettali"
+		],
+		"apical_axillary": [
+			"Linfonodi ascellari apicali (l’apice dell’ascella; tutto drena attraverso di loro)",
+			"Linfonodi ascellari apicali"
+		],
+		"central_axillary": [
+			"Linfonodi ascellari centrali (nel grasso dell’ascella; quelli che si possono palpare)",
+			"Linfonodi ascellari centrali"
+		],
+		"lateral_axillary": [
+			"Linfonodi ascellari laterali o omerali (lungo la vena ascellare; il braccio)",
+			"Linfonodi ascellari laterali"
+		],
+		"anterior_axillary": [
+			"Linfonodi ascellari anteriori o pettorali (dietro il grande pettorale; gran parte della mammella)",
+			"Linfonodi ascellari anteriori"
+		],
+		"posterior_axillary": [
+			"Linfonodi ascellari posteriori o sottoscapolari (lungo i vasi sottoscapolari; la schiena)",
+			"Linfonodi ascellari posteriori"
+		],
+		"interpectoral": [
+			"Linfonodi interpettorali (linfonodi di Rotter, tra i due muscoli pettorali)",
+			"Linfonodi interpettorali"
+		],
+		"infraclavicular": [
+			"Linfonodi sottoclavicolari (linfonodi deltopettorali, lungo la vena cefalica sotto la clavicola)",
+			"Linfonodi sottoclavicolari"
+		],
+		"brachial": [
+			"Linfonodi brachiali (lungo i vasi brachiali nel braccio)",
+			"Linfonodi brachiali"
+		],
+		"cubital_n": [
+			"Linfonodi cubitali (profondi, accanto all’arteria brachiale al gomito)",
+			"Linfonodi cubitali"
+		],
+		"supratrochlear": [
+			"Linfonodi sopratrocleari (appena sopra il lato interno del gomito, lungo la vena basilica; la mano e l’avambraccio)",
+			"Linfonodi sopratrocleari"
+		],
+		"superomedial_inguinal": [
+			"Linfonodi inguinali superficiali superomediali (i genitali, il perineo e la parte bassa della parete addominale)",
+			"Linfonodi inguinali superficiali superomediali"
+		],
+		"superolateral_inguinal": [
+			"Linfonodi inguinali superficiali superolaterali (la natica e il lato della parte bassa della parete addominale)",
+			"Linfonodi inguinali superficiali superolaterali"
+		],
+		"inferior_inguinal": [
+			"Linfonodi inguinali superficiali inferiori (lungo la grande safena; la pelle di tutta la gamba)",
+			"Linfonodi inguinali superficiali inferiori"
+		],
+		"proximal_deep_inguinal": [
+			"Linfonodo inguinale profondo prossimale (il più alto, nel canale femorale: il linfonodo di Cloquet)",
+			"Linfonodo inguinale profondo prossimale"
+		],
+		"intermediate_deep_inguinal": [
+			"Linfonodo inguinale profondo intermedio (accanto alla vena femorale)",
+			"Linfonodo inguinale profondo intermedio"
+		],
+		"sup_popliteal": [
+			"Linfonodi poplitei superficiali (dove finisce la piccola safena; il tallone e il margine esterno del piede)",
+			"Linfonodi poplitei superficiali"
+		],
+		"deep_popliteal": [
+			"Linfonodi poplitei profondi (attorno ai vasi poplitei; le parti profonde della gamba)",
+			"Linfonodi poplitei profondi"
+		],
+		"ant_tibial_n": [
+			"Linfonodo tibiale anteriore (sulla membrana interossea, con i vasi tibiali anteriori)",
+			"Linfonodo tibiale anteriore"
+		],
+		"post_tibial_n": [
+			"Linfonodo tibiale posteriore (lungo i vasi tibiali posteriori, nel polpaccio)",
+			"Linfonodo tibiale posteriore"
+		],
+		"fibular_n": [
+			"Linfonodo fibulare (lungo i vasi fibulari)",
+			"Linfonodo fibulare"
+		]
+	},
+	"groups": {
+		"spleen": [
+			"Milza (il filtro del sangue, sotto le costole di sinistra)",
+			"Milza"
+		],
+		"thymus": [
+			"Timo (dietro lo sterno; dove maturano i linfociti T, grande nei bambini)",
+			"Timo"
+		],
+		"tonsil": [
+			"Tonsille palatine (“le tonsille”, in fondo alla gola)",
+			"Tonsille palatine"
+		],
+		"cisterna": [
+			"Cisterna del chilo (il sacco dove si raccoglie la linfa delle gambe e dell’intestino)",
+			"Cisterna del chilo"
+		],
+		"thoracic_duct": [
+			"Dotto toracico (il principale canale linfatico del corpo, sbocca nell’angolo venoso sinistro)",
+			"Dotto toracico"
+		],
+		"right_duct": [
+			"Dotto linfatico destro (il lato destro di testa, braccio e torace, sbocca nell’angolo venoso destro)",
+			"Dotto linfatico destro"
+		],
+		"lumbar_trunks": [
+			"Tronchi lombari (la linfa di gambe, pelvi e reni fino alla cisterna del chilo)",
+			"Tronchi lombari"
+		],
+		"intestinal_trunk": [
+			"Tronco intestinale (linfa lattiginosa ricca di grassi, dall’intestino alla cisterna del chilo)",
+			"Tronco intestinale"
+		],
+		"occipital": [
+			"Linfonodi occipitali (dietro la testa, all’attaccatura dei capelli)",
+			"Linfonodi occipitali"
+		],
+		"mastoid": [
+			"Linfonodi mastoidei (dietro l’orecchio, sulla mastoide)",
+			"Linfonodi mastoidei"
+		],
+		"parotid": [
+			"Linfonodi parotidei (dentro e sopra la ghiandola della guancia davanti all’orecchio)",
+			"Linfonodi parotidei"
+		],
+		"facial": [
+			"Linfonodi facciali (lungo la vena facciale, sulla guancia)",
+			"Linfonodi facciali"
+		],
+		"submental": [
+			"Linfonodi sottomentonieri (sotto il mento: il labbro inferiore, il mento e la punta della lingua)",
+			"Linfonodi sottomentonieri"
+		],
+		"submandibular": [
+			"Linfonodi sottomandibolari (sotto la mandibola: il viso, la bocca e i denti)",
+			"Linfonodi sottomandibolari"
+		],
+		"superficial_cervical": [
+			"Linfonodi cervicali superficiali (lungo la vena giugulare esterna e sulla parte anteriore del collo)",
+			"Linfonodi cervicali superficiali"
+		],
+		"deep_ant_cervical": [
+			"Linfonodi cervicali anteriori profondi (attorno a laringe, tiroide e trachea)",
+			"Linfonodi cervicali anteriori profondi"
+		],
+		"deep_cervical": [
+			"Linfonodi cervicali profondi (la catena lungo la vena giugulare interna; il principale drenaggio del collo)",
+			"Linfonodi cervicali laterali profondi"
+		],
+		"supraclavicular": [
+			"Linfonodi sovraclavicolari (sopra la clavicola; quello sinistro è il linfonodo di Virchow)",
+			"Linfonodi sovraclavicolari"
+		],
+		"retropharyngeal": [
+			"Linfonodi retrofaringei (dietro la faringe, davanti alla colonna)",
+			"Linfonodi retrofaringei"
+		],
+		"parasternal": [
+			"Linfonodi parasternali (accanto allo sterno, lungo i vasi toracici interni; la parte interna della mammella)",
+			"Linfonodi parasternali"
+		],
+		"intercostal": [
+			"Linfonodi intercostali (nella parte posteriore di ogni spazio intercostale)",
+			"Linfonodi intercostali"
+		],
+		"parietal_thoracic": [
+			"Linfonodi della parete toracica (parasternali, intercostali, prevertebrali, frenici)",
+			"Linfonodi parietali del torace"
+		],
+		"diaphragmatic": [
+			"Linfonodi frenici (su entrambe le facce del diaframma)",
+			"Linfonodi frenici"
+		],
+		"mediastinal": [
+			"Linfonodi mediastinici (attorno a cuore, grandi vasi ed esofago)",
+			"Linfonodi mediastinici"
+		],
+		"tracheobronchial": [
+			"Linfonodi tracheobronchiali (alla biforcazione della trachea; i linfonodi ilari)",
+			"Linfonodi tracheobronchiali"
+		],
+		"intrapulmonary": [
+			"Linfonodi intrapolmonari (dentro i polmoni, lungo i bronchi; neri per la polvere di città negli adulti)",
+			"Linfonodi intrapolmonari"
+		],
+		"lumbar": [
+			"Linfonodi lombari (para-aortici: lungo l’aorta e la vena cava)",
+			"Linfonodi lombari"
+		],
+		"inf_epigastric_n": [
+			"Linfonodi epigastrici inferiori (lungo i vasi epigastrici inferiori, nella parte bassa della parete addominale)",
+			"Linfonodi epigastrici inferiori"
+		],
+		"coeliac": [
+			"Linfonodi celiaci (attorno al tronco celiaco; l’ultimo filtro di stomaco, fegato, milza e pancreas)",
+			"Linfonodi celiaci"
+		],
+		"gastric": [
+			"Linfonodi gastrici (lungo le curvature dello stomaco e il piloro)",
+			"Linfonodi gastrici"
+		],
+		"pancreatic": [
+			"Linfonodi pancreatici (lungo il pancreas e l’ansa duodenale)",
+			"Linfonodi pancreatici"
+		],
+		"splenic_n": [
+			"Linfonodi splenici (all’ilo della milza)",
+			"Linfonodi splenici"
+		],
+		"cystic": [
+			"Linfonodo cistico (al collo della colecisti; il punto di repere del chirurgo, il linfonodo di Lund)",
+			"Linfonodo cistico"
+		],
+		"sma_nodes": [
+			"Linfonodi mesenterici superiori (l’intestino tenue e il colon destro)",
+			"Linfonodi mesenterici superiori"
+		],
+		"ima_nodes": [
+			"Linfonodi mesenterici inferiori (il colon sinistro e il sigma)",
+			"Linfonodi mesenterici inferiori"
+		],
+		"common_iliac": [
+			"Linfonodi iliaci comuni (dove la linfa di gamba e pelvi si unisce prima dei linfonodi lombari)",
+			"Linfonodi iliaci comuni"
+		],
+		"external_iliac": [
+			"Linfonodi iliaci esterni (la linfa inguinale profonda nel suo percorso verso l’alto)",
+			"Linfonodi iliaci esterni"
+		],
+		"internal_iliac": [
+			"Linfonodi iliaci interni (gli organi pelvici e la natica)",
+			"Linfonodi iliaci interni"
+		],
+		"visceral_pelvic": [
+			"Linfonodi viscerali pelvici (accanto a vescica e retto)",
+			"Linfonodi viscerali pelvici"
+		],
+		"axillary": [
+			"Linfonodi ascellari (l’ascella: cinque gruppi che drenano braccio, mammella e parete toracica)",
+			"Linfonodi ascellari"
+		],
+		"interpectoral": [
+			"Linfonodi interpettorali (linfonodi di Rotter, tra i due muscoli pettorali)",
+			"Linfonodi interpettorali"
+		],
+		"infraclavicular": [
+			"Linfonodi sottoclavicolari (linfonodi deltopettorali, lungo la vena cefalica sotto la clavicola)",
+			"Linfonodi sottoclavicolari"
+		],
+		"brachial": [
+			"Linfonodi brachiali (lungo i vasi brachiali nel braccio)",
+			"Linfonodi brachiali"
+		],
+		"cubital": [
+			"Linfonodi cubitali (sopra il lato interno del gomito)",
+			"Linfonodi cubitali"
+		],
+		"superficial_inguinal": [
+			"Linfonodi inguinali superficiali (appena sotto la pelle dell’inguine)",
+			"Linfonodi inguinali superficiali"
+		],
+		"deep_inguinal": [
+			"Linfonodi inguinali profondi (accanto alla vena femorale, sotto il legamento inguinale)",
+			"Linfonodi inguinali profondi"
+		],
+		"popliteal": [
+			"Linfonodi poplitei (dietro il ginocchio)",
+			"Linfonodi poplitei"
+		],
+		"leg_nodes": [
+			"Linfonodi della gamba (piccoli linfonodi incostanti lungo i vasi della gamba)",
+			"Linfonodi tibiali anteriori, tibiali posteriori e fibulari"
+		]
+	},
+	"regions": {
+		"organs": "Organi e dotti",
+		"head": "Testa e collo",
+		"torso": "Tronco",
+		"arm": "Braccio",
+		"leg": "Gamba"
+	},
+	"subs": {
+		"lymphoid": "Organi linfoidi",
+		"ducts": "Tronchi e dotti",
+		"headnodes": "Testa",
+		"neck": "Collo",
+		"chest": "Torace",
+		"abdomen": "Addome",
+		"pelvis": "Pelvi",
+		"axilla": "Ascella",
+		"armnodes": "Braccio e gomito",
+		"groin": "Inguine",
+		"legnodes": "Ginocchio e gamba"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Osso parietale destro",
+		"b_parietal_bone_l": "Osso parietale sinistro",
+		"b_frontal_bone": "Osso frontale",
+		"b_occipital_bone": "Osso occipitale",
+		"b_sphenoid_bone": "Osso sfenoide",
+		"b_temporal_bone_r": "Osso temporale destro",
+		"b_ethmoid_bone": "Osso etmoide",
+		"b_inferior_nasal_concha_bone_r": "Cornetto nasale inferiore destro",
+		"b_lacrimal_bone_r": "Osso lacrimale destro",
+		"b_nasal_bone_r": "Osso nasale destro",
+		"b_maxilla_r": "Osso mascellare destro (mascella)",
+		"b_palatine_bone_r": "Osso palatino destro",
+		"b_zygomatic_bone_r": "Osso zigomatico destro (zigomo)",
+		"b_mandible": "Mandibola",
+		"b_hyoid_bone": "Osso ioide",
+		"b_malleus_r": "Martello destro",
+		"b_incus_r": "Incudine destra",
+		"b_stapes_r": "Staffa destra",
+		"b_atlas_c1": "Atlante (C1)",
+		"b_vertebra_c6": "Vertebra C6",
+		"b_vertebra_c3": "Vertebra C3",
+		"b_vertebra_c5": "Vertebra C5",
+		"b_vertebra_c7": "Vertebra C7",
+		"b_vertebra_c4": "Vertebra C4",
+		"b_vertebra_t2": "Vertebra T2",
+		"b_vertebra_t3": "Vertebra T3",
+		"b_vertebra_t4": "Vertebra T4",
+		"b_vertebra_t5": "Vertebra T5",
+		"b_vertebra_t6": "Vertebra T6",
+		"b_vertebra_t7": "Vertebra T7",
+		"b_vertebra_t9": "Vertebra T9",
+		"b_vertebra_t10": "Vertebra T10",
+		"b_vertebra_t11": "Vertebra T11",
+		"b_vertebra_t12": "Vertebra T12",
+		"b_vertebra_t8": "Vertebra T8",
+		"b_vertebra_t1": "Vertebra T1",
+		"b_vertebra_l1": "Vertebra L1",
+		"b_vertebra_l2": "Vertebra L2",
+		"b_vertebra_l4": "Vertebra L4",
+		"b_vertebra_l5": "Vertebra L5",
+		"b_vertebra_l3": "Vertebra L3",
+		"b_coccyx": "Coccige",
+		"b_fifth_rib_r": "5ª costa destra",
+		"b_first_rib_r": "1ª costa destra",
+		"b_fourth_rib_r": "4ª costa destra",
+		"b_second_rib_r": "2ª costa destra",
+		"b_seventh_rib_r": "7ª costa destra",
+		"b_sixth_rib_r": "6ª costa destra",
+		"b_third_rib_r": "3ª costa destra",
+		"b_eleventh_rib_r": "11ª costa destra",
+		"b_twelfth_rib_r": "12ª costa destra",
+		"b_eighth_rib_r": "8ª costa destra",
+		"b_ninth_rib_r": "9ª costa destra",
+		"b_tenth_rib_r": "10ª costa destra",
+		"b_manubrium_of_sternum": "Manubrio dello sterno",
+		"b_xiphoid_process": "Processo xifoideo",
+		"b_body_of_sternum": "Corpo dello sterno",
+		"b_clavicle_r": "Clavicola destra",
+		"b_humerus_r": "Omero destro",
+		"b_patella_r": "Rotula destra",
+		"b_talus_r": "Astragalo destro (talo)",
+		"b_calcaneus_r": "Calcagno destro",
+		"b_navicular_bone_r": "Navicolare destro",
+		"b_cuboid_bone_r": "Cuboide destro",
+		"b_intermediate_cuneiform_bone_r": "Cuneiforme intermedio destro",
+		"b_lateral_cuneiform_bone_r": "Cuneiforme laterale destro",
+		"b_medial_cuneiform_bone_r": "Cuneiforme mediale destro",
+		"b_first_metatarsal_bone_r": "1º metatarso destro (alluce)",
+		"b_fifth_metatarsal_bone_r": "5º metatarso destro (mignolo del piede)",
+		"b_second_metatarsal_bone_r": "2º metatarso destro (2º dito del piede)",
+		"b_third_metatarsal_bone_r": "3º metatarso destro (3º dito del piede)",
+		"b_fourth_metatarsal_bone_r": "4º metatarso destro (4º dito del piede)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Falange distale destra — mignolo del piede",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Falange distale destra — alluce",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Falange distale destra — 4º dito del piede",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Falange distale destra — 2º dito del piede",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Falange distale destra — 3º dito del piede",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Falange media destra — 2º dito del piede",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Falange media destra — 3º dito del piede",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Falange media destra — 4º dito del piede",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Falange media destra — mignolo del piede",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Falange prossimale destra — alluce",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Falange prossimale destra — 2º dito del piede",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Falange prossimale destra — 3º dito del piede",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Falange prossimale destra — 4º dito del piede",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Falange prossimale destra — mignolo del piede",
+		"b_sesamoid_bones_of_foot_r": "Ossa sesamoidi del piede destro",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Falange distale destra — pollice",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Falange distale destra — indice",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Falange distale destra — medio",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Falange distale destra — anulare",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Falange distale destra — mignolo",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Falange media destra — indice",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Falange media destra — medio",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Falange media destra — anulare",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Falange media destra — mignolo",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Falange prossimale destra — pollice",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Falange prossimale destra — indice",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Falange prossimale destra — medio",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Falange prossimale destra — anulare",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Falange prossimale destra — mignolo",
+		"b_first_metacarpal_bone_r": "1º metacarpo destro (pollice)",
+		"b_second_metacarpal_bone_r": "2º metacarpo destro (indice)",
+		"b_third_metacarpal_bone_r": "3º metacarpo destro (medio)",
+		"b_fourth_metacarpal_bone_r": "4º metacarpo destro (anulare)",
+		"b_fifth_metacarpal_bone_r": "5º metacarpo destro (mignolo)",
+		"b_capitate_bone_r": "Capitato destro",
+		"b_hamate_bone_r": "Uncinato destro",
+		"b_lunate_bone_r": "Semilunare destro",
+		"b_pisiform_bone_r": "Pisiforme destro",
+		"b_scaphoid_bone_r": "Scafoide destro",
+		"b_trapezium_bone_r": "Trapezio destro",
+		"b_trapezoid_bone_r": "Trapezoide destro",
+		"b_triquetrum_bone_r": "Piramidale destro",
+		"b_axis_c2": "Epistrofeo (C2, asse)",
+		"b_scapula_r": "Scapola destra",
+		"b_radius_r": "Radio destro",
+		"b_ulna_r": "Ulna destra",
+		"b_femur_r": "Femore destro",
+		"b_hip_bone_r": "Osso dell’anca destro (osso coxale)",
+		"b_tibia_r": "Tibia destra (stinco)",
+		"b_fibula_r": "Fibula destra (perone)",
+		"b_sacrum": "Osso sacro",
+		"b_temporal_bone_l": "Osso temporale sinistro",
+		"b_inferior_nasal_concha_bone_l": "Cornetto nasale inferiore sinistro",
+		"b_lacrimal_bone_l": "Osso lacrimale sinistro",
+		"b_nasal_bone_l": "Osso nasale sinistro",
+		"b_vomer": "Vomere",
+		"b_maxilla_l": "Osso mascellare sinistro (mascella)",
+		"b_palatine_bone_l": "Osso palatino sinistro",
+		"b_zygomatic_bone_l": "Osso zigomatico sinistro (zigomo)",
+		"b_malleus_l": "Martello sinistro",
+		"b_incus_l": "Incudine sinistra",
+		"b_stapes_l": "Staffa sinistra",
+		"b_fifth_rib_l": "5ª costa sinistra",
+		"b_first_rib_l": "1ª costa sinistra",
+		"b_fourth_rib_l": "4ª costa sinistra",
+		"b_second_rib_l": "2ª costa sinistra",
+		"b_seventh_rib_l": "7ª costa sinistra",
+		"b_sixth_rib_l": "6ª costa sinistra",
+		"b_third_rib_l": "3ª costa sinistra",
+		"b_eleventh_rib_l": "11ª costa sinistra",
+		"b_twelfth_rib_l": "12ª costa sinistra",
+		"b_ninth_rib_l": "9ª costa sinistra",
+		"b_tenth_rib_l": "10ª costa sinistra",
+		"b_clavicle_l": "Clavicola sinistra",
+		"b_humerus_l": "Omero sinistro",
+		"b_patella_l": "Rotula sinistra",
+		"b_talus_l": "Astragalo sinistro (talo)",
+		"b_calcaneus_l": "Calcagno sinistro",
+		"b_navicular_bone_l": "Navicolare sinistro",
+		"b_cuboid_bone_l": "Cuboide sinistro",
+		"b_intermediate_cuneiform_bone_l": "Cuneiforme intermedio sinistro",
+		"b_lateral_cuneiform_bone_l": "Cuneiforme laterale sinistro",
+		"b_medial_cuneiform_bone_l": "Cuneiforme mediale sinistro",
+		"b_first_metatarsal_bone_l": "1º metatarso sinistro (alluce)",
+		"b_fifth_metatarsal_bone_l": "5º metatarso sinistro (mignolo del piede)",
+		"b_second_metatarsal_bone_l": "2º metatarso sinistro (2º dito del piede)",
+		"b_third_metatarsal_bone_l": "3º metatarso sinistro (3º dito del piede)",
+		"b_fourth_metatarsal_bone_l": "4º metatarso sinistro (4º dito del piede)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Falange distale sinistra — mignolo del piede",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Falange distale sinistra — alluce",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Falange distale sinistra — 4º dito del piede",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Falange distale sinistra — 2º dito del piede",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Falange distale sinistra — 3º dito del piede",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Falange media sinistra — 2º dito del piede",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Falange media sinistra — 3º dito del piede",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Falange media sinistra — 4º dito del piede",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Falange media sinistra — mignolo del piede",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Falange prossimale sinistra — alluce",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Falange prossimale sinistra — 2º dito del piede",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Falange prossimale sinistra — 3º dito del piede",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Falange prossimale sinistra — 4º dito del piede",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Falange prossimale sinistra — mignolo del piede",
+		"b_sesamoid_bones_of_foot_l": "Ossa sesamoidi del piede sinistro",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Falange distale sinistra — pollice",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Falange distale sinistra — indice",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Falange distale sinistra — medio",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Falange distale sinistra — anulare",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Falange distale sinistra — mignolo",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Falange media sinistra — indice",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Falange media sinistra — medio",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Falange media sinistra — anulare",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Falange media sinistra — mignolo",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Falange prossimale sinistra — pollice",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Falange prossimale sinistra — indice",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Falange prossimale sinistra — medio",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Falange prossimale sinistra — anulare",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Falange prossimale sinistra — mignolo",
+		"b_first_metacarpal_bone_l": "1º metacarpo sinistro (pollice)",
+		"b_second_metacarpal_bone_l": "2º metacarpo sinistro (indice)",
+		"b_third_metacarpal_bone_l": "3º metacarpo sinistro (medio)",
+		"b_fourth_metacarpal_bone_l": "4º metacarpo sinistro (anulare)",
+		"b_fifth_metacarpal_bone_l": "5º metacarpo sinistro (mignolo)",
+		"b_capitate_bone_l": "Capitato sinistro",
+		"b_hamate_bone_l": "Uncinato sinistro",
+		"b_lunate_bone_l": "Semilunare sinistro",
+		"b_pisiform_bone_l": "Pisiforme sinistro",
+		"b_scaphoid_bone_l": "Scafoide sinistro",
+		"b_trapezium_bone_l": "Trapezio sinistro",
+		"b_trapezoid_bone_l": "Trapezoide sinistro",
+		"b_triquetrum_bone_l": "Piramidale sinistro",
+		"b_scapula_l": "Scapola sinistra",
+		"b_radius_l": "Radio sinistro",
+		"b_ulna_l": "Ulna sinistra",
+		"b_femur_l": "Femore sinistro",
+		"b_hip_bone_l": "Osso dell’anca sinistro (osso coxale)",
+		"b_tibia_l": "Tibia sinistra (stinco)",
+		"b_fibula_l": "Fibula sinistra (perone)",
+		"b_eighth_rib_l": "8ª costa sinistra",
+		"lung_r": "Polmone destro",
+		"lung_l": "Polmone sinistro",
+		"trachea": "Trachea",
+		"oesophagus": "Esofago",
+		"stomach": "Stomaco",
+		"duodenum": "Duodeno",
+		"jejunum": "Intestino tenue",
+		"colon": "Colon",
+		"liver": "Fegato",
+		"gallbladder": "Cistifellea",
+		"pancreas": "Pancreas",
+		"kidney_l": "Rene sinistro",
+		"kidney_r": "Rene destro",
+		"bladder": "Vescica urinaria",
+		"thyroid": "Ghiandola tiroidea",
+		"parotid_gland_l": "Ghiandola parotide sinistra",
+		"parotid_gland_r": "Ghiandola parotide destra",
+		"submandibular_gland_l": "Ghiandola sottomandibolare sinistra",
+		"submandibular_gland_r": "Ghiandola sottomandibolare destra",
+		"aorta": "Aorta",
+		"vena_cava": "Vena cava",
+		"brachiocephalic_v": "Vena brachiocefalica",
+		"ijv_l": "Vena giugulare interna sinistra",
+		"ijv_r": "Vena giugulare interna destra",
+		"carotid": "Arteria carotide comune",
+		"subclavian_a": "Arteria succlavia",
+		"axillary_v_l": "Vasi ascellari sinistri",
+		"axillary_v_r": "Vasi ascellari destri",
+		"azygos": "Vena azygos",
+		"iliac_l": "Vasi iliaci sinistri",
+		"iliac_r": "Vasi iliaci destri",
+		"femoral_l": "Vasi femorali sinistri",
+		"femoral_r": "Vasi femorali destri",
+		"popliteal_l": "Arteria poplitea sinistra",
+		"popliteal_r": "Arteria poplitea destra",
+		"t_lower_canine_l": "Canino inferiore sinistro",
+		"t_lower_canine_r": "Canino inferiore destro",
+		"t_lower_first_molar_tooth_l": "Primo molare inferiore sinistro",
+		"t_lower_first_molar_tooth_r": "Primo molare inferiore destro",
+		"t_lower_first_premolar_l": "Primo premolare inferiore sinistro",
+		"t_lower_first_premolar_r": "Primo premolare inferiore destro",
+		"t_lower_lateral_incisor_l": "Incisivo laterale inferiore sinistro",
+		"t_lower_lateral_incisor_r": "Incisivo laterale inferiore destro",
+		"t_lower_medial_incisor_l": "Incisivo centrale inferiore sinistro",
+		"t_lower_medial_incisor_r": "Incisivo centrale inferiore destro",
+		"t_lower_second_molar_tooth_l": "Secondo molare inferiore sinistro",
+		"t_lower_second_molar_tooth_r": "Secondo molare inferiore destro",
+		"t_lower_second_premolar_l": "Secondo premolare inferiore sinistro",
+		"t_lower_second_premolar_r": "Secondo premolare inferiore destro",
+		"t_upper_canine_l": "Canino superiore sinistro",
+		"t_upper_canine_r": "Canino superiore destro",
+		"t_upper_first_molar_tooth_l": "Primo molare superiore sinistro",
+		"t_upper_first_molar_tooth_r": "Primo molare superiore destro",
+		"t_upper_first_premolar_l": "Primo premolare superiore sinistro",
+		"t_upper_first_premolar_r": "Primo premolare superiore destro",
+		"t_upper_lateral_incisor_l": "Incisivo laterale superiore sinistro",
+		"t_upper_lateral_incisor_r": "Incisivo laterale superiore destro",
+		"t_upper_medial_incisor_l": "Incisivo centrale superiore sinistro",
+		"t_upper_medial_incisor_r": "Incisivo centrale superiore destro",
+		"t_upper_second_molar_tooth_l": "Secondo molare superiore sinistro",
+		"t_upper_second_molar_tooth_r": "Secondo molare superiore destro",
+		"t_upper_second_premolar_l": "Secondo premolare superiore sinistro",
+		"t_upper_second_premolar_r": "Secondo premolare superiore destro"
+	},
+	"notes": {
+		"spleen": {
+			"role": "Il più grande organo linfoide, grande come un pugno, sotto le costole sinistre dalla 9ª all’11ª, dietro lo stomaco. La sua polpa rossa filtra il sangue, eliminando i globuli rossi vecchi e i batteri; la sua polpa bianca avvia le risposte immunitarie contro i germi presenti nel sangue. La linfa non la attraversa: non ha vasi linfatici in entrata (afferenti).",
+			"injury": "Si ingrossa nella mononucleosi infettiva (“malattia del bacio”), nella malaria, nella leucemia e nell’ipertensione portale, e allora si può palpare sotto le costole sinistre. Fragile e ricca di sangue, è l’organo che si rompe più spesso nei traumi addominali chiusi. La sua asportazione lascia per tutta la vita il rischio di un’infezione fulminante da batteri capsulati (pneumococco, meningococco), per cui si somministrano vaccini."
+		},
+		"thymus": {
+			"role": "Ghiandola a due lobi dietro la parte alta dello sterno, davanti ai grossi vasi. Qui i linfociti immaturi provenienti dal midollo osseo maturano in linfociti T, e quelli che attaccherebbero i tessuti dell’organismo stesso vengono eliminati. È più grande alla pubertà; poi si riduce e si trasforma in grasso.",
+			"injury": "Assente o piccolo nella sindrome di DiGeorge (troppo pochi linfociti T). I timomi (tumori del timo) e l’iperplasia timica sono associati alla miastenia gravis, che l’asportazione del timo può migliorare. Nei lattanti può dare un’ombra normale a forma di “vela” nella radiografia del torace."
+		},
+		"tonsil": {
+			"role": "Due masse di tessuto linfoide, una per lato in fondo alla bocca, tra i pilastri palatini. Sono la parte più grande dell’anello di Waldeyer, insieme alla tonsilla faringea (adenoidi), alle tonsille tubariche e alla tonsilla linguale. Campionano ciò che viene respirato e deglutito e avviano le risposte immunitarie contro di esso.",
+			"injury": "Tonsillite: mal di gola, febbre e un linfonodo giugulodigastrico gonfio e dolente. Il flemmone peritonsillare (ascesso peritonsillare) è una raccolta di pus accanto alla tonsilla. La tonsillectomia si esegue per infezioni ripetute o apnea del sonno; il sanguinamento successivo proviene di solito dal ramo tonsillare dell’arteria facciale o dalla vena palatina esterna."
+		},
+		"cisterna": {
+			"receives": "I due tronchi lombari (entrambe le gambe, la pelvi, i reni e le pareti posteriore e laterali dell’addome) e il tronco intestinale (il tubo digerente, il fegato, la milza e il pancreas; dopo un pasto porta chilo lattiginoso, ricco di grassi).",
+			"to": "Si restringe e continua nel dotto toracico, che porta la sua linfa verso l’alto attraverso lo iato aortico del diaframma.",
+			"injury": "Davanti a L1–L2, a destra dell’aorta e dietro il pilastro destro del diaframma; spesso è un plesso di vasi più che un sacco unico. Una lesione durante un intervento chirurgico fa fuoriuscire chilo nell’addome (ascite chilosa). Disegnata qui in base alle descrizioni dei libri di testo; il modello Z-Anatomy non la comprende."
+		},
+		"thoracic_duct": {
+			"receives": "La cisterna del chilo (tutto ciò che sta sotto il diaframma), poi, lungo la salita, i linfonodi intercostali posteriori e il tronco broncomediastinico sinistro, e al suo termine i tronchi giugulare e succlavio sinistri: tre quarti della linfa del corpo.",
+			"to": "Sbocca nell’angolo venoso sinistro, dove la vena giugulare interna e la vena succlavia sinistre si uniscono a formare la vena brachiocefalica sinistra.",
+			"injury": "Sale tra l’aorta e la vena azygos dietro l’esofago, passa a sinistra all’altezza di T5 circa e forma un arco sopra l’arteria succlavia sinistra alla radice del collo. Una lesione durante la chirurgia toracica o una ferita da taglio fa fuoriuscire chilo nella cavità pleurica (chilotorace). Il percorso disegnato segue i punti di riferimento dei libri di testo sull’aorta, sulla vena azygos e sull’esofago del modello."
+		},
+		"right_duct": {
+			"receives": "I tronchi giugulare, succlavio e broncomediastinico destri: il lato destro di testa e collo, il braccio destro, la parete toracica e il polmone destri, e la faccia superiore del fegato. Circa un quarto della linfa del corpo.",
+			"to": "Sbocca nell’angolo venoso destro, dove si uniscono la vena giugulare interna e la vena succlavia destre. Spesso i tre tronchi sboccano separatamente nelle vene, e il dotto è lungo solo un centimetro circa o manca.",
+			"injury": "Disegnato qui come un breve tubo all’angolo venoso destro; il modello Z-Anatomy non lo comprende."
+		},
+		"lumbar_trunks": {
+			"receives": "I linfonodi aortici laterali e cavali laterali (lombari): le gambe, la pelvi, i reni, le ghiandole surrenali, i testicoli o le ovaie e la parete addominale profonda, con la linfa già filtrata dalle catene inguinali, iliache e lombari.",
+			"to": "La cisterna del chilo; il tronco sinistro passa dietro l’aorta per raggiungerla.",
+			"injury": "Disegnati qui dai linfonodi lombari più bassi fino alla cisterna del chilo; il modello Z-Anatomy non ha vasi linfatici."
+		},
+		"intestinal_trunk": {
+			"receives": "I linfonodi preaortici (celiaci, mesenterici superiori e inferiori): lo stomaco, l’intestino, il fegato, la milza e il pancreas. Dopo un pasto grasso la sua linfa diventa bianca di chilo (il grasso assorbito dai vasi chiliferi dell’intestino tenue).",
+			"to": "La cisterna del chilo.",
+			"injury": "Di solito un solo tronco, a volte più di uno. Disegnato qui dai linfonodi celiaci fino alla cisterna del chilo; il modello Z-Anatomy non ha vasi linfatici."
+		},
+		"occipital": {
+			"receives": "La parte posteriore del cuoio capelluto.",
+			"to": "La catena cervicale profonda (la sua parte alta, attraverso i linfonodi accessori).",
+			"injury": "Si gonfiano nelle infezioni del cuoio capelluto (pidocchi, impetigine) e nella rosolia, di cui sono un segno classico."
+		},
+		"mastoid": {
+			"receives": "Il cuoio capelluto dietro e sopra l’orecchio, la faccia posteriore del padiglione auricolare e il condotto uditivo esterno.",
+			"to": "La catena cervicale profonda.",
+			"injury": "Detti anche linfonodi retroauricolari; si gonfiano dietro l’orecchio nella rosolia e nelle infezioni del cuoio capelluto."
+		},
+		"parotid": {
+			"receives": "La fronte e la tempia, le palpebre e la congiuntiva, il padiglione auricolare, la radice del naso e le guance; quelli profondi anche il condotto uditivo esterno, l’orecchio medio e la stessa ghiandola parotide.",
+			"to": "La catena cervicale profonda, soprattutto la regione giugulodigastrica.",
+			"injury": "Un linfonodo preauricolare gonfio insieme a un occhio rosso fa pensare a una congiuntivite virale o da clamidia. Un tumore nei linfonodi parotidei deriva spesso dalla diffusione di un tumore della pelle del cuoio capelluto o del viso."
+		},
+		"sup_parotid": {
+			"receives": "La fronte, la tempia, le palpebre, il padiglione auricolare e il lato del naso.",
+			"to": "I linfonodi parotidei profondi e la catena cervicale profonda."
+		},
+		"preauricular": {
+			"receives": "Le palpebre, la congiuntiva, la tempia e la parte anteriore del padiglione auricolare.",
+			"to": "La catena cervicale profonda."
+		},
+		"infraauricular": {
+			"receives": "Il lobo dell’orecchio, la ghiandola parotide e la guancia.",
+			"to": "La catena cervicale profonda."
+		},
+		"intraparotid": {
+			"receives": "La ghiandola parotide, il condotto uditivo esterno, l’orecchio medio e le palpebre.",
+			"to": "La catena cervicale profonda."
+		},
+		"facial": {
+			"receives": "Le palpebre, il naso, le guance, le labbra e la mucosa della guancia e delle gengive.",
+			"to": "I linfonodi sottomandibolari.",
+			"injury": "Linfonodi piccoli e incostanti lungo la vena facciale; il buccinatore e il mandibolare si possono palpare quando sono infiammati per un’infezione dentaria o cutanea."
+		},
+		"nasolabial": {
+			"receives": "Il lato del naso e il labbro superiore.",
+			"to": "I linfonodi sottomandibolari."
+		},
+		"buccinator": {
+			"receives": "La guancia e la mucosa che la riveste all’interno.",
+			"to": "I linfonodi sottomandibolari."
+		},
+		"mandibular": {
+			"receives": "La guancia, le labbra e le gengive.",
+			"to": "I linfonodi sottomandibolari."
+		},
+		"submental": {
+			"receives": "Il mento, la parte centrale del labbro inferiore, la punta della lingua, il pavimento della bocca e gli incisivi inferiori.",
+			"to": "I linfonodi sottomandibolari e il linfonodo giugulo-omoioideo della catena cervicale profonda.",
+			"injury": "Livello IA del collo. Si controllano nei tumori del labbro e della punta della lingua; si gonfiano quando i denti anteriori inferiori sono infetti."
+		},
+		"submandibular": {
+			"receives": "Il viso attraverso i linfonodi facciali, il naso e i seni paranasali, le guance, il labbro superiore e i lati del labbro inferiore, le gengive e la maggior parte dei denti, i margini dei due terzi anteriori della lingua, il pavimento della bocca e la stessa ghiandola sottomandibolare.",
+			"to": "La catena cervicale profonda (linfonodi giugulodigastrico e giugulo-omoioideo).",
+			"injury": "Livello IB. I linfonodi che si gonfiano più spesso in un’infezione dentaria; uno duro può essere un segno di tumore della bocca."
+		},
+		"superficial_cervical": {
+			"receives": "La pelle del collo, il lobo dell’orecchio e la regione parotidea.",
+			"to": "La catena cervicale profonda.",
+			"injury": "Appena sotto la pelle: quelli anteriori lungo la vena giugulare anteriore, quelli laterali lungo la vena giugulare esterna sullo sternocleidomastoideo, dove si palpano facilmente."
+		},
+		"sup_ant_cervical": {
+			"receives": "La pelle della parte anteriore del collo.",
+			"to": "La catena cervicale profonda e i linfonodi cervicali anteriori profondi."
+		},
+		"sup_lat_cervical": {
+			"receives": "Il lobo dell’orecchio, la regione parotidea e la pelle sopra lo sternocleidomastoideo.",
+			"to": "La catena cervicale profonda."
+		},
+		"deep_ant_cervical": {
+			"receives": "La laringe, la ghiandola tiroidea, la trachea e la parte alta dell’esofago.",
+			"to": "La catena cervicale profonda; quelli più bassi anche i linfonodi mediastinici.",
+			"injury": "Livello VI, il compartimento centrale. I linfonodi pretracheali e paratracheali (del nervo laringeo ricorrente) sono la prima stazione del tumore della tiroide e spesso vengono asportati con la tiroide; un linfonodo delfico (prelaringeo) ingrossato, sulla membrana cricotiroidea, può essere un segno di tumore della tiroide o della laringe."
+		},
+		"pretracheal": {
+			"receives": "La ghiandola tiroidea, la laringe e la trachea.",
+			"to": "La catena cervicale profonda e i linfonodi mediastinici."
+		},
+		"thyroid_nodes": {
+			"receives": "La ghiandola tiroidea.",
+			"to": "La catena cervicale profonda."
+		},
+		"paratracheal_c": {
+			"receives": "La tiroide, la trachea, la laringe e l’esofago.",
+			"to": "La catena cervicale profonda e i linfonodi mediastinici."
+		},
+		"deep_cervical": {
+			"receives": "Tutti gli altri linfonodi della testa e del collo. Alcuni organi drenano anche direttamente qui: la tonsilla, la lingua, la faringe e il naso nel gruppo superiore; la tiroide, la laringe, la trachea e la parte posteriore del cuoio capelluto nel gruppo inferiore.",
+			"to": "Il tronco giugulare, che confluisce nel dotto toracico a sinistra e nel dotto linfatico destro (o direttamente nell’angolo venoso) a destra.",
+			"injury": "Livelli II–IV, lungo la vena giugulare interna sotto lo sternocleidomastoideo: la catena asportata in uno svuotamento laterocervicale. Il linfonodo giugulodigastrico (livello II) si gonfia nella tonsillite e nel tumore della lingua; il giugulo-omoioideo (livello III/IV) nel tumore della punta della lingua."
+		},
+		"jugulodigastric": {
+			"receives": "La tonsilla palatina, la parte posteriore della lingua e la faringe, e la linfa del viso e della bocca trasmessa dai linfonodi sottomandibolari.",
+			"to": "Scende lungo la catena cervicale profonda fino al tronco giugulare.",
+			"injury": "Il “linfonodo della tonsilla”, appena sotto l’angolo della mandibola, dove il ventre posteriore del digastrico incrocia la vena giugulare interna: uno dei linfonodi più grandi del collo, e quello che si gonfia con il mal di gola."
+		},
+		"lat_sup_jugular": {
+			"receives": "I linfonodi parotidei, occipitali, mastoidei e retrofaringei; il naso, la faringe e l’orecchio.",
+			"to": "I linfonodi cervicali laterali profondi inferiori."
+		},
+		"inf_deep_lat_cervical": {
+			"receives": "I linfonodi cervicali profondi superiori, la laringe, la tiroide e la trachea e, attraverso il linfonodo giugulo-omoioideo, la lingua.",
+			"to": "Il tronco giugulare.",
+			"injury": "I linfonodi sovraclavicolari (scalenici) fanno parte di questo gruppo. Il linfonodo giugulo-omoioideo si trova dove l’omoioideo incrocia la vena giugulare interna."
+		},
+		"ant_inf_jugular": {
+			"receives": "La tiroide, la laringe e i linfonodi cervicali profondi superiori.",
+			"to": "Il tronco giugulare."
+		},
+		"supraclavicular": {
+			"receives": "La parte bassa della catena cervicale profonda e i linfonodi ascellari apicali. Quelli di sinistra si trovano al termine del dotto toracico, perciò possono ricevere linfa dall’addome e dal torace.",
+			"to": "I tronchi giugulare e succlavio, verso gli angoli venosi.",
+			"injury": "Livelli IV e V. Un linfonodo sovraclavicolare sinistro ingrossato (linfonodo di Virchow; segno di Troisier) può essere il primo segno di un tumore dello stomaco o di un altro tumore addominale, risalito lungo il dotto toracico; uno destro ingrossato fa pensare piuttosto a un tumore del polmone o dell’esofago."
+		},
+		"retropharyngeal": {
+			"receives": "La rinofaringe, la parte posteriore del naso e i seni paranasali, la tuba uditiva e l’orecchio medio, il palato molle e la parte alta della faringe.",
+			"to": "La parte alta della catena cervicale profonda.",
+			"injury": "Tra la faringe e la fascia prevertebrale, davanti a C1–C3. Nei bambini piccoli possono formare un ascesso dopo un’infezione della gola (ascesso retrofaringeo: rigidità del collo, perdita di saliva dalla bocca, un rigonfiamento in fondo alla gola); si riducono con l’età, quindi gli adulti ne soffrono raramente."
+		},
+		"parasternal": {
+			"receives": "La parte interna della mammella, la parete toracica anteriore e la parte alta della parete addominale, la faccia superiore del fegato e il diaframma.",
+			"to": "Il tronco broncomediastinico, verso il dotto toracico o il dotto linfatico destro.",
+			"injury": "Detti anche linfonodi mammari interni: uno o due in ogni spazio intercostale accanto allo sterno, lungo i vasi toracici interni. Il tumore della mammella dei quadranti interni può diffondersi qui, dove i linfonodi non si possono palpare all’esame obiettivo."
+		},
+		"intercostal": {
+			"receives": "La parte posteriore e laterale della parete toracica e la pleura parietale.",
+			"to": "Quelli superiori nel dotto toracico (a sinistra) o nel dotto linfatico destro (a destra); quelli inferiori scendono fino alla cisterna del chilo.",
+			"injury": "Presso le teste delle costole, accanto alle vertebre."
+		},
+		"parietal_thoracic": {
+			"receives": "La parete toracica, il diaframma e la pleura parietale.",
+			"to": "I tronchi broncomediastinici e il dotto toracico."
+		},
+		"prevertebral": {
+			"receives": "La colonna vertebrale e la parte posteriore della parete toracica.",
+			"to": "Il dotto toracico."
+		},
+		"diaphragmatic": {
+			"receives": "Il diaframma, il pericardio, la faccia superiore del fegato e la parte bassa della pleura.",
+			"to": "I linfonodi parasternali, mediastinici e lombari.",
+			"injury": "Quelli superiori (frenici), in tre gruppi sulla faccia toracica; quelli inferiori, sotto, lungo le arterie freniche inferiori."
+		},
+		"sup_diaphragmatic": {
+			"receives": "Il diaframma, il pericardio e la faccia superiore del fegato.",
+			"to": "I linfonodi parasternali e mediastinici."
+		},
+		"inf_diaphragmatic": {
+			"receives": "La faccia inferiore del diaframma e la parte posteriore del fegato.",
+			"to": "I linfonodi lombari (aortici laterali)."
+		},
+		"mediastinal": {
+			"receives": "Il cuore e il pericardio, il timo, l’esofago, la trachea e, attraverso i linfonodi tracheobronchiali, i polmoni.",
+			"to": "I tronchi broncomediastinici, verso il dotto toracico a sinistra e il dotto linfatico destro a destra.",
+			"injury": "I linfonodi valutati per la stadiazione alla TC del torace (stazioni 1–9 della mappa linfonodale internazionale del tumore del polmone). Si ingrossano nel tumore del polmone, nel linfoma, nella sarcoidosi e nella tubercolosi; possono comprimere il nervo laringeo ricorrente (raucedine) o la vena cava superiore."
+		},
+		"brachiocephalic_n": {
+			"receives": "Il timo, la tiroide, il pericardio e la parte anteriore del cuore.",
+			"to": "I tronchi broncomediastinici."
+		},
+		"prepericardial": {
+			"receives": "La parte anteriore del pericardio e il diaframma.",
+			"to": "I linfonodi brachiocefalici e i linfonodi parasternali."
+		},
+		"lat_pericardial": {
+			"receives": "I lati del pericardio e il diaframma.",
+			"to": "I linfonodi brachiocefalici e tracheobronchiali."
+		},
+		"paratracheal_t": {
+			"receives": "I linfonodi tracheobronchiali, la trachea e l’esofago.",
+			"to": "I tronchi broncomediastinici.",
+			"injury": "Stazioni 2 e 4 della mappa del tumore del polmone, campionate con un ago attraverso la parete delle vie aeree durante la broncoscopia con ecografia endobronchiale (EBUS)."
+		},
+		"juxtaoesophageal": {
+			"receives": "L’esofago e la parte posteriore del pericardio.",
+			"to": "Il dotto toracico e i linfonodi tracheobronchiali.",
+			"injury": "Il tumore dell’esofago si diffonde lungo questa catena in entrambe le direzioni, verso il collo e verso i linfonodi celiaci."
+		},
+		"lig_arteriosum_n": {
+			"receives": "La regione dell’arco aortico e il polmone sinistro.",
+			"to": "I linfonodi paratracheali sinistri.",
+			"injury": "Stazione 5 (finestra aorto-polmonare) della mappa del tumore del polmone; un tumore in questa sede può danneggiare il nervo laringeo ricorrente sinistro, che passa a uncino sotto l’arco aortico (raucedine)."
+		},
+		"azygos_arch_n": {
+			"receives": "Il polmone destro e la trachea.",
+			"to": "I linfonodi paratracheali destri.",
+			"injury": "Un linfonodo paratracheale destro (stazione 4R) presso l’arco della vena azygos; il “linfonodo dell’azygos”, che quando è ingrossato si vede nell’angolo tracheobronchiale destro in una radiografia."
+		},
+		"tracheobronchial": {
+			"receives": "I polmoni attraverso i linfonodi intrapolmonari e broncopolmonari (ilari), i bronchi, la trachea, il cuore e l’esofago.",
+			"to": "I linfonodi paratracheali e i tronchi broncomediastinici.",
+			"injury": "I linfonodi ilari e carenali visibili alla radiografia e alla TC del torace: ingrossati da entrambi i lati nella sarcoidosi e nel linfoma, da un solo lato nel tumore del polmone e nella tubercolosi. Neri di carbone negli abitanti delle città e nei fumatori."
+		},
+		"sup_tracheobronchial": {
+			"receives": "I linfonodi broncopolmonari (ilari) e i bronchi.",
+			"to": "I linfonodi paratracheali.",
+			"injury": "Stazioni 10 e 4 della mappa del tumore del polmone: nell’angolo tra la trachea e ciascun bronco principale."
+		},
+		"inf_tracheobronchial": {
+			"receives": "Entrambi i polmoni, la parte bassa della trachea, l’esofago e il cuore.",
+			"to": "Soprattutto i linfonodi paratracheali destri, per cui la linfa della parte inferiore del polmone sinistro passa sul lato destro.",
+			"injury": "I linfonodi sottocarenali (stazione 7) sotto la biforcazione della trachea, campionati con un ago durante la broncoscopia; quando sono ingrossati, allargano l’angolo della biforcazione in una radiografia."
+		},
+		"intrapulmonary": {
+			"receives": "Il tessuto polmonare e i bronchi segmentali.",
+			"to": "I linfonodi broncopolmonari (ilari) alla radice del polmone, poi i linfonodi tracheobronchiali.",
+			"injury": "Lungo i bronchi all’interno del polmone (stazioni 11–14). Il carbone inalato con l’aria di città e con il fumo finisce qui, per cui all’autopsia i polmoni degli adulti mostrano linfonodi neri."
+		},
+		"lumbar": {
+			"receives": "I linfonodi iliaci comuni (quindi entrambe le gambe e la pelvi), i reni, le ghiandole surrenali, i testicoli o le ovaie, le tube uterine e il fondo dell’utero, e le pareti posteriore e laterali dell’addome.",
+			"to": "I tronchi lombari destro e sinistro, verso la cisterna del chilo.",
+			"injury": "I linfonodi para-aortici e paracavali valutati per la stadiazione alla TC nel tumore del testicolo, che si diffonde qui e non all’inguine perché il testicolo è disceso dalla regione lombare con i suoi vasi. Tre catene: destra (cavale), intermedia e sinistra (aortica)."
+		},
+		"precaval": {
+			"receives": "Il lato destro della pelvi, il rene destro e il testicolo o l’ovaio destro.",
+			"to": "Il tronco lombare destro."
+		},
+		"lat_caval": {
+			"receives": "I linfonodi iliaci comuni destri, il rene, la ghiandola surrenale e il testicolo o l’ovaio destri.",
+			"to": "Il tronco lombare destro."
+		},
+		"retrocaval": {
+			"receives": "Il lato destro della parete posteriore dell’addome e i linfonodi iliaci comuni destri.",
+			"to": "Il tronco lombare destro."
+		},
+		"intermediate_lumbar": {
+			"receives": "Linfa da entrambi i lati, che passa tra la catena destra (cavale) e quella sinistra (aortica).",
+			"to": "Entrambi i tronchi lombari.",
+			"injury": "I linfonodi “interaortocavali”, la prima stazione del tumore del testicolo destro."
+		},
+		"preaortic": {
+			"receives": "I linfonodi celiaci, mesenterici superiori e inferiori: il tubo digerente dallo stomaco alla parte alta del retto, e il fegato, la milza e il pancreas.",
+			"to": "Il tronco intestinale."
+		},
+		"lat_aortic": {
+			"receives": "I linfonodi iliaci comuni sinistri, il rene, la ghiandola surrenale e il testicolo o l’ovaio sinistri, e la parte sinistra della parete posteriore dell’addome.",
+			"to": "Il tronco lombare sinistro.",
+			"injury": "La prima stazione del tumore del testicolo sinistro, all’altezza della vena renale sinistra, dove termina la vena testicolare."
+		},
+		"retroaortic": {
+			"receives": "La parete posteriore dell’addome.",
+			"to": "Il tronco lombare sinistro."
+		},
+		"inf_epigastric_n": {
+			"receives": "La parte bassa della parete addominale anteriore, attorno ai vasi epigastrici inferiori.",
+			"to": "I linfonodi iliaci esterni."
+		},
+		"coeliac": {
+			"receives": "Lo stomaco (attraverso i linfonodi gastrici), il fegato e la cistifellea (linfonodi epatici), la milza e il pancreas (linfonodi splenici e pancreatici) e la prima porzione del duodeno.",
+			"to": "Il tronco intestinale, verso la cisterna del chilo.",
+			"injury": "Attorno al tronco celiaco, all’altezza di T12: l’ultimo filtro dell’intestino anteriore, controllato nella stadiazione dei tumori dello stomaco e del pancreas. La loro linfa raggiunge il dotto toracico: ecco perché un tumore dello stomaco può comparire nel linfonodo sovraclavicolare sinistro (di Virchow)."
+		},
+		"gastric": {
+			"receives": "Lo stomaco: la piccola curvatura verso i linfonodi gastrici destri e sinistri, la grande curvatura verso i linfonodi gastroomentali, il piloro verso i linfonodi pilorici.",
+			"to": "I linfonodi celiaci.",
+			"injury": "Il tumore dello stomaco si diffonde prima a questi. I chirurghi li numerano come “stazioni” (un sistema giapponese) e li asportano insieme allo stomaco."
+		},
+		"right_gastric_n": {
+			"receives": "La porzione pilorica della piccola curvatura.",
+			"to": "I linfonodi epatici e celiaci."
+		},
+		"right_gastroomental_n": {
+			"receives": "La metà destra della grande curvatura e il grande omento.",
+			"to": "I linfonodi pilorici e celiaci."
+		},
+		"pyloric": {
+			"receives": "Il piloro, la prima porzione del duodeno e la testa del pancreas.",
+			"to": "I linfonodi epatici e celiaci."
+		},
+		"pancreatic": {
+			"receives": "Il pancreas e, attraverso i linfonodi pancreaticoduodenali, il duodeno.",
+			"to": "I linfonodi celiaci e mesenterici superiori.",
+			"injury": "Quando il tumore del pancreas viene scoperto, spesso li ha già raggiunti: uno dei motivi per cui è così difficile da curare."
+		},
+		"sup_pancreatic": {
+			"receives": "Il corpo e la coda del pancreas e la parte alta dello stomaco.",
+			"to": "I linfonodi celiaci."
+		},
+		"inf_pancreatic": {
+			"receives": "La parte inferiore del pancreas e il duodeno.",
+			"to": "I linfonodi mesenterici superiori."
+		},
+		"sup_pancreaticoduodenal": {
+			"receives": "La testa del pancreas e il duodeno.",
+			"to": "I linfonodi epatici e celiaci."
+		},
+		"splenic_n": {
+			"receives": "La milza, la coda del pancreas e il fondo dello stomaco.",
+			"to": "I linfonodi celiaci, lungo l’arteria splenica."
+		},
+		"cystic": {
+			"receives": "La cistifellea.",
+			"to": "I linfonodi epatici e i linfonodi celiaci.",
+			"injury": "Un punto di repere nel triangolo di Calot: l’arteria cistica gli passa vicino, perciò i chirurghi lo cercano durante l’asportazione della cistifellea. Detto anche linfonodo di Lund o di Mascagni."
+		},
+		"sma_nodes": {
+			"receives": "Il digiuno, l’ileo, il cieco, l’appendice, il colon ascendente e la maggior parte del colon trasverso, su tre livelli: i linfonodi iuxtaintestinali accanto all’intestino, quelli intermedi lungo le arterie, quelli centrali alla radice dell’arteria.",
+			"to": "I linfonodi celiaci e preaortici e il tronco intestinale.",
+			"injury": "Circa 100–200 linfonodi nel mesentere. L’adenite mesenterica (linfonodi ileocolici gonfi nei bambini dopo un virus) può sembrare un’appendicite. Il tumore del colon viene stadiato in base a quanti di questi linfonodi contengono tumore, per cui un intervento oncologico asporta il mesentere insieme all’intestino."
+		},
+		"central_sma": {
+			"receives": "Tutti gli altri linfonodi mesenterici superiori.",
+			"to": "I linfonodi preaortici e il tronco intestinale."
+		},
+		"juxtaintestinal": {
+			"receives": "Il digiuno e l’ileo.",
+			"to": "I linfonodi intermedi lungo le arterie, poi i linfonodi centrali."
+		},
+		"ileocolic": {
+			"receives": "La parte terminale dell’ileo, il cieco e l’appendice.",
+			"to": "I linfonodi mesenterici superiori centrali.",
+			"injury": "Il gruppo che si gonfia nell’adenite mesenterica e nella malattia di Crohn dell’ileo terminale."
+		},
+		"precaecal": {
+			"receives": "Il cieco.",
+			"to": "I linfonodi ileocolici."
+		},
+		"retrocaecal": {
+			"receives": "Il cieco e un’appendice retrocecale.",
+			"to": "I linfonodi ileocolici."
+		},
+		"appendicular": {
+			"receives": "L’appendice.",
+			"to": "I linfonodi ileocolici."
+		},
+		"right_colic_n": {
+			"receives": "Il colon ascendente.",
+			"to": "I linfonodi mesenterici superiori centrali."
+		},
+		"middle_colic_n": {
+			"receives": "Il colon trasverso.",
+			"to": "I linfonodi mesenterici superiori centrali."
+		},
+		"paracolic_sma": {
+			"receives": "Il colon ascendente e il trasverso, lungo il loro margine interno.",
+			"to": "I linfonodi colici destri e medi."
+		},
+		"ima_nodes": {
+			"receives": "Il terzo sinistro del colon trasverso, il colon discendente e il sigma, e la parte alta del retto.",
+			"to": "I linfonodi preaortici alla radice dell’arteria mesenterica inferiore, poi il tronco intestinale.",
+			"injury": "Il tumore del colon sinistro e del retto si diffonde lungo questi linfonodi. Il linfonodo apicale, all’origine dell’arteria, è il più alto; se contiene tumore, la prognosi è peggiore."
+		},
+		"left_colic_n": {
+			"receives": "Il colon discendente e la parte sinistra del colon trasverso.",
+			"to": "I linfonodi mesenterici inferiori alla radice dell’arteria."
+		},
+		"sigmoid_n": {
+			"receives": "Il sigma.",
+			"to": "I linfonodi mesenterici inferiori alla radice dell’arteria."
+		},
+		"common_iliac": {
+			"receives": "I linfonodi iliaci esterni e interni: entrambe le gambe, gli organi pelvici, il perineo e la parte bassa della parete addominale.",
+			"to": "I linfonodi lombari (aortici laterali e cavali laterali).",
+			"injury": "L’ultima stazione pelvica prima della catena lombare (para-aortica); spesso asportati negli interventi per tumore del collo dell’utero, della vescica o della prostata."
+		},
+		"medial_common_iliac": {
+			"receives": "I linfonodi iliaci interni e gli organi pelvici.",
+			"to": "I linfonodi lombari."
+		},
+		"lateral_common_iliac": {
+			"receives": "I linfonodi iliaci esterni, quindi la gamba e la parte bassa della parete addominale.",
+			"to": "I linfonodi lombari."
+		},
+		"intermediate_common_iliac": {
+			"receives": "I linfonodi iliaci esterni e interni.",
+			"to": "I linfonodi lombari."
+		},
+		"subaortic": {
+			"receives": "Le catene iliache comuni mediali di entrambi i lati e il retto.",
+			"to": "I linfonodi lombari.",
+			"injury": "I linfonodi sul promontorio sacrale, sotto la biforcazione dell’aorta."
+		},
+		"median_sacral_n": {
+			"receives": "La parete posteriore della pelvi e il retto.",
+			"to": "I linfonodi subaortici e iliaci comuni."
+		},
+		"external_iliac": {
+			"receives": "I linfonodi inguinali profondi (quindi tutta la gamba), la parte bassa della parete addominale, la vescica, la prostata o il collo dell’utero e la parte alta della vagina, e il glande del pene o del clitoride.",
+			"to": "I linfonodi iliaci comuni.",
+			"injury": "Tre catene lungo i vasi iliaci esterni: mediale, intermedia e laterale. I tumori della vescica, della prostata e del collo dell’utero si diffondono a essi; i linfonodi otturatori sono tra i primi raggiunti dal tumore della prostata e della vescica."
+		},
+		"medial_external_iliac": {
+			"receives": "I linfonodi inguinali profondi, la vescica, la prostata, il collo dell’utero e il glande del pene o del clitoride.",
+			"to": "I linfonodi iliaci comuni."
+		},
+		"intermediate_external_iliac": {
+			"receives": "I linfonodi inguinali profondi e la parte bassa della parete addominale.",
+			"to": "I linfonodi iliaci comuni."
+		},
+		"lacunar": {
+			"receives": "La linfa dei linfonodi inguinali profondi, mentre passa sotto il legamento inguinale.",
+			"to": "Le catene iliache esterne.",
+			"injury": "Il linfonodo lacunare mediale, nel canale femorale, è spesso considerato il linfonodo di Cloquet (di Rosenmüller); se è gonfio, può essere scambiato per un’ernia femorale."
+		},
+		"obturator": {
+			"receives": "La vescica, la prostata, il collo dell’utero e la parte alta della vagina.",
+			"to": "I linfonodi iliaci esterni e interni.",
+			"injury": "Lungo il nervo otturatore sulla parete laterale della pelvi: la regione sentinella del tumore della prostata e della vescica, asportata in una linfoadenectomia pelvica."
+		},
+		"internal_iliac": {
+			"receives": "Gli organi pelvici (vescica, prostata o utero e vagina, retto), il perineo profondo, la natica attraverso i linfonodi glutei e la parte posteriore della coscia.",
+			"to": "I linfonodi iliaci comuni.",
+			"injury": "Attorno all’arteria iliaca interna e ai suoi rami. I tumori del retto, del collo dell’utero e della prostata si diffondono qui."
+		},
+		"sup_gluteal_n": {
+			"receives": "La natica e la parte posteriore dell’anca, lungo i vasi glutei superiori.",
+			"to": "I linfonodi iliaci interni e comuni."
+		},
+		"inf_gluteal_n": {
+			"receives": "La parte bassa della natica, la parte posteriore della coscia e il perineo profondo.",
+			"to": "I linfonodi iliaci interni."
+		},
+		"lat_sacral_n": {
+			"receives": "La parete posteriore della pelvi, il retto e la prostata o il collo dell’utero.",
+			"to": "I linfonodi iliaci interni e comuni."
+		},
+		"visceral_pelvic": {
+			"receives": "La vescica (linfonodi paravescicali) e il retto (linfonodi pararettali).",
+			"to": "I linfonodi iliaci interni ed esterni.",
+			"injury": "Piccoli linfonodi nel grasso accanto agli organi, i primi raggiunti dal tumore della vescica e del retto."
+		},
+		"prevesical": {
+			"receives": "La parte anteriore della vescica.",
+			"to": "I linfonodi iliaci esterni."
+		},
+		"postvesical": {
+			"receives": "La parte posteriore della vescica, le vescicole seminali e la prostata.",
+			"to": "I linfonodi iliaci interni."
+		},
+		"lat_vesical": {
+			"receives": "I lati della vescica.",
+			"to": "I linfonodi iliaci esterni e interni."
+		},
+		"pararectal": {
+			"receives": "Il retto e la parte alta del canale anale.",
+			"to": "I linfonodi mesenterici inferiori (parte alta del retto) e i linfonodi iliaci interni (parte bassa del retto).",
+			"injury": "Si trovano nel mesoretto, per cui la chirurgia del tumore del retto asporta l’intero mesoretto per rimuoverli (escissione totale del mesoretto)."
+		},
+		"axillary": {
+			"receives": "Il braccio e la mano (gruppo laterale), la mammella e la parete toracica anteriore (gruppo anteriore), la schiena e la spalla (gruppo posteriore); i gruppi centrale e apicale raccolgono la linfa degli altri tre.",
+			"to": "Il tronco succlavio, verso il dotto toracico a sinistra e verso il dotto linfatico destro o l’angolo venoso a destra.",
+			"injury": "Da venti a trenta linfonodi nell’ascella, esaminati e sottoposti a biopsia nel tumore della mammella. I chirurghi li raggruppano in tre livelli: I laterale al piccolo pettorale, II dietro di esso, III (apicale) mediale a esso. La loro asportazione può lasciare un braccio gonfio (linfedema)."
+		},
+		"apical_axillary": {
+			"receives": "Tutti gli altri gruppi ascellari, i linfonodi sottoclavicolari e la parte alta della mammella.",
+			"to": "Il tronco succlavio.",
+			"injury": "Livello III, mediale al piccolo pettorale, all’apice dell’ascella."
+		},
+		"central_axillary": {
+			"receives": "I gruppi laterale, anteriore e posteriore.",
+			"to": "I linfonodi apicali.",
+			"injury": "Nel grasso dell’ascella, contro la parete toracica: i linfonodi più facili da palpare all’esame obiettivo; livello II quando si trovano dietro il piccolo pettorale."
+		},
+		"lateral_axillary": {
+			"receives": "Quasi tutto il braccio (la sua linfa profonda e il lato della vena basilica), tranne la striscia lungo la vena cefalica.",
+			"to": "I linfonodi centrali e apicali.",
+			"injury": "Detti anche gruppo omerale, dietro la vena ascellare; livello I."
+		},
+		"anterior_axillary": {
+			"receives": "La mammella (la maggior parte della sua linfa) e la pelle e i muscoli della parte anteriore e laterale del tronco fino all’ombelico.",
+			"to": "I linfonodi centrali e apicali.",
+			"injury": "Il gruppo pettorale, lungo i vasi toracici laterali al margine inferiore del piccolo pettorale: i primi linfonodi (sentinella) della maggior parte dei tumori della mammella; livello I."
+		},
+		"posterior_axillary": {
+			"receives": "La pelle e i muscoli della schiena fino alla cresta iliaca, e la parte posteriore della spalla.",
+			"to": "I linfonodi centrali e apicali.",
+			"injury": "Il gruppo sottoscapolare, lungo i vasi sottoscapolari nella parte posteriore dell’ascella; il nervo toracodorsale passa tra questi linfonodi ed è a rischio quando vengono asportati."
+		},
+		"interpectoral": {
+			"receives": "La mammella e i muscoli pettorali.",
+			"to": "I linfonodi ascellari apicali.",
+			"injury": "I linfonodi di Rotter, tra il grande e il piccolo pettorale: da uno a quattro piccoli linfonodi, che possono essere asportati nella chirurgia del tumore della mammella."
+		},
+		"infraclavicular": {
+			"receives": "Il lato del pollice della mano e dell’avambraccio, lungo la vena cefalica, e la parte alta della mammella.",
+			"to": "I linfonodi ascellari apicali e il tronco succlavio.",
+			"injury": "I linfonodi deltopettorali, nel solco tra il deltoide e il grande pettorale dove la vena cefalica si approfonda; una via dal lato del pollice che salta i linfonodi bassi dell’ascella."
+		},
+		"brachial": {
+			"receives": "Le parti profonde dell’avambraccio e del braccio, lungo i vasi brachiali.",
+			"to": "I linfonodi ascellari laterali."
+		},
+		"cubital": {
+			"receives": "Il lato del mignolo della mano e dell’avambraccio, lungo la vena basilica (sopratrocleari), e le parti profonde dell’avambraccio, lungo l’arteria brachiale (cubitali).",
+			"to": "I linfonodi ascellari laterali e centrali.",
+			"injury": "Si palpano sopra l’epicondilo mediale nelle infezioni della mano e nella sarcoidosi, nella sifilide e nel linfoma (“linfonodi epitrocleari”)."
+		},
+		"cubital_n": {
+			"receives": "Le parti profonde dell’avambraccio, lungo i vasi brachiali.",
+			"to": "I linfonodi ascellari laterali."
+		},
+		"supratrochlear": {
+			"receives": "Il lato del mignolo della mano e dell’avambraccio, lungo la vena basilica.",
+			"to": "I linfonodi ascellari laterali.",
+			"injury": "I linfonodi epitrocleari, qualche centimetro sopra l’epicondilo mediale: si gonfiano nelle infezioni della mano e in alcune malattie sistemiche."
+		},
+		"superficial_inguinal": {
+			"receives": "La pelle di tutta la gamba (tranne il tallone e il margine esterno del piede), la natica, la parete addominale sotto l’ombelico, il perineo e l’ano, lo scroto o la vulva, il pene (non il glande) e la parte bassa della vagina; parte del fondo dell’utero, lungo il legamento rotondo.",
+			"to": "I linfonodi inguinali profondi e iliaci esterni.",
+			"injury": "Da dieci a venti linfonodi appena sotto la pelle dell’inguine: un gruppo orizzontale sotto il legamento inguinale e uno verticale lungo la grande safena. Si gonfiano nelle infezioni della gamba, del piede e dei genitali e nei tumori della vulva, dell’ano e del pene; linfonodi duri possono essere la diffusione di un melanoma della gamba."
+		},
+		"superomedial_inguinal": {
+			"receives": "I genitali esterni, il perineo, l’ano e la parte bassa della parete addominale.",
+			"to": "I linfonodi inguinali profondi e iliaci esterni."
+		},
+		"superolateral_inguinal": {
+			"receives": "La natica e il lato della parte bassa della parete addominale.",
+			"to": "I linfonodi inguinali profondi e iliaci esterni."
+		},
+		"inferior_inguinal": {
+			"receives": "La pelle della gamba, lungo la grande safena.",
+			"to": "I linfonodi inguinali profondi."
+		},
+		"deep_inguinal": {
+			"receives": "I linfonodi inguinali superficiali, la linfa profonda della gamba lungo i vasi femorali (dai linfonodi poplitei) e il glande del pene o del clitoride.",
+			"to": "I linfonodi iliaci esterni.",
+			"injury": "Da uno a tre linfonodi sul lato interno della vena femorale. Il più alto (linfonodo di Cloquet) si trova nel canale femorale; se è gonfio, può essere scambiato per un’ernia femorale, e viceversa."
+		},
+		"proximal_deep_inguinal": {
+			"receives": "Gli altri linfonodi inguinali profondi e i linfonodi inguinali superficiali.",
+			"to": "I linfonodi iliaci esterni.",
+			"injury": "Il linfonodo di Cloquet (di Rosenmüller), nel canale femorale, appena sotto il legamento inguinale."
+		},
+		"intermediate_deep_inguinal": {
+			"receives": "I linfonodi poplitei (le parti profonde della gamba, lungo la vena femorale) e i linfonodi inguinali superficiali.",
+			"to": "Il linfonodo inguinale profondo prossimale e i linfonodi iliaci esterni."
+		},
+		"popliteal": {
+			"receives": "Il tallone e il margine esterno del piede, lungo la piccola safena (linfonodi superficiali); l’articolazione del ginocchio e la linfa profonda della gamba, lungo i vasi tibiali (linfonodi profondi).",
+			"to": "Lungo i vasi femorali, fino ai linfonodi inguinali profondi.",
+			"injury": "Circa sei piccoli linfonodi nel grasso dietro il ginocchio, che si palpano raramente. Un’infezione del tallone o del margine esterno del piede li raggiunge prima dell’inguine."
+		},
+		"sup_popliteal": {
+			"receives": "Il tallone e il margine esterno del piede, lungo la piccola safena.",
+			"to": "I linfonodi poplitei profondi."
+		},
+		"deep_popliteal": {
+			"receives": "Le parti profonde della gamba lungo i vasi tibiali anteriori e posteriori, l’articolazione del ginocchio e i linfonodi poplitei superficiali.",
+			"to": "I linfonodi inguinali profondi, lungo la vena femorale."
+		},
+		"leg_nodes": {
+			"receives": "I muscoli profondi e le ossa della gamba, lungo i vasi tibiali anteriori, tibiali posteriori e fibulari.",
+			"to": "I linfonodi poplitei profondi.",
+			"injury": "Singoli linfonodi piccoli e incostanti."
+		},
+		"ant_tibial_n": {
+			"receives": "La loggia anteriore della gamba.",
+			"to": "I linfonodi poplitei profondi.",
+			"injury": "Sulla membrana interossea, accanto ai vasi tibiali anteriori; spesso assente."
+		},
+		"post_tibial_n": {
+			"receives": "La parte posteriore della gamba.",
+			"to": "I linfonodi poplitei profondi."
+		},
+		"fibular_n": {
+			"receives": "Il lato esterno della gamba, lungo i vasi fibulari.",
+			"to": "I linfonodi poplitei profondi."
+		}
+	}
+}

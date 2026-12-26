@@ -1,11 +1,20 @@
+import "dotenv/config";
+import dns from "node:dns";
+import net from "node:net";
 import express, { type Request, Response, NextFunction } from "express";
+
+// Prefer IPv4 DNS results so external medical/web grounding APIs connect without IPv6 stalls
+dns.setDefaultResultOrder("ipv4first");
+net.setDefaultAutoSelectFamilyAttemptTimeout?.(400);
 import { registerRoutes } from "./routes";
+import { koraSessionMiddleware } from "./userSession";
 import { setupVite, serveStatic, log } from "./vite";
 
 const app = express();
 // Increase body size limit to 50MB (in bytes) and parameter limit
 app.use(express.json({ limit: 52428800 }));
 app.use(express.urlencoded({ extended: false, limit: 52428800, parameterLimit: 50000 }));
+app.use("/api", koraSessionMiddleware);
 
 // Debug middleware to log request size
 app.use((req, res, next) => {

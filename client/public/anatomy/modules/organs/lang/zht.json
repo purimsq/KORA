@@ -1,0 +1,795 @@
+{
+	"ui": {
+		"canvas_aria": "3D 器官。拖動旋轉，滾動或雙指縮放，點選器官即可選中。",
+		"rail_aria": "器官系統",
+		"loading_name": "器官",
+		"sub": "認識人體的每一個器官",
+		"review_hint": "點選任意器官檢視名稱。",
+		"voice_title": "語音命令（V），僅限英語。說出一個部位，例如「head」「chest」「abdomen」「pelvis」或「whole body」。",
+		"body": "身體",
+		"body_m": "男性",
+		"body_f": "女性",
+		"body_m_title": "男性生殖器官和尿道（G）",
+		"body_f_title": "女性生殖器官（G）",
+		"layer_2": "深層",
+		"layer_1_title": "所有器官（L）",
+		"layer_2_title": "隱藏外層器官（肺、肝、胃、小腸、結腸），看看後面有什麼（L）",
+		"xray_title": "透視器官，點選後面的器官（X）",
+		"peel_title": "點選器官把它隱藏，看看後面是什麼。按住 Shift 點選也一樣。",
+		"bones_title": "顯示或隱藏器官周圍的骨骼（B）",
+		"view_hint_narrow": "縮放只移動鏡頭，測驗照常進行。深層會隱藏外層器官。X光讓你點到其他器官後面的器官。隱藏模式會隱藏你點的器官。",
+		"bones": "器官",
+		"set_names": "主要 {n} 個",
+		"set_all": "全部 {n} 個",
+		"set_hint_names": "解剖學入門課要求掌握的 {n} 個器官，分佈在五個系統中。",
+		"set_hint_all": "模型中的每個部分，共 {n} 個：肺葉和肝葉，咽、垂體和陰莖的各部分，子宮頸等。",
+		"find_bone": "查詢器官",
+		"search_ph": "例如：肝、氣管、腎上腺",
+		"credit": "3D 模型：{za}，基於 {bp} © The Database Center for Life Science，{cc}；女性盆腔器官來自 {hra}，{ccby}。作者 @samplesize_1。",
+		"what_all": "切換到「全部」",
+		"what_names": "切換到「主要」",
+		"what_body": "切換到{body}身體",
+		"ctx_bone": "這是骨骼的一部分，不是器官。Bone Atlas 有全部 206 塊骨頭。",
+		"ctx_heart": "這是心臟。它不在這個圖譜裡；Heart Atlas 正在計劃中。",
+		"ctx_muscle": "這是膈肌，位於胸腔和腹腔之間的呼吸肌。Muscle Atlas 裡有它。",
+		"ctx_other": "這不是器官之一。",
+		"thats_the_reveal": "這就是{name}。點選發光的器官。",
+		"show_hidden": {
+			"other": "顯示 {n} 個隱藏的器官"
+		},
+		"voice_listening": "正在聽…請說「head」「chest」「abdomen」「pelvis」「whole body」",
+		"study_meta": "{i} / {n} · 按 ← → 移動，或點選任意器官",
+		"no_bones": "這個選擇裡沒有器官",
+		"reveal_eyebrow": "在這裡。點選發光的器官",
+		"whole_body": "所有系統",
+		"hint_study": "用方向鍵逐個檢視器官，或點選任意器官檢視名稱和作用。不計分。",
+		"hint_practice": "找出每一個器官。答錯的會在幾題之後再次出現，直到答對為止。",
+		"hint_test": "每個器官考一次，計時，沒有提示。你的最佳成績會儲存在這個瀏覽器中。",
+		"hints_hint_on": "名稱附帶日常叫法，例如「咽（喉嚨）」和「睪丸（精巢）」。",
+		"hints_hint_off": "只有解剖學名稱，例如「氣管」和「子宮」。",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> 縮放（再按一次看左側，再按看右側）· <kbd>Esc</kbd> 取消選擇，再按縮小 · <kbd>L</kbd> 深層器官 · <kbd>G</kbd> 男性 / 女性 · <kbd>V</kbd> 語音 · <kbd>H</kbd> 提示 · <kbd>X</kbd> X光 · <kbd>B</kbd> 骨骼 · <kbd>C</kbd> 簡潔檢視 · <kbd>R</kbd> 重置檢視",
+		"peel_on": "隱藏模式已開啟：點選器官會把它隱藏。",
+		"layer_toast": [
+			"圖層：所有器官",
+			"圖層：只看深層器官"
+		],
+		"body_toast": [
+			"男性身體",
+			"女性身體"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"鼻腔"
+		],
+		"nasal_septum": [
+			"鼻中隔（兩個鼻孔之間的隔板）",
+			"鼻中隔"
+		],
+		"conchae": [
+			"下鼻甲（鼻甲）",
+			"下鼻甲"
+		],
+		"frontal_sinus": [
+			"額竇"
+		],
+		"sphenoid_sinus": [
+			"蝶竇"
+		],
+		"ethmoid_cells": [
+			"篩竇（篩小房）",
+			"篩竇"
+		],
+		"nasopharynx": [
+			"鼻咽"
+		],
+		"oropharynx": [
+			"口咽"
+		],
+		"laryngopharynx": [
+			"喉咽（下嚥）",
+			"喉咽"
+		],
+		"epiglottis": [
+			"會厭"
+		],
+		"thyroid_cartilage": [
+			"甲狀軟骨（喉結）",
+			"甲狀軟骨"
+		],
+		"cricoid_cartilage": [
+			"環狀軟骨"
+		],
+		"arytenoid_cartilages": [
+			"杓狀軟骨"
+		],
+		"trachea": [
+			"氣管（呼吸的通道）",
+			"氣管"
+		],
+		"main_bronchus_r": [
+			"右主支氣管"
+		],
+		"main_bronchus_l": [
+			"左主支氣管"
+		],
+		"lobar_bronchi": [
+			"肺葉支氣管（二級支氣管）",
+			"肺葉支氣管"
+		],
+		"segmental_bronchi": [
+			"肺段支氣管（三級支氣管）",
+			"肺段支氣管"
+		],
+		"lung_r_sup": [
+			"右肺上葉"
+		],
+		"lung_r_mid": [
+			"右肺中葉"
+		],
+		"lung_r_inf": [
+			"右肺下葉"
+		],
+		"lung_l_sup": [
+			"左肺上葉"
+		],
+		"lung_l_inf": [
+			"左肺下葉"
+		],
+		"tongue": [
+			"舌"
+		],
+		"soft_palate": [
+			"軟顎"
+		],
+		"uvula": [
+			"顎垂"
+		],
+		"oesophagus": [
+			"食道（食物的通道）",
+			"食道"
+		],
+		"stomach": [
+			"胃"
+		],
+		"duodenum": [
+			"十二指腸"
+		],
+		"jejunum": [
+			"空腸"
+		],
+		"ileum": [
+			"迴腸"
+		],
+		"appendix": [
+			"闌尾（盲腸）",
+			"闌尾"
+		],
+		"ascending_colon": [
+			"升結腸（連同盲腸）",
+			"升結腸"
+		],
+		"transverse_colon": [
+			"橫結腸"
+		],
+		"descending_colon": [
+			"降結腸"
+		],
+		"sigmoid_colon": [
+			"乙狀結腸"
+		],
+		"rectum": [
+			"直腸"
+		],
+		"parotid": [
+			"腮腺"
+		],
+		"submandibular": [
+			"下頷下腺"
+		],
+		"sublingual": [
+			"舌下腺"
+		],
+		"liver_right": [
+			"肝右葉"
+		],
+		"liver_left": [
+			"肝左葉"
+		],
+		"liver_quadrate": [
+			"方葉"
+		],
+		"liver_caudate": [
+			"尾狀葉"
+		],
+		"gallbladder": [
+			"膽囊"
+		],
+		"bile_duct": [
+			"膽管（膽總管）",
+			"膽管"
+		],
+		"pancreas": [
+			"胰臟"
+		],
+		"kidney_r": [
+			"右腎臟"
+		],
+		"renal_pelvis_r": [
+			"右腎盂"
+		],
+		"kidney_l": [
+			"左腎臟"
+		],
+		"renal_pelvis_l": [
+			"左腎盂"
+		],
+		"ureters": [
+			"輸尿管"
+		],
+		"bladder": [
+			"膀胱"
+		],
+		"urethra": [
+			"尿道"
+		],
+		"testes": [
+			"睪丸（精巢）",
+			"睪丸"
+		],
+		"epididymis": [
+			"附睪"
+		],
+		"ductus_deferens": [
+			"輸精管（精管）",
+			"輸精管"
+		],
+		"seminal_vesicles": [
+			"精囊（精囊腺）",
+			"精囊"
+		],
+		"prostate": [
+			"前列腺"
+		],
+		"corpus_cavernosum": [
+			"陰莖海綿體"
+		],
+		"corpus_spongiosum": [
+			"尿道海綿體"
+		],
+		"glans": [
+			"陰莖頭"
+		],
+		"ovaries": [
+			"卵巢"
+		],
+		"uterine_tubes": [
+			"輸卵管（法洛皮歐管）",
+			"輸卵管"
+		],
+		"uterus_body": [
+			"子宮體"
+		],
+		"cervix": [
+			"子宮頸（宮頸）",
+			"子宮頸"
+		],
+		"vagina": [
+			"陰道"
+		],
+		"hypothalamus": [
+			"下丘腦"
+		],
+		"adenohypophysis": [
+			"腺垂體（垂體前葉）",
+			"腺垂體"
+		],
+		"neurohypophysis": [
+			"神經垂體（垂體後葉）",
+			"神經垂體"
+		],
+		"pineal": [
+			"松果體"
+		],
+		"thyroid": [
+			"甲狀腺"
+		],
+		"parathyroid_sup": [
+			"上甲狀旁腺"
+		],
+		"parathyroid_inf": [
+			"下甲狀旁腺"
+		],
+		"thymus": [
+			"胸腺"
+		],
+		"adrenals": [
+			"腎上腺（副腎）",
+			"腎上腺"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"鼻腔"
+		],
+		"nasal_septum": [
+			"鼻中隔（兩個鼻孔之間的隔板）",
+			"鼻中隔"
+		],
+		"conchae": [
+			"下鼻甲（鼻甲）",
+			"下鼻甲"
+		],
+		"frontal_sinus": [
+			"額竇"
+		],
+		"sphenoid_sinus": [
+			"蝶竇"
+		],
+		"ethmoid_cells": [
+			"篩竇（篩小房）",
+			"篩竇"
+		],
+		"pharynx": [
+			"咽（喉嚨）",
+			"咽"
+		],
+		"epiglottis": [
+			"會厭"
+		],
+		"thyroid_cartilage": [
+			"甲狀軟骨（喉結）",
+			"甲狀軟骨"
+		],
+		"cricoid_cartilage": [
+			"環狀軟骨"
+		],
+		"arytenoid_cartilages": [
+			"杓狀軟骨"
+		],
+		"trachea": [
+			"氣管（呼吸的通道）",
+			"氣管"
+		],
+		"bronchi": [
+			"支氣管（支氣管樹）",
+			"支氣管"
+		],
+		"lung_r": [
+			"右肺"
+		],
+		"lung_l": [
+			"左肺"
+		],
+		"tongue": [
+			"舌"
+		],
+		"soft_palate": [
+			"軟顎"
+		],
+		"uvula": [
+			"顎垂"
+		],
+		"oesophagus": [
+			"食道（食物的通道）",
+			"食道"
+		],
+		"stomach": [
+			"胃"
+		],
+		"duodenum": [
+			"十二指腸"
+		],
+		"jejunum": [
+			"空腸"
+		],
+		"ileum": [
+			"迴腸"
+		],
+		"appendix": [
+			"闌尾（盲腸）",
+			"闌尾"
+		],
+		"ascending_colon": [
+			"升結腸（連同盲腸）",
+			"升結腸"
+		],
+		"transverse_colon": [
+			"橫結腸"
+		],
+		"descending_colon": [
+			"降結腸"
+		],
+		"sigmoid_colon": [
+			"乙狀結腸"
+		],
+		"rectum": [
+			"直腸"
+		],
+		"parotid": [
+			"腮腺"
+		],
+		"submandibular": [
+			"下頷下腺"
+		],
+		"sublingual": [
+			"舌下腺"
+		],
+		"liver": [
+			"肝臟"
+		],
+		"gallbladder": [
+			"膽囊"
+		],
+		"bile_duct": [
+			"膽管（膽總管）",
+			"膽管"
+		],
+		"pancreas": [
+			"胰臟"
+		],
+		"kidney_r": [
+			"右腎臟"
+		],
+		"kidney_l": [
+			"左腎臟"
+		],
+		"ureters": [
+			"輸尿管"
+		],
+		"bladder": [
+			"膀胱"
+		],
+		"urethra": [
+			"尿道"
+		],
+		"testes": [
+			"睪丸（精巢）",
+			"睪丸"
+		],
+		"epididymis": [
+			"附睪"
+		],
+		"ductus_deferens": [
+			"輸精管（精管）",
+			"輸精管"
+		],
+		"seminal_vesicles": [
+			"精囊（精囊腺）",
+			"精囊"
+		],
+		"prostate": [
+			"前列腺"
+		],
+		"penis": [
+			"陰莖"
+		],
+		"ovaries": [
+			"卵巢"
+		],
+		"uterine_tubes": [
+			"輸卵管（法洛皮歐管）",
+			"輸卵管"
+		],
+		"uterus": [
+			"子宮（孕育胎兒的地方）",
+			"子宮"
+		],
+		"vagina": [
+			"陰道"
+		],
+		"hypothalamus": [
+			"下丘腦"
+		],
+		"pituitary": [
+			"垂體（腦垂體）",
+			"垂體"
+		],
+		"pineal": [
+			"松果體"
+		],
+		"thyroid": [
+			"甲狀腺"
+		],
+		"parathyroids": [
+			"甲狀旁腺"
+		],
+		"thymus": [
+			"胸腺"
+		],
+		"adrenals": [
+			"腎上腺（副腎）",
+			"腎上腺"
+		]
+	},
+	"regions": {
+		"respiratory": "呼吸系統",
+		"digestive": "消化系統",
+		"urinary": "泌尿系統",
+		"reproductive": "生殖系統",
+		"endocrine": "內分泌系統"
+	},
+	"subs": {
+		"nose": "鼻和鼻竇",
+		"pharynx": "咽",
+		"larynx": "喉",
+		"airways": "氣管和支氣管",
+		"lungs": "肺",
+		"mouth": "口腔",
+		"oesophagus": "咽和食道",
+		"stomach": "胃",
+		"small": "小腸",
+		"large": "大腸",
+		"accessory": "附屬器官",
+		"kidneys": "腎",
+		"ureters": "輸尿管",
+		"bladder": "膀胱和尿道",
+		"testes": "睪丸和輸精管道",
+		"male_glands": "前列腺和精囊",
+		"penis": "陰莖",
+		"ovaries": "卵巢和輸卵管",
+		"uterus": "子宮和陰道",
+		"brain_glands": "腦",
+		"neck_glands": "頸部和胸部",
+		"abdominal_glands": "腹部和盆腔"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "替吸入的空氣加溫、加濕和過濾，頂部有嗅覺受器。"
+		},
+		"nasal_septum": {
+			"does": "把鼻腔分成左右兩半；前段是軟骨，再往後是骨頭。"
+		},
+		"conchae": {
+			"does": "捲曲的骨板，讓吸進來的空氣形成渦流，因此能接觸到更多溫暖濕潤的黏膜。"
+		},
+		"frontal_sinus": {
+			"does": "額骨裡的一個含氣空腔，幫助減輕顱骨的重量；它向鼻腔引流。"
+		},
+		"sphenoid_sinus": {
+			"does": "位在鼻子後方深處的一個含氣空腔，緊鄰在垂體下方；它向鼻腔引流。"
+		},
+		"ethmoid_cells": {
+			"does": "兩眼之間由許多小含氣空腔組成的蜂巢狀結構，向鼻腔引流。"
+		},
+		"pharynx": {
+			"does": "一條肌肉構成的管道，把空氣送往喉，把食物送往食道。"
+		},
+		"nasopharynx": {
+			"does": "咽的最上部，位在鼻子的後方；只有空氣通過。通往中耳的管道（耳咽管）開口在這裡。"
+		},
+		"oropharynx": {
+			"does": "咽的中段，位在口腔的後方；空氣和食物都從這裡通過。"
+		},
+		"laryngopharynx": {
+			"does": "咽的最下部，空氣從這裡進入喉，食物從這裡進入食道。"
+		},
+		"epiglottis": {
+			"does": "一片葉子形狀的軟骨瓣，吞嚥時蓋住呼吸道，讓食物進入食道。"
+		},
+		"thyroid_cartilage": {
+			"does": "喉（喉頭）最大的軟骨；它保護聲帶，前面的隆起就是喉結。"
+		},
+		"cricoid_cartilage": {
+			"does": "喉底部的一圈軟骨；呼吸道中唯一完整的軟骨環。"
+		},
+		"arytenoid_cartilages": {
+			"does": "位在環狀軟骨上的兩塊小錐體形軟骨；聲帶附著在它們上面，它們轉動時打開和關閉兩條聲帶之間的縫隙。"
+		},
+		"trachea": {
+			"does": "把空氣從喉送到支氣管；C 形的軟骨環讓它保持張開。"
+		},
+		"bronchi": {
+			"does": "把空氣送進肺裡的分支氣道：兩條主支氣管，接著是肺葉支氣管和肺段支氣管，一路分到細小的細支氣管。"
+		},
+		"main_bronchus_r": {
+			"does": "把空氣送到右肺。它比左主支氣管更粗、更短、更垂直，所以吸入的異物更常卡在這裡。"
+		},
+		"main_bronchus_l": {
+			"does": "把空氣送到左肺。它比右主支氣管更長、更細、更水平，從主動脈弓的下方經過。"
+		},
+		"lobar_bronchi": {
+			"does": "肺的每一葉各有一條支氣管：右側三條，左側兩條。"
+		},
+		"segmental_bronchi": {
+			"does": "每個支氣管肺段各有一條支氣管：右肺十條，左肺八到十條。"
+		},
+		"bile_duct": {
+			"does": "把膽汁從肝臟和膽囊送到十二指腸；在接近末端處通常與胰管匯合。"
+		},
+		"ductus_deferens": {
+			"does": "一條肌肉構成的管道，把精子從附睪往上送，經過鼠蹊部，再往下繞到膀胱後方，通到射精管。"
+		},
+		"lung_r": {
+			"does": "把氧氣帶進血液，並排出二氧化碳（氣體交換）。右肺有三葉，比左肺大。"
+		},
+		"lung_l": {
+			"does": "把氧氣帶進血液，並排出二氧化碳（氣體交換）。左肺有兩葉，還有一個為心臟留出空間的切跡。"
+		},
+		"lung_r_sup": {
+			"does": "右肺最上面的一葉。"
+		},
+		"lung_r_mid": {
+			"does": "小小的中葉，只有右側才有；左肺沒有中葉。"
+		},
+		"lung_r_inf": {
+			"does": "右肺最低、最大的一葉，坐落在橫膈膜上。"
+		},
+		"lung_l_sup": {
+			"does": "左肺最上面的一葉；它舌狀的下端（小舌）在心切跡下方彎曲。"
+		},
+		"lung_l_inf": {
+			"does": "左肺最低的一葉，坐落在橫膈膜上。"
+		},
+		"tongue": {
+			"does": "移動食物以便咀嚼和吞嚥，幫助發出語音，大部分的味蕾都在舌頭上。"
+		},
+		"soft_palate": {
+			"does": "口腔頂部柔軟的後段；吞嚥時它會上抬，封住鼻腔。"
+		},
+		"uvula": {
+			"does": "從軟顎垂下來的小葉狀突起；吞嚥時幫助封住鼻腔。"
+		},
+		"oesophagus": {
+			"does": "一條肌肉構成的管道，大約十秒鐘就能把吞下的食物從咽喉擠送到胃。"
+		},
+		"stomach": {
+			"does": "一個有彈性的囊袋，用胃酸和酵素攪拌食物，把一餐飯變成液狀的食糜。"
+		},
+		"duodenum": {
+			"does": "小腸的第一段，呈 C 形；膽汁和胰液在這裡流入。"
+		},
+		"jejunum": {
+			"does": "小腸的中段，大部分營養素在這裡被吸收。"
+		},
+		"ileum": {
+			"does": "小腸最後也最長的一段；吸收維生素 B12 和膽鹽，然後通入盲腸。"
+		},
+		"appendix": {
+			"does": "從盲腸伸出的一個手指大小的盲袋，富含免疫組織；它發炎就叫闌尾炎。"
+		},
+		"ascending_colon": {
+			"does": "把殘渣從盲腸沿著腹部右側往上輸送；盲腸是大腸的第一段，小腸在這裡通入大腸。"
+		},
+		"transverse_colon": {
+			"does": "在胃的下方由右向左橫越腹部；從殘渣中吸收水分和鹽分。"
+		},
+		"descending_colon": {
+			"does": "沿著腹部左側往下走，在糞便逐漸變硬的過程中儲存糞便。"
+		},
+		"sigmoid_colon": {
+			"does": "結腸最後一段呈 S 形的彎曲，通往直腸。"
+		},
+		"rectum": {
+			"does": "儲存糞便，直到排便；它被撐開時，你就會有便意。"
+		},
+		"parotid": {
+			"does": "最大的唾液腺，位在耳朵前方；分泌富含澱粉酶的稀薄唾液。"
+		},
+		"submandibular": {
+			"does": "位在下顎下方的唾液腺；安靜時的唾液大部分由它們分泌。"
+		},
+		"sublingual": {
+			"does": "最小的大唾液腺，位在舌頭下方；它們分泌的唾液大多是黏液。"
+		},
+		"liver": {
+			"does": "處理吸收來的營養素，清除血液中的毒素，儲存肝醣，並製造膽汁。"
+		},
+		"liver_right": {
+			"does": "大的右葉；占肝臟的大部分體積。"
+		},
+		"liver_left": {
+			"does": "較小的左葉，往對側延伸，覆蓋在胃的上面。"
+		},
+		"liver_quadrate": {
+			"does": "肝臟底面上的一個方形小葉，緊鄰膽囊。"
+		},
+		"liver_caudate": {
+			"does": "肝臟後面的一個小葉，位在下腔靜脈旁邊。"
+		},
+		"gallbladder": {
+			"does": "儲存並濃縮肝臟製造的膽汁，在吃了油膩的一餐後把膽汁排入十二指腸。"
+		},
+		"pancreas": {
+			"does": "為小腸製造消化酵素，並製造調控血糖的胰島素和升糖素。"
+		},
+		"kidney_r": {
+			"does": "過濾血液製造尿液，調節水、鹽和酸的平衡；也製造調節血壓和紅血球生成的激素。它位在肝臟下方，比左腎稍低。"
+		},
+		"kidney_l": {
+			"does": "過濾血液製造尿液，調節水、鹽和酸的平衡；也製造調節血壓和紅血球生成的激素。它靠近脾臟，比右腎稍高。"
+		},
+		"renal_pelvis_r": {
+			"does": "腎臟裡的漏斗狀結構，收集尿液並通入輸尿管。"
+		},
+		"renal_pelvis_l": {
+			"does": "腎臟裡的漏斗狀結構，收集尿液並通入輸尿管。"
+		},
+		"ureters": {
+			"does": "肌肉構成的管道，把尿液從兩側腎臟往下擠送到膀胱。"
+		},
+		"bladder": {
+			"does": "一個有彈性的肌肉囊袋，儲存尿液，大約半公升，直到你把它排空。"
+		},
+		"urethra": {
+			"does": "把尿液從膀胱排出體外；男性的尿道也輸送精液。"
+		},
+		"testes": {
+			"does": "製造精子和睪固酮這種激素。它們垂掛在陰囊裡，好讓溫度比體溫稍低一些。"
+		},
+		"epididymis": {
+			"does": "每個睪丸後面的一條盤繞的管道，精子在這裡成熟並儲存。"
+		},
+		"seminal_vesicles": {
+			"does": "製造精液中大部分的液體，富含果糖，為精子提供能量。"
+		},
+		"prostate": {
+			"does": "膀胱下方一個核桃大小的腺體，在精液中加入乳白色的液體；尿道從中穿過。"
+		},
+		"penis": {
+			"does": "輸送精液和尿液；勃起時，三條柱狀的海綿組織充滿血液。"
+		},
+		"corpus_cavernosum": {
+			"does": "沿著陰莖上面延伸的兩條海綿狀柱體，勃起時充滿血液。"
+		},
+		"corpus_spongiosum": {
+			"does": "沿著陰莖下面延伸、包住尿道的海綿狀柱體；勃起時讓尿道保持暢通。"
+		},
+		"glans": {
+			"does": "陰莖敏感的頭部，是尿道海綿體膨大的末端。"
+		},
+		"ovaries": {
+			"does": "儲存卵子，大約每個月排出一顆，並製造雌激素和黃體素。"
+		},
+		"uterine_tubes": {
+			"does": "接住卵巢排出的卵子，把它送往子宮；受精通常發生在輸卵管裡。"
+		},
+		"uterus": {
+			"does": "受精卵著床、胎兒生長的地方；分娩時它的肌肉壁會收縮。"
+		},
+		"uterus_body": {
+			"does": "子宮的主體部分，頂部是圓頂狀的子宮底；每次月經時內膜都會剝落。"
+		},
+		"cervix": {
+			"does": "子宮狹窄的頸部，開口於陰道；分娩時它會擴張。"
+		},
+		"vagina": {
+			"does": "從子宮頸通到體外的肌肉管道：既是產道，也是經血流出的通道。"
+		},
+		"hypothalamus": {
+			"does": "腦中調控激素、飢餓、口渴和體溫的控制中心；它指揮垂體。"
+		},
+		"pituitary": {
+			"does": "位在腦下方的「主腺」；它的激素控制甲狀腺、腎上腺、睪丸或卵巢、生長和體內的水分平衡。"
+		},
+		"adenohypophysis": {
+			"does": "前葉：製造生長激素、泌乳素，以及控制甲狀腺、腎上腺和睪丸或卵巢的激素。"
+		},
+		"neurohypophysis": {
+			"does": "後葉：釋放催產素和抗利尿激素（血管加壓素），兩者都在下丘腦製造。"
+		},
+		"pineal": {
+			"does": "製造褪黑素，幫助設定睡眠—清醒週期；它位在腦的深處。"
+		},
+		"thyroid": {
+			"does": "位在氣管前面的一個蝴蝶形腺體；它的激素決定身體的代謝率。"
+		},
+		"parathyroids": {
+			"does": "通常是四個豌豆大小的腺體，位在甲狀腺的後面；它們的激素會升高血鈣。"
+		},
+		"parathyroid_sup": {
+			"does": "上面的一對，位在甲狀腺兩葉的後面。"
+		},
+		"parathyroid_inf": {
+			"does": "下面的一對，靠近甲狀腺兩葉的下端。"
+		},
+		"thymus": {
+			"does": "免疫系統的 T 細胞在這裡成熟，位在胸骨後方。兒童時期很大，青春期後逐漸縮小。"
+		},
+		"adrenals": {
+			"does": "製造皮質醇、醛固酮和腎上腺素；每側腎臟的上方各有一個。"
+		}
+	}
+}

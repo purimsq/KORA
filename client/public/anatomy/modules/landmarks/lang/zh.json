@@ -1,0 +1,4379 @@
+{
+	"ui": {
+		"canvas_aria": "3D 骨骼。拖动旋转，滚动或双指缩放，点击骨骼的某个部分即可选中。",
+		"rail_aria": "骨骼",
+		"loading_name": "骨性标志",
+		"sub": "认识每块骨的骨性标志",
+		"review_hint": "点击任意标志查看名称。",
+		"voice_title": "语音命令（V），仅限英语。说出一块骨，例如“left femur”“scapula”“sphenoid”或“whole skeleton”。",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "全部",
+		"layer_2_title": "",
+		"xray_title": "透视骨骼，点击骨骼另一侧的标志（X）",
+		"peel_title": "点击标志将其隐藏，看看后面有什么。Shift 加点击也一样。",
+		"bones_btn": "骨骼",
+		"bones_title": "显示或隐藏你没在学习的骨骼（B）",
+		"view_hint_narrow": "缩放只移动镜头，测验照常进行。X 光让你点到骨骼另一侧的标志。隐藏模式会隐藏你点到的标志。",
+		"bones": "标志",
+		"set_names": "主要 218",
+		"set_all": "全部 350",
+		"set_hint_names": "第一门解剖课的骨骼标本考试要求的 218 个骨性标志。",
+		"set_hint_all": "全部 350：加入局部解剖课的更细标志，并分别询问典型椎骨的各个部分。",
+		"find_bone": "查找标志",
+		"search_ph": "例如：转子、枕骨大孔、肩峰",
+		"what_all": "切换到全部 350",
+		"what_names": "切换到主要 218",
+		"ctx_organ": "这是{name}。",
+		"ctx_bone": "这是{name}。这里没有标出它的标志。",
+		"ctx_other": "这不是标志。",
+		"thats_the_reveal": "这是{name}。点击发光的标志。",
+		"voice_listening": "正在聆听…… 说“left femur”“scapula”“sphenoid”“whole skeleton”",
+		"study_meta": "第 {i} / {n} 个 · ← → 移动，或点击任意标志",
+		"peek_meta": "不在主要组中：把“标志”切换到全部 350 才会考到它 · ← → 返回列表",
+		"no_bones": "此选择中没有标志",
+		"reveal_eyebrow": "在这里。点击发光的标志",
+		"whole_body": "整个骨骼",
+		"hint_study": "用方向键逐一浏览标志，或点击骨骼的任意部分，查看名称、它是什么，以及什么附着或穿过那里。不计分。",
+		"hint_practice": "找出每个标志。答错的会在几题后再次出现，直到答对为止。转动骨骼：很多标志在背面或下面。",
+		"hint_test": "每个标志一次，计时，无提示。你的最佳成绩保存在此浏览器中。",
+		"hints_hint_on": "有俗称的会附在名称后，例如“鹰嘴（肘尖）”。",
+		"hints_hint_off": "只有解剖学名称，例如“鹰嘴”和“肱骨内上髁”。",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> 缩放 · <kbd>Esc</kbd> 取消选择，然后缩小 · <kbd>V</kbd> 语音命令 · <kbd>H</kbd> 提示 · <kbd>X</kbd> X 光 · <kbd>B</kbd> 骨骼 · <kbd>C</kbd> 简洁视图 · <kbd>R</kbd> 重置视图",
+		"peel_on": "隐藏模式已开启：点击标志会将其隐藏。",
+		"layer_toast": [
+			"全部",
+			"",
+			""
+		],
+		"ctx_tooth": "这是牙齿。Tooth Atlas 里有全部牙齿。",
+		"ctx_cartilage": "这是{name}：是软骨，不是骨。",
+		"ctx_rest": "这是{name}，位于有名称的标志之间。",
+		"what": "是什么：",
+		"clinic": "临床：",
+		"zoom_all": "骨骼",
+		"zoom_skull": "颅骨",
+		"zoom_spine": "脊柱和肋骨",
+		"zoom_leg": "腿",
+		"zoom_frontal": "额骨",
+		"zoom_parietal": "顶骨和骨缝",
+		"one_parietal": [
+			"左侧顶骨和骨缝",
+			"右侧顶骨和骨缝"
+		],
+		"zoom_occipital": "枕骨",
+		"zoom_temporal": "颞骨",
+		"one_temporal": [
+			"左侧颞骨",
+			"右侧颞骨"
+		],
+		"zoom_sphenoid": "蝶骨",
+		"zoom_ethmoid": "筛骨",
+		"zoom_face": "上颌骨、颧骨和腭骨",
+		"one_face": [
+			"左侧上颌骨、颧骨和腭骨",
+			"右侧上颌骨、颧骨和腭骨"
+		],
+		"zoom_mandible": "下颌骨和舌骨",
+		"zoom_atlas": "寰椎（C1）",
+		"zoom_axis": "枢椎（C2）",
+		"zoom_vertebrae": "典型椎骨",
+		"zoom_sacrum": "骶骨",
+		"zoom_sternum": "胸骨",
+		"one_ribs": [
+			"左侧肋骨",
+			"右侧肋骨"
+		],
+		"zoom_clavicle": "锁骨",
+		"one_clavicle": [
+			"左侧锁骨",
+			"右侧锁骨"
+		],
+		"zoom_scapula": "肩胛骨",
+		"one_scapula": [
+			"左侧肩胛骨",
+			"右侧肩胛骨"
+		],
+		"zoom_humerus": "肱骨",
+		"one_humerus": [
+			"左侧肱骨",
+			"右侧肱骨"
+		],
+		"zoom_radius": "桡骨",
+		"one_radius": [
+			"左侧桡骨",
+			"右侧桡骨"
+		],
+		"zoom_ulna": "尺骨",
+		"one_ulna": [
+			"左侧尺骨",
+			"右侧尺骨"
+		],
+		"zoom_hip": "髋骨",
+		"one_hip": [
+			"左侧髋骨",
+			"右侧髋骨"
+		],
+		"zoom_femur": "股骨",
+		"one_femur": [
+			"左侧股骨",
+			"右侧股骨"
+		],
+		"zoom_patella": "髌骨",
+		"one_patella": [
+			"左侧髌骨",
+			"右侧髌骨"
+		],
+		"zoom_tibia": "胫骨",
+		"one_tibia": [
+			"左侧胫骨",
+			"右侧胫骨"
+		],
+		"zoom_fibula": "腓骨",
+		"one_fibula": [
+			"左侧腓骨",
+			"右侧腓骨"
+		],
+		"zoom_talus": "距骨",
+		"one_talus": [
+			"左侧距骨",
+			"右侧距骨"
+		],
+		"zoom_calcaneus": "跟骨",
+		"one_calcaneus": [
+			"左侧跟骨",
+			"右侧跟骨"
+		],
+		"zoom_b_navicular_bone": "足舟骨",
+		"one_b_navicular_bone": [
+			"左侧足舟骨",
+			"右侧足舟骨"
+		],
+		"zoom_b_cuboid_bone": "骰骨",
+		"one_b_cuboid_bone": [
+			"左侧骰骨",
+			"右侧骰骨"
+		],
+		"zoom_b_fifth_metatarsal_bone": "第五跖骨",
+		"one_b_fifth_metatarsal_bone": [
+			"左侧第五跖骨",
+			"右侧第五跖骨"
+		],
+		"zoom_b_first_metatarsal_bone": "第一跖骨",
+		"one_b_first_metatarsal_bone": [
+			"左侧第一跖骨",
+			"右侧第一跖骨"
+		],
+		"zoom_b_hamate_bone": "钩骨",
+		"one_b_hamate_bone": [
+			"左侧钩骨",
+			"右侧钩骨"
+		],
+		"zoom_b_scaphoid_bone": "手舟骨",
+		"one_b_scaphoid_bone": [
+			"左侧手舟骨",
+			"右侧手舟骨"
+		],
+		"zoom_b_trapezium_bone": "大多角骨",
+		"one_b_trapezium_bone": [
+			"左侧大多角骨",
+			"右侧大多角骨"
+		],
+		"zoom_b_third_metacarpal_bone": "第三掌骨",
+		"one_b_third_metacarpal_bone": [
+			"左侧第三掌骨",
+			"右侧第三掌骨"
+		],
+		"zoom_b_proximal_phalanx_of_third_finger_of_hand": "中指近节指骨",
+		"one_b_proximal_phalanx_of_third_finger_of_hand": [
+			"左侧中指近节指骨",
+			"右侧中指近节指骨"
+		],
+		"zoom_b_vertebra_c4": "颈椎（C4）",
+		"zoom_b_vertebra_t8": "胸椎（T8）",
+		"zoom_b_vertebra_l3": "腰椎（L3）",
+		"zoom_b_manubrium_of_sternum": "胸骨柄",
+		"zoom_b_body_of_sternum": "胸骨体",
+		"zoom_b_xiphoid_process": "剑突",
+		"zoom_b_sixth_rib": "典型肋骨（第六肋）",
+		"one_b_sixth_rib": [
+			"左侧典型肋骨（第六肋）",
+			"右侧典型肋骨（第六肋）"
+		],
+		"zoom_b_first_rib": "第一肋",
+		"one_b_first_rib": [
+			"左侧第一肋",
+			"右侧第一肋"
+		],
+		"zoom_b_maxilla": "上颌骨",
+		"one_b_maxilla": [
+			"左侧上颌骨",
+			"右侧上颌骨"
+		],
+		"zoom_b_zygomatic_bone": "颧骨",
+		"one_b_zygomatic_bone": [
+			"左侧颧骨",
+			"右侧颧骨"
+		],
+		"zoom_b_palatine_bone": "腭骨",
+		"one_b_palatine_bone": [
+			"左侧腭骨",
+			"右侧腭骨"
+		],
+		"zoom_b_mandible": "下颌骨",
+		"zoom_b_hyoid_bone": "舌骨"
+	},
+	"units": {
+		"hip_bone_asis": [
+			"髂前上棘（髋部前面的尖点）",
+			"髂前上棘"
+		],
+		"hip_bone_psis": [
+			"髂后上棘（骨盆后面小窝的下方）",
+			"髂后上棘"
+		],
+		"hip_bone_aiis": [
+			"髂前下棘"
+		],
+		"hip_bone_piis": [
+			"髂后下棘"
+		],
+		"hip_bone_tubercle_of_iliac_crest": [
+			"髂结节"
+		],
+		"hip_bone_pubic_tubercle": [
+			"耻骨结节"
+		],
+		"hip_bone_iliopubic_eminence": [
+			"髂耻隆起"
+		],
+		"hip_bone_ischial_spine": [
+			"坐骨棘"
+		],
+		"hip_bone_lunate_surface": [
+			"髋臼月状面"
+		],
+		"hip_bone_auricular_surface": [
+			"髂骨耳状面"
+		],
+		"hip_bone_symphysial_surface": [
+			"耻骨联合面"
+		],
+		"hip_bone_acetabular_notch": [
+			"髋臼切迹"
+		],
+		"hip_bone_acetabular_fossa": [
+			"髋臼窝"
+		],
+		"hip_bone_obturator_groove": [
+			"闭孔沟"
+		],
+		"hip_bone_anterior_gluteal_line": [
+			"臀前线"
+		],
+		"hip_bone_posterior_gluteal_line": [
+			"臀后线"
+		],
+		"hip_bone_inferior_gluteal_line": [
+			"臀下线"
+		],
+		"hip_bone_arcuate_line": [
+			"弓状线"
+		],
+		"hip_bone_pecten_pubis": [
+			"耻骨梳（耻骨肌线）"
+		],
+		"hip_bone_pubic_crest": [
+			"耻骨嵴"
+		],
+		"hip_bone_greater_sciatic_notch": [
+			"坐骨大切迹"
+		],
+		"hip_bone_lesser_sciatic_notch": [
+			"坐骨小切迹"
+		],
+		"hip_bone_obturator_foramen": [
+			"闭孔"
+		],
+		"hip_bone_iliac_crest": [
+			"髂嵴（叉腰时手搭着的骨缘）",
+			"髂嵴"
+		],
+		"hip_bone_iliac_tuberosity": [
+			"髂粗隆"
+		],
+		"hip_bone_ischial_tuberosity": [
+			"坐骨结节（坐着时着力的骨）",
+			"坐骨结节"
+		],
+		"hip_bone_iliac_fossa": [
+			"髂窝"
+		],
+		"hip_bone_gluteal_surface": [
+			"髂骨臀面"
+		],
+		"hip_bone_superior_pubic_ramus": [
+			"耻骨上支"
+		],
+		"hip_bone_inferior_pubic_ramus": [
+			"耻骨下支"
+		],
+		"hip_bone_ischial_ramus": [
+			"坐骨支"
+		],
+		"hip_bone_body_of_pubis": [
+			"耻骨体"
+		],
+		"hip_bone_body_of_ischium": [
+			"坐骨体"
+		],
+		"hip_bone_body_of_ilium": [
+			"髂骨体"
+		],
+		"femur_fovea_capitis": [
+			"股骨头凹"
+		],
+		"femur_head": [
+			"股骨头（髋关节的球）",
+			"股骨头"
+		],
+		"femur_quadrate_tubercle": [
+			"股方肌结节"
+		],
+		"femur_lesser_trochanter": [
+			"小转子"
+		],
+		"femur_intertrochanteric_crest": [
+			"转子间嵴"
+		],
+		"femur_intertrochanteric_line": [
+			"转子间线"
+		],
+		"femur_trochanteric_fossa": [
+			"转子窝"
+		],
+		"femur_neck": [
+			"股骨颈"
+		],
+		"femur_greater_trochanter": [
+			"大转子（髋部侧面能摸到的隆起）",
+			"大转子"
+		],
+		"femur_adductor_tubercle": [
+			"收肌结节"
+		],
+		"femur_medial_epicondyle": [
+			"股骨内上髁（膝内侧的骨突）",
+			"股骨内上髁"
+		],
+		"femur_lateral_epicondyle": [
+			"股骨外上髁（膝外侧的骨突）",
+			"股骨外上髁"
+		],
+		"femur_patellar_surface": [
+			"髌面（髌骨滑动的沟）",
+			"髌面"
+		],
+		"femur_intercondylar_fossa": [
+			"髁间窝"
+		],
+		"femur_medial_condyle": [
+			"股骨内侧髁"
+		],
+		"femur_lateral_condyle": [
+			"股骨外侧髁"
+		],
+		"femur_gluteal_tuberosity": [
+			"臀肌粗隆"
+		],
+		"femur_pectineal_line": [
+			"股骨耻骨肌线"
+		],
+		"femur_linea_aspera": [
+			"粗线（拉丁语意为“粗糙的线”）",
+			"粗线"
+		],
+		"femur_medial_supracondylar_line": [
+			"内侧髁上线"
+		],
+		"femur_lateral_supracondylar_line": [
+			"外侧髁上线"
+		],
+		"femur_popliteal_surface": [
+			"腘面"
+		],
+		"femur_shaft": [
+			"股骨体"
+		],
+		"patella_apex": [
+			"髌尖"
+		],
+		"patella_base": [
+			"髌底"
+		],
+		"patella_articular_surface": [
+			"髌骨关节面"
+		],
+		"patella_anterior_surface": [
+			"髌骨前面（膝盖骨的前面）",
+			"髌骨前面"
+		],
+		"tibia_intercondylar_eminence": [
+			"髁间隆起"
+		],
+		"tibia_gerdys_tubercle": [
+			"髂胫束结节（Gerdy 结节）"
+		],
+		"tibia_fibular_facet": [
+			"胫骨腓关节面"
+		],
+		"tibia_tibial_tuberosity": [
+			"胫骨粗隆（髌骨下方的隆起）",
+			"胫骨粗隆"
+		],
+		"tibia_soleal_line": [
+			"比目鱼肌线"
+		],
+		"tibia_anterior_border": [
+			"胫骨前缘（小腿前面的骨嵴）",
+			"胫骨前缘"
+		],
+		"tibia_interosseous_border": [
+			"胫骨骨间缘"
+		],
+		"tibia_fibular_notch": [
+			"腓切迹"
+		],
+		"tibia_medial_malleolus": [
+			"内踝（脚踝内侧的突起）",
+			"内踝"
+		],
+		"tibia_inferior_articular_surface": [
+			"胫骨下关节面"
+		],
+		"tibia_medial_condyle": [
+			"胫骨内侧髁"
+		],
+		"tibia_lateral_condyle": [
+			"胫骨外侧髁"
+		],
+		"tibia_medial_surface": [
+			"胫骨内侧面（小腿内侧的平面）",
+			"胫骨内侧面"
+		],
+		"tibia_shaft": [
+			"胫骨体"
+		],
+		"fibula_apex_of_head": [
+			"腓骨头尖（茎突）"
+		],
+		"fibula_malleolar_fossa": [
+			"外踝窝"
+		],
+		"fibula_interosseous_border": [
+			"腓骨骨间缘"
+		],
+		"fibula_head": [
+			"腓骨头（膝下方小腿外侧能摸到的圆突）",
+			"腓骨头"
+		],
+		"fibula_neck": [
+			"腓骨颈"
+		],
+		"fibula_lateral_malleolus": [
+			"外踝（脚踝外侧的突起）",
+			"外踝"
+		],
+		"fibula_shaft": [
+			"腓骨体"
+		],
+		"calcaneus_fibular_trochlea": [
+			"腓骨肌滑车（腓骨肌结节）",
+			"腓骨肌滑车"
+		],
+		"calcaneus_posterior_talar_facet": [
+			"后距关节面"
+		],
+		"calcaneus_cuboid_facet": [
+			"骰骨关节面"
+		],
+		"calcaneus_sustentaculum_tali": [
+			"载距突（托住距骨的骨架）",
+			"载距突"
+		],
+		"calcaneus_calcaneal_tuberosity": [
+			"跟骨结节（足跟）",
+			"跟骨结节"
+		],
+		"talus_lateral_process": [
+			"距骨外侧突"
+		],
+		"talus_trochlea": [
+			"距骨滑车（踝关节的穹顶）",
+			"距骨滑车"
+		],
+		"talus_head": [
+			"距骨头"
+		],
+		"talus_posterior_process": [
+			"距骨后突"
+		],
+		"talus_neck": [
+			"距骨颈"
+		],
+		"navicular_bone_tuberosity": [
+			"舟骨粗隆（踝前方足内侧的隆起）",
+			"舟骨粗隆"
+		],
+		"cuboid_bone_groove": [
+			"腓骨长肌腱沟（腓骨肌沟）",
+			"腓骨长肌腱沟"
+		],
+		"fifth_metatarsal_bone_tuberosity": [
+			"第五跖骨粗隆（足外侧缘中部的隆起）",
+			"第五跖骨粗隆"
+		],
+		"first_metatarsal_bone_head": [
+			"跖骨头（前脚掌）",
+			"跖骨头"
+		],
+		"first_metatarsal_bone_base": [
+			"跖骨底"
+		],
+		"first_metatarsal_bone_shaft": [
+			"跖骨体（骨干）",
+			"跖骨体"
+		],
+		"clavicle_conoid_tubercle": [
+			"锥状结节"
+		],
+		"clavicle_trapezoid_line": [
+			"斜方线"
+		],
+		"clavicle_costoclavicular_impression": [
+			"肋锁韧带压迹（肋粗隆）",
+			"肋锁韧带压迹"
+		],
+		"clavicle_subclavian_groove": [
+			"锁骨下肌沟"
+		],
+		"clavicle_sternal_end": [
+			"锁骨胸骨端"
+		],
+		"clavicle_acromial_end": [
+			"锁骨肩峰端"
+		],
+		"clavicle_shaft": [
+			"锁骨体"
+		],
+		"scapula_supraglenoid_tubercle": [
+			"盂上结节"
+		],
+		"scapula_infraglenoid_tubercle": [
+			"盂下结节"
+		],
+		"scapula_glenoid_cavity": [
+			"关节盂（肩关节窝）",
+			"关节盂"
+		],
+		"scapula_suprascapular_notch": [
+			"肩胛切迹（肩胛上切迹）",
+			"肩胛切迹"
+		],
+		"scapula_spinoglenoid_notch": [
+			"冈盂切迹（肩胛大切迹）",
+			"冈盂切迹"
+		],
+		"scapula_superior_angle": [
+			"肩胛骨上角"
+		],
+		"scapula_inferior_angle": [
+			"肩胛骨下角（肩胛骨的下端）",
+			"肩胛骨下角"
+		],
+		"scapula_superior_border": [
+			"肩胛骨上缘"
+		],
+		"scapula_medial_border": [
+			"肩胛骨内侧缘（脊柱缘：靠近脊柱的边缘）",
+			"肩胛骨内侧缘"
+		],
+		"scapula_coracoid_process": [
+			"喙突（锁骨外侧下方的“乌鸦嘴”）",
+			"喙突"
+		],
+		"scapula_acromion": [
+			"肩峰（肩部的骨尖）",
+			"肩峰"
+		],
+		"scapula_neck": [
+			"肩胛颈"
+		],
+		"scapula_lateral_border": [
+			"肩胛骨外侧缘（腋缘：靠近腋窝的边缘）",
+			"肩胛骨外侧缘"
+		],
+		"scapula_spine": [
+			"肩胛冈（横过肩胛骨背面可摸到的骨嵴）",
+			"肩胛冈"
+		],
+		"scapula_supraspinous_fossa": [
+			"冈上窝"
+		],
+		"scapula_infraspinous_fossa": [
+			"冈下窝"
+		],
+		"scapula_subscapular_fossa": [
+			"肩胛下窝"
+		],
+		"humerus_anatomical_neck": [
+			"肱骨解剖颈"
+		],
+		"humerus_head": [
+			"肱骨头"
+		],
+		"humerus_crest_of_greater_tubercle": [
+			"大结节嵴（结节间沟外侧唇）",
+			"大结节嵴"
+		],
+		"humerus_crest_of_lesser_tubercle": [
+			"小结节嵴（结节间沟内侧唇）",
+			"小结节嵴"
+		],
+		"humerus_intertubercular_sulcus": [
+			"结节间沟（二头肌沟）",
+			"结节间沟"
+		],
+		"humerus_lesser_tubercle": [
+			"小结节"
+		],
+		"humerus_greater_tubercle": [
+			"大结节"
+		],
+		"humerus_surgical_neck": [
+			"肱骨外科颈"
+		],
+		"humerus_capitulum": [
+			"肱骨小头"
+		],
+		"humerus_trochlea": [
+			"肱骨滑车"
+		],
+		"humerus_coronoid_fossa": [
+			"冠突窝"
+		],
+		"humerus_radial_fossa": [
+			"桡窝"
+		],
+		"humerus_olecranon_fossa": [
+			"鹰嘴窝"
+		],
+		"humerus_groove_for_ulnar_nerve": [
+			"尺神经沟（撞到会发麻的“麻筋”）",
+			"尺神经沟"
+		],
+		"humerus_medial_epicondyle": [
+			"肱骨内上髁（肘内侧的骨突）",
+			"肱骨内上髁"
+		],
+		"humerus_lateral_epicondyle": [
+			"肱骨外上髁（肘外侧的骨突）",
+			"肱骨外上髁"
+		],
+		"humerus_medial_supracondylar_ridge": [
+			"内侧髁上嵴"
+		],
+		"humerus_lateral_supracondylar_ridge": [
+			"外侧髁上嵴"
+		],
+		"humerus_deltoid_tuberosity": [
+			"三角肌粗隆"
+		],
+		"humerus_radial_groove": [
+			"桡神经沟（螺旋沟）",
+			"桡神经沟"
+		],
+		"humerus_shaft": [
+			"肱骨体"
+		],
+		"radius_dorsal_tubercle": [
+			"桡骨背侧结节（Lister 结节）"
+		],
+		"radius_ulnar_notch": [
+			"桡骨尺切迹"
+		],
+		"radius_carpal_articular_surface": [
+			"桡骨腕关节面"
+		],
+		"radius_styloid_process": [
+			"桡骨茎突（手腕拇指侧的骨尖）",
+			"桡骨茎突"
+		],
+		"radius_head": [
+			"桡骨头"
+		],
+		"radius_neck": [
+			"桡骨颈"
+		],
+		"radius_radial_tuberosity": [
+			"桡骨粗隆"
+		],
+		"radius_interosseous_border": [
+			"桡骨骨间缘"
+		],
+		"radius_shaft": [
+			"桡骨体"
+		],
+		"ulna_radial_notch": [
+			"尺骨桡切迹"
+		],
+		"ulna_trochlear_notch": [
+			"滑车切迹"
+		],
+		"ulna_ulnar_tuberosity": [
+			"尺骨粗隆"
+		],
+		"ulna_coronoid_process": [
+			"尺骨冠突"
+		],
+		"ulna_olecranon": [
+			"鹰嘴（肘尖）",
+			"鹰嘴"
+		],
+		"ulna_styloid_process": [
+			"尺骨茎突"
+		],
+		"ulna_head": [
+			"尺骨头"
+		],
+		"ulna_supinator_crest": [
+			"旋后肌嵴"
+		],
+		"ulna_interosseous_border": [
+			"尺骨骨间缘"
+		],
+		"ulna_shaft": [
+			"尺骨体"
+		],
+		"hamate_bone_hook": [
+			"钩骨钩（钩）",
+			"钩骨钩"
+		],
+		"scaphoid_bone_tubercle": [
+			"舟骨结节"
+		],
+		"trapezium_bone_tubercle": [
+			"大多角骨结节（大多角骨嵴）",
+			"大多角骨结节"
+		],
+		"third_metacarpal_bone_styloid_process": [
+			"第三掌骨茎突"
+		],
+		"third_metacarpal_bone_head": [
+			"掌骨头（指根关节）",
+			"掌骨头"
+		],
+		"third_metacarpal_bone_base": [
+			"掌骨底"
+		],
+		"third_metacarpal_bone_shaft": [
+			"掌骨体（骨干）",
+			"掌骨体"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_head": [
+			"指骨头"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_base": [
+			"指骨底"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_shaft": [
+			"指骨体（骨干）",
+			"指骨体"
+		],
+		"atlas_c1_facet_for_dens": [
+			"齿突凹"
+		],
+		"atlas_c1_anterior_tubercle": [
+			"寰椎前结节"
+		],
+		"atlas_c1_posterior_tubercle": [
+			"寰椎后结节"
+		],
+		"atlas_c1_groove_for_vertebral_artery": [
+			"椎动脉沟"
+		],
+		"atlas_c1_superior_articular_facet": [
+			"寰椎上关节面"
+		],
+		"atlas_c1_inferior_articular_facet": [
+			"寰椎下关节面"
+		],
+		"atlas_c1_transverse_foramen": [
+			"寰椎横突孔"
+		],
+		"atlas_c1_transverse_process": [
+			"寰椎横突"
+		],
+		"atlas_c1_anterior_arch": [
+			"寰椎前弓"
+		],
+		"atlas_c1_posterior_arch": [
+			"寰椎后弓"
+		],
+		"atlas_c1_lateral_mass": [
+			"寰椎侧块"
+		],
+		"axis_c2_dens": [
+			"齿突（寰椎绕其旋转的轴）",
+			"齿突"
+		],
+		"axis_c2_superior_articular_facet": [
+			"枢椎上关节面"
+		],
+		"axis_c2_transverse_foramen": [
+			"枢椎横突孔"
+		],
+		"axis_c2_transverse_process": [
+			"枢椎横突"
+		],
+		"axis_c2_spinous_process": [
+			"枢椎棘突（颅骨下方正中第一个能摸到的骨突）",
+			"枢椎棘突"
+		],
+		"axis_c2_lamina": [
+			"枢椎椎弓板"
+		],
+		"axis_c2_body": [
+			"枢椎椎体"
+		],
+		"vertebra_c4_transverse_foramen": [
+			"横突孔"
+		],
+		"vertebra_c4_anterior_tubercle": [
+			"颈椎横突前结节"
+		],
+		"vertebra_c4_posterior_tubercle": [
+			"颈椎横突后结节"
+		],
+		"vertebra_c4_uncinate_process": [
+			"钩突（颈椎）"
+		],
+		"vertebra_c4_pedicle": [
+			"颈椎椎弓根"
+		],
+		"vertebra_c4_vertebral_foramen": [
+			"颈椎椎孔"
+		],
+		"vertebra_c4_spinous_process": [
+			"颈椎棘突"
+		],
+		"vertebra_c4_superior_articular_process": [
+			"颈椎上关节突"
+		],
+		"vertebra_c4_inferior_articular_process": [
+			"颈椎下关节突"
+		],
+		"vertebra_c4_transverse_process": [
+			"颈椎横突"
+		],
+		"vertebra_c4_lamina": [
+			"颈椎椎弓板"
+		],
+		"vertebra_c4_body": [
+			"颈椎椎体"
+		],
+		"vertebra_t8_superior_costal_facet": [
+			"上肋凹"
+		],
+		"vertebra_t8_inferior_costal_facet": [
+			"下肋凹"
+		],
+		"vertebra_t8_transverse_costal_facet": [
+			"横突肋凹"
+		],
+		"vertebra_t8_vertebral_foramen": [
+			"胸椎椎孔"
+		],
+		"vertebra_t8_transverse_process": [
+			"胸椎横突"
+		],
+		"vertebra_t8_superior_articular_process": [
+			"胸椎上关节突"
+		],
+		"vertebra_t8_inferior_articular_process": [
+			"胸椎下关节突"
+		],
+		"vertebra_t8_spinous_process": [
+			"胸椎棘突（沿背部正中能摸到的骨突之一）",
+			"胸椎棘突"
+		],
+		"vertebra_t8_pedicle": [
+			"胸椎椎弓根"
+		],
+		"vertebra_t8_lamina": [
+			"胸椎椎弓板"
+		],
+		"vertebra_t8_body": [
+			"胸椎椎体"
+		],
+		"vertebra_l3_vertebral_foramen": [
+			"腰椎椎孔"
+		],
+		"vertebra_l3_mammillary_process": [
+			"乳头突"
+		],
+		"vertebra_l3_spinous_process": [
+			"腰椎棘突（下背部正中能摸到的骨突）",
+			"腰椎棘突"
+		],
+		"vertebra_l3_transverse_process": [
+			"腰椎横突"
+		],
+		"vertebra_l3_superior_articular_process": [
+			"腰椎上关节突"
+		],
+		"vertebra_l3_inferior_articular_process": [
+			"腰椎下关节突"
+		],
+		"vertebra_l3_pedicle": [
+			"腰椎椎弓根"
+		],
+		"vertebra_l3_lamina": [
+			"腰椎椎弓板"
+		],
+		"vertebra_l3_body": [
+			"腰椎椎体"
+		],
+		"sacrum_anterior_sacral_foramina": [
+			"骶前孔"
+		],
+		"sacrum_posterior_sacral_foramina": [
+			"骶后孔"
+		],
+		"sacrum_sacral_hiatus": [
+			"骶管裂孔"
+		],
+		"sacrum_sacral_canal": [
+			"骶管"
+		],
+		"sacrum_sacral_cornu": [
+			"骶角（角）",
+			"骶角"
+		],
+		"sacrum_apex": [
+			"骶骨尖"
+		],
+		"sacrum_auricular_surface": [
+			"骶骨耳状面（耳形的面）",
+			"骶骨耳状面"
+		],
+		"sacrum_promontory": [
+			"骶岬"
+		],
+		"sacrum_base": [
+			"骶骨底"
+		],
+		"sacrum_superior_articular_process": [
+			"骶骨上关节突"
+		],
+		"sacrum_sacral_tuberosity": [
+			"骶粗隆"
+		],
+		"sacrum_lateral_sacral_crest": [
+			"骶外侧嵴"
+		],
+		"sacrum_median_sacral_crest": [
+			"骶正中嵴"
+		],
+		"sacrum_transverse_ridges": [
+			"骶骨横线"
+		],
+		"sacrum_ala": [
+			"骶翼（翼）",
+			"骶翼"
+		],
+		"manubrium_of_sternum_clavicular_notch": [
+			"锁切迹"
+		],
+		"manubrium_of_sternum_jugular_notch": [
+			"颈静脉切迹（胸骨上切迹：喉咙底部的凹陷）",
+			"颈静脉切迹（胸骨上切迹）"
+		],
+		"manubrium_of_sternum_costal_notches": [
+			"肋切迹"
+		],
+		"manubrium_of_sternum_manubrium": [
+			"胸骨柄（柄）",
+			"胸骨柄"
+		],
+		"body_of_sternum_costal_notches": [
+			"肋切迹"
+		],
+		"body_of_sternum_sternal_angle": [
+			"胸骨角（Louis 角）",
+			"胸骨角"
+		],
+		"body_of_sternum_body": [
+			"胸骨体"
+		],
+		"xiphoid_process_xiphoid_process": [
+			"剑突（胸骨下端的小尖）",
+			"剑突"
+		],
+		"sixth_rib_head": [
+			"肋头"
+		],
+		"sixth_rib_tubercle": [
+			"肋结节"
+		],
+		"sixth_rib_neck": [
+			"肋颈"
+		],
+		"sixth_rib_costal_groove": [
+			"肋沟"
+		],
+		"sixth_rib_angle": [
+			"肋角"
+		],
+		"sixth_rib_sternal_end": [
+			"肋骨胸骨端（前端）"
+		],
+		"sixth_rib_shaft": [
+			"肋体（骨干）",
+			"肋体"
+		],
+		"first_rib_scalene_tubercle": [
+			"前斜角肌结节（第一肋内缘、两条沟之间的小隆起）",
+			"前斜角肌结节"
+		],
+		"first_rib_groove_for_subclavian_artery": [
+			"锁骨下动脉沟（就在前斜角肌结节后方的沟）",
+			"锁骨下动脉沟"
+		],
+		"first_rib_groove_for_subclavian_vein": [
+			"锁骨下静脉沟（前斜角肌结节前方的沟）",
+			"锁骨下静脉沟"
+		],
+		"frontal_bone_supraorbital_foramen": [
+			"眶上孔（切迹）"
+		],
+		"frontal_bone_supraorbital_margin": [
+			"眶上缘（眼眶的骨性上缘）",
+			"眶上缘"
+		],
+		"frontal_bone_zygomatic_process": [
+			"额骨颧突"
+		],
+		"frontal_bone_glabella": [
+			"眉间（两眉之间的光滑处）",
+			"眉间"
+		],
+		"frontal_bone_superciliary_arch": [
+			"眉弓（眉毛下方的骨嵴）",
+			"眉弓"
+		],
+		"frontal_bone_frontal_eminence": [
+			"额结节（前额的圆形隆起）",
+			"额结节"
+		],
+		"frontal_bone_frontal_crest": [
+			"额嵴"
+		],
+		"frontal_bone_orbital_part": [
+			"额骨眶部"
+		],
+		"frontal_bone_squamous_part": [
+			"额鳞（前额）",
+			"额鳞"
+		],
+		"parietal_bone_parietal_foramen": [
+			"顶孔"
+		],
+		"parietal_bone_squamous_suture": [
+			"鳞缝"
+		],
+		"parietal_bone_coronal_suture": [
+			"冠状缝"
+		],
+		"parietal_bone_sagittal_suture": [
+			"矢状缝"
+		],
+		"parietal_bone_lambdoid_suture": [
+			"人字缝"
+		],
+		"parietal_bone_superior_temporal_line": [
+			"上颞线"
+		],
+		"parietal_bone_inferior_temporal_line": [
+			"下颞线"
+		],
+		"parietal_bone_parietal_eminence": [
+			"顶结节（头部最宽处）",
+			"顶结节"
+		],
+		"occipital_bone_hypoglossal_canal": [
+			"舌下神经管"
+		],
+		"occipital_bone_occipital_condyle": [
+			"枕髁"
+		],
+		"occipital_bone_jugular_notch": [
+			"枕骨颈静脉切迹"
+		],
+		"occipital_bone_foramen_magnum": [
+			"枕骨大孔（颅底的大孔）",
+			"枕骨大孔"
+		],
+		"occipital_bone_external_occipital_protuberance": [
+			"枕外隆凸（后脑勺的隆起）",
+			"枕外隆凸"
+		],
+		"occipital_bone_internal_occipital_protuberance": [
+			"枕内隆凸"
+		],
+		"occipital_bone_external_occipital_crest": [
+			"枕外嵴"
+		],
+		"occipital_bone_superior_nuchal_line": [
+			"上项线"
+		],
+		"occipital_bone_inferior_nuchal_line": [
+			"下项线"
+		],
+		"occipital_bone_groove_for_transverse_sinus": [
+			"横窦沟"
+		],
+		"occipital_bone_basilar_part": [
+			"枕骨基底部"
+		],
+		"occipital_bone_squamous_part": [
+			"枕鳞（颅骨后部）",
+			"枕鳞"
+		],
+		"temporal_bone_stylomastoid_foramen": [
+			"茎乳孔"
+		],
+		"temporal_bone_carotid_canal": [
+			"颈动脉管"
+		],
+		"temporal_bone_jugular_fossa": [
+			"颈静脉窝"
+		],
+		"temporal_bone_internal_acoustic_meatus": [
+			"内耳道"
+		],
+		"temporal_bone_external_acoustic_meatus": [
+			"外耳道（耳道）",
+			"外耳道"
+		],
+		"temporal_bone_styloid_process": [
+			"颞骨茎突"
+		],
+		"temporal_bone_mastoid_notch": [
+			"乳突切迹"
+		],
+		"temporal_bone_mastoid_process": [
+			"乳突（耳垂后方能摸到的隆起）",
+			"乳突"
+		],
+		"temporal_bone_articular_tubercle": [
+			"关节结节"
+		],
+		"temporal_bone_mandibular_fossa": [
+			"下颌窝（颞下颌关节窝）",
+			"下颌窝"
+		],
+		"temporal_bone_zygomatic_process": [
+			"颞骨颧突（颧弓的后半部）",
+			"颞骨颧突"
+		],
+		"temporal_bone_tympanic_part": [
+			"颞骨鼓部"
+		],
+		"temporal_bone_petrous_part": [
+			"颞骨岩部"
+		],
+		"temporal_bone_squamous_part": [
+			"颞骨鳞部"
+		],
+		"sphenoid_bone_posterior_clinoid_process": [
+			"后床突"
+		],
+		"sphenoid_bone_anterior_clinoid_process": [
+			"前床突"
+		],
+		"sphenoid_bone_tuberculum_sellae": [
+			"鞍结节"
+		],
+		"sphenoid_bone_optic_canal": [
+			"视神经管"
+		],
+		"sphenoid_bone_foramen_rotundum": [
+			"圆孔"
+		],
+		"sphenoid_bone_foramen_spinosum": [
+			"棘孔"
+		],
+		"sphenoid_bone_foramen_ovale": [
+			"卵圆孔"
+		],
+		"sphenoid_bone_superior_orbital_fissure": [
+			"眶上裂"
+		],
+		"sphenoid_bone_dorsum_sellae": [
+			"鞍背"
+		],
+		"sphenoid_bone_sella_turcica": [
+			"蝶鞍（“土耳其鞍”）",
+			"蝶鞍"
+		],
+		"sphenoid_bone_pterygoid_hamulus": [
+			"翼钩"
+		],
+		"sphenoid_bone_medial_pterygoid_plate": [
+			"翼突内侧板"
+		],
+		"sphenoid_bone_lateral_pterygoid_plate": [
+			"翼突外侧板"
+		],
+		"sphenoid_bone_lesser_wing": [
+			"蝶骨小翼"
+		],
+		"sphenoid_bone_greater_wing": [
+			"蝶骨大翼"
+		],
+		"sphenoid_bone_body": [
+			"蝶骨体"
+		],
+		"ethmoid_bone_crista_galli": [
+			"鸡冠（拉丁语意为“公鸡的冠”）",
+			"鸡冠"
+		],
+		"ethmoid_bone_cribriform_plate": [
+			"筛板（拉丁语意为“筛子状的”）",
+			"筛板"
+		],
+		"ethmoid_bone_perpendicular_plate": [
+			"筛骨垂直板"
+		],
+		"ethmoid_bone_orbital_plate": [
+			"筛骨眶板（又称纸样板，像纸一样薄）",
+			"筛骨眶板"
+		],
+		"ethmoid_bone_superior_nasal_concha": [
+			"上鼻甲"
+		],
+		"ethmoid_bone_middle_nasal_concha": [
+			"中鼻甲"
+		],
+		"maxilla_infraorbital_foramen": [
+			"眶下孔"
+		],
+		"maxilla_anterior_nasal_spine": [
+			"鼻前棘"
+		],
+		"maxilla_incisive_fossa": [
+			"切牙窝"
+		],
+		"maxilla_palatine_process": [
+			"上颌骨腭突（口腔顶部的前部）",
+			"上颌骨腭突"
+		],
+		"maxilla_alveolar_process": [
+			"上颌骨牙槽突"
+		],
+		"maxilla_frontal_process": [
+			"上颌骨额突"
+		],
+		"maxilla_zygomatic_process": [
+			"上颌骨颧突"
+		],
+		"maxilla_orbital_surface": [
+			"上颌骨眶面"
+		],
+		"maxilla_body": [
+			"上颌体"
+		],
+		"zygomatic_bone_frontal_process": [
+			"颧骨额突"
+		],
+		"zygomatic_bone_temporal_process": [
+			"颧骨颞突"
+		],
+		"zygomatic_bone_body": [
+			"颧骨体（颧骨）",
+			"颧骨体"
+		],
+		"palatine_bone_perpendicular_plate": [
+			"腭骨垂直板"
+		],
+		"palatine_bone_horizontal_plate": [
+			"腭骨水平板（口腔顶部的后部）",
+			"腭骨水平板"
+		],
+		"mandible_lingula": [
+			"下颌小舌"
+		],
+		"mandible_mandibular_foramen": [
+			"下颌孔"
+		],
+		"mandible_mental_foramen": [
+			"颏孔"
+		],
+		"mandible_mandibular_notch": [
+			"下颌切迹"
+		],
+		"mandible_mylohyoid_line": [
+			"下颌舌骨肌线"
+		],
+		"mandible_oblique_line": [
+			"下颌骨斜线"
+		],
+		"mandible_alveolar_process": [
+			"下颌骨牙槽部"
+		],
+		"mandible_mental_protuberance": [
+			"颏隆凸（下巴尖）",
+			"颏隆凸"
+		],
+		"mandible_condylar_process": [
+			"下颌骨髁突（构成颞下颌关节的突起）",
+			"下颌骨髁突"
+		],
+		"mandible_coronoid_process": [
+			"下颌骨冠突"
+		],
+		"mandible_angle": [
+			"下颌角（耳下方的下颌角）",
+			"下颌角"
+		],
+		"mandible_ramus": [
+			"下颌支"
+		],
+		"mandible_body": [
+			"下颌体"
+		],
+		"hyoid_bone_lesser_horn": [
+			"舌骨小角"
+		],
+		"hyoid_bone_greater_horn": [
+			"舌骨大角"
+		],
+		"hyoid_bone_body": [
+			"舌骨体"
+		]
+	},
+	"groups": {
+		"hip_bone_asis": [
+			"髂前上棘（髋部前面的尖点）",
+			"髂前上棘"
+		],
+		"hip_bone_psis": [
+			"髂后上棘（骨盆后面小窝的下方）",
+			"髂后上棘"
+		],
+		"hip_bone_aiis": [
+			"髂前下棘"
+		],
+		"hip_bone_piis": [
+			"髂后下棘"
+		],
+		"hip_bone_tubercle_of_iliac_crest": [
+			"髂结节"
+		],
+		"hip_bone_pubic_tubercle": [
+			"耻骨结节"
+		],
+		"hip_bone_iliopubic_eminence": [
+			"髂耻隆起"
+		],
+		"hip_bone_ischial_spine": [
+			"坐骨棘"
+		],
+		"hip_bone_lunate_surface": [
+			"髋臼月状面"
+		],
+		"hip_bone_auricular_surface": [
+			"髂骨耳状面"
+		],
+		"hip_bone_symphysial_surface": [
+			"耻骨联合面"
+		],
+		"hip_bone_acetabular_notch": [
+			"髋臼切迹"
+		],
+		"hip_bone_acetabular_fossa": [
+			"髋臼窝"
+		],
+		"hip_bone_obturator_groove": [
+			"闭孔沟"
+		],
+		"hip_bone_anterior_gluteal_line": [
+			"臀前线"
+		],
+		"hip_bone_posterior_gluteal_line": [
+			"臀后线"
+		],
+		"hip_bone_inferior_gluteal_line": [
+			"臀下线"
+		],
+		"hip_bone_arcuate_line": [
+			"弓状线"
+		],
+		"hip_bone_pecten_pubis": [
+			"耻骨梳（耻骨肌线）"
+		],
+		"hip_bone_pubic_crest": [
+			"耻骨嵴"
+		],
+		"hip_bone_greater_sciatic_notch": [
+			"坐骨大切迹"
+		],
+		"hip_bone_lesser_sciatic_notch": [
+			"坐骨小切迹"
+		],
+		"hip_bone_obturator_foramen": [
+			"闭孔"
+		],
+		"hip_bone_iliac_crest": [
+			"髂嵴（叉腰时手搭着的骨缘）",
+			"髂嵴"
+		],
+		"hip_bone_iliac_tuberosity": [
+			"髂粗隆"
+		],
+		"hip_bone_ischial_tuberosity": [
+			"坐骨结节（坐着时着力的骨）",
+			"坐骨结节"
+		],
+		"hip_bone_iliac_fossa": [
+			"髂窝"
+		],
+		"hip_bone_gluteal_surface": [
+			"髂骨臀面"
+		],
+		"hip_bone_superior_pubic_ramus": [
+			"耻骨上支"
+		],
+		"hip_bone_inferior_pubic_ramus": [
+			"耻骨下支"
+		],
+		"hip_bone_ischial_ramus": [
+			"坐骨支"
+		],
+		"hip_bone_body_of_pubis": [
+			"耻骨体"
+		],
+		"hip_bone_body_of_ischium": [
+			"坐骨体"
+		],
+		"hip_bone_body_of_ilium": [
+			"髂骨体"
+		],
+		"femur_fovea_capitis": [
+			"股骨头凹"
+		],
+		"femur_head": [
+			"股骨头（髋关节的球）",
+			"股骨头"
+		],
+		"femur_quadrate_tubercle": [
+			"股方肌结节"
+		],
+		"femur_lesser_trochanter": [
+			"小转子"
+		],
+		"femur_intertrochanteric_crest": [
+			"转子间嵴"
+		],
+		"femur_intertrochanteric_line": [
+			"转子间线"
+		],
+		"femur_trochanteric_fossa": [
+			"转子窝"
+		],
+		"femur_neck": [
+			"股骨颈"
+		],
+		"femur_greater_trochanter": [
+			"大转子（髋部侧面能摸到的隆起）",
+			"大转子"
+		],
+		"femur_adductor_tubercle": [
+			"收肌结节"
+		],
+		"femur_medial_epicondyle": [
+			"股骨内上髁（膝内侧的骨突）",
+			"股骨内上髁"
+		],
+		"femur_lateral_epicondyle": [
+			"股骨外上髁（膝外侧的骨突）",
+			"股骨外上髁"
+		],
+		"femur_patellar_surface": [
+			"髌面（髌骨滑动的沟）",
+			"髌面"
+		],
+		"femur_intercondylar_fossa": [
+			"髁间窝"
+		],
+		"femur_medial_condyle": [
+			"股骨内侧髁"
+		],
+		"femur_lateral_condyle": [
+			"股骨外侧髁"
+		],
+		"femur_gluteal_tuberosity": [
+			"臀肌粗隆"
+		],
+		"femur_pectineal_line": [
+			"股骨耻骨肌线"
+		],
+		"femur_linea_aspera": [
+			"粗线（拉丁语意为“粗糙的线”）",
+			"粗线"
+		],
+		"femur_medial_supracondylar_line": [
+			"内侧髁上线"
+		],
+		"femur_lateral_supracondylar_line": [
+			"外侧髁上线"
+		],
+		"femur_popliteal_surface": [
+			"腘面"
+		],
+		"femur_shaft": [
+			"股骨体"
+		],
+		"patella_apex": [
+			"髌尖"
+		],
+		"patella_base": [
+			"髌底"
+		],
+		"patella_articular_surface": [
+			"髌骨关节面"
+		],
+		"patella_anterior_surface": [
+			"髌骨前面（膝盖骨的前面）",
+			"髌骨前面"
+		],
+		"tibia_intercondylar_eminence": [
+			"髁间隆起"
+		],
+		"tibia_gerdys_tubercle": [
+			"髂胫束结节（Gerdy 结节）"
+		],
+		"tibia_fibular_facet": [
+			"胫骨腓关节面"
+		],
+		"tibia_tibial_tuberosity": [
+			"胫骨粗隆（髌骨下方的隆起）",
+			"胫骨粗隆"
+		],
+		"tibia_soleal_line": [
+			"比目鱼肌线"
+		],
+		"tibia_anterior_border": [
+			"胫骨前缘（小腿前面的骨嵴）",
+			"胫骨前缘"
+		],
+		"tibia_interosseous_border": [
+			"胫骨骨间缘"
+		],
+		"tibia_fibular_notch": [
+			"腓切迹"
+		],
+		"tibia_medial_malleolus": [
+			"内踝（脚踝内侧的突起）",
+			"内踝"
+		],
+		"tibia_inferior_articular_surface": [
+			"胫骨下关节面"
+		],
+		"tibia_medial_condyle": [
+			"胫骨内侧髁"
+		],
+		"tibia_lateral_condyle": [
+			"胫骨外侧髁"
+		],
+		"tibia_medial_surface": [
+			"胫骨内侧面（小腿内侧的平面）",
+			"胫骨内侧面"
+		],
+		"tibia_shaft": [
+			"胫骨体"
+		],
+		"fibula_apex_of_head": [
+			"腓骨头尖（茎突）"
+		],
+		"fibula_malleolar_fossa": [
+			"外踝窝"
+		],
+		"fibula_interosseous_border": [
+			"腓骨骨间缘"
+		],
+		"fibula_head": [
+			"腓骨头（膝下方小腿外侧能摸到的圆突）",
+			"腓骨头"
+		],
+		"fibula_neck": [
+			"腓骨颈"
+		],
+		"fibula_lateral_malleolus": [
+			"外踝（脚踝外侧的突起）",
+			"外踝"
+		],
+		"fibula_shaft": [
+			"腓骨体"
+		],
+		"calcaneus_fibular_trochlea": [
+			"腓骨肌滑车（腓骨肌结节）",
+			"腓骨肌滑车"
+		],
+		"calcaneus_posterior_talar_facet": [
+			"后距关节面"
+		],
+		"calcaneus_cuboid_facet": [
+			"骰骨关节面"
+		],
+		"calcaneus_sustentaculum_tali": [
+			"载距突（托住距骨的骨架）",
+			"载距突"
+		],
+		"calcaneus_calcaneal_tuberosity": [
+			"跟骨结节（足跟）",
+			"跟骨结节"
+		],
+		"talus_lateral_process": [
+			"距骨外侧突"
+		],
+		"talus_trochlea": [
+			"距骨滑车（踝关节的穹顶）",
+			"距骨滑车"
+		],
+		"talus_head": [
+			"距骨头"
+		],
+		"talus_posterior_process": [
+			"距骨后突"
+		],
+		"talus_neck": [
+			"距骨颈"
+		],
+		"navicular_bone_tuberosity": [
+			"舟骨粗隆（踝前方足内侧的隆起）",
+			"舟骨粗隆"
+		],
+		"cuboid_bone_groove": [
+			"腓骨长肌腱沟（腓骨肌沟）",
+			"腓骨长肌腱沟"
+		],
+		"fifth_metatarsal_bone_tuberosity": [
+			"第五跖骨粗隆（足外侧缘中部的隆起）",
+			"第五跖骨粗隆"
+		],
+		"first_metatarsal_bone_head": [
+			"跖骨头（前脚掌）",
+			"跖骨头"
+		],
+		"first_metatarsal_bone_base": [
+			"跖骨底"
+		],
+		"first_metatarsal_bone_shaft": [
+			"跖骨体（骨干）",
+			"跖骨体"
+		],
+		"clavicle_conoid_tubercle": [
+			"锥状结节"
+		],
+		"clavicle_trapezoid_line": [
+			"斜方线"
+		],
+		"clavicle_costoclavicular_impression": [
+			"肋锁韧带压迹（肋粗隆）",
+			"肋锁韧带压迹"
+		],
+		"clavicle_subclavian_groove": [
+			"锁骨下肌沟"
+		],
+		"clavicle_sternal_end": [
+			"锁骨胸骨端"
+		],
+		"clavicle_acromial_end": [
+			"锁骨肩峰端"
+		],
+		"clavicle_shaft": [
+			"锁骨体"
+		],
+		"scapula_supraglenoid_tubercle": [
+			"盂上结节"
+		],
+		"scapula_infraglenoid_tubercle": [
+			"盂下结节"
+		],
+		"scapula_glenoid_cavity": [
+			"关节盂（肩关节窝）",
+			"关节盂"
+		],
+		"scapula_suprascapular_notch": [
+			"肩胛切迹（肩胛上切迹）",
+			"肩胛切迹"
+		],
+		"scapula_spinoglenoid_notch": [
+			"冈盂切迹（肩胛大切迹）",
+			"冈盂切迹"
+		],
+		"scapula_superior_angle": [
+			"肩胛骨上角"
+		],
+		"scapula_inferior_angle": [
+			"肩胛骨下角（肩胛骨的下端）",
+			"肩胛骨下角"
+		],
+		"scapula_superior_border": [
+			"肩胛骨上缘"
+		],
+		"scapula_medial_border": [
+			"肩胛骨内侧缘（脊柱缘：靠近脊柱的边缘）",
+			"肩胛骨内侧缘"
+		],
+		"scapula_coracoid_process": [
+			"喙突（锁骨外侧下方的“乌鸦嘴”）",
+			"喙突"
+		],
+		"scapula_acromion": [
+			"肩峰（肩部的骨尖）",
+			"肩峰"
+		],
+		"scapula_neck": [
+			"肩胛颈"
+		],
+		"scapula_lateral_border": [
+			"肩胛骨外侧缘（腋缘：靠近腋窝的边缘）",
+			"肩胛骨外侧缘"
+		],
+		"scapula_spine": [
+			"肩胛冈（横过肩胛骨背面可摸到的骨嵴）",
+			"肩胛冈"
+		],
+		"scapula_supraspinous_fossa": [
+			"冈上窝"
+		],
+		"scapula_infraspinous_fossa": [
+			"冈下窝"
+		],
+		"scapula_subscapular_fossa": [
+			"肩胛下窝"
+		],
+		"humerus_anatomical_neck": [
+			"肱骨解剖颈"
+		],
+		"humerus_head": [
+			"肱骨头"
+		],
+		"humerus_crest_of_greater_tubercle": [
+			"大结节嵴（结节间沟外侧唇）",
+			"大结节嵴"
+		],
+		"humerus_crest_of_lesser_tubercle": [
+			"小结节嵴（结节间沟内侧唇）",
+			"小结节嵴"
+		],
+		"humerus_intertubercular_sulcus": [
+			"结节间沟（二头肌沟）",
+			"结节间沟"
+		],
+		"humerus_lesser_tubercle": [
+			"小结节"
+		],
+		"humerus_greater_tubercle": [
+			"大结节"
+		],
+		"humerus_surgical_neck": [
+			"肱骨外科颈"
+		],
+		"humerus_capitulum": [
+			"肱骨小头"
+		],
+		"humerus_trochlea": [
+			"肱骨滑车"
+		],
+		"humerus_coronoid_fossa": [
+			"冠突窝"
+		],
+		"humerus_radial_fossa": [
+			"桡窝"
+		],
+		"humerus_olecranon_fossa": [
+			"鹰嘴窝"
+		],
+		"humerus_groove_for_ulnar_nerve": [
+			"尺神经沟（撞到会发麻的“麻筋”）",
+			"尺神经沟"
+		],
+		"humerus_medial_epicondyle": [
+			"肱骨内上髁（肘内侧的骨突）",
+			"肱骨内上髁"
+		],
+		"humerus_lateral_epicondyle": [
+			"肱骨外上髁（肘外侧的骨突）",
+			"肱骨外上髁"
+		],
+		"humerus_medial_supracondylar_ridge": [
+			"内侧髁上嵴"
+		],
+		"humerus_lateral_supracondylar_ridge": [
+			"外侧髁上嵴"
+		],
+		"humerus_deltoid_tuberosity": [
+			"三角肌粗隆"
+		],
+		"humerus_radial_groove": [
+			"桡神经沟（螺旋沟）",
+			"桡神经沟"
+		],
+		"humerus_shaft": [
+			"肱骨体"
+		],
+		"radius_dorsal_tubercle": [
+			"桡骨背侧结节（Lister 结节）"
+		],
+		"radius_ulnar_notch": [
+			"桡骨尺切迹"
+		],
+		"radius_carpal_articular_surface": [
+			"桡骨腕关节面"
+		],
+		"radius_styloid_process": [
+			"桡骨茎突（手腕拇指侧的骨尖）",
+			"桡骨茎突"
+		],
+		"radius_head": [
+			"桡骨头"
+		],
+		"radius_neck": [
+			"桡骨颈"
+		],
+		"radius_radial_tuberosity": [
+			"桡骨粗隆"
+		],
+		"radius_interosseous_border": [
+			"桡骨骨间缘"
+		],
+		"radius_shaft": [
+			"桡骨体"
+		],
+		"ulna_radial_notch": [
+			"尺骨桡切迹"
+		],
+		"ulna_trochlear_notch": [
+			"滑车切迹"
+		],
+		"ulna_ulnar_tuberosity": [
+			"尺骨粗隆"
+		],
+		"ulna_coronoid_process": [
+			"尺骨冠突"
+		],
+		"ulna_olecranon": [
+			"鹰嘴（肘尖）",
+			"鹰嘴"
+		],
+		"ulna_styloid_process": [
+			"尺骨茎突"
+		],
+		"ulna_head": [
+			"尺骨头"
+		],
+		"ulna_supinator_crest": [
+			"旋后肌嵴"
+		],
+		"ulna_interosseous_border": [
+			"尺骨骨间缘"
+		],
+		"ulna_shaft": [
+			"尺骨体"
+		],
+		"hamate_bone_hook": [
+			"钩骨钩（钩）",
+			"钩骨钩"
+		],
+		"scaphoid_bone_tubercle": [
+			"舟骨结节"
+		],
+		"trapezium_bone_tubercle": [
+			"大多角骨结节（大多角骨嵴）",
+			"大多角骨结节"
+		],
+		"third_metacarpal_bone_styloid_process": [
+			"第三掌骨茎突"
+		],
+		"third_metacarpal_bone_head": [
+			"掌骨头（指根关节）",
+			"掌骨头"
+		],
+		"third_metacarpal_bone_base": [
+			"掌骨底"
+		],
+		"third_metacarpal_bone_shaft": [
+			"掌骨体（骨干）",
+			"掌骨体"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_head": [
+			"指骨头"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_base": [
+			"指骨底"
+		],
+		"proximal_phalanx_of_third_finger_of_hand_shaft": [
+			"指骨体（骨干）",
+			"指骨体"
+		],
+		"atlas_c1_facet_for_dens": [
+			"齿突凹"
+		],
+		"atlas_c1_anterior_tubercle": [
+			"寰椎前结节"
+		],
+		"atlas_c1_posterior_tubercle": [
+			"寰椎后结节"
+		],
+		"atlas_c1_groove_for_vertebral_artery": [
+			"椎动脉沟"
+		],
+		"atlas_c1_superior_articular_facet": [
+			"寰椎上关节面"
+		],
+		"atlas_c1_inferior_articular_facet": [
+			"寰椎下关节面"
+		],
+		"atlas_c1_transverse_foramen": [
+			"寰椎横突孔"
+		],
+		"atlas_c1_transverse_process": [
+			"寰椎横突"
+		],
+		"atlas_c1_anterior_arch": [
+			"寰椎前弓"
+		],
+		"atlas_c1_posterior_arch": [
+			"寰椎后弓"
+		],
+		"atlas_c1_lateral_mass": [
+			"寰椎侧块"
+		],
+		"axis_c2_dens": [
+			"齿突（寰椎绕其旋转的轴）",
+			"齿突"
+		],
+		"axis_c2_superior_articular_facet": [
+			"枢椎上关节面"
+		],
+		"axis_c2_transverse_foramen": [
+			"枢椎横突孔"
+		],
+		"axis_c2_transverse_process": [
+			"枢椎横突"
+		],
+		"axis_c2_spinous_process": [
+			"枢椎棘突（颅骨下方正中第一个能摸到的骨突）",
+			"枢椎棘突"
+		],
+		"axis_c2_lamina": [
+			"枢椎椎弓板"
+		],
+		"axis_c2_body": [
+			"枢椎椎体"
+		],
+		"vertebra_c4_transverse_foramen": [
+			"横突孔"
+		],
+		"vertebra_c4_anterior_tubercle": [
+			"颈椎横突前结节"
+		],
+		"vertebra_c4_posterior_tubercle": [
+			"颈椎横突后结节"
+		],
+		"vertebra_c4_uncinate_process": [
+			"钩突（颈椎）"
+		],
+		"vertebra_c4_pedicle": [
+			"颈椎椎弓根"
+		],
+		"vertebra_c4_vertebral_foramen": [
+			"颈椎椎孔"
+		],
+		"vertebra_c4_spinous_process": [
+			"颈椎棘突"
+		],
+		"vertebra_c4_superior_articular_process": [
+			"颈椎上关节突"
+		],
+		"vertebra_c4_inferior_articular_process": [
+			"颈椎下关节突"
+		],
+		"vertebra_c4_transverse_process": [
+			"颈椎横突"
+		],
+		"vertebra_c4_lamina": [
+			"颈椎椎弓板"
+		],
+		"vertebra_c4_body": [
+			"颈椎椎体"
+		],
+		"vertebra_t8_superior_costal_facet": [
+			"上肋凹"
+		],
+		"vertebra_t8_inferior_costal_facet": [
+			"下肋凹"
+		],
+		"vertebra_t8_transverse_costal_facet": [
+			"横突肋凹"
+		],
+		"vertebra_t8_vertebral_foramen": [
+			"胸椎椎孔"
+		],
+		"vertebra_t8_transverse_process": [
+			"胸椎横突"
+		],
+		"vertebra_t8_superior_articular_process": [
+			"胸椎上关节突"
+		],
+		"vertebra_t8_inferior_articular_process": [
+			"胸椎下关节突"
+		],
+		"vertebra_t8_spinous_process": [
+			"胸椎棘突（沿背部正中能摸到的骨突之一）",
+			"胸椎棘突"
+		],
+		"vertebra_t8_pedicle": [
+			"胸椎椎弓根"
+		],
+		"vertebra_t8_lamina": [
+			"胸椎椎弓板"
+		],
+		"vertebra_t8_body": [
+			"胸椎椎体"
+		],
+		"vertebra_l3_vertebral_foramen": [
+			"腰椎椎孔"
+		],
+		"vertebra_l3_mammillary_process": [
+			"乳头突"
+		],
+		"vertebra_l3_spinous_process": [
+			"腰椎棘突（下背部正中能摸到的骨突）",
+			"腰椎棘突"
+		],
+		"vertebra_l3_transverse_process": [
+			"腰椎横突"
+		],
+		"vertebra_l3_superior_articular_process": [
+			"腰椎上关节突"
+		],
+		"vertebra_l3_inferior_articular_process": [
+			"腰椎下关节突"
+		],
+		"vertebra_l3_pedicle": [
+			"腰椎椎弓根"
+		],
+		"vertebra_l3_lamina": [
+			"腰椎椎弓板"
+		],
+		"vertebra_l3_body": [
+			"腰椎椎体"
+		],
+		"sacrum_anterior_sacral_foramina": [
+			"骶前孔"
+		],
+		"sacrum_posterior_sacral_foramina": [
+			"骶后孔"
+		],
+		"sacrum_sacral_hiatus": [
+			"骶管裂孔"
+		],
+		"sacrum_sacral_canal": [
+			"骶管"
+		],
+		"sacrum_sacral_cornu": [
+			"骶角（角）",
+			"骶角"
+		],
+		"sacrum_apex": [
+			"骶骨尖"
+		],
+		"sacrum_auricular_surface": [
+			"骶骨耳状面（耳形的面）",
+			"骶骨耳状面"
+		],
+		"sacrum_promontory": [
+			"骶岬"
+		],
+		"sacrum_base": [
+			"骶骨底"
+		],
+		"sacrum_superior_articular_process": [
+			"骶骨上关节突"
+		],
+		"sacrum_sacral_tuberosity": [
+			"骶粗隆"
+		],
+		"sacrum_lateral_sacral_crest": [
+			"骶外侧嵴"
+		],
+		"sacrum_median_sacral_crest": [
+			"骶正中嵴"
+		],
+		"sacrum_transverse_ridges": [
+			"骶骨横线"
+		],
+		"sacrum_ala": [
+			"骶翼（翼）",
+			"骶翼"
+		],
+		"manubrium_of_sternum_clavicular_notch": [
+			"锁切迹"
+		],
+		"manubrium_of_sternum_jugular_notch": [
+			"颈静脉切迹（胸骨上切迹：喉咙底部的凹陷）",
+			"颈静脉切迹（胸骨上切迹）"
+		],
+		"manubrium_of_sternum_costal_notches": [
+			"肋切迹"
+		],
+		"manubrium_of_sternum_manubrium": [
+			"胸骨柄（柄）",
+			"胸骨柄"
+		],
+		"body_of_sternum_costal_notches": [
+			"肋切迹"
+		],
+		"body_of_sternum_sternal_angle": [
+			"胸骨角（Louis 角）",
+			"胸骨角"
+		],
+		"body_of_sternum_body": [
+			"胸骨体"
+		],
+		"xiphoid_process_xiphoid_process": [
+			"剑突（胸骨下端的小尖）",
+			"剑突"
+		],
+		"sixth_rib_head": [
+			"肋头"
+		],
+		"sixth_rib_tubercle": [
+			"肋结节"
+		],
+		"sixth_rib_neck": [
+			"肋颈"
+		],
+		"sixth_rib_costal_groove": [
+			"肋沟"
+		],
+		"sixth_rib_angle": [
+			"肋角"
+		],
+		"sixth_rib_sternal_end": [
+			"肋骨胸骨端（前端）"
+		],
+		"sixth_rib_shaft": [
+			"肋体（骨干）",
+			"肋体"
+		],
+		"first_rib_scalene_tubercle": [
+			"前斜角肌结节（第一肋内缘、两条沟之间的小隆起）",
+			"前斜角肌结节"
+		],
+		"first_rib_groove_for_subclavian_artery": [
+			"锁骨下动脉沟（就在前斜角肌结节后方的沟）",
+			"锁骨下动脉沟"
+		],
+		"first_rib_groove_for_subclavian_vein": [
+			"锁骨下静脉沟（前斜角肌结节前方的沟）",
+			"锁骨下静脉沟"
+		],
+		"frontal_bone_supraorbital_foramen": [
+			"眶上孔（切迹）"
+		],
+		"frontal_bone_supraorbital_margin": [
+			"眶上缘（眼眶的骨性上缘）",
+			"眶上缘"
+		],
+		"frontal_bone_zygomatic_process": [
+			"额骨颧突"
+		],
+		"frontal_bone_glabella": [
+			"眉间（两眉之间的光滑处）",
+			"眉间"
+		],
+		"frontal_bone_superciliary_arch": [
+			"眉弓（眉毛下方的骨嵴）",
+			"眉弓"
+		],
+		"frontal_bone_frontal_eminence": [
+			"额结节（前额的圆形隆起）",
+			"额结节"
+		],
+		"frontal_bone_frontal_crest": [
+			"额嵴"
+		],
+		"frontal_bone_orbital_part": [
+			"额骨眶部"
+		],
+		"frontal_bone_squamous_part": [
+			"额鳞（前额）",
+			"额鳞"
+		],
+		"parietal_bone_parietal_foramen": [
+			"顶孔"
+		],
+		"parietal_bone_squamous_suture": [
+			"鳞缝"
+		],
+		"parietal_bone_coronal_suture": [
+			"冠状缝"
+		],
+		"parietal_bone_sagittal_suture": [
+			"矢状缝"
+		],
+		"parietal_bone_lambdoid_suture": [
+			"人字缝"
+		],
+		"parietal_bone_superior_temporal_line": [
+			"上颞线"
+		],
+		"parietal_bone_inferior_temporal_line": [
+			"下颞线"
+		],
+		"parietal_bone_parietal_eminence": [
+			"顶结节（头部最宽处）",
+			"顶结节"
+		],
+		"occipital_bone_hypoglossal_canal": [
+			"舌下神经管"
+		],
+		"occipital_bone_occipital_condyle": [
+			"枕髁"
+		],
+		"occipital_bone_jugular_notch": [
+			"枕骨颈静脉切迹"
+		],
+		"occipital_bone_foramen_magnum": [
+			"枕骨大孔（颅底的大孔）",
+			"枕骨大孔"
+		],
+		"occipital_bone_external_occipital_protuberance": [
+			"枕外隆凸（后脑勺的隆起）",
+			"枕外隆凸"
+		],
+		"occipital_bone_internal_occipital_protuberance": [
+			"枕内隆凸"
+		],
+		"occipital_bone_external_occipital_crest": [
+			"枕外嵴"
+		],
+		"occipital_bone_superior_nuchal_line": [
+			"上项线"
+		],
+		"occipital_bone_inferior_nuchal_line": [
+			"下项线"
+		],
+		"occipital_bone_groove_for_transverse_sinus": [
+			"横窦沟"
+		],
+		"occipital_bone_basilar_part": [
+			"枕骨基底部"
+		],
+		"occipital_bone_squamous_part": [
+			"枕鳞（颅骨后部）",
+			"枕鳞"
+		],
+		"temporal_bone_stylomastoid_foramen": [
+			"茎乳孔"
+		],
+		"temporal_bone_carotid_canal": [
+			"颈动脉管"
+		],
+		"temporal_bone_jugular_fossa": [
+			"颈静脉窝"
+		],
+		"temporal_bone_internal_acoustic_meatus": [
+			"内耳道"
+		],
+		"temporal_bone_external_acoustic_meatus": [
+			"外耳道（耳道）",
+			"外耳道"
+		],
+		"temporal_bone_styloid_process": [
+			"颞骨茎突"
+		],
+		"temporal_bone_mastoid_notch": [
+			"乳突切迹"
+		],
+		"temporal_bone_mastoid_process": [
+			"乳突（耳垂后方能摸到的隆起）",
+			"乳突"
+		],
+		"temporal_bone_articular_tubercle": [
+			"关节结节"
+		],
+		"temporal_bone_mandibular_fossa": [
+			"下颌窝（颞下颌关节窝）",
+			"下颌窝"
+		],
+		"temporal_bone_zygomatic_process": [
+			"颞骨颧突（颧弓的后半部）",
+			"颞骨颧突"
+		],
+		"temporal_bone_tympanic_part": [
+			"颞骨鼓部"
+		],
+		"temporal_bone_petrous_part": [
+			"颞骨岩部"
+		],
+		"temporal_bone_squamous_part": [
+			"颞骨鳞部"
+		],
+		"sphenoid_bone_posterior_clinoid_process": [
+			"后床突"
+		],
+		"sphenoid_bone_anterior_clinoid_process": [
+			"前床突"
+		],
+		"sphenoid_bone_tuberculum_sellae": [
+			"鞍结节"
+		],
+		"sphenoid_bone_optic_canal": [
+			"视神经管"
+		],
+		"sphenoid_bone_foramen_rotundum": [
+			"圆孔"
+		],
+		"sphenoid_bone_foramen_spinosum": [
+			"棘孔"
+		],
+		"sphenoid_bone_foramen_ovale": [
+			"卵圆孔"
+		],
+		"sphenoid_bone_superior_orbital_fissure": [
+			"眶上裂"
+		],
+		"sphenoid_bone_dorsum_sellae": [
+			"鞍背"
+		],
+		"sphenoid_bone_sella_turcica": [
+			"蝶鞍（“土耳其鞍”）",
+			"蝶鞍"
+		],
+		"sphenoid_bone_pterygoid_hamulus": [
+			"翼钩"
+		],
+		"sphenoid_bone_medial_pterygoid_plate": [
+			"翼突内侧板"
+		],
+		"sphenoid_bone_lateral_pterygoid_plate": [
+			"翼突外侧板"
+		],
+		"sphenoid_bone_lesser_wing": [
+			"蝶骨小翼"
+		],
+		"sphenoid_bone_greater_wing": [
+			"蝶骨大翼"
+		],
+		"sphenoid_bone_body": [
+			"蝶骨体"
+		],
+		"ethmoid_bone_crista_galli": [
+			"鸡冠（拉丁语意为“公鸡的冠”）",
+			"鸡冠"
+		],
+		"ethmoid_bone_cribriform_plate": [
+			"筛板（拉丁语意为“筛子状的”）",
+			"筛板"
+		],
+		"ethmoid_bone_perpendicular_plate": [
+			"筛骨垂直板"
+		],
+		"ethmoid_bone_orbital_plate": [
+			"筛骨眶板（又称纸样板，像纸一样薄）",
+			"筛骨眶板"
+		],
+		"ethmoid_bone_superior_nasal_concha": [
+			"上鼻甲"
+		],
+		"ethmoid_bone_middle_nasal_concha": [
+			"中鼻甲"
+		],
+		"maxilla_infraorbital_foramen": [
+			"眶下孔"
+		],
+		"maxilla_anterior_nasal_spine": [
+			"鼻前棘"
+		],
+		"maxilla_incisive_fossa": [
+			"切牙窝"
+		],
+		"maxilla_palatine_process": [
+			"上颌骨腭突（口腔顶部的前部）",
+			"上颌骨腭突"
+		],
+		"maxilla_alveolar_process": [
+			"上颌骨牙槽突"
+		],
+		"maxilla_frontal_process": [
+			"上颌骨额突"
+		],
+		"maxilla_zygomatic_process": [
+			"上颌骨颧突"
+		],
+		"maxilla_orbital_surface": [
+			"上颌骨眶面"
+		],
+		"maxilla_body": [
+			"上颌体"
+		],
+		"zygomatic_bone_frontal_process": [
+			"颧骨额突"
+		],
+		"zygomatic_bone_temporal_process": [
+			"颧骨颞突"
+		],
+		"zygomatic_bone_body": [
+			"颧骨体（颧骨）",
+			"颧骨体"
+		],
+		"palatine_bone_perpendicular_plate": [
+			"腭骨垂直板"
+		],
+		"palatine_bone_horizontal_plate": [
+			"腭骨水平板（口腔顶部的后部）",
+			"腭骨水平板"
+		],
+		"mandible_lingula": [
+			"下颌小舌"
+		],
+		"mandible_mandibular_foramen": [
+			"下颌孔"
+		],
+		"mandible_mental_foramen": [
+			"颏孔"
+		],
+		"mandible_mandibular_notch": [
+			"下颌切迹"
+		],
+		"mandible_mylohyoid_line": [
+			"下颌舌骨肌线"
+		],
+		"mandible_oblique_line": [
+			"下颌骨斜线"
+		],
+		"mandible_alveolar_process": [
+			"下颌骨牙槽部"
+		],
+		"mandible_mental_protuberance": [
+			"颏隆凸（下巴尖）",
+			"颏隆凸"
+		],
+		"mandible_condylar_process": [
+			"下颌骨髁突（构成颞下颌关节的突起）",
+			"下颌骨髁突"
+		],
+		"mandible_coronoid_process": [
+			"下颌骨冠突"
+		],
+		"mandible_angle": [
+			"下颌角（耳下方的下颌角）",
+			"下颌角"
+		],
+		"mandible_ramus": [
+			"下颌支"
+		],
+		"mandible_body": [
+			"下颌体"
+		],
+		"hyoid_bone_lesser_horn": [
+			"舌骨小角"
+		],
+		"hyoid_bone_greater_horn": [
+			"舌骨大角"
+		],
+		"hyoid_bone_body": [
+			"舌骨体"
+		],
+		"hip_bone_ilium": [
+			"髂骨（髋骨上方扇形的部分）",
+			"髂骨"
+		],
+		"hip_bone_pubis": [
+			"耻骨（髋骨前方的部分）",
+			"耻骨"
+		],
+		"hip_bone_ischium": [
+			"坐骨（下后方的部分：坐着时着力的骨）",
+			"坐骨"
+		],
+		"hip_bone_acetabulum": [
+			"髋臼（髋关节窝）",
+			"髋臼"
+		],
+		"vertebra_pedicle": [
+			"椎弓根"
+		],
+		"vertebra_vertebral_foramen": [
+			"椎孔"
+		],
+		"vertebra_spinous_process": [
+			"棘突"
+		],
+		"vertebra_superior_articular_process": [
+			"上关节突"
+		],
+		"vertebra_inferior_articular_process": [
+			"下关节突"
+		],
+		"vertebra_transverse_process": [
+			"横突"
+		],
+		"vertebra_lamina": [
+			"椎弓板"
+		],
+		"vertebra_body": [
+			"椎体"
+		]
+	},
+	"regions": {
+		"skull": "颅骨",
+		"spine": "脊柱和胸廓",
+		"arm": "肩和手臂",
+		"leg": "髋和腿"
+	},
+	"subs": {
+		"frontal": "额骨",
+		"parietal": "顶骨和骨缝",
+		"occipital": "枕骨",
+		"temporal": "颞骨",
+		"sphenoid": "蝶骨",
+		"ethmoid": "筛骨",
+		"face": "上颌骨、颧骨和腭骨",
+		"mandible": "下颌骨和舌骨",
+		"atlas": "寰椎（C1）",
+		"axis": "枢椎（C2）",
+		"vertebrae": "典型椎骨",
+		"sacrum": "骶骨",
+		"sternum": "胸骨",
+		"ribs": "肋骨",
+		"clavicle": "锁骨",
+		"scapula": "肩胛骨",
+		"humerus": "肱骨",
+		"radius": "桡骨",
+		"ulna": "尺骨",
+		"hand": "手",
+		"hip": "髋骨",
+		"femur": "股骨",
+		"patella": "髌骨",
+		"tibia": "胫骨",
+		"fibula": "腓骨",
+		"talus": "距骨",
+		"calcaneus": "跟骨",
+		"foot": "足"
+	},
+	"tips": {
+		"all": "在左侧选一块骨，单独学习它。每个有名称的区域都在标准解剖学教材所标的位置。",
+		"skull": "突、孔、窝、道：突起、洞、凹陷、管道。大多数颅骨标志是按形状和穿过的结构命名的。",
+		"spine": "每块椎骨都有相同的部分：前面是椎体，后面是椎弓，还有供肌肉和关节附着的突起。各段在细节上不同。",
+		"arm": "头、颈、结节、上髁、髁：长骨重复使用同一套词汇。在肱骨上学一次就够了。",
+		"leg": "转子只在股骨上；踝是脚踝两侧的突起。髋骨由髂骨、坐骨、耻骨三块骨融合而成。",
+		"frontal": "额骨也构成眼眶的顶和颅腔前部的底。",
+		"parietal": "四条骨缝围着顶骨：前面是冠状缝，两块之间是矢状缝，后面是人字缝，下面是鳞缝。",
+		"occipital": "枕骨大孔是脑干变为脊髓的地方；旁边的枕髁坐在寰椎上。",
+		"temporal": "四个部分：鳞部（扁平）、鼓部（耳道）、乳突部（耳后）、岩部（容纳内耳的“岩石”）。",
+		"sphenoid": "像一只蝴蝶：有蝶鞍的体部、两个大翼、两个小翼，以及向下垂的翼突。",
+		"ethmoid": "两眶之间一块轻而多孔的骨：鼻腔的顶和上壁。",
+		"face": "上颌骨承载上牙和硬腭的大部分；腭骨在后面把它补全。",
+		"mandible": "体、角、支；每个下颌支末端有两个突起，前面是冠突，后面是髁突。",
+		"atlas": "C1 没有椎体和棘突：由两个弓和两个侧块组成的环，承托颅骨。",
+		"axis": "C2 有齿突，摇头时寰椎绕着这根轴转动。",
+		"vertebrae": "颈椎：横突有孔，棘突分叉。胸椎：有关节面连肋骨，棘突长而斜。腰椎：椎体粗大，棘突呈斧形。",
+		"sacrum": "五块椎骨融合而成：正中嵴是它们的棘突，孔是它们之间的开口，骶神经由此穿出。",
+		"sternum": "胸骨柄、胸骨体、剑突。前两者之间的胸骨角标志着第二肋。",
+		"ribs": "典型肋骨：肋头（两个关节面）、肋颈、肋结节、肋角，以及下缘有肋沟的肋体。",
+		"clavicle": "胸骨端圆，肩峰端扁；锥状结节在下面，偏后方。",
+		"scapula": "肩袖的三个窝：冈上窝、冈下窝、肩胛下窝。肩胛冈止于肩峰。",
+		"humerus": "大结节在外侧，小结节在前方；肱骨小头接桡骨，肱骨滑车接尺骨。",
+		"radius": "桡骨在拇指侧：肘部是小小的头，腕部是宽阔的末端。",
+		"ulna": "尺骨在小指侧：肘部粗大（鹰嘴），腕部细小（它的头在腕端）。",
+		"hand": "腕骨、掌骨、指骨。手的每块长骨都有底、体和头。",
+		"hip": "上方是髂骨，下后方是坐骨，前方是耻骨。三者在髋臼会合。",
+		"femur": "大转子在外侧，小转子在后内侧；粗线沿后面向下走行。",
+		"patella": "尖端朝下的三角形：上面是底，下面是尖；后面在股骨上滑动。",
+		"tibia": "小腿的胫骨：上面两个平坦的髁，前面是粗隆，踝部是内踝。",
+		"fibula": "小腿外侧的细骨：膝部是腓骨头，踝部是外踝。几乎不承重。",
+		"talus": "距骨承托小腿：滑车在胫骨下方，头向前接足舟骨，下方坐在跟骨上。",
+		"calcaneus": "足跟骨：后面是跟骨结节，内侧是载距突（托住距骨的骨架）。",
+		"foot": "跗骨、跖骨、趾骨。足的每块长骨都有底、体和头。"
+	},
+	"context": {
+		"parietal_bone_rest_l": "左顶骨",
+		"parietal_bone_rest_r": "右顶骨",
+		"frontal_bone_rest": "额骨",
+		"occipital_bone_rest": "枕骨",
+		"ethmoid_bone_rest": "筛骨",
+		"b_inferior_nasal_concha_bone_r": "右下鼻甲",
+		"b_lacrimal_bone_r": "右泪骨",
+		"b_nasal_bone_r": "右鼻骨",
+		"mandible_rest": "下颌骨",
+		"b_malleus_r": "右锤骨",
+		"b_incus_r": "右砧骨",
+		"b_stapes_r": "右镫骨",
+		"t_upper_medial_incisor_r": "上颌右侧中切牙",
+		"t_upper_lateral_incisor_r": "上颌右侧侧切牙",
+		"t_upper_canine_r": "上颌右侧尖牙",
+		"t_lower_medial_incisor_r": "下颌右侧中切牙",
+		"t_lower_lateral_incisor_r": "下颌右侧侧切牙",
+		"t_lower_canine_r": "下颌右侧尖牙",
+		"t_upper_first_premolar_r": "上颌右侧第一前磨牙",
+		"t_upper_second_premolar_r": "上颌右侧第二前磨牙",
+		"t_upper_first_molar_tooth_r": "上颌右侧第一磨牙",
+		"t_upper_second_molar_tooth_r": "上颌右侧第二磨牙",
+		"t_lower_first_premolar_r": "下颌右侧第一前磨牙",
+		"t_lower_second_premolar_r": "下颌右侧第二前磨牙",
+		"t_lower_first_molar_tooth_r": "下颌右侧第一磨牙",
+		"t_lower_second_molar_tooth_r": "下颌右侧第二磨牙",
+		"b_vertebra_c6": "第6颈椎",
+		"b_vertebra_c3": "第3颈椎",
+		"b_vertebra_c5": "第5颈椎",
+		"b_vertebra_c7": "第7颈椎",
+		"vertebra_c4_rest": "第4颈椎",
+		"b_vertebra_t2": "第2胸椎",
+		"b_vertebra_t3": "第3胸椎",
+		"b_vertebra_t4": "第4胸椎",
+		"b_vertebra_t5": "第5胸椎",
+		"b_vertebra_t6": "第6胸椎",
+		"b_vertebra_t7": "第7胸椎",
+		"b_vertebra_t9": "第9胸椎",
+		"b_vertebra_t10": "第10胸椎",
+		"b_vertebra_t11": "第11胸椎",
+		"b_vertebra_t12": "第12胸椎",
+		"vertebra_t8_rest": "第8胸椎",
+		"b_vertebra_t1": "第1胸椎",
+		"b_vertebra_l1": "第1腰椎",
+		"b_vertebra_l2": "第2腰椎",
+		"b_vertebra_l4": "第4腰椎",
+		"b_vertebra_l5": "第5腰椎",
+		"vertebra_l3_rest": "第3腰椎",
+		"b_coccyx": "尾骨",
+		"b_fifth_rib_r": "右第5肋",
+		"b_fourth_rib_r": "右第4肋",
+		"b_second_rib_r": "右第2肋",
+		"b_seventh_rib_r": "右第7肋",
+		"b_third_rib_r": "右第3肋",
+		"b_eleventh_rib_r": "右第11肋",
+		"b_twelfth_rib_r": "右第12肋",
+		"b_eighth_rib_r": "右第8肋",
+		"b_ninth_rib_r": "右第9肋",
+		"b_tenth_rib_r": "右第10肋",
+		"c_costal_cartilage_of_first_rib_r": "右第1肋软骨",
+		"c_costal_cartilage_of_second_rib_r": "右第2肋软骨",
+		"c_costal_cartilage_of_third_rib_r": "右第3肋软骨",
+		"c_costal_cartilage_of_fourth_rib_r": "右第4肋软骨",
+		"c_costal_cartilage_of_fifth_rib_r": "右第5肋软骨",
+		"c_costal_cartilage_of_sixth_rib_r": "右第6肋软骨",
+		"c_costal_cartilage_of_seventh_rib_r": "右第7肋软骨",
+		"c_costal_cartilage_of_eighth_rib_r": "右第8肋软骨",
+		"c_costal_cartilage_of_tenth_rib_r": "右第10肋软骨",
+		"c_costal_cartilage_of_ninth_rib_r": "右第9肋软骨",
+		"b_intermediate_cuneiform_bone_r": "右中间楔骨",
+		"b_lateral_cuneiform_bone_r": "右外侧楔骨",
+		"b_medial_cuneiform_bone_r": "右内侧楔骨",
+		"b_second_metatarsal_bone_r": "右第2跖骨",
+		"b_third_metatarsal_bone_r": "右第3跖骨",
+		"b_fourth_metatarsal_bone_r": "右第4跖骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "右第5趾远节趾骨",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "右第1趾远节趾骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "右第4趾远节趾骨",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "右第2趾远节趾骨",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "右第3趾远节趾骨",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "右第2趾中节趾骨",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "右第3趾中节趾骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "右第4趾中节趾骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "右第5趾中节趾骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "右第1趾近节趾骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "右第2趾近节趾骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "右第3趾近节趾骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "右第4趾近节趾骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "右第5趾近节趾骨",
+		"b_sesamoid_bones_of_foot_r": "右足籽骨",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "右第1指远节指骨",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "右第2指远节指骨",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "右第3指远节指骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "右第4指远节指骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "右第5指远节指骨",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "右第2指中节指骨",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "右第3指中节指骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "右第4指中节指骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "右第5指中节指骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "右第1指近节指骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "右第2指近节指骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "右第4指近节指骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "右第5指近节指骨",
+		"b_first_metacarpal_bone_r": "右第1掌骨",
+		"b_second_metacarpal_bone_r": "右第2掌骨",
+		"b_fourth_metacarpal_bone_r": "右第4掌骨",
+		"b_fifth_metacarpal_bone_r": "右第5掌骨",
+		"b_capitate_bone_r": "右头状骨",
+		"b_lunate_bone_r": "右月骨",
+		"b_pisiform_bone_r": "右豌豆骨",
+		"b_trapezoid_bone_r": "右小多角骨",
+		"b_triquetrum_bone_r": "右三角骨",
+		"axis_c2_rest": "枢椎（C2）",
+		"sacrum_rest": "骶骨",
+		"temporal_bone_rest_l": "左颞骨",
+		"temporal_bone_rest_r": "右颞骨",
+		"b_inferior_nasal_concha_bone_l": "左下鼻甲",
+		"b_lacrimal_bone_l": "左泪骨",
+		"b_nasal_bone_l": "左鼻骨",
+		"b_vomer": "犁骨",
+		"maxilla_rest_l": "左上颌骨",
+		"maxilla_rest_r": "右上颌骨",
+		"palatine_bone_rest_l": "左腭骨",
+		"palatine_bone_rest_r": "右腭骨",
+		"b_malleus_l": "左锤骨",
+		"b_incus_l": "左砧骨",
+		"b_stapes_l": "左镫骨",
+		"t_upper_medial_incisor_l": "上颌左侧中切牙",
+		"t_upper_lateral_incisor_l": "上颌左侧侧切牙",
+		"t_upper_canine_l": "上颌左侧尖牙",
+		"t_lower_medial_incisor_l": "下颌左侧中切牙",
+		"t_lower_lateral_incisor_l": "下颌左侧侧切牙",
+		"t_lower_canine_l": "下颌左侧尖牙",
+		"t_upper_first_premolar_l": "上颌左侧第一前磨牙",
+		"t_upper_second_premolar_l": "上颌左侧第二前磨牙",
+		"t_upper_first_molar_tooth_l": "上颌左侧第一磨牙",
+		"t_upper_second_molar_tooth_l": "上颌左侧第二磨牙",
+		"t_lower_first_premolar_l": "下颌左侧第一前磨牙",
+		"t_lower_second_premolar_l": "下颌左侧第二前磨牙",
+		"t_lower_first_molar_tooth_l": "下颌左侧第一磨牙",
+		"t_lower_second_molar_tooth_l": "下颌左侧第二磨牙",
+		"b_fifth_rib_l": "左第5肋",
+		"first_rib_rest_l": "左第1肋",
+		"first_rib_rest_r": "右第1肋",
+		"b_fourth_rib_l": "左第4肋",
+		"b_second_rib_l": "左第2肋",
+		"b_seventh_rib_l": "左第7肋",
+		"b_third_rib_l": "左第3肋",
+		"b_eleventh_rib_l": "左第11肋",
+		"b_twelfth_rib_l": "左第12肋",
+		"b_ninth_rib_l": "左第9肋",
+		"b_tenth_rib_l": "左第10肋",
+		"c_costal_cartilage_of_first_rib_l": "左第1肋软骨",
+		"c_costal_cartilage_of_second_rib_l": "左第2肋软骨",
+		"c_costal_cartilage_of_third_rib_l": "左第3肋软骨",
+		"c_costal_cartilage_of_fourth_rib_l": "左第4肋软骨",
+		"c_costal_cartilage_of_fifth_rib_l": "左第5肋软骨",
+		"c_costal_cartilage_of_sixth_rib_l": "左第6肋软骨",
+		"c_costal_cartilage_of_seventh_rib_l": "左第7肋软骨",
+		"c_costal_cartilage_of_eighth_rib_l": "左第8肋软骨",
+		"c_costal_cartilage_of_tenth_rib_l": "左第10肋软骨",
+		"c_costal_cartilage_of_ninth_rib_l": "左第9肋软骨",
+		"humerus_rest_l": "左肱骨",
+		"humerus_rest_r": "右肱骨",
+		"talus_rest_l": "左距骨",
+		"talus_rest_r": "右距骨",
+		"calcaneus_rest_l": "左跟骨",
+		"calcaneus_rest_r": "右跟骨",
+		"navicular_bone_rest_l": "左足舟骨",
+		"navicular_bone_rest_r": "右足舟骨",
+		"cuboid_bone_rest_l": "左骰骨",
+		"cuboid_bone_rest_r": "右骰骨",
+		"b_intermediate_cuneiform_bone_l": "左中间楔骨",
+		"b_lateral_cuneiform_bone_l": "左外侧楔骨",
+		"b_medial_cuneiform_bone_l": "左内侧楔骨",
+		"fifth_metatarsal_bone_rest_l": "左第5跖骨",
+		"fifth_metatarsal_bone_rest_r": "右第5跖骨",
+		"b_second_metatarsal_bone_l": "左第2跖骨",
+		"b_third_metatarsal_bone_l": "左第3跖骨",
+		"b_fourth_metatarsal_bone_l": "左第4跖骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "左第5趾远节趾骨",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "左第1趾远节趾骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "左第4趾远节趾骨",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "左第2趾远节趾骨",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "左第3趾远节趾骨",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "左第2趾中节趾骨",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "左第3趾中节趾骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "左第4趾中节趾骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "左第5趾中节趾骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "左第1趾近节趾骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "左第2趾近节趾骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "左第3趾近节趾骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "左第4趾近节趾骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "左第5趾近节趾骨",
+		"b_sesamoid_bones_of_foot_l": "左足籽骨",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "左第1指远节指骨",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "左第2指远节指骨",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "左第3指远节指骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "左第4指远节指骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "左第5指远节指骨",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "左第2指中节指骨",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "左第3指中节指骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "左第4指中节指骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "左第5指中节指骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "左第1指近节指骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "左第2指近节指骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "左第4指近节指骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "左第5指近节指骨",
+		"b_first_metacarpal_bone_l": "左第1掌骨",
+		"b_second_metacarpal_bone_l": "左第2掌骨",
+		"b_fourth_metacarpal_bone_l": "左第4掌骨",
+		"b_fifth_metacarpal_bone_l": "左第5掌骨",
+		"b_capitate_bone_l": "左头状骨",
+		"hamate_bone_rest_l": "左钩骨",
+		"hamate_bone_rest_r": "右钩骨",
+		"b_lunate_bone_l": "左月骨",
+		"b_pisiform_bone_l": "左豌豆骨",
+		"scaphoid_bone_rest_l": "左手舟骨",
+		"scaphoid_bone_rest_r": "右手舟骨",
+		"trapezium_bone_rest_l": "左大多角骨",
+		"trapezium_bone_rest_r": "右大多角骨",
+		"b_trapezoid_bone_l": "左小多角骨",
+		"b_triquetrum_bone_l": "左三角骨",
+		"hip_bone_rest_l": "左髋骨",
+		"hip_bone_rest_r": "右髋骨",
+		"tibia_rest_l": "左胫骨",
+		"tibia_rest_r": "右胫骨",
+		"b_eighth_rib_l": "左第8肋"
+	},
+	"notes": {
+		"hip_bone_asis": {
+			"what": "髂嵴的前端，是一个钝尖，在皮下很容易摸到。",
+			"does": "缝匠肌和腹股沟韧带附着于此。",
+			"clinic": "测量下肢长度时，从这里量到内踝。"
+		},
+		"hip_bone_psis": {
+			"what": "髂嵴的后端，与第二骶椎平齐。",
+			"does": "骶髂关节的韧带附着于此。"
+		},
+		"hip_bone_aiis": {
+			"what": "髂骨前缘上的一个钝圆隆起，位于髂前上棘下方，紧靠髋臼边缘的上方。",
+			"does": "股直肌直头和髂股韧带附着于此。"
+		},
+		"hip_bone_piis": {
+			"what": "髂骨后缘上的一个小尖，位于髂后上棘下方，在耳状面的后端、坐骨大切迹的上端。",
+			"does": "骶髂关节的韧带附着在它周围。"
+		},
+		"hip_bone_tubercle_of_iliac_crest": {
+			"what": "髂嵴外唇的增厚处，位于髂前上棘后方约 5 厘米。",
+			"does": "髂胫束附着于此。",
+			"clinic": "经过两侧髂结节的平面穿过第五腰椎。"
+		},
+		"hip_bone_pubic_tubercle": {
+			"what": "耻骨嵴外侧端的小隆起，距正中线约 2.5 厘米。",
+			"does": "腹股沟韧带附着于此。",
+			"clinic": "是鉴别腹股沟区疝的标志：腹股沟疝从它的内上方突出，股疝从它的外下方突出。"
+		},
+		"hip_bone_iliopubic_eminence": {
+			"what": "骨盆入口边缘上、髋臼前方的一处低平隆起。",
+			"does": "标志着髂骨与耻骨融合的位置；髂腰肌在紧靠其外侧的沟中经过。"
+		},
+		"hip_bone_ischial_spine": {
+			"what": "从坐骨后缘伸出的尖突，位于坐骨大切迹与坐骨小切迹之间。",
+			"does": "骶棘韧带附着于其尖端；尾骨肌、肛提肌和上孖肌起于此处。",
+			"clinic": "经阴道可以摸到，是阴部神经阻滞的定位标志。"
+		},
+		"hip_bone_lunate_surface": {
+			"what": "髋臼内光滑的马蹄形关节面，开口朝下。",
+			"does": "表面覆盖软骨，与股骨头相关节。"
+		},
+		"hip_bone_auricular_surface": {
+			"what": "髂骨内侧面后部的耳形关节面。",
+			"does": "与骶骨相关节，构成骶髂关节。"
+		},
+		"hip_bone_symphysial_surface": {
+			"what": "耻骨体内侧面上粗糙的卵圆形面。",
+			"does": "借一块纤维软骨盘与对侧耻骨的同一面相连，即耻骨联合。"
+		},
+		"hip_bone_acetabular_notch": {
+			"what": "髋臼下缘的缺口，位于月状面两端之间，由髋臼窝通向闭孔。",
+			"does": "有髋臼横韧带横跨其上；血管和神经从韧带下方进入髋关节。"
+		},
+		"hip_bone_acetabular_fossa": {
+			"what": "髋臼中央粗糙、无关节面的底部，被月状面环绕。",
+			"does": "内有一团脂肪垫；股骨头韧带位于其中。"
+		},
+		"hip_bone_obturator_groove": {
+			"what": "耻骨上支下面的一条沟，位于闭孔的上缘。",
+			"does": "闭孔神经和闭孔血管经此离开骨盆（封闭闭孔其余部分的膜使这条沟成为闭膜管）。"
+		},
+		"hip_bone_anterior_gluteal_line": {
+			"what": "三条臀线中最长的一条：一条不明显的骨嵴，起自髂嵴前端后方约 4 厘米处，向后下方弯行至坐骨大切迹的上部。",
+			"does": "分隔臀中肌（在其上后方）与臀小肌（在其下方）的起点。"
+		},
+		"hip_bone_posterior_gluteal_line": {
+			"what": "最短的臀线：从髂嵴后端前方约 5 厘米处向下，走向坐骨大切迹的上部。",
+			"does": "臀大肌起于其后方，臀中肌起于其前方。"
+		},
+		"hip_bone_inferior_gluteal_line": {
+			"what": "最不明显的臀线：起自髂前上棘与髂前下棘之间的切迹，向后弯行至坐骨大切迹的中部，略高于髋臼。",
+			"does": "臀小肌起于其上方。"
+		},
+		"hip_bone_arcuate_line": {
+			"what": "髂骨内面一条光滑圆钝的骨嵴，从耳状面向前下方延伸至髂耻隆起，是髂窝的下界。",
+			"does": "是骨盆入口边缘的一部分，骨盆入口边缘把上方的大骨盆（假骨盆）与下方的小骨盆（真骨盆）分开；耻骨梳向前延续弓状线。"
+		},
+		"hip_bone_pecten_pubis": {
+			"what": "沿耻骨上支上面的锐利骨嵴，从耻骨结节向后外侧延伸，与髂骨的弓状线相续。",
+			"does": "是骨盆入口边缘的一部分；耻骨梳韧带和腔隙韧带附着于此，耻骨肌起于此处。"
+		},
+		"hip_bone_pubic_crest": {
+			"what": "耻骨体的上缘，位于耻骨联合与耻骨结节之间。",
+			"does": "腹直肌和锥状肌附着于此。"
+		},
+		"hip_bone_greater_sciatic_notch": {
+			"what": "髋骨后缘上大而深的切迹，上为髂后下棘，下为坐骨棘。",
+			"does": "骶棘韧带和骶结节韧带使它成为坐骨大孔；梨状肌、坐骨神经以及臀部和阴部的血管神经经此孔离开骨盆。",
+			"clinic": "女性骨盆的坐骨大切迹较宽。"
+		},
+		"hip_bone_lesser_sciatic_notch": {
+			"what": "坐骨后缘上光滑而浅的切迹，位于坐骨棘下方、坐骨结节上方。",
+			"does": "闭孔内肌腱绕过此处离开骨盆；骶棘韧带和骶结节韧带使它成为坐骨小孔。"
+		},
+		"hip_bone_obturator_foramen": {
+			"what": "髋骨下部的大孔，由耻骨和坐骨围成。图中标出的是它的边缘。",
+			"does": "活体上几乎被闭孔膜封闭；闭孔神经和血管从孔上方留下的空隙通过。"
+		},
+		"hip_bone_iliac_crest": {
+			"what": "髂骨厚而弯曲的上缘，前起髂前上棘，后至髂后上棘。",
+			"does": "腹壁肌（腹外斜肌、腹内斜肌和腹横肌）、背阔肌、腰方肌和阔筋膜张肌沿它附着。",
+			"clinic": "其最高点与第四腰椎平齐，是腰椎穿刺的定位依据。"
+		},
+		"hip_bone_iliac_tuberosity": {
+			"what": "髂骨内侧面、耳状面后上方的隆起粗糙区。",
+			"does": "强韧的骶髂骨间韧带和骶髂后韧带附着于此。"
+		},
+		"hip_bone_ischial_tuberosity": {
+			"what": "坐骨后下部大而粗糙的隆起。",
+			"does": "腘绳肌（半膜肌、半腱肌和股二头肌长头）、大收肌的一部分和骶结节韧带附着于此。",
+			"clinic": "青少年的腘绳肌突然猛力牵拉时，可从这里撕下一块骨片（撕脱骨折）。"
+		},
+		"hip_bone_iliac_fossa": {
+			"what": "髂骨翼内面大而光滑的凹陷，位于髂嵴下方、弓状线上方。",
+			"does": "髂肌起于此处。"
+		},
+		"hip_bone_gluteal_surface": {
+			"what": "髂骨翼的外面，有三条臀线横过。",
+			"does": "臀肌起于此面：臀大肌在臀后线后方，臀中肌在臀后线与臀前线之间，臀小肌在臀前线与臀下线之间。"
+		},
+		"hip_bone_superior_pubic_ramus": {
+			"what": "从耻骨体向上、向后、向外伸向髋臼的骨条，位于闭孔上方。",
+			"does": "其外侧端构成髋臼的前五分之一；耻骨肌起于其上面。",
+			"clinic": "老年人跌倒后，耻骨支是常见的骨折部位。"
+		},
+		"hip_bone_inferior_pubic_ramus": {
+			"what": "从耻骨体向下、向后、向外延伸并与坐骨支相接的骨条，位于闭孔下方。",
+			"does": "股薄肌、短收肌和闭孔外肌起于此处。"
+		},
+		"hip_bone_ischial_ramus": {
+			"what": "从坐骨结节向前内侧延伸并与耻骨下支相接的骨条，位于闭孔下方。",
+			"does": "与耻骨下支共同构成坐骨耻骨支；大收肌和闭孔内、外肌起于此处。"
+		},
+		"hip_bone_body_of_pubis": {
+			"what": "耻骨扁平的内侧部，紧靠正中线，两条耻骨支从这里分出。",
+			"does": "在耻骨联合处与对侧耻骨相接；长收肌起于其前面。"
+		},
+		"hip_bone_body_of_ischium": {
+			"what": "坐骨位于髋臼后下方的厚实部分，向下延至坐骨结节。",
+			"does": "构成髋臼的后下部（约占五分之二）和闭孔的后缘。"
+		},
+		"hip_bone_body_of_ilium": {
+			"what": "髂骨厚实的下部，位于髂骨翼下方。",
+			"does": "构成髋臼的上部（约占五分之二），并把躯干的重量从骶髂关节传到髋关节。"
+		},
+		"femur_fovea_capitis": {
+			"what": "股骨头上的小凹，位于中心稍后下方，是股骨头上唯一没有软骨的部分。",
+			"does": "股骨头韧带（圆韧带）附着于此，并带着一条小动脉到达股骨头。"
+		},
+		"femur_head": {
+			"what": "股骨上端光滑的球形部分，略大于半球，朝向上、内并稍向前。",
+			"does": "嵌入髋骨的关节窝——髋臼，构成髋关节。",
+			"clinic": "股骨头的血液大部分沿股骨颈到达，所以股骨颈骨折可使股骨头失去血供（缺血性坏死）。"
+		},
+		"femur_quadrate_tubercle": {
+			"what": "转子间嵴上的小圆形隆起，位于嵴自上而下三分之一至二分之一处。",
+			"does": "股方肌（使大腿外旋的肌肉）止于此处。"
+		},
+		"femur_lesser_trochanter": {
+			"what": "股骨后内侧的锥形隆起，紧靠股骨颈下方。",
+			"does": "屈髋的主要肌肉髂腰肌（腰大肌和髂肌）止于此处。"
+		},
+		"femur_intertrochanteric_crest": {
+			"what": "股骨后面一条粗厚光滑的骨嵴，从大转子后缘斜向内下方延伸至小转子，是后面股骨颈与股骨体交界的标志。",
+			"does": "股方肌止于嵴上的股方肌结节及其紧下方的骨面。"
+		},
+		"femur_intertrochanteric_line": {
+			"what": "股骨前面一条粗糙的线，从大转子斜向内下方走向小转子，是前面股骨颈与股骨体交界的标志。",
+			"does": "髋部最强韧的韧带——髂股韧带，以及关节囊附着于此；股内侧肌的最上部起于其下部。"
+		},
+		"femur_trochanteric_fossa": {
+			"what": "大转子内侧面的深窝，位于大转子悬于股骨颈后面之处。",
+			"does": "闭孔外肌腱止于窝内。"
+		},
+		"femur_neck": {
+			"what": "连接股骨头与股骨体的较细骨柱，向外下方走行，前面止于转子间线，后面止于转子间嵴。",
+			"does": "使股骨头离开股骨体，与股骨体约成 125 度角，让大腿摆动时不碰到骨盆。髋关节囊附着在它周围。",
+			"clinic": "老年人“髋部骨折”的两个常见部位之一（另一个在两个转子之间）。"
+		},
+		"femur_greater_trochanter": {
+			"what": "股骨体上端大而略呈方形的隆起，位于股骨颈外侧。",
+			"does": "臀中肌和臀小肌止于此处，梨状肌、闭孔内肌和上、下孖肌也止于此；股外侧肌的最上部起于其下缘。"
+		},
+		"femur_adductor_tubercle": {
+			"what": "股骨内上髁顶部的小尖隆起，内侧髁上线在此终止。",
+			"does": "大收肌腘绳肌部的肌腱止于此处。"
+		},
+		"femur_medial_epicondyle": {
+			"what": "股骨内侧髁内侧面上宽阔的隆起，位于关节面上方，是股骨下端最内侧的点。",
+			"does": "膝关节的胫侧副韧带（内侧副韧带）附着于此。"
+		},
+		"femur_lateral_epicondyle": {
+			"what": "股骨外侧髁外侧面上的隆起，位于关节面上方，比股骨内上髁小。",
+			"does": "膝关节的腓侧副韧带（外侧副韧带）附着于此；腘肌腱起于其紧下方的一条沟。"
+		},
+		"femur_patellar_surface": {
+			"what": "股骨下端前面光滑、带沟的关节面，连接两个髁。其外侧部较宽，位置也较高。",
+			"does": "屈伸膝关节时，髌骨的后面在其上滑动。"
+		},
+		"femur_intercondylar_fossa": {
+			"what": "股骨下端后下方、两个髁之间的深切迹。",
+			"does": "膝关节的交叉韧带位于其中：前交叉韧带附着于它的外侧壁，后交叉韧带附着于它的内侧壁。"
+		},
+		"femur_medial_condyle": {
+			"what": "股骨下端两个大而圆的膨大中位于内侧的一个。其光滑的下面和后面都是关节面。",
+			"does": "压在胫骨内侧髁和内侧半月板上，构成膝关节。它比外侧髁窄，但伸得更低，所以虽然股骨体向内倾斜，两个髁仍处于同一水平。"
+		},
+		"femur_lateral_condyle": {
+			"what": "股骨下端两个大而圆的膨大中位于外侧的一个。其光滑的下面和后面都是关节面。",
+			"does": "压在胫骨外侧髁和外侧半月板上，构成膝关节。它是两个髁中较宽的一个。"
+		},
+		"femur_gluteal_tuberosity": {
+			"what": "股骨体上部后面一条粗糙的纵行骨嵴，从粗线外侧唇向上延伸至大转子根部。",
+			"does": "臀大肌的深层纤维止于此处（该肌其余部分移行于髂胫束）。"
+		},
+		"femur_pectineal_line": {
+			"what": "股骨体上部后面一条不明显的线，从小转子根部向下延伸至粗线。（耻骨上也有自己的耻骨肌线。）",
+			"does": "耻骨肌止于此线。"
+		},
+		"femur_linea_aspera": {
+			"what": "沿股骨体后面中三分之一纵行的隆起粗糙骨嵴，有内侧唇和外侧唇。",
+			"does": "收肌（长收肌、短收肌和大收肌）和股二头肌短头附着于此；股内侧肌起于其内侧唇，股外侧肌起于其外侧唇。"
+		},
+		"femur_medial_supracondylar_line": {
+			"what": "粗线在股骨体下三分之一分成的两条骨嵴中位于内侧的一条，向下延伸至收肌结节，是两条中较不明显的一条。",
+			"does": "大收肌和股内侧肌沿此线附着。股动脉跨过此线通往膝后方的地方，线变得平滑。"
+		},
+		"femur_lateral_supracondylar_line": {
+			"what": "粗线在股骨体下三分之一分成的两条骨嵴中位于外侧的一条，向下延伸至股骨外上髁，是两条中较锐利的一条。",
+			"does": "股二头肌短头起于其上部，跖肌起于其下端；分隔大腿前群肌与后群肌的筋膜板沿此线附着。"
+		},
+		"femur_popliteal_surface": {
+			"what": "股骨体下三分之一后面平坦的三角形区域，位于两条髁上线之间、两髁上方。",
+			"does": "构成腘窝（膝后方的凹陷）上部的底。腘动脉紧贴其上。",
+			"clinic": "由于腘动脉在这里紧贴骨面，紧靠两髁上方的骨折可伤及此动脉。"
+		},
+		"femur_shaft": {
+			"what": "转子与髁之间的长圆柱形部分，略向前弓，从髋到膝向内倾斜。",
+			"does": "股中间肌起于其前面和外侧面；大腿的其他肌肉包绕在它周围。"
+		},
+		"patella_apex": {
+			"what": "髌骨尖细的下端。",
+			"does": "髌韧带从这里向下延伸至胫骨粗隆。"
+		},
+		"patella_base": {
+			"what": "髌骨厚实的上缘。髌骨是尖端朝下的圆钝三角形，所以底在上方。",
+			"does": "股四头肌腱附着于此（来自股直肌和股中间肌的纤维）。"
+		},
+		"patella_articular_surface": {
+			"what": "髌骨后面光滑的上四分之三，被一条纵嵴分为较大的外侧关节面和较小的内侧关节面。",
+			"does": "屈伸膝关节时，在股骨的髌面上滑动。"
+		},
+		"patella_anterior_surface": {
+			"what": "髌骨粗糙、略隆起的前面，紧贴皮下。",
+			"does": "股四头肌腱的纤维越过它向下延续为髌韧带。它与皮肤之间有一个滑膜囊（髌前囊）。",
+			"clinic": "长时间跪着可使这个滑膜囊发炎，即髌前滑囊炎，俗称“女仆膝”。"
+		},
+		"tibia_intercondylar_eminence": {
+			"what": "胫骨上端中央、两个关节面之间隆起的骨嵴，顶端有两个小峰，即髁间内侧结节和髁间外侧结节。",
+			"does": "它嵌入股骨两髁之间的切迹。交叉韧带和半月板的两端（角）附着在它前方和后方的粗糙区。"
+		},
+		"tibia_gerdys_tubercle": {
+			"what": "胫骨外侧髁前面一个光滑低平的隆起，位于胫骨粗隆与腓骨头之间。",
+			"does": "髂胫束（沿大腿外侧下行的长条带）附着于此。"
+		},
+		"tibia_fibular_facet": {
+			"what": "胫骨外侧髁后部下面一个小而平、近圆形的关节面，朝向下、后和外侧。",
+			"does": "与腓骨头相接，构成近侧（上）胫腓关节。"
+		},
+		"tibia_tibial_tuberosity": {
+			"what": "胫骨前面紧靠两髁下方的长圆形隆起，位于胫骨前缘的上端。",
+			"does": "髌韧带附着于此：股四头肌通过它伸直膝关节。",
+			"clinic": "处于生长期的运动员，髌韧带的牵拉可使此处疼痛并突出（胫骨结节骨软骨病，即 Osgood-Schlatter 病）。"
+		},
+		"tibia_soleal_line": {
+			"what": "斜行越过胫骨体上部后面的粗糙骨嵴，从腓关节面紧下方向内下方延伸至内侧缘。",
+			"does": "比目鱼肌的一部分起于此线。腘肌止于线上方的三角形区域。"
+		},
+		"tibia_anterior_border": {
+			"what": "沿胫骨体前面下行的锐利骨嵴，始于胫骨粗隆，紧贴皮下；在下三分之一变得平滑圆钝，并转向内踝。",
+			"does": "它分隔内侧面与外侧面。小腿深筋膜附着于此。"
+		},
+		"tibia_interosseous_border": {
+			"what": "胫骨体朝向腓骨的外侧缘，始于腓关节面前方，在下端分成两支，夹住腓切迹。",
+			"does": "骨间膜（把胫骨和腓骨连在一起的膜）沿此缘附着。"
+		},
+		"tibia_fibular_notch": {
+			"what": "胫骨下端外侧面浅的三角形凹陷，位于骨间缘分叉处。",
+			"does": "腓骨下端嵌在其中，由强韧的韧带固定，构成远侧胫腓关节（一种韧带联合）。"
+		},
+		"tibia_medial_malleolus": {
+			"what": "从胫骨下端内侧向下伸出的粗壮突起。",
+			"does": "其外侧面是与距骨内侧面相关节的关节面。踝关节的三角韧带（内侧韧带）从其尖端呈扇形展开，胫骨后肌和趾长屈肌的肌腱在其后面压出沟。"
+		},
+		"tibia_inferior_articular_surface": {
+			"what": "胫骨下面光滑的四边形关节面，前后方向凹陷。",
+			"does": "压在距骨上面（距骨滑车）上，构成踝关节的顶；它与内踝的关节面相延续。"
+		},
+		"tibia_medial_condyle": {
+			"what": "构成胫骨上端的两个宽大骨块中位于内侧的一个：包括顶上略凹的卵圆形关节面和它下面的骨质，向下直到胫骨体的起始处。",
+			"does": "其上面承托股骨内侧髁，两者之间隔着内侧半月板。半膜肌止于其后面的一条沟，胫侧副韧带（内侧副韧带）附着于其内侧面。",
+			"clinic": "两个髁的关节面合称胫骨平台；穿过它们的骨折称为胫骨平台骨折。"
+		},
+		"tibia_lateral_condyle": {
+			"what": "胫骨上端两个宽大骨块中位于外侧的一个：包括顶上近圆形的关节面和它下面的骨质。它在后方悬于胫骨体之上，腓骨头就嵌在它下面。",
+			"does": "其上面承托股骨外侧髁，两者之间隔着外侧半月板。髂胫束附着于其前面（髂胫束结节，即 Gerdy 结节），腓骨在后方与它相接。"
+		},
+		"tibia_medial_surface": {
+			"what": "胫骨体在前缘与内侧缘之间光滑、略凸的面，朝向前内侧，几乎全部直接位于皮下。",
+			"does": "没有肌肉起于此面。在靠近上端处，缝匠肌、股薄肌和半腱肌并排止于此（鹅足）。",
+			"clinic": "由于上面只覆盖着皮肤，胫骨骨折的断端常在这里刺破皮肤（开放性骨折）。其上部是急救时骨内输液穿刺针的进针部位。"
+		},
+		"tibia_shaft": {
+			"what": "胫骨两个膨大端之间细长的三棱柱形中段，有前缘、内侧缘和骨间缘，以及内侧面、外侧面和后面。",
+			"does": "胫骨前肌起于其外侧面；比目鱼肌、趾长屈肌和胫骨后肌起于后面，腘肌也止于后面。"
+		},
+		"fibula_apex_of_head": {
+			"what": "从腓骨头后部向上突起的钝尖。",
+			"does": "膝关节后外侧角的韧带（弓状韧带和腘腓韧带）附着于此。"
+		},
+		"fibula_malleolar_fossa": {
+			"what": "外踝内侧面上的粗糙小窝，位于其关节面的后下方。",
+			"does": "距腓后韧带附着于窝内。"
+		},
+		"fibula_interosseous_border": {
+			"what": "腓骨体内侧面上朝向胫骨的骨嵴。近上端时紧贴在前缘后方走行；往下则逐渐离开前缘，止于外踝关节面的紧上方。",
+			"does": "骨间膜（把腓骨和胫骨连在一起的膜）沿此缘附着。"
+		},
+		"fibula_head": {
+			"what": "腓骨膨大的上端。其内上方有一个平坦的关节面，朝向上、前和内侧。",
+			"does": "该关节面与胫骨外侧髁下面的腓关节面相接（近侧胫腓关节）。股二头肌腱和膝关节的腓侧副韧带（外侧副韧带）附着于腓骨头。"
+		},
+		"fibula_neck": {
+			"what": "腓骨头紧下方稍细的部分。",
+			"does": "腓总神经绕过其外侧，直接贴在骨面上。",
+			"clinic": "此处的骨折或撞击可损伤该神经，引起足下垂：足不能在踝部抬起。"
+		},
+		"fibula_lateral_malleolus": {
+			"what": "腓骨尖形的下端，比内踝低，也比内踝靠后。",
+			"does": "其内侧面的三角形关节面夹住距骨的外侧面。踝关节的外侧韧带附着于此，腓骨长肌和腓骨短肌的肌腱沿其后面的沟下行。",
+			"clinic": "它是踝部最常骨折的部位。"
+		},
+		"fibula_shaft": {
+			"what": "腓骨颈与外踝之间细长的骨干。",
+			"does": "它承重很少，主要供肌肉附着：外侧面有腓骨肌，后面有比目鱼肌和踇长屈肌，前面有伸趾肌。"
+		},
+		"calcaneus_fibular_trochlea": {
+			"what": "跟骨外侧面上一条斜行的小骨嵴，位于外踝尖的前下方。",
+			"does": "它把两条腓骨肌腱分开：腓骨短肌腱从其上方经过，腓骨长肌腱从其下方经过。"
+		},
+		"calcaneus_posterior_talar_facet": {
+			"what": "跟骨上面最大的关节面：位于上面中部的卵圆形关节面，从后向前凸起，在跟骨沟的后方；跟骨沟把它与载距突分开。",
+			"does": "与距骨体的下面相关节，构成距下关节（距跟关节），足的内翻和外翻就发生在这里。"
+		},
+		"calcaneus_cuboid_facet": {
+			"what": "覆盖跟骨前端的鞍状关节面。",
+			"does": "与骰骨构成跟骰关节，即跗横关节的外侧半。"
+		},
+		"calcaneus_sustentaculum_tali": {
+			"what": "从跟骨前上部向内侧伸出的水平骨架。",
+			"does": "其上面有中距关节面，承托距骨。踇长屈肌腱在其下面的沟中经过，跟舟足底韧带（弹簧韧带）和三角韧带的一部分附着于其边缘。"
+		},
+		"calcaneus_calcaneal_tuberosity": {
+			"what": "跟骨大而粗糙的后端：包括它的后面，以及后面下方着地的两个圆形突（内侧突和外侧突）。",
+			"does": "跟腱止于其后面的中部。下方的内侧突是踇展肌、趾短屈肌和足底腱膜的起点；外侧突是小趾展肌的起点。",
+			"clinic": "足跟着地时它承受体重；足底筋膜炎的疼痛通常位于其内侧突下方。"
+		},
+		"talus_lateral_process": {
+			"what": "从距骨体下部向外侧突出的楔形骨块，位于距骨滑车下方；它是与外踝相关节的三角形关节面的下角。",
+			"does": "其外侧面与腓骨外踝相关节，下面与跟骨相关节；距跟外侧韧带附着于其尖端。",
+			"clinic": "“单板滑雪者骨折”就是这里骨折，很容易被误认为踝关节扭伤。"
+		},
+		"talus_trochlea": {
+			"what": "距骨体上面光滑的滑车状关节面：前后方向凸起，左右方向略凹。与内、外踝相关节的关节面从其内侧缘和外侧缘向下延伸。",
+			"does": "在踝关节处与胫骨下端相关节，两侧被内踝（胫骨）和外踝（腓骨）夹住。",
+			"clinic": "距骨滑车前宽后窄，所以足向上勾起（背屈）时踝关节最稳定，足尖向下时最不稳定。"
+		},
+		"talus_head": {
+			"what": "距骨圆形的前端，覆盖软骨，朝向前方并稍偏内侧。",
+			"does": "其前面与足舟骨相关节；下面压在跟舟足底韧带（弹簧韧带）和跟骨前部的关节面上。"
+		},
+		"talus_posterior_process": {
+			"what": "距骨后部、滑车后方的突起，有两个隆起：较大的外侧结节和较小的内侧结节，两者之间有一条沟。",
+			"does": "踇长屈肌腱在这条沟中经过。距腓后韧带附着于外侧结节。",
+			"clinic": "外侧结节有时是一块独立的小骨，即距后三角骨。"
+		},
+		"talus_neck": {
+			"what": "距骨上较细而粗糙的部分，前为距骨头，后为带有滑车的距骨体。其下面有一条深沟，即距骨沟。",
+			"does": "踝部的韧带和关节囊附着于其粗糙面，供应距骨体的血管有许多从这里进入。距骨沟与跟骨上对应的沟合成跗骨管，容纳距跟骨间韧带。",
+			"clinic": "距骨颈骨折可切断距骨体的血供，距骨体随后可能坏死（缺血性坏死）。"
+		},
+		"navicular_bone_tuberosity": {
+			"what": "足舟骨内侧端的圆形隆起，朝向内侧并向下指向足底。",
+			"does": "它是胫骨后肌腱的主要止点。",
+			"clinic": "在足内侧缘、内踝前下方可以摸到它；它离地面的高度可用来判断足内侧纵弓。"
+		},
+		"cuboid_bone_groove": {
+			"what": "骰骨下面的一条沟，紧靠与第四、第五跖骨相关节的关节面后方。它始于外侧缘的一个切迹，斜向前内侧走行；沟后方有一条骨嵴，其外侧端为骰骨粗隆。",
+			"does": "腓骨长肌腱在这里转到足下，再横过足底，到达内侧楔骨和第一跖骨底。"
+		},
+		"fifth_metatarsal_bone_tuberosity": {
+			"what": "第五跖骨底（靠近踝的一端）外侧的粗糙突起，向后外侧伸出，超出它与骰骨形成的关节。",
+			"does": "腓骨短肌腱止于此处，足底腱膜的外侧束也附着于此。",
+			"clinic": "足突然内翻可把它拉脱（撕脱骨折），很容易被误认为踝关节扭伤。"
+		},
+		"first_metatarsal_bone_head": {
+			"what": "跖骨圆形的远侧端，即靠近足趾的一端。",
+			"does": "在跖趾关节处与近节趾骨底相关节。第一跖骨头的下面有两条沟，踇趾的两块籽骨在其中滑动。"
+		},
+		"first_metatarsal_bone_base": {
+			"what": "跖骨宽大的近侧端，即靠近踝的一端。",
+			"does": "在跗跖关节处与跗骨相关节：第一跖骨接内侧楔骨，第二、第三跖骨接另外两块楔骨，第四、第五跖骨接骰骨。第二至第五跖骨的底还与相邻跖骨相接。第一跖骨底是胫骨前肌和腓骨长肌的止点。"
+		},
+		"first_metatarsal_bone_shaft": {
+			"what": "跖骨在底与头之间细长的中部，略弯曲，凹面朝向足底。",
+			"does": "足的骨间肌起于各跖骨体的侧面。",
+			"clinic": "第二、第三跖骨体是应力骨折（“行军骨折”）的常见部位。"
+		},
+		"clavicle_conoid_tubercle": {
+			"what": "锁骨下面靠后缘的小隆起，位于扁平的外侧三分之一与较圆的内侧三分之二交界处，在肩胛骨喙突的上方。",
+			"does": "锥状韧带（喙锁韧带的内侧部）附着于此，把锁骨与喙突连在一起。"
+		},
+		"clavicle_trapezoid_line": {
+			"what": "锁骨外侧三分之一下面一条不明显的粗糙骨嵴，从锥状结节向前外侧走向肩峰端。在许多锁骨上它很难看清或摸到。",
+			"does": "斜方韧带（喙锁韧带的外侧部）沿此线附着，把锁骨与喙突连在一起。"
+		},
+		"clavicle_costoclavicular_impression": {
+			"what": "锁骨下面靠近胸骨端的粗糙卵圆形凹陷。",
+			"does": "肋锁韧带附着于此，把锁骨与第一肋及其肋软骨连在一起。"
+		},
+		"clavicle_subclavian_groove": {
+			"what": "锁骨体中部下面的一条浅沟。",
+			"does": "锁骨下肌止于沟内。"
+		},
+		"clavicle_sternal_end": {
+			"what": "锁骨粗厚的内侧端，有一个朝向胸骨的关节面。",
+			"does": "在胸锁关节处与胸骨柄和第一肋软骨相关节；胸锁关节是上肢骨与躯干之间唯一的关节。"
+		},
+		"clavicle_acromial_end": {
+			"what": "锁骨扁平的外侧端，有一个小的卵圆形关节面。",
+			"does": "在肩锁关节处与肩胛骨的肩峰相关节。"
+		},
+		"clavicle_shaft": {
+			"what": "两端之间呈 S 形的骨干：内侧三分之二凸向前，外侧三分之一凸向后。",
+			"does": "胸大肌和胸锁乳突肌附着于其内侧部，三角肌和斜方肌附着于其外侧部。",
+			"clinic": "最常骨折的骨之一：通常断在中三分之一，典型原因是跌倒时肩部着地或伸手撑地。"
+		},
+		"scapula_supraglenoid_tubercle": {
+			"what": "关节盂上端紧上方的小粗糙区，位于喙突根部。",
+			"does": "肱二头肌长头起于此处。"
+		},
+		"scapula_infraglenoid_tubercle": {
+			"what": "关节盂紧下方的粗糙区，位于外侧缘的上端。",
+			"does": "肱三头肌长头起于此处。"
+		},
+		"scapula_glenoid_cavity": {
+			"what": "肩胛骨外侧角上浅的梨形关节面，上窄下宽，朝向外侧并稍向前上方。",
+			"does": "与肱骨头相接，构成肩关节（盂肱关节）。一圈纤维软骨环——盂唇附着在它的边缘，使它加深。",
+			"clinic": "关节盂比肱骨头小得多、浅得多，因此肩关节非常灵活，也容易脱位。"
+		},
+		"scapula_suprascapular_notch": {
+			"what": "肩胛骨上缘的切迹，紧靠喙突根部的内侧。",
+			"does": "肩胛上横韧带横跨其上。肩胛上神经从韧带下方穿过切迹；肩胛上动脉通常从韧带上方经过。",
+			"clinic": "肩胛上神经可在此处受到卡压，使冈上肌和冈下肌无力。"
+		},
+		"scapula_spinoglenoid_notch": {
+			"what": "肩胛冈外侧缘与肩胛颈后面之间的空隙，位于肩峰根部下方，连通冈上窝和冈下窝。",
+			"does": "肩胛上神经和血管经此绕过肩胛冈外侧缘，到达冈下肌。"
+		},
+		"scapula_superior_angle": {
+			"what": "肩胛骨顶端薄而圆钝的角，由上缘和内侧缘相交而成。",
+			"does": "肩胛提肌止于此处及其紧下方的内侧缘。"
+		},
+		"scapula_inferior_angle": {
+			"what": "肩胛骨底端厚而粗糙的角，由内侧缘和外侧缘相交而成。",
+			"does": "大圆肌起于其后面；有时从其上越过的背阔肌也有少量纤维起于此处。",
+			"clinic": "它位于第七肋或其下方肋间隙的表面，抬臂时沿胸廓向前转动。"
+		},
+		"scapula_superior_border": {
+			"what": "最短最薄的边缘，从上角向外侧延伸至喙突根部。其外侧端有肩胛切迹切入。",
+			"does": "肩胛舌骨肌下腹在肩胛切迹旁起于此缘。"
+		},
+		"scapula_medial_border": {
+			"what": "最长的边缘，从上角向下延伸至下角。",
+			"does": "前锯肌止于其前唇；肩胛提肌、小菱形肌和大菱形肌自上而下依次止于其后唇。",
+			"clinic": "前锯肌瘫痪时（胸长神经损伤），此缘离开胸壁翘起，形成“翼状肩胛”。"
+		},
+		"scapula_coracoid_process": {
+			"what": "一个粗厚的钩状突起，从肩胛颈上部、关节盂紧上方升起，然后在锁骨下方弯向前外侧。",
+			"does": "胸小肌止于此处；喙肱肌和肱二头肌短头起于其尖端。喙锁韧带、喙肩韧带和喙肱韧带附着于此。"
+		},
+		"scapula_acromion": {
+			"what": "肩胛冈宽而扁的外侧端：从肩峰角处转向前方，悬于肩关节之上。",
+			"does": "其内侧缘上的小卵圆形关节面与锁骨外侧端相接（肩锁关节）。三角肌起于其外侧缘，斜方肌沿其内侧缘附着。",
+			"clinic": "跌倒时肩尖着地可撕裂肩锁关节的韧带（“肩分离”）。"
+		},
+		"scapula_neck": {
+			"what": "紧靠关节盂边缘内侧、略缩窄的一圈骨，把肩胛骨的头（承载关节盂的部分）与肩胛骨其余部分连在一起。在下方和后方最为明显。",
+			"does": "它承载关节盂；喙突从其上部升起。",
+			"clinic": "此处的骨折通常穿过“外科颈”：从肩胛切迹经喙突根部内侧向下到外侧缘。"
+		},
+		"scapula_lateral_border": {
+			"what": "从关节盂紧下方向后下方延伸至下角的厚缘。",
+			"does": "小圆肌起于其后面的上部，大圆肌起于其下端附近；盂下结节位于其上端。"
+		},
+		"scapula_spine": {
+			"what": "斜行越过肩胛骨背面的骨板，从内侧缘处一个光滑的三角区向外上方延伸至肩峰，把上方的冈上窝与下方的冈下窝分开。",
+			"does": "斜方肌止于肩胛冈嵴的上唇，三角肌起于其下唇。",
+			"clinic": "其内侧端（冈根）与第三胸椎棘突平齐。"
+		},
+		"scapula_supraspinous_fossa": {
+			"what": "肩胛骨背面、肩胛冈上方较小的凹陷。",
+			"does": "冈上肌起于其内侧三分之二。肩胛上神经和血管从肩胛切迹到冈盂切迹横过其底部。"
+		},
+		"scapula_infraspinous_fossa": {
+			"what": "肩胛骨背面、肩胛冈下方的大片区域。",
+			"does": "冈下肌起于其内侧三分之二。小圆肌起于外侧缘旁的一条狭长区域，大圆肌起于下角的后面。"
+		},
+		"scapula_subscapular_fossa": {
+			"what": "宽而浅的凹陷，几乎占据整个前面（肋面），即朝向肋骨的一面。",
+			"does": "肩胛下肌起于此窝；横过窝面的斜嵴供该肌内部的腱性纤维束附着。"
+		},
+		"humerus_anatomical_neck": {
+			"what": "环绕肱骨头边缘的浅沟，把头的关节面与大、小结节分开。",
+			"does": "肩关节囊沿此附着。",
+			"clinic": "这里的骨折不常见，但可切断肱骨头的血供。"
+		},
+		"humerus_head": {
+			"what": "肱骨上端光滑的半球形部分，朝向内侧（朝向躯干），并稍向上、向后。",
+			"does": "与肩胛骨的关节盂相贴，构成肩关节。"
+		},
+		"humerus_crest_of_greater_tubercle": {
+			"what": "从大结节沿结节间沟外侧缘向下延伸的骨嵴。",
+			"does": "胸大肌止于此处。"
+		},
+		"humerus_crest_of_lesser_tubercle": {
+			"what": "从小结节沿结节间沟内侧缘向下延伸的骨嵴。",
+			"does": "大圆肌止于此处。"
+		},
+		"humerus_intertubercular_sulcus": {
+			"what": "沿肱骨上端前面、在大结节与小结节之间下行的沟。",
+			"does": "肱二头肌长头腱在沟内经过，背阔肌止于沟底。"
+		},
+		"humerus_lesser_tubercle": {
+			"what": "肱骨上端前面较小的隆起，紧靠结节间沟内侧。",
+			"does": "肩袖的第四块肌肉——肩胛下肌止于此处。"
+		},
+		"humerus_greater_tubercle": {
+			"what": "肱骨上端外侧、肱骨头旁的大隆起。",
+			"does": "肩袖四块肌肉中的三块止于此处，从上方绕到后方依次是冈上肌、冈下肌和小圆肌。"
+		},
+		"humerus_surgical_neck": {
+			"what": "紧靠肱骨头和两个结节下方的缩窄处，即宽大的上端与肱骨体交界的地方。",
+			"does": "腋神经和旋肱后动脉绕其走行。",
+			"clinic": "肱骨的常见骨折部位，老年人跌倒时尤其多见；可伤及腋神经，使三角肌无力。"
+		},
+		"humerus_capitulum": {
+			"what": "肱骨下端外侧部的圆形突起，朝向前下方，不延伸到骨的后面。",
+			"does": "与桡骨头相关节。"
+		},
+		"humerus_trochlea": {
+			"what": "肱骨下端内侧部的线轴状关节面，从前面绕到后面。",
+			"does": "与尺骨的滑车切迹相关节，构成肘关节的铰链。"
+		},
+		"humerus_coronoid_fossa": {
+			"what": "肱骨下端前面、紧靠滑车上方的凹窝。",
+			"does": "肘关节完全屈曲时容纳尺骨冠突。"
+		},
+		"humerus_radial_fossa": {
+			"what": "肱骨下端前面小而浅的凹窝，位于肱骨小头上方、冠突窝外侧。",
+			"does": "肘关节完全屈曲时容纳桡骨头的边缘。"
+		},
+		"humerus_olecranon_fossa": {
+			"what": "肱骨下端后面、紧靠滑车上方的深窝。",
+			"does": "肘关节伸直时容纳尺骨鹰嘴。"
+		},
+		"humerus_groove_for_ulnar_nerve": {
+			"what": "肱骨内上髁后面光滑的浅沟，位于内上髁与滑车内侧缘之间。",
+			"does": "尺神经经此沟下行进入前臂。",
+			"clinic": "尺神经在这里紧贴皮下，所以一碰就会有麻刺感传到小指；肱骨内上髁骨折可伤及此神经。"
+		},
+		"humerus_medial_epicondyle": {
+			"what": "肱骨下端内侧大而钝的突起，位于滑车的内上方。",
+			"does": "前臂屈肌总腱和尺侧副韧带附着于此；尺神经从其后方经过。",
+			"clinic": "高尔夫球肘就是这个肌腱起点处的疼痛。"
+		},
+		"humerus_lateral_epicondyle": {
+			"what": "肱骨下端外侧较小的突起，位于肱骨小头的外上方。",
+			"does": "前臂伸肌总腱和桡侧副韧带附着于此。",
+			"clinic": "网球肘就是这个肌腱起点处的疼痛。"
+		},
+		"humerus_medial_supracondylar_ridge": {
+			"what": "肱骨体下部锐利的内侧缘，从肱骨内上髁向上延伸。",
+			"does": "臂内侧肌间隔沿此嵴附着，旋前圆肌起于其下端。"
+		},
+		"humerus_lateral_supracondylar_ridge": {
+			"what": "肱骨体下部锐利的外侧缘，从肱骨外上髁向上延伸。",
+			"does": "肱桡肌起于其上三分之二，桡侧腕长伸肌起于其下三分之一。"
+		},
+		"humerus_deltoid_tuberosity": {
+			"what": "肱骨体外侧面中点稍上方一个粗糙的 V 形隆起区。",
+			"does": "三角肌止于此处。"
+		},
+		"humerus_radial_groove": {
+			"what": "斜行于肱骨体后面的宽浅沟，从上内侧走向下外侧，止于三角肌粗隆的紧后下方。",
+			"does": "桡神经和肱深动脉位于沟内，在肱三头肌外侧头与内侧头之间。",
+			"clinic": "肱骨体中段骨折可在此处伤及桡神经，导致腕下垂。"
+		},
+		"humerus_shaft": {
+			"what": "肱骨细长的中部，从外科颈向下延伸至内、外上髁：上部近圆柱形，下部呈三棱形并较扁。",
+			"does": "肱肌起于其前面，肱三头肌内侧头和外侧头起于其后面；喙肱肌止于其内侧面。"
+		},
+		"radius_dorsal_tubercle": {
+			"what": "桡骨下端背面中部附近的一条小骨嵴，在腕背可以摸到一个小隆起。",
+			"does": "拇长伸肌腱绕过其内侧，以它为滑车，改变方向走向拇指。",
+			"clinic": "是腕部注射和手术的定位标志；腕部骨折后，拇长伸肌腱可在此处磨损甚至断裂。"
+		},
+		"radius_ulnar_notch": {
+			"what": "桡骨下端内侧窄而光滑的凹形关节面。",
+			"does": "与尺骨头相关节（桡尺远侧关节）：旋前和旋后时，桡骨在这里绕尺骨转动。"
+		},
+		"radius_carpal_articular_surface": {
+			"what": "桡骨下端光滑的凹形下面。",
+			"does": "与手舟骨（外侧部）和月骨（内侧部）相关节，构成腕关节。尺骨不直接参与此关节。"
+		},
+		"radius_styloid_process": {
+			"what": "从桡骨下端外侧向下伸出的锥形骨突。",
+			"does": "肱桡肌止于其根部，腕桡侧副韧带附着于其尖端。拇长展肌和拇短伸肌的肌腱从其外侧面经过。",
+			"clinic": "活体上它比尺骨茎突低约 1 厘米；这个差距消失是桡骨骨折的征象。仅累及桡骨茎突的骨折称为“司机骨折”。"
+		},
+		"radius_head": {
+			"what": "桡骨在肘部的盘状上端。其上面是一个浅凹，周缘是一圈光滑的环带。",
+			"does": "浅凹容纳肱骨小头；前臂旋转时，周缘在尺骨的桡切迹中转动，由环状韧带固定在那里。",
+			"clinic": "跌倒时伸手撑地常造成桡骨头骨折。幼儿的手臂被牵拉时，桡骨头可部分滑出环状韧带（“牵拉肘”）。"
+		},
+		"radius_neck": {
+			"what": "桡骨头紧下方短而细的光滑部分，位于桡骨粗隆上方。",
+			"does": "环状韧带（把桡骨头固定在尺骨上的带）的下缘松松地箍住桡骨颈；旋后肌的上部纤维附着于其后面。"
+		},
+		"radius_radial_tuberosity": {
+			"what": "桡骨颈紧下方、桡骨内侧（朝向尺骨的一侧）的卵圆形隆起。",
+			"does": "肱二头肌腱止于其粗糙的后部；肌腱与其光滑的前部之间有一个滑膜囊。"
+		},
+		"radius_interosseous_border": {
+			"what": "桡骨体朝向尺骨的锐利内侧缘，始于桡骨粗隆后部紧下方，向下延伸至尺切迹。",
+			"does": "骨间膜（把桡骨和尺骨连在一起并在两者间传递负荷的膜）沿此缘附着。"
+		},
+		"radius_shaft": {
+			"what": "桡骨在粗隆与膨大的下端之间细长的中部，横截面呈三角形，略向外弓。",
+			"does": "拇指和手指的屈肌起于其前面，拇长展肌和拇短伸肌起于其后面，旋前圆肌止于其外侧面的中部。",
+			"clinic": "桡骨最常在腕上方、骨干向下端增宽的地方骨折（Colles 骨折，由跌倒时伸手撑地引起）。"
+		},
+		"ulna_radial_notch": {
+			"what": "尺骨冠突外侧面上一个小而光滑的凹陷，紧靠滑车切迹下方。",
+			"does": "桡骨头的周缘在其中转动（桡尺近侧关节）。把桡骨头固定在这里的环状韧带附着于其前缘和后缘。"
+		},
+		"ulna_trochlear_notch": {
+			"what": "尺骨上端深的 C 形关节面，开口向前，上为鹰嘴，下为冠突。",
+			"does": "钳住肱骨滑车，构成肘关节的铰链。"
+		},
+		"ulna_ulnar_tuberosity": {
+			"what": "尺骨前面紧靠冠突下方的粗糙区。",
+			"does": "屈肘的主要肌肉肱肌止于此处。"
+		},
+		"ulna_coronoid_process": {
+			"what": "从尺骨前面、紧靠肘关节下方向前伸出的三角形骨突。其上面是滑车切迹的下部。",
+			"does": "肱肌止于其前面，尺侧副韧带的前束止于其内侧缘的一个小隆起（高耸结节）。屈肘时，其尖端嵌入肱骨的冠突窝。",
+			"clinic": "它阻止尺骨从肱骨上向后滑脱，所以肘关节脱位时它常常骨折。"
+		},
+		"ulna_olecranon": {
+			"what": "尺骨粗厚的上端，在肘关节后方升起，像钩一样向前弯曲越过关节。",
+			"does": "肱三头肌止于其顶部。其前面是滑车切迹的上部；伸肘时，其喙状尖端嵌入肱骨的鹰嘴窝。",
+			"clinic": "它紧贴皮下，所以跌倒时肘部着地可使它骨折，随后肱三头肌把骨折块向上拉。“学生肘”就是覆盖在它上面的滑膜囊肿胀。"
+		},
+		"ulna_styloid_process": {
+			"what": "从尺骨头后内侧向下伸出的短小骨突。",
+			"does": "腕尺侧副韧带附着于其尖端，关节盘附着于其根部的小窝。尺侧腕伸肌腱在它旁边的沟中经过。",
+			"clinic": "桡骨下端骨折时，它常同时被折断。"
+		},
+		"ulna_head": {
+			"what": "尺骨在腕部的小而圆的下端。（尺骨的头在腕部，桡骨的头在肘部。）",
+			"does": "其周缘在桡骨的尺切迹中转动（桡尺远侧关节）。其下面压在关节盘上，关节盘把尺骨隔在腕关节之外。",
+			"clinic": "腕背小指侧的隆起就是它，掌心朝下时最明显。"
+		},
+		"ulna_supinator_crest": {
+			"what": "尺骨上部外侧面的一条骨嵴，从桡切迹后缘向下延伸。其前方的凹陷是旋后肌窝。",
+			"does": "旋后肌的一部分起于此嵴及其前方的凹陷。"
+		},
+		"ulna_interosseous_border": {
+			"what": "尺骨体朝向桡骨的锐利外侧缘，由旋后肌嵴向下延续，在尺骨头上方逐渐消失。",
+			"does": "骨间膜（把尺骨和桡骨连在一起的膜）沿此缘附着。"
+		},
+		"ulna_shaft": {
+			"what": "尺骨细长的中部，横截面呈三角形，向腕部逐渐变细。",
+			"does": "指深屈肌起于其前面和内侧面，拇指和示指的深层伸肌起于其后面。其后缘全长位于皮下。",
+			"clinic": "举起前臂挡击时，可造成单纯的尺骨骨折（“警棍骨折”）。"
+		},
+		"hamate_bone_hook": {
+			"what": "从钩骨掌面向前（朝手掌）伸出的弯曲钩状突起，位于腕的小指侧；其尖端弯向拇指侧。",
+			"does": "屈肌支持带（腕横韧带）附着于此，所以它构成腕管的内侧壁；它也是尺管（Guyon 管）的外侧壁。小指短屈肌和小指对掌肌起于此处。",
+			"clinic": "高尔夫球杆、球棒或球拍的握柄可使它骨折；尺神经在它旁边经过，可能受伤。"
+		},
+		"scaphoid_bone_tubercle": {
+			"what": "手舟骨掌面远侧（拇指侧）端的圆形隆起，向前指向手掌。",
+			"does": "屈肌支持带（腕横韧带）附着于此，拇短展肌的部分纤维也可起于此处。",
+			"clinic": "在拇指根部的肌肉隆起（鱼际）根部、腕横纹处可以摸到它；此处压痛是手舟骨骨折的征象之一。"
+		},
+		"trapezium_bone_tubercle": {
+			"what": "大多角骨掌面上一条向前（朝手掌）突起的骨嵴。紧靠其内侧（远离拇指的一侧）有一条沟。",
+			"does": "桡侧腕屈肌腱在它旁边的沟中经过。屈肌支持带（腕横韧带）附着于此结节，鱼际肌（拇对掌肌、拇短展肌和拇短屈肌）起于结节及其周围的骨面。"
+		},
+		"third_metacarpal_bone_styloid_process": {
+			"what": "第三掌骨底背侧、靠拇指一侧的小尖突，向上指向前臂，位于头状骨后方。",
+			"does": "桡侧腕短伸肌止于掌骨底背面、紧挨着它的地方。"
+		},
+		"third_metacarpal_bone_head": {
+			"what": "掌骨圆形的远侧端。",
+			"does": "在掌指关节处与近节指骨底相关节；该关节的侧副韧带附着于其两侧的小窝和结节。",
+			"clinic": "握拳时看到的指节就是掌骨头。紧靠第五掌骨头后方的骨折称为“拳击手骨折”。"
+		},
+		"third_metacarpal_bone_base": {
+			"what": "掌骨膨大的近侧端，即位于腕部的一端。",
+			"does": "在腕掌关节处与远侧列腕骨相关节（第三掌骨接头状骨），第二至第五掌骨的底还与相邻掌骨相接。腕部肌肉止于掌骨底：桡侧腕短伸肌止于第三掌骨底的背面。"
+		},
+		"third_metacarpal_bone_shaft": {
+			"what": "掌骨在底与头之间细长的中部，略弯曲，凹面朝向手掌。",
+			"does": "骨间肌起于各掌骨体的侧面；每根掌骨体的背面都紧贴在手背皮下。"
+		},
+		"proximal_phalanx_of_third_finger_of_hand_head": {
+			"what": "指骨的远侧端。近节和中节指骨的头呈滑车状，有两个小髁，两髁之间有一条沟。",
+			"does": "在指骨间关节处与下一节指骨的底相关节；指骨间关节是只能屈伸的铰链关节。"
+		},
+		"proximal_phalanx_of_third_finger_of_hand_base": {
+			"what": "指骨膨大的近侧端，即靠近腕的一端。",
+			"does": "其凹形关节面容纳前一块骨的头：近节指骨容纳掌骨头（指根关节），中节或远节指骨容纳前一节指骨的头。"
+		},
+		"proximal_phalanx_of_third_finger_of_hand_shaft": {
+			"what": "指骨在底与头之间的中部，背面圆隆，掌侧平坦，向头端逐渐变细。",
+			"does": "把屈肌腱固定在手指上的纤维鞘沿其平坦掌面的两缘附着。"
+		},
+		"atlas_c1_facet_for_dens": {
+			"what": "寰椎前弓后面正中的小而光滑的卵圆形关节面。",
+			"does": "枢椎齿突的前面贴着它转动（寰枢正中关节），头部就是这样左右转动的。"
+		},
+		"atlas_c1_anterior_tubercle": {
+			"what": "寰椎前弓前面正中的小隆起。",
+			"does": "前纵韧带和颈长肌附着于此。"
+		},
+		"atlas_c1_posterior_tubercle": {
+			"what": "寰椎后弓后面正中的小隆起。寰椎没有棘突，只有这个结节代替。",
+			"does": "项韧带和头后小直肌附着于此。它很小，给头部后仰留出了空间。"
+		},
+		"atlas_c1_groove_for_vertebral_artery": {
+			"what": "横过寰椎后弓上面的宽浅沟，紧靠两侧侧块的后方。",
+			"does": "椎动脉经横突孔上行后，在这条沟中绕侧块向后内侧弯行，然后进入颅腔。第一颈神经（枕下神经）也位于沟中。"
+		},
+		"atlas_c1_superior_articular_facet": {
+			"what": "每个侧块上面大而凹陷的肾形关节面，朝向上方并稍向正中线。",
+			"does": "容纳颅骨的枕髁（寰枕关节），点头表示“是”的动作就发生在这里。"
+		},
+		"atlas_c1_inferior_articular_facet": {
+			"what": "每个侧块下面圆形、近乎平坦的关节面，朝向下方并稍向正中线。",
+			"does": "压在枢椎的上关节面上（寰枢外侧关节），摇头表示“不”时，寰椎和头部在这里转动。"
+		},
+		"atlas_c1_transverse_foramen": {
+			"what": "贯穿每个横突的圆孔。图中标出的是孔壁和孔缘。",
+			"does": "椎动脉经此孔上行，椎静脉经此孔下行；椎动脉随后向后转入后弓上的椎动脉沟。"
+		},
+		"atlas_c1_transverse_process": {
+			"what": "从每个侧块向外侧伸出的突起，有横突孔贯穿。它比下方各颈椎的横突长，为转头的肌肉提供了良好的杠杆作用。",
+			"does": "转动和侧屈头部的肌肉附着于此：头上斜肌、头下斜肌、头外侧直肌、肩胛提肌和颈夹肌。",
+			"clinic": "在下颌角与耳后乳突之间可以摸到其尖端。"
+		},
+		"atlas_c1_anterior_arch": {
+			"what": "在前方连接两个侧块的短而细的骨弓，约占寰椎骨环的五分之一；寰椎没有椎体。",
+			"does": "把枢椎齿突抵在其后面。寰枕前膜附着于其上缘。"
+		},
+		"atlas_c1_posterior_arch": {
+			"what": "在后方连接两个侧块的长而弯曲的骨弓，约占骨环的五分之二。",
+			"does": "从后方围住脊髓。寰枕后膜附着于其上缘。"
+		},
+		"atlas_c1_lateral_mass": {
+			"what": "骨环两侧厚实的骨块，位于前弓与后弓之间，上下各有一个关节面；其内侧面的小结节是寰椎横韧带的附着点，该韧带把齿突固定在原位。",
+			"does": "把头部的重量从颅骨向下传给枢椎。",
+			"clinic": "头顶受到撞击时，可使两侧侧块向外分离并使前、后弓骨折（Jefferson 骨折）。"
+		},
+		"axis_c2_dens": {
+			"what": "从枢椎椎体顶部直立向上的粗壮骨柱，与椎体相接处略缩窄成颈。只有枢椎有齿突。",
+			"does": "是转头的枢轴：其前面与寰椎前弓上的齿突凹相接，寰椎横韧带横过其后面的一条沟，把它固定在原位。齿突尖韧带和翼状韧带把其尖端连于颅骨。",
+			"clinic": "跌倒或头部受击可使齿突骨折，最常见的是横断其基底部（齿突骨折）。"
+		},
+		"axis_c2_superior_articular_facet": {
+			"what": "齿突两侧大而圆、略凸的关节面，位于椎体和椎弓根的上面，朝向上方并稍向外。",
+			"does": "寰椎和头部绕齿突转动时，寰椎的下关节面压在它上面并在其上滑动（寰枢外侧关节）。"
+		},
+		"axis_c2_transverse_foramen": {
+			"what": "贯穿每个横突的孔，位于上关节面外侧部的下方。与下方各椎骨的横突孔不同，它斜向外上方走行。图中标出的是孔壁和孔缘。",
+			"does": "椎动脉经此孔上行并转向外侧，到达两侧间距更宽的寰椎横突孔。"
+		},
+		"axis_c2_transverse_process": {
+			"what": "两侧很小的突起，是一根绕过上关节面外侧部下方的骨柱，末端是单个钝尖。",
+			"does": "围成横突孔。肩胛提肌、中斜角肌和颈夹肌附着于其尖端。"
+		},
+		"axis_c2_spinous_process": {
+			"what": "从两侧椎弓板相会处沿正中线向后伸出的粗大突起，下面有沟，末端分为两叉（分叉）。",
+			"does": "转头和仰头的肌肉附着于此：头后大直肌、头下斜肌和颈半棘肌，项韧带也附着于此。"
+		},
+		"axis_c2_lamina": {
+			"what": "椎弓后部两侧厚而坚固的骨板，从下关节突延伸至棘突；两侧在正中线相会。",
+			"does": "构成椎孔的顶，从后方保护脊髓。黄韧带（连接相邻椎弓板的弹性韧带）附着于此。"
+		},
+		"axis_c2_body": {
+			"what": "齿突下方的骨块，前部的上下径比后部大，前面正中有一条纵嵴。",
+			"does": "承载齿突和两个上关节面。其下面与 C2 和 C3 之间的椎间盘相连（其上方没有椎间盘）。颈长肌附着于前面纵嵴的两侧。"
+		},
+		"vertebra_c4_transverse_foramen": {
+			"what": "贯穿每个横突的圆孔，位于椎体旁。图中标出的是孔壁和孔缘。只有颈椎有横突孔。",
+			"does": "椎动脉在椎静脉和交感神经的包绕下，经 C6 至 C1 的横突孔上行。"
+		},
+		"vertebra_c4_anterior_tubercle": {
+			"what": "横突前根外侧端的隆起，位于横突孔的前外侧。",
+			"does": "前斜角肌、颈长肌和头长肌附着于此。横突前根相当于肋。",
+			"clinic": "C6 粗大的前结节称为颈动脉结节，可把颈总动脉压在它上面。"
+		},
+		"vertebra_c4_posterior_tubercle": {
+			"what": "横突外侧端的隆起，位于前结节的后外方并稍低，隔着脊神经沟与前结节相对。",
+			"does": "中斜角肌、肩胛提肌和颈部的长背肌（颈最长肌和颈髂肋肌）附着于此。"
+		},
+		"vertebra_c4_uncinate_process": {
+			"what": "沿椎体上面两侧边缘翘起的钩状唇缘，使椎体上面呈鞍形。这是 C3 以下颈椎的特征。",
+			"does": "与上位椎体斜切的下缘相贴，形成小的钩椎关节（Luschka 关节）。它限制侧屈，并阻止上位椎骨向后滑动。"
+		},
+		"vertebra_c4_pedicle": {
+			"what": "两侧的短骨柱，从椎体后角向后外侧延伸至关节柱，把椎孔与横突孔分开。",
+			"does": "把椎弓连于椎体。其上方和下方的切迹参与构成椎间孔，脊神经由此穿出。"
+		},
+		"vertebra_c4_vertebral_foramen": {
+			"what": "椎体后方的大三角形孔，由椎体、椎弓根和椎弓板围成。图中标出的是这个环的内壁（前为椎体后面，后为椎弓板）。",
+			"does": "所有椎骨的椎孔连成椎管，容纳脊髓及其被膜。颈部椎管宽敞，因为脊髓在这里最粗。"
+		},
+		"vertebra_c4_spinous_process": {
+			"what": "从两侧椎弓板相会处沿正中线向后伸出的短突起，末端分为两叉（分叉）。",
+			"does": "项韧带和颈深部肌肉（如颈半棘肌和多裂肌）附着于此。"
+		},
+		"vertebra_c4_superior_articular_process": {
+			"what": "关节柱（两侧椎弓根与椎弓板相会处的骨块）的上半部。其平坦的卵圆形关节面朝向后上方。",
+			"does": "其关节面与上位椎骨（C3）的下关节突相接，构成关节突关节。颈椎关节面倾斜，使颈部能自由地屈伸和转动。"
+		},
+		"vertebra_c4_inferior_articular_process": {
+			"what": "两侧关节柱的下半部，其平坦的卵圆形关节面朝向前下方。",
+			"does": "其关节面与下位椎骨（C5）的上关节突相接，构成关节突关节。"
+		},
+		"vertebra_c4_transverse_process": {
+			"what": "椎体两侧的短突起，有横突孔贯穿。它由起自椎体侧面的前根和起自椎弓根与关节柱的后根组成，两根在横突孔外侧由一块上面有沟的骨板相连。",
+			"does": "脊神经（C4）在其上面的沟中向外走行，位于椎动脉后方。斜角肌和其他颈部肌肉附着于它的两个结节。"
+		},
+		"vertebra_c4_lamina": {
+			"what": "两侧窄而薄的骨板，从关节柱向后内侧延伸至棘突，两侧椎弓板在棘突处相会。",
+			"does": "构成椎孔的顶，从后方保护脊髓。黄韧带（连接相邻椎弓板的弹性韧带）附着于此。"
+		},
+		"vertebra_c4_body": {
+			"what": "椎骨前部的小骨块，横径大于前后径。",
+			"does": "承受其上方头颈部的重量。其上、下面与椎间盘相连。"
+		},
+		"vertebra_t8_superior_costal_facet": {
+			"what": "椎体两侧后上角、椎弓根根部旁的小关节面。它只是半个关节窝，所以也称半关节面。",
+			"does": "与第八肋肋头的下部相接。该肋头的上部与 T7 的下肋凹相接，两者之间是椎间盘。"
+		},
+		"vertebra_t8_inferior_costal_facet": {
+			"what": "椎体两侧后下角的小关节面（半关节面），位于椎弓根下方切迹的前方。",
+			"does": "与第九肋肋头的上部相接；该肋头的下部与 T9 的上肋凹相接。"
+		},
+		"vertebra_t8_transverse_costal_facet": {
+			"what": "每个横突尖端的小卵圆形关节面。上部胸椎的横突肋凹呈杯状凹陷，朝向前方；下部胸椎（如 T8）的较平，主要朝向上方，并稍向外、向前。",
+			"does": "与第八肋的肋结节相接（肋横突关节），所以每根典型肋骨都通过两个点与同序数的椎骨相连：肋头和肋结节。"
+		},
+		"vertebra_t8_vertebral_foramen": {
+			"what": "椎体后方的孔，由椎体、椎弓根和椎弓板围成；在胸段，它小而近圆形。图中标出的是这个环的内壁。",
+			"does": "所有椎骨的椎孔连成椎管，容纳脊髓及其被膜。"
+		},
+		"vertebra_t8_transverse_process": {
+			"what": "两侧粗厚、末端膨大如棒的骨柱，从椎弓向外后方伸出，位于椎弓根和上关节突的后方。",
+			"does": "支撑肋骨：其尖端的关节面与第八肋的肋结节相接。背部深层肌肉以及把肋骨连于椎骨的韧带附着于此。"
+		},
+		"vertebra_t8_superior_articular_process": {
+			"what": "两侧从椎弓根与椎弓板交界处向上伸出的薄骨板。其平坦的关节面朝向后方并稍向外。",
+			"does": "其关节面与上位椎骨（T7）的下关节突相接，构成关节突关节。胸椎的关节面平坦且近乎垂直，使躯干能够旋转。"
+		},
+		"vertebra_t8_inferior_articular_process": {
+			"what": "每侧椎弓板的外下角，只稍稍突出于椎弓板下方。其关节面位于前面，朝向前方并稍向正中线。",
+			"does": "其关节面与下位椎骨（T9）的上关节突相接，构成关节突关节。"
+		},
+		"vertebra_t8_spinous_process": {
+			"what": "从两侧椎弓板相会处沿正中线急剧向后下方倾斜的细长突起，与下位椎骨重叠。",
+			"does": "棘上韧带、棘间韧带和背部肌肉（斜方肌、背阔肌和背深层肌）附着于此。",
+			"clinic": "由于倾斜得很陡，中段胸椎棘突的尖端与下位椎骨的椎体平齐。"
+		},
+		"vertebra_t8_pedicle": {
+			"what": "两侧的短骨柱，从椎体上部向后并稍向上延伸，连到承载关节突和横突的骨柱。它构成椎孔的侧壁。",
+			"does": "把椎弓连于椎体。其下方的深切迹与下位椎骨椎弓根上方的浅切迹合成椎间孔，脊神经由此穿出。"
+		},
+		"vertebra_t8_lamina": {
+			"what": "椎弓后部两侧宽而厚的骨板，从关节突延伸至棘突。两侧椎弓板在正中线相会，每块都像屋瓦一样叠在下位椎弓板上。",
+			"does": "构成椎孔的顶，从后方保护脊髓。黄韧带（连接相邻椎弓板的弹性韧带）附着于此。"
+		},
+		"vertebra_t8_body": {
+			"what": "椎骨前部的心形骨块，前后径与横径大致相等。",
+			"does": "承受其上方躯干的重量。其上、下面与椎间盘相连，两侧有与肋头相关节的关节面。"
+		},
+		"vertebra_l3_vertebral_foramen": {
+			"what": "椎体后方的三角形孔，由椎体、椎弓根和椎弓板围成。图中标出的是这个环的内壁。",
+			"does": "所有椎骨的椎孔连成椎管。在 L3 平面，椎管内容纳被膜包裹的马尾（脊髓末端以下的神经根束）。",
+			"clinic": "脊髓约在 L1 至 L2 平面终止，所以在此平面以下进针可进入椎管而不触及脊髓。"
+		},
+		"vertebra_l3_mammillary_process": {
+			"what": "每个上关节突后缘上的圆形隆起。",
+			"does": "稳定脊柱的深层肌肉多裂肌附着于此。"
+		},
+		"vertebra_l3_spinous_process": {
+			"what": "从两侧椎弓板相会处沿正中线笔直向后伸出的厚板状突起，末端呈方形。",
+			"does": "棘上韧带、棘间韧带、背部肌肉（竖脊肌和多裂肌）和胸腰筋膜附着于此。",
+			"clinic": "腰椎棘突近乎水平，相邻棘突之间留有空隙，可供腰椎穿刺针进入（L3/L4 或 L4/L5）。"
+		},
+		"vertebra_l3_transverse_process": {
+			"what": "两侧从椎弓根与椎弓板交界处向外侧伸出的细长骨柱，位于关节突前方。",
+			"does": "腰大肌、腰方肌和胸腰筋膜附着于此。它相当于肋（肋成分）。"
+		},
+		"vertebra_l3_superior_articular_process": {
+			"what": "两侧从椎弓根与椎弓板交界处向上伸出的突起。其凹形关节面朝向后方并朝向正中线。",
+			"does": "其关节面夹住上位椎骨（L2）的下关节突，构成关节突关节，允许前屈和后伸，但几乎不能旋转。"
+		},
+		"vertebra_l3_inferior_articular_process": {
+			"what": "两侧从椎弓板外下角向下垂的突起。其凸形关节面朝向前外侧。",
+			"does": "嵌在下位椎骨（L4）的两个上关节突之间，构成关节突关节。"
+		},
+		"vertebra_l3_pedicle": {
+			"what": "两侧短而粗的骨柱，从椎体上部笔直向后延伸，连到承载关节突的骨柱。它构成椎孔的侧壁。",
+			"does": "把椎弓连于椎体。其上方和下方的切迹（下方的深得多）与相邻椎骨的切迹合成椎间孔，脊神经由此穿出。",
+			"clinic": "外科医生固定腰椎时，把螺钉经椎弓根拧入椎体。"
+		},
+		"vertebra_l3_lamina": {
+			"what": "椎弓后部两侧宽而扁的骨板，从关节突延伸至棘突；两侧椎弓板在正中线相会，构成椎孔的顶。上、下关节突之间的狭窄部分是椎弓峡部。",
+			"does": "从后方保护椎管内的结构。黄韧带（连接相邻椎弓板的弹性韧带）附着于此。",
+			"clinic": "椎弓峡部的应力性骨折就是椎弓峡部裂。椎板切除术切除椎弓板，以解除神经所受的压迫。"
+		},
+		"vertebra_l3_body": {
+			"what": "椎骨前部肾形的大骨块，横径大于前后径。腰椎椎体是脊柱中最大的椎体。",
+			"does": "承受躯干的重量。其平坦的上、下面与椎间盘相连。"
+		},
+		"sacrum_anterior_sacral_foramina": {
+			"what": "骨盆面（前面）上的四对孔，分别位于每条横线的两端。",
+			"does": "S1 至 S4 骶神经的前支经这些孔离开骶管，骶外侧动脉的分支经此进入。"
+		},
+		"sacrum_posterior_sacral_foramina": {
+			"what": "背面（后面）上的四对孔，比骶前孔小，位于其正后方。",
+			"does": "S1 至 S4 骶神经的后支经这些孔穿出。"
+		},
+		"sacrum_sacral_hiatus": {
+			"what": "骶管后壁下端、两侧骶角之间的缺口。它的形成是因为第五骶椎（有时还有第四骶椎）的椎弓板没有在正中线会合。",
+			"does": "骶管的下口；活体上由一条韧带封闭。",
+			"clinic": "骶管硬膜外麻醉经此进行；通过触摸两侧的骶角来找到它。"
+		},
+		"sacrum_sacral_canal": {
+			"what": "椎管的下端，在骶骨内向下走行。其上口位于第一骶椎椎体的后方，呈三角形。",
+			"does": "容纳骶神经和尾神经的神经根（马尾的下部）以及终丝；各骶孔都由它向外开口。"
+		},
+		"sacrum_sacral_cornu": {
+			"what": "垂于骶管裂孔两侧的小突起，即第五骶椎的下关节突。",
+			"does": "借韧带与下方的尾骨角相连。",
+			"clinic": "两侧骶角可在臀沟上端摸到，二者之间就是骶管裂孔。"
+		},
+		"sacrum_apex": {
+			"what": "骶骨狭窄的下端，带有一个卵圆形关节面。",
+			"does": "在骶尾关节处与尾骨相关节。"
+		},
+		"sacrum_auricular_surface": {
+			"what": "骶骨两侧上部的耳形关节面。",
+			"does": "与髂骨（髋骨）的耳状面相接，构成骶髂关节。"
+		},
+		"sacrum_promontory": {
+			"what": "第一骶椎椎体上面向前突出的前缘，位于正中线上。",
+			"does": "构成骨盆入口边缘的后部；骨盆的前后径（结合径）从这里量起。"
+		},
+		"sacrum_base": {
+			"what": "骶骨朝向前上方的上端。其中央（图中所标处）是第一骶椎椎体卵圆形的上面；骶翼位于其两侧。",
+			"does": "承载腰骶椎间盘，该椎间盘把骶骨与第五腰椎连接起来。"
+		},
+		"sacrum_superior_articular_process": {
+			"what": "从骶骨底两侧、椎体后方向上竖起的突起。其关节面朝向后方并朝向正中线。",
+			"does": "与第五腰椎的下关节突构成关节突关节。"
+		},
+		"sacrum_sacral_tuberosity": {
+			"what": "两侧耳状面紧后方粗糙、布满小凹的区域。",
+			"does": "强韧的骶髂骨间韧带和骶髂后韧带附着于此，它们把骶骨固定在两块髋骨之间。"
+		},
+		"sacrum_lateral_sacral_crest": {
+			"what": "背面两侧、骶后孔外侧的一排小隆起。",
+			"does": "它由各骶椎的横突融合而成。骶髂后韧带附着于其上部的隆起，骶结节韧带附着于其下部的隆起。"
+		},
+		"sacrum_median_sacral_crest": {
+			"what": "沿背面正中线下行的骨嵴，上有三或四个隆起。",
+			"does": "它由上三或四节骶椎的棘突融合而成。棘上韧带止于此嵴。"
+		},
+		"sacrum_transverse_ridges": {
+			"what": "横过骨盆面（前面）的四条骨嵴，每条从一个骶前孔延伸到对侧与之相对的骶前孔。",
+			"does": "它们标志着五节骶椎椎体融合的位置；儿童的这些椎体之间有椎间盘。"
+		},
+		"sacrum_ala": {
+			"what": "外侧部宽阔光滑的上面，位于第一骶椎椎体的两侧，朝向前上方。",
+			"does": "腰大肌和腰骶干（连接腰丛与骶丛的神经束）位于其上；少量髂肌纤维起于此处。"
+		},
+		"manubrium_of_sternum_clavicular_notch": {
+			"what": "胸骨柄两个上角处各有一个卵圆形凹窝，位于颈静脉切迹旁，朝向上方、后方和外侧。",
+			"does": "容纳锁骨的内侧端（胸骨端），构成胸锁关节，这是上肢骨与躯干之间唯一的关节。"
+		},
+		"manubrium_of_sternum_jugular_notch": {
+			"what": "胸骨柄上缘中部的浅切迹，位于两个锁切迹之间。",
+			"does": "从一侧锁骨连至另一侧锁骨的锁间韧带，其纤维沿此切迹附着。",
+			"clinic": "在两侧锁骨内侧端之间很容易摸到；它约平第二与第三胸椎之间的椎间盘，在其正上方可以摸到气管。"
+		},
+		"manubrium_of_sternum_costal_notches": {
+			"what": "胸骨柄两侧缘上各有：紧接锁切迹下方的一个切迹，与第一肋软骨相接；下角处的半个切迹，它与胸骨体上的半个切迹合起来容纳第二肋软骨。",
+			"does": "第一、第二肋的肋软骨在此与胸骨相连。"
+		},
+		"manubrium_of_sternum_manubrium": {
+			"what": "胸骨宽阔的上部：大致呈四边形，上部比下部宽而厚。",
+			"does": "承接两侧锁骨和前两对肋软骨。胸锁乳突肌和胸大肌起于其前面，胸骨舌骨肌和胸骨甲状肌起于其后面。"
+		},
+		"body_of_sternum_costal_notches": {
+			"what": "沿胸骨体两侧缘排列的切迹，与第 2 至第 7 肋的肋软骨相接。第二个是上角处的半个切迹，由胸骨柄补全；第七个是下角处的半个切迹，由剑突补全。",
+			"does": "真肋的肋软骨在此与胸骨相连（胸肋关节）。"
+		},
+		"body_of_sternum_sternal_angle": {
+			"what": "胸骨柄与胸骨体相接处横过胸骨前面的骨嵴，两者彼此略成角度。图中把它标在胸骨体的上缘。",
+			"does": "它就是胸骨柄体关节。第二肋软骨在这一平面与胸骨相连。",
+			"clinic": "在颈静脉切迹下方约 5 厘米处很容易摸到：计数肋骨时从它旁边的第二肋开始数。它平第四与第五胸椎之间的椎间盘，气管在此平面分叉，主动脉弓也在此平面起止。"
+		},
+		"body_of_sternum_body": {
+			"what": "胸骨长而扁平的中部，位于胸骨柄与剑突之间。",
+			"does": "胸大肌起于其前面，胸横肌起于其下部的后面。横过前面的几条不明显的骨嵴标志着它的四节融合的位置。"
+		},
+		"xiphoid_process_xiphoid_process": {
+			"what": "胸骨体下方、胸骨小而薄的尖形下端。年轻时为软骨，成年后骨化。",
+			"does": "白线和腹直肌附着于其前面，膈的胸骨部附着于其后面。",
+			"clinic": "它约平第九或第十胸椎。胸外按压在它的上方进行：压在剑突上可能使其折断。"
+		},
+		"sixth_rib_head": {
+			"what": "肋骨在脊柱一端略膨大的末端。它有上、下两个小关节面，其间隔以一条骨嵴（肋头嵴）。",
+			"does": "下关节面与同序数椎骨（此处为 T6）的椎体相接，上关节面与上位椎骨（T5）相接；肋头嵴连于两者之间的椎间盘。它们共同构成肋头关节。"
+		},
+		"sixth_rib_tubercle": {
+			"what": "肋骨后面、肋颈与肋体相接处的隆起。其内下部是一个卵圆形小关节面，外上部粗糙。",
+			"does": "关节面与同序数椎骨（此处为 T6）的横突尖端相接，构成肋横突关节。粗糙部有肋横突外侧韧带附着。"
+		},
+		"sixth_rib_neck": {
+			"what": "肋头与肋结节之间短而扁平的一段，位于椎骨横突的前方。",
+			"does": "肋横突韧带把它连于本位椎骨及上位椎骨的横突。"
+		},
+		"sixth_rib_costal_groove": {
+			"what": "沿肋体下缘内面的一条浅沟，在肋角附近最深，向前逐渐变浅。",
+			"does": "肋间静脉、动脉和神经（自上而下依此顺序排列）绕胸壁走行时，在此沟中受到保护。",
+			"clinic": "穿刺针或胸腔引流管要紧贴肋骨上缘的上方插入，以避开上一肋肋沟中的血管和神经。"
+		},
+		"sixth_rib_angle": {
+			"what": "肋结节外侧几厘米处、肋体急转向前的部位。它是肋骨最靠后的部分，外面有一条不明显的斜线作为标志。",
+			"does": "髂肋肌（竖脊肌最外侧的一列）沿肋角的这条线附着。",
+			"clinic": "肋骨在紧靠肋角前方处最薄弱，大多数肋骨骨折发生在这里。"
+		},
+		"sixth_rib_sternal_end": {
+			"what": "肋骨的前端，末端是一个卵圆形的小杯状凹。",
+			"does": "把肋骨连于胸骨的肋软骨就嵌在这个凹中。"
+		},
+		"sixth_rib_shaft": {
+			"what": "肋骨从肋结节到胸骨端那段长、薄、扁而弯曲的主体部分。它有外面和内面、圆钝的上缘和锐利的下缘。",
+			"does": "肋间肌沿其上、下缘附着；前锯肌和腹外斜肌起于其外面。"
+		},
+		"first_rib_scalene_tubercle": {
+			"what": "第一肋内缘上的小结节，位于分隔第一肋上面两条沟的那道低嵴的末端。",
+			"does": "自颈椎下行的前斜角肌止于此处。",
+			"clinic": "它是锁骨下静脉（在前斜角肌前方）与锁骨下动脉和臂丛（在前斜角肌后方）之间的分界标志；多出的肋骨（颈肋）或过紧的斜角肌可在此处压迫它们（胸廓出口综合征）。"
+		},
+		"first_rib_groove_for_subclavian_artery": {
+			"what": "斜行横过第一肋上面的一条浅沟，紧靠前斜角肌结节的后方。",
+			"does": "锁骨下动脉和臂丛下干在此呈弓形越过肋骨，位于前斜角肌（前方）与中斜角肌（后方）之间。",
+			"clinic": "在锁骨中点后方向下、向后按压，可把动脉压在此处的肋骨上，以减缓手臂的出血。"
+		},
+		"first_rib_groove_for_subclavian_vein": {
+			"what": "横过第一肋上面、位于前斜角肌结节前方的一条浅沟。",
+			"does": "锁骨下静脉在前斜角肌前方经此越过肋骨，然后在胸锁关节后方与颈内静脉汇合。"
+		},
+		"frontal_bone_supraorbital_foramen": {
+			"what": "眶上缘上的一个小切迹（有些颅骨上闭合成孔），位于从鼻侧算起约三分之一处。",
+			"does": "眶上神经（三叉神经眼支的分支）和眶上血管经此到达前额和头皮。",
+			"clinic": "按压此处是检查疼痛反应的标准方法；也可在此阻滞该神经，使前额麻木。"
+		},
+		"frontal_bone_supraorbital_margin": {
+			"what": "眼眶弯曲而突出的上缘，前额在此向下转为眶顶。其外侧端止于颧突。",
+			"does": "从上方保护眼睛；眶上神经和血管在眶上切迹或眶上孔处越过它。"
+		},
+		"frontal_bone_zygomatic_process": {
+			"what": "眶上缘粗壮的外侧端，在眼眶外角处向下突出。",
+			"does": "它在额颧缝处与颧骨（脸颊的骨）的额突相接，构成眶外侧缘。颞线起于此处。"
+		},
+		"frontal_bone_glabella": {
+			"what": "前额正中线上光滑、略隆起的区域，位于两侧眉弓之间、鼻根的正上方。",
+			"does": "它是体表标志而非附着点：颅骨测量从这里量起，其后方的骨内有额窦。",
+			"clinic": "叩击此处可检查眨眼反射（眉间叩击试验）。"
+		},
+		"frontal_bone_superciliary_arch": {
+			"what": "两侧紧靠眶上缘上方的弧形骨嵴，近正中线处最突出，两侧在那里由眉间相连。",
+			"does": "它覆盖在额窦之上。通常男性较为突出。"
+		},
+		"frontal_bone_frontal_eminence": {
+			"what": "两侧外面的圆形隆起，约在眶上缘上方 3 厘米处。",
+			"does": "它标志着该侧骨开始骨化的部位。前额的圆隆外形由它形成。"
+		},
+		"frontal_bone_frontal_crest": {
+			"what": "内面（朝向脑的一面）正中线上的骨嵴，自盲孔向上延伸；再往上展开为上矢状窦沟。",
+			"does": "大脑镰（位于左右大脑半球之间的硬脑膜皱襞）附着于此。"
+		},
+		"frontal_bone_orbital_part": {
+			"what": "两侧自眶上缘向后折转的水平薄骨板。其下面是眶顶，上面是颅前窝底的一部分。",
+			"does": "它把眼眶与大脑的额叶分隔开。泪腺位于其前外侧角的一个凹窝中，上斜肌的滑车固定于其前内侧角附近。"
+		},
+		"frontal_bone_squamous_part": {
+			"what": "构成前额和颅顶前部的大而弯曲的骨板。其外面光滑；内面凹陷，容纳大脑的额叶。",
+			"does": "它保护额叶。额肌和头皮覆盖于其上，它在后方以冠状缝与顶骨相接。"
+		},
+		"parietal_bone_parietal_foramen": {
+			"what": "靠近矢状缘（上缘）的小孔，位于该骨后上角（人字点）前方几厘米处。常在一侧或两侧缺如。",
+			"does": "一条导静脉经此孔通向上矢状窦，有时伴有枕动脉的一条小分支。"
+		},
+		"parietal_bone_squamous_suture": {
+			"what": "顶骨下缘中部弯曲、呈斜面的部分，被颞骨薄薄的鳞部覆盖。",
+			"does": "顶骨与颞骨鳞部之间的纤维连结。在它前方，顶骨下缘与蝶骨大翼相接（蝶顶缝）；在它后方，与颞骨乳突部相接（顶乳突缝）。",
+			"clinic": "翼点是额骨、顶骨、蝶骨和颞骨在这条骨缝前端会合之处，是颅骨侧壁最薄的部位；脑膜中动脉紧贴其内面走行。"
+		},
+		"parietal_bone_coronal_suture": {
+			"what": "顶骨的前缘，与额骨相接之处。这条骨缝从一侧到另一侧横过颅顶。",
+			"does": "额骨与两块顶骨之间的纤维连结。它在前囟点与矢状缝相交，婴儿的前囟就位于此处。",
+			"clinic": "前囟（俗称“囟门”）通常在约 18 个月至 2 岁时闭合。"
+		},
+		"parietal_bone_sagittal_suture": {
+			"what": "顶骨的上缘，位于颅骨正中线上，与对侧顶骨相接之处。它是顶骨最长、锯齿最深的边缘。",
+			"does": "两块顶骨之间的纤维连结，前起前囟点，后至人字点。上矢状窦沟沿其内面走行。"
+		},
+		"parietal_bone_lambdoid_suture": {
+			"what": "顶骨的后缘，与枕骨相接之处。左右两侧合起来呈希腊字母 lambda（λ）的形状。",
+			"does": "顶骨与枕骨之间的纤维连结。它在人字点与矢状缝相交，婴儿的后囟就位于此处。"
+		},
+		"parietal_bone_superior_temporal_line": {
+			"what": "在顶结节下方由前向后呈弓形横过外面的两条不明显的弧线中，位置较高的一条。它是额骨颞线的延续。",
+			"does": "颞筋膜（覆盖颞肌的坚韧膜层）沿此线附着。"
+		},
+		"parietal_bone_inferior_temporal_line": {
+			"what": "外面两条弧线中位置较低的一条，在上颞线下方约 1 厘米处，与之平行。它在后方向前下方弯向颞骨，在颞骨上延续为乳突上嵴。",
+			"does": "它标志着颞肌起点的上界，颞肌的作用是闭口。"
+		},
+		"parietal_bone_parietal_eminence": {
+			"what": "外面最隆凸的部分，靠近中央，位于两条颞线的上方。",
+			"does": "它标志着顶骨开始骨化的部位。颅骨通常在两侧顶结节之间最宽。"
+		},
+		"occipital_bone_hypoglossal_canal": {
+			"what": "紧靠每个枕髁上方贯穿骨质的一条短管。其内口位于枕骨大孔的侧壁上，外口位于枕髁的前外方。",
+			"does": "支配舌运动的舌下神经（第 XII 对脑神经）经此管出颅。"
+		},
+		"occipital_bone_occipital_condyle": {
+			"what": "枕骨下面、枕骨大孔两侧光滑的卵圆形凸关节面。两侧枕髁向前逐渐靠拢。",
+			"does": "它坐落在寰椎（C1）的上关节面中，构成寰枕关节，点头表示“是”的动作就发生在这里。"
+		},
+		"occipital_bone_jugular_notch": {
+			"what": "枕骨两侧前缘上的切迹，位于枕髁外侧、颈静脉突内侧。",
+			"does": "它与颞骨上相对应的切迹合成颈静脉孔，颈内静脉和第 IX、X、XI 对脑神经经此孔出颅。"
+		},
+		"occipital_bone_foramen_magnum": {
+			"what": "枕骨底部的大卵圆形开口，位于两侧枕髁之间，前方是基底部，后方是鳞部。图中标出的是孔周围的一圈骨质。",
+			"does": "脑干（延髓）经此孔向下移行为脊髓，同行的还有其被膜（脑膜）、椎动脉、脊髓动脉和副神经的脊髓根。",
+			"clinic": "颅内压升高可把小脑扁桃体经此孔向下挤出，压迫脑干（小脑扁桃体疝）。"
+		},
+		"occipital_bone_external_occipital_protuberance": {
+			"what": "外面正中线上的隆起，约在枕骨顶端与枕骨大孔之间的中点。其尖端称为枕外隆凸点（inion）。",
+			"does": "项韧带和斜方肌附着于此。"
+		},
+		"occipital_bone_internal_occipital_protuberance": {
+			"what": "内面（朝向脑的一面）中央的隆起点，是十字形骨嵴（十字隆起）四臂的交会处。它与枕外隆凸相对。",
+			"does": "硬脑膜的静脉窦在此会合（窦汇），大脑镰和小脑幕附着于其周围。"
+		},
+		"occipital_bone_external_occipital_crest": {
+			"what": "外面正中线上的骨嵴，从枕外隆凸向下延伸至枕骨大孔后缘。它又称项中线。",
+			"does": "项韧带（颈后正中线上的强韧纤维带）附着于此。"
+		},
+		"occipital_bone_superior_nuchal_line": {
+			"what": "从枕外隆凸向两侧横行的弧形骨嵴。它把外面上部有头皮覆盖的部分与下部供颈部肌肉附着的粗糙部分分开。",
+			"does": "斜方肌附着于其内侧三分之一，胸锁乳突肌、头夹肌和枕额肌的枕腹附着于其外侧部。"
+		},
+		"occipital_bone_inferior_nuchal_line": {
+			"what": "从枕外嵴中点向两侧横行的较不明显的骨嵴，位于上项线下方，随后向前弯曲。",
+			"does": "头后大直肌和头后小直肌附着于此线及其下方的骨面；头半棘肌和头上斜肌附着于此线与上项线之间。"
+		},
+		"occipital_bone_groove_for_transverse_sinus": {
+			"what": "内面从枕内隆凸向两侧横行的宽浅沟，位于上方容纳大脑的凹窝与下方容纳小脑的凹窝之间。",
+			"does": "横窦（硬脑膜内引流脑部血液的一条大静脉通道）位于沟内；小脑幕附着于沟的两缘。"
+		},
+		"occipital_bone_basilar_part": {
+			"what": "枕骨大孔前方厚实的四边形骨条，向前上方倾斜，与蝶骨体相接。",
+			"does": "其上面（斜坡的一部分）承托脑干。其下面的咽结节是咽后壁的固定点，头长肌和头前直肌也附着于此。"
+		},
+		"occipital_bone_squamous_part": {
+			"what": "枕骨大孔后上方大而弯曲的骨板，构成颅骨的后部和后下部。",
+			"does": "其内面上方容纳大脑的枕叶，下方容纳小脑；外面有项线，是颈后部肌肉的附着处。它以人字缝与顶骨相接。"
+		},
+		"temporal_bone_stylomastoid_foramen": {
+			"what": "颞骨下面、茎突根部与乳突之间的小孔。",
+			"does": "面神经（第 VII 对脑神经）经此孔出颅；茎乳动脉经此进入。"
+		},
+		"temporal_bone_carotid_canal": {
+			"what": "贯穿岩部的管道。其圆形的下口位于下面、颈静脉窝的前方；随后向前内侧弯曲，开口于岩部尖端。",
+			"does": "颈内动脉连同包绕它的交感神经丛经此管入颅。"
+		},
+		"temporal_bone_jugular_fossa": {
+			"what": "岩部下面的深凹窝，紧靠颈动脉管下口的后方。",
+			"does": "容纳颈内静脉上端的颈静脉上球。它与后方的枕骨共同围成颈静脉孔。"
+		},
+		"temporal_bone_internal_acoustic_meatus": {
+			"what": "岩部后面近中部、朝向颅腔内的开口。",
+			"does": "面神经（VII）和前庭蜗神经（VIII，司听觉和平衡）与迷路动脉一同经此通过。",
+			"clinic": "前庭神经鞘瘤（听神经瘤）在此生长并压迫这些神经，引起单侧听力下降。"
+		},
+		"temporal_bone_external_acoustic_meatus": {
+			"what": "颞骨侧面的圆形开口（位于下颌窝后方、乳突前方），以及由此向内延伸的短管。",
+			"does": "把声音传到鼓膜，鼓膜封闭其内端。外耳道的软骨部固定于其边缘。"
+		},
+		"temporal_bone_styloid_process": {
+			"what": "从颞骨下面、耳道正下方伸向前下方的细长骨刺。",
+			"does": "三块肌肉（茎突舌骨肌、茎突舌肌、茎突咽肌）和两条韧带（茎突舌骨韧带、茎突下颌韧带）由此垂下。"
+		},
+		"temporal_bone_mastoid_notch": {
+			"what": "从下方看，乳突内侧面上的沟。",
+			"does": "二腹肌后腹起于此处。"
+		},
+		"temporal_bone_mastoid_process": {
+			"what": "在耳道后方向下突出的锥形骨突。",
+			"does": "胸锁乳突肌、头夹肌和头最长肌附着于此。其内部有许多与中耳相通的乳突小房，呈蜂窝状。",
+			"clinic": "中耳感染可蔓延到乳突小房（乳突炎）。"
+		},
+		"temporal_bone_articular_tubercle": {
+			"what": "颧突根部下面的圆形骨嵴，构成下颌窝的前缘。",
+			"does": "张大口时，下颌头向前滑出下颌窝，移到这道骨嵴上。",
+			"clinic": "下颌关节脱位时，下颌头滑到关节结节的前方，无法退回原位。"
+		},
+		"temporal_bone_mandibular_fossa": {
+			"what": "颞骨下面的光滑凹窝，位于颧突根部下方、耳道的正前方。",
+			"does": "下颌头（髁突）位于其中，两者共同构成颞下颌关节。"
+		},
+		"temporal_bone_zygomatic_process": {
+			"what": "从鳞部下部向前伸出的长骨条，位于耳孔正前方。",
+			"does": "其尖端与颧骨相接，合成颧弓。咬肌（一块咀嚼肌）起于颧弓的下缘。"
+		},
+		"temporal_bone_tympanic_part": {
+			"what": "鳞部下方、乳突前方的弯曲骨板，包绕着耳道。",
+			"does": "构成骨性外耳道的前壁、下壁和部分后壁，以及下颌窝的后壁。其下缘包绕茎突的根部。"
+		},
+		"temporal_bone_petrous_part": {
+			"what": "由极致密的骨构成的锥体，从耳部向前内侧伸入颅底，位于蝶骨与枕骨之间。",
+			"does": "容纳中耳和内耳。其上缘的骨嵴分隔颅中窝和颅后窝。"
+		},
+		"temporal_bone_squamous_part": {
+			"what": "构成耳上方颅骨侧壁的扇形薄骨板，扁平。",
+			"does": "颞肌（一块咀嚼肌）起于其外面。其上缘在鳞缝处覆盖于顶骨之上。"
+		},
+		"sphenoid_bone_posterior_clinoid_process": {
+			"what": "鞍背两个上角处的小突起。",
+			"does": "小脑幕的附着缘固定于此。"
+		},
+		"sphenoid_bone_anterior_clinoid_process": {
+			"what": "每侧小翼后缘内侧端向后突出的小突，紧靠视神经管。",
+			"does": "小脑幕（位于大脑与小脑之间的硬脑膜板）的游离缘附着于此。"
+		},
+		"sphenoid_bone_tuberculum_sellae": {
+			"what": "横过正中线的低嵴，构成蝶鞍的前壁，紧接在视交叉沟的后方。",
+			"does": "标志着垂体窝的前缘；鞍膈（覆盖垂体的硬脑膜顶）附着于此。"
+		},
+		"sphenoid_bone_optic_canal": {
+			"what": "每侧小翼根部的圆形短管，位于蝶骨体前部旁，向前通入眼眶。",
+			"does": "视神经（第 II 对脑神经）和眼动脉经此管通过。"
+		},
+		"sphenoid_bone_foramen_rotundum": {
+			"what": "大翼前内侧部的圆形开口，位于眶上裂内侧端的正下方。它是排成一列的三个孔中的第一个。",
+			"does": "上颌神经（V2）经此孔向前通到翼腭窝。"
+		},
+		"sphenoid_bone_foramen_spinosum": {
+			"what": "紧靠卵圆孔后外方的小圆孔，位于大翼后角、蝶棘的前方。",
+			"does": "脑膜中动脉经此孔入颅。",
+			"clinic": "太阳穴受到打击可撕裂脑膜中动脉，形成硬膜外血肿。"
+		},
+		"sphenoid_bone_foramen_ovale": {
+			"what": "大翼上的大卵圆形开口，位于圆孔的后外方。",
+			"does": "下颌神经（V3）与脑膜副动脉一同经此孔出颅。"
+		},
+		"sphenoid_bone_superior_orbital_fissure": {
+			"what": "上方小翼与下方大翼之间的长裂隙，由颅中窝通入眼眶。",
+			"does": "支配眼球运动的神经（动眼神经 III、滑车神经 IV、展神经 VI）、眼神经（V1）的分支以及眼上静脉经此通过。"
+		},
+		"sphenoid_bone_dorsum_sellae": {
+			"what": "竖立在蝶鞍后方的方形骨板，构成蝶鞍的后壁。",
+			"does": "其两个上角就是后床突。其后面向下朝枕骨倾斜，构成斜坡的上部。"
+		},
+		"sphenoid_bone_sella_turcica": {
+			"what": "蝶骨体上面中央的鞍形凹陷，前方是鞍结节，后方是鞍背。",
+			"does": "其最深的部分是垂体窝，容纳垂体。",
+			"clinic": "垂体肿瘤可使蝶鞍扩大，并可压迫位于其前上方的视交叉。"
+		},
+		"sphenoid_bone_pterygoid_hamulus": {
+			"what": "翼突内侧板下端的小钩。",
+			"does": "腭帆张肌（使软腭紧张的肌肉）的肌腱绕过它，就像绕过滑车一样。"
+		},
+		"sphenoid_bone_medial_pterygoid_plate": {
+			"what": "从蝶骨体与大翼交界处垂下的两块骨板中较窄、较长、位于内侧的一块；其下端为翼钩。",
+			"does": "构成鼻腔后部的侧壁。咽上缩肌附着于其后缘。"
+		},
+		"sphenoid_bone_lateral_pterygoid_plate": {
+			"what": "垂于大翼下方的两块骨板中宽而薄、位于外侧的一块，稍向外翻。",
+			"does": "两块翼肌都起于此板：翼外肌起于其外面，翼内肌起于其内面。"
+		},
+		"sphenoid_bone_lesser_wing": {
+			"what": "从蝶骨体前上部向两侧伸出的三角形薄骨板。",
+			"does": "构成眶顶的后部和颅前窝的后缘；眶上裂位于其下方。"
+		},
+		"sphenoid_bone_greater_wing": {
+			"what": "从蝶骨体两侧向外上方展开的大而弯曲的骨板。",
+			"does": "构成颅中窝底的一部分、眶外侧壁的后部，以及颞部（太阳穴处）颅骨侧壁的一部分。"
+		},
+		"sphenoid_bone_body": {
+			"what": "蝶骨位于正中线上、呈立方形的中央部分，大翼、小翼和翼突都由此发出。",
+			"does": "它是中空的，内有左右两个蝶窦。蝶鞍位于其上面。",
+			"clinic": "外科医生经鼻腔和蝶窦到达垂体（经蝶窦入路）。"
+		},
+		"ethmoid_bone_crista_galli": {
+			"what": "筛骨顶部正中线上直立的三角形骨嵴，在左右两半筛板之间向上伸入颅腔。",
+			"does": "大脑镰（位于左右大脑半球之间的硬脑膜皱襞）附着于此。"
+		},
+		"ethmoid_bone_cribriform_plate": {
+			"what": "鸡冠两侧狭窄的水平骨板，构成鼻腔的顶和颅前窝底的一部分。活体上它有许多小孔贯穿（本模型未做出这些小孔）。",
+			"does": "嗅神经（司嗅觉的神经）的纤维从鼻腔经这些小孔向上，到达位于筛板上的嗅球。",
+			"clinic": "此处骨折可撕断嗅神经纤维（导致嗅觉丧失），并使脑脊液漏入鼻腔。"
+		},
+		"ethmoid_bone_perpendicular_plate": {
+			"what": "从筛板下面沿正中线垂下的扁平薄骨板。",
+			"does": "它构成鼻中隔（分隔左右鼻腔的壁）的上部；其后下方与犁骨相接，前方与鼻中隔软骨相接。"
+		},
+		"ethmoid_bone_orbital_plate": {
+			"what": "构成每侧筛骨迷路（侧块）外面的光滑长方形骨板。",
+			"does": "它构成眶内侧壁的大部分，并覆盖筛小房。",
+			"clinic": "它非常薄，眼眶外伤时容易骨折；筛小房的感染也可穿过它蔓延到眼眶。"
+		},
+		"ethmoid_bone_superior_nasal_concha": {
+			"what": "每侧迷路内侧面后上部的弯曲小骨板，位于中鼻甲上方，两者之间隔着一道裂隙，即上鼻道。",
+			"does": "它突入鼻腔顶部；后筛小房开口于其下方的上鼻道。"
+		},
+		"ethmoid_bone_middle_nasal_concha": {
+			"what": "构成每侧迷路内侧面大部分的长而卷曲的骨板，从迷路向下垂，下缘游离。",
+			"does": "它突入鼻腔，增大加温和湿润空气的表面积；其下方的空间是中鼻道，额窦、上颌窦以及前、中筛小房都开口于中鼻道。"
+		},
+		"maxilla_infraorbital_foramen": {
+			"what": "上颌体前面、紧靠眶下缘下方的开口。",
+			"does": "眶下神经和血管由此穿出，分布于下睑、鼻外侧、颊部和上唇。"
+		},
+		"maxilla_anterior_nasal_spine": {
+			"what": "在鼻腔前口底部沿正中线向前突出的小骨尖，由两侧上颌骨各构成一半。",
+			"does": "鼻中隔软骨附着于此。"
+		},
+		"maxilla_incisive_fossa": {
+			"what": "上颌骨前面、紧靠切牙牙槽上方的浅凹，位于切牙牙槽与尖牙隆起（尖牙牙根表面的纵行骨嵴）之间。有些书把同一名称用于口腔顶部紧靠前牙后方的小凹，即切牙管的开口处；那个小凹此处未标出。",
+			"does": "降鼻中隔肌（把鼻尖向下拉的小肌肉）起于此处；口轮匝肌（唇部的肌肉）的一束附着于其正下方。"
+		},
+		"maxilla_palatine_process": {
+			"what": "从上颌体伸向正中线的水平骨板，在正中线与对侧上颌骨的腭突相接。",
+			"does": "左右腭突构成硬腭的前四分之三：下面是口腔的顶，上面是鼻腔的底。每侧腭突在后方与腭骨水平板相接。",
+			"clinic": "如果两侧腭突在出生前未能融合，就会形成腭裂。"
+		},
+		"maxilla_alveolar_process": {
+			"what": "沿上颌骨下部的厚而弯曲的骨嵴，容纳上颌牙的牙槽。",
+			"does": "它容纳同侧的八颗上颌牙。颊肌起于其外侧面的磨牙旁。",
+			"clinic": "与下颌骨牙槽部一样，牙齿缺失后它会逐渐被吸收。"
+		},
+		"maxilla_frontal_process": {
+			"what": "从上颌体在鼻旁向上升起的坚固骨板，位于前方的鼻骨与后方的泪骨之间，向上达额骨。",
+			"does": "它构成鼻外侧壁的一部分和眶内侧缘的一部分；睑内侧韧带和眼轮匝肌的一部分附着于此。"
+		},
+		"maxilla_zygomatic_process": {
+			"what": "上颌体外侧粗糙的三角形突起，位于其前面、后面和眶面的交会处。",
+			"does": "它与颧骨（脸颊的骨）相接。"
+		},
+		"maxilla_orbital_surface": {
+			"what": "上颌体光滑的三角形上面。",
+			"does": "它构成眶底的大部分。眶下沟横过此面，引导眶下神经和血管向前到达眶下孔。",
+			"clinic": "眼眶“爆裂性”骨折时，断裂的就是这片薄骨板。"
+		},
+		"maxilla_body": {
+			"what": "上颌骨中央大致呈锥体形的部分，四个突起由此伸出。它是中空的。",
+			"does": "其内有上颌窦，是鼻旁窦中最大的一个；它的各面分别朝向颊部、眼眶、鼻腔和颞下窝。"
+		},
+		"zygomatic_bone_frontal_process": {
+			"what": "从颧骨体沿眼眶外侧向上伸出的粗厚突起。",
+			"does": "它在上方与额骨颧突相接，在后方与蝶骨大翼相接，构成眶外侧缘和眶外侧壁的一部分。"
+		},
+		"zygomatic_bone_temporal_process": {
+			"what": "从颧骨体向后伸出的突起，末端是一道斜行的锯齿状边缘。",
+			"does": "它与颞骨颧突相接，两者合成颧弓，即在脸颊与耳之间可以摸到的那条骨梁。咬肌起于其下缘。"
+		},
+		"zygomatic_bone_body": {
+			"what": "颧骨中央的四角形部分，形成脸颊的隆起。其前下角向前内侧伸出，与上颌骨相接。",
+			"does": "颧大肌和颧小肌起于其外面（脸颊面）；其内侧的各面构成眶底和眶外侧壁的一部分，以及颞窝壁的一部分。"
+		},
+		"palatine_bone_perpendicular_plate": {
+			"what": "从水平板外侧缘升起的直立薄骨板，贴在上颌骨的后方。",
+			"does": "它构成鼻腔外侧壁的后部；其外面补全了一条管道，腭大神经和血管经此管下行到腭部。眶突和蝶突立于其上缘。"
+		},
+		"palatine_bone_horizontal_plate": {
+			"what": "L 形腭骨下部扁平的四边形骨板，伸至正中线，与对侧的水平板相接。",
+			"does": "左右水平板构成硬腭的后四分之一，位于上颌骨腭突的后方：下面是口腔的顶，上面是鼻腔的底。软腭从其游离的后缘垂下。"
+		},
+		"mandible_lingula": {
+			"what": "下颌孔前缘的舌状小骨片，部分遮盖下颌孔。",
+			"does": "蝶下颌韧带附着于此。"
+		},
+		"mandible_mandibular_foramen": {
+			"what": "下颌支内侧面近中央的开口，通入骨内的下颌管。",
+			"does": "下牙槽神经和血管由此进入，分布于下颌牙。",
+			"clinic": "牙医在此孔旁注射麻药，使下颌牙麻木（下牙槽神经阻滞麻醉）。"
+		},
+		"mandible_mental_foramen": {
+			"what": "下颌体外面的开口，位于第二前磨牙下方，约在上缘与下缘之间的中点。",
+			"does": "颏神经和血管在此离开下颌管，分布于颏部和下唇。"
+		},
+		"mandible_mandibular_notch": {
+			"what": "下颌支上缘的弧形凹陷，前方是冠突，后方是髁突。",
+			"does": "咬肌的神经和血管（咬肌神经和咬肌血管）越过此切迹到达咬肌。"
+		},
+		"mandible_mylohyoid_line": {
+			"what": "下颌体内面的一道骨嵴，从近下缘的正中线处向后上方延伸，至最后一颗磨牙的稍后方。",
+			"does": "构成口底的下颌舌骨肌沿此线起始。它把上方容纳舌下腺的凹窝与下方容纳下颌下腺的凹窝分开。"
+		},
+		"mandible_oblique_line": {
+			"what": "下颌体外面一道不明显的骨嵴，从下颌支前缘向前下方延伸，经颏孔下方，伸向颏结节。本模型只显示其后段，即磨牙下方骨嵴明显突起的部分；再向前它逐渐消失于光滑的骨面。",
+			"does": "降口角肌和降下唇肌起于此线。"
+		},
+		"mandible_alveolar_process": {
+			"what": "下颌体的上部：容纳下颌牙牙槽的骨嵴。",
+			"does": "它容纳十六颗下颌牙。颊肌起于其外侧面的磨牙旁。",
+			"clinic": "牙齿缺失后，牙槽部会逐渐被吸收，下颌体的高度随之降低。"
+		},
+		"mandible_mental_protuberance": {
+			"what": "下颌骨前面正中线上的三角形隆起区；其底边的两角是颏结节。",
+			"does": "它形成下巴。颏肌起于其紧上方和两旁。"
+		},
+		"mandible_condylar_process": {
+			"what": "下颌支顶端两个突起中靠后的一个：较细的颈上承托着一个圆形的头（髁）。",
+			"does": "下颌头位于颞骨的下颌窝中，构成颞下颌关节（TMJ）。翼外肌止于下颌颈的前面。",
+			"clinic": "下颌颈是下颌骨最常发生骨折的部位之一。"
+		},
+		"mandible_coronoid_process": {
+			"what": "下颌支顶端前部的三角形薄突起，位于下颌切迹前方。",
+			"does": "使口闭合的颞肌止于其尖端、边缘和内面。"
+		},
+		"mandible_angle": {
+			"what": "下颌体下缘与下颌支后缘相交的转角处。",
+			"does": "咬肌附着于其外面，翼内肌附着于其内面；茎突下颌韧带附着于两者之间。"
+		},
+		"mandible_ramus": {
+			"what": "下颌骨后部两侧扁平直立的骨板，从下颌体向上延伸至两个突起。",
+			"does": "咬肌止于其外面的大部分，翼内肌止于其内面的下部；下颌孔开口于内面。"
+		},
+		"mandible_body": {
+			"what": "下颌骨水平的马蹄形部分，位于牙槽部下方、两侧下颌支的前方。",
+			"does": "沿下颌轮廓可以摸到其下缘（下颌底）。颏部和下唇的肌肉以及二腹肌前腹附着于此。"
+		},
+		"hyoid_bone_lesser_horn": {
+			"what": "从舌骨体与两侧大角相接处伸向后上方的小锥形突起。",
+			"does": "从颞骨茎突下行的茎突舌骨韧带附着于其尖端。"
+		},
+		"hyoid_bone_greater_horn": {
+			"what": "从舌骨体两端向后（并稍向上）伸出的细长骨条，末端是一个小圆突（结节）。",
+			"does": "舌骨舌肌和咽中缩肌起于此处；其末端的结节有甲状舌骨外侧韧带附着。"
+		},
+		"hyoid_bone_body": {
+			"what": "U 形舌骨中央大致呈长方形的骨条；其凸出的前面朝向前方并稍向上。",
+			"does": "颏舌骨肌和下颌舌骨肌从上方附着于其前面，胸骨舌骨肌和肩胛舌骨肌从下方附着；甲状舌骨膜从其上悬垂。",
+			"clinic": "舌骨不与任何其他骨相连，靠肌肉和韧带悬吊。成人舌骨骨折提示可能遭受过扼颈或勒颈。"
+		},
+		"hip_bone_ilium": {
+			"what": "融合成髋骨的三块骨中最大的一块：上方是宽阔的翼（髂骨翼），下方是厚实的体，构成髋臼的上五分之二。",
+			"does": "臀肌起于其外面，髂肌起于其内面；它在后方以骶髂关节与骶骨相接。",
+			"clinic": "儿童的这三块骨由软骨相连（髋臼内呈 Y 形的三放射状软骨），约在十五六岁时开始融合为一块。"
+		},
+		"hip_bone_pubis": {
+			"what": "髋骨的前部：包括在耻骨联合处与对侧相接的耻骨体、向上伸至髋臼（构成髋臼前方的五分之一）的耻骨上支，以及向下伸至坐骨的耻骨下支。",
+			"does": "大腿的内收肌群起于此处；腹股沟韧带止于其耻骨结节。"
+		},
+		"hip_bone_ischium": {
+			"what": "髋骨的后下部：包括构成髋臼后下五分之二的坐骨体，以及在闭孔下方向前弯行、与耻骨相接的坐骨支。",
+			"does": "坐位时的体重落在其坐骨结节上，腘绳肌也起于此处。其坐骨棘分隔坐骨大切迹和坐骨小切迹。"
+		},
+		"hip_bone_acetabulum": {
+			"what": "髋骨外面的深杯状窝，朝向外侧、前方和下方。三块骨都在此会合：上方是髂骨，后下方是坐骨，前方是耻骨。",
+			"does": "它容纳股骨头，构成髋关节。只有其马蹄形的月状面覆有软骨；中央的窝内有脂肪和股骨头韧带。"
+		},
+		"vertebra_pedicle": {
+			"what": "两侧把椎弓连于椎体后面的短骨柱。它构成椎孔的侧壁，其上方和下方的切迹参与构成椎间孔。"
+		},
+		"vertebra_vertebral_foramen": {
+			"what": "椎体后方的孔，由椎体、椎弓根和椎弓板围成：在颈部和下背部呈三角形，在胸段小而圆。所有椎骨的椎孔上下排列，连成椎管。"
+		},
+		"vertebra_spinous_process": {
+			"what": "从两侧椎弓板相会处沿正中线向后伸出的突起。在颈部短，末端分为两叉（分叉）；在胸段长，急剧向下倾斜；在下背部厚，末端呈方形。"
+		},
+		"vertebra_superior_articular_process": {
+			"what": "两侧从椎弓根与椎弓板交界处向上伸出的突起。其关节面与上位椎骨的下关节突相接，构成关节突关节。"
+		},
+		"vertebra_inferior_articular_process": {
+			"what": "两侧从椎弓外下部向下伸出的突起。其关节面与下位椎骨的上关节突相接，构成关节突关节。"
+		},
+		"vertebra_transverse_process": {
+			"what": "从椎骨两侧向外伸出的突起。在颈部有横突孔贯穿；在大多数胸椎上，其尖端与肋骨相接；在下背部则细而长。"
+		},
+		"vertebra_lamina": {
+			"what": "椎弓后部两侧的扁平骨板，从关节突延伸至棘突。两侧椎弓板在正中线相会，从后方封闭椎孔。"
+		},
+		"vertebra_body": {
+			"what": "椎骨前部的骨块，上下与椎间盘相连。从颈部向下到下背部，椎体随承受重量的增加而逐渐增大。"
+		}
+	}
+}

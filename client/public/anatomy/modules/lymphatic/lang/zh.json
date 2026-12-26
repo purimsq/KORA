@@ -1,0 +1,1598 @@
+{
+	"ui": {
+		"canvas_aria": "3D 淋巴系统。拖动旋转，滚动或双指缩放，点击淋巴结群即可选中。",
+		"loading_name": "淋巴系统",
+		"sub": "认识全身的淋巴结",
+		"review_hint": "点击任意淋巴结或器官查看名称。",
+		"voice_title": "语音命令（V），仅限英语。说出一个部位，例如“neck”“left armpit”“abdomen”或“whole body”。",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "全部",
+		"layer_2_title": "",
+		"xray_title": "透视一切，点击下面的淋巴结（X）",
+		"peel_title": "点击淋巴结群将其隐藏，看看下面有什么。Shift 加点击也一样。",
+		"bones_btn": "周围结构",
+		"bones_title": "显示或隐藏淋巴结周围的骨骼、器官和血管（B）",
+		"view_hint_narrow": "缩放只移动镜头，测验照常进行。X 光让你隔着前面的一切点到淋巴结。隐藏模式会隐藏你点到的淋巴结。",
+		"bones": "淋巴",
+		"set_names": "主要 37",
+		"set_all": "全部 109",
+		"set_hint_names": "解剖课按名称教授的 37 个部分：脾、胸腺和扁桃体，胸导管和乳糜池，以及颈、腋、胸、腹、盆和腹股沟的淋巴结群。群中任何成员都算作该群。",
+		"set_hint_all": "模型中的每个淋巴结群、器官和导管，共 109 个，逐一提问。",
+		"find_bone": "查找淋巴结群",
+		"search_ph": "例如：腋、腹股沟、脾",
+		"what_all": "切换到全部 109",
+		"what_names": "切换到主要 37",
+		"ctx_organ": "这是{name}，属于周围结构。它旁边的淋巴结才是淋巴系统。",
+		"ctx_other": "这不属于淋巴系统。",
+		"thats_the_reveal": "这是{name}。点击发光的部分。",
+		"zoom_axilla": "腋窝",
+		"zoom_elbow": "手臂和肘",
+		"zoom_groin": "腹股沟",
+		"zoom_knee": "膝和腿",
+		"zoom_face": "头部",
+		"zoom_organs": "器官和导管",
+		"one_axilla": [
+			"左腋窝",
+			"右腋窝"
+		],
+		"one_elbow": [
+			"左臂和肘",
+			"右臂和肘"
+		],
+		"one_groin": [
+			"左腹股沟",
+			"右腹股沟"
+		],
+		"one_knee": [
+			"左膝和腿",
+			"右膝和腿"
+		],
+		"voice_listening": "正在聆听…… 说“neck”“left armpit”“abdomen”“whole body”",
+		"study_meta": "第 {i} / {n} 个 · ← → 移动，点击任意淋巴结，Esc 取消选择",
+		"peek_meta": "不在主要组中：把“淋巴”切换到全部 109 才会考到它 · ← → 返回列表",
+		"no_bones": "此选择中没有内容",
+		"reveal_eyebrow": "在这里。点击发光的部分",
+		"hint_study": "用方向键逐一浏览淋巴结群，或点击任意一个查看名称、引流来源和淋巴的下一站。Esc 取消选择。不计分。",
+		"hint_practice": "找出每个淋巴结群。答错的会在几题后再次出现，直到答对为止。淋巴结很小：点在旁边一点也能选中。深部淋巴结在周围结构后面：用 X 光或隐藏周围结构（B）。",
+		"hint_test": "每个淋巴结群一次，计时，无提示。你的最佳成绩保存在此浏览器中。",
+		"hints_hint_on": "名称附带位置和引流来源，例如“颈二腹肌淋巴结（扁桃体淋巴结，下颌角下方）”。",
+		"hints_hint_off": "只有解剖学名称，例如“颈二腹肌淋巴结”和“腹股沟浅淋巴结”。",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> 缩放（再按一次为左侧，然后右侧）· <kbd>Esc</kbd> 取消选择，然后缩小 · <kbd>V</kbd> 语音命令 · <kbd>H</kbd> 提示 · <kbd>X</kbd> X 光 · <kbd>B</kbd> 骨骼 · <kbd>C</kbd> 简洁视图 · <kbd>R</kbd> 重置视图",
+		"peel_on": "隐藏模式已开启：点击淋巴结群会将其隐藏。",
+		"layer_toast": [
+			"全部",
+			"",
+			""
+		],
+		"receives": "引流来源：",
+		"to": "流向：",
+		"role": "作用："
+	},
+	"units": {
+		"spleen": [
+			"脾（血液的过滤器，在左侧肋骨下方）",
+			"脾"
+		],
+		"thymus": [
+			"胸腺（在胸骨后面，T细胞成熟的地方，儿童时较大）",
+			"胸腺"
+		],
+		"tonsil": [
+			"腭扁桃体（通常说的扁桃体，在咽喉深处）",
+			"腭扁桃体"
+		],
+		"cisterna": [
+			"乳糜池（腿部和肠道淋巴汇集的囊）",
+			"乳糜池"
+		],
+		"thoracic_duct": [
+			"胸导管（人体主要的淋巴管道，注入左静脉角）",
+			"胸导管"
+		],
+		"right_duct": [
+			"右淋巴导管（头、臂和胸的右侧，注入右静脉角）",
+			"右淋巴导管"
+		],
+		"lumbar_trunk": [
+			"腰干（从腰淋巴结到乳糜池）",
+			"腰干"
+		],
+		"intestinal_trunk": [
+			"肠干（把肠道含脂肪的乳白色淋巴送到乳糜池）",
+			"肠干"
+		],
+		"occipital": [
+			"枕淋巴结（后脑勺，发际处）",
+			"枕淋巴结"
+		],
+		"mastoid": [
+			"乳突淋巴结（耳后，在乳突上）",
+			"乳突淋巴结"
+		],
+		"sup_parotid": [
+			"腮腺浅淋巴结（耳前面颊腺体的表面）",
+			"腮腺浅淋巴结"
+		],
+		"preauricular": [
+			"耳前淋巴结（耳朵正前方）",
+			"耳前淋巴结"
+		],
+		"infraauricular": [
+			"耳下淋巴结（耳垂下方）",
+			"耳下淋巴结"
+		],
+		"intraparotid": [
+			"腮腺内淋巴结（腮腺之内）",
+			"腮腺内淋巴结"
+		],
+		"nasolabial": [
+			"鼻唇淋巴结（鼻旁）",
+			"鼻唇淋巴结"
+		],
+		"buccinator": [
+			"颊肌淋巴结（面颊内，在颊肌上）",
+			"颊肌淋巴结"
+		],
+		"mandibular": [
+			"下颌淋巴结（面动脉越过下颌处）",
+			"下颌淋巴结"
+		],
+		"submental": [
+			"颏下淋巴结（下巴下方：下唇、颏和舌尖）",
+			"颏下淋巴结"
+		],
+		"submandibular": [
+			"下颌下淋巴结（下颌下方：面部、口和牙）",
+			"下颌下淋巴结"
+		],
+		"sup_ant_cervical": [
+			"颈前浅淋巴结（沿颈前静脉，颈前部）",
+			"颈前浅淋巴结"
+		],
+		"sup_lat_cervical": [
+			"颈外侧浅淋巴结（沿颈外静脉）",
+			"颈外侧浅淋巴结"
+		],
+		"pretracheal": [
+			"气管前淋巴结（气管前方）",
+			"气管前淋巴结"
+		],
+		"thyroid_nodes": [
+			"甲状腺淋巴结（甲状腺上）",
+			"甲状腺淋巴结"
+		],
+		"paratracheal_c": [
+			"颈部气管旁淋巴结（气管旁，沿喉返神经）",
+			"颈部气管旁淋巴结"
+		],
+		"jugulodigastric": [
+			"颈二腹肌淋巴结（扁桃体淋巴结，下颌角下方）",
+			"颈二腹肌淋巴结"
+		],
+		"lat_sup_jugular": [
+			"颈外侧上淋巴结（颈深链的上部）",
+			"颈外侧上淋巴结"
+		],
+		"inf_deep_lat_cervical": [
+			"颈外侧下深淋巴结（深链的下部，包括颈肩胛舌骨肌淋巴结）",
+			"颈外侧下深淋巴结"
+		],
+		"ant_inf_jugular": [
+			"颈前下淋巴结（深链的下部，静脉前方）",
+			"颈前下淋巴结"
+		],
+		"supraclavicular": [
+			"锁骨上淋巴结（锁骨上方，左侧的是魏尔啸淋巴结）",
+			"锁骨上淋巴结"
+		],
+		"retropharyngeal": [
+			"咽后淋巴结（咽后方，脊柱前方）",
+			"咽后淋巴结"
+		],
+		"parasternal": [
+			"胸骨旁淋巴结（胸骨旁，沿胸廓内血管，乳房内侧部）",
+			"胸骨旁淋巴结"
+		],
+		"intercostal": [
+			"肋间淋巴结（每个肋间隙的后部）",
+			"肋间淋巴结"
+		],
+		"prevertebral": [
+			"椎前淋巴结（胸椎前方）",
+			"椎前淋巴结"
+		],
+		"sup_diaphragmatic": [
+			"膈上淋巴结（膈的上面）",
+			"膈上淋巴结"
+		],
+		"inf_diaphragmatic": [
+			"膈下淋巴结（膈下方，沿膈下动脉）",
+			"膈下淋巴结"
+		],
+		"brachiocephalic_n": [
+			"头臂淋巴结（心脏上方大静脉的前方）",
+			"头臂淋巴结"
+		],
+		"prepericardial": [
+			"心包前淋巴结（心包前方，胸骨后方）",
+			"心包前淋巴结"
+		],
+		"lat_pericardial": [
+			"心包外侧淋巴结（心包旁，沿膈神经）",
+			"心包外侧淋巴结"
+		],
+		"paratracheal_t": [
+			"胸部气管旁淋巴结（气管分叉以上的气管两侧）",
+			"胸部气管旁淋巴结"
+		],
+		"juxtaoesophageal": [
+			"食管旁淋巴结（沿食管）",
+			"食管旁淋巴结"
+		],
+		"lig_arteriosum_n": [
+			"动脉韧带淋巴结（主动脉弓下方）",
+			"动脉韧带淋巴结"
+		],
+		"azygos_arch_n": [
+			"奇静脉弓淋巴结（奇静脉弓形汇入腔静脉处）",
+			"奇静脉弓淋巴结"
+		],
+		"sup_tracheobronchial": [
+			"气管支气管上淋巴结（气管与各支气管之间的夹角）",
+			"气管支气管上淋巴结"
+		],
+		"inf_tracheobronchial": [
+			"气管支气管下淋巴结（隆突下淋巴结，气管分叉下方）",
+			"气管支气管下淋巴结"
+		],
+		"intrapulmonary": [
+			"肺内淋巴结（肺内，沿支气管，成人因城市粉尘而发黑）",
+			"肺内淋巴结"
+		],
+		"precaval": [
+			"腔静脉前淋巴结（下腔静脉前方）",
+			"腔静脉前淋巴结"
+		],
+		"lat_caval": [
+			"腔静脉外侧淋巴结（下腔静脉右侧）",
+			"腔静脉外侧淋巴结"
+		],
+		"retrocaval": [
+			"腔静脉后淋巴结（下腔静脉后方）",
+			"腔静脉后淋巴结"
+		],
+		"intermediate_lumbar": [
+			"腰中间淋巴结（主动脉和腔静脉之间）",
+			"腰中间淋巴结"
+		],
+		"preaortic": [
+			"主动脉前淋巴结（主动脉前方，围绕其肠道分支）",
+			"主动脉前淋巴结"
+		],
+		"lat_aortic": [
+			"主动脉外侧淋巴结（主动脉左侧，左睾丸和左肾）",
+			"主动脉外侧淋巴结"
+		],
+		"retroaortic": [
+			"主动脉后淋巴结（主动脉后方）",
+			"主动脉后淋巴结"
+		],
+		"inf_epigastric_n": [
+			"腹壁下淋巴结（沿下腹壁的腹壁下血管）",
+			"腹壁下淋巴结"
+		],
+		"coeliac": [
+			"腹腔淋巴结（腹腔干周围，胃、肝、脾和胰的最后一道过滤）",
+			"腹腔淋巴结"
+		],
+		"right_gastric_n": [
+			"胃右淋巴结（沿胃小弯）",
+			"胃右淋巴结"
+		],
+		"right_gastroomental_n": [
+			"胃网膜右淋巴结（沿胃大弯）",
+			"胃网膜右淋巴结"
+		],
+		"pyloric": [
+			"幽门淋巴结（胃出口周围：幽门上、幽门下、幽门后）",
+			"幽门淋巴结"
+		],
+		"sup_pancreatic": [
+			"胰上淋巴结（沿胰上缘，伴脾动脉）",
+			"胰上淋巴结"
+		],
+		"inf_pancreatic": [
+			"胰下淋巴结（沿胰下缘）",
+			"胰下淋巴结"
+		],
+		"sup_pancreaticoduodenal": [
+			"胰十二指肠上淋巴结（胰头与十二指肠之间）",
+			"胰十二指肠上淋巴结"
+		],
+		"splenic_n": [
+			"脾淋巴结（脾门处）",
+			"脾淋巴结"
+		],
+		"cystic": [
+			"胆囊淋巴结（胆囊颈处，外科医生的标志，伦德淋巴结）",
+			"胆囊淋巴结"
+		],
+		"central_sma": [
+			"肠系膜上中央淋巴结（肠系膜根部，动脉起点周围）",
+			"肠系膜上中央淋巴结"
+		],
+		"juxtaintestinal": [
+			"肠旁肠系膜淋巴结（散布在小肠附近的肠系膜中）",
+			"肠旁肠系膜淋巴结"
+		],
+		"ileocolic": [
+			"回结肠淋巴结（沿通往盲肠的回结肠动脉）",
+			"回结肠淋巴结"
+		],
+		"precaecal": [
+			"盲肠前淋巴结（盲肠前方）",
+			"盲肠前淋巴结"
+		],
+		"retrocaecal": [
+			"盲肠后淋巴结（盲肠后方）",
+			"盲肠后淋巴结"
+		],
+		"appendicular": [
+			"阑尾淋巴结（阑尾系膜内）",
+			"阑尾淋巴结"
+		],
+		"right_colic_n": [
+			"右结肠淋巴结（沿右结肠动脉，升结肠）",
+			"右结肠淋巴结"
+		],
+		"middle_colic_n": [
+			"中结肠淋巴结（沿中结肠动脉，横结肠）",
+			"中结肠淋巴结"
+		],
+		"paracolic_sma": [
+			"结肠旁淋巴结（沿右半结肠和横结肠的内缘）",
+			"结肠旁肠系膜上淋巴结"
+		],
+		"left_colic_n": [
+			"左结肠淋巴结（沿左结肠动脉，降结肠）",
+			"左结肠淋巴结"
+		],
+		"sigmoid_n": [
+			"乙状结肠淋巴结（乙状结肠系膜内）",
+			"乙状结肠淋巴结"
+		],
+		"medial_common_iliac": [
+			"髂总内侧淋巴结（两条髂总动脉之间的夹角）",
+			"髂总内侧淋巴结"
+		],
+		"lateral_common_iliac": [
+			"髂总外侧淋巴结（髂总动脉外侧，在腰大肌上）",
+			"髂总外侧淋巴结"
+		],
+		"intermediate_common_iliac": [
+			"髂总中间淋巴结（髂总血管后方）",
+			"髂总中间淋巴结"
+		],
+		"subaortic": [
+			"主动脉下淋巴结（主动脉分叉正下方，岬处）",
+			"主动脉下淋巴结"
+		],
+		"median_sacral_n": [
+			"骶正中淋巴结（骶骨前面，沿骶正中动脉）",
+			"骶正中淋巴结"
+		],
+		"medial_external_iliac": [
+			"髂外内侧淋巴结（髂外静脉内侧）",
+			"髂外内侧淋巴结"
+		],
+		"intermediate_external_iliac": [
+			"髂外中间淋巴结（髂外动脉与静脉之间）",
+			"髂外中间淋巴结"
+		],
+		"lacunar": [
+			"腔隙淋巴结（腹股沟韧带内侧，内侧的是克洛凯淋巴结）",
+			"腔隙淋巴结"
+		],
+		"obturator": [
+			"闭孔淋巴结（盆侧壁上沿闭孔神经）",
+			"闭孔淋巴结"
+		],
+		"sup_gluteal_n": [
+			"臀上淋巴结（臀上动脉处，坐骨大切迹内）",
+			"臀上淋巴结"
+		],
+		"inf_gluteal_n": [
+			"臀下淋巴结（臀下动脉处）",
+			"臀下淋巴结"
+		],
+		"lat_sacral_n": [
+			"骶外侧淋巴结（骶前孔旁，沿骶外侧动脉）",
+			"骶外侧淋巴结"
+		],
+		"prevesical": [
+			"膀胱前淋巴结（膀胱前方）",
+			"膀胱前淋巴结"
+		],
+		"postvesical": [
+			"膀胱后淋巴结（膀胱后方）",
+			"膀胱后淋巴结"
+		],
+		"lat_vesical": [
+			"膀胱外侧淋巴结（膀胱旁）",
+			"膀胱外侧淋巴结"
+		],
+		"pararectal": [
+			"直肠旁淋巴结（直肠旁，在其系膜内）",
+			"直肠旁淋巴结"
+		],
+		"apical_axillary": [
+			"腋尖淋巴结（腋窝顶部，所有淋巴都经过这里）",
+			"腋尖淋巴结"
+		],
+		"central_axillary": [
+			"腋中央淋巴结（腋窝脂肪中，可以摸到的那些）",
+			"腋中央淋巴结"
+		],
+		"lateral_axillary": [
+			"腋外侧（肱）淋巴结（沿腋静脉，上肢）",
+			"腋外侧淋巴结"
+		],
+		"anterior_axillary": [
+			"腋前（胸肌）淋巴结（胸大肌后方，乳房的大部分）",
+			"腋前淋巴结"
+		],
+		"posterior_axillary": [
+			"腋后（肩胛下）淋巴结（沿肩胛下血管，背部）",
+			"腋后淋巴结"
+		],
+		"interpectoral": [
+			"胸肌间淋巴结（罗特淋巴结，在两块胸肌之间）",
+			"胸肌间淋巴结"
+		],
+		"infraclavicular": [
+			"锁骨下淋巴结（三角胸肌淋巴结，锁骨下方沿头静脉）",
+			"锁骨下淋巴结"
+		],
+		"brachial": [
+			"臂淋巴结（沿上臂的肱血管）",
+			"臂淋巴结"
+		],
+		"cubital_n": [
+			"肘淋巴结（深部，肘部肱动脉旁）",
+			"肘淋巴结"
+		],
+		"supratrochlear": [
+			"滑车上淋巴结（肘内侧正上方，沿贵要静脉，手和前臂）",
+			"滑车上淋巴结"
+		],
+		"superomedial_inguinal": [
+			"腹股沟浅上内侧淋巴结（外生殖器、会阴和下腹壁）",
+			"腹股沟浅上内侧淋巴结"
+		],
+		"superolateral_inguinal": [
+			"腹股沟浅上外侧淋巴结（臀部和下腹壁侧部）",
+			"腹股沟浅上外侧淋巴结"
+		],
+		"inferior_inguinal": [
+			"腹股沟浅下淋巴结（沿大隐静脉，整条腿的皮肤）",
+			"腹股沟浅下淋巴结"
+		],
+		"proximal_deep_inguinal": [
+			"腹股沟深近侧淋巴结（最高的一个，在股管内：克洛凯淋巴结）",
+			"腹股沟深近侧淋巴结"
+		],
+		"intermediate_deep_inguinal": [
+			"腹股沟深中间淋巴结（股静脉旁）",
+			"腹股沟深中间淋巴结"
+		],
+		"sup_popliteal": [
+			"腘浅淋巴结（小隐静脉末端，足跟和足外侧）",
+			"腘浅淋巴结"
+		],
+		"deep_popliteal": [
+			"腘深淋巴结（腘血管周围，小腿深部）",
+			"腘深淋巴结"
+		],
+		"ant_tibial_n": [
+			"胫前淋巴结（在骨间膜上，伴胫前血管）",
+			"胫前淋巴结"
+		],
+		"post_tibial_n": [
+			"胫后淋巴结（沿小腿的胫后血管）",
+			"胫后淋巴结"
+		],
+		"fibular_n": [
+			"腓淋巴结（沿腓血管）",
+			"腓淋巴结"
+		]
+	},
+	"groups": {
+		"spleen": [
+			"脾（血液的过滤器，在左侧肋骨下方）",
+			"脾"
+		],
+		"thymus": [
+			"胸腺（在胸骨后面，T细胞成熟的地方，儿童时较大）",
+			"胸腺"
+		],
+		"tonsil": [
+			"腭扁桃体（通常说的扁桃体，在咽喉深处）",
+			"腭扁桃体"
+		],
+		"cisterna": [
+			"乳糜池（腿部和肠道淋巴汇集的囊）",
+			"乳糜池"
+		],
+		"thoracic_duct": [
+			"胸导管（人体主要的淋巴管道，注入左静脉角）",
+			"胸导管"
+		],
+		"right_duct": [
+			"右淋巴导管（头、臂和胸的右侧，注入右静脉角）",
+			"右淋巴导管"
+		],
+		"lumbar_trunks": [
+			"腰干（把腿、盆部和肾的淋巴送到乳糜池）",
+			"腰干"
+		],
+		"intestinal_trunk": [
+			"肠干（把肠道含脂肪的乳白色淋巴送到乳糜池）",
+			"肠干"
+		],
+		"occipital": [
+			"枕淋巴结（后脑勺，发际处）",
+			"枕淋巴结"
+		],
+		"mastoid": [
+			"乳突淋巴结（耳后，在乳突上）",
+			"乳突淋巴结"
+		],
+		"parotid": [
+			"腮腺淋巴结（耳前面颊腺体之中和表面）",
+			"腮腺淋巴结"
+		],
+		"facial": [
+			"面淋巴结（沿横过面颊的面静脉）",
+			"面淋巴结"
+		],
+		"submental": [
+			"颏下淋巴结（下巴下方：下唇、颏和舌尖）",
+			"颏下淋巴结"
+		],
+		"submandibular": [
+			"下颌下淋巴结（下颌下方：面部、口和牙）",
+			"下颌下淋巴结"
+		],
+		"superficial_cervical": [
+			"颈浅淋巴结（沿颈外静脉和颈前部）",
+			"颈浅淋巴结"
+		],
+		"deep_ant_cervical": [
+			"颈前深淋巴结（喉、甲状腺和气管周围）",
+			"颈前深淋巴结"
+		],
+		"deep_cervical": [
+			"颈深淋巴结（沿颈内静脉的链，颈部的主要引流）",
+			"颈外侧深淋巴结"
+		],
+		"supraclavicular": [
+			"锁骨上淋巴结（锁骨上方，左侧的是魏尔啸淋巴结）",
+			"锁骨上淋巴结"
+		],
+		"retropharyngeal": [
+			"咽后淋巴结（咽后方，脊柱前方）",
+			"咽后淋巴结"
+		],
+		"parasternal": [
+			"胸骨旁淋巴结（胸骨旁，沿胸廓内血管，乳房内侧部）",
+			"胸骨旁淋巴结"
+		],
+		"intercostal": [
+			"肋间淋巴结（每个肋间隙的后部）",
+			"肋间淋巴结"
+		],
+		"parietal_thoracic": [
+			"胸壁的淋巴结（胸骨旁、肋间、椎前、膈）",
+			"胸壁淋巴结"
+		],
+		"diaphragmatic": [
+			"膈淋巴结（膈的两面）",
+			"膈淋巴结"
+		],
+		"mediastinal": [
+			"纵隔淋巴结（心脏、大血管和食管周围）",
+			"纵隔淋巴结"
+		],
+		"tracheobronchial": [
+			"气管支气管淋巴结（气管分叉处，肺门淋巴结）",
+			"气管支气管淋巴结"
+		],
+		"intrapulmonary": [
+			"肺内淋巴结（肺内，沿支气管，成人因城市粉尘而发黑）",
+			"肺内淋巴结"
+		],
+		"lumbar": [
+			"腰淋巴结（主动脉旁：沿主动脉和腔静脉）",
+			"腰淋巴结"
+		],
+		"inf_epigastric_n": [
+			"腹壁下淋巴结（沿下腹壁的腹壁下血管）",
+			"腹壁下淋巴结"
+		],
+		"coeliac": [
+			"腹腔淋巴结（腹腔干周围，胃、肝、脾和胰的最后一道过滤）",
+			"腹腔淋巴结"
+		],
+		"gastric": [
+			"胃淋巴结（沿胃的弯曲和幽门）",
+			"胃淋巴结"
+		],
+		"pancreatic": [
+			"胰淋巴结（沿胰和十二指肠袢）",
+			"胰淋巴结"
+		],
+		"splenic_n": [
+			"脾淋巴结（脾门处）",
+			"脾淋巴结"
+		],
+		"cystic": [
+			"胆囊淋巴结（胆囊颈处，外科医生的标志，伦德淋巴结）",
+			"胆囊淋巴结"
+		],
+		"sma_nodes": [
+			"肠系膜上淋巴结（小肠和右半结肠）",
+			"肠系膜上淋巴结"
+		],
+		"ima_nodes": [
+			"肠系膜下淋巴结（左半结肠和乙状结肠）",
+			"肠系膜下淋巴结"
+		],
+		"common_iliac": [
+			"髂总淋巴结（腿部和盆部淋巴在进入腰淋巴结前汇合处）",
+			"髂总淋巴结"
+		],
+		"external_iliac": [
+			"髂外淋巴结（腹股沟深淋巴上行途中）",
+			"髂外淋巴结"
+		],
+		"internal_iliac": [
+			"髂内淋巴结（盆腔脏器和臀部）",
+			"髂内淋巴结"
+		],
+		"visceral_pelvic": [
+			"盆腔脏器淋巴结（膀胱和直肠旁）",
+			"盆腔脏器淋巴结"
+		],
+		"axillary": [
+			"腋淋巴结（腋窝：引流上肢、乳房和胸壁的五群）",
+			"腋淋巴结"
+		],
+		"interpectoral": [
+			"胸肌间淋巴结（罗特淋巴结，在两块胸肌之间）",
+			"胸肌间淋巴结"
+		],
+		"infraclavicular": [
+			"锁骨下淋巴结（三角胸肌淋巴结，锁骨下方沿头静脉）",
+			"锁骨下淋巴结"
+		],
+		"brachial": [
+			"臂淋巴结（沿上臂的肱血管）",
+			"臂淋巴结"
+		],
+		"cubital": [
+			"肘淋巴结（肘内侧上方）",
+			"肘淋巴结"
+		],
+		"superficial_inguinal": [
+			"腹股沟浅淋巴结（腹股沟皮肤下方）",
+			"腹股沟浅淋巴结"
+		],
+		"deep_inguinal": [
+			"腹股沟深淋巴结（腹股沟韧带下方股静脉旁）",
+			"腹股沟深淋巴结"
+		],
+		"popliteal": [
+			"腘淋巴结（膝后）",
+			"腘淋巴结"
+		],
+		"leg_nodes": [
+			"小腿的淋巴结（沿小腿血管的小而不恒定的淋巴结）",
+			"胫前、胫后和腓淋巴结"
+		]
+	},
+	"regions": {
+		"organs": "器官和导管",
+		"head": "头颈部",
+		"torso": "躯干",
+		"arm": "手臂",
+		"leg": "腿"
+	},
+	"subs": {
+		"lymphoid": "淋巴器官",
+		"ducts": "淋巴干和导管",
+		"headnodes": "头部",
+		"neck": "颈部",
+		"chest": "胸部",
+		"abdomen": "腹部",
+		"pelvis": "盆部",
+		"axilla": "腋窝",
+		"armnodes": "手臂和肘",
+		"groin": "腹股沟",
+		"legnodes": "膝和腿"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "右顶骨",
+		"b_parietal_bone_l": "左顶骨",
+		"b_frontal_bone": "额骨",
+		"b_occipital_bone": "枕骨",
+		"b_sphenoid_bone": "蝶骨",
+		"b_temporal_bone_r": "右颞骨",
+		"b_ethmoid_bone": "筛骨",
+		"b_inferior_nasal_concha_bone_r": "右下鼻甲",
+		"b_lacrimal_bone_r": "右泪骨",
+		"b_nasal_bone_r": "右鼻骨",
+		"b_maxilla_r": "右上颌骨",
+		"b_palatine_bone_r": "右腭骨",
+		"b_zygomatic_bone_r": "右颧骨",
+		"b_mandible": "下颌骨",
+		"b_hyoid_bone": "舌骨",
+		"b_malleus_r": "右锤骨",
+		"b_incus_r": "右砧骨",
+		"b_stapes_r": "右镫骨",
+		"b_atlas_c1": "寰椎（C1）",
+		"b_vertebra_c6": "第6颈椎",
+		"b_vertebra_c3": "第3颈椎",
+		"b_vertebra_c5": "第5颈椎",
+		"b_vertebra_c7": "第7颈椎",
+		"b_vertebra_c4": "第4颈椎",
+		"b_vertebra_t2": "第2胸椎",
+		"b_vertebra_t3": "第3胸椎",
+		"b_vertebra_t4": "第4胸椎",
+		"b_vertebra_t5": "第5胸椎",
+		"b_vertebra_t6": "第6胸椎",
+		"b_vertebra_t7": "第7胸椎",
+		"b_vertebra_t9": "第9胸椎",
+		"b_vertebra_t10": "第10胸椎",
+		"b_vertebra_t11": "第11胸椎",
+		"b_vertebra_t12": "第12胸椎",
+		"b_vertebra_t8": "第8胸椎",
+		"b_vertebra_t1": "第1胸椎",
+		"b_vertebra_l1": "第1腰椎",
+		"b_vertebra_l2": "第2腰椎",
+		"b_vertebra_l4": "第4腰椎",
+		"b_vertebra_l5": "第5腰椎",
+		"b_vertebra_l3": "第3腰椎",
+		"b_coccyx": "尾骨",
+		"b_fifth_rib_r": "右第5肋",
+		"b_first_rib_r": "右第1肋",
+		"b_fourth_rib_r": "右第4肋",
+		"b_second_rib_r": "右第2肋",
+		"b_seventh_rib_r": "右第7肋",
+		"b_sixth_rib_r": "右第6肋",
+		"b_third_rib_r": "右第3肋",
+		"b_eleventh_rib_r": "右第11肋",
+		"b_twelfth_rib_r": "右第12肋",
+		"b_eighth_rib_r": "右第8肋",
+		"b_ninth_rib_r": "右第9肋",
+		"b_tenth_rib_r": "右第10肋",
+		"b_manubrium_of_sternum": "胸骨柄",
+		"b_xiphoid_process": "剑突",
+		"b_body_of_sternum": "胸骨体",
+		"b_clavicle_r": "右锁骨",
+		"b_humerus_r": "右肱骨",
+		"b_patella_r": "右髌骨",
+		"b_talus_r": "右距骨",
+		"b_calcaneus_r": "右跟骨",
+		"b_navicular_bone_r": "右足舟骨",
+		"b_cuboid_bone_r": "右骰骨",
+		"b_intermediate_cuneiform_bone_r": "右中间楔骨",
+		"b_lateral_cuneiform_bone_r": "右外侧楔骨",
+		"b_medial_cuneiform_bone_r": "右内侧楔骨",
+		"b_first_metatarsal_bone_r": "右第1跖骨",
+		"b_fifth_metatarsal_bone_r": "右第5跖骨",
+		"b_second_metatarsal_bone_r": "右第2跖骨",
+		"b_third_metatarsal_bone_r": "右第3跖骨",
+		"b_fourth_metatarsal_bone_r": "右第4跖骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "右第5趾远节趾骨",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "右第1趾远节趾骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "右第4趾远节趾骨",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "右第2趾远节趾骨",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "右第3趾远节趾骨",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "右第2趾中节趾骨",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "右第3趾中节趾骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "右第4趾中节趾骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "右第5趾中节趾骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "右第1趾近节趾骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "右第2趾近节趾骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "右第3趾近节趾骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "右第4趾近节趾骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "右第5趾近节趾骨",
+		"b_sesamoid_bones_of_foot_r": "右足籽骨",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "右第1指远节指骨",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "右第2指远节指骨",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "右第3指远节指骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "右第4指远节指骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "右第5指远节指骨",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "右第2指中节指骨",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "右第3指中节指骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "右第4指中节指骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "右第5指中节指骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "右第1指近节指骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "右第2指近节指骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "右第3指近节指骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "右第4指近节指骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "右第5指近节指骨",
+		"b_first_metacarpal_bone_r": "右第1掌骨",
+		"b_second_metacarpal_bone_r": "右第2掌骨",
+		"b_third_metacarpal_bone_r": "右第3掌骨",
+		"b_fourth_metacarpal_bone_r": "右第4掌骨",
+		"b_fifth_metacarpal_bone_r": "右第5掌骨",
+		"b_capitate_bone_r": "右头状骨",
+		"b_hamate_bone_r": "右钩骨",
+		"b_lunate_bone_r": "右月骨",
+		"b_pisiform_bone_r": "右豌豆骨",
+		"b_scaphoid_bone_r": "右手舟骨",
+		"b_trapezium_bone_r": "右大多角骨",
+		"b_trapezoid_bone_r": "右小多角骨",
+		"b_triquetrum_bone_r": "右三角骨",
+		"b_axis_c2": "枢椎（C2）",
+		"b_scapula_r": "右肩胛骨",
+		"b_radius_r": "右桡骨",
+		"b_ulna_r": "右尺骨",
+		"b_femur_r": "右股骨",
+		"b_hip_bone_r": "右髋骨",
+		"b_tibia_r": "右胫骨",
+		"b_fibula_r": "右腓骨",
+		"b_sacrum": "骶骨",
+		"b_temporal_bone_l": "左颞骨",
+		"b_inferior_nasal_concha_bone_l": "左下鼻甲",
+		"b_lacrimal_bone_l": "左泪骨",
+		"b_nasal_bone_l": "左鼻骨",
+		"b_vomer": "犁骨",
+		"b_maxilla_l": "左上颌骨",
+		"b_palatine_bone_l": "左腭骨",
+		"b_zygomatic_bone_l": "左颧骨",
+		"b_malleus_l": "左锤骨",
+		"b_incus_l": "左砧骨",
+		"b_stapes_l": "左镫骨",
+		"b_fifth_rib_l": "左第5肋",
+		"b_first_rib_l": "左第1肋",
+		"b_fourth_rib_l": "左第4肋",
+		"b_second_rib_l": "左第2肋",
+		"b_seventh_rib_l": "左第7肋",
+		"b_sixth_rib_l": "左第6肋",
+		"b_third_rib_l": "左第3肋",
+		"b_eleventh_rib_l": "左第11肋",
+		"b_twelfth_rib_l": "左第12肋",
+		"b_ninth_rib_l": "左第9肋",
+		"b_tenth_rib_l": "左第10肋",
+		"b_clavicle_l": "左锁骨",
+		"b_humerus_l": "左肱骨",
+		"b_patella_l": "左髌骨",
+		"b_talus_l": "左距骨",
+		"b_calcaneus_l": "左跟骨",
+		"b_navicular_bone_l": "左足舟骨",
+		"b_cuboid_bone_l": "左骰骨",
+		"b_intermediate_cuneiform_bone_l": "左中间楔骨",
+		"b_lateral_cuneiform_bone_l": "左外侧楔骨",
+		"b_medial_cuneiform_bone_l": "左内侧楔骨",
+		"b_first_metatarsal_bone_l": "左第1跖骨",
+		"b_fifth_metatarsal_bone_l": "左第5跖骨",
+		"b_second_metatarsal_bone_l": "左第2跖骨",
+		"b_third_metatarsal_bone_l": "左第3跖骨",
+		"b_fourth_metatarsal_bone_l": "左第4跖骨",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "左第5趾远节趾骨",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "左第1趾远节趾骨",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "左第4趾远节趾骨",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "左第2趾远节趾骨",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "左第3趾远节趾骨",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "左第2趾中节趾骨",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "左第3趾中节趾骨",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "左第4趾中节趾骨",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "左第5趾中节趾骨",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "左第1趾近节趾骨",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "左第2趾近节趾骨",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "左第3趾近节趾骨",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "左第4趾近节趾骨",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "左第5趾近节趾骨",
+		"b_sesamoid_bones_of_foot_l": "左足籽骨",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "左第1指远节指骨",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "左第2指远节指骨",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "左第3指远节指骨",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "左第4指远节指骨",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "左第5指远节指骨",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "左第2指中节指骨",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "左第3指中节指骨",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "左第4指中节指骨",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "左第5指中节指骨",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "左第1指近节指骨",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "左第2指近节指骨",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "左第3指近节指骨",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "左第4指近节指骨",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "左第5指近节指骨",
+		"b_first_metacarpal_bone_l": "左第1掌骨",
+		"b_second_metacarpal_bone_l": "左第2掌骨",
+		"b_third_metacarpal_bone_l": "左第3掌骨",
+		"b_fourth_metacarpal_bone_l": "左第4掌骨",
+		"b_fifth_metacarpal_bone_l": "左第5掌骨",
+		"b_capitate_bone_l": "左头状骨",
+		"b_hamate_bone_l": "左钩骨",
+		"b_lunate_bone_l": "左月骨",
+		"b_pisiform_bone_l": "左豌豆骨",
+		"b_scaphoid_bone_l": "左手舟骨",
+		"b_trapezium_bone_l": "左大多角骨",
+		"b_trapezoid_bone_l": "左小多角骨",
+		"b_triquetrum_bone_l": "左三角骨",
+		"b_scapula_l": "左肩胛骨",
+		"b_radius_l": "左桡骨",
+		"b_ulna_l": "左尺骨",
+		"b_femur_l": "左股骨",
+		"b_hip_bone_l": "左髋骨",
+		"b_tibia_l": "左胫骨",
+		"b_fibula_l": "左腓骨",
+		"b_eighth_rib_l": "左第8肋",
+		"lung_r": "右肺",
+		"lung_l": "左肺",
+		"trachea": "气管",
+		"oesophagus": "食管",
+		"stomach": "胃",
+		"duodenum": "十二指肠",
+		"jejunum": "小肠",
+		"colon": "结肠",
+		"liver": "肝",
+		"gallbladder": "胆囊",
+		"pancreas": "胰",
+		"kidney_l": "左肾",
+		"kidney_r": "右肾",
+		"bladder": "膀胱",
+		"thyroid": "甲状腺",
+		"parotid_gland_l": "左腮腺",
+		"parotid_gland_r": "右腮腺",
+		"submandibular_gland_l": "左下颌下腺",
+		"submandibular_gland_r": "右下颌下腺",
+		"aorta": "主动脉",
+		"vena_cava": "腔静脉",
+		"brachiocephalic_v": "头臂静脉",
+		"ijv_l": "左颈内静脉",
+		"ijv_r": "右颈内静脉",
+		"carotid": "颈总动脉",
+		"subclavian_a": "锁骨下动脉",
+		"axillary_v_l": "左腋血管",
+		"axillary_v_r": "右腋血管",
+		"azygos": "奇静脉",
+		"iliac_l": "左髂血管",
+		"iliac_r": "右髂血管",
+		"femoral_l": "左股血管",
+		"femoral_r": "右股血管",
+		"popliteal_l": "左腘动脉",
+		"popliteal_r": "右腘动脉",
+		"t_lower_canine_l": "下颌左侧尖牙",
+		"t_lower_canine_r": "下颌右侧尖牙",
+		"t_lower_first_molar_tooth_l": "下颌左侧第一磨牙",
+		"t_lower_first_molar_tooth_r": "下颌右侧第一磨牙",
+		"t_lower_first_premolar_l": "下颌左侧第一前磨牙",
+		"t_lower_first_premolar_r": "下颌右侧第一前磨牙",
+		"t_lower_lateral_incisor_l": "下颌左侧侧切牙",
+		"t_lower_lateral_incisor_r": "下颌右侧侧切牙",
+		"t_lower_medial_incisor_l": "下颌左侧中切牙",
+		"t_lower_medial_incisor_r": "下颌右侧中切牙",
+		"t_lower_second_molar_tooth_l": "下颌左侧第二磨牙",
+		"t_lower_second_molar_tooth_r": "下颌右侧第二磨牙",
+		"t_lower_second_premolar_l": "下颌左侧第二前磨牙",
+		"t_lower_second_premolar_r": "下颌右侧第二前磨牙",
+		"t_upper_canine_l": "上颌左侧尖牙",
+		"t_upper_canine_r": "上颌右侧尖牙",
+		"t_upper_first_molar_tooth_l": "上颌左侧第一磨牙",
+		"t_upper_first_molar_tooth_r": "上颌右侧第一磨牙",
+		"t_upper_first_premolar_l": "上颌左侧第一前磨牙",
+		"t_upper_first_premolar_r": "上颌右侧第一前磨牙",
+		"t_upper_lateral_incisor_l": "上颌左侧侧切牙",
+		"t_upper_lateral_incisor_r": "上颌右侧侧切牙",
+		"t_upper_medial_incisor_l": "上颌左侧中切牙",
+		"t_upper_medial_incisor_r": "上颌右侧中切牙",
+		"t_upper_second_molar_tooth_l": "上颌左侧第二磨牙",
+		"t_upper_second_molar_tooth_r": "上颌右侧第二磨牙",
+		"t_upper_second_premolar_l": "上颌左侧第二前磨牙",
+		"t_upper_second_premolar_r": "上颌右侧第二前磨牙"
+	},
+	"notes": {
+		"spleen": {
+			"role": "人体最大的淋巴器官，约拳头大小，位于左侧第9–11肋下方、胃的后方。红髓过滤血液，清除衰老的红细胞和细菌；白髓针对血液中的病菌启动免疫反应。淋巴不流经脾：它没有输入（传入）淋巴管。",
+			"injury": "在传染性单核细胞增多症（腺热）、疟疾、白血病和门静脉高压时增大，此时可在左侧肋骨下方摸到。脾脆弱而富含血液，是腹部钝性损伤中最常破裂的器官。切除后终身面临被有荚膜细菌（肺炎球菌、脑膜炎球菌）引起暴发性感染的风险，因此要接种疫苗。"
+		},
+		"thymus": {
+			"role": "一个分为两叶的腺体，位于胸骨上部后方、大血管前方。来自骨髓的未成熟淋巴细胞在这里成熟为 T 细胞，会攻击自身组织的细胞则被清除。青春期时最大；此后逐渐萎缩，变为脂肪。",
+			"injury": "在 DiGeorge 综合征中缺如或很小（T 细胞过少）。胸腺瘤（胸腺的肿瘤）和胸腺增生与重症肌无力有关，切除胸腺可使其好转。婴儿的胸腺可在胸部 X 线片上形成正常的“帆形”阴影。"
+		},
+		"tonsil": {
+			"role": "两团淋巴组织，在口腔后部左右各一，位于腭弓之间。它们与咽扁桃体（腺样体）、咽鼓管扁桃体和舌扁桃体一起组成咽淋巴环（韦氏环），是其中最大的部分。它们对吸入和吞下的东西进行取样，并针对其启动免疫反应。",
+			"injury": "扁桃体炎：咽痛、发热，颈二腹肌淋巴结肿大、压痛。扁桃体周围脓肿是扁桃体旁的积脓。反复感染或睡眠呼吸暂停时会做扁桃体切除术；术后出血通常来自面动脉的扁桃体支或腭外静脉。"
+		},
+		"cisterna": {
+			"receives": "两条腰干（双腿、盆部、肾以及腹壁的后壁和侧壁）和肠干（肠道、肝、脾和胰，进餐后输送乳白色、富含脂肪的乳糜）。",
+			"to": "向上变窄，延续为胸导管，后者把淋巴经膈的主动脉裂孔向上输送。",
+			"injury": "位于 L1–L2 前方、主动脉右侧、膈右脚后方；常是一丛淋巴管，而不是单个囊。手术中撕裂会使乳糜漏入腹腔（乳糜腹水）。此处根据教科书的描述绘制；Z-Anatomy 模型中没有它。"
+		},
+		"thoracic_duct": {
+			"receives": "乳糜池（膈以下的全部淋巴），然后在上行途中接收肋间后淋巴结和左支气管纵隔干，在末端接收左颈干和左锁骨下干：全身四分之三的淋巴。",
+			"to": "注入左静脉角，即左颈内静脉与左锁骨下静脉汇合形成左头臂静脉之处。",
+			"injury": "在食管后方、主动脉与奇静脉之间上行，约在 T5 水平转向左侧，并在颈根部呈弓形越过左锁骨下动脉。胸部手术或刺伤造成的撕裂会使乳糜漏入胸膜腔（乳糜胸）。所绘路径按照教科书描述的标志，沿模型中的主动脉、奇静脉和食管走行。"
+		},
+		"right_duct": {
+			"receives": "右颈干、右锁骨下干和右支气管纵隔干：头颈部右侧、右上肢、右侧胸壁和右肺，以及肝的上面。约占全身淋巴的四分之一。",
+			"to": "注入右静脉角，即右颈内静脉与右锁骨下静脉汇合处。这三条淋巴干常分别注入静脉，此时右淋巴导管只有约一厘米长，或者根本没有。",
+			"injury": "此处画成右静脉角处的一段短管；Z-Anatomy 模型中没有它。"
+		},
+		"lumbar_trunks": {
+			"receives": "主动脉外侧淋巴结和腔静脉外侧（腰）淋巴结：双腿、盆部、肾、肾上腺、睾丸或卵巢以及腹壁深部，这些淋巴已先经腹股沟、髂和腰淋巴结链过滤。",
+			"to": "乳糜池；左腰干从主动脉后方越过，到达乳糜池。",
+			"injury": "此处从最下方的腰淋巴结画到乳糜池；Z-Anatomy 模型中没有淋巴管。"
+		},
+		"intestinal_trunk": {
+			"receives": "主动脉前淋巴结（腹腔淋巴结、肠系膜上淋巴结和肠系膜下淋巴结）：胃、肠、肝、脾和胰。进食油腻的一餐后，其中流动着白色的乳糜（小肠乳糜管吸收的脂肪）。",
+			"to": "乳糜池。",
+			"injury": "通常为一条，有时有数条。此处从腹腔淋巴结画到乳糜池；Z-Anatomy 模型中没有淋巴管。"
+		},
+		"occipital": {
+			"receives": "头皮的后部。",
+			"to": "颈深淋巴结链（上部，经副神经淋巴结）。",
+			"injury": "头皮感染（头虱、脓疱疮）和风疹（德国麻疹）时肿大，在风疹中是典型征象。"
+		},
+		"mastoid": {
+			"receives": "耳后和耳上方的头皮、外耳背面和外耳道。",
+			"to": "颈深淋巴结链。",
+			"injury": "又称耳后淋巴结；风疹（德国麻疹）和头皮感染时在耳后肿大。"
+		},
+		"parotid": {
+			"receives": "前额和颞部、眼睑和结膜、外耳、鼻根和面颊；深部的还接收外耳道、中耳和腮腺本身的淋巴。",
+			"to": "颈深淋巴结链，主要是颈二腹肌淋巴结所在的区域。",
+			"injury": "耳前淋巴结肿大伴眼红，提示病毒性或衣原体性结膜炎。腮腺淋巴结中的癌常是从头皮或面部的皮肤癌扩散而来。"
+		},
+		"sup_parotid": {
+			"receives": "前额、颞部、眼睑、外耳和鼻侧。",
+			"to": "腮腺深淋巴结和颈深淋巴结链。"
+		},
+		"preauricular": {
+			"receives": "眼睑、结膜、颞部和外耳前部。",
+			"to": "颈深淋巴结链。"
+		},
+		"infraauricular": {
+			"receives": "耳垂、腮腺和面颊。",
+			"to": "颈深淋巴结链。"
+		},
+		"intraparotid": {
+			"receives": "腮腺、外耳道、中耳和眼睑。",
+			"to": "颈深淋巴结链。"
+		},
+		"facial": {
+			"receives": "眼睑、鼻、面颊、嘴唇以及颊部和牙龈的黏膜。",
+			"to": "下颌下淋巴结。",
+			"injury": "沿面静脉分布的细小、不恒定的淋巴结；颊肌淋巴结和下颌淋巴结在牙齿或皮肤感染引起炎症时可以摸到。"
+		},
+		"nasolabial": {
+			"receives": "鼻侧和上唇。",
+			"to": "下颌下淋巴结。"
+		},
+		"buccinator": {
+			"receives": "面颊及其内面的黏膜。",
+			"to": "下颌下淋巴结。"
+		},
+		"mandibular": {
+			"receives": "面颊、嘴唇和牙龈。",
+			"to": "下颌下淋巴结。"
+		},
+		"submental": {
+			"receives": "颏部、下唇中部、舌尖、口底和下切牙。",
+			"to": "下颌下淋巴结和颈深淋巴结链的颈肩胛舌骨肌淋巴结。",
+			"injury": "颈部 IA 区。检查唇癌和舌尖癌时要查看；下前牙感染时肿大。"
+		},
+		"submandibular": {
+			"receives": "经面淋巴结接收面部的淋巴，以及鼻和鼻窦、面颊、上唇和下唇两侧、牙龈和大部分牙齿、舌前三分之二的两侧、口底和下颌下腺本身的淋巴。",
+			"to": "颈深淋巴结链（颈二腹肌淋巴结和颈肩胛舌骨肌淋巴结）。",
+			"injury": "IB 区。牙齿感染时最常肿大的淋巴结；质硬的可能是口腔癌的征象。"
+		},
+		"superficial_cervical": {
+			"receives": "颈部皮肤、耳垂和腮腺区。",
+			"to": "颈深淋巴结链。",
+			"injury": "就在皮下：前组沿颈前静脉分布，外侧组沿胸锁乳突肌表面的颈外静脉分布，在那里很容易摸到。"
+		},
+		"sup_ant_cervical": {
+			"receives": "颈前部的皮肤。",
+			"to": "颈深淋巴结链和颈前深淋巴结。"
+		},
+		"sup_lat_cervical": {
+			"receives": "耳垂、腮腺区和胸锁乳突肌表面的皮肤。",
+			"to": "颈深淋巴结链。"
+		},
+		"deep_ant_cervical": {
+			"receives": "喉、甲状腺、气管和食管上段。",
+			"to": "颈深淋巴结链；最下方的也注入纵隔淋巴结。",
+			"injury": "VI 区，即中央区。气管前和气管旁（喉返神经旁）淋巴结是甲状腺癌的第一站，常与甲状腺一起切除；位于环甲膜上的 Delphian 淋巴结（喉前淋巴结）肿大，可能是甲状腺癌或喉癌的征象。"
+		},
+		"pretracheal": {
+			"receives": "甲状腺、喉和气管。",
+			"to": "颈深淋巴结链和纵隔淋巴结。"
+		},
+		"thyroid_nodes": {
+			"receives": "甲状腺。",
+			"to": "颈深淋巴结链。"
+		},
+		"paratracheal_c": {
+			"receives": "甲状腺、气管、喉和食管。",
+			"to": "颈深淋巴结链和纵隔淋巴结。"
+		},
+		"deep_cervical": {
+			"receives": "头颈部的所有其他淋巴结。有些器官也直接引流到这里：扁桃体、舌、咽和鼻引流到上组；甲状腺、喉、气管和头皮后部引流到下组。",
+			"to": "颈干，左侧汇入胸导管，右侧汇入右淋巴导管（或直接注入静脉角）。",
+			"injury": "II–IV 区，在胸锁乳突肌深面沿颈内静脉分布：颈清扫术切除的就是这条淋巴结链。颈二腹肌淋巴结（II 区）在扁桃体炎和舌癌时肿大；颈肩胛舌骨肌淋巴结（III/IV 区）在舌尖癌时肿大。"
+		},
+		"jugulodigastric": {
+			"receives": "腭扁桃体、舌后部和咽，以及经下颌下淋巴结转来的面部和口腔的淋巴。",
+			"to": "沿颈深淋巴结链向下，到达颈干。",
+			"injury": "即“扁桃体淋巴结”，位于下颌角稍下方、二腹肌后腹越过颈内静脉处：颈部最大的淋巴结之一，也是咽喉痛时肿大的那个。"
+		},
+		"lat_sup_jugular": {
+			"receives": "腮腺、枕、乳突和咽后淋巴结；鼻、咽和耳。",
+			"to": "颈深下淋巴结。"
+		},
+		"inf_deep_lat_cervical": {
+			"receives": "颈深上淋巴结，喉、甲状腺和气管，并经颈肩胛舌骨肌淋巴结接收舌的淋巴。",
+			"to": "颈干。",
+			"injury": "锁骨上（斜角肌）淋巴结属于这一组。颈肩胛舌骨肌淋巴结位于肩胛舌骨肌越过颈内静脉处。"
+		},
+		"ant_inf_jugular": {
+			"receives": "甲状腺、喉和颈深上淋巴结。",
+			"to": "颈干。"
+		},
+		"supraclavicular": {
+			"receives": "颈深淋巴结链下部和腋尖淋巴结。左侧的位于胸导管末端，因此来自腹部和胸部的淋巴可以到达这里。",
+			"to": "颈干和锁骨下干，注入静脉角。",
+			"injury": "IV 区和 V 区。左锁骨上淋巴结肿大（魏尔啸淋巴结；Troisier 征）可能是胃癌或其他腹部癌症经胸导管向上扩散的第一个征象；右侧的肿大则更多提示肺癌或食管癌。"
+		},
+		"retropharyngeal": {
+			"receives": "鼻咽、鼻腔后部和鼻窦、咽鼓管和中耳、软腭和咽上部。",
+			"to": "颈深淋巴结链上部。",
+			"injury": "位于咽与椎前筋膜之间、C1–C3 前方。幼儿在咽喉感染后，这些淋巴结可形成脓肿（咽后脓肿：颈部僵硬、流口水、咽后壁隆起）；它们随年龄增长而萎缩，因此成人很少发生。"
+		},
+		"parasternal": {
+			"receives": "乳房内侧部、前胸壁和上腹壁、肝的上面和膈。",
+			"to": "支气管纵隔干，再注入胸导管或右淋巴导管。",
+			"injury": "又称内乳淋巴结：胸骨旁每个肋间隙有一两个，沿胸廓内血管分布。乳房内侧象限的癌可扩散到这里，而体检时摸不到这些淋巴结。"
+		},
+		"intercostal": {
+			"receives": "胸壁的后部和侧部以及壁胸膜。",
+			"to": "上部的注入胸导管（左侧）或右淋巴导管（右侧）；下部的向下注入乳糜池。",
+			"injury": "位于椎骨旁的肋头处。"
+		},
+		"parietal_thoracic": {
+			"receives": "胸壁、膈和壁胸膜。",
+			"to": "支气管纵隔干和胸导管。"
+		},
+		"prevertebral": {
+			"receives": "脊柱和胸壁后部。",
+			"to": "胸导管。"
+		},
+		"diaphragmatic": {
+			"receives": "膈、心包、肝的上面和下部胸膜。",
+			"to": "胸骨旁、纵隔和腰淋巴结。",
+			"injury": "膈上淋巴结在膈的胸腔面分为三群；膈下淋巴结在膈的下方沿膈下动脉分布。"
+		},
+		"sup_diaphragmatic": {
+			"receives": "膈、心包和肝的上面。",
+			"to": "胸骨旁淋巴结和纵隔淋巴结。"
+		},
+		"inf_diaphragmatic": {
+			"receives": "膈的下面和肝的后部。",
+			"to": "腰（主动脉外侧）淋巴结。"
+		},
+		"mediastinal": {
+			"receives": "心和心包、胸腺、食管、气管，并经气管支气管淋巴结接收肺的淋巴。",
+			"to": "支气管纵隔干，左侧注入胸导管，右侧注入右淋巴导管。",
+			"injury": "胸部 CT 分期时评估的淋巴结（国际肺癌淋巴结分区图中的第1–9组）。在肺癌、淋巴瘤、结节病和结核时肿大；可压迫喉返神经（声音嘶哑）或上腔静脉。"
+		},
+		"brachiocephalic_n": {
+			"receives": "胸腺、甲状腺、心包和心的前部。",
+			"to": "支气管纵隔干。"
+		},
+		"prepericardial": {
+			"receives": "心包前部和膈。",
+			"to": "头臂淋巴结和胸骨旁淋巴结。"
+		},
+		"lat_pericardial": {
+			"receives": "心包两侧和膈。",
+			"to": "头臂淋巴结和气管支气管淋巴结。"
+		},
+		"paratracheal_t": {
+			"receives": "气管支气管淋巴结、气管和食管。",
+			"to": "支气管纵隔干。",
+			"injury": "肺癌分区图中的第2组和第4组，在支气管内超声（EBUS）支气管镜检查中用针穿过气道壁取样。"
+		},
+		"juxtaoesophageal": {
+			"receives": "食管和心包后部。",
+			"to": "胸导管和气管支气管淋巴结。",
+			"injury": "食管癌沿这条淋巴结链向两个方向扩散，到达颈部和腹腔淋巴结。"
+		},
+		"lig_arteriosum_n": {
+			"receives": "主动脉弓区域和左肺。",
+			"to": "左侧气管旁淋巴结。",
+			"injury": "肺癌分区图中的第5组（主肺动脉窗）；这里的癌可损伤勾绕主动脉弓下方的左喉返神经（声音嘶哑）。"
+		},
+		"azygos_arch_n": {
+			"receives": "右肺和气管。",
+			"to": "右侧气管旁淋巴结。",
+			"injury": "位于奇静脉弓处的右侧气管旁（4R 组）淋巴结；即肿大时在 X 线片上出现于右侧气管支气管角的“奇静脉淋巴结”。"
+		},
+		"tracheobronchial": {
+			"receives": "经肺内淋巴结和支气管肺（肺门）淋巴结接收肺的淋巴，以及支气管、气管、心和食管的淋巴。",
+			"to": "气管旁淋巴结和支气管纵隔干。",
+			"injury": "胸部 X 线片和 CT 上看到的肺门和隆突淋巴结：结节病和淋巴瘤时双侧肿大，肺癌和结核时单侧肿大。城市居民和吸烟者的这些淋巴结因积存碳末而发黑。"
+		},
+		"sup_tracheobronchial": {
+			"receives": "支气管肺（肺门）淋巴结和支气管。",
+			"to": "气管旁淋巴结。",
+			"injury": "肺癌分区图中的第10组和第4组：位于气管与左右主支气管之间的夹角内。"
+		},
+		"inf_tracheobronchial": {
+			"receives": "双肺、气管下段、食管和心。",
+			"to": "大部分注入右侧气管旁淋巴结，因此左肺下部的淋巴会越过到右侧。",
+			"injury": "气管分叉下方的隆突下（第7组）淋巴结，在支气管镜检查时用针取样；肿大时会在 X 线片上使分叉的夹角变宽。"
+		},
+		"intrapulmonary": {
+			"receives": "肺组织和肺段支气管。",
+			"to": "肺根处的支气管肺（肺门）淋巴结，然后是气管支气管淋巴结。",
+			"injury": "沿肺内的支气管分布（第11–14组）。从城市空气和烟雾中吸入的碳末最终沉积在这里，所以尸检时成人肺中可见发黑的淋巴结。"
+		},
+		"lumbar": {
+			"receives": "髂总淋巴结（因此包括双腿和盆部）、肾、肾上腺、睾丸或卵巢、输卵管和子宫底，以及腹壁的后壁和侧壁。",
+			"to": "左、右腰干，注入乳糜池。",
+			"injury": "睾丸癌分期时在 CT 上评估的主动脉旁和腔静脉旁淋巴结；睾丸癌会扩散到这里，而不是腹股沟，因为睾丸是带着它的血管从腰部下降的。分为三条链：右侧（腔静脉）、中间和左侧（主动脉）。"
+		},
+		"precaval": {
+			"receives": "盆部右侧、右肾以及右侧睾丸或卵巢。",
+			"to": "右腰干。"
+		},
+		"lat_caval": {
+			"receives": "右侧髂总淋巴结，右肾、右肾上腺以及右侧睾丸或卵巢。",
+			"to": "右腰干。"
+		},
+		"retrocaval": {
+			"receives": "腹后壁右侧和右侧髂总淋巴结。",
+			"to": "右腰干。"
+		},
+		"intermediate_lumbar": {
+			"receives": "来自两侧的淋巴，在右侧（腔静脉）链与左侧（主动脉）链之间交叉往来。",
+			"to": "左右两条腰干。",
+			"injury": "即“主动脉腔静脉间”淋巴结，右侧睾丸癌的第一站。"
+		},
+		"preaortic": {
+			"receives": "腹腔淋巴结、肠系膜上淋巴结和肠系膜下淋巴结：从胃到直肠上段的消化道，以及肝、脾和胰。",
+			"to": "肠干。"
+		},
+		"lat_aortic": {
+			"receives": "左侧髂总淋巴结，左肾、左肾上腺以及左侧睾丸或卵巢，还有腹后壁左侧。",
+			"to": "左腰干。",
+			"injury": "左侧睾丸癌的第一站，位于左肾静脉水平，即睾丸静脉的汇入处。"
+		},
+		"retroaortic": {
+			"receives": "腹后壁。",
+			"to": "左腰干。"
+		},
+		"inf_epigastric_n": {
+			"receives": "腹壁下血管周围的下前腹壁。",
+			"to": "髂外淋巴结。"
+		},
+		"coeliac": {
+			"receives": "胃（经胃淋巴结）、肝和胆囊（肝淋巴结）、脾和胰（脾淋巴结和胰淋巴结），以及十二指肠第一段。",
+			"to": "肠干，注入乳糜池。",
+			"injury": "位于 T12 水平的腹腔干周围：前肠的最后一道过滤，胃癌和胰腺癌分期时要检查。它们的淋巴最终到达胸导管，这就是胃癌可以出现在左锁骨上（魏尔啸）淋巴结的原因。"
+		},
+		"gastric": {
+			"receives": "胃：胃小弯引流到胃左和胃右淋巴结，胃大弯引流到胃网膜淋巴结，幽门引流到幽门淋巴结。",
+			"to": "腹腔淋巴结。",
+			"injury": "胃癌最先扩散到这些淋巴结。外科医生把它们编号为“站”（日本的分类系统），并与胃一起切除。"
+		},
+		"right_gastric_n": {
+			"receives": "胃小弯的幽门部。",
+			"to": "肝淋巴结和腹腔淋巴结。"
+		},
+		"right_gastroomental_n": {
+			"receives": "胃大弯的右半和大网膜。",
+			"to": "幽门淋巴结和腹腔淋巴结。"
+		},
+		"pyloric": {
+			"receives": "幽门、十二指肠第一段和胰头。",
+			"to": "肝淋巴结和腹腔淋巴结。"
+		},
+		"pancreatic": {
+			"receives": "胰，并经胰十二指肠淋巴结接收十二指肠的淋巴。",
+			"to": "腹腔淋巴结和肠系膜上淋巴结。",
+			"injury": "胰腺癌在被发现时常已到达这些淋巴结，这是它如此难以治愈的原因之一。"
+		},
+		"sup_pancreatic": {
+			"receives": "胰体、胰尾和胃上部。",
+			"to": "腹腔淋巴结。"
+		},
+		"inf_pancreatic": {
+			"receives": "胰下部和十二指肠。",
+			"to": "肠系膜上淋巴结。"
+		},
+		"sup_pancreaticoduodenal": {
+			"receives": "胰头和十二指肠。",
+			"to": "肝淋巴结和腹腔淋巴结。"
+		},
+		"splenic_n": {
+			"receives": "脾、胰尾和胃底。",
+			"to": "沿脾动脉注入腹腔淋巴结。"
+		},
+		"cystic": {
+			"receives": "胆囊。",
+			"to": "肝淋巴结和腹腔淋巴结。",
+			"injury": "胆囊三角（Calot 三角）中的一个标志：胆囊动脉紧挨着它走行，所以外科医生在切除胆囊时会寻找它。又称伦德淋巴结或 Mascagni 淋巴结。"
+		},
+		"sma_nodes": {
+			"receives": "空肠、回肠、盲肠、阑尾、升结肠和大部分横结肠，分为三层：紧靠肠管的肠旁淋巴结、沿动脉分布的中间淋巴结，以及动脉根部的中央淋巴结。",
+			"to": "腹腔淋巴结、主动脉前淋巴结和肠干。",
+			"injury": "肠系膜内约有 100–200 个淋巴结。肠系膜淋巴结炎（儿童病毒感染后回结肠淋巴结肿大）的表现可能与阑尾炎相似。结肠癌的分期取决于其中有多少个淋巴结含有癌，所以癌症手术会把肠系膜连同肠管一起切除。"
+		},
+		"central_sma": {
+			"receives": "所有其他肠系膜上淋巴结。",
+			"to": "主动脉前淋巴结和肠干。"
+		},
+		"juxtaintestinal": {
+			"receives": "空肠和回肠。",
+			"to": "沿动脉分布的中间淋巴结，然后是中央淋巴结。"
+		},
+		"ileocolic": {
+			"receives": "回肠末端、盲肠和阑尾。",
+			"to": "肠系膜上中央淋巴结。",
+			"injury": "在肠系膜淋巴结炎和回肠末端克罗恩病中肿大的一组。"
+		},
+		"precaecal": {
+			"receives": "盲肠。",
+			"to": "回结肠淋巴结。"
+		},
+		"retrocaecal": {
+			"receives": "盲肠和盲肠后位阑尾。",
+			"to": "回结肠淋巴结。"
+		},
+		"appendicular": {
+			"receives": "阑尾。",
+			"to": "回结肠淋巴结。"
+		},
+		"right_colic_n": {
+			"receives": "升结肠。",
+			"to": "肠系膜上中央淋巴结。"
+		},
+		"middle_colic_n": {
+			"receives": "横结肠。",
+			"to": "肠系膜上中央淋巴结。"
+		},
+		"paracolic_sma": {
+			"receives": "升结肠和横结肠，沿其内侧缘。",
+			"to": "右结肠淋巴结和中结肠淋巴结。"
+		},
+		"ima_nodes": {
+			"receives": "横结肠左侧三分之一、降结肠、乙状结肠和直肠上段。",
+			"to": "肠系膜下动脉根部的主动脉前淋巴结，然后是肠干。",
+			"injury": "左半结肠癌和直肠癌沿这些淋巴结扩散。位于动脉起点的顶端淋巴结位置最高；癌转移到这里意味着预后更差。"
+		},
+		"left_colic_n": {
+			"receives": "降结肠和横结肠的左侧部分。",
+			"to": "动脉根部的肠系膜下淋巴结。"
+		},
+		"sigmoid_n": {
+			"receives": "乙状结肠。",
+			"to": "动脉根部的肠系膜下淋巴结。"
+		},
+		"common_iliac": {
+			"receives": "髂外和髂内淋巴结：双腿、盆腔器官、会阴和下腹壁。",
+			"to": "腰淋巴结（主动脉外侧和腔静脉外侧淋巴结）。",
+			"injury": "进入腰（主动脉旁）淋巴结链之前的最后一个盆部站点；在宫颈癌、膀胱癌或前列腺癌手术中常被切除。"
+		},
+		"medial_common_iliac": {
+			"receives": "髂内淋巴结和盆腔器官。",
+			"to": "腰淋巴结。"
+		},
+		"lateral_common_iliac": {
+			"receives": "髂外淋巴结，因此包括下肢和下腹壁。",
+			"to": "腰淋巴结。"
+		},
+		"intermediate_common_iliac": {
+			"receives": "髂外和髂内淋巴结。",
+			"to": "腰淋巴结。"
+		},
+		"subaortic": {
+			"receives": "两侧的髂总内侧淋巴结链和直肠。",
+			"to": "腰淋巴结。",
+			"injury": "位于骶岬上、主动脉分叉下方的淋巴结。"
+		},
+		"median_sacral_n": {
+			"receives": "盆腔后壁和直肠。",
+			"to": "主动脉下淋巴结和髂总淋巴结。"
+		},
+		"external_iliac": {
+			"receives": "腹股沟深淋巴结（因此包括整个下肢）、下腹壁、膀胱、前列腺或子宫颈和阴道上部，以及阴茎头或阴蒂头。",
+			"to": "髂总淋巴结。",
+			"injury": "沿髂外血管分为三条链：内侧、中间和外侧。膀胱癌、前列腺癌和宫颈癌会扩散到这里；闭孔淋巴结是前列腺癌和膀胱癌最先到达的淋巴结之一。"
+		},
+		"medial_external_iliac": {
+			"receives": "腹股沟深淋巴结、膀胱、前列腺、子宫颈以及阴茎头或阴蒂头。",
+			"to": "髂总淋巴结。"
+		},
+		"intermediate_external_iliac": {
+			"receives": "腹股沟深淋巴结和下腹壁。",
+			"to": "髂总淋巴结。"
+		},
+		"lacunar": {
+			"receives": "来自腹股沟深淋巴结、正从腹股沟韧带下方经过的淋巴。",
+			"to": "髂外淋巴结链。",
+			"injury": "位于股管内的内侧腔隙淋巴结常被视为克洛凯（Rosenmüller）淋巴结；它肿大时可能被误认为股疝。"
+		},
+		"obturator": {
+			"receives": "膀胱、前列腺、子宫颈和阴道上部。",
+			"to": "髂外和髂内淋巴结。",
+			"injury": "在盆侧壁上沿闭孔神经分布：前列腺癌和膀胱癌的前哨区域，在盆腔淋巴结清扫术中切除。"
+		},
+		"internal_iliac": {
+			"receives": "盆腔器官（膀胱、前列腺或子宫和阴道、直肠）、会阴深部，经臀淋巴结接收臀部的淋巴，以及大腿后部。",
+			"to": "髂总淋巴结。",
+			"injury": "围绕髂内动脉及其分支分布。直肠癌、宫颈癌和前列腺癌会扩散到这里。"
+		},
+		"sup_gluteal_n": {
+			"receives": "臀部和髋部后面，沿臀上血管。",
+			"to": "髂内和髂总淋巴结。"
+		},
+		"inf_gluteal_n": {
+			"receives": "臀部下份、大腿后部和会阴深部。",
+			"to": "髂内淋巴结。"
+		},
+		"lat_sacral_n": {
+			"receives": "盆腔后壁、直肠以及前列腺或子宫颈。",
+			"to": "髂内和髂总淋巴结。"
+		},
+		"visceral_pelvic": {
+			"receives": "膀胱（膀胱旁淋巴结）和直肠（直肠旁淋巴结）。",
+			"to": "髂内和髂外淋巴结。",
+			"injury": "器官旁脂肪中的小淋巴结，是膀胱癌和直肠癌最先到达的淋巴结。"
+		},
+		"prevesical": {
+			"receives": "膀胱前部。",
+			"to": "髂外淋巴结。"
+		},
+		"postvesical": {
+			"receives": "膀胱后部、精囊和前列腺。",
+			"to": "髂内淋巴结。"
+		},
+		"lat_vesical": {
+			"receives": "膀胱两侧。",
+			"to": "髂外和髂内淋巴结。"
+		},
+		"pararectal": {
+			"receives": "直肠和肛管上部。",
+			"to": "肠系膜下淋巴结（直肠上段）和髂内淋巴结（直肠下段）。",
+			"injury": "位于直肠系膜内，所以直肠癌手术会切除整个直肠系膜，把它们一并切除（全直肠系膜切除术）。"
+		},
+		"axillary": {
+			"receives": "上肢和手（外侧群）、乳房和前胸壁（前群）、背部和肩部（后群）；中央群和尖群收集其他三群的淋巴。",
+			"to": "锁骨下干，左侧注入胸导管，右侧注入右淋巴导管或静脉角。",
+			"injury": "腋窝内有二三十个淋巴结，乳腺癌时要检查并活检。外科医生把它们分为三级：I 级在胸小肌外侧，II 级在其后方，III 级（尖群）在其内侧。切除后可能导致手臂肿胀（淋巴水肿）。"
+		},
+		"apical_axillary": {
+			"receives": "所有其他腋淋巴结群、锁骨下淋巴结和乳房上部。",
+			"to": "锁骨下干。",
+			"injury": "III 级，位于腋窝顶部、胸小肌内侧。"
+		},
+		"central_axillary": {
+			"receives": "外侧群、前群和后群。",
+			"to": "腋尖淋巴结。",
+			"injury": "位于腋窝脂肪中，紧贴胸壁：体检时最容易摸到的淋巴结；位于胸小肌后方时属 II 级。"
+		},
+		"lateral_axillary": {
+			"receives": "几乎整个上肢（其深部淋巴和贵要静脉一侧），沿头静脉的那一条带除外。",
+			"to": "腋中央淋巴结和腋尖淋巴结。",
+			"injury": "又称肱淋巴结群，位于腋静脉后方；I 级。"
+		},
+		"anterior_axillary": {
+			"receives": "乳房（其大部分淋巴）以及躯干前面和侧面直到脐的皮肤和肌肉。",
+			"to": "腋中央淋巴结和腋尖淋巴结。",
+			"injury": "胸肌淋巴结群，在胸小肌下缘沿胸外侧血管分布：大多数乳腺癌的第一站（前哨）淋巴结；I 级。"
+		},
+		"posterior_axillary": {
+			"receives": "背部直到髂嵴的皮肤和肌肉，以及肩部后面。",
+			"to": "腋中央淋巴结和腋尖淋巴结。",
+			"injury": "肩胛下淋巴结群，在腋窝后部沿肩胛下血管分布；胸背神经在它们之间穿行，切除这些淋巴结时有受损的风险。"
+		},
+		"interpectoral": {
+			"receives": "乳房和胸肌。",
+			"to": "腋尖淋巴结。",
+			"injury": "即罗特淋巴结，位于胸大肌与胸小肌之间：一到四个小淋巴结，乳腺癌手术中可将其切除。"
+		},
+		"infraclavicular": {
+			"receives": "手和前臂拇指侧沿头静脉的淋巴，以及乳房上部。",
+			"to": "腋尖淋巴结和锁骨下干。",
+			"injury": "即三角胸肌淋巴结，位于三角肌与胸大肌之间的沟内、头静脉转入深部处；这是一条来自拇指侧、绕过腋窝下部淋巴结的通路。"
+		},
+		"brachial": {
+			"receives": "沿肱血管的前臂和上臂深部。",
+			"to": "腋外侧淋巴结。"
+		},
+		"cubital": {
+			"receives": "沿贵要静脉的手和前臂小指侧（滑车上淋巴结），以及沿肱动脉的前臂深部（肘淋巴结）。",
+			"to": "腋外侧淋巴结和腋中央淋巴结。",
+			"injury": "手部感染以及结节病、梅毒和淋巴瘤时，可在内上髁上方摸到（“内上髁淋巴结”）。"
+		},
+		"cubital_n": {
+			"receives": "沿肱血管的前臂深部。",
+			"to": "腋外侧淋巴结。"
+		},
+		"supratrochlear": {
+			"receives": "沿贵要静脉的手和前臂小指侧。",
+			"to": "腋外侧淋巴结。",
+			"injury": "即“内上髁淋巴结”，位于内上髁上方几厘米处：手部感染和某些全身性疾病时肿大。"
+		},
+		"superficial_inguinal": {
+			"receives": "整个下肢的皮肤（足跟和足外侧除外）、臀部、脐以下的下腹壁、会阴和肛门、阴囊或外阴、阴茎（阴茎头除外）和阴道下部；还有沿子宫圆韧带而来的部分子宫底的淋巴。",
+			"to": "腹股沟深淋巴结和髂外淋巴结。",
+			"injury": "腹股沟皮下的十到二十个淋巴结：水平组位于腹股沟韧带下方，垂直组沿大隐静脉分布。它们在下肢、足部和生殖器感染时，以及外阴癌、肛门癌和阴茎癌时肿大；质硬的淋巴结可能是下肢黑色素瘤的转移。"
+		},
+		"superomedial_inguinal": {
+			"receives": "外生殖器、会阴、肛门和下腹壁。",
+			"to": "腹股沟深淋巴结和髂外淋巴结。"
+		},
+		"superolateral_inguinal": {
+			"receives": "臀部和下腹壁侧部。",
+			"to": "腹股沟深淋巴结和髂外淋巴结。"
+		},
+		"inferior_inguinal": {
+			"receives": "沿大隐静脉的下肢皮肤。",
+			"to": "腹股沟深淋巴结。"
+		},
+		"deep_inguinal": {
+			"receives": "腹股沟浅淋巴结、沿股血管上行的下肢深部淋巴（来自腘淋巴结），以及阴茎头或阴蒂头。",
+			"to": "髂外淋巴结。",
+			"injury": "股静脉内侧的一到三个淋巴结。最高的一个（克洛凯淋巴结）位于股管内；它肿大时可能被误认为股疝，反之亦然。"
+		},
+		"proximal_deep_inguinal": {
+			"receives": "其他腹股沟深淋巴结和腹股沟浅淋巴结。",
+			"to": "髂外淋巴结。",
+			"injury": "克洛凯（Rosenmüller）淋巴结，位于腹股沟韧带稍下方的股管内。"
+		},
+		"intermediate_deep_inguinal": {
+			"receives": "腘淋巴结（沿股静脉上行的下肢深部淋巴）和腹股沟浅淋巴结。",
+			"to": "腹股沟深近侧淋巴结和髂外淋巴结。"
+		},
+		"popliteal": {
+			"receives": "沿小隐静脉的足跟和足外侧（浅淋巴结）、膝关节，以及沿胫血管的小腿深部淋巴（深淋巴结）。",
+			"to": "沿股血管注入腹股沟深淋巴结。",
+			"injury": "膝后脂肪中约六个小淋巴结，很少能摸到。足跟或足外侧的感染会先到达这里，再到腹股沟。"
+		},
+		"sup_popliteal": {
+			"receives": "沿小隐静脉的足跟和足外侧。",
+			"to": "腘深淋巴结。"
+		},
+		"deep_popliteal": {
+			"receives": "沿胫前和胫后血管的小腿深部、膝关节，以及腘浅淋巴结。",
+			"to": "沿股静脉注入腹股沟深淋巴结。"
+		},
+		"leg_nodes": {
+			"receives": "沿胫前、胫后和腓血管的小腿深部肌肉和骨。",
+			"to": "腘深淋巴结。",
+			"injury": "单个、细小、不恒定的淋巴结。"
+		},
+		"ant_tibial_n": {
+			"receives": "小腿前骨筋膜室。",
+			"to": "腘深淋巴结。",
+			"injury": "位于骨间膜上，紧邻胫前血管；常常缺如。"
+		},
+		"post_tibial_n": {
+			"receives": "小腿后部。",
+			"to": "腘深淋巴结。"
+		},
+		"fibular_n": {
+			"receives": "沿腓血管的小腿外侧。",
+			"to": "腘深淋巴结。"
+		}
+	}
+}

@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "3D অঙ্গ। ঘোরাতে টানুন, জুম করতে স্ক্রল বা পিঞ্চ করুন, বেছে নিতে কোনো অঙ্গে ক্লিক করুন।",
+		"rail_aria": "অঙ্গতন্ত্র",
+		"loading_name": "অঙ্গ",
+		"sub": "শরীরের প্রতিটি অঙ্গ শিখুন",
+		"review_hint": "নাম দেখতে যেকোনো অঙ্গে ক্লিক করুন।",
+		"voice_title": "ভয়েস কমান্ড (V), শুধু ইংরেজিতে। একটি অংশের নাম বলুন, যেমন “head”, “chest”, “abdomen”, “pelvis” বা “whole body”।",
+		"body": "শরীর",
+		"body_m": "পুরুষ",
+		"body_f": "নারী",
+		"body_m_title": "পুরুষের প্রজনন অঙ্গ আর urethra (G)",
+		"body_f_title": "নারীর প্রজনন অঙ্গ (G)",
+		"layer_2": "গভীর",
+		"layer_1_title": "প্রতিটি অঙ্গ (L)",
+		"layer_2_title": "বাইরের অঙ্গগুলো (ফুসফুস, যকৃৎ, পাকস্থলী, ক্ষুদ্রান্ত্র, colon) লুকিয়ে দেখুন তাদের পেছনে কী আছে (L)",
+		"xray_title": "অঙ্গের ভেতর দিয়ে দেখুন আর পেছনের অঙ্গে ক্লিক করুন (X)",
+		"peel_title": "কোনো অঙ্গ লুকিয়ে তার পেছনে কী আছে দেখতে তাতে ক্লিক করুন। Shift-ক্লিকেও একই হয়।",
+		"bones_title": "অঙ্গের চারপাশের কঙ্কাল দেখান বা লুকান (B)",
+		"view_hint_narrow": "জুম শুধু ক্যামেরা সরায়; কুইজ চলতে থাকে। গভীর বাইরের অঙ্গ লুকায়। এক্স-রে দিয়ে অন্য অঙ্গের পেছনের অঙ্গে চাপ দিতে পারেন। লুকানোর মোড যে অঙ্গে চাপ দেন সেটি লুকায়।",
+		"bones": "অঙ্গ",
+		"set_names": "প্রধান {n}",
+		"set_all": "সব {n}",
+		"set_hint_names": "পাঁচটি তন্ত্র জুড়ে যে {n}টি অঙ্গ শারীরস্থানের প্রাথমিক কোর্সে জানতে হয়।",
+		"set_hint_all": "মডেলের প্রতিটি অংশ, মোট {n}টি: ফুসফুস আর যকৃতের lobes, pharynx, pituitary আর penis-এর অংশ, cervix, আর আরও অনেক কিছু।",
+		"find_bone": "অঙ্গ খুঁজুন",
+		"search_ph": "যেমন liver, windpipe, adrenal",
+		"credit": "3D মডেল: {za}, {bp}-এর ভিত্তিতে © The Database Center for Life Science, {cc}; নারীর শ্রোণির অঙ্গ {hra} থেকে, {ccby}। নির্মাতা @samplesize_1।",
+		"what_all": "সব সেটে যাওয়া",
+		"what_names": "প্রধান সেটে যাওয়া",
+		"what_body": "{body} শরীরে যাওয়া",
+		"ctx_bone": "এটি কঙ্কালের অংশ, অঙ্গ নয়। Bone Atlas-এ সব 206টি হাড় আছে।",
+		"ctx_heart": "এটি হৃৎপিণ্ড। এটি এই অ্যাটলাসে নেই; Heart Atlas আলাদা।",
+		"ctx_muscle": "এটি diaphragm, বুক আর পেটের মাঝে শ্বাস নেওয়ার পেশি। Muscle Atlas-এ এটি আছে।",
+		"ctx_other": "এটি অঙ্গগুলোর একটি নয়।",
+		"thats_the_reveal": "এটি {name}। জ্বলজ্বলে অঙ্গে ক্লিক করুন।",
+		"show_hidden": {
+			"one": "লুকানো {n}টি অঙ্গ দেখান",
+			"other": "লুকানো {n}টি অঙ্গ দেখান"
+		},
+		"voice_listening": "শুনছি… বলুন “head”, “chest”, “abdomen”, “pelvis”, “whole body”",
+		"study_meta": "{n}-এর মধ্যে {i} · এগোতে ← →, বা যেকোনো অঙ্গে ক্লিক করুন",
+		"no_bones": "এই বাছাইয়ে কোনো অঙ্গ নেই",
+		"reveal_eyebrow": "এই যে। জ্বলজ্বলে অঙ্গে ক্লিক করুন",
+		"whole_body": "সব তন্ত্র",
+		"hint_study": "তীর দিয়ে প্রতিটি অঙ্গ পার হন, বা নাম আর কাজ দেখতে যেকোনো অঙ্গে ক্লিক করুন। কোনো স্কোর নেই।",
+		"hint_practice": "প্রতিটি অঙ্গ খুঁজুন। ভুলগুলো কয়েকটি প্রশ্ন পরে ফিরে আসে যতক্ষণ না ঠিক হয়।",
+		"hint_test": "প্রতিটি অঙ্গ একবার, সময় ধরে, সাহায্য ছাড়া। আপনার সেরা স্কোর এই ব্রাউজারে রাখা হয়।",
+		"hints_hint_on": "নামের সঙ্গে প্রচলিত নামও থাকে, যেমন “Trachea (শ্বাসনালি)” আর “Uterus (জরায়ু)”।",
+		"hints_hint_off": "শুধু শারীরস্থানিক নাম, যেমন “Trachea” আর “Uterus”।",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> জুম (বামের জন্য আবার, তারপর ডান) · <kbd>Esc</kbd> বাছাই মুছুন, তারপর জুম আউট · <kbd>L</kbd> গভীর অঙ্গ · <kbd>G</kbd> পুরুষ / নারী · <kbd>V</kbd> ভয়েস · <kbd>H</kbd> ইঙ্গিত · <kbd>X</kbd> এক্স-রে · <kbd>B</kbd> হাড় · <kbd>C</kbd> পরিষ্কার দৃশ্য · <kbd>R</kbd> দৃশ্য রিসেট",
+		"peel_on": "লুকানোর মোড চালু: অঙ্গে ক্লিক করলে সেটি লুকায়।",
+		"layer_toast": [
+			"স্তর: সব অঙ্গ",
+			"স্তর: শুধু গভীর অঙ্গ"
+		],
+		"body_toast": [
+			"পুরুষের শরীর",
+			"নারীর শরীর"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (দুই নাসারন্ধ্রের মাঝের দেয়াল)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (turbinates)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (ethmoid air cells)",
+			"Ethmoid cells"
+		],
+		"nasopharynx": [
+			"Nasopharynx"
+		],
+		"oropharynx": [
+			"Oropharynx"
+		],
+		"laryngopharynx": [
+			"Laryngopharynx (hypopharynx)",
+			"Laryngopharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (কণ্ঠমণি)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (শ্বাসনালি)",
+			"Trachea"
+		],
+		"main_bronchus_r": [
+			"Right main bronchus"
+		],
+		"main_bronchus_l": [
+			"Left main bronchus"
+		],
+		"lobar_bronchi": [
+			"Lobar bronchi (secondary bronchi)",
+			"Lobar bronchi"
+		],
+		"segmental_bronchi": [
+			"Segmental bronchi (tertiary bronchi)",
+			"Segmental bronchi"
+		],
+		"lung_r_sup": [
+			"Superior lobe of right lung"
+		],
+		"lung_r_mid": [
+			"Middle lobe of right lung"
+		],
+		"lung_r_inf": [
+			"Inferior lobe of right lung"
+		],
+		"lung_l_sup": [
+			"Superior lobe of left lung"
+		],
+		"lung_l_inf": [
+			"Inferior lobe of left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (খাদ্যনালি)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (vermiform appendix)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (সিকামসহ)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver_right": [
+			"Right lobe of liver"
+		],
+		"liver_left": [
+			"Left lobe of liver"
+		],
+		"liver_quadrate": [
+			"Quadrate lobe of liver"
+		],
+		"liver_caudate": [
+			"Caudate lobe of liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (common bile duct)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"renal_pelvis_r": [
+			"Right renal pelvis"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"renal_pelvis_l": [
+			"Left renal pelvis"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (অণ্ডকোষ)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (vas deferens)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (শুক্রথলি)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"corpus_cavernosum": [
+			"Corpus cavernosum"
+		],
+		"corpus_spongiosum": [
+			"Corpus spongiosum"
+		],
+		"glans": [
+			"Glans penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (ফ্যালোপিয়ান নালি)",
+			"Uterine tubes"
+		],
+		"uterus_body": [
+			"Body of uterus"
+		],
+		"cervix": [
+			"Cervix (জরায়ুর মুখ)",
+			"Cervix of uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"adenohypophysis": [
+			"Anterior pituitary (adenohypophysis)",
+			"Adenohypophysis"
+		],
+		"neurohypophysis": [
+			"Posterior pituitary (neurohypophysis)",
+			"Neurohypophysis"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroid_sup": [
+			"Superior parathyroid glands"
+		],
+		"parathyroid_inf": [
+			"Inferior parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (suprarenal glands)",
+			"Suprarenal glands"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (দুই নাসারন্ধ্রের মাঝের দেয়াল)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (turbinates)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (ethmoid air cells)",
+			"Ethmoid cells"
+		],
+		"pharynx": [
+			"Pharynx (গলবিল)",
+			"Pharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (কণ্ঠমণি)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (শ্বাসনালি)",
+			"Trachea"
+		],
+		"bronchi": [
+			"Bronchi (শ্বাসনালির শাখা)",
+			"Bronchi"
+		],
+		"lung_r": [
+			"Right lung"
+		],
+		"lung_l": [
+			"Left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (খাদ্যনালি)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (vermiform appendix)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (সিকামসহ)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver": [
+			"Liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (common bile duct)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (অণ্ডকোষ)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (vas deferens)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (শুক্রথলি)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (ফ্যালোপিয়ান নালি)",
+			"Uterine tubes"
+		],
+		"uterus": [
+			"Uterus (জরায়ু)",
+			"Uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"pituitary": [
+			"Pituitary gland (hypophysis)",
+			"Pituitary gland"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroids": [
+			"Parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (suprarenal glands)",
+			"Suprarenal glands"
+		]
+	},
+	"regions": {
+		"respiratory": "শ্বসনতন্ত্র",
+		"digestive": "পরিপাকতন্ত্র",
+		"urinary": "মূত্রতন্ত্র",
+		"reproductive": "প্রজননতন্ত্র",
+		"endocrine": "অন্তঃক্ষরা তন্ত্র"
+	},
+	"subs": {
+		"nose": "নাক ও সাইনাস",
+		"pharynx": "Pharynx",
+		"larynx": "Larynx",
+		"airways": "Trachea ও bronchi",
+		"lungs": "ফুসফুস",
+		"mouth": "মুখ",
+		"oesophagus": "Pharynx ও esophagus",
+		"stomach": "পাকস্থলী",
+		"small": "ক্ষুদ্রান্ত্র",
+		"large": "বৃহদন্ত্র",
+		"accessory": "সহায়ক অঙ্গ",
+		"kidneys": "বৃক্ক",
+		"ureters": "Ureters",
+		"bladder": "মূত্রথলি ও urethra",
+		"testes": "Testes ও নালি",
+		"male_glands": "Prostate ও seminal vesicles",
+		"penis": "Penis",
+		"ovaries": "Ovaries ও uterine tubes",
+		"uterus": "জরায়ু ও vagina",
+		"brain_glands": "মস্তিষ্ক",
+		"neck_glands": "ঘাড় ও বুক",
+		"abdominal_glands": "পেট ও শ্রোণি"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "আপনি শ্বাসের সঙ্গে যে বাতাস নেন তাকে গরম আর আর্দ্র করে ও ছেঁকে পরিষ্কার করে, আর এর ছাদে ঘ্রাণগ্রাহকগুলো থাকে।"
+		},
+		"nasal_septum": {
+			"does": "nasal cavity-কে বাম আর ডান দুই অর্ধেকে ভাগ করে; সামনের দিকে cartilage, আরও পেছনে হাড়।"
+		},
+		"conchae": {
+			"does": "হাড়ের কোঁকড়ানো তাক, যা ভেতরে আসা বাতাসকে ঘূর্ণির মতো ঘোরায়, যাতে তা উষ্ণ, আর্দ্র আস্তরণের আরও বেশি অংশ ছুঁয়ে যায়।"
+		},
+		"frontal_sinus": {
+			"does": "কপালের হাড়ের ভেতরে একটি বায়ুপূর্ণ গহ্বর, যা খুলিকে হালকা রাখতে সাহায্য করে; এটি nasal cavity-তে নিষ্কাশিত হয়।"
+		},
+		"sphenoid_sinus": {
+			"does": "নাকের পেছনে গভীরে, pituitary gland-এর ঠিক নিচে একটি বায়ুপূর্ণ গহ্বর; এটি nasal cavity-তে নিষ্কাশিত হয়।"
+		},
+		"ethmoid_cells": {
+			"does": "দুই চোখের মাঝে মৌচাকের মতো সাজানো ছোট ছোট বায়ুপূর্ণ গহ্বর, যা nasal cavity-তে নিষ্কাশিত হয়।"
+		},
+		"pharynx": {
+			"does": "একটি পেশিময় নল, যা বাতাসকে larynx-এ আর খাবারকে esophagus-এ নিয়ে যায়।"
+		},
+		"nasopharynx": {
+			"does": "গলার ওপরের অংশ, নাকের পেছনে; এর মধ্য দিয়ে শুধু বাতাস যায়। মধ্যকর্ণে যাওয়ার নলগুলো (Eustachian tubes) এখানে খোলে।"
+		},
+		"oropharynx": {
+			"does": "গলার মাঝের অংশ, মুখের পেছনে; এর মধ্য দিয়ে বাতাস আর খাবার দুটোই যায়।"
+		},
+		"laryngopharynx": {
+			"does": "গলার নিচের অংশ, যেখানে বাতাস larynx-এ আর খাবার esophagus-এ ঢোকে।"
+		},
+		"epiglottis": {
+			"does": "পাতার আকারের একটি ঢাকনা, যা গেলার সময় শ্বাসপথের ওপর ভাঁজ হয়ে পড়ে, যাতে খাবার esophagus দিয়ে নিচে যায়।"
+		},
+		"thyroid_cartilage": {
+			"does": "larynx-এর (স্বরযন্ত্র) সবচেয়ে বড় cartilage; এটি vocal cord দুটিকে আগলে রাখে, আর এর সামনের উঁচু অংশটিই কণ্ঠমণি।"
+		},
+		"cricoid_cartilage": {
+			"does": "larynx-এর গোড়ায় cartilage-এর একটি বলয়; শ্বাসপথে cartilage-এর একমাত্র সম্পূর্ণ বলয়।"
+		},
+		"arytenoid_cartilages": {
+			"does": "cricoid-এর ওপরে cartilage-এর দুটি ছোট পিরামিড; vocal cord এগুলোর সঙ্গে আটকানো থাকে, আর এগুলো ঘুরে গিয়ে দুই cord-এর মাঝের ফাঁক খোলে ও বন্ধ করে।"
+		},
+		"trachea": {
+			"does": "larynx থেকে bronchi-তে বাতাস নিয়ে যায়; cartilage-এর C আকারের বলয়গুলো একে খোলা রাখে।"
+		},
+		"bronchi": {
+			"does": "শাখা-প্রশাখায় ভাগ হওয়া শ্বাসপথ, যা ফুসফুসে বাতাস নিয়ে যায়: দুটি main bronchus, তারপর lobar আর segmental bronchi, একেবারে ক্ষুদ্র bronchiole পর্যন্ত।"
+		},
+		"main_bronchus_r": {
+			"does": "ডান ফুসফুসে বাতাস নিয়ে যায়। বামটির চেয়ে চওড়া, খাটো আর বেশি খাড়া, তাই শ্বাসের সঙ্গে ঢুকে পড়া জিনিস এখানেই বেশি আটকায়।"
+		},
+		"main_bronchus_l": {
+			"does": "বাম ফুসফুসে বাতাস নিয়ে যায়। ডানটির চেয়ে লম্বা, সরু আর বেশি আনুভূমিক; এটি aortic arch-এর নিচ দিয়ে যায়।"
+		},
+		"lobar_bronchi": {
+			"does": "ফুসফুসের প্রতিটি lobe-এর জন্য একটি করে bronchus: ডানে তিনটি, বামে দুটি।"
+		},
+		"segmental_bronchi": {
+			"does": "প্রতিটি bronchopulmonary segment-এর জন্য একটি করে bronchus: ডান ফুসফুসে দশটি, বামটিতে আট থেকে দশটি।"
+		},
+		"bile_duct": {
+			"does": "যকৃৎ আর পিত্তথলি থেকে পিত্ত duodenum-এ নিয়ে যায়; শেষ প্রান্তের কাছে এটি সাধারণত pancreatic duct-এর সঙ্গে মেলে।"
+		},
+		"ductus_deferens": {
+			"does": "একটি পেশিময় নল, যা শুক্রাণুকে epididymis থেকে কুঁচকির মধ্য দিয়ে ওপরে, তারপর মূত্রথলির পেছন দিয়ে নিচে ejaculatory duct পর্যন্ত নিয়ে যায়।"
+		},
+		"lung_r": {
+			"does": "রক্তে অক্সিজেন নেয় আর কার্বন ডাই-অক্সাইড বের করে দেয় (গ্যাসীয় বিনিময়)। ডান ফুসফুসে তিনটি lobe আছে আর এটি বামটির চেয়ে বড়।"
+		},
+		"lung_l": {
+			"does": "রক্তে অক্সিজেন নেয় আর কার্বন ডাই-অক্সাইড বের করে দেয় (গ্যাসীয় বিনিময়)। বাম ফুসফুসে দুটি lobe আর একটি খাঁজ আছে, যা হৃৎপিণ্ডের জন্য জায়গা করে দেয়।"
+		},
+		"lung_r_sup": {
+			"does": "ডান ফুসফুসের সবচেয়ে ওপরের lobe।"
+		},
+		"lung_r_mid": {
+			"does": "ছোট মাঝের lobe, শুধু ডান দিকে থাকে; বাম ফুসফুসে এটি নেই।"
+		},
+		"lung_r_inf": {
+			"does": "ডান ফুসফুসের সবচেয়ে নিচের আর সবচেয়ে বড় lobe, যা diaphragm-এর ওপর থাকে।"
+		},
+		"lung_l_sup": {
+			"does": "বাম ফুসফুসের ওপরের lobe; এর জিভের আকারের নিচের ডগা (lingula) হৃৎপিণ্ডের খাঁজের নিচ দিয়ে বেঁকে থাকে।"
+		},
+		"lung_l_inf": {
+			"does": "বাম ফুসফুসের সবচেয়ে নিচের lobe, যা diaphragm-এর ওপর থাকে।"
+		},
+		"tongue": {
+			"does": "চিবানো আর গেলার জন্য খাবার নাড়াচাড়া করে, কথা গড়তে সাহায্য করে, আর বেশির ভাগ স্বাদকোরক এর ওপরেই থাকে।"
+		},
+		"soft_palate": {
+			"does": "মুখের ছাদের নরম পেছনের অংশ; গেলার সময় এটি উঠে গিয়ে নাকের পথ বন্ধ করে দেয়।"
+		},
+		"uvula": {
+			"does": "soft palate থেকে ঝুলে থাকা লতির মতো ছোট অংশ; গেলার সময় নাকের পথ বন্ধ করতে সাহায্য করে।"
+		},
+		"oesophagus": {
+			"does": "একটি পেশিময় নল, যা গেলা খাবারকে চেপে চেপে গলা থেকে নিচে পাকস্থলীতে প্রায় দশ সেকেন্ডে পৌঁছে দেয়।"
+		},
+		"stomach": {
+			"does": "একটি প্রসারণশীল থলি, যা অ্যাসিড আর উৎসেচক দিয়ে খাবার মন্থন করে, আহারকে তরল পাকমণ্ডে (chyme) পরিণত করে।"
+		},
+		"duodenum": {
+			"does": "ক্ষুদ্রান্ত্রের প্রথম, C আকারের অংশ; পিত্ত আর অগ্ন্যাশয় রস এখানে এসে পড়ে।"
+		},
+		"jejunum": {
+			"does": "ক্ষুদ্রান্ত্রের মাঝের অংশ, যেখানে বেশির ভাগ পুষ্টি উপাদান শোষিত হয়।"
+		},
+		"ileum": {
+			"does": "ক্ষুদ্রান্ত্রের শেষ আর সবচেয়ে লম্বা অংশ; ভিটামিন B12 আর পিত্তলবণ শোষণ করে, তারপর সিকামে গিয়ে খালি হয়।"
+		},
+		"appendix": {
+			"does": "সিকাম থেকে বেরিয়ে থাকা আঙুলের মাপের একটি থলি, রোগপ্রতিরোধী কলায় সমৃদ্ধ; এর প্রদাহকে অ্যাপেন্ডিসাইটিস বলে।"
+		},
+		"ascending_colon": {
+			"does": "পেটের ডান দিক দিয়ে বর্জ্যকে সিকাম থেকে ওপরে নিয়ে যায়; সিকাম হলো বৃহদন্ত্রের প্রথম অংশ, যেখানে ক্ষুদ্রান্ত্র এসে খালি হয়।"
+		},
+		"transverse_colon": {
+			"does": "পাকস্থলীর নিচে পেটকে ডান থেকে বামে আড়াআড়ি পার হয়; বর্জ্য থেকে জল আর লবণ শোষণ করে।"
+		},
+		"descending_colon": {
+			"does": "পেটের বাম দিক দিয়ে নিচে নামে, আর মল শক্ত হতে থাকার সময় তা জমিয়ে রাখে।"
+		},
+		"sigmoid_colon": {
+			"does": "colon-এর S আকারের শেষ বাঁক, যা rectum-এ গিয়ে মেশে।"
+		},
+		"rectum": {
+			"does": "মলত্যাগের আগ পর্যন্ত মল ধরে রাখে; এটি প্রসারিত হলে আপনি তা খালি করার বেগ অনুভব করেন।"
+		},
+		"parotid": {
+			"does": "সবচেয়ে বড় লালাগ্রন্থি, কানের সামনে; এগুলো amylase-সমৃদ্ধ পাতলা লালা তৈরি করে।"
+		},
+		"submandibular": {
+			"does": "চোয়ালের নিচের লালাগ্রন্থি; বিশ্রামের সময়ের বেশির ভাগ লালা এগুলোই তৈরি করে।"
+		},
+		"sublingual": {
+			"does": "প্রধান লালাগ্রন্থিগুলোর মধ্যে সবচেয়ে ছোট, জিভের নিচে; এদের লালা বেশির ভাগই শ্লেষ্মা।"
+		},
+		"liver": {
+			"does": "শোষিত পুষ্টি উপাদান প্রক্রিয়া করে, রক্ত থেকে বিষাক্ত পদার্থ সরায়, glycogen জমা রাখে আর পিত্ত তৈরি করে।"
+		},
+		"liver_right": {
+			"does": "বড় ডান lobe; যকৃতের বেশির ভাগ অংশ।"
+		},
+		"liver_left": {
+			"does": "ছোট বাম lobe, যা আড়াআড়ি বিস্তৃত হয়ে পাকস্থলীর ওপরে থাকে।"
+		},
+		"liver_quadrate": {
+			"does": "নিচের তলে, পিত্তথলির পাশে একটি ছোট চৌকো lobe।"
+		},
+		"liver_caudate": {
+			"does": "যকৃতের পেছনের দিকে, inferior vena cava-র পাশে একটি ছোট lobe।"
+		},
+		"gallbladder": {
+			"does": "যকৃৎ থেকে আসা পিত্ত জমা রাখে ও ঘন করে, আর চর্বিযুক্ত খাবারের পরে তা duodenum-এ ছাড়ে।"
+		},
+		"pancreas": {
+			"does": "ক্ষুদ্রান্ত্রের জন্য পাচক উৎসেচক তৈরি করে, আর রক্তে শর্করা নিয়ন্ত্রণের জন্য insulin ও glucagon।"
+		},
+		"kidney_r": {
+			"does": "রক্ত ছেঁকে মূত্র তৈরি করে, জল, লবণ আর অ্যাসিডের ভারসাম্য রাখে; রক্তচাপ আর লোহিত রক্তকণিকার জন্য হরমোনও তৈরি করে। বামটির চেয়ে একটু নিচে, যকৃতের নিচে থাকে।"
+		},
+		"kidney_l": {
+			"does": "রক্ত ছেঁকে মূত্র তৈরি করে, জল, লবণ আর অ্যাসিডের ভারসাম্য রাখে; রক্তচাপ আর লোহিত রক্তকণিকার জন্য হরমোনও তৈরি করে। ডানটির চেয়ে একটু ওপরে, প্লীহার কাছে থাকে।"
+		},
+		"renal_pelvis_r": {
+			"does": "বৃক্কের ভেতরের চোঙ, যা মূত্র জড়ো করে ureter-এ পাঠায়।"
+		},
+		"renal_pelvis_l": {
+			"does": "বৃক্কের ভেতরের চোঙ, যা মূত্র জড়ো করে ureter-এ পাঠায়।"
+		},
+		"ureters": {
+			"does": "পেশিময় নল, যা প্রতিটি বৃক্ক থেকে মূত্র চেপে চেপে নিচে মূত্রথলিতে নামায়।"
+		},
+		"bladder": {
+			"does": "একটি প্রসারণশীল পেশিময় থলি, যা আপনি খালি না করা পর্যন্ত মূত্র জমা রাখে, প্রায় আধা লিটার।"
+		},
+		"urethra": {
+			"does": "মূত্রথলি থেকে মূত্র বাইরে নিয়ে যায়; পুরুষদের ক্ষেত্রে এটি বীর্যও বহন করে।"
+		},
+		"testes": {
+			"does": "শুক্রাণু আর testosterone হরমোন তৈরি করে। শরীরের চেয়ে একটু ঠান্ডা থাকতে এগুলো অণ্ডথলিতে ঝুলে থাকে।"
+		},
+		"epididymis": {
+			"does": "প্রতিটি testis-এর পেছনে একটি প্যাঁচানো নল, যেখানে শুক্রাণু পরিণত হয় আর জমা থাকে।"
+		},
+		"seminal_vesicles": {
+			"does": "বীর্যের বেশির ভাগ তরল তৈরি করে, যা শুক্রাণুর খাদ্য জোগাতে fructose-সমৃদ্ধ।"
+		},
+		"prostate": {
+			"does": "মূত্রথলির নিচে আখরোটের মাপের একটি গ্রন্থি, যা বীর্যে দুধের মতো তরল যোগ করে; urethra এর মধ্য দিয়ে চলে গেছে।"
+		},
+		"penis": {
+			"does": "বীর্য আর মূত্র বের করে দেয়; লিঙ্গোত্থানের জন্য স্পঞ্জের মতো কলার তিনটি নলাকার অংশ রক্তে ভরে ওঠে।"
+		},
+		"corpus_cavernosum": {
+			"does": "penis-এর ওপরের দিক বরাবর স্পঞ্জের মতো দুটি নলাকার অংশ, যা লিঙ্গোত্থানের সময় রক্তে ভরে ওঠে।"
+		},
+		"corpus_spongiosum": {
+			"does": "penis-এর নিচের দিক বরাবর, urethra-কে ঘিরে স্পঞ্জের মতো নলাকার অংশ; লিঙ্গোত্থানের সময় এটি urethra-কে খোলা রাখে।"
+		},
+		"glans": {
+			"does": "penis-এর সংবেদনশীল মাথা, corpus spongiosum-এর স্ফীত প্রান্ত।"
+		},
+		"ovaries": {
+			"does": "ডিম্বাণু জমা রাখে, মোটামুটি মাসে একবার একটি ছাড়ে, আর estrogen ও progesterone তৈরি করে।"
+		},
+		"uterine_tubes": {
+			"does": "ovary থেকে ছাড়া ডিম্বাণু ধরে জরায়ুতে নিয়ে যায়; নিষেক সাধারণত এই নলেই হয়।"
+		},
+		"uterus": {
+			"does": "যেখানে নিষিক্ত ডিম্বাণু প্রোথিত হয় আর শিশু বেড়ে ওঠে; প্রসবের সময় এর পেশিময় দেয়াল সংকুচিত হয়।"
+		},
+		"uterus_body": {
+			"does": "জরায়ুর প্রধান অংশ, যার ওপরে গম্বুজের মতো fundus; প্রতি মাসিকে এর ভেতরের আস্তরণ ঝরে যায়।"
+		},
+		"cervix": {
+			"does": "জরায়ুর সরু গ্রীবা, যা vagina-য় গিয়ে খোলে; সন্তান প্রসবের সময় এটি প্রসারিত হয়।"
+		},
+		"vagina": {
+			"does": "cervix থেকে বাইরে পর্যন্ত পেশিময় নালি: প্রসবপথ, আর মাসিকের স্রাব বেরোনোর পথ।"
+		},
+		"hypothalamus": {
+			"does": "হরমোন, ক্ষুধা, তৃষ্ণা আর তাপমাত্রার জন্য মস্তিষ্কের নিয়ন্ত্রণকেন্দ্র; এটি pituitary gland-কে পরিচালনা করে।"
+		},
+		"pituitary": {
+			"does": "মস্তিষ্কের নিচের “প্রধান গ্রন্থি”; এর হরমোন thyroid, adrenal glands, testes বা ovaries, শরীরের বৃদ্ধি আর জলের ভারসাম্য নিয়ন্ত্রণ করে।"
+		},
+		"adenohypophysis": {
+			"does": "সামনের lobe: growth hormone, prolactin, আর thyroid, adrenal glands এবং testes বা ovaries নিয়ন্ত্রণকারী হরমোনগুলো তৈরি করে।"
+		},
+		"neurohypophysis": {
+			"does": "পেছনের lobe: oxytocin আর antidiuretic hormone (vasopressin) নিঃসরণ করে; দুটিই hypothalamus-এ তৈরি হয়।"
+		},
+		"pineal": {
+			"does": "melatonin তৈরি করে, যা ঘুম–জাগরণ চক্র ঠিক রাখতে সাহায্য করে; এটি মস্তিষ্কের গভীরে থাকে।"
+		},
+		"thyroid": {
+			"does": "trachea-র সামনে প্রজাপতির আকারের একটি গ্রন্থি; এর হরমোন শরীরের বিপাকের হার ঠিক করে।"
+		},
+		"parathyroids": {
+			"does": "সাধারণত মটরদানার মাপের চারটি গ্রন্থি, thyroid-এর পেছনে; এদের হরমোন রক্তে ক্যালসিয়াম বাড়ায়।"
+		},
+		"parathyroid_sup": {
+			"does": "ওপরের জোড়া, thyroid-এর lobe-গুলোর পেছনে।"
+		},
+		"parathyroid_inf": {
+			"does": "নিচের জোড়া, thyroid-এর lobe-গুলোর নিচের দিকের কাছে।"
+		},
+		"thymus": {
+			"does": "বুকের হাড়ের পেছনে, যেখানে রোগপ্রতিরোধ ব্যবস্থার T cell পরিণত হয়। শিশুদের মধ্যে বড়, বয়ঃসন্ধির পরে ছোট হয়ে যায়।"
+		},
+		"adrenals": {
+			"does": "cortisol, aldosterone আর adrenaline তৈরি করে; প্রতিটি বৃক্কের ওপরে একটি করে বসে থাকে।"
+		}
+	}
+}

@@ -1,0 +1,2364 @@
+{
+	"ui": {
+		"canvas_aria": "Muskler i 3D. Dra för att vrida, scrolla eller nyp för att zooma, klicka på en muskel för att välja den.",
+		"loading_name": "Muskler",
+		"sub": "Lär dig varje muskel i kroppen",
+		"review_hint": "Klicka på valfri muskel för att se dess namn.",
+		"voice_title": "Röstkommandon (V), bara på engelska. Säg ett område, till exempel ”left leg”, ”back”, ”glutes” eller ”whole body”.",
+		"layer_2": "Mellan",
+		"layer_3": "Djupt",
+		"layer_4": "Djupast",
+		"layer_1_title": "Alla muskler (L)",
+		"layer_2_title": "Skala av de yttre musklerna (L)",
+		"layer_3_title": "Bara de djupa musklerna (L)",
+		"layer_4_title": "Bara de innersta musklerna, under de djupa, som psoas (L)",
+		"xray_title": "Se genom musklerna och klicka på dem under (X)",
+		"peel_title": "Klicka på en muskel för att dölja den och se vad som ligger under. Skift-klick gör samma sak.",
+		"bones_title": "Visa eller dölj skelettet under musklerna (B)",
+		"view_hint_narrow": "Zoom flyttar bara kameran; förhöret fortsätter. Lagren skalar av de yttre musklerna. Röntgen låter dig trycka på muskler under. Dölj-läge döljer muskeln du trycker på.",
+		"bones": "Muskler",
+		"set_names": "Viktigaste 112",
+		"set_all": "Alla 208",
+		"set_hint_names": "De 112 muskler en grundkurs i anatomi kräver att du kan.",
+		"set_hint_all": "Varje muskel i modellen, 208 i allt, där huvudena av deltoideus, triceps, hamstrings och andra frågas var för sig.",
+		"find_bone": "Hitta en muskel",
+		"search_ph": "t.ex. latissimus, soleus, rotatorkuffen",
+		"what_all": "Att byta till alla 208",
+		"what_names": "Att byta till de viktigaste 112",
+		"ctx_tooth": "Det där är en tand, inte en muskel.",
+		"ctx_cartilage": "Det där är revbensbrosk, som fäster ett revben vid bröstbenet. Det är inte en muskel.",
+		"ctx_disc": "Det där är en broskskiva mellan kotor, inte en muskel.",
+		"ctx_other": "Det där är inte en av musklerna.",
+		"thats_the_reveal": "Det är {name}. Klicka på den lysande muskeln.",
+		"show_hidden": {
+			"one": "Visa {n} dold muskel",
+			"other": "Visa {n} dolda muskler"
+		},
+		"zoom_head": "Huvud",
+		"zoom_abs": "Buk",
+		"zoom_back": "Rygg",
+		"zoom_shoulders": "Axlar",
+		"zoom_glutes": "Säte",
+		"zoom_thighs": "Lår",
+		"zoom_calves": "Vader",
+		"zoom_face": "Ansikte",
+		"one_thigh": [
+			"Vänster lår",
+			"Höger lår"
+		],
+		"one_calf": [
+			"Vänster vad",
+			"Höger vad"
+		],
+		"voice_listening": "Lyssnar… säg ”left leg”, ”back”, ”glutes”, ”whole body”",
+		"study_meta": "{i} av {n} · ← → för att bläddra, eller klicka på valfri muskel",
+		"no_bones": "Inga muskler i det här urvalet",
+		"reveal_eyebrow": "Här är den. Klicka på den lysande muskeln",
+		"hint_study": "Gå igenom musklerna med pilarna eller klicka på valfri muskel för att se namnet och vad den gör. Ingen poäng.",
+		"hint_practice": "Hitta varje muskel. Missar kommer tillbaka några frågor senare tills du får dem rätt.",
+		"hint_test": "Varje muskel en gång, på tid, utan hjälp. Ditt bästa resultat sparas i den här webbläsaren.",
+		"hints_hint_on": "Namnen har med vardags- och gymnamn, som ”Latissimus dorsi (breda ryggmuskeln)” och ”Gastrocnemius (vadmuskeln)”.",
+		"hints_hint_off": "Bara de anatomiska namnen, som ”Latissimus dorsi” och ”Gastrocnemius”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zooma (igen för vänster, sedan höger) · <kbd>Esc</kbd> avmarkera, sedan zooma ut · <kbd>L</kbd> skala av ett lager · <kbd>V</kbd> röstkommandon · <kbd>H</kbd> ledtrådar · <kbd>X</kbd> röntgen · <kbd>B</kbd> ben · <kbd>C</kbd> ren vy · <kbd>R</kbd> återställ vy",
+		"peel_on": "Dölj-läge på: ett klick på en muskel döljer den.",
+		"layer_toast": [
+			"Lager: alla muskler",
+			"Lager: yttre muskler avskalade",
+			"Lager: bara djupa muskler",
+			"Lager: bara de innersta musklerna"
+		],
+		"trained": "Tränas med:"
+	},
+	"units": {
+		"frontalis": [
+			"Frontalis (pannmuskeln)",
+			"Frontalis"
+		],
+		"occipitalis": [
+			"Occipitalis"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi (ringmuskeln runt ögat)",
+			"Orbicularis oculi"
+		],
+		"corrugator": [
+			"Corrugator supercilii (rynkmuskeln)",
+			"Corrugator supercilii"
+		],
+		"procerus": [
+			"Procerus"
+		],
+		"nasalis": [
+			"Nasalis"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi"
+		],
+		"lls": [
+			"Levator labii superioris"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor"
+		],
+		"zyg_major": [
+			"Zygomaticus major (leendemuskeln)",
+			"Zygomaticus major"
+		],
+		"lao": [
+			"Levator anguli oris"
+		],
+		"risorius": [
+			"Risorius"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris (ringmuskeln runt munnen)",
+			"Orbicularis oris"
+		],
+		"buccinator": [
+			"Buccinator (kindmuskeln)",
+			"Buccinator"
+		],
+		"dao": [
+			"Depressor anguli oris"
+		],
+		"dli": [
+			"Depressor labii inferioris"
+		],
+		"mentalis": [
+			"Mentalis (hakmuskeln)",
+			"Mentalis"
+		],
+		"lps": [
+			"Levator palpebrae superioris (ögonlockslyftaren)",
+			"Levator palpebrae superioris"
+		],
+		"sup_rectus": [
+			"Rectus superior"
+		],
+		"inf_rectus": [
+			"Rectus inferior"
+		],
+		"med_rectus": [
+			"Rectus medialis"
+		],
+		"lat_rectus": [
+			"Rectus lateralis"
+		],
+		"sup_oblique": [
+			"Obliquus superior"
+		],
+		"inf_oblique": [
+			"Obliquus inferior"
+		],
+		"masseter": [
+			"Masseter (tuggmuskeln)",
+			"Masseter"
+		],
+		"temporalis": [
+			"Temporalis"
+		],
+		"med_pterygoid": [
+			"Pterygoideus medialis"
+		],
+		"lat_pterygoid": [
+			"Pterygoideus lateralis"
+		],
+		"genioglossus": [
+			"Genioglossus (tungmuskel)",
+			"Genioglossus"
+		],
+		"hyoglossus": [
+			"Hyoglossus (tungmuskel)",
+			"Hyoglossus"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoideus"
+		],
+		"digastric": [
+			"Digastricus"
+		],
+		"mylohyoid": [
+			"Mylohyoideus"
+		],
+		"stylohyoid": [
+			"Stylohyoideus"
+		],
+		"geniohyoid": [
+			"Geniohyoideus"
+		],
+		"sternohyoid": [
+			"Sternohyoideus"
+		],
+		"omohyoid": [
+			"Omohyoideus"
+		],
+		"sternothyroid": [
+			"Sternothyroideus"
+		],
+		"thyrohyoid": [
+			"Thyrohyoideus"
+		],
+		"scalene_ant": [
+			"Scalenus anterior"
+		],
+		"scalene_mid": [
+			"Scalenus medius"
+		],
+		"scalene_post": [
+			"Scalenus posterior"
+		],
+		"longus_colli": [
+			"Longus colli"
+		],
+		"longus_capitis": [
+			"Longus capitis"
+		],
+		"rca": [
+			"Rectus capitis anterior"
+		],
+		"rcl": [
+			"Rectus capitis lateralis"
+		],
+		"sup_constrictor": [
+			"Constrictor pharyngis superior"
+		],
+		"mid_constrictor": [
+			"Constrictor pharyngis medius"
+		],
+		"inf_constrictor": [
+			"Constrictor pharyngis inferior"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus"
+		],
+		"cricothyroid": [
+			"Cricothyroideus"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoideus"
+		],
+		"oblique_arytenoid": [
+			"Arytenoideus obliquus, aryepiglottiska delen"
+		],
+		"transverse_arytenoid": [
+			"Arytenoideus transversus"
+		],
+		"lat_cricoarytenoid": [
+			"Cricoarytenoideus lateralis"
+		],
+		"post_cricoarytenoid": [
+			"Cricoarytenoideus posterior"
+		],
+		"pec_major_clav": [
+			"Pectoralis major, klavikulära delen (övre bröstet)",
+			"Pectoralis major, klavikulära delen"
+		],
+		"pec_major_stern": [
+			"Pectoralis major, sternokostala delen (bröstmuskeln)",
+			"Pectoralis major, sternokostala delen"
+		],
+		"pec_minor": [
+			"Pectoralis minor"
+		],
+		"subclavius": [
+			"Subclavius"
+		],
+		"serratus_ant": [
+			"Serratus anterior (boxarmuskeln)",
+			"Serratus anterior"
+		],
+		"ext_intercostals": [
+			"Intercostales externi"
+		],
+		"int_intercostals": [
+			"Intercostales interni"
+		],
+		"innermost_intercostals": [
+			"Intercostales intimi"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis"
+		],
+		"levatores_costarum": [
+			"Levatores costarum"
+		],
+		"diaphragm": [
+			"Diafragma (mellangärdet, andningsmuskeln)",
+			"Diafragma"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis (raka bukmuskeln, magrutorna)",
+			"Rectus abdominis"
+		],
+		"ext_oblique": [
+			"Obliquus externus abdominis (sneda bukmuskler)",
+			"Obliquus externus abdominis"
+		],
+		"int_oblique": [
+			"Obliquus internus abdominis (sneda bukmuskler)",
+			"Obliquus internus abdominis"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis (djupa bålmuskler)",
+			"Transversus abdominis"
+		],
+		"pyramidalis": [
+			"Pyramidalis"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum"
+		],
+		"trap_upper": [
+			"Övre trapezius (övre kappmuskeln)",
+			"Övre trapezius"
+		],
+		"trap_middle": [
+			"Mellersta trapezius (mellersta kappmuskeln)",
+			"Mellersta trapezius"
+		],
+		"trap_lower": [
+			"Nedre trapezius (nedre kappmuskeln)",
+			"Nedre trapezius"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi (breda ryggmuskeln)",
+			"Latissimus dorsi"
+		],
+		"rhomboid_major": [
+			"Rhomboideus major (romboideusmusklerna)",
+			"Rhomboideus major"
+		],
+		"rhomboid_minor": [
+			"Rhomboideus minor (romboideusmusklerna)",
+			"Rhomboideus minor"
+		],
+		"levator_scapulae": [
+			"Levator scapulae"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior"
+		],
+		"splenius_capitis": [
+			"Splenius capitis"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis"
+		],
+		"iliocostalis_lumb": [
+			"Iliocostalis lumborum (ryggsträckarna)",
+			"Iliocostalis lumborum"
+		],
+		"iliocostalis_thor": [
+			"Iliocostalis thoracis (ryggsträckarna)",
+			"Iliocostalis thoracis"
+		],
+		"iliocostalis_cerv": [
+			"Iliocostalis cervicis (ryggsträckarna)",
+			"Iliocostalis cervicis"
+		],
+		"longissimus_thor": [
+			"Longissimus thoracis (ryggsträckarna)",
+			"Longissimus thoracis"
+		],
+		"longissimus_cerv": [
+			"Longissimus cervicis (ryggsträckarna)",
+			"Longissimus cervicis"
+		],
+		"longissimus_cap": [
+			"Longissimus capitis (ryggsträckarna)",
+			"Longissimus capitis"
+		],
+		"spinalis_thor": [
+			"Spinalis thoracis (ryggsträckarna)",
+			"Spinalis thoracis"
+		],
+		"spinalis_cerv": [
+			"Spinalis cervicis (ryggsträckarna)",
+			"Spinalis cervicis"
+		],
+		"semispinalis_thor": [
+			"Semispinalis thoracis"
+		],
+		"semispinalis_cerv": [
+			"Semispinalis cervicis"
+		],
+		"semispinalis_cap": [
+			"Semispinalis capitis"
+		],
+		"multifidus": [
+			"Multifidus"
+		],
+		"rotatores": [
+			"Rotatores"
+		],
+		"interspinales": [
+			"Interspinales"
+		],
+		"intertransversarii": [
+			"Intertransversarii"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior"
+		],
+		"levator_ani": [
+			"Levator ani"
+		],
+		"coccygeus": [
+			"Coccygeus"
+		],
+		"ext_anal_sphincter": [
+			"Sphincter ani externus"
+		],
+		"delt_ant": [
+			"Främre deltoideus (främre axelmuskeln)",
+			"Främre deltoideus"
+		],
+		"delt_mid": [
+			"Mellersta deltoideus (mellersta axelmuskeln)",
+			"Mellersta deltoideus"
+		],
+		"delt_post": [
+			"Bakre deltoideus (bakre axelmuskeln)",
+			"Bakre deltoideus"
+		],
+		"supraspinatus": [
+			"Supraspinatus (rotatorkuffen)",
+			"Supraspinatus"
+		],
+		"infraspinatus": [
+			"Infraspinatus (rotatorkuffen)",
+			"Infraspinatus"
+		],
+		"teres_minor": [
+			"Teres minor (rotatorkuffen)",
+			"Teres minor"
+		],
+		"subscapularis": [
+			"Subscapularis (rotatorkuffen)",
+			"Subscapularis"
+		],
+		"teres_major": [
+			"Teres major"
+		],
+		"biceps_long": [
+			"Biceps brachii, långa huvudet (biceps)",
+			"Biceps brachii, långa huvudet"
+		],
+		"biceps_short": [
+			"Biceps brachii, korta huvudet (biceps)",
+			"Biceps brachii, korta huvudet"
+		],
+		"brachialis": [
+			"Brachialis"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis"
+		],
+		"triceps_long": [
+			"Triceps brachii, långa huvudet (triceps)",
+			"Triceps brachii, långa huvudet"
+		],
+		"triceps_lat": [
+			"Triceps brachii, laterala huvudet (triceps)",
+			"Triceps brachii, laterala huvudet"
+		],
+		"triceps_med": [
+			"Triceps brachii, mediala huvudet (triceps)",
+			"Triceps brachii, mediala huvudet"
+		],
+		"pronator_teres": [
+			"Pronator teres"
+		],
+		"fcr": [
+			"Flexor carpi radialis (handledsböjare)",
+			"Flexor carpi radialis"
+		],
+		"palmaris_longus": [
+			"Palmaris longus"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris (handledsböjare)",
+			"Flexor carpi ulnaris"
+		],
+		"fds": [
+			"Flexor digitorum superficialis (fingerböjare)",
+			"Flexor digitorum superficialis"
+		],
+		"fdp": [
+			"Flexor digitorum profundus (fingerböjare)",
+			"Flexor digitorum profundus"
+		],
+		"fpl": [
+			"Flexor pollicis longus"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus"
+		],
+		"brachioradialis": [
+			"Brachioradialis"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus (handledssträckare)",
+			"Extensor carpi radialis longus"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis (handledssträckare)",
+			"Extensor carpi radialis brevis"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum (fingersträckare)",
+			"Extensor digitorum"
+		],
+		"edm": [
+			"Extensor digiti minimi"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris (handledssträckare)",
+			"Extensor carpi ulnaris"
+		],
+		"anconeus": [
+			"Anconeus"
+		],
+		"supinator": [
+			"Supinator"
+		],
+		"apl": [
+			"Abductor pollicis longus"
+		],
+		"epb": [
+			"Extensor pollicis brevis"
+		],
+		"epl": [
+			"Extensor pollicis longus"
+		],
+		"extensor_indicis": [
+			"Extensor indicis"
+		],
+		"apb": [
+			"Abductor pollicis brevis (tumvalken)",
+			"Abductor pollicis brevis"
+		],
+		"fpb": [
+			"Flexor pollicis brevis (tumvalken)",
+			"Flexor pollicis brevis"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis (tumvalken)",
+			"Opponens pollicis"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis"
+		],
+		"adm_hand": [
+			"Abductor digiti minimi (hand) (lillfingervalken)",
+			"Abductor digiti minimi (hand)"
+		],
+		"fdm_hand": [
+			"Flexor digiti minimi brevis (hand) (lillfingervalken)",
+			"Flexor digiti minimi brevis (hand)"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi (lillfingervalken)",
+			"Opponens digiti minimi"
+		],
+		"lumbricals_hand": [
+			"Lumbricales (hand)"
+		],
+		"dorsal_interossei_hand": [
+			"Interossei dorsales (hand)"
+		],
+		"palmar_interossei": [
+			"Interossei palmares"
+		],
+		"glute_max": [
+			"Gluteus maximus (stora sätesmuskeln)",
+			"Gluteus maximus"
+		],
+		"glute_med": [
+			"Gluteus medius (sätesmuskler)",
+			"Gluteus medius"
+		],
+		"glute_min": [
+			"Gluteus minimus (sätesmuskler)",
+			"Gluteus minimus"
+		],
+		"tfl": [
+			"Tensor fasciae latae"
+		],
+		"piriformis": [
+			"Piriformis"
+		],
+		"sup_gemellus": [
+			"Gemellus superior"
+		],
+		"obturator_internus": [
+			"Obturator internus"
+		],
+		"inf_gemellus": [
+			"Gemellus inferior"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris"
+		],
+		"obturator_externus": [
+			"Obturator externus"
+		],
+		"iliacus": [
+			"Iliacus (höftböjare)",
+			"Iliacus"
+		],
+		"psoas_major": [
+			"Psoas major (höftböjare)",
+			"Psoas major"
+		],
+		"rectus_femoris": [
+			"Rectus femoris (lårmuskeln, quadriceps)",
+			"Rectus femoris"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis (lårmuskeln, quadriceps)",
+			"Vastus lateralis"
+		],
+		"vastus_medialis": [
+			"Vastus medialis (lårmuskeln, quadriceps)",
+			"Vastus medialis"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius (lårmuskeln, quadriceps)",
+			"Vastus intermedius"
+		],
+		"sartorius": [
+			"Sartorius"
+		],
+		"gracilis": [
+			"Gracilis (lårets insida)",
+			"Gracilis"
+		],
+		"pectineus": [
+			"Pectineus (lårets insida)",
+			"Pectineus"
+		],
+		"adductor_longus": [
+			"Adductor longus (lårets insida)",
+			"Adductor longus"
+		],
+		"adductor_brevis": [
+			"Adductor brevis (lårets insida)",
+			"Adductor brevis"
+		],
+		"adductor_magnus": [
+			"Adductor magnus (lårets insida)",
+			"Adductor magnus"
+		],
+		"biceps_femoris_long": [
+			"Biceps femoris, långa huvudet (baksida lår, hamstrings)",
+			"Biceps femoris, långa huvudet"
+		],
+		"biceps_femoris_short": [
+			"Biceps femoris, korta huvudet (baksida lår, hamstrings)",
+			"Biceps femoris, korta huvudet"
+		],
+		"semitendinosus": [
+			"Semitendinosus (baksida lår, hamstrings)",
+			"Semitendinosus"
+		],
+		"semimembranosus": [
+			"Semimembranosus (baksida lår, hamstrings)",
+			"Semimembranosus"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior (skenbensmuskeln)",
+			"Tibialis anterior"
+		],
+		"edl": [
+			"Extensor digitorum longus"
+		],
+		"ehl": [
+			"Extensor hallucis longus"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius"
+		],
+		"fibularis_longus": [
+			"Fibularis longus (peroneus longus)",
+			"Fibularis longus"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis (peroneus brevis)",
+			"Fibularis brevis"
+		],
+		"gastroc_med": [
+			"Gastrocnemius, mediala huvudet (vaden)",
+			"Gastrocnemius, mediala huvudet"
+		],
+		"gastroc_lat": [
+			"Gastrocnemius, laterala huvudet (vaden)",
+			"Gastrocnemius, laterala huvudet"
+		],
+		"soleus": [
+			"Soleus (vaden)",
+			"Soleus"
+		],
+		"plantaris": [
+			"Plantaris"
+		],
+		"popliteus": [
+			"Popliteus"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior"
+		],
+		"fdl": [
+			"Flexor digitorum longus"
+		],
+		"fhl": [
+			"Flexor hallucis longus"
+		],
+		"edb": [
+			"Extensor digitorum brevis"
+		],
+		"ehb": [
+			"Extensor hallucis brevis"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis"
+		],
+		"fdb": [
+			"Flexor digitorum brevis"
+		],
+		"adm_foot": [
+			"Abductor digiti minimi (fot)"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae"
+		],
+		"lumbricals_foot": [
+			"Lumbricales (fot)"
+		],
+		"fhb": [
+			"Flexor hallucis brevis"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis"
+		],
+		"fdm_foot": [
+			"Flexor digiti minimi brevis (fot)"
+		],
+		"odm_foot": [
+			"Opponens digiti minimi (fot)"
+		],
+		"dorsal_interossei_foot": [
+			"Interossei dorsales (fot)"
+		],
+		"plantar_interossei": [
+			"Interossei plantares"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"Frontalis (pannmuskeln)",
+			"Frontalis"
+		],
+		"occipitalis": [
+			"Occipitalis"
+		],
+		"temporoparietalis": [
+			"Temporoparietalis"
+		],
+		"orbicularis_oculi": [
+			"Orbicularis oculi (ringmuskeln runt ögat)",
+			"Orbicularis oculi"
+		],
+		"corrugator": [
+			"Corrugator supercilii (rynkmuskeln)",
+			"Corrugator supercilii"
+		],
+		"procerus": [
+			"Procerus"
+		],
+		"nasalis": [
+			"Nasalis"
+		],
+		"depressor_septi": [
+			"Depressor septi nasi"
+		],
+		"llsan": [
+			"Levator labii superioris alaeque nasi"
+		],
+		"lls": [
+			"Levator labii superioris"
+		],
+		"zyg_minor": [
+			"Zygomaticus minor"
+		],
+		"zyg_major": [
+			"Zygomaticus major (leendemuskeln)",
+			"Zygomaticus major"
+		],
+		"lao": [
+			"Levator anguli oris"
+		],
+		"risorius": [
+			"Risorius"
+		],
+		"orbicularis_oris": [
+			"Orbicularis oris (ringmuskeln runt munnen)",
+			"Orbicularis oris"
+		],
+		"buccinator": [
+			"Buccinator (kindmuskeln)",
+			"Buccinator"
+		],
+		"dao": [
+			"Depressor anguli oris"
+		],
+		"dli": [
+			"Depressor labii inferioris"
+		],
+		"mentalis": [
+			"Mentalis (hakmuskeln)",
+			"Mentalis"
+		],
+		"lps": [
+			"Levator palpebrae superioris (ögonlockslyftaren)",
+			"Levator palpebrae superioris"
+		],
+		"sup_rectus": [
+			"Rectus superior"
+		],
+		"inf_rectus": [
+			"Rectus inferior"
+		],
+		"med_rectus": [
+			"Rectus medialis"
+		],
+		"lat_rectus": [
+			"Rectus lateralis"
+		],
+		"sup_oblique": [
+			"Obliquus superior"
+		],
+		"inf_oblique": [
+			"Obliquus inferior"
+		],
+		"masseter": [
+			"Masseter (tuggmuskeln)",
+			"Masseter"
+		],
+		"temporalis": [
+			"Temporalis"
+		],
+		"med_pterygoid": [
+			"Pterygoideus medialis"
+		],
+		"lat_pterygoid": [
+			"Pterygoideus lateralis"
+		],
+		"genioglossus": [
+			"Genioglossus (tungmuskel)",
+			"Genioglossus"
+		],
+		"hyoglossus": [
+			"Hyoglossus (tungmuskel)",
+			"Hyoglossus"
+		],
+		"platysma": [
+			"Platysma"
+		],
+		"scm": [
+			"Sternocleidomastoideus"
+		],
+		"digastric": [
+			"Digastricus"
+		],
+		"mylohyoid": [
+			"Mylohyoideus"
+		],
+		"stylohyoid": [
+			"Stylohyoideus"
+		],
+		"geniohyoid": [
+			"Geniohyoideus"
+		],
+		"sternohyoid": [
+			"Sternohyoideus"
+		],
+		"omohyoid": [
+			"Omohyoideus"
+		],
+		"sternothyroid": [
+			"Sternothyroideus"
+		],
+		"thyrohyoid": [
+			"Thyrohyoideus"
+		],
+		"scalene_ant": [
+			"Scalenus anterior"
+		],
+		"scalene_mid": [
+			"Scalenus medius"
+		],
+		"scalene_post": [
+			"Scalenus posterior"
+		],
+		"longus_colli": [
+			"Longus colli"
+		],
+		"longus_capitis": [
+			"Longus capitis"
+		],
+		"rca": [
+			"Rectus capitis anterior"
+		],
+		"rcl": [
+			"Rectus capitis lateralis"
+		],
+		"sup_constrictor": [
+			"Constrictor pharyngis superior"
+		],
+		"mid_constrictor": [
+			"Constrictor pharyngis medius"
+		],
+		"inf_constrictor": [
+			"Constrictor pharyngis inferior"
+		],
+		"stylopharyngeus": [
+			"Stylopharyngeus"
+		],
+		"palatopharyngeus": [
+			"Palatopharyngeus"
+		],
+		"cricothyroid": [
+			"Cricothyroideus"
+		],
+		"thyroarytenoid": [
+			"Thyroarytenoideus"
+		],
+		"oblique_arytenoid": [
+			"Arytenoideus obliquus, aryepiglottiska delen"
+		],
+		"transverse_arytenoid": [
+			"Arytenoideus transversus"
+		],
+		"lat_cricoarytenoid": [
+			"Cricoarytenoideus lateralis"
+		],
+		"post_cricoarytenoid": [
+			"Cricoarytenoideus posterior"
+		],
+		"pec_major": [
+			"Pectoralis major (stora bröstmuskeln)",
+			"Pectoralis major"
+		],
+		"pec_minor": [
+			"Pectoralis minor"
+		],
+		"subclavius": [
+			"Subclavius"
+		],
+		"serratus_ant": [
+			"Serratus anterior (boxarmuskeln)",
+			"Serratus anterior"
+		],
+		"ext_intercostals": [
+			"Intercostales externi"
+		],
+		"int_intercostals": [
+			"Intercostales interni"
+		],
+		"innermost_intercostals": [
+			"Intercostales intimi"
+		],
+		"transversus_thoracis": [
+			"Transversus thoracis"
+		],
+		"levatores_costarum": [
+			"Levatores costarum"
+		],
+		"diaphragm": [
+			"Diafragma (mellangärdet, andningsmuskeln)",
+			"Diafragma"
+		],
+		"rectus_abdominis": [
+			"Rectus abdominis (raka bukmuskeln, magrutorna)",
+			"Rectus abdominis"
+		],
+		"ext_oblique": [
+			"Obliquus externus abdominis (sneda bukmuskler)",
+			"Obliquus externus abdominis"
+		],
+		"int_oblique": [
+			"Obliquus internus abdominis (sneda bukmuskler)",
+			"Obliquus internus abdominis"
+		],
+		"transversus_abdominis": [
+			"Transversus abdominis (djupa bålmuskler)",
+			"Transversus abdominis"
+		],
+		"pyramidalis": [
+			"Pyramidalis"
+		],
+		"quadratus_lumborum": [
+			"Quadratus lumborum"
+		],
+		"trapezius": [
+			"Trapezius (kappmuskeln)",
+			"Trapezius"
+		],
+		"lat_dorsi": [
+			"Latissimus dorsi (breda ryggmuskeln)",
+			"Latissimus dorsi"
+		],
+		"rhomboid_major": [
+			"Rhomboideus major (romboideusmusklerna)",
+			"Rhomboideus major"
+		],
+		"rhomboid_minor": [
+			"Rhomboideus minor (romboideusmusklerna)",
+			"Rhomboideus minor"
+		],
+		"levator_scapulae": [
+			"Levator scapulae"
+		],
+		"serratus_post_sup": [
+			"Serratus posterior superior"
+		],
+		"serratus_post_inf": [
+			"Serratus posterior inferior"
+		],
+		"splenius_capitis": [
+			"Splenius capitis"
+		],
+		"splenius_cervicis": [
+			"Splenius cervicis"
+		],
+		"iliocostalis": [
+			"Iliocostalis (ryggsträckarna)",
+			"Iliocostalis"
+		],
+		"longissimus": [
+			"Longissimus (ryggsträckarna)",
+			"Longissimus"
+		],
+		"spinalis": [
+			"Spinalis (ryggsträckarna)",
+			"Spinalis"
+		],
+		"semispinalis": [
+			"Semispinalis"
+		],
+		"multifidus": [
+			"Multifidus"
+		],
+		"rotatores": [
+			"Rotatores"
+		],
+		"interspinales": [
+			"Interspinales"
+		],
+		"intertransversarii": [
+			"Intertransversarii"
+		],
+		"rcp_major": [
+			"Rectus capitis posterior major"
+		],
+		"rcp_minor": [
+			"Rectus capitis posterior minor"
+		],
+		"oc_superior": [
+			"Obliquus capitis superior"
+		],
+		"oc_inferior": [
+			"Obliquus capitis inferior"
+		],
+		"levator_ani": [
+			"Levator ani"
+		],
+		"coccygeus": [
+			"Coccygeus"
+		],
+		"ext_anal_sphincter": [
+			"Sphincter ani externus"
+		],
+		"deltoid": [
+			"Deltoideus (deltamuskeln)",
+			"Deltoideus"
+		],
+		"supraspinatus": [
+			"Supraspinatus (rotatorkuffen)",
+			"Supraspinatus"
+		],
+		"infraspinatus": [
+			"Infraspinatus (rotatorkuffen)",
+			"Infraspinatus"
+		],
+		"teres_minor": [
+			"Teres minor (rotatorkuffen)",
+			"Teres minor"
+		],
+		"subscapularis": [
+			"Subscapularis (rotatorkuffen)",
+			"Subscapularis"
+		],
+		"teres_major": [
+			"Teres major"
+		],
+		"biceps": [
+			"Biceps brachii (biceps)",
+			"Biceps brachii"
+		],
+		"brachialis": [
+			"Brachialis"
+		],
+		"coracobrachialis": [
+			"Coracobrachialis"
+		],
+		"triceps": [
+			"Triceps brachii (triceps)",
+			"Triceps brachii"
+		],
+		"pronator_teres": [
+			"Pronator teres"
+		],
+		"fcr": [
+			"Flexor carpi radialis (handledsböjare)",
+			"Flexor carpi radialis"
+		],
+		"palmaris_longus": [
+			"Palmaris longus"
+		],
+		"fcu": [
+			"Flexor carpi ulnaris (handledsböjare)",
+			"Flexor carpi ulnaris"
+		],
+		"fds": [
+			"Flexor digitorum superficialis (fingerböjare)",
+			"Flexor digitorum superficialis"
+		],
+		"fdp": [
+			"Flexor digitorum profundus (fingerböjare)",
+			"Flexor digitorum profundus"
+		],
+		"fpl": [
+			"Flexor pollicis longus"
+		],
+		"pronator_quadratus": [
+			"Pronator quadratus"
+		],
+		"brachioradialis": [
+			"Brachioradialis"
+		],
+		"ecrl": [
+			"Extensor carpi radialis longus (handledssträckare)",
+			"Extensor carpi radialis longus"
+		],
+		"ecrb": [
+			"Extensor carpi radialis brevis (handledssträckare)",
+			"Extensor carpi radialis brevis"
+		],
+		"extensor_digitorum": [
+			"Extensor digitorum (fingersträckare)",
+			"Extensor digitorum"
+		],
+		"edm": [
+			"Extensor digiti minimi"
+		],
+		"ecu": [
+			"Extensor carpi ulnaris (handledssträckare)",
+			"Extensor carpi ulnaris"
+		],
+		"anconeus": [
+			"Anconeus"
+		],
+		"supinator": [
+			"Supinator"
+		],
+		"apl": [
+			"Abductor pollicis longus"
+		],
+		"epb": [
+			"Extensor pollicis brevis"
+		],
+		"epl": [
+			"Extensor pollicis longus"
+		],
+		"extensor_indicis": [
+			"Extensor indicis"
+		],
+		"apb": [
+			"Abductor pollicis brevis (tumvalken)",
+			"Abductor pollicis brevis"
+		],
+		"fpb": [
+			"Flexor pollicis brevis (tumvalken)",
+			"Flexor pollicis brevis"
+		],
+		"opponens_pollicis": [
+			"Opponens pollicis (tumvalken)",
+			"Opponens pollicis"
+		],
+		"adductor_pollicis": [
+			"Adductor pollicis"
+		],
+		"adm_hand": [
+			"Abductor digiti minimi (hand) (lillfingervalken)",
+			"Abductor digiti minimi (hand)"
+		],
+		"fdm_hand": [
+			"Flexor digiti minimi brevis (hand) (lillfingervalken)",
+			"Flexor digiti minimi brevis (hand)"
+		],
+		"odm_hand": [
+			"Opponens digiti minimi (lillfingervalken)",
+			"Opponens digiti minimi"
+		],
+		"lumbricals_hand": [
+			"Lumbricales (hand)"
+		],
+		"dorsal_interossei_hand": [
+			"Interossei dorsales (hand)"
+		],
+		"palmar_interossei": [
+			"Interossei palmares"
+		],
+		"glute_max": [
+			"Gluteus maximus (stora sätesmuskeln)",
+			"Gluteus maximus"
+		],
+		"glute_med": [
+			"Gluteus medius (sätesmuskler)",
+			"Gluteus medius"
+		],
+		"glute_min": [
+			"Gluteus minimus (sätesmuskler)",
+			"Gluteus minimus"
+		],
+		"tfl": [
+			"Tensor fasciae latae"
+		],
+		"piriformis": [
+			"Piriformis"
+		],
+		"sup_gemellus": [
+			"Gemellus superior"
+		],
+		"obturator_internus": [
+			"Obturator internus"
+		],
+		"inf_gemellus": [
+			"Gemellus inferior"
+		],
+		"quadratus_femoris": [
+			"Quadratus femoris"
+		],
+		"obturator_externus": [
+			"Obturator externus"
+		],
+		"iliacus": [
+			"Iliacus (höftböjare)",
+			"Iliacus"
+		],
+		"psoas_major": [
+			"Psoas major (höftböjare)",
+			"Psoas major"
+		],
+		"rectus_femoris": [
+			"Rectus femoris (lårmuskeln, quadriceps)",
+			"Rectus femoris"
+		],
+		"vastus_lateralis": [
+			"Vastus lateralis (lårmuskeln, quadriceps)",
+			"Vastus lateralis"
+		],
+		"vastus_medialis": [
+			"Vastus medialis (lårmuskeln, quadriceps)",
+			"Vastus medialis"
+		],
+		"vastus_intermedius": [
+			"Vastus intermedius (lårmuskeln, quadriceps)",
+			"Vastus intermedius"
+		],
+		"sartorius": [
+			"Sartorius"
+		],
+		"gracilis": [
+			"Gracilis (lårets insida)",
+			"Gracilis"
+		],
+		"pectineus": [
+			"Pectineus (lårets insida)",
+			"Pectineus"
+		],
+		"adductor_longus": [
+			"Adductor longus (lårets insida)",
+			"Adductor longus"
+		],
+		"adductor_brevis": [
+			"Adductor brevis (lårets insida)",
+			"Adductor brevis"
+		],
+		"adductor_magnus": [
+			"Adductor magnus (lårets insida)",
+			"Adductor magnus"
+		],
+		"biceps_femoris": [
+			"Biceps femoris (baksida lår, hamstrings)",
+			"Biceps femoris"
+		],
+		"semitendinosus": [
+			"Semitendinosus (baksida lår, hamstrings)",
+			"Semitendinosus"
+		],
+		"semimembranosus": [
+			"Semimembranosus (baksida lår, hamstrings)",
+			"Semimembranosus"
+		],
+		"tibialis_anterior": [
+			"Tibialis anterior (skenbensmuskeln)",
+			"Tibialis anterior"
+		],
+		"edl": [
+			"Extensor digitorum longus"
+		],
+		"ehl": [
+			"Extensor hallucis longus"
+		],
+		"fibularis_tertius": [
+			"Fibularis tertius"
+		],
+		"fibularis_longus": [
+			"Fibularis longus (peroneus longus)",
+			"Fibularis longus"
+		],
+		"fibularis_brevis": [
+			"Fibularis brevis (peroneus brevis)",
+			"Fibularis brevis"
+		],
+		"gastrocnemius": [
+			"Gastrocnemius (vadmuskeln)",
+			"Gastrocnemius"
+		],
+		"soleus": [
+			"Soleus (vaden)",
+			"Soleus"
+		],
+		"plantaris": [
+			"Plantaris"
+		],
+		"popliteus": [
+			"Popliteus"
+		],
+		"tibialis_posterior": [
+			"Tibialis posterior"
+		],
+		"fdl": [
+			"Flexor digitorum longus"
+		],
+		"fhl": [
+			"Flexor hallucis longus"
+		],
+		"edb": [
+			"Extensor digitorum brevis"
+		],
+		"ehb": [
+			"Extensor hallucis brevis"
+		],
+		"abductor_hallucis": [
+			"Abductor hallucis"
+		],
+		"fdb": [
+			"Flexor digitorum brevis"
+		],
+		"adm_foot": [
+			"Abductor digiti minimi (fot)"
+		],
+		"quadratus_plantae": [
+			"Quadratus plantae"
+		],
+		"lumbricals_foot": [
+			"Lumbricales (fot)"
+		],
+		"fhb": [
+			"Flexor hallucis brevis"
+		],
+		"adductor_hallucis": [
+			"Adductor hallucis"
+		],
+		"fdm_foot": [
+			"Flexor digiti minimi brevis (fot)"
+		],
+		"odm_foot": [
+			"Opponens digiti minimi (fot)"
+		],
+		"dorsal_interossei_foot": [
+			"Interossei dorsales (fot)"
+		],
+		"plantar_interossei": [
+			"Interossei plantares"
+		]
+	},
+	"regions": {
+		"head": "Huvud",
+		"neck": "Hals",
+		"torso": "Bål",
+		"arm": "Arm",
+		"leg": "Ben"
+	},
+	"subs": {
+		"face": "Ansikte",
+		"eye": "Öga",
+		"jaw": "Käke",
+		"neck": "Hals",
+		"throat": "Strupe",
+		"chest": "Bröst",
+		"abs": "Buk",
+		"back": "Rygg",
+		"deepback": "Djup rygg",
+		"pelvicfloor": "Bäckenbotten",
+		"shoulder": "Axel",
+		"upperarm": "Överarm",
+		"forearm": "Underarm",
+		"hand": "Hand",
+		"hip": "Höft och säte",
+		"thigh": "Lår",
+		"lowerleg": "Underben",
+		"foot": "Fot"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "Pannben",
+		"b_parietal_l": "Vänster hjässben",
+		"b_parietal_r": "Höger hjässben",
+		"b_temporal_l": "Vänster tinningben",
+		"b_temporal_r": "Höger tinningben",
+		"b_occipital": "Nackben",
+		"b_sphenoid": "Kilben",
+		"b_ethmoid": "Silben",
+		"b_nasal_l": "Vänster näsben",
+		"b_nasal_r": "Höger näsben",
+		"b_lacrimal_l": "Vänster tårben",
+		"b_lacrimal_r": "Höger tårben",
+		"b_zygomatic_l": "Vänster okben",
+		"b_zygomatic_r": "Höger okben",
+		"b_maxilla_l": "Vänster överkäksben",
+		"b_maxilla_r": "Höger överkäksben",
+		"b_palatine_l": "Vänster gomben",
+		"b_palatine_r": "Höger gomben",
+		"b_inf_concha_l": "Vänster nedre näsmussla",
+		"b_inf_concha_r": "Höger nedre näsmussla",
+		"b_vomer": "Plogben",
+		"b_mandible": "Underkäke",
+		"b_hyoid": "Tungben",
+		"b_malleus_l": "Vänster hammare",
+		"b_malleus_r": "Höger hammare",
+		"b_incus_l": "Vänster städ",
+		"b_incus_r": "Höger städ",
+		"b_stapes_l": "Vänster stigbygel",
+		"b_stapes_r": "Höger stigbygel",
+		"b_c1": "Atlas (C1)",
+		"b_c2": "Axis (C2)",
+		"b_c3": "Halskota C3",
+		"b_c4": "Halskota C4",
+		"b_c5": "Halskota C5",
+		"b_c6": "Halskota C6",
+		"b_c7": "Halskota C7",
+		"b_t1": "Bröstkota T1",
+		"b_t2": "Bröstkota T2",
+		"b_t3": "Bröstkota T3",
+		"b_t4": "Bröstkota T4",
+		"b_t5": "Bröstkota T5",
+		"b_t6": "Bröstkota T6",
+		"b_t7": "Bröstkota T7",
+		"b_t8": "Bröstkota T8",
+		"b_t9": "Bröstkota T9",
+		"b_t10": "Bröstkota T10",
+		"b_t11": "Bröstkota T11",
+		"b_t12": "Bröstkota T12",
+		"b_l1": "Ländkota L1",
+		"b_l2": "Ländkota L2",
+		"b_l3": "Ländkota L3",
+		"b_l4": "Ländkota L4",
+		"b_l5": "Ländkota L5",
+		"b_sternum": "Bröstben",
+		"b_rib1_l": "Vänster revben 1",
+		"b_rib1_r": "Höger revben 1",
+		"b_rib2_l": "Vänster revben 2",
+		"b_rib2_r": "Höger revben 2",
+		"b_rib3_l": "Vänster revben 3",
+		"b_rib3_r": "Höger revben 3",
+		"b_rib4_l": "Vänster revben 4",
+		"b_rib4_r": "Höger revben 4",
+		"b_rib5_l": "Vänster revben 5",
+		"b_rib5_r": "Höger revben 5",
+		"b_rib6_l": "Vänster revben 6",
+		"b_rib6_r": "Höger revben 6",
+		"b_rib7_l": "Vänster revben 7",
+		"b_rib7_r": "Höger revben 7",
+		"b_rib8_l": "Vänster revben 8",
+		"b_rib8_r": "Höger revben 8",
+		"b_rib9_l": "Vänster revben 9",
+		"b_rib9_r": "Höger revben 9",
+		"b_rib10_l": "Vänster revben 10",
+		"b_rib10_r": "Höger revben 10",
+		"b_rib11_l": "Vänster revben 11",
+		"b_rib11_r": "Höger revben 11",
+		"b_rib12_l": "Vänster revben 12",
+		"b_rib12_r": "Höger revben 12",
+		"b_hip_l": "Vänster höftben",
+		"b_hip_r": "Höger höftben",
+		"b_sacrum": "Korsben",
+		"b_coccyx": "Svanskota",
+		"b_clavicle_l": "Vänster nyckelben",
+		"b_clavicle_r": "Höger nyckelben",
+		"b_scapula_l": "Vänster skulderblad",
+		"b_scapula_r": "Höger skulderblad",
+		"b_humerus_l": "Vänster överarmsben",
+		"b_humerus_r": "Höger överarmsben",
+		"b_radius_l": "Vänster strålben",
+		"b_radius_r": "Höger strålben",
+		"b_ulna_l": "Vänster armbågsben",
+		"b_ulna_r": "Höger armbågsben",
+		"b_scaphoid_l": "Vänster båtben (hand)",
+		"b_scaphoid_r": "Höger båtben (hand)",
+		"b_lunate_l": "Vänster månben",
+		"b_lunate_r": "Höger månben",
+		"b_triquetrum_l": "Vänster trekantsben",
+		"b_triquetrum_r": "Höger trekantsben",
+		"b_pisiform_l": "Vänster ärtben",
+		"b_pisiform_r": "Höger ärtben",
+		"b_hamate_l": "Vänster hakben",
+		"b_hamate_r": "Höger hakben",
+		"b_capitate_l": "Vänster huvudben",
+		"b_capitate_r": "Höger huvudben",
+		"b_trapezoid_l": "Vänster litet mångkantsben",
+		"b_trapezoid_r": "Höger litet mångkantsben",
+		"b_trapezium_l": "Vänster stort mångkantsben",
+		"b_trapezium_r": "Höger stort mångkantsben",
+		"b_mc1_l": "Vänster mellanhandsben 1",
+		"b_mc1_r": "Höger mellanhandsben 1",
+		"b_mc2_l": "Vänster mellanhandsben 2",
+		"b_mc2_r": "Höger mellanhandsben 2",
+		"b_mc3_l": "Vänster mellanhandsben 3",
+		"b_mc3_r": "Höger mellanhandsben 3",
+		"b_mc4_l": "Vänster mellanhandsben 4",
+		"b_mc4_r": "Höger mellanhandsben 4",
+		"b_mc5_l": "Vänster mellanhandsben 5",
+		"b_mc5_r": "Höger mellanhandsben 5",
+		"b_pph1_hand_l": "Vänster proximal falang i finger 1",
+		"b_pph1_hand_r": "Höger proximal falang i finger 1",
+		"b_pph2_hand_l": "Vänster proximal falang i finger 2",
+		"b_pph2_hand_r": "Höger proximal falang i finger 2",
+		"b_pph3_hand_l": "Vänster proximal falang i finger 3",
+		"b_pph3_hand_r": "Höger proximal falang i finger 3",
+		"b_pph4_hand_l": "Vänster proximal falang i finger 4",
+		"b_pph4_hand_r": "Höger proximal falang i finger 4",
+		"b_pph5_hand_l": "Vänster proximal falang i finger 5",
+		"b_pph5_hand_r": "Höger proximal falang i finger 5",
+		"b_mph2_hand_l": "Vänster mellersta falang i finger 2",
+		"b_mph2_hand_r": "Höger mellersta falang i finger 2",
+		"b_mph3_hand_l": "Vänster mellersta falang i finger 3",
+		"b_mph3_hand_r": "Höger mellersta falang i finger 3",
+		"b_mph4_hand_l": "Vänster mellersta falang i finger 4",
+		"b_mph4_hand_r": "Höger mellersta falang i finger 4",
+		"b_mph5_hand_l": "Vänster mellersta falang i finger 5",
+		"b_mph5_hand_r": "Höger mellersta falang i finger 5",
+		"b_dph1_hand_l": "Vänster distal falang i finger 1",
+		"b_dph1_hand_r": "Höger distal falang i finger 1",
+		"b_dph2_hand_l": "Vänster distal falang i finger 2",
+		"b_dph2_hand_r": "Höger distal falang i finger 2",
+		"b_dph3_hand_l": "Vänster distal falang i finger 3",
+		"b_dph3_hand_r": "Höger distal falang i finger 3",
+		"b_dph4_hand_l": "Vänster distal falang i finger 4",
+		"b_dph4_hand_r": "Höger distal falang i finger 4",
+		"b_dph5_hand_l": "Vänster distal falang i finger 5",
+		"b_dph5_hand_r": "Höger distal falang i finger 5",
+		"b_femur_l": "Vänster lårben",
+		"b_femur_r": "Höger lårben",
+		"b_patella_l": "Vänster knäskål",
+		"b_patella_r": "Höger knäskål",
+		"b_tibia_l": "Vänster skenben",
+		"b_tibia_r": "Höger skenben",
+		"b_fibula_l": "Vänster vadben",
+		"b_fibula_r": "Höger vadben",
+		"b_talus_l": "Vänster språngben",
+		"b_talus_r": "Höger språngben",
+		"b_calcaneus_l": "Vänster hälben",
+		"b_calcaneus_r": "Höger hälben",
+		"b_navicular_l": "Vänster båtben (fot)",
+		"b_navicular_r": "Höger båtben (fot)",
+		"b_med_cuneiform_l": "Vänster inre kilben",
+		"b_med_cuneiform_r": "Höger inre kilben",
+		"b_int_cuneiform_l": "Vänster mellersta kilben",
+		"b_int_cuneiform_r": "Höger mellersta kilben",
+		"b_lat_cuneiform_l": "Vänster yttre kilben",
+		"b_lat_cuneiform_r": "Höger yttre kilben",
+		"b_cuboid_l": "Vänster tärningsben",
+		"b_cuboid_r": "Höger tärningsben",
+		"b_mt1_l": "Vänster mellanfotsben 1",
+		"b_mt1_r": "Höger mellanfotsben 1",
+		"b_mt2_l": "Vänster mellanfotsben 2",
+		"b_mt2_r": "Höger mellanfotsben 2",
+		"b_mt3_l": "Vänster mellanfotsben 3",
+		"b_mt3_r": "Höger mellanfotsben 3",
+		"b_mt4_l": "Vänster mellanfotsben 4",
+		"b_mt4_r": "Höger mellanfotsben 4",
+		"b_mt5_l": "Vänster mellanfotsben 5",
+		"b_mt5_r": "Höger mellanfotsben 5",
+		"b_pph1_foot_l": "Vänster proximal falang i tå 1",
+		"b_pph1_foot_r": "Höger proximal falang i tå 1",
+		"b_pph2_foot_l": "Vänster proximal falang i tå 2",
+		"b_pph2_foot_r": "Höger proximal falang i tå 2",
+		"b_pph3_foot_l": "Vänster proximal falang i tå 3",
+		"b_pph3_foot_r": "Höger proximal falang i tå 3",
+		"b_pph4_foot_l": "Vänster proximal falang i tå 4",
+		"b_pph4_foot_r": "Höger proximal falang i tå 4",
+		"b_pph5_foot_l": "Vänster proximal falang i tå 5",
+		"b_pph5_foot_r": "Höger proximal falang i tå 5",
+		"b_mph2_foot_l": "Vänster mellersta falang i tå 2",
+		"b_mph2_foot_r": "Höger mellersta falang i tå 2",
+		"b_mph3_foot_l": "Vänster mellersta falang i tå 3",
+		"b_mph3_foot_r": "Höger mellersta falang i tå 3",
+		"b_mph4_foot_l": "Vänster mellersta falang i tå 4",
+		"b_mph4_foot_r": "Höger mellersta falang i tå 4",
+		"b_mph5_foot_l": "Vänster mellersta falang i tå 5",
+		"b_mph5_foot_r": "Höger mellersta falang i tå 5",
+		"b_dph1_foot_l": "Vänster distal falang i tå 1",
+		"b_dph1_foot_r": "Höger distal falang i tå 1",
+		"b_dph2_foot_l": "Vänster distal falang i tå 2",
+		"b_dph2_foot_r": "Höger distal falang i tå 2",
+		"b_dph3_foot_l": "Vänster distal falang i tå 3",
+		"b_dph3_foot_r": "Höger distal falang i tå 3",
+		"b_dph4_foot_l": "Vänster distal falang i tå 4",
+		"b_dph4_foot_r": "Höger distal falang i tå 4",
+		"b_dph5_foot_l": "Vänster distal falang i tå 5",
+		"b_dph5_foot_r": "Höger distal falang i tå 5"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "Lyfter ögonbrynen och rynkar pannan, som vid förvåning."
+		},
+		"occipitalis": {
+			"does": "Drar huvudsvålen bakåt, tillsammans med frontalis."
+		},
+		"temporoparietalis": {
+			"does": "Spänner huvudsvålen; ett tunt skikt ovanför örat."
+		},
+		"orbicularis_oculi": {
+			"does": "Sluter ögonlocken: lätt för att blinka, hårt för att knipa ihop ögonen."
+		},
+		"corrugator": {
+			"does": "Drar ögonbrynen nedåt och ihop, som när man rynkar ögonbrynen."
+		},
+		"procerus": {
+			"does": "Drar ögonbrynens inre del nedåt och rynkar näsroten."
+		},
+		"nasalis": {
+			"does": "Trycker ihop och vidgar näsborrarna."
+		},
+		"depressor_septi": {
+			"does": "Drar nästippen nedåt."
+		},
+		"llsan": {
+			"does": "Lyfter överläppen och vidgar näsborren, som när man morrar."
+		},
+		"lls": {
+			"does": "Lyfter överläppen."
+		},
+		"zyg_minor": {
+			"does": "Lyfter överläppen så att de övre tänderna syns."
+		},
+		"zyg_major": {
+			"does": "Drar mungiporna uppåt och utåt; den viktigaste leendemuskeln."
+		},
+		"lao": {
+			"does": "Lyfter mungiporna."
+		},
+		"risorius": {
+			"does": "Drar mungiporna åt sidan, som i en grimas."
+		},
+		"orbicularis_oris": {
+			"does": "Sluter läpparna och trutar med dem, som vid en kyss."
+		},
+		"buccinator": {
+			"does": "Pressar kinderna mot tänderna när man tuggar eller blåser."
+		},
+		"dao": {
+			"does": "Drar mungiporna nedåt, som i ett ledset ansikte."
+		},
+		"dli": {
+			"does": "Drar underläppen nedåt."
+		},
+		"mentalis": {
+			"does": "Lyfter och rynkar hakan och skjuter fram underläppen, som när man surmular."
+		},
+		"lps": {
+			"does": "Lyfter det övre ögonlocket."
+		},
+		"sup_rectus": {
+			"does": "Vrider ögat uppåt (och lite inåt)."
+		},
+		"inf_rectus": {
+			"does": "Vrider ögat nedåt (och lite inåt)."
+		},
+		"med_rectus": {
+			"does": "Vrider ögat inåt, mot näsan."
+		},
+		"lat_rectus": {
+			"does": "Vrider ögat utåt, bort från näsan."
+		},
+		"sup_oblique": {
+			"does": "Vrider ögat nedåt och utåt. Senan löper genom en trissa, trochlea."
+		},
+		"inf_oblique": {
+			"does": "Vrider ögat uppåt och utåt."
+		},
+		"masseter": {
+			"does": "Stänger käken; den viktigaste tuggmuskeln och mycket stark för sin storlek."
+		},
+		"temporalis": {
+			"does": "Stänger käken och drar den bakåt."
+		},
+		"med_pterygoid": {
+			"does": "Stänger käken och för den från sida till sida när man tuggar."
+		},
+		"lat_pterygoid": {
+			"does": "Öppnar käken och för den framåt och från sida till sida."
+		},
+		"genioglossus": {
+			"does": "Sträcker ut tungan; utgör större delen av tungan."
+		},
+		"hyoglossus": {
+			"does": "Drar tungan nedåt och bakåt."
+		},
+		"platysma": {
+			"does": "Spänner huden på halsen och drar mungiporna nedåt."
+		},
+		"scm": {
+			"does": "Vrider huvudet åt motsatt sida; vänster och höger muskel tillsammans böjer halsen framåt."
+		},
+		"digastric": {
+			"does": "Öppnar käken och lyfter tungbenet när man sväljer."
+		},
+		"mylohyoid": {
+			"does": "Lyfter munbotten och tungbenet när man sväljer."
+		},
+		"stylohyoid": {
+			"does": "Drar tungbenet uppåt och bakåt när man sväljer."
+		},
+		"geniohyoid": {
+			"does": "Drar tungbenet framåt och uppåt."
+		},
+		"sternohyoid": {
+			"does": "Drar tungbenet nedåt efter sväljningen."
+		},
+		"omohyoid": {
+			"does": "Drar tungbenet nedåt. Har två muskelbukar som förenas av en sena."
+		},
+		"sternothyroid": {
+			"does": "Drar struphuvudet (larynx) nedåt."
+		},
+		"thyrohyoid": {
+			"does": "Drar tungbenet nedåt, eller lyfter struphuvudet."
+		},
+		"scalene_ant": {
+			"does": "Böjer halsen åt sidan och lyfter första revbenet vid ansträngd andning."
+		},
+		"scalene_mid": {
+			"does": "Böjer halsen åt sidan och lyfter första revbenet."
+		},
+		"scalene_post": {
+			"does": "Böjer halsen åt sidan och lyfter andra revbenet."
+		},
+		"longus_colli": {
+			"does": "Böjer halsen framåt."
+		},
+		"longus_capitis": {
+			"does": "Böjer huvudet och halsen framåt."
+		},
+		"rca": {
+			"does": "Böjer huvudet framåt, som när man nickar."
+		},
+		"rcl": {
+			"does": "Lutar huvudet åt sidan."
+		},
+		"sup_constrictor": {
+			"does": "Pressar ner maten genom svalget när man sväljer; den översta av de tre."
+		},
+		"mid_constrictor": {
+			"does": "Pressar ner maten genom svalget när man sväljer; den mellersta av de tre."
+		},
+		"inf_constrictor": {
+			"does": "Pressar ner maten genom svalget när man sväljer; den nedersta av de tre."
+		},
+		"stylopharyngeus": {
+			"does": "Lyfter och vidgar svalget när man sväljer."
+		},
+		"palatopharyngeus": {
+			"does": "Lyfter svalget och hjälper till att stänga vägen till näsan när man sväljer."
+		},
+		"cricothyroid": {
+			"does": "Sträcker stämbanden för att höja röstens tonhöjd."
+		},
+		"thyroarytenoid": {
+			"does": "Gör stämbanden kortare och slappare, vilket sänker tonhöjden."
+		},
+		"oblique_arytenoid": {
+			"does": "Gör ingången till struphuvudet smalare när man sväljer, så att maten inte hamnar i luftstrupen."
+		},
+		"transverse_arytenoid": {
+			"does": "För ihop stämbanden."
+		},
+		"lat_cricoarytenoid": {
+			"does": "För ihop stämbanden för tal."
+		},
+		"post_cricoarytenoid": {
+			"does": "Drar isär stämbanden för att öppna luftvägen; den enda muskel som gör det."
+		},
+		"pec_major": {
+			"does": "För armen tvärs över kroppen och roterar den inåt.",
+			"trained": "bänkpress, armhävningar, flyes."
+		},
+		"pec_major_clav": {
+			"does": "Lyfter armen framåt och tvärs över kroppen.",
+			"trained": "lutande bänkpress, armhävningar."
+		},
+		"pec_major_stern": {
+			"does": "Drar armen nedåt och tvärs över kroppen.",
+			"trained": "bänkpress, dips."
+		},
+		"pec_minor": {
+			"does": "Drar skulderbladet framåt och nedåt."
+		},
+		"subclavius": {
+			"does": "Stabiliserar nyckelbenet genom att dra det nedåt och inåt."
+		},
+		"serratus_ant": {
+			"does": "Drar skulderbladet framåt runt revbenen och hjälper till att lyfta armen över huvudet.",
+			"trained": "armhävningar, boxningsslag."
+		},
+		"ext_intercostals": {
+			"does": "Lyfter revbenen för att andas in."
+		},
+		"int_intercostals": {
+			"does": "Drar revbenen nedåt för att andas ut kraftigt."
+		},
+		"innermost_intercostals": {
+			"does": "Hjälper intercostales interni att röra revbenen."
+		},
+		"transversus_thoracis": {
+			"does": "Drar revbenens framsida nedåt och hjälper dig att andas ut."
+		},
+		"levatores_costarum": {
+			"does": "Lyfter revbenen."
+		},
+		"diaphragm": {
+			"does": "Plattas till och drar in luft i lungorna; den viktigaste andningsmuskeln."
+		},
+		"rectus_abdominis": {
+			"does": "Böjer bålen framåt, som vid en situp.",
+			"trained": "crunches, benlyft, plankan."
+		},
+		"ext_oblique": {
+			"does": "Böjer bålen åt sidan och vrider den åt motsatt sida.",
+			"trained": "sidoplanka, woodchops."
+		},
+		"int_oblique": {
+			"does": "Böjer bålen åt sidan och vrider den åt samma sida.",
+			"trained": "sidoplanka, woodchops."
+		},
+		"transversus_abdominis": {
+			"does": "Drar in magen och stagar upp ryggraden.",
+			"trained": "plankan, stomach vacuum."
+		},
+		"pyramidalis": {
+			"does": "Spänner linea alba. Saknas hos vissa människor."
+		},
+		"quadratus_lumborum": {
+			"does": "Böjer bålen åt sidan och lyfter höften på samma sida.",
+			"trained": "sidoplanka, suitcase carry."
+		},
+		"trapezius": {
+			"does": "Lyfter, sänker, drar bakåt och roterar skulderbladen.",
+			"trained": "axelryckningar, rodd, face pulls."
+		},
+		"trap_upper": {
+			"does": "Drar upp axlarna och hjälper till att luta huvudet bakåt.",
+			"trained": "axelryckningar."
+		},
+		"trap_middle": {
+			"does": "Drar ihop skulderbladen.",
+			"trained": "rodd, face pulls."
+		},
+		"trap_lower": {
+			"does": "Drar skulderbladen nedåt och roterar dem när armen lyfts.",
+			"trained": "Y-lyft, chins."
+		},
+		"lat_dorsi": {
+			"does": "Drar armen nedåt och bakåt mot kroppen och roterar den inåt.",
+			"trained": "chins, latsdrag, rodd."
+		},
+		"rhomboid_major": {
+			"does": "Drar skulderbladet mot ryggraden.",
+			"trained": "rodd."
+		},
+		"rhomboid_minor": {
+			"does": "Drar skulderbladet mot ryggraden.",
+			"trained": "rodd."
+		},
+		"levator_scapulae": {
+			"does": "Lyfter skulderbladet och böjer halsen åt sidan.",
+			"trained": "axelryckningar."
+		},
+		"serratus_post_sup": {
+			"does": "Lyfter de övre revbenen och hjälper dig att andas in."
+		},
+		"serratus_post_inf": {
+			"does": "Drar de nedre revbenen nedåt och bakåt."
+		},
+		"splenius_capitis": {
+			"does": "Lutar huvudet bakåt och vrider det åt samma sida."
+		},
+		"splenius_cervicis": {
+			"does": "Sträcker halsen och vrider den åt samma sida."
+		},
+		"iliocostalis": {
+			"does": "Sträcker ryggen och böjer den åt sidan; den yttre strängen av ryggsträckarna.",
+			"trained": "marklyft, ryggresningar."
+		},
+		"longissimus": {
+			"does": "Sträcker ryggen och halsen; den mellersta strängen av ryggsträckarna.",
+			"trained": "marklyft, ryggresningar."
+		},
+		"spinalis": {
+			"does": "Sträcker ryggraden; den inre strängen av ryggsträckarna.",
+			"trained": "marklyft, ryggresningar."
+		},
+		"semispinalis": {
+			"does": "Sträcker övre delen av ryggen och halsen och vrider dem åt motsatt sida."
+		},
+		"semispinalis_cap": {
+			"does": "Lutar huvudet bakåt; den tjocka muskeln i nacken, under splenius."
+		},
+		"multifidus": {
+			"does": "Stabiliserar varje kota och sträcker ryggraden; viktig för hållningen."
+		},
+		"rotatores": {
+			"does": "Stabiliserar och vrider kotorna."
+		},
+		"interspinales": {
+			"does": "Hjälper till att sträcka ryggraden."
+		},
+		"intertransversarii": {
+			"does": "Hjälper till att böja ryggraden åt sidan."
+		},
+		"rcp_major": {
+			"does": "Lutar huvudet bakåt och vrider det åt samma sida."
+		},
+		"rcp_minor": {
+			"does": "Lutar huvudet bakåt."
+		},
+		"oc_superior": {
+			"does": "Lutar huvudet bakåt och åt sidan."
+		},
+		"oc_inferior": {
+			"does": "Vrider huvudet åt samma sida genom att rotera den första kotan (atlas) på den andra (axis)."
+		},
+		"levator_ani": {
+			"does": "Bär upp bäckenorganen och hjälper till att kontrollera urin och avföring.",
+			"trained": "knipövningar."
+		},
+		"coccygeus": {
+			"does": "Stöder bäckenbotten och drar svanskotan framåt."
+		},
+		"ext_anal_sphincter": {
+			"does": "Håller analöppningen stängd tills du väljer att öppna den."
+		},
+		"deltoid": {
+			"does": "Lyfter armen framåt, åt sidan och bakåt.",
+			"trained": "axelpress, sidolyft."
+		},
+		"delt_ant": {
+			"does": "Lyfter armen framåt.",
+			"trained": "axelpress, framåtlyft."
+		},
+		"delt_mid": {
+			"does": "Lyfter armen ut åt sidan.",
+			"trained": "sidolyft."
+		},
+		"delt_post": {
+			"does": "Drar armen bakåt.",
+			"trained": "omvända flyes, face pulls."
+		},
+		"supraspinatus": {
+			"does": "Påbörjar lyftet av armen åt sidan och stabiliserar axeln.",
+			"trained": "scaptionlyft."
+		},
+		"infraspinatus": {
+			"does": "Roterar armen utåt och stabiliserar axeln.",
+			"trained": "utåtrotationer, face pulls."
+		},
+		"teres_minor": {
+			"does": "Roterar armen utåt och stabiliserar axeln.",
+			"trained": "utåtrotationer."
+		},
+		"subscapularis": {
+			"does": "Roterar armen inåt och stabiliserar axeln.",
+			"trained": "inåtrotationer."
+		},
+		"teres_major": {
+			"does": "Drar armen nedåt och bakåt och roterar den inåt.",
+			"trained": "rodd, chins."
+		},
+		"biceps": {
+			"does": "Böjer armbågen och vrider handflatan uppåt.",
+			"trained": "curls, chins med underhandsgrepp."
+		},
+		"biceps_long": {
+			"does": "Böjer armbågen och vrider handflatan uppåt. Senan löper inuti axelleden, över överarmsbenets topp.",
+			"trained": "curls, chins med underhandsgrepp."
+		},
+		"biceps_short": {
+			"does": "Böjer armbågen och vrider handflatan uppåt.",
+			"trained": "curls, chins med underhandsgrepp."
+		},
+		"brachialis": {
+			"does": "Böjer armbågen, oavsett hur handflatan är vänd.",
+			"trained": "hammercurls, omvända curls."
+		},
+		"coracobrachialis": {
+			"does": "Lyfter armen framåt och in mot kroppen."
+		},
+		"triceps": {
+			"does": "Sträcker armbågen.",
+			"trained": "pushdowns, dips, bänkpress med smalt grepp."
+		},
+		"triceps_long": {
+			"does": "Sträcker armbågen och drar armen bakåt; det enda huvudet som går över axeln.",
+			"trained": "tricepsextensioner över huvudet."
+		},
+		"triceps_lat": {
+			"does": "Sträcker armbågen.",
+			"trained": "pushdowns, dips."
+		},
+		"triceps_med": {
+			"does": "Sträcker armbågen.",
+			"trained": "pushdowns, dips."
+		},
+		"pronator_teres": {
+			"does": "Vrider handflatan nedåt och hjälper till att böja armbågen."
+		},
+		"fcr": {
+			"does": "Böjer handleden och lutar den mot tummen.",
+			"trained": "handledscurls."
+		},
+		"palmaris_longus": {
+			"does": "Böjer handleden. Saknas hos ungefär 1 av 7 människor."
+		},
+		"fcu": {
+			"does": "Böjer handleden och lutar den mot lillfingret.",
+			"trained": "handledscurls."
+		},
+		"fds": {
+			"does": "Böjer fingrarna i deras mellersta leder.",
+			"trained": "farmer’s walk, dead hangs."
+		},
+		"fdp": {
+			"does": "Böjer fingertopparna; den enda muskel som gör det.",
+			"trained": "farmer’s walk, dead hangs."
+		},
+		"fpl": {
+			"does": "Böjer tumspetsen."
+		},
+		"pronator_quadratus": {
+			"does": "Vrider handflatan nedåt; den viktigaste muskeln för det."
+		},
+		"brachioradialis": {
+			"does": "Böjer armbågen, starkast med tummen uppåt.",
+			"trained": "hammercurls."
+		},
+		"ecrl": {
+			"does": "Böjer handleden bakåt och lutar den mot tummen.",
+			"trained": "omvända handledscurls."
+		},
+		"ecrb": {
+			"does": "Böjer handleden bakåt; den muskel som oftast är inblandad vid tennisarmbåge."
+		},
+		"extensor_digitorum": {
+			"does": "Sträcker fingrarna och böjer handleden bakåt.",
+			"trained": "fingersträckningar med gummiband, omvända handledscurls."
+		},
+		"edm": {
+			"does": "Sträcker lillfingret."
+		},
+		"ecu": {
+			"does": "Böjer handleden bakåt och lutar den mot lillfingret.",
+			"trained": "omvända handledscurls."
+		},
+		"anconeus": {
+			"does": "Hjälper till att sträcka armbågen och stabiliserar den."
+		},
+		"supinator": {
+			"does": "Vrider handflatan uppåt."
+		},
+		"apl": {
+			"does": "För tummen bort från handflatan och ut åt sidan."
+		},
+		"epb": {
+			"does": "Sträcker tummen vid basen."
+		},
+		"epl": {
+			"does": "Sträcker tumspetsen, som när man gör tummen upp."
+		},
+		"extensor_indicis": {
+			"does": "Sträcker pekfingret, för att peka."
+		},
+		"apb": {
+			"does": "För tummen bort från handflatan."
+		},
+		"fpb": {
+			"does": "Böjer tummen vid basen."
+		},
+		"opponens_pollicis": {
+			"does": "För tummen över handflatan till fingertopparna."
+		},
+		"adductor_pollicis": {
+			"does": "Drar tummen mot handflatan, som i ett nypgrepp."
+		},
+		"adm_hand": {
+			"does": "Spretar ut lillfingret från de andra."
+		},
+		"fdm_hand": {
+			"does": "Böjer lillfingret vid basen."
+		},
+		"odm_hand": {
+			"does": "Kupar handflatan och för lillfingret mot tummen."
+		},
+		"lumbricals_hand": {
+			"does": "Böjer knogarna medan fingrarna hålls raka, som när man bär en bricka."
+		},
+		"dorsal_interossei_hand": {
+			"does": "Spretar isär fingrarna."
+		},
+		"palmar_interossei": {
+			"does": "För ihop fingrarna. De är tre, för pekfingret, ringfingret och lillfingret; modellen har bara lillfingrets, och de andra två är ritade efter den."
+		},
+		"glute_max": {
+			"does": "Sträcker höften, som när man reser sig eller klättrar; kroppens största muskel.",
+			"trained": "knäböj, hip thrusts, marklyft."
+		},
+		"glute_med": {
+			"does": "För låret ut åt sidan och håller höfterna i nivå när du går.",
+			"trained": "sidosteg med gummiband, sidliggande benlyft."
+		},
+		"glute_min": {
+			"does": "För låret ut åt sidan och roterar det inåt.",
+			"trained": "sidosteg med gummiband."
+		},
+		"tfl": {
+			"does": "Lyfter låret framåt och utåt och spänner iliotibialbandet (IT-bandet)."
+		},
+		"piriformis": {
+			"does": "Roterar låret utåt."
+		},
+		"sup_gemellus": {
+			"does": "Hjälper till att rotera låret utåt."
+		},
+		"obturator_internus": {
+			"does": "Roterar låret utåt och stabiliserar höften."
+		},
+		"inf_gemellus": {
+			"does": "Hjälper till att rotera låret utåt."
+		},
+		"quadratus_femoris": {
+			"does": "Roterar låret utåt."
+		},
+		"obturator_externus": {
+			"does": "Roterar låret utåt."
+		},
+		"iliacus": {
+			"does": "Lyfter låret mot bröstet.",
+			"trained": "hängande knälyft."
+		},
+		"psoas_major": {
+			"does": "Lyfter låret mot bröstet och hjälper till att böja bålen framåt.",
+			"trained": "hängande benlyft."
+		},
+		"rectus_femoris": {
+			"does": "Sträcker knät och lyfter låret; det enda huvudet i quadriceps som går över höften.",
+			"trained": "knäböj, benspark."
+		},
+		"vastus_lateralis": {
+			"does": "Sträcker knät; det största huvudet i quadriceps.",
+			"trained": "knäböj, benpress."
+		},
+		"vastus_medialis": {
+			"does": "Sträcker knät; den droppformade bulan ovanför knäts insida.",
+			"trained": "knäböj, utfallssteg."
+		},
+		"vastus_intermedius": {
+			"does": "Sträcker knät; ligger under rectus femoris.",
+			"trained": "knäböj, benpress."
+		},
+		"sartorius": {
+			"does": "Böjer höft och knä och roterar låret utåt, som när man sitter i skräddarställning; kroppens längsta muskel."
+		},
+		"gracilis": {
+			"does": "Drar låret inåt och hjälper till att böja knät."
+		},
+		"pectineus": {
+			"does": "Drar låret inåt och framåt."
+		},
+		"adductor_longus": {
+			"does": "Drar låret inåt.",
+			"trained": "Copenhagen-plankan, adduktormaskin."
+		},
+		"adductor_brevis": {
+			"does": "Drar låret inåt.",
+			"trained": "adduktormaskin."
+		},
+		"adductor_magnus": {
+			"does": "Drar låret inåt och hjälper till att sträcka höften.",
+			"trained": "knäböj, adduktormaskin."
+		},
+		"biceps_femoris": {
+			"does": "Böjer knät och sträcker höften.",
+			"trained": "rumänska marklyft, lårcurls."
+		},
+		"biceps_femoris_long": {
+			"does": "Böjer knät och sträcker höften.",
+			"trained": "rumänska marklyft, lårcurls."
+		},
+		"biceps_femoris_short": {
+			"does": "Böjer knät; den enda delen av hamstrings som inte går över höften.",
+			"trained": "lårcurls."
+		},
+		"semitendinosus": {
+			"does": "Böjer knät och sträcker höften.",
+			"trained": "rumänska marklyft, lårcurls."
+		},
+		"semimembranosus": {
+			"does": "Böjer knät och sträcker höften.",
+			"trained": "rumänska marklyft, lårcurls."
+		},
+		"tibialis_anterior": {
+			"does": "Lyfter foten mot skenbenet och lutar fotsulan inåt.",
+			"trained": "tibialislyft."
+		},
+		"edl": {
+			"does": "Lyfter de fyra mindre tårna och foten."
+		},
+		"ehl": {
+			"does": "Lyfter stortån."
+		},
+		"fibularis_tertius": {
+			"does": "Lyfter foten och lutar fotsulan utåt."
+		},
+		"fibularis_longus": {
+			"does": "Sträcker foten, lutar fotsulan utåt och stöder fotvalvet."
+		},
+		"fibularis_brevis": {
+			"does": "Sträcker foten och lutar fotsulan utåt."
+		},
+		"gastrocnemius": {
+			"does": "Sträcker foten så att hälen lyfts, och hjälper till att böja knät.",
+			"trained": "stående tåhävningar, hopp."
+		},
+		"gastroc_med": {
+			"does": "Sträcker foten så att hälen lyfts, och hjälper till att böja knät.",
+			"trained": "stående tåhävningar."
+		},
+		"gastroc_lat": {
+			"does": "Sträcker foten så att hälen lyfts, och hjälper till att böja knät.",
+			"trained": "stående tåhävningar."
+		},
+		"soleus": {
+			"does": "Sträcker foten, framför allt med böjt knä, och håller dig stadig när du står.",
+			"trained": "sittande tåhävningar."
+		},
+		"plantaris": {
+			"does": "Hjälper vadmusklerna att sträcka foten. En liten muskel med en mycket lång sena; saknas hos vissa människor."
+		},
+		"popliteus": {
+			"does": "Låser upp det sträckta knät så att det kan böjas."
+		},
+		"tibialis_posterior": {
+			"does": "Sträcker foten, lutar fotsulan inåt och stöder fotvalvet."
+		},
+		"fdl": {
+			"does": "Kröker de fyra mindre tårna."
+		},
+		"fhl": {
+			"does": "Kröker stortån och hjälper till med frånskjutet när du går."
+		},
+		"edb": {
+			"does": "Lyfter tå 2 till 4."
+		},
+		"ehb": {
+			"does": "Lyfter stortån vid basen."
+		},
+		"abductor_hallucis": {
+			"does": "För stortån bort från de andra tårna och stöder fotvalvet."
+		},
+		"fdb": {
+			"does": "Böjer de fyra mindre tårna i deras mellersta leder."
+		},
+		"adm_foot": {
+			"does": "För lilltån bort från de andra."
+		},
+		"quadratus_plantae": {
+			"does": "Hjälper flexor digitorum longus att kröka de fyra mindre tårna."
+		},
+		"lumbricals_foot": {
+			"does": "Böjer tårna vid basen medan topparna hålls raka. De är fyra, för andra till femte tån; modellen har bara den första, och de andra tre är ritade efter den."
+		},
+		"fhb": {
+			"does": "Böjer stortån vid basen."
+		},
+		"adductor_hallucis": {
+			"does": "Drar stortån mot de andra tårna."
+		},
+		"fdm_foot": {
+			"does": "Böjer lilltån vid basen."
+		},
+		"odm_foot": {
+			"does": "Drar femte mellanfotsbenet nedåt och inåt. Saknas hos vissa människor."
+		},
+		"dorsal_interossei_foot": {
+			"does": "Spretar isär tårna."
+		},
+		"plantar_interossei": {
+			"does": "För ihop tårna."
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "Det där är hälsenan (akillessenan). Den fäster vadmusklerna vid hälbenet. Det är inte en muskel.",
+		"it_band": "Det där är iliotibialbandet (IT-bandet), en tjock remsa fascia längs lårets utsida. Det är inte en muskel.",
+		"epicranial_aponeurosis": "Det där är galea aponeurotica (aponeurosis epicranialis), en senplatta över skallens topp som förbinder frontalis och occipitalis. Det är inte en muskel.",
+		"linea_alba": "Det där är linea alba, senbandet som löper nedåt längs bukens mitt. Det är inte en muskel.",
+		"inguinal_ligament": "Det där är ljumskligamentet (ligamentum inguinale), som går från benutskottet framtill på höften till blygdbenet. Det är inte en muskel."
+	}
+}

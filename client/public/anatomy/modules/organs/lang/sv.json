@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "Organ i 3D. Dra för att vrida, scrolla eller nyp för att zooma, klicka på ett organ för att välja det.",
+		"rail_aria": "Organsystem",
+		"loading_name": "Organ",
+		"sub": "Lär dig varje organ i kroppen",
+		"review_hint": "Klicka på valfritt organ för att se dess namn.",
+		"voice_title": "Röstkommandon (V), bara på engelska. Säg ett område, till exempel ”head”, ”chest”, ”abdomen”, ”pelvis” eller ”whole body”.",
+		"body": "Kropp",
+		"body_m": "Man",
+		"body_f": "Kvinna",
+		"body_m_title": "Manliga könsorgan och urinrör (G)",
+		"body_f_title": "Kvinnliga könsorgan (G)",
+		"layer_2": "Djupa",
+		"layer_1_title": "Alla organ (L)",
+		"layer_2_title": "Dölj de yttre organen (lungor, lever, magsäck, tunntarm, tjocktarm) för att se vad som ligger bakom (L)",
+		"xray_title": "Se genom organen och klicka på dem bakom (X)",
+		"peel_title": "Klicka på ett organ för att dölja det och se vad som finns bakom. Skift-klick gör samma sak.",
+		"bones_title": "Visa eller dölj skelettet runt organen (B)",
+		"view_hint_narrow": "Zoom flyttar bara kameran; förhöret fortsätter. Djupa döljer de yttre organen. Röntgen låter dig trycka på organ bakom andra. Dölj-läget döljer organet du trycker på.",
+		"bones": "Organ",
+		"set_names": "Viktigaste {n}",
+		"set_all": "Alla {n}",
+		"set_hint_names": "De {n} organ en grundkurs i anatomi kräver att du kan, i fem system.",
+		"set_hint_all": "Varje del i modellen, {n} i allt: lungornas och leverns lober, delarna av svalget, hypofysen och penis, livmoderhalsen med mera.",
+		"find_bone": "Hitta ett organ",
+		"search_ph": "t.ex. lever, luftstrupe, binjure",
+		"credit": "3D-modeller: {za}, baserade på {bp} © The Database Center for Life Science, {cc}; kvinnliga bäckenorgan från {hra}, {ccby}. Gjort av @samplesize_1.",
+		"what_all": "Att byta till Alla",
+		"what_names": "Att byta till Viktigaste",
+		"what_body": "Att byta till kroppen: {body}",
+		"ctx_bone": "Det där är en del av skelettet, inte ett organ. Bone Atlas har alla 206 ben.",
+		"ctx_heart": "Det där är hjärtat. Det finns inte i den här atlasen; en Heart Atlas är planerad.",
+		"ctx_muscle": "Det där är diafragman, andningsmuskeln mellan bröst och buk. Muscle Atlas har den.",
+		"ctx_other": "Det där är inte ett av organen.",
+		"thats_the_reveal": "Det är {name}. Klicka på det lysande organet.",
+		"show_hidden": {
+			"one": "Visa {n} dolt organ",
+			"other": "Visa {n} dolda organ"
+		},
+		"voice_listening": "Lyssnar… säg ”head”, ”chest”, ”abdomen”, ”pelvis”, ”whole body”",
+		"study_meta": "{i} av {n} · ← → för att bläddra, eller klicka på valfritt organ",
+		"no_bones": "Inga organ i det här urvalet",
+		"reveal_eyebrow": "Här är det. Klicka på det lysande organet",
+		"whole_body": "Alla system",
+		"hint_study": "Gå igenom organen med pilarna eller klicka på valfritt organ för att se namnet och vad det gör. Ingen poäng.",
+		"hint_practice": "Hitta varje organ. Missar kommer tillbaka några frågor senare tills du får dem rätt.",
+		"hint_test": "Varje organ en gång, på tid, utan hjälp. Ditt bästa resultat sparas i den här webbläsaren.",
+		"hints_hint_on": "Namnen har sina andra namn med sig, som ”Luftstrupe (trakea)” och ”Livmoder (uterus)”.",
+		"hints_hint_off": "Bara de anatomiska namnen, som ”Luftstrupe” och ”Livmoder”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> zooma (igen för vänster, sedan höger) · <kbd>Esc</kbd> avmarkera, sedan zooma ut · <kbd>L</kbd> djupa organ · <kbd>G</kbd> man / kvinna · <kbd>V</kbd> röst · <kbd>H</kbd> ledtrådar · <kbd>X</kbd> röntgen · <kbd>B</kbd> skelett · <kbd>C</kbd> ren vy · <kbd>R</kbd> återställ vy",
+		"peel_on": "Dölj-läge på: ett klick på ett organ döljer det.",
+		"layer_toast": [
+			"Lager: alla organ",
+			"Lager: bara djupa organ"
+		],
+		"body_toast": [
+			"Mannens kropp",
+			"Kvinnans kropp"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Näshåla"
+		],
+		"nasal_septum": [
+			"Nässkiljevägg (väggen mellan näsborrarna)",
+			"Nässkiljevägg"
+		],
+		"conchae": [
+			"Nedre näsmusslor (turbinater)",
+			"Nedre näsmusslor"
+		],
+		"frontal_sinus": [
+			"Pannhåla"
+		],
+		"sphenoid_sinus": [
+			"Kilbenshåla"
+		],
+		"ethmoid_cells": [
+			"Silbensceller (silbenshålor)",
+			"Silbensceller"
+		],
+		"nasopharynx": [
+			"Nässvalg"
+		],
+		"oropharynx": [
+			"Mellansvalg"
+		],
+		"laryngopharynx": [
+			"Nedre svalg (hypofarynx)",
+			"Nedre svalg"
+		],
+		"epiglottis": [
+			"Struplock"
+		],
+		"thyroid_cartilage": [
+			"Sköldbrosk (adamsäpple)",
+			"Sköldbrosk"
+		],
+		"cricoid_cartilage": [
+			"Ringbrosk"
+		],
+		"arytenoid_cartilages": [
+			"Kannbrosk"
+		],
+		"trachea": [
+			"Luftstrupe (trakea)",
+			"Luftstrupe"
+		],
+		"main_bronchus_r": [
+			"Höger huvudbronk"
+		],
+		"main_bronchus_l": [
+			"Vänster huvudbronk"
+		],
+		"lobar_bronchi": [
+			"Lobbronker (sekundära bronker)",
+			"Lobbronker"
+		],
+		"segmental_bronchi": [
+			"Segmentbronker (tertiära bronker)",
+			"Segmentbronker"
+		],
+		"lung_r_sup": [
+			"Högra lungans överlob"
+		],
+		"lung_r_mid": [
+			"Högra lungans mellanlob"
+		],
+		"lung_r_inf": [
+			"Högra lungans underlob"
+		],
+		"lung_l_sup": [
+			"Vänstra lungans överlob"
+		],
+		"lung_l_inf": [
+			"Vänstra lungans underlob"
+		],
+		"tongue": [
+			"Tunga"
+		],
+		"soft_palate": [
+			"Mjuka gommen"
+		],
+		"uvula": [
+			"Tungspene"
+		],
+		"oesophagus": [
+			"Matstrupe (esofagus)",
+			"Matstrupe"
+		],
+		"stomach": [
+			"Magsäck"
+		],
+		"duodenum": [
+			"Tolvfingertarm"
+		],
+		"jejunum": [
+			"Tomtarm"
+		],
+		"ileum": [
+			"Krumtarm"
+		],
+		"appendix": [
+			"Blindtarmsbihang (appendix)",
+			"Blindtarmsbihang"
+		],
+		"ascending_colon": [
+			"Uppåtstigande kolon (med blindtarmen)",
+			"Uppåtstigande kolon"
+		],
+		"transverse_colon": [
+			"Tvärgående kolon"
+		],
+		"descending_colon": [
+			"Nedåtstigande kolon"
+		],
+		"sigmoid_colon": [
+			"Sigmoideum"
+		],
+		"rectum": [
+			"Ändtarm"
+		],
+		"parotid": [
+			"Öronspottkörtlar"
+		],
+		"submandibular": [
+			"Underkäksspottkörtlar"
+		],
+		"sublingual": [
+			"Undertungsspottkörtlar"
+		],
+		"liver_right": [
+			"Leverns högra lob"
+		],
+		"liver_left": [
+			"Leverns vänstra lob"
+		],
+		"liver_quadrate": [
+			"Kvadratloben"
+		],
+		"liver_caudate": [
+			"Kaudatusloben"
+		],
+		"gallbladder": [
+			"Gallblåsa"
+		],
+		"bile_duct": [
+			"Gallgång (stora gallgången)",
+			"Gallgång"
+		],
+		"pancreas": [
+			"Bukspottkörtel"
+		],
+		"kidney_r": [
+			"Höger njure"
+		],
+		"renal_pelvis_r": [
+			"Höger njurbäcken"
+		],
+		"kidney_l": [
+			"Vänster njure"
+		],
+		"renal_pelvis_l": [
+			"Vänster njurbäcken"
+		],
+		"ureters": [
+			"Urinledare"
+		],
+		"bladder": [
+			"Urinblåsa"
+		],
+		"urethra": [
+			"Urinrör"
+		],
+		"testes": [
+			"Testiklar (pungkulor)",
+			"Testiklar"
+		],
+		"epididymis": [
+			"Bitestikel"
+		],
+		"ductus_deferens": [
+			"Sädesledare (vas deferens)",
+			"Sädesledare"
+		],
+		"seminal_vesicles": [
+			"Sädesblåsor (vesiculae seminales)",
+			"Sädesblåsor"
+		],
+		"prostate": [
+			"Prostata"
+		],
+		"corpus_cavernosum": [
+			"Svällkroppar"
+		],
+		"corpus_spongiosum": [
+			"Urinrörets svällkropp"
+		],
+		"glans": [
+			"Ollon"
+		],
+		"ovaries": [
+			"Äggstockar"
+		],
+		"uterine_tubes": [
+			"Äggledare (tuba uterina)",
+			"Äggledare"
+		],
+		"uterus_body": [
+			"Livmoderkropp"
+		],
+		"cervix": [
+			"Livmoderhals (cervix)",
+			"Livmoderhals"
+		],
+		"vagina": [
+			"Slida"
+		],
+		"hypothalamus": [
+			"Hypotalamus"
+		],
+		"adenohypophysis": [
+			"Adenohypofys (hypofysens framlob)",
+			"Adenohypofys"
+		],
+		"neurohypophysis": [
+			"Neurohypofys (hypofysens baklob)",
+			"Neurohypofys"
+		],
+		"pineal": [
+			"Tallkottkörtel"
+		],
+		"thyroid": [
+			"Sköldkörtel"
+		],
+		"parathyroid_sup": [
+			"Övre bisköldkörtlar"
+		],
+		"parathyroid_inf": [
+			"Nedre bisköldkörtlar"
+		],
+		"thymus": [
+			"Tymus"
+		],
+		"adrenals": [
+			"Binjurar (glandulae suprarenales)",
+			"Binjurar"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Näshåla"
+		],
+		"nasal_septum": [
+			"Nässkiljevägg (väggen mellan näsborrarna)",
+			"Nässkiljevägg"
+		],
+		"conchae": [
+			"Nedre näsmusslor (turbinater)",
+			"Nedre näsmusslor"
+		],
+		"frontal_sinus": [
+			"Pannhåla"
+		],
+		"sphenoid_sinus": [
+			"Kilbenshåla"
+		],
+		"ethmoid_cells": [
+			"Silbensceller (silbenshålor)",
+			"Silbensceller"
+		],
+		"pharynx": [
+			"Svalg (farynx)",
+			"Svalg"
+		],
+		"epiglottis": [
+			"Struplock"
+		],
+		"thyroid_cartilage": [
+			"Sköldbrosk (adamsäpple)",
+			"Sköldbrosk"
+		],
+		"cricoid_cartilage": [
+			"Ringbrosk"
+		],
+		"arytenoid_cartilages": [
+			"Kannbrosk"
+		],
+		"trachea": [
+			"Luftstrupe (trakea)",
+			"Luftstrupe"
+		],
+		"bronchi": [
+			"Bronker (luftrörsträdet)",
+			"Bronker"
+		],
+		"lung_r": [
+			"Höger lunga"
+		],
+		"lung_l": [
+			"Vänster lunga"
+		],
+		"tongue": [
+			"Tunga"
+		],
+		"soft_palate": [
+			"Mjuka gommen"
+		],
+		"uvula": [
+			"Tungspene"
+		],
+		"oesophagus": [
+			"Matstrupe (esofagus)",
+			"Matstrupe"
+		],
+		"stomach": [
+			"Magsäck"
+		],
+		"duodenum": [
+			"Tolvfingertarm"
+		],
+		"jejunum": [
+			"Tomtarm"
+		],
+		"ileum": [
+			"Krumtarm"
+		],
+		"appendix": [
+			"Blindtarmsbihang (appendix)",
+			"Blindtarmsbihang"
+		],
+		"ascending_colon": [
+			"Uppåtstigande kolon (med blindtarmen)",
+			"Uppåtstigande kolon"
+		],
+		"transverse_colon": [
+			"Tvärgående kolon"
+		],
+		"descending_colon": [
+			"Nedåtstigande kolon"
+		],
+		"sigmoid_colon": [
+			"Sigmoideum"
+		],
+		"rectum": [
+			"Ändtarm"
+		],
+		"parotid": [
+			"Öronspottkörtlar"
+		],
+		"submandibular": [
+			"Underkäksspottkörtlar"
+		],
+		"sublingual": [
+			"Undertungsspottkörtlar"
+		],
+		"liver": [
+			"Lever"
+		],
+		"gallbladder": [
+			"Gallblåsa"
+		],
+		"bile_duct": [
+			"Gallgång (stora gallgången)",
+			"Gallgång"
+		],
+		"pancreas": [
+			"Bukspottkörtel"
+		],
+		"kidney_r": [
+			"Höger njure"
+		],
+		"kidney_l": [
+			"Vänster njure"
+		],
+		"ureters": [
+			"Urinledare"
+		],
+		"bladder": [
+			"Urinblåsa"
+		],
+		"urethra": [
+			"Urinrör"
+		],
+		"testes": [
+			"Testiklar (pungkulor)",
+			"Testiklar"
+		],
+		"epididymis": [
+			"Bitestikel"
+		],
+		"ductus_deferens": [
+			"Sädesledare (vas deferens)",
+			"Sädesledare"
+		],
+		"seminal_vesicles": [
+			"Sädesblåsor (vesiculae seminales)",
+			"Sädesblåsor"
+		],
+		"prostate": [
+			"Prostata"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Äggstockar"
+		],
+		"uterine_tubes": [
+			"Äggledare (tuba uterina)",
+			"Äggledare"
+		],
+		"uterus": [
+			"Livmoder (uterus)",
+			"Livmoder"
+		],
+		"vagina": [
+			"Slida"
+		],
+		"hypothalamus": [
+			"Hypotalamus"
+		],
+		"pituitary": [
+			"Hypofys (hjärnbihang)",
+			"Hypofys"
+		],
+		"pineal": [
+			"Tallkottkörtel"
+		],
+		"thyroid": [
+			"Sköldkörtel"
+		],
+		"parathyroids": [
+			"Bisköldkörtlar"
+		],
+		"thymus": [
+			"Tymus"
+		],
+		"adrenals": [
+			"Binjurar (glandulae suprarenales)",
+			"Binjurar"
+		]
+	},
+	"regions": {
+		"respiratory": "Andning",
+		"digestive": "Matsmältning",
+		"urinary": "Urinvägar",
+		"reproductive": "Fortplantning",
+		"endocrine": "Hormonsystem"
+	},
+	"subs": {
+		"nose": "Näsa och bihålor",
+		"pharynx": "Svalg",
+		"larynx": "Struphuvud",
+		"airways": "Luftstrupe och bronker",
+		"lungs": "Lungor",
+		"mouth": "Mun",
+		"oesophagus": "Svalg och matstrupe",
+		"stomach": "Magsäck",
+		"small": "Tunntarm",
+		"large": "Tjocktarm",
+		"accessory": "Tillhörande organ",
+		"kidneys": "Njurar",
+		"ureters": "Urinledare",
+		"bladder": "Urinblåsa och urinrör",
+		"testes": "Testiklar och sädesvägar",
+		"male_glands": "Prostata och sädesblåsor",
+		"penis": "Penis",
+		"ovaries": "Äggstockar och äggledare",
+		"uterus": "Livmoder och slida",
+		"brain_glands": "Hjärna",
+		"neck_glands": "Hals och bröst",
+		"abdominal_glands": "Buk och bäcken"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "Värmer, fuktar och filtrerar luften du andas in, och har luktreceptorerna i sitt tak."
+		},
+		"nasal_septum": {
+			"does": "Delar näshålan i en vänster och en höger halva; brosk längst fram, ben längre bak."
+		},
+		"conchae": {
+			"does": "Inrullade benplattor som får den inströmmande luften att virvla, så att den kommer i kontakt med mer av den varma, fuktiga slemhinnan."
+		},
+		"frontal_sinus": {
+			"does": "En luftficka i pannbenet som bidrar till att göra skallen lättare; den mynnar i näshålan."
+		},
+		"sphenoid_sinus": {
+			"does": "En luftficka djupt bakom näsan, strax under hypofysen; den mynnar i näshålan."
+		},
+		"ethmoid_cells": {
+			"does": "Ett bikakeliknande system av små luftfickor mellan ögonen, som mynnar i näshålan."
+		},
+		"pharynx": {
+			"does": "Ett muskulöst rör som leder luft till struphuvudet och mat till matstrupen."
+		},
+		"nasopharynx": {
+			"does": "Den översta delen av svalget, bakom näsan; här passerar bara luft. Här mynnar rören till mellanöronen (örontrumpeterna)."
+		},
+		"oropharynx": {
+			"does": "Den mellersta delen av svalget, bakom munnen; både luft och mat passerar här."
+		},
+		"laryngopharynx": {
+			"does": "Den nedersta delen av svalget, där luften går in i struphuvudet och maten in i matstrupen."
+		},
+		"epiglottis": {
+			"does": "En bladformad flik som fälls över luftvägen när du sväljer, så att maten går ner i matstrupen."
+		},
+		"thyroid_cartilage": {
+			"does": "Struphuvudets största brosk; det skyddar stämbanden, och dess främre kant är adamsäpplet."
+		},
+		"cricoid_cartilage": {
+			"does": "En broskring vid struphuvudets bas; den enda hela broskringen i luftvägarna."
+		},
+		"arytenoid_cartilages": {
+			"does": "Två små broskpyramider på ringbrosket; stämbanden fäster vid dem, och de vrider sig för att öppna och stänga springan mellan stämbanden."
+		},
+		"trachea": {
+			"does": "Leder luft från struphuvudet till bronkerna; C-formade broskringar håller den öppen."
+		},
+		"bronchi": {
+			"does": "De förgrenade luftvägarna som leder luft in i lungorna: två huvudbronker, sedan lob- och segmentbronker, ända ner till de små bronkiolerna."
+		},
+		"main_bronchus_r": {
+			"does": "Leder luft till höger lunga. Den är bredare, kortare och mer lodrät än den vänstra, så inandade föremål fastnar oftare här."
+		},
+		"main_bronchus_l": {
+			"does": "Leder luft till vänster lunga. Den är längre, smalare och mer vågrät än den högra och går under aortabågen."
+		},
+		"lobar_bronchi": {
+			"does": "En bronk för varje lunglob: tre till höger, två till vänster."
+		},
+		"segmental_bronchi": {
+			"does": "En bronk för varje bronkopulmonellt segment: tio i höger lunga, åtta till tio i den vänstra."
+		},
+		"bile_duct": {
+			"does": "Leder galla från levern och gallblåsan till tolvfingertarmen; nära slutet förenas den oftast med bukspottkörtelns utförsgång."
+		},
+		"ductus_deferens": {
+			"does": "Ett muskulöst rör som leder spermier från bitestikeln upp genom ljumsken och ner bakom urinblåsan till ductus ejaculatorius."
+		},
+		"lung_r": {
+			"does": "Tar upp syre i blodet och avlägsnar koldioxid (gasutbyte). Höger lunga har tre lober och är större än den vänstra."
+		},
+		"lung_l": {
+			"does": "Tar upp syre i blodet och avlägsnar koldioxid (gasutbyte). Vänster lunga har två lober och en inskärning som ger plats åt hjärtat."
+		},
+		"lung_r_sup": {
+			"does": "Den översta loben i höger lunga."
+		},
+		"lung_r_mid": {
+			"does": "Den lilla mellanloben, bara på höger sida; vänster lunga har ingen."
+		},
+		"lung_r_inf": {
+			"does": "Den nedersta och största loben i höger lunga; den vilar på diafragman."
+		},
+		"lung_l_sup": {
+			"does": "Den övre loben i vänster lunga; dess tungformade nedre spets (lingula) böjer sig nedanför inskärningen för hjärtat."
+		},
+		"lung_l_inf": {
+			"does": "Den nedre loben i vänster lunga; den vilar på diafragman."
+		},
+		"tongue": {
+			"does": "Flyttar maten vid tuggning och sväljning, hjälper till att forma talet och bär de flesta smaklökarna."
+		},
+		"soft_palate": {
+			"does": "Den mjuka bakre delen av gommen; den lyfts när du sväljer och stänger av vägen till näsan."
+		},
+		"uvula": {
+			"does": "Den lilla flik som hänger ner från mjuka gommen; den hjälper till att stänga av vägen till näsan när du sväljer."
+		},
+		"oesophagus": {
+			"does": "Ett muskulöst rör som pressar den nedsvalda maten från svalget ner till magsäcken på ungefär tio sekunder."
+		},
+		"stomach": {
+			"does": "En töjbar säck som knådar maten med syra och enzymer och förvandlar en måltid till flytande chymus."
+		},
+		"duodenum": {
+			"does": "Den första, C-formade delen av tunntarmen; här rinner galla och bukspott in."
+		},
+		"jejunum": {
+			"does": "Den mellersta delen av tunntarmen, där de flesta näringsämnena tas upp."
+		},
+		"ileum": {
+			"does": "Den sista och längsta delen av tunntarmen; tar upp vitamin B12 och gallsalter och mynnar sedan i blindtarmen."
+		},
+		"appendix": {
+			"does": "En fingerstor utbuktning från blindtarmen, rik på immunvävnad; inflammation i den kallas appendicit."
+		},
+		"ascending_colon": {
+			"does": "För restprodukterna uppåt längs bukens högra sida från blindtarmen, tjocktarmens första del, dit tunntarmen mynnar."
+		},
+		"transverse_colon": {
+			"does": "Korsar buken från höger till vänster nedanför magsäcken; tar upp vatten och salt ur restprodukterna."
+		},
+		"descending_colon": {
+			"does": "Går nedåt längs bukens vänstra sida och lagrar avföringen medan den blir fastare."
+		},
+		"sigmoid_colon": {
+			"does": "Kolons S-formade sista böj, som övergår i ändtarmen."
+		},
+		"rectum": {
+			"does": "Håller kvar avföringen fram till tarmtömningen; när den tänjs ut känner du ett behov av att tömma den."
+		},
+		"parotid": {
+			"does": "De största spottkörtlarna, framför öronen; de bildar tunnflytande saliv som är rik på amylas."
+		},
+		"submandibular": {
+			"does": "Spottkörtlar under käken; de bildar största delen av saliven i vila."
+		},
+		"sublingual": {
+			"does": "De minsta av de stora spottkörtlarna, under tungan; deras saliv består mest av slem."
+		},
+		"liver": {
+			"does": "Bearbetar upptagna näringsämnen, renar blodet från gifter, lagrar glykogen och bildar galla."
+		},
+		"liver_right": {
+			"does": "Den stora högra loben; största delen av leverns massa."
+		},
+		"liver_left": {
+			"does": "Den mindre vänstra loben, som sträcker sig över och ligger ovanpå magsäcken."
+		},
+		"liver_quadrate": {
+			"does": "En liten fyrkantig lob på undersidan, bredvid gallblåsan."
+		},
+		"liver_caudate": {
+			"does": "En liten lob på leverns baksida, bredvid nedre hålvenen."
+		},
+		"gallbladder": {
+			"does": "Lagrar och koncentrerar galla från levern och släpper ut den i tolvfingertarmen efter en fet måltid."
+		},
+		"pancreas": {
+			"does": "Bildar matsmältningsenzymer till tunntarmen samt insulin och glukagon som styr blodsockret."
+		},
+		"kidney_r": {
+			"does": "Filtrerar blodet och bildar urin, och håller därmed vatten, salter och syra i balans; bildar också hormoner för blodtrycket och de röda blodkropparna. Ligger lite lägre än den vänstra, under levern."
+		},
+		"kidney_l": {
+			"does": "Filtrerar blodet och bildar urin, och håller därmed vatten, salter och syra i balans; bildar också hormoner för blodtrycket och de röda blodkropparna. Ligger lite högre än den högra, nära mjälten."
+		},
+		"renal_pelvis_r": {
+			"does": "Tratten inne i njuren som samlar upp urinen och leder vidare till urinledaren."
+		},
+		"renal_pelvis_l": {
+			"does": "Tratten inne i njuren som samlar upp urinen och leder vidare till urinledaren."
+		},
+		"ureters": {
+			"does": "Muskulösa rör som pressar urinen från varje njure ner till urinblåsan."
+		},
+		"bladder": {
+			"does": "En töjbar muskelsäck som lagrar urinen, ungefär en halv liter, tills du tömmer den."
+		},
+		"urethra": {
+			"does": "Leder urinen ut ur urinblåsan; hos män leder det också sädesvätskan."
+		},
+		"testes": {
+			"does": "Bildar spermier och hormonet testosteron. De hänger i pungen för att hålla sig lite svalare än kroppen."
+		},
+		"epididymis": {
+			"does": "Ett hoprullat rör på baksidan av varje testikel, där spermierna mognar och lagras."
+		},
+		"seminal_vesicles": {
+			"does": "Bildar största delen av sädesvätskan, som är rik på fruktos som ger näring åt spermierna."
+		},
+		"prostate": {
+			"does": "En valnötsstor körtel under urinblåsan som tillför sädesvätskan en mjölkig vätska; urinröret går genom den."
+		},
+		"penis": {
+			"does": "För ut sädesvätska och urin; tre cylindrar av svampaktig vävnad fylls med blod vid erektion."
+		},
+		"corpus_cavernosum": {
+			"does": "Två svampaktiga cylindrar längs penisens ovansida, som fylls med blod vid erektion."
+		},
+		"corpus_spongiosum": {
+			"does": "Den svampaktiga cylindern längs penisens undersida, runt urinröret; den håller urinröret öppet under erektion."
+		},
+		"glans": {
+			"does": "Penisens känsliga topp, den utvidgade änden av urinrörets svällkropp."
+		},
+		"ovaries": {
+			"does": "Lagrar ägg, släpper ut ett ungefär en gång i månaden och bildar östrogen och progesteron."
+		},
+		"uterine_tubes": {
+			"does": "Fångar upp ägget som äggstocken släpper ut och för det till livmodern; befruktningen sker oftast i äggledaren."
+		},
+		"uterus": {
+			"does": "Här implanteras ett befruktat ägg och här växer ett barn; den muskulösa väggen drar ihop sig under förlossningen."
+		},
+		"uterus_body": {
+			"does": "Livmoderns huvuddel, med den kupolformade fundus överst; slemhinnan stöts bort vid varje mens."
+		},
+		"cervix": {
+			"does": "Livmoderns smala hals, som mynnar i slidan; den vidgas under förlossningen."
+		},
+		"vagina": {
+			"does": "Den muskulösa kanalen från livmoderhalsen och ut: födelsekanalen och vägen för menstruationsblodet."
+		},
+		"hypothalamus": {
+			"does": "Hjärnans kontrollcentrum för hormoner, hunger, törst och temperatur; den styr hypofysen."
+		},
+		"pituitary": {
+			"does": "Den överordnade hormonkörteln under hjärnan; dess hormoner styr sköldkörteln, binjurarna, testiklarna eller äggstockarna, tillväxten och vätskebalansen."
+		},
+		"adenohypophysis": {
+			"does": "Framloben: bildar tillväxthormon, prolaktin och de hormoner som styr sköldkörteln, binjurarna och testiklarna eller äggstockarna."
+		},
+		"neurohypophysis": {
+			"does": "Bakloben: frisätter oxytocin och antidiuretiskt hormon (vasopressin), som båda bildas i hypotalamus."
+		},
+		"pineal": {
+			"does": "Bildar melatonin, som hjälper till att ställa in sömn- och vakenhetsrytmen; den ligger djupt inne i hjärnan."
+		},
+		"thyroid": {
+			"does": "En fjärilsformad körtel framtill på luftstrupen; dess hormoner bestämmer kroppens ämnesomsättningstakt."
+		},
+		"parathyroids": {
+			"does": "Oftast fyra ärtstora körtlar på sköldkörtelns baksida; deras hormon höjer kalciumhalten i blodet."
+		},
+		"parathyroid_sup": {
+			"does": "Det övre paret, på baksidan av sköldkörtelns lober."
+		},
+		"parathyroid_inf": {
+			"does": "Det nedre paret, nära nedre änden av sköldkörtelns lober."
+		},
+		"thymus": {
+			"does": "Här mognar immunförsvarets T-celler; den ligger bakom bröstbenet. Den är stor hos barn och krymper efter puberteten."
+		},
+		"adrenals": {
+			"does": "Bildar kortisol, aldosteron och adrenalin; en sitter ovanpå varje njure."
+		}
+	}
+}

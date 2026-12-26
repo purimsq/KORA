@@ -1,0 +1,796 @@
+{
+	"ui": {
+		"canvas_aria": "Organen in 3D. Sleep om te draaien, scroll of knijp om te zoomen, klik op een orgaan om het te kiezen.",
+		"rail_aria": "Orgaanstelsels",
+		"loading_name": "Organen",
+		"sub": "Leer alle organen van het lichaam",
+		"review_hint": "Klik op een orgaan om de naam te zien.",
+		"voice_title": "Spraakopdrachten (V), alleen in het Engels. Zeg een gebied, zoals ‘head’, ‘chest’, ‘abdomen’, ‘pelvis’ of ‘whole body’.",
+		"body": "Lichaam",
+		"body_m": "Man",
+		"body_f": "Vrouw",
+		"body_m_title": "Mannelijke voortplantingsorganen en urinebuis (G)",
+		"body_f_title": "Vrouwelijke voortplantingsorganen (G)",
+		"layer_2": "Diep",
+		"layer_1_title": "Alle organen (L)",
+		"layer_2_title": "Verberg de buitenste organen (longen, lever, maag, dunne darm, dikke darm) om te zien wat erachter ligt (L)",
+		"xray_title": "Door de organen kijken en op de organen erachter klikken (X)",
+		"peel_title": "Klik op een orgaan om het te verbergen en te zien wat erachter ligt. Shift-klik doet hetzelfde.",
+		"bones_title": "Het skelet rond de organen tonen of verbergen (B)",
+		"view_hint_narrow": "Zoomen beweegt alleen de camera; de quiz gaat door. Diep verbergt de buitenste organen. Met röntgen tik je organen achter andere aan. De verbergmodus verbergt het orgaan dat je aantikt.",
+		"bones": "Organen",
+		"set_names": "Belangrijkste {n}",
+		"set_all": "Alle {n}",
+		"set_hint_names": "De {n} organen die een basiscursus anatomie vraagt, in vijf stelsels.",
+		"set_hint_all": "Elk deel van het model, {n} in totaal: de kwabben van de longen en de lever, de delen van keelholte, hypofyse en penis, de baarmoederhals en meer.",
+		"find_bone": "Zoek een orgaan",
+		"search_ph": "bijv. lever, luchtpijp, bijnier",
+		"credit": "3D-modellen: {za}, gebaseerd op {bp} © The Database Center for Life Science, {cc}; vrouwelijke bekkenorganen uit de {hra}, {ccby}. Gemaakt door @samplesize_1.",
+		"what_all": "Overstappen naar de hele set",
+		"what_names": "Overstappen naar de hoofdset",
+		"what_body": "Van lichaam wisselen ({body})",
+		"ctx_bone": "Dat hoort bij het skelet, het is geen orgaan. De Bone Atlas heeft alle 206 botten.",
+		"ctx_heart": "Dat is het hart. Het zit niet in deze atlas; er komt een Heart Atlas.",
+		"ctx_muscle": "Dat is het middenrif, de ademhalingsspier tussen borst en buik. De Muscle Atlas heeft het.",
+		"ctx_other": "Dat is geen van de organen.",
+		"thats_the_reveal": "Aangeklikt: {name}. Klik op het oplichtende orgaan.",
+		"show_hidden": {
+			"one": "{n} verborgen orgaan tonen",
+			"other": "{n} verborgen organen tonen"
+		},
+		"voice_listening": "Luistert… zeg ‘head’, ‘chest’, ‘abdomen’, ‘pelvis’, ‘whole body’",
+		"study_meta": "{i} van {n} · ← → om verder te gaan, of klik op een orgaan",
+		"no_bones": "Geen organen in deze selectie",
+		"reveal_eyebrow": "Hier is het. Klik op het oplichtende orgaan",
+		"whole_body": "Alle stelsels",
+		"hint_study": "Loop met de pijltjes door de organen of klik op een orgaan om de naam en de functie te zien. Zonder score.",
+		"hint_practice": "Zoek elk orgaan. Fouten komen een paar vragen later terug tot je ze goed hebt.",
+		"hint_test": "Elk orgaan één keer, op tijd, zonder hulp. Je beste score wordt in deze browser bewaard.",
+		"hints_hint_on": "Namen met de gewone naam erbij, zoals ‘Luchtpijp (trachea)’ en ‘Baarmoeder (uterus)’.",
+		"hints_hint_off": "Alleen anatomische namen, zoals ‘Luchtpijp’ en ‘Baarmoeder’.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> zoom (nog eens voor links, dan rechts) · <kbd>Esc</kbd> selectie wissen, dan uitzoomen · <kbd>L</kbd> diepe organen · <kbd>G</kbd> man / vrouw · <kbd>V</kbd> spraak · <kbd>H</kbd> hints · <kbd>X</kbd> röntgen · <kbd>B</kbd> botten · <kbd>C</kbd> vrij zicht · <kbd>R</kbd> weergave herstellen",
+		"peel_on": "Verbergmodus aan: klikken op een orgaan verbergt het.",
+		"layer_toast": [
+			"Lagen: alle organen",
+			"Lagen: alleen diepe organen"
+		],
+		"body_toast": [
+			"Mannenlichaam",
+			"Vrouwenlichaam"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Neusholte"
+		],
+		"nasal_septum": [
+			"Neustussenschot (wand tussen de neusgaten)",
+			"Neustussenschot"
+		],
+		"conchae": [
+			"Onderste neusschelpen (neusschelpen)",
+			"Onderste neusschelpen"
+		],
+		"frontal_sinus": [
+			"Voorhoofdsholte"
+		],
+		"sphenoid_sinus": [
+			"Wiggenbeenholte"
+		],
+		"ethmoid_cells": [
+			"Zeefbeenholten (zeefbeencellen)",
+			"Zeefbeencellen"
+		],
+		"nasopharynx": [
+			"Neuskeelholte"
+		],
+		"oropharynx": [
+			"Mondkeelholte"
+		],
+		"laryngopharynx": [
+			"Strottenhoofdkeelholte (hypofarynx)",
+			"Strottenhoofdkeelholte"
+		],
+		"epiglottis": [
+			"Strottenklepje"
+		],
+		"thyroid_cartilage": [
+			"Schildkraakbeen (adamsappel)",
+			"Schildkraakbeen"
+		],
+		"cricoid_cartilage": [
+			"Ringkraakbeen"
+		],
+		"arytenoid_cartilages": [
+			"Bekervormige kraakbeentjes"
+		],
+		"trachea": [
+			"Luchtpijp (trachea)",
+			"Luchtpijp"
+		],
+		"main_bronchus_r": [
+			"Rechterhoofdbronchus"
+		],
+		"main_bronchus_l": [
+			"Linkerhoofdbronchus"
+		],
+		"lobar_bronchi": [
+			"Kwabbronchiën (secundaire bronchiën)",
+			"Kwabbronchiën"
+		],
+		"segmental_bronchi": [
+			"Segmentbronchiën (tertiaire bronchiën)",
+			"Segmentbronchiën"
+		],
+		"lung_r_sup": [
+			"Bovenkwab van de rechterlong"
+		],
+		"lung_r_mid": [
+			"Middenkwab van de rechterlong"
+		],
+		"lung_r_inf": [
+			"Onderkwab van de rechterlong"
+		],
+		"lung_l_sup": [
+			"Bovenkwab van de linkerlong"
+		],
+		"lung_l_inf": [
+			"Onderkwab van de linkerlong"
+		],
+		"tongue": [
+			"Tong"
+		],
+		"soft_palate": [
+			"Zacht gehemelte"
+		],
+		"uvula": [
+			"Huig"
+		],
+		"oesophagus": [
+			"Slokdarm (voedselbuis)",
+			"Slokdarm"
+		],
+		"stomach": [
+			"Maag"
+		],
+		"duodenum": [
+			"Twaalfvingerige darm"
+		],
+		"jejunum": [
+			"Nuchtere darm"
+		],
+		"ileum": [
+			"Kronkeldarm"
+		],
+		"appendix": [
+			"Blindedarm (wormvormig aanhangsel)",
+			"Wormvormig aanhangsel"
+		],
+		"ascending_colon": [
+			"Opstijgende dikke darm (met de blindedarm)",
+			"Opstijgende dikke darm"
+		],
+		"transverse_colon": [
+			"Dwarse dikke darm"
+		],
+		"descending_colon": [
+			"Afdalende dikke darm"
+		],
+		"sigmoid_colon": [
+			"Sigmoïd"
+		],
+		"rectum": [
+			"Endeldarm"
+		],
+		"parotid": [
+			"Oorspeekselklieren"
+		],
+		"submandibular": [
+			"Onderkaakspeekselklieren"
+		],
+		"sublingual": [
+			"Ondertongspeekselklieren"
+		],
+		"liver_right": [
+			"Rechterleverkwab"
+		],
+		"liver_left": [
+			"Linkerleverkwab"
+		],
+		"liver_quadrate": [
+			"Vierkante leverkwab"
+		],
+		"liver_caudate": [
+			"Staartvormige leverkwab"
+		],
+		"gallbladder": [
+			"Galblaas"
+		],
+		"bile_duct": [
+			"Galbuis (ductus choledochus)",
+			"Galbuis"
+		],
+		"pancreas": [
+			"Alvleesklier"
+		],
+		"kidney_r": [
+			"Rechternier"
+		],
+		"renal_pelvis_r": [
+			"Rechternierbekken"
+		],
+		"kidney_l": [
+			"Linkernier"
+		],
+		"renal_pelvis_l": [
+			"Linkernierbekken"
+		],
+		"ureters": [
+			"Urineleiders"
+		],
+		"bladder": [
+			"Urineblaas"
+		],
+		"urethra": [
+			"Urinebuis"
+		],
+		"testes": [
+			"Testikels (zaadballen)",
+			"Testikels"
+		],
+		"epididymis": [
+			"Bijbal"
+		],
+		"ductus_deferens": [
+			"Zaadleider (vas deferens)",
+			"Zaadleider"
+		],
+		"seminal_vesicles": [
+			"Zaadblaasjes (zaadklieren)",
+			"Zaadblaasjes"
+		],
+		"prostate": [
+			"Prostaat"
+		],
+		"corpus_cavernosum": [
+			"Zwellichaam van de penis"
+		],
+		"corpus_spongiosum": [
+			"Sponsachtig lichaam"
+		],
+		"glans": [
+			"Eikel"
+		],
+		"ovaries": [
+			"Eierstokken"
+		],
+		"uterine_tubes": [
+			"Eileiders (tubae)",
+			"Eileiders"
+		],
+		"uterus_body": [
+			"Baarmoederlichaam"
+		],
+		"cervix": [
+			"Baarmoederhals (cervix)",
+			"Baarmoederhals"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"adenohypophysis": [
+			"Adenohypofyse (voorkwab van de hypofyse)",
+			"Adenohypofyse"
+		],
+		"neurohypophysis": [
+			"Neurohypofyse (achterkwab van de hypofyse)",
+			"Neurohypofyse"
+		],
+		"pineal": [
+			"Pijnappelklier"
+		],
+		"thyroid": [
+			"Schildklier"
+		],
+		"parathyroid_sup": [
+			"Bovenste bijschildklieren"
+		],
+		"parathyroid_inf": [
+			"Onderste bijschildklieren"
+		],
+		"thymus": [
+			"Zwezerik"
+		],
+		"adrenals": [
+			"Bijnieren (glandulae suprarenales)",
+			"Bijnieren"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Neusholte"
+		],
+		"nasal_septum": [
+			"Neustussenschot (wand tussen de neusgaten)",
+			"Neustussenschot"
+		],
+		"conchae": [
+			"Onderste neusschelpen (neusschelpen)",
+			"Onderste neusschelpen"
+		],
+		"frontal_sinus": [
+			"Voorhoofdsholte"
+		],
+		"sphenoid_sinus": [
+			"Wiggenbeenholte"
+		],
+		"ethmoid_cells": [
+			"Zeefbeenholten (zeefbeencellen)",
+			"Zeefbeencellen"
+		],
+		"pharynx": [
+			"Keelholte (keel)",
+			"Keelholte"
+		],
+		"epiglottis": [
+			"Strottenklepje"
+		],
+		"thyroid_cartilage": [
+			"Schildkraakbeen (adamsappel)",
+			"Schildkraakbeen"
+		],
+		"cricoid_cartilage": [
+			"Ringkraakbeen"
+		],
+		"arytenoid_cartilages": [
+			"Bekervormige kraakbeentjes"
+		],
+		"trachea": [
+			"Luchtpijp (trachea)",
+			"Luchtpijp"
+		],
+		"bronchi": [
+			"Bronchiën (bronchiale boom)",
+			"Bronchiën"
+		],
+		"lung_r": [
+			"Rechterlong"
+		],
+		"lung_l": [
+			"Linkerlong"
+		],
+		"tongue": [
+			"Tong"
+		],
+		"soft_palate": [
+			"Zacht gehemelte"
+		],
+		"uvula": [
+			"Huig"
+		],
+		"oesophagus": [
+			"Slokdarm (voedselbuis)",
+			"Slokdarm"
+		],
+		"stomach": [
+			"Maag"
+		],
+		"duodenum": [
+			"Twaalfvingerige darm"
+		],
+		"jejunum": [
+			"Nuchtere darm"
+		],
+		"ileum": [
+			"Kronkeldarm"
+		],
+		"appendix": [
+			"Blindedarm (wormvormig aanhangsel)",
+			"Wormvormig aanhangsel"
+		],
+		"ascending_colon": [
+			"Opstijgende dikke darm (met de blindedarm)",
+			"Opstijgende dikke darm"
+		],
+		"transverse_colon": [
+			"Dwarse dikke darm"
+		],
+		"descending_colon": [
+			"Afdalende dikke darm"
+		],
+		"sigmoid_colon": [
+			"Sigmoïd"
+		],
+		"rectum": [
+			"Endeldarm"
+		],
+		"parotid": [
+			"Oorspeekselklieren"
+		],
+		"submandibular": [
+			"Onderkaakspeekselklieren"
+		],
+		"sublingual": [
+			"Ondertongspeekselklieren"
+		],
+		"liver": [
+			"Lever"
+		],
+		"gallbladder": [
+			"Galblaas"
+		],
+		"bile_duct": [
+			"Galbuis (ductus choledochus)",
+			"Galbuis"
+		],
+		"pancreas": [
+			"Alvleesklier"
+		],
+		"kidney_r": [
+			"Rechternier"
+		],
+		"kidney_l": [
+			"Linkernier"
+		],
+		"ureters": [
+			"Urineleiders"
+		],
+		"bladder": [
+			"Urineblaas"
+		],
+		"urethra": [
+			"Urinebuis"
+		],
+		"testes": [
+			"Testikels (zaadballen)",
+			"Testikels"
+		],
+		"epididymis": [
+			"Bijbal"
+		],
+		"ductus_deferens": [
+			"Zaadleider (vas deferens)",
+			"Zaadleider"
+		],
+		"seminal_vesicles": [
+			"Zaadblaasjes (zaadklieren)",
+			"Zaadblaasjes"
+		],
+		"prostate": [
+			"Prostaat"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Eierstokken"
+		],
+		"uterine_tubes": [
+			"Eileiders (tubae)",
+			"Eileiders"
+		],
+		"uterus": [
+			"Baarmoeder (uterus)",
+			"Baarmoeder"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"pituitary": [
+			"Hypofyse (hersenaanhangsel)",
+			"Hypofyse"
+		],
+		"pineal": [
+			"Pijnappelklier"
+		],
+		"thyroid": [
+			"Schildklier"
+		],
+		"parathyroids": [
+			"Bijschildklieren"
+		],
+		"thymus": [
+			"Zwezerik"
+		],
+		"adrenals": [
+			"Bijnieren (glandulae suprarenales)",
+			"Bijnieren"
+		]
+	},
+	"regions": {
+		"respiratory": "Ademhaling",
+		"digestive": "Spijsvertering",
+		"urinary": "Urinewegen",
+		"reproductive": "Voortplanting",
+		"endocrine": "Hormoonklieren"
+	},
+	"subs": {
+		"nose": "Neus & bijholten",
+		"pharynx": "Keelholte",
+		"larynx": "Strottenhoofd",
+		"airways": "Luchtpijp & bronchiën",
+		"lungs": "Longen",
+		"mouth": "Mond",
+		"oesophagus": "Keelholte & slokdarm",
+		"stomach": "Maag",
+		"small": "Dunne darm",
+		"large": "Dikke darm",
+		"accessory": "Bijbehorende organen",
+		"kidneys": "Nieren",
+		"ureters": "Urineleiders",
+		"bladder": "Blaas & urinebuis",
+		"testes": "Testikels & zaadwegen",
+		"male_glands": "Prostaat & zaadblaasjes",
+		"penis": "Penis",
+		"ovaries": "Eierstokken & eileiders",
+		"uterus": "Baarmoeder & vagina",
+		"brain_glands": "Hersenen",
+		"neck_glands": "Hals & borst",
+		"abdominal_glands": "Buik & bekken"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "Verwarmt, bevochtigt en filtert de lucht die je inademt; in het dak ervan zitten de reukreceptoren."
+		},
+		"nasal_septum": {
+			"does": "Verdeelt de neusholte in een linker- en een rechterhelft; vooraan bestaat het uit kraakbeen, verder naar achteren uit bot."
+		},
+		"conchae": {
+			"does": "Opgerolde benige platen die de binnenkomende lucht laten wervelen, zodat die meer van het warme, vochtige slijmvlies raakt."
+		},
+		"frontal_sinus": {
+			"does": "Een luchtholte in het voorhoofdsbeen die de schedel lichter helpt maken; ze mondt uit in de neusholte."
+		},
+		"sphenoid_sinus": {
+			"does": "Een luchtholte diep achter de neus, net onder de hypofyse; ze mondt uit in de neusholte."
+		},
+		"ethmoid_cells": {
+			"does": "Een honingraat van kleine luchtholten tussen de ogen, die uitmonden in de neusholte."
+		},
+		"pharynx": {
+			"does": "Een gespierde buis die lucht naar het strottenhoofd en voedsel naar de slokdarm voert."
+		},
+		"nasopharynx": {
+			"does": "Het bovenste deel van de keelholte, achter de neus; hier passeert alleen lucht. De buizen naar de middenoren (buizen van Eustachius) monden hier uit."
+		},
+		"oropharynx": {
+			"does": "Het middelste deel van de keelholte, achter de mond; zowel lucht als voedsel passeert hier."
+		},
+		"laryngopharynx": {
+			"does": "Het onderste deel van de keelholte, waar lucht het strottenhoofd in gaat en voedsel de slokdarm in."
+		},
+		"epiglottis": {
+			"does": "Een bladvormig klepje dat zich bij het slikken over de luchtweg vouwt, zodat voedsel de slokdarm in gaat."
+		},
+		"thyroid_cartilage": {
+			"does": "Het grootste kraakbeen van het strottenhoofd; het beschermt de stembanden, en de richel aan de voorkant is de adamsappel."
+		},
+		"cricoid_cartilage": {
+			"does": "Een ring van kraakbeen aan de basis van het strottenhoofd; de enige volledige kraakbeenring in de luchtweg."
+		},
+		"arytenoid_cartilages": {
+			"does": "Twee kleine piramides van kraakbeen op het ringkraakbeen; de stembanden zijn eraan vastgehecht, en ze draaien om de spleet tussen de stembanden te openen en te sluiten."
+		},
+		"trachea": {
+			"does": "Voert lucht van het strottenhoofd naar de bronchiën; C-vormige kraakbeenringen houden die open."
+		},
+		"bronchi": {
+			"does": "De vertakkende luchtwegen die lucht in de longen brengen: twee hoofdbronchiën, dan kwab- en segmentbronchiën, tot aan de piepkleine bronchiolen."
+		},
+		"main_bronchus_r": {
+			"does": "Voert lucht naar de rechterlong. Hij is wijder, korter en steiler dan de linker, waardoor ingeademde voorwerpen hier vaker blijven steken."
+		},
+		"main_bronchus_l": {
+			"does": "Voert lucht naar de linkerlong. Hij is langer, nauwer en horizontaler dan de rechter en loopt onder de aortaboog door."
+		},
+		"lobar_bronchi": {
+			"does": "Eén bronchus voor elke longkwab: drie rechts, twee links."
+		},
+		"segmental_bronchi": {
+			"does": "Eén bronchus voor elk bronchopulmonaal segment: tien in de rechterlong, acht tot tien in de linker."
+		},
+		"bile_duct": {
+			"does": "Voert gal van de lever en de galblaas naar de twaalfvingerige darm; vlak voor het einde komt hij meestal samen met de afvoergang van de alvleesklier."
+		},
+		"ductus_deferens": {
+			"does": "Een gespierde buis die zaadcellen van de bijbal omhoog door de lies en achter de blaas omlaag naar de ductus ejaculatorius voert."
+		},
+		"lung_r": {
+			"does": "Neemt zuurstof op in het bloed en verwijdert koolstofdioxide (gaswisseling). De rechterlong heeft drie kwabben en is groter dan de linker."
+		},
+		"lung_l": {
+			"does": "Neemt zuurstof op in het bloed en verwijdert koolstofdioxide (gaswisseling). De linkerlong heeft twee kwabben en een inkeping die ruimte maakt voor het hart."
+		},
+		"lung_r_sup": {
+			"does": "De bovenste kwab van de rechterlong."
+		},
+		"lung_r_mid": {
+			"does": "De kleine middenkwab, alleen rechts; de linkerlong heeft er geen."
+		},
+		"lung_r_inf": {
+			"does": "De onderste en grootste kwab van de rechterlong; ze rust op het middenrif."
+		},
+		"lung_l_sup": {
+			"does": "De bovenste kwab van de linkerlong; de tongvormige onderpunt (de lingula) buigt onder de inkeping voor het hart door."
+		},
+		"lung_l_inf": {
+			"does": "De onderste kwab van de linkerlong; ze rust op het middenrif."
+		},
+		"tongue": {
+			"does": "Beweegt voedsel bij het kauwen en slikken, helpt bij het vormen van spraakklanken en draagt de meeste smaakknoppen."
+		},
+		"soft_palate": {
+			"does": "Het zachte achterste deel van het gehemelte; het gaat omhoog als je slikt en sluit zo de neus af."
+		},
+		"uvula": {
+			"does": "Het kleine lelletje dat aan het zachte gehemelte hangt; het helpt de neus af te sluiten als je slikt."
+		},
+		"oesophagus": {
+			"does": "Een gespierde buis die ingeslikt voedsel in ongeveer tien seconden van de keelholte omlaag naar de maag perst."
+		},
+		"stomach": {
+			"does": "Een rekbare zak die voedsel met zuur en enzymen kneedt en zo een maaltijd omzet in vloeibare spijsbrij."
+		},
+		"duodenum": {
+			"does": "Het eerste, C-vormige deel van de dunne darm; hier stromen gal en alvleessap in."
+		},
+		"jejunum": {
+			"does": "Het middelste deel van de dunne darm, waar de meeste voedingsstoffen worden opgenomen."
+		},
+		"ileum": {
+			"does": "Het laatste en langste deel van de dunne darm; neemt vitamine B12 en galzouten op en mondt dan uit in de blindedarm."
+		},
+		"appendix": {
+			"does": "Een vingergroot zakje aan de blindedarm, rijk aan afweerweefsel; ontsteking ervan heet appendicitis."
+		},
+		"ascending_colon": {
+			"does": "Voert de onverteerde resten omhoog langs de rechterkant van de buik vanaf de blindedarm, het eerste deel van de dikke darm, waar de dunne darm in uitmondt."
+		},
+		"transverse_colon": {
+			"does": "Steekt onder de maag van rechts naar links de buik over; onttrekt water en zout aan de resten."
+		},
+		"descending_colon": {
+			"does": "Loopt langs de linkerkant van de buik omlaag en slaat de ontlasting op terwijl die vaster wordt."
+		},
+		"sigmoid_colon": {
+			"does": "De S-vormige laatste bocht van de dikke darm, die overgaat in de endeldarm."
+		},
+		"rectum": {
+			"does": "Houdt de ontlasting vast tot de stoelgang; als hij wordt uitgerekt, voel je de aandrang om hem te legen."
+		},
+		"parotid": {
+			"does": "De grootste speekselklieren, vóór de oren; ze maken waterig speeksel dat rijk is aan amylase."
+		},
+		"submandibular": {
+			"does": "Speekselklieren onder de kaak; in rust maken ze het meeste speeksel."
+		},
+		"sublingual": {
+			"does": "De kleinste van de grote speekselklieren, onder de tong; hun speeksel bestaat vooral uit slijm."
+		},
+		"liver": {
+			"does": "Verwerkt opgenomen voedingsstoffen, haalt gifstoffen uit het bloed, slaat glycogeen op en maakt gal."
+		},
+		"liver_right": {
+			"does": "De grote rechterkwab; het grootste deel van de lever."
+		},
+		"liver_left": {
+			"does": "De kleinere linkerkwab, die naar links reikt tot over de maag."
+		},
+		"liver_quadrate": {
+			"does": "Een kleine vierkante kwab aan de onderkant, naast de galblaas."
+		},
+		"liver_caudate": {
+			"does": "Een kleine kwab aan de achterkant van de lever, naast de onderste holle ader."
+		},
+		"gallbladder": {
+			"does": "Slaat gal uit de lever op en dikt die in, en geeft die na een vette maaltijd af aan de twaalfvingerige darm."
+		},
+		"pancreas": {
+			"does": "Maakt verteringsenzymen voor de dunne darm, en insuline en glucagon voor de regeling van de bloedsuikerspiegel."
+		},
+		"kidney_r": {
+			"does": "Filtert het bloed tot urine en houdt daarbij water, zouten en zuur in evenwicht; maakt ook hormonen voor de bloeddruk en de rode bloedcellen. Ligt iets lager dan de linker, onder de lever."
+		},
+		"kidney_l": {
+			"does": "Filtert het bloed tot urine en houdt daarbij water, zouten en zuur in evenwicht; maakt ook hormonen voor de bloeddruk en de rode bloedcellen. Ligt iets hoger dan de rechter, bij de milt."
+		},
+		"renal_pelvis_r": {
+			"does": "De trechter binnen in de nier die urine verzamelt en overgaat in de urineleider."
+		},
+		"renal_pelvis_l": {
+			"does": "De trechter binnen in de nier die urine verzamelt en overgaat in de urineleider."
+		},
+		"ureters": {
+			"does": "Gespierde buizen die urine van elke nier omlaag naar de blaas persen."
+		},
+		"bladder": {
+			"does": "Een rekbare, gespierde zak die urine opslaat, ongeveer een halve liter, tot je hem leegt."
+		},
+		"urethra": {
+			"does": "Voert urine uit de blaas af; bij mannen voert ze ook sperma af."
+		},
+		"testes": {
+			"does": "Maken zaadcellen en het hormoon testosteron. Ze hangen in de balzak om iets koeler te blijven dan het lichaam."
+		},
+		"epididymis": {
+			"does": "Een opgerolde buis aan de achterkant van elke testikel, waar zaadcellen rijpen en worden opgeslagen."
+		},
+		"seminal_vesicles": {
+			"does": "Maken het grootste deel van het zaadvocht, dat rijk is aan fructose om de zaadcellen te voeden."
+		},
+		"prostate": {
+			"does": "Een walnootgrote klier onder de blaas die melkachtig vocht aan het sperma toevoegt; de urinebuis loopt erdoorheen."
+		},
+		"penis": {
+			"does": "Voert sperma en urine af; drie cilinders van sponsachtig weefsel vullen zich met bloed voor een erectie."
+		},
+		"corpus_cavernosum": {
+			"does": "Twee sponsachtige cilinders langs de bovenkant van de penis, die zich bij een erectie met bloed vullen."
+		},
+		"corpus_spongiosum": {
+			"does": "De sponsachtige cilinder langs de onderkant van de penis, rond de urinebuis; die houdt de urinebuis tijdens een erectie open."
+		},
+		"glans": {
+			"does": "De gevoelige kop van de penis, het verbrede uiteinde van het sponsachtige lichaam."
+		},
+		"ovaries": {
+			"does": "Bewaren eicellen, geven er ongeveer eens per maand één af en maken oestrogeen en progesteron."
+		},
+		"uterine_tubes": {
+			"does": "Vangen de eicel op die de eierstok afgeeft en voeren die naar de baarmoeder; de bevruchting vindt meestal in de eileider plaats."
+		},
+		"uterus": {
+			"does": "Hier nestelt een bevruchte eicel zich in en groeit een baby; de gespierde wand trekt samen tijdens de bevalling."
+		},
+		"uterus_body": {
+			"does": "Het hoofddeel van de baarmoeder, met bovenaan de koepelvormige fundus; het slijmvlies wordt bij elke menstruatie afgestoten."
+		},
+		"cervix": {
+			"does": "De smalle hals van de baarmoeder, die uitkomt in de vagina en zich tijdens de bevalling verwijdt."
+		},
+		"vagina": {
+			"does": "Het gespierde kanaal van de baarmoederhals naar buiten: het geboortekanaal en de doorgang voor menstruatiebloed."
+		},
+		"hypothalamus": {
+			"does": "Het regelcentrum van de hersenen voor hormonen, honger, dorst en temperatuur; hij stuurt de hypofyse aan."
+		},
+		"pituitary": {
+			"does": "De ‘meesterklier’ onder de hersenen; de hormonen ervan regelen de schildklier, de bijnieren, de testikels of eierstokken, de groei en de waterhuishouding."
+		},
+		"adenohypophysis": {
+			"does": "De voorkwab: maakt groeihormoon, prolactine en de hormonen die de schildklier, de bijnieren en de testikels of eierstokken aansturen."
+		},
+		"neurohypophysis": {
+			"does": "De achterkwab: geeft oxytocine en antidiuretisch hormoon (vasopressine) af, die allebei in de hypothalamus worden gemaakt."
+		},
+		"pineal": {
+			"does": "Maakt melatonine, dat helpt het slaap-waakritme in te stellen; ze ligt diep in de hersenen."
+		},
+		"thyroid": {
+			"does": "Een vlindervormige klier aan de voorkant van de luchtpijp; de hormonen ervan bepalen de stofwisselingssnelheid van het lichaam."
+		},
+		"parathyroids": {
+			"does": "Meestal vier erwtgrote klieren aan de achterkant van de schildklier; hun hormoon verhoogt het calciumgehalte van het bloed."
+		},
+		"parathyroid_sup": {
+			"does": "Het bovenste paar, aan de achterkant van de schildklierkwabben."
+		},
+		"parathyroid_inf": {
+			"does": "Het onderste paar, bij de onderkant van de schildklierkwabben."
+		},
+		"thymus": {
+			"does": "Ligt achter het borstbeen; hier rijpen de T-cellen van het afweersysteem. Bij kinderen is hij groot, na de puberteit krimpt hij."
+		},
+		"adrenals": {
+			"does": "Maken cortisol, aldosteron en adrenaline; op elke nier ligt er één."
+		}
+	}
+}

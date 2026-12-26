@@ -1,0 +1,2366 @@
+{
+	"ui": {
+		"canvas_aria": "Mięśnie w 3D. Przeciągnij, aby obrócić, przewiń lub uszczypnij, aby przybliżyć, kliknij mięsień, aby go wybrać.",
+		"loading_name": "Mięśnie",
+		"sub": "Poznaj wszystkie mięśnie ciała",
+		"review_hint": "Kliknij dowolny mięsień, aby zobaczyć jego nazwę.",
+		"voice_title": "Polecenia głosowe (V), tylko po angielsku. Powiedz obszar, np. „left leg”, „back”, „glutes” lub „whole body”.",
+		"layer_2": "Środek",
+		"layer_3": "Głąb",
+		"layer_4": "Dno",
+		"layer_1_title": "Wszystkie mięśnie (L)",
+		"layer_2_title": "Zdejmij mięśnie powierzchowne (L)",
+		"layer_3_title": "Tylko mięśnie głębokie (L)",
+		"layer_4_title": "Tylko najgłębsze mięśnie, pod głębokimi, jak lędźwiowy (L)",
+		"xray_title": "Patrz przez mięśnie i klikaj te pod spodem (X)",
+		"peel_title": "Kliknij mięsień, aby go ukryć i zobaczyć, co jest pod nim. Shift+klik działa tak samo.",
+		"bones_title": "Pokaż lub ukryj szkielet pod mięśniami (B)",
+		"view_hint_narrow": "Przybliżenie przesuwa tylko kamerę; quiz trwa dalej. Warstwy zdejmują mięśnie powierzchowne. Rentgen pozwala dotknąć mięśni pod spodem. Tryb ukrywania ukrywa dotknięty mięsień.",
+		"bones": "Mięśnie",
+		"set_names": "Główne 112",
+		"set_all": "Wszystkie 208",
+		"set_hint_names": "112 mięśni, których znajomości wymaga podstawowy kurs anatomii.",
+		"set_hint_all": "Każdy mięsień w modelu, razem 208, z głowami mięśnia naramiennego, trójgłowego, kulszowo-goleniowych i innych pytanymi osobno.",
+		"find_bone": "Znajdź mięsień",
+		"search_ph": "np. najszerszy, płaszczkowaty, stożek rotatorów",
+		"what_all": "Przejście do wszystkich 208",
+		"what_names": "Przejście do głównych 112",
+		"ctx_tooth": "To ząb, a nie mięsień.",
+		"ctx_cartilage": "To chrząstka żebrowa, która łączy żebro z mostkiem. To nie mięsień.",
+		"ctx_disc": "To krążek chrząstki między kręgami, a nie mięsień.",
+		"ctx_other": "To nie jest żaden z mięśni.",
+		"thats_the_reveal": "Kliknięto: {name}. Kliknij świecący mięsień.",
+		"show_hidden": {
+			"one": "Pokaż {n} ukryty mięsień",
+			"few": "Pokaż {n} ukryte mięśnie",
+			"many": "Pokaż {n} ukrytych mięśni",
+			"other": "Pokaż {n} ukrytych mięśni"
+		},
+		"zoom_head": "Głowa",
+		"zoom_abs": "Brzuch",
+		"zoom_back": "Plecy",
+		"zoom_shoulders": "Barki",
+		"zoom_glutes": "Pośladki",
+		"zoom_thighs": "Uda",
+		"zoom_calves": "Łydki",
+		"zoom_face": "Twarz",
+		"one_thigh": [
+			"Lewe udo",
+			"Prawe udo"
+		],
+		"one_calf": [
+			"Lewa łydka",
+			"Prawa łydka"
+		],
+		"voice_listening": "Słucham… powiedz „left leg”, „back”, „glutes”, „whole body”",
+		"study_meta": "{i} z {n} · ← → aby przejść dalej, lub kliknij mięsień",
+		"no_bones": "Brak mięśni w tym wyborze",
+		"reveal_eyebrow": "Oto on. Kliknij świecący mięsień",
+		"hint_study": "Przechodź przez mięśnie strzałkami lub kliknij dowolny, aby zobaczyć jego nazwę i działanie. Bez punktów.",
+		"hint_practice": "Znajdź każdy mięsień. Błędy wracają kilka pytań później, aż odpowiesz dobrze.",
+		"hint_test": "Każdy mięsień raz, na czas, bez pomocy. Najlepszy wynik zapisuje się w tej przeglądarce.",
+		"hints_hint_on": "Nazwy zawierają nazwy potoczne i siłowniane, np. „Mięsień najszerszy grzbietu (najszersze)” i „Mięsień brzuchaty łydki (łydka)”.",
+		"hints_hint_off": "Tylko nazwy anatomiczne, np. „Mięsień najszerszy grzbietu” i „Mięsień brzuchaty łydki”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> przybliżenie (ponownie: lewa, potem prawa strona) · <kbd>Esc</kbd> wyczyść wybór, potem oddal · <kbd>L</kbd> zdejmij warstwę · <kbd>V</kbd> polecenia głosowe · <kbd>H</kbd> podpowiedzi · <kbd>X</kbd> rentgen · <kbd>B</kbd> kości · <kbd>C</kbd> czysty widok · <kbd>R</kbd> resetuj widok",
+		"peel_on": "Tryb ukrywania włączony: kliknięcie mięśnia go ukrywa.",
+		"layer_toast": [
+			"Warstwy: wszystkie mięśnie",
+			"Warstwy: bez mięśni powierzchownych",
+			"Warstwy: tylko mięśnie głębokie",
+			"Warstwy: tylko najgłębsze mięśnie"
+		],
+		"trained": "Ćwiczenia:"
+	},
+	"units": {
+		"frontalis": [
+			"Mięsień czołowy (mięsień czoła)",
+			"Mięsień czołowy"
+		],
+		"occipitalis": [
+			"Mięsień potyliczny"
+		],
+		"temporoparietalis": [
+			"Mięsień skroniowo-ciemieniowy"
+		],
+		"orbicularis_oculi": [
+			"Mięsień okrężny oka (zamyka oko)",
+			"Mięsień okrężny oka"
+		],
+		"corrugator": [
+			"Mięsień marszczący brwi (mięsień zmarszczonych brwi)",
+			"Mięsień marszczący brwi"
+		],
+		"procerus": [
+			"Mięsień podłużny"
+		],
+		"nasalis": [
+			"Mięsień nosowy"
+		],
+		"depressor_septi": [
+			"Mięsień obniżacz przegrody nosa"
+		],
+		"llsan": [
+			"Mięsień dźwigacz wargi górnej i skrzydła nosa"
+		],
+		"lls": [
+			"Mięsień dźwigacz wargi górnej"
+		],
+		"zyg_minor": [
+			"Mięsień jarzmowy mniejszy"
+		],
+		"zyg_major": [
+			"Mięsień jarzmowy większy (mięsień uśmiechu)",
+			"Mięsień jarzmowy większy"
+		],
+		"lao": [
+			"Mięsień dźwigacz kąta ust"
+		],
+		"risorius": [
+			"Mięsień śmiechowy"
+		],
+		"orbicularis_oris": [
+			"Mięsień okrężny ust (mięsień warg)",
+			"Mięsień okrężny ust"
+		],
+		"buccinator": [
+			"Mięsień policzkowy (mięsień trębacza)",
+			"Mięsień policzkowy"
+		],
+		"dao": [
+			"Mięsień obniżacz kąta ust"
+		],
+		"dli": [
+			"Mięsień obniżacz wargi dolnej"
+		],
+		"mentalis": [
+			"Mięsień bródkowy (marszczy brodę)",
+			"Mięsień bródkowy"
+		],
+		"lps": [
+			"Mięsień dźwigacz powieki górnej (unosi powiekę)",
+			"Mięsień dźwigacz powieki górnej"
+		],
+		"sup_rectus": [
+			"Mięsień prosty górny"
+		],
+		"inf_rectus": [
+			"Mięsień prosty dolny"
+		],
+		"med_rectus": [
+			"Mięsień prosty przyśrodkowy"
+		],
+		"lat_rectus": [
+			"Mięsień prosty boczny"
+		],
+		"sup_oblique": [
+			"Mięsień skośny górny"
+		],
+		"inf_oblique": [
+			"Mięsień skośny dolny"
+		],
+		"masseter": [
+			"Mięsień żwacz (mięsień szczęki)",
+			"Mięsień żwacz"
+		],
+		"temporalis": [
+			"Mięsień skroniowy"
+		],
+		"med_pterygoid": [
+			"Mięsień skrzydłowy przyśrodkowy"
+		],
+		"lat_pterygoid": [
+			"Mięsień skrzydłowy boczny"
+		],
+		"genioglossus": [
+			"Mięsień bródkowo-językowy (mięsień języka)",
+			"Mięsień bródkowo-językowy"
+		],
+		"hyoglossus": [
+			"Mięsień gnykowo-językowy (mięsień języka)",
+			"Mięsień gnykowo-językowy"
+		],
+		"platysma": [
+			"Mięsień szeroki szyi"
+		],
+		"scm": [
+			"Mięsień mostkowo-obojczykowo-sutkowy"
+		],
+		"digastric": [
+			"Mięsień dwubrzuścowy"
+		],
+		"mylohyoid": [
+			"Mięsień żuchwowo-gnykowy"
+		],
+		"stylohyoid": [
+			"Mięsień rylcowo-gnykowy"
+		],
+		"geniohyoid": [
+			"Mięsień bródkowo-gnykowy"
+		],
+		"sternohyoid": [
+			"Mięsień mostkowo-gnykowy"
+		],
+		"omohyoid": [
+			"Mięsień łopatkowo-gnykowy"
+		],
+		"sternothyroid": [
+			"Mięsień mostkowo-tarczowy"
+		],
+		"thyrohyoid": [
+			"Mięsień tarczowo-gnykowy"
+		],
+		"scalene_ant": [
+			"Mięsień pochyły przedni"
+		],
+		"scalene_mid": [
+			"Mięsień pochyły środkowy"
+		],
+		"scalene_post": [
+			"Mięsień pochyły tylny"
+		],
+		"longus_colli": [
+			"Mięsień długi szyi"
+		],
+		"longus_capitis": [
+			"Mięsień długi głowy"
+		],
+		"rca": [
+			"Mięsień prosty przedni głowy"
+		],
+		"rcl": [
+			"Mięsień prosty boczny głowy"
+		],
+		"sup_constrictor": [
+			"Mięsień zwieracz gardła górny"
+		],
+		"mid_constrictor": [
+			"Mięsień zwieracz gardła środkowy"
+		],
+		"inf_constrictor": [
+			"Mięsień zwieracz gardła dolny"
+		],
+		"stylopharyngeus": [
+			"Mięsień rylcowo-gardłowy"
+		],
+		"palatopharyngeus": [
+			"Mięsień podniebienno-gardłowy"
+		],
+		"cricothyroid": [
+			"Mięsień pierścienno-tarczowy"
+		],
+		"thyroarytenoid": [
+			"Mięsień tarczowo-nalewkowy"
+		],
+		"oblique_arytenoid": [
+			"Mięsień nalewkowy skośny, część nalewkowo-nagłośniowa"
+		],
+		"transverse_arytenoid": [
+			"Mięsień nalewkowy poprzeczny"
+		],
+		"lat_cricoarytenoid": [
+			"Mięsień pierścienno-nalewkowy boczny"
+		],
+		"post_cricoarytenoid": [
+			"Mięsień pierścienno-nalewkowy tylny"
+		],
+		"pec_major_clav": [
+			"Mięsień piersiowy większy, część obojczykowa (górna klatka)",
+			"Mięsień piersiowy większy, część obojczykowa"
+		],
+		"pec_major_stern": [
+			"Mięsień piersiowy większy, część mostkowo-żebrowa (klata)",
+			"Mięsień piersiowy większy, część mostkowo-żebrowa"
+		],
+		"pec_minor": [
+			"Mięsień piersiowy mniejszy"
+		],
+		"subclavius": [
+			"Mięsień podobojczykowy"
+		],
+		"serratus_ant": [
+			"Mięsień zębaty przedni (mięsień boksera)",
+			"Mięsień zębaty przedni"
+		],
+		"ext_intercostals": [
+			"Mięśnie międzyżebrowe zewnętrzne"
+		],
+		"int_intercostals": [
+			"Mięśnie międzyżebrowe wewnętrzne"
+		],
+		"innermost_intercostals": [
+			"Mięśnie międzyżebrowe najgłębsze"
+		],
+		"transversus_thoracis": [
+			"Mięsień poprzeczny klatki piersiowej"
+		],
+		"levatores_costarum": [
+			"Mięśnie dźwigacze żeber"
+		],
+		"diaphragm": [
+			"Przepona (mięsień oddechowy)",
+			"Przepona"
+		],
+		"rectus_abdominis": [
+			"Mięsień prosty brzucha (kaloryfer)",
+			"Mięsień prosty brzucha"
+		],
+		"ext_oblique": [
+			"Mięsień skośny zewnętrzny brzucha (skośne brzucha)",
+			"Mięsień skośny zewnętrzny brzucha"
+		],
+		"int_oblique": [
+			"Mięsień skośny wewnętrzny brzucha (skośne brzucha)",
+			"Mięsień skośny wewnętrzny brzucha"
+		],
+		"transversus_abdominis": [
+			"Mięsień poprzeczny brzucha (mięśnie głębokie brzucha)",
+			"Mięsień poprzeczny brzucha"
+		],
+		"pyramidalis": [
+			"Mięsień piramidowy"
+		],
+		"quadratus_lumborum": [
+			"Mięsień czworoboczny lędźwi"
+		],
+		"trap_upper": [
+			"Mięsień czworoboczny, część zstępująca (górny kaptur)",
+			"Mięsień czworoboczny, część zstępująca"
+		],
+		"trap_middle": [
+			"Mięsień czworoboczny, część poprzeczna (środkowy kaptur)",
+			"Mięsień czworoboczny, część poprzeczna"
+		],
+		"trap_lower": [
+			"Mięsień czworoboczny, część wstępująca (dolny kaptur)",
+			"Mięsień czworoboczny, część wstępująca"
+		],
+		"lat_dorsi": [
+			"Mięsień najszerszy grzbietu (najszersze)",
+			"Mięsień najszerszy grzbietu"
+		],
+		"rhomboid_major": [
+			"Mięsień równoległoboczny większy (równoległoboczne)",
+			"Mięsień równoległoboczny większy"
+		],
+		"rhomboid_minor": [
+			"Mięsień równoległoboczny mniejszy (równoległoboczne)",
+			"Mięsień równoległoboczny mniejszy"
+		],
+		"levator_scapulae": [
+			"Mięsień dźwigacz łopatki"
+		],
+		"serratus_post_sup": [
+			"Mięsień zębaty tylny górny"
+		],
+		"serratus_post_inf": [
+			"Mięsień zębaty tylny dolny"
+		],
+		"splenius_capitis": [
+			"Mięsień płatowaty głowy"
+		],
+		"splenius_cervicis": [
+			"Mięsień płatowaty szyi"
+		],
+		"iliocostalis_lumb": [
+			"Mięsień biodrowo-żebrowy lędźwi (prostownik grzbietu)",
+			"Mięsień biodrowo-żebrowy lędźwi"
+		],
+		"iliocostalis_thor": [
+			"Mięsień biodrowo-żebrowy klatki piersiowej (prostownik grzbietu)",
+			"Mięsień biodrowo-żebrowy klatki piersiowej"
+		],
+		"iliocostalis_cerv": [
+			"Mięsień biodrowo-żebrowy szyi (prostownik grzbietu)",
+			"Mięsień biodrowo-żebrowy szyi"
+		],
+		"longissimus_thor": [
+			"Mięsień najdłuższy klatki piersiowej (prostownik grzbietu)",
+			"Mięsień najdłuższy klatki piersiowej"
+		],
+		"longissimus_cerv": [
+			"Mięsień najdłuższy szyi (prostownik grzbietu)",
+			"Mięsień najdłuższy szyi"
+		],
+		"longissimus_cap": [
+			"Mięsień najdłuższy głowy (prostownik grzbietu)",
+			"Mięsień najdłuższy głowy"
+		],
+		"spinalis_thor": [
+			"Mięsień kolcowy klatki piersiowej (prostownik grzbietu)",
+			"Mięsień kolcowy klatki piersiowej"
+		],
+		"spinalis_cerv": [
+			"Mięsień kolcowy szyi (prostownik grzbietu)",
+			"Mięsień kolcowy szyi"
+		],
+		"semispinalis_thor": [
+			"Mięsień półkolcowy klatki piersiowej"
+		],
+		"semispinalis_cerv": [
+			"Mięsień półkolcowy szyi"
+		],
+		"semispinalis_cap": [
+			"Mięsień półkolcowy głowy"
+		],
+		"multifidus": [
+			"Mięśnie wielodzielne"
+		],
+		"rotatores": [
+			"Mięśnie skręcające"
+		],
+		"interspinales": [
+			"Mięśnie międzykolcowe"
+		],
+		"intertransversarii": [
+			"Mięśnie międzypoprzeczne"
+		],
+		"rcp_major": [
+			"Mięsień prosty tylny większy głowy"
+		],
+		"rcp_minor": [
+			"Mięsień prosty tylny mniejszy głowy"
+		],
+		"oc_superior": [
+			"Mięsień skośny górny głowy"
+		],
+		"oc_inferior": [
+			"Mięsień skośny dolny głowy"
+		],
+		"levator_ani": [
+			"Mięsień dźwigacz odbytu"
+		],
+		"coccygeus": [
+			"Mięsień guziczny"
+		],
+		"ext_anal_sphincter": [
+			"Mięsień zwieracz zewnętrzny odbytu"
+		],
+		"delt_ant": [
+			"Mięsień naramienny, część obojczykowa (przedni akton barku)",
+			"Mięsień naramienny, część obojczykowa"
+		],
+		"delt_mid": [
+			"Mięsień naramienny, część barkowa (boczny akton barku)",
+			"Mięsień naramienny, część barkowa"
+		],
+		"delt_post": [
+			"Mięsień naramienny, część grzebieniowa (tylny akton barku)",
+			"Mięsień naramienny, część grzebieniowa"
+		],
+		"supraspinatus": [
+			"Mięsień nadgrzebieniowy (stożek rotatorów)",
+			"Mięsień nadgrzebieniowy"
+		],
+		"infraspinatus": [
+			"Mięsień podgrzebieniowy (stożek rotatorów)",
+			"Mięsień podgrzebieniowy"
+		],
+		"teres_minor": [
+			"Mięsień obły mniejszy (stożek rotatorów)",
+			"Mięsień obły mniejszy"
+		],
+		"subscapularis": [
+			"Mięsień podłopatkowy (stożek rotatorów)",
+			"Mięsień podłopatkowy"
+		],
+		"teres_major": [
+			"Mięsień obły większy"
+		],
+		"biceps_long": [
+			"Mięsień dwugłowy ramienia, głowa długa (biceps)",
+			"Mięsień dwugłowy ramienia, głowa długa"
+		],
+		"biceps_short": [
+			"Mięsień dwugłowy ramienia, głowa krótka (biceps)",
+			"Mięsień dwugłowy ramienia, głowa krótka"
+		],
+		"brachialis": [
+			"Mięsień ramienny"
+		],
+		"coracobrachialis": [
+			"Mięsień kruczo-ramienny"
+		],
+		"triceps_long": [
+			"Mięsień trójgłowy ramienia, głowa długa (triceps)",
+			"Mięsień trójgłowy ramienia, głowa długa"
+		],
+		"triceps_lat": [
+			"Mięsień trójgłowy ramienia, głowa boczna (triceps)",
+			"Mięsień trójgłowy ramienia, głowa boczna"
+		],
+		"triceps_med": [
+			"Mięsień trójgłowy ramienia, głowa przyśrodkowa (triceps)",
+			"Mięsień trójgłowy ramienia, głowa przyśrodkowa"
+		],
+		"pronator_teres": [
+			"Mięsień nawrotny obły"
+		],
+		"fcr": [
+			"Mięsień zginacz promieniowy nadgarstka (zginacz nadgarstka)",
+			"Mięsień zginacz promieniowy nadgarstka"
+		],
+		"palmaris_longus": [
+			"Mięsień dłoniowy długi"
+		],
+		"fcu": [
+			"Mięsień zginacz łokciowy nadgarstka (zginacz nadgarstka)",
+			"Mięsień zginacz łokciowy nadgarstka"
+		],
+		"fds": [
+			"Mięsień zginacz powierzchowny palców (zginacz palców)",
+			"Mięsień zginacz powierzchowny palców"
+		],
+		"fdp": [
+			"Mięsień zginacz głęboki palców (zginacz palców)",
+			"Mięsień zginacz głęboki palców"
+		],
+		"fpl": [
+			"Mięsień zginacz długi kciuka"
+		],
+		"pronator_quadratus": [
+			"Mięsień nawrotny czworoboczny"
+		],
+		"brachioradialis": [
+			"Mięsień ramienno-promieniowy"
+		],
+		"ecrl": [
+			"Mięsień prostownik promieniowy długi nadgarstka (prostownik nadgarstka)",
+			"Mięsień prostownik promieniowy długi nadgarstka"
+		],
+		"ecrb": [
+			"Mięsień prostownik promieniowy krótki nadgarstka (prostownik nadgarstka)",
+			"Mięsień prostownik promieniowy krótki nadgarstka"
+		],
+		"extensor_digitorum": [
+			"Mięsień prostownik palców",
+			"Mięsień prostownik palców"
+		],
+		"edm": [
+			"Mięsień prostownik palca małego"
+		],
+		"ecu": [
+			"Mięsień prostownik łokciowy nadgarstka (prostownik nadgarstka)",
+			"Mięsień prostownik łokciowy nadgarstka"
+		],
+		"anconeus": [
+			"Mięsień łokciowy"
+		],
+		"supinator": [
+			"Mięsień odwracacz"
+		],
+		"apl": [
+			"Mięsień odwodziciel długi kciuka"
+		],
+		"epb": [
+			"Mięsień prostownik krótki kciuka"
+		],
+		"epl": [
+			"Mięsień prostownik długi kciuka"
+		],
+		"extensor_indicis": [
+			"Mięsień prostownik wskaziciela"
+		],
+		"apb": [
+			"Mięsień odwodziciel krótki kciuka (kłąb kciuka)",
+			"Mięsień odwodziciel krótki kciuka"
+		],
+		"fpb": [
+			"Mięsień zginacz krótki kciuka (kłąb kciuka)",
+			"Mięsień zginacz krótki kciuka"
+		],
+		"opponens_pollicis": [
+			"Mięsień przeciwstawiacz kciuka (kłąb kciuka)",
+			"Mięsień przeciwstawiacz kciuka"
+		],
+		"adductor_pollicis": [
+			"Mięsień przywodziciel kciuka"
+		],
+		"adm_hand": [
+			"Mięsień odwodziciel palca małego (ręka, kłąb palca małego)",
+			"Mięsień odwodziciel palca małego (ręka)"
+		],
+		"fdm_hand": [
+			"Mięsień zginacz krótki palca małego (ręka, kłąb palca małego)",
+			"Mięsień zginacz krótki palca małego (ręka)"
+		],
+		"odm_hand": [
+			"Mięsień przeciwstawiacz palca małego (kłąb palca małego)",
+			"Mięsień przeciwstawiacz palca małego"
+		],
+		"lumbricals_hand": [
+			"Mięśnie glistowate (ręka)"
+		],
+		"dorsal_interossei_hand": [
+			"Mięśnie międzykostne grzbietowe (ręka)"
+		],
+		"palmar_interossei": [
+			"Mięśnie międzykostne dłoniowe"
+		],
+		"glute_max": [
+			"Mięsień pośladkowy wielki (pośladki)",
+			"Mięsień pośladkowy wielki"
+		],
+		"glute_med": [
+			"Mięsień pośladkowy średni (pośladki)",
+			"Mięsień pośladkowy średni"
+		],
+		"glute_min": [
+			"Mięsień pośladkowy mały (pośladki)",
+			"Mięsień pośladkowy mały"
+		],
+		"tfl": [
+			"Mięsień napinacz powięzi szerokiej"
+		],
+		"piriformis": [
+			"Mięsień gruszkowaty"
+		],
+		"sup_gemellus": [
+			"Mięsień bliźniaczy górny"
+		],
+		"obturator_internus": [
+			"Mięsień zasłaniacz wewnętrzny"
+		],
+		"inf_gemellus": [
+			"Mięsień bliźniaczy dolny"
+		],
+		"quadratus_femoris": [
+			"Mięsień czworoboczny uda"
+		],
+		"obturator_externus": [
+			"Mięsień zasłaniacz zewnętrzny"
+		],
+		"iliacus": [
+			"Mięsień biodrowy (zginacz biodra)",
+			"Mięsień biodrowy"
+		],
+		"psoas_major": [
+			"Mięsień lędźwiowy większy (zginacz biodra)",
+			"Mięsień lędźwiowy większy"
+		],
+		"rectus_femoris": [
+			"Mięsień prosty uda (czworogłowy)",
+			"Mięsień prosty uda"
+		],
+		"vastus_lateralis": [
+			"Mięsień obszerny boczny (czworogłowy)",
+			"Mięsień obszerny boczny"
+		],
+		"vastus_medialis": [
+			"Mięsień obszerny przyśrodkowy (czworogłowy)",
+			"Mięsień obszerny przyśrodkowy"
+		],
+		"vastus_intermedius": [
+			"Mięsień obszerny pośredni (czworogłowy)",
+			"Mięsień obszerny pośredni"
+		],
+		"sartorius": [
+			"Mięsień krawiecki"
+		],
+		"gracilis": [
+			"Mięsień smukły (wewnętrzna strona uda)",
+			"Mięsień smukły"
+		],
+		"pectineus": [
+			"Mięsień grzebieniowy (wewnętrzna strona uda)",
+			"Mięsień grzebieniowy"
+		],
+		"adductor_longus": [
+			"Mięsień przywodziciel długi (wewnętrzna strona uda)",
+			"Mięsień przywodziciel długi"
+		],
+		"adductor_brevis": [
+			"Mięsień przywodziciel krótki (wewnętrzna strona uda)",
+			"Mięsień przywodziciel krótki"
+		],
+		"adductor_magnus": [
+			"Mięsień przywodziciel wielki (wewnętrzna strona uda)",
+			"Mięsień przywodziciel wielki"
+		],
+		"biceps_femoris_long": [
+			"Mięsień dwugłowy uda, głowa długa (mięśnie kulszowo-goleniowe)",
+			"Mięsień dwugłowy uda, głowa długa"
+		],
+		"biceps_femoris_short": [
+			"Mięsień dwugłowy uda, głowa krótka (mięśnie kulszowo-goleniowe)",
+			"Mięsień dwugłowy uda, głowa krótka"
+		],
+		"semitendinosus": [
+			"Mięsień półścięgnisty (mięśnie kulszowo-goleniowe)",
+			"Mięsień półścięgnisty"
+		],
+		"semimembranosus": [
+			"Mięsień półbłoniasty (mięśnie kulszowo-goleniowe)",
+			"Mięsień półbłoniasty"
+		],
+		"tibialis_anterior": [
+			"Mięsień piszczelowy przedni (mięsień goleni)",
+			"Mięsień piszczelowy przedni"
+		],
+		"edl": [
+			"Mięsień prostownik długi palców"
+		],
+		"ehl": [
+			"Mięsień prostownik długi palucha"
+		],
+		"fibularis_tertius": [
+			"Mięsień strzałkowy trzeci"
+		],
+		"fibularis_longus": [
+			"Mięsień strzałkowy długi (peroneus longus)",
+			"Mięsień strzałkowy długi"
+		],
+		"fibularis_brevis": [
+			"Mięsień strzałkowy krótki (peroneus brevis)",
+			"Mięsień strzałkowy krótki"
+		],
+		"gastroc_med": [
+			"Mięsień brzuchaty łydki, głowa przyśrodkowa (łydka)",
+			"Mięsień brzuchaty łydki, głowa przyśrodkowa"
+		],
+		"gastroc_lat": [
+			"Mięsień brzuchaty łydki, głowa boczna (łydka)",
+			"Mięsień brzuchaty łydki, głowa boczna"
+		],
+		"soleus": [
+			"Mięsień płaszczkowaty (łydka)",
+			"Mięsień płaszczkowaty"
+		],
+		"plantaris": [
+			"Mięsień podeszwowy"
+		],
+		"popliteus": [
+			"Mięsień podkolanowy"
+		],
+		"tibialis_posterior": [
+			"Mięsień piszczelowy tylny"
+		],
+		"fdl": [
+			"Mięsień zginacz długi palców"
+		],
+		"fhl": [
+			"Mięsień zginacz długi palucha"
+		],
+		"edb": [
+			"Mięsień prostownik krótki palców"
+		],
+		"ehb": [
+			"Mięsień prostownik krótki palucha"
+		],
+		"abductor_hallucis": [
+			"Mięsień odwodziciel palucha"
+		],
+		"fdb": [
+			"Mięsień zginacz krótki palców"
+		],
+		"adm_foot": [
+			"Mięsień odwodziciel palca małego (stopa)"
+		],
+		"quadratus_plantae": [
+			"Mięsień czworoboczny podeszwy"
+		],
+		"lumbricals_foot": [
+			"Mięśnie glistowate (stopa)"
+		],
+		"fhb": [
+			"Mięsień zginacz krótki palucha"
+		],
+		"adductor_hallucis": [
+			"Mięsień przywodziciel palucha"
+		],
+		"fdm_foot": [
+			"Mięsień zginacz krótki palca małego (stopa)"
+		],
+		"odm_foot": [
+			"Mięsień przeciwstawiacz palca małego (stopa)"
+		],
+		"dorsal_interossei_foot": [
+			"Mięśnie międzykostne grzbietowe (stopa)"
+		],
+		"plantar_interossei": [
+			"Mięśnie międzykostne podeszwowe"
+		]
+	},
+	"groups": {
+		"frontalis": [
+			"Mięsień czołowy (mięsień czoła)",
+			"Mięsień czołowy"
+		],
+		"occipitalis": [
+			"Mięsień potyliczny"
+		],
+		"temporoparietalis": [
+			"Mięsień skroniowo-ciemieniowy"
+		],
+		"orbicularis_oculi": [
+			"Mięsień okrężny oka (zamyka oko)",
+			"Mięsień okrężny oka"
+		],
+		"corrugator": [
+			"Mięsień marszczący brwi (mięsień zmarszczonych brwi)",
+			"Mięsień marszczący brwi"
+		],
+		"procerus": [
+			"Mięsień podłużny"
+		],
+		"nasalis": [
+			"Mięsień nosowy"
+		],
+		"depressor_septi": [
+			"Mięsień obniżacz przegrody nosa"
+		],
+		"llsan": [
+			"Mięsień dźwigacz wargi górnej i skrzydła nosa"
+		],
+		"lls": [
+			"Mięsień dźwigacz wargi górnej"
+		],
+		"zyg_minor": [
+			"Mięsień jarzmowy mniejszy"
+		],
+		"zyg_major": [
+			"Mięsień jarzmowy większy (mięsień uśmiechu)",
+			"Mięsień jarzmowy większy"
+		],
+		"lao": [
+			"Mięsień dźwigacz kąta ust"
+		],
+		"risorius": [
+			"Mięsień śmiechowy"
+		],
+		"orbicularis_oris": [
+			"Mięsień okrężny ust (mięsień warg)",
+			"Mięsień okrężny ust"
+		],
+		"buccinator": [
+			"Mięsień policzkowy (mięsień trębacza)",
+			"Mięsień policzkowy"
+		],
+		"dao": [
+			"Mięsień obniżacz kąta ust"
+		],
+		"dli": [
+			"Mięsień obniżacz wargi dolnej"
+		],
+		"mentalis": [
+			"Mięsień bródkowy (marszczy brodę)",
+			"Mięsień bródkowy"
+		],
+		"lps": [
+			"Mięsień dźwigacz powieki górnej (unosi powiekę)",
+			"Mięsień dźwigacz powieki górnej"
+		],
+		"sup_rectus": [
+			"Mięsień prosty górny"
+		],
+		"inf_rectus": [
+			"Mięsień prosty dolny"
+		],
+		"med_rectus": [
+			"Mięsień prosty przyśrodkowy"
+		],
+		"lat_rectus": [
+			"Mięsień prosty boczny"
+		],
+		"sup_oblique": [
+			"Mięsień skośny górny"
+		],
+		"inf_oblique": [
+			"Mięsień skośny dolny"
+		],
+		"masseter": [
+			"Mięsień żwacz (mięsień szczęki)",
+			"Mięsień żwacz"
+		],
+		"temporalis": [
+			"Mięsień skroniowy"
+		],
+		"med_pterygoid": [
+			"Mięsień skrzydłowy przyśrodkowy"
+		],
+		"lat_pterygoid": [
+			"Mięsień skrzydłowy boczny"
+		],
+		"genioglossus": [
+			"Mięsień bródkowo-językowy (mięsień języka)",
+			"Mięsień bródkowo-językowy"
+		],
+		"hyoglossus": [
+			"Mięsień gnykowo-językowy (mięsień języka)",
+			"Mięsień gnykowo-językowy"
+		],
+		"platysma": [
+			"Mięsień szeroki szyi"
+		],
+		"scm": [
+			"Mięsień mostkowo-obojczykowo-sutkowy"
+		],
+		"digastric": [
+			"Mięsień dwubrzuścowy"
+		],
+		"mylohyoid": [
+			"Mięsień żuchwowo-gnykowy"
+		],
+		"stylohyoid": [
+			"Mięsień rylcowo-gnykowy"
+		],
+		"geniohyoid": [
+			"Mięsień bródkowo-gnykowy"
+		],
+		"sternohyoid": [
+			"Mięsień mostkowo-gnykowy"
+		],
+		"omohyoid": [
+			"Mięsień łopatkowo-gnykowy"
+		],
+		"sternothyroid": [
+			"Mięsień mostkowo-tarczowy"
+		],
+		"thyrohyoid": [
+			"Mięsień tarczowo-gnykowy"
+		],
+		"scalene_ant": [
+			"Mięsień pochyły przedni"
+		],
+		"scalene_mid": [
+			"Mięsień pochyły środkowy"
+		],
+		"scalene_post": [
+			"Mięsień pochyły tylny"
+		],
+		"longus_colli": [
+			"Mięsień długi szyi"
+		],
+		"longus_capitis": [
+			"Mięsień długi głowy"
+		],
+		"rca": [
+			"Mięsień prosty przedni głowy"
+		],
+		"rcl": [
+			"Mięsień prosty boczny głowy"
+		],
+		"sup_constrictor": [
+			"Mięsień zwieracz gardła górny"
+		],
+		"mid_constrictor": [
+			"Mięsień zwieracz gardła środkowy"
+		],
+		"inf_constrictor": [
+			"Mięsień zwieracz gardła dolny"
+		],
+		"stylopharyngeus": [
+			"Mięsień rylcowo-gardłowy"
+		],
+		"palatopharyngeus": [
+			"Mięsień podniebienno-gardłowy"
+		],
+		"cricothyroid": [
+			"Mięsień pierścienno-tarczowy"
+		],
+		"thyroarytenoid": [
+			"Mięsień tarczowo-nalewkowy"
+		],
+		"oblique_arytenoid": [
+			"Mięsień nalewkowy skośny, część nalewkowo-nagłośniowa"
+		],
+		"transverse_arytenoid": [
+			"Mięsień nalewkowy poprzeczny"
+		],
+		"lat_cricoarytenoid": [
+			"Mięsień pierścienno-nalewkowy boczny"
+		],
+		"post_cricoarytenoid": [
+			"Mięsień pierścienno-nalewkowy tylny"
+		],
+		"pec_major": [
+			"Mięsień piersiowy większy (klata)",
+			"Mięsień piersiowy większy"
+		],
+		"pec_minor": [
+			"Mięsień piersiowy mniejszy"
+		],
+		"subclavius": [
+			"Mięsień podobojczykowy"
+		],
+		"serratus_ant": [
+			"Mięsień zębaty przedni (mięsień boksera)",
+			"Mięsień zębaty przedni"
+		],
+		"ext_intercostals": [
+			"Mięśnie międzyżebrowe zewnętrzne"
+		],
+		"int_intercostals": [
+			"Mięśnie międzyżebrowe wewnętrzne"
+		],
+		"innermost_intercostals": [
+			"Mięśnie międzyżebrowe najgłębsze"
+		],
+		"transversus_thoracis": [
+			"Mięsień poprzeczny klatki piersiowej"
+		],
+		"levatores_costarum": [
+			"Mięśnie dźwigacze żeber"
+		],
+		"diaphragm": [
+			"Przepona (mięsień oddechowy)",
+			"Przepona"
+		],
+		"rectus_abdominis": [
+			"Mięsień prosty brzucha (kaloryfer)",
+			"Mięsień prosty brzucha"
+		],
+		"ext_oblique": [
+			"Mięsień skośny zewnętrzny brzucha (skośne brzucha)",
+			"Mięsień skośny zewnętrzny brzucha"
+		],
+		"int_oblique": [
+			"Mięsień skośny wewnętrzny brzucha (skośne brzucha)",
+			"Mięsień skośny wewnętrzny brzucha"
+		],
+		"transversus_abdominis": [
+			"Mięsień poprzeczny brzucha (mięśnie głębokie brzucha)",
+			"Mięsień poprzeczny brzucha"
+		],
+		"pyramidalis": [
+			"Mięsień piramidowy"
+		],
+		"quadratus_lumborum": [
+			"Mięsień czworoboczny lędźwi"
+		],
+		"trapezius": [
+			"Mięsień czworoboczny (kaptur)",
+			"Mięsień czworoboczny"
+		],
+		"lat_dorsi": [
+			"Mięsień najszerszy grzbietu (najszersze)",
+			"Mięsień najszerszy grzbietu"
+		],
+		"rhomboid_major": [
+			"Mięsień równoległoboczny większy (równoległoboczne)",
+			"Mięsień równoległoboczny większy"
+		],
+		"rhomboid_minor": [
+			"Mięsień równoległoboczny mniejszy (równoległoboczne)",
+			"Mięsień równoległoboczny mniejszy"
+		],
+		"levator_scapulae": [
+			"Mięsień dźwigacz łopatki"
+		],
+		"serratus_post_sup": [
+			"Mięsień zębaty tylny górny"
+		],
+		"serratus_post_inf": [
+			"Mięsień zębaty tylny dolny"
+		],
+		"splenius_capitis": [
+			"Mięsień płatowaty głowy"
+		],
+		"splenius_cervicis": [
+			"Mięsień płatowaty szyi"
+		],
+		"iliocostalis": [
+			"Mięsień biodrowo-żebrowy (prostownik grzbietu)",
+			"Mięsień biodrowo-żebrowy"
+		],
+		"longissimus": [
+			"Mięsień najdłuższy (prostownik grzbietu)",
+			"Mięsień najdłuższy"
+		],
+		"spinalis": [
+			"Mięsień kolcowy (prostownik grzbietu)",
+			"Mięsień kolcowy"
+		],
+		"semispinalis": [
+			"Mięsień półkolcowy"
+		],
+		"multifidus": [
+			"Mięśnie wielodzielne"
+		],
+		"rotatores": [
+			"Mięśnie skręcające"
+		],
+		"interspinales": [
+			"Mięśnie międzykolcowe"
+		],
+		"intertransversarii": [
+			"Mięśnie międzypoprzeczne"
+		],
+		"rcp_major": [
+			"Mięsień prosty tylny większy głowy"
+		],
+		"rcp_minor": [
+			"Mięsień prosty tylny mniejszy głowy"
+		],
+		"oc_superior": [
+			"Mięsień skośny górny głowy"
+		],
+		"oc_inferior": [
+			"Mięsień skośny dolny głowy"
+		],
+		"levator_ani": [
+			"Mięsień dźwigacz odbytu"
+		],
+		"coccygeus": [
+			"Mięsień guziczny"
+		],
+		"ext_anal_sphincter": [
+			"Mięsień zwieracz zewnętrzny odbytu"
+		],
+		"deltoid": [
+			"Mięsień naramienny (bark)",
+			"Mięsień naramienny"
+		],
+		"supraspinatus": [
+			"Mięsień nadgrzebieniowy (stożek rotatorów)",
+			"Mięsień nadgrzebieniowy"
+		],
+		"infraspinatus": [
+			"Mięsień podgrzebieniowy (stożek rotatorów)",
+			"Mięsień podgrzebieniowy"
+		],
+		"teres_minor": [
+			"Mięsień obły mniejszy (stożek rotatorów)",
+			"Mięsień obły mniejszy"
+		],
+		"subscapularis": [
+			"Mięsień podłopatkowy (stożek rotatorów)",
+			"Mięsień podłopatkowy"
+		],
+		"teres_major": [
+			"Mięsień obły większy"
+		],
+		"biceps": [
+			"Mięsień dwugłowy ramienia (biceps)",
+			"Mięsień dwugłowy ramienia"
+		],
+		"brachialis": [
+			"Mięsień ramienny"
+		],
+		"coracobrachialis": [
+			"Mięsień kruczo-ramienny"
+		],
+		"triceps": [
+			"Mięsień trójgłowy ramienia (triceps)",
+			"Mięsień trójgłowy ramienia"
+		],
+		"pronator_teres": [
+			"Mięsień nawrotny obły"
+		],
+		"fcr": [
+			"Mięsień zginacz promieniowy nadgarstka (zginacz nadgarstka)",
+			"Mięsień zginacz promieniowy nadgarstka"
+		],
+		"palmaris_longus": [
+			"Mięsień dłoniowy długi"
+		],
+		"fcu": [
+			"Mięsień zginacz łokciowy nadgarstka (zginacz nadgarstka)",
+			"Mięsień zginacz łokciowy nadgarstka"
+		],
+		"fds": [
+			"Mięsień zginacz powierzchowny palców (zginacz palców)",
+			"Mięsień zginacz powierzchowny palców"
+		],
+		"fdp": [
+			"Mięsień zginacz głęboki palców (zginacz palców)",
+			"Mięsień zginacz głęboki palców"
+		],
+		"fpl": [
+			"Mięsień zginacz długi kciuka"
+		],
+		"pronator_quadratus": [
+			"Mięsień nawrotny czworoboczny"
+		],
+		"brachioradialis": [
+			"Mięsień ramienno-promieniowy"
+		],
+		"ecrl": [
+			"Mięsień prostownik promieniowy długi nadgarstka (prostownik nadgarstka)",
+			"Mięsień prostownik promieniowy długi nadgarstka"
+		],
+		"ecrb": [
+			"Mięsień prostownik promieniowy krótki nadgarstka (prostownik nadgarstka)",
+			"Mięsień prostownik promieniowy krótki nadgarstka"
+		],
+		"extensor_digitorum": [
+			"Mięsień prostownik palców",
+			"Mięsień prostownik palców"
+		],
+		"edm": [
+			"Mięsień prostownik palca małego"
+		],
+		"ecu": [
+			"Mięsień prostownik łokciowy nadgarstka (prostownik nadgarstka)",
+			"Mięsień prostownik łokciowy nadgarstka"
+		],
+		"anconeus": [
+			"Mięsień łokciowy"
+		],
+		"supinator": [
+			"Mięsień odwracacz"
+		],
+		"apl": [
+			"Mięsień odwodziciel długi kciuka"
+		],
+		"epb": [
+			"Mięsień prostownik krótki kciuka"
+		],
+		"epl": [
+			"Mięsień prostownik długi kciuka"
+		],
+		"extensor_indicis": [
+			"Mięsień prostownik wskaziciela"
+		],
+		"apb": [
+			"Mięsień odwodziciel krótki kciuka (kłąb kciuka)",
+			"Mięsień odwodziciel krótki kciuka"
+		],
+		"fpb": [
+			"Mięsień zginacz krótki kciuka (kłąb kciuka)",
+			"Mięsień zginacz krótki kciuka"
+		],
+		"opponens_pollicis": [
+			"Mięsień przeciwstawiacz kciuka (kłąb kciuka)",
+			"Mięsień przeciwstawiacz kciuka"
+		],
+		"adductor_pollicis": [
+			"Mięsień przywodziciel kciuka"
+		],
+		"adm_hand": [
+			"Mięsień odwodziciel palca małego (ręka, kłąb palca małego)",
+			"Mięsień odwodziciel palca małego (ręka)"
+		],
+		"fdm_hand": [
+			"Mięsień zginacz krótki palca małego (ręka, kłąb palca małego)",
+			"Mięsień zginacz krótki palca małego (ręka)"
+		],
+		"odm_hand": [
+			"Mięsień przeciwstawiacz palca małego (kłąb palca małego)",
+			"Mięsień przeciwstawiacz palca małego"
+		],
+		"lumbricals_hand": [
+			"Mięśnie glistowate (ręka)"
+		],
+		"dorsal_interossei_hand": [
+			"Mięśnie międzykostne grzbietowe (ręka)"
+		],
+		"palmar_interossei": [
+			"Mięśnie międzykostne dłoniowe"
+		],
+		"glute_max": [
+			"Mięsień pośladkowy wielki (pośladki)",
+			"Mięsień pośladkowy wielki"
+		],
+		"glute_med": [
+			"Mięsień pośladkowy średni (pośladki)",
+			"Mięsień pośladkowy średni"
+		],
+		"glute_min": [
+			"Mięsień pośladkowy mały (pośladki)",
+			"Mięsień pośladkowy mały"
+		],
+		"tfl": [
+			"Mięsień napinacz powięzi szerokiej"
+		],
+		"piriformis": [
+			"Mięsień gruszkowaty"
+		],
+		"sup_gemellus": [
+			"Mięsień bliźniaczy górny"
+		],
+		"obturator_internus": [
+			"Mięsień zasłaniacz wewnętrzny"
+		],
+		"inf_gemellus": [
+			"Mięsień bliźniaczy dolny"
+		],
+		"quadratus_femoris": [
+			"Mięsień czworoboczny uda"
+		],
+		"obturator_externus": [
+			"Mięsień zasłaniacz zewnętrzny"
+		],
+		"iliacus": [
+			"Mięsień biodrowy (zginacz biodra)",
+			"Mięsień biodrowy"
+		],
+		"psoas_major": [
+			"Mięsień lędźwiowy większy (zginacz biodra)",
+			"Mięsień lędźwiowy większy"
+		],
+		"rectus_femoris": [
+			"Mięsień prosty uda (czworogłowy)",
+			"Mięsień prosty uda"
+		],
+		"vastus_lateralis": [
+			"Mięsień obszerny boczny (czworogłowy)",
+			"Mięsień obszerny boczny"
+		],
+		"vastus_medialis": [
+			"Mięsień obszerny przyśrodkowy (czworogłowy)",
+			"Mięsień obszerny przyśrodkowy"
+		],
+		"vastus_intermedius": [
+			"Mięsień obszerny pośredni (czworogłowy)",
+			"Mięsień obszerny pośredni"
+		],
+		"sartorius": [
+			"Mięsień krawiecki"
+		],
+		"gracilis": [
+			"Mięsień smukły (wewnętrzna strona uda)",
+			"Mięsień smukły"
+		],
+		"pectineus": [
+			"Mięsień grzebieniowy (wewnętrzna strona uda)",
+			"Mięsień grzebieniowy"
+		],
+		"adductor_longus": [
+			"Mięsień przywodziciel długi (wewnętrzna strona uda)",
+			"Mięsień przywodziciel długi"
+		],
+		"adductor_brevis": [
+			"Mięsień przywodziciel krótki (wewnętrzna strona uda)",
+			"Mięsień przywodziciel krótki"
+		],
+		"adductor_magnus": [
+			"Mięsień przywodziciel wielki (wewnętrzna strona uda)",
+			"Mięsień przywodziciel wielki"
+		],
+		"biceps_femoris": [
+			"Mięsień dwugłowy uda (mięśnie kulszowo-goleniowe)",
+			"Mięsień dwugłowy uda"
+		],
+		"semitendinosus": [
+			"Mięsień półścięgnisty (mięśnie kulszowo-goleniowe)",
+			"Mięsień półścięgnisty"
+		],
+		"semimembranosus": [
+			"Mięsień półbłoniasty (mięśnie kulszowo-goleniowe)",
+			"Mięsień półbłoniasty"
+		],
+		"tibialis_anterior": [
+			"Mięsień piszczelowy przedni (mięsień goleni)",
+			"Mięsień piszczelowy przedni"
+		],
+		"edl": [
+			"Mięsień prostownik długi palców"
+		],
+		"ehl": [
+			"Mięsień prostownik długi palucha"
+		],
+		"fibularis_tertius": [
+			"Mięsień strzałkowy trzeci"
+		],
+		"fibularis_longus": [
+			"Mięsień strzałkowy długi (peroneus longus)",
+			"Mięsień strzałkowy długi"
+		],
+		"fibularis_brevis": [
+			"Mięsień strzałkowy krótki (peroneus brevis)",
+			"Mięsień strzałkowy krótki"
+		],
+		"gastrocnemius": [
+			"Mięsień brzuchaty łydki (łydka)",
+			"Mięsień brzuchaty łydki"
+		],
+		"soleus": [
+			"Mięsień płaszczkowaty (łydka)",
+			"Mięsień płaszczkowaty"
+		],
+		"plantaris": [
+			"Mięsień podeszwowy"
+		],
+		"popliteus": [
+			"Mięsień podkolanowy"
+		],
+		"tibialis_posterior": [
+			"Mięsień piszczelowy tylny"
+		],
+		"fdl": [
+			"Mięsień zginacz długi palców"
+		],
+		"fhl": [
+			"Mięsień zginacz długi palucha"
+		],
+		"edb": [
+			"Mięsień prostownik krótki palców"
+		],
+		"ehb": [
+			"Mięsień prostownik krótki palucha"
+		],
+		"abductor_hallucis": [
+			"Mięsień odwodziciel palucha"
+		],
+		"fdb": [
+			"Mięsień zginacz krótki palców"
+		],
+		"adm_foot": [
+			"Mięsień odwodziciel palca małego (stopa)"
+		],
+		"quadratus_plantae": [
+			"Mięsień czworoboczny podeszwy"
+		],
+		"lumbricals_foot": [
+			"Mięśnie glistowate (stopa)"
+		],
+		"fhb": [
+			"Mięsień zginacz krótki palucha"
+		],
+		"adductor_hallucis": [
+			"Mięsień przywodziciel palucha"
+		],
+		"fdm_foot": [
+			"Mięsień zginacz krótki palca małego (stopa)"
+		],
+		"odm_foot": [
+			"Mięsień przeciwstawiacz palca małego (stopa)"
+		],
+		"dorsal_interossei_foot": [
+			"Mięśnie międzykostne grzbietowe (stopa)"
+		],
+		"plantar_interossei": [
+			"Mięśnie międzykostne podeszwowe"
+		]
+	},
+	"regions": {
+		"head": "Głowa",
+		"neck": "Szyja",
+		"torso": "Tułów",
+		"arm": "Ręka",
+		"leg": "Noga"
+	},
+	"subs": {
+		"face": "Twarz",
+		"eye": "Oko",
+		"jaw": "Żuchwa i język",
+		"neck": "Szyja",
+		"throat": "Gardło i krtań",
+		"chest": "Klatka piersiowa",
+		"abs": "Brzuch",
+		"back": "Górna część pleców",
+		"deepback": "Głębokie mięśnie grzbietu",
+		"pelvicfloor": "Dno miednicy",
+		"shoulder": "Bark",
+		"upperarm": "Ramię",
+		"forearm": "Przedramię",
+		"hand": "Dłoń",
+		"hip": "Biodro i pośladki",
+		"thigh": "Udo",
+		"lowerleg": "Podudzie",
+		"foot": "Stopa"
+	},
+	"tips": {},
+	"context": {
+		"b_frontal": "Kość czołowa",
+		"b_parietal_l": "Kość ciemieniowa lewa",
+		"b_parietal_r": "Kość ciemieniowa prawa",
+		"b_temporal_l": "Kość skroniowa lewa",
+		"b_temporal_r": "Kość skroniowa prawa",
+		"b_occipital": "Kość potyliczna",
+		"b_sphenoid": "Kość klinowa",
+		"b_ethmoid": "Kość sitowa",
+		"b_nasal_l": "Kość nosowa lewa",
+		"b_nasal_r": "Kość nosowa prawa",
+		"b_lacrimal_l": "Kość łzowa lewa",
+		"b_lacrimal_r": "Kość łzowa prawa",
+		"b_zygomatic_l": "Kość jarzmowa lewa (kość policzkowa)",
+		"b_zygomatic_r": "Kość jarzmowa prawa (kość policzkowa)",
+		"b_maxilla_l": "Szczęka lewa (górna szczęka)",
+		"b_maxilla_r": "Szczęka prawa (górna szczęka)",
+		"b_palatine_l": "Kość podniebienna lewa",
+		"b_palatine_r": "Kość podniebienna prawa",
+		"b_inf_concha_l": "Małżowina nosowa dolna lewa",
+		"b_inf_concha_r": "Małżowina nosowa dolna prawa",
+		"b_vomer": "Lemiesz",
+		"b_mandible": "Żuchwa (dolna szczęka)",
+		"b_hyoid": "Kość gnykowa",
+		"b_malleus_l": "Młoteczek lewy",
+		"b_malleus_r": "Młoteczek prawy",
+		"b_incus_l": "Kowadełko lewe",
+		"b_incus_r": "Kowadełko prawe",
+		"b_stapes_l": "Strzemiączko lewe",
+		"b_stapes_r": "Strzemiączko prawe",
+		"b_c1": "Kręg szczytowy (C1, atlas)",
+		"b_c2": "Kręg obrotowy (C2)",
+		"b_c3": "Kręg C3",
+		"b_c4": "Kręg C4",
+		"b_c5": "Kręg C5",
+		"b_c6": "Kręg C6",
+		"b_c7": "Kręg C7",
+		"b_t1": "Kręg T1",
+		"b_t2": "Kręg T2",
+		"b_t3": "Kręg T3",
+		"b_t4": "Kręg T4",
+		"b_t5": "Kręg T5",
+		"b_t6": "Kręg T6",
+		"b_t7": "Kręg T7",
+		"b_t8": "Kręg T8",
+		"b_t9": "Kręg T9",
+		"b_t10": "Kręg T10",
+		"b_t11": "Kręg T11",
+		"b_t12": "Kręg T12",
+		"b_l1": "Kręg L1",
+		"b_l2": "Kręg L2",
+		"b_l3": "Kręg L3",
+		"b_l4": "Kręg L4",
+		"b_l5": "Kręg L5",
+		"b_sternum": "Mostek",
+		"b_rib1_l": "1. żebro lewe",
+		"b_rib1_r": "1. żebro prawe",
+		"b_rib2_l": "2. żebro lewe",
+		"b_rib2_r": "2. żebro prawe",
+		"b_rib3_l": "3. żebro lewe",
+		"b_rib3_r": "3. żebro prawe",
+		"b_rib4_l": "4. żebro lewe",
+		"b_rib4_r": "4. żebro prawe",
+		"b_rib5_l": "5. żebro lewe",
+		"b_rib5_r": "5. żebro prawe",
+		"b_rib6_l": "6. żebro lewe",
+		"b_rib6_r": "6. żebro prawe",
+		"b_rib7_l": "7. żebro lewe",
+		"b_rib7_r": "7. żebro prawe",
+		"b_rib8_l": "8. żebro lewe",
+		"b_rib8_r": "8. żebro prawe",
+		"b_rib9_l": "9. żebro lewe",
+		"b_rib9_r": "9. żebro prawe",
+		"b_rib10_l": "10. żebro lewe",
+		"b_rib10_r": "10. żebro prawe",
+		"b_rib11_l": "11. żebro lewe",
+		"b_rib11_r": "11. żebro prawe",
+		"b_rib12_l": "12. żebro lewe",
+		"b_rib12_r": "12. żebro prawe",
+		"b_hip_l": "Kość miedniczna lewa",
+		"b_hip_r": "Kość miedniczna prawa",
+		"b_sacrum": "Kość krzyżowa",
+		"b_coccyx": "Kość guziczna (kość ogonowa)",
+		"b_clavicle_l": "Obojczyk lewy",
+		"b_clavicle_r": "Obojczyk prawy",
+		"b_scapula_l": "Łopatka lewa",
+		"b_scapula_r": "Łopatka prawa",
+		"b_humerus_l": "Kość ramienna lewa",
+		"b_humerus_r": "Kość ramienna prawa",
+		"b_radius_l": "Kość promieniowa lewa",
+		"b_radius_r": "Kość promieniowa prawa",
+		"b_ulna_l": "Kość łokciowa lewa",
+		"b_ulna_r": "Kość łokciowa prawa",
+		"b_scaphoid_l": "Kość łódeczkowata lewa",
+		"b_scaphoid_r": "Kość łódeczkowata prawa",
+		"b_lunate_l": "Kość księżycowata lewa",
+		"b_lunate_r": "Kość księżycowata prawa",
+		"b_triquetrum_l": "Kość trójgraniasta lewa",
+		"b_triquetrum_r": "Kość trójgraniasta prawa",
+		"b_pisiform_l": "Kość grochowata lewa",
+		"b_pisiform_r": "Kość grochowata prawa",
+		"b_hamate_l": "Kość haczykowata lewa",
+		"b_hamate_r": "Kość haczykowata prawa",
+		"b_capitate_l": "Kość główkowata lewa",
+		"b_capitate_r": "Kość główkowata prawa",
+		"b_trapezoid_l": "Kość czworoboczna mniejsza lewa",
+		"b_trapezoid_r": "Kość czworoboczna mniejsza prawa",
+		"b_trapezium_l": "Kość czworoboczna większa lewa",
+		"b_trapezium_r": "Kość czworoboczna większa prawa",
+		"b_mc1_l": "1. kość śródręcza lewa (kciuk)",
+		"b_mc1_r": "1. kość śródręcza prawa (kciuk)",
+		"b_mc2_l": "2. kość śródręcza lewa (palec wskazujący)",
+		"b_mc2_r": "2. kość śródręcza prawa (palec wskazujący)",
+		"b_mc3_l": "3. kość śródręcza lewa (palec środkowy)",
+		"b_mc3_r": "3. kość śródręcza prawa (palec środkowy)",
+		"b_mc4_l": "4. kość śródręcza lewa (palec serdeczny)",
+		"b_mc4_r": "4. kość śródręcza prawa (palec serdeczny)",
+		"b_mc5_l": "5. kość śródręcza lewa (mały palec)",
+		"b_mc5_r": "5. kość śródręcza prawa (mały palec)",
+		"b_pph1_hand_l": "Paliczek bliższy lewy — kciuk",
+		"b_pph1_hand_r": "Paliczek bliższy prawy — kciuk",
+		"b_pph2_hand_l": "Paliczek bliższy lewy — palec wskazujący",
+		"b_pph2_hand_r": "Paliczek bliższy prawy — palec wskazujący",
+		"b_pph3_hand_l": "Paliczek bliższy lewy — palec środkowy",
+		"b_pph3_hand_r": "Paliczek bliższy prawy — palec środkowy",
+		"b_pph4_hand_l": "Paliczek bliższy lewy — palec serdeczny",
+		"b_pph4_hand_r": "Paliczek bliższy prawy — palec serdeczny",
+		"b_pph5_hand_l": "Paliczek bliższy lewy — mały palec",
+		"b_pph5_hand_r": "Paliczek bliższy prawy — mały palec",
+		"b_mph2_hand_l": "Paliczek środkowy lewy — palec wskazujący",
+		"b_mph2_hand_r": "Paliczek środkowy prawy — palec wskazujący",
+		"b_mph3_hand_l": "Paliczek środkowy lewy — palec środkowy",
+		"b_mph3_hand_r": "Paliczek środkowy prawy — palec środkowy",
+		"b_mph4_hand_l": "Paliczek środkowy lewy — palec serdeczny",
+		"b_mph4_hand_r": "Paliczek środkowy prawy — palec serdeczny",
+		"b_mph5_hand_l": "Paliczek środkowy lewy — mały palec",
+		"b_mph5_hand_r": "Paliczek środkowy prawy — mały palec",
+		"b_dph1_hand_l": "Paliczek dalszy lewy — kciuk",
+		"b_dph1_hand_r": "Paliczek dalszy prawy — kciuk",
+		"b_dph2_hand_l": "Paliczek dalszy lewy — palec wskazujący",
+		"b_dph2_hand_r": "Paliczek dalszy prawy — palec wskazujący",
+		"b_dph3_hand_l": "Paliczek dalszy lewy — palec środkowy",
+		"b_dph3_hand_r": "Paliczek dalszy prawy — palec środkowy",
+		"b_dph4_hand_l": "Paliczek dalszy lewy — palec serdeczny",
+		"b_dph4_hand_r": "Paliczek dalszy prawy — palec serdeczny",
+		"b_dph5_hand_l": "Paliczek dalszy lewy — mały palec",
+		"b_dph5_hand_r": "Paliczek dalszy prawy — mały palec",
+		"b_femur_l": "Kość udowa lewa",
+		"b_femur_r": "Kość udowa prawa",
+		"b_patella_l": "Rzepka lewa",
+		"b_patella_r": "Rzepka prawa",
+		"b_tibia_l": "Kość piszczelowa lewa (piszczel)",
+		"b_tibia_r": "Kość piszczelowa prawa (piszczel)",
+		"b_fibula_l": "Kość strzałkowa lewa",
+		"b_fibula_r": "Kość strzałkowa prawa",
+		"b_talus_l": "Kość skokowa lewa",
+		"b_talus_r": "Kość skokowa prawa",
+		"b_calcaneus_l": "Kość piętowa lewa",
+		"b_calcaneus_r": "Kość piętowa prawa",
+		"b_navicular_l": "Kość łódkowata lewa",
+		"b_navicular_r": "Kość łódkowata prawa",
+		"b_med_cuneiform_l": "Kość klinowata przyśrodkowa lewa",
+		"b_med_cuneiform_r": "Kość klinowata przyśrodkowa prawa",
+		"b_int_cuneiform_l": "Kość klinowata pośrednia lewa",
+		"b_int_cuneiform_r": "Kość klinowata pośrednia prawa",
+		"b_lat_cuneiform_l": "Kość klinowata boczna lewa",
+		"b_lat_cuneiform_r": "Kość klinowata boczna prawa",
+		"b_cuboid_l": "Kość sześcienna lewa",
+		"b_cuboid_r": "Kość sześcienna prawa",
+		"b_mt1_l": "1. kość śródstopia lewa (paluch)",
+		"b_mt1_r": "1. kość śródstopia prawa (paluch)",
+		"b_mt2_l": "2. kość śródstopia lewa (2. palec stopy)",
+		"b_mt2_r": "2. kość śródstopia prawa (2. palec stopy)",
+		"b_mt3_l": "3. kość śródstopia lewa (3. palec stopy)",
+		"b_mt3_r": "3. kość śródstopia prawa (3. palec stopy)",
+		"b_mt4_l": "4. kość śródstopia lewa (4. palec stopy)",
+		"b_mt4_r": "4. kość śródstopia prawa (4. palec stopy)",
+		"b_mt5_l": "5. kość śródstopia lewa (mały palec stopy)",
+		"b_mt5_r": "5. kość śródstopia prawa (mały palec stopy)",
+		"b_pph1_foot_l": "Paliczek bliższy lewy — paluch",
+		"b_pph1_foot_r": "Paliczek bliższy prawy — paluch",
+		"b_pph2_foot_l": "Paliczek bliższy lewy — 2. palec stopy",
+		"b_pph2_foot_r": "Paliczek bliższy prawy — 2. palec stopy",
+		"b_pph3_foot_l": "Paliczek bliższy lewy — 3. palec stopy",
+		"b_pph3_foot_r": "Paliczek bliższy prawy — 3. palec stopy",
+		"b_pph4_foot_l": "Paliczek bliższy lewy — 4. palec stopy",
+		"b_pph4_foot_r": "Paliczek bliższy prawy — 4. palec stopy",
+		"b_pph5_foot_l": "Paliczek bliższy lewy — mały palec stopy",
+		"b_pph5_foot_r": "Paliczek bliższy prawy — mały palec stopy",
+		"b_mph2_foot_l": "Paliczek środkowy lewy — 2. palec stopy",
+		"b_mph2_foot_r": "Paliczek środkowy prawy — 2. palec stopy",
+		"b_mph3_foot_l": "Paliczek środkowy lewy — 3. palec stopy",
+		"b_mph3_foot_r": "Paliczek środkowy prawy — 3. palec stopy",
+		"b_mph4_foot_l": "Paliczek środkowy lewy — 4. palec stopy",
+		"b_mph4_foot_r": "Paliczek środkowy prawy — 4. palec stopy",
+		"b_mph5_foot_l": "Paliczek środkowy lewy — mały palec stopy",
+		"b_mph5_foot_r": "Paliczek środkowy prawy — mały palec stopy",
+		"b_dph1_foot_l": "Paliczek dalszy lewy — paluch",
+		"b_dph1_foot_r": "Paliczek dalszy prawy — paluch",
+		"b_dph2_foot_l": "Paliczek dalszy lewy — 2. palec stopy",
+		"b_dph2_foot_r": "Paliczek dalszy prawy — 2. palec stopy",
+		"b_dph3_foot_l": "Paliczek dalszy lewy — 3. palec stopy",
+		"b_dph3_foot_r": "Paliczek dalszy prawy — 3. palec stopy",
+		"b_dph4_foot_l": "Paliczek dalszy lewy — 4. palec stopy",
+		"b_dph4_foot_r": "Paliczek dalszy prawy — 4. palec stopy",
+		"b_dph5_foot_l": "Paliczek dalszy lewy — mały palec stopy",
+		"b_dph5_foot_r": "Paliczek dalszy prawy — mały palec stopy"
+	},
+	"notes": {
+		"frontalis": {
+			"does": "Unosi brwi i marszczy czoło, jak przy zaskoczeniu."
+		},
+		"occipitalis": {
+			"does": "Pociąga skórę głowy do tyłu, współpracując z mięśniem czołowym."
+		},
+		"temporoparietalis": {
+			"does": "Napina skórę głowy; to cienka blaszka mięśniowa nad uchem."
+		},
+		"orbicularis_oculi": {
+			"does": "Zamyka powieki: delikatnie przy mruganiu, mocno przy zaciskaniu oczu."
+		},
+		"corrugator": {
+			"does": "Ściąga brwi w dół i do siebie, jak przy marsowej minie."
+		},
+		"procerus": {
+			"does": "Pociąga przyśrodkowe końce brwi w dół, marszcząc skórę u nasady nosa."
+		},
+		"nasalis": {
+			"does": "Zwęża i rozszerza nozdrza."
+		},
+		"depressor_septi": {
+			"does": "Pociąga czubek nosa w dół."
+		},
+		"llsan": {
+			"does": "Unosi wargę górną i rozszerza nozdrze, jak przy warknięciu."
+		},
+		"lls": {
+			"does": "Unosi wargę górną."
+		},
+		"zyg_minor": {
+			"does": "Unosi wargę górną, odsłaniając górne zęby."
+		},
+		"zyg_major": {
+			"does": "Pociąga kąciki ust w górę i na zewnątrz; główny mięsień uśmiechu."
+		},
+		"lao": {
+			"does": "Unosi kąciki ust."
+		},
+		"risorius": {
+			"does": "Pociąga kąciki ust na boki, jak przy grymasie."
+		},
+		"orbicularis_oris": {
+			"does": "Zamyka usta i ściąga wargi w dzióbek, jak do pocałunku."
+		},
+		"buccinator": {
+			"does": "Dociska policzki do zębów podczas żucia lub dmuchania."
+		},
+		"dao": {
+			"does": "Pociąga kąciki ust w dół, jak przy smutnej minie."
+		},
+		"dli": {
+			"does": "Pociąga wargę dolną w dół."
+		},
+		"mentalis": {
+			"does": "Unosi i marszczy skórę brody oraz wysuwa wargę dolną, jak przy nadąsanej minie."
+		},
+		"lps": {
+			"does": "Unosi powiekę górną."
+		},
+		"sup_rectus": {
+			"does": "Obraca oko w górę (i lekko do wewnątrz)."
+		},
+		"inf_rectus": {
+			"does": "Obraca oko w dół (i lekko do wewnątrz)."
+		},
+		"med_rectus": {
+			"does": "Obraca oko do wewnątrz, w stronę nosa."
+		},
+		"lat_rectus": {
+			"does": "Obraca oko na zewnątrz, w kierunku od nosa."
+		},
+		"sup_oblique": {
+			"does": "Obraca oko w dół i na zewnątrz. Jego ścięgno przechodzi przez bloczek (trochlea)."
+		},
+		"inf_oblique": {
+			"does": "Obraca oko w górę i na zewnątrz."
+		},
+		"masseter": {
+			"does": "Unosi żuchwę; główny mięsień żucia, bardzo silny jak na swoje rozmiary."
+		},
+		"temporalis": {
+			"does": "Unosi żuchwę i cofa ją."
+		},
+		"med_pterygoid": {
+			"does": "Unosi żuchwę i porusza nią na boki podczas żucia."
+		},
+		"lat_pterygoid": {
+			"does": "Opuszcza żuchwę, wysuwa ją do przodu i porusza nią na boki."
+		},
+		"genioglossus": {
+			"does": "Wysuwa język; tworzy większą część języka."
+		},
+		"hyoglossus": {
+			"does": "Pociąga język w dół i do tyłu."
+		},
+		"platysma": {
+			"does": "Napina skórę szyi i pociąga kąciki ust w dół."
+		},
+		"scm": {
+			"does": "Obraca głowę w stronę przeciwną; mięsień lewy i prawy działające razem zginają szyję do przodu."
+		},
+		"digastric": {
+			"does": "Opuszcza żuchwę i unosi kość gnykową podczas połykania."
+		},
+		"mylohyoid": {
+			"does": "Unosi dno jamy ustnej i kość gnykową podczas połykania."
+		},
+		"stylohyoid": {
+			"does": "Pociąga kość gnykową w górę i do tyłu podczas połykania."
+		},
+		"geniohyoid": {
+			"does": "Pociąga kość gnykową do przodu i w górę."
+		},
+		"sternohyoid": {
+			"does": "Pociąga kość gnykową w dół po połknięciu."
+		},
+		"omohyoid": {
+			"does": "Pociąga kość gnykową w dół. Ma dwa brzuśce połączone ścięgnem."
+		},
+		"sternothyroid": {
+			"does": "Pociąga krtań (narząd głosu) w dół."
+		},
+		"thyrohyoid": {
+			"does": "Pociąga kość gnykową w dół lub unosi krtań."
+		},
+		"scalene_ant": {
+			"does": "Zgina szyję w bok i unosi pierwsze żebro przy wzmożonym oddychaniu."
+		},
+		"scalene_mid": {
+			"does": "Zgina szyję w bok i unosi pierwsze żebro."
+		},
+		"scalene_post": {
+			"does": "Zgina szyję w bok i unosi drugie żebro."
+		},
+		"longus_colli": {
+			"does": "Zgina szyję do przodu."
+		},
+		"longus_capitis": {
+			"does": "Zgina głowę i szyję do przodu."
+		},
+		"rca": {
+			"does": "Skłania głowę do przodu, jak przy kiwnięciu."
+		},
+		"rcl": {
+			"does": "Przechyla głowę w bok."
+		},
+		"sup_constrictor": {
+			"does": "Zaciskając się, przesuwa pokarm w dół gardła podczas połykania; najwyżej położony z trzech."
+		},
+		"mid_constrictor": {
+			"does": "Zaciskając się, przesuwa pokarm w dół gardła podczas połykania; środkowy z trzech."
+		},
+		"inf_constrictor": {
+			"does": "Zaciskając się, przesuwa pokarm w dół gardła podczas połykania; najniżej położony z trzech."
+		},
+		"stylopharyngeus": {
+			"does": "Unosi i poszerza gardło podczas połykania."
+		},
+		"palatopharyngeus": {
+			"does": "Unosi gardło i pomaga odciąć jamę nosową podczas połykania."
+		},
+		"cricothyroid": {
+			"does": "Napina struny głosowe, podwyższając ton głosu."
+		},
+		"thyroarytenoid": {
+			"does": "Skraca i rozluźnia struny głosowe, obniżając ton."
+		},
+		"oblique_arytenoid": {
+			"does": "Zwęża wejście do krtani podczas połykania, aby pokarm nie dostał się do tchawicy."
+		},
+		"transverse_arytenoid": {
+			"does": "Zbliża do siebie struny głosowe."
+		},
+		"lat_cricoarytenoid": {
+			"does": "Zbliża do siebie struny głosowe podczas mówienia."
+		},
+		"post_cricoarytenoid": {
+			"does": "Rozsuwa struny głosowe, otwierając drogę oddechową; jedyny mięsień, który to robi."
+		},
+		"pec_major": {
+			"does": "Przyciąga ramię w poprzek ciała i obraca je do wewnątrz.",
+			"trained": "wyciskanie na ławce płaskiej, pompki, rozpiętki."
+		},
+		"pec_major_clav": {
+			"does": "Unosi ramię do przodu i w poprzek ciała.",
+			"trained": "wyciskanie na ławce skośnej, pompki."
+		},
+		"pec_major_stern": {
+			"does": "Pociąga ramię w dół i w poprzek ciała.",
+			"trained": "wyciskanie na ławce płaskiej, pompki na poręczach."
+		},
+		"pec_minor": {
+			"does": "Pociąga łopatkę do przodu i w dół."
+		},
+		"subclavius": {
+			"does": "Stabilizuje obojczyk, pociągając go w dół i do środka."
+		},
+		"serratus_ant": {
+			"does": "Przesuwa łopatkę do przodu wokół żeber i pomaga unieść ramię nad głowę.",
+			"trained": "pompki, ciosy pięścią."
+		},
+		"ext_intercostals": {
+			"does": "Unoszą żebra przy wdechu."
+		},
+		"int_intercostals": {
+			"does": "Obniżają żebra przy natężonym wydechu."
+		},
+		"innermost_intercostals": {
+			"does": "Pomagają mięśniom międzyżebrowym wewnętrznym poruszać żebrami."
+		},
+		"transversus_thoracis": {
+			"does": "Pociąga przednią część żeber w dół, wspomagając wydech."
+		},
+		"levatores_costarum": {
+			"does": "Unoszą żebra."
+		},
+		"diaphragm": {
+			"does": "Spłaszcza się, wciągając powietrze do płuc; główny mięsień oddechowy."
+		},
+		"rectus_abdominis": {
+			"does": "Zgina tułów do przodu, jak przy siadach z leżenia.",
+			"trained": "brzuszki, unoszenie nóg, deska."
+		},
+		"ext_oblique": {
+			"does": "Zgina tułów w bok i skręca go w stronę przeciwną.",
+			"trained": "deska bokiem, drwal."
+		},
+		"int_oblique": {
+			"does": "Zgina tułów w bok i skręca go w tę samą stronę.",
+			"trained": "deska bokiem, drwal."
+		},
+		"transversus_abdominis": {
+			"does": "Wciąga brzuch i usztywnia kręgosłup.",
+			"trained": "deska, vacuum (wciąganie brzucha)."
+		},
+		"pyramidalis": {
+			"does": "Napina kresę białą. U niektórych osób go brak."
+		},
+		"quadratus_lumborum": {
+			"does": "Zgina tułów w bok i unosi biodro po tej samej stronie.",
+			"trained": "deska bokiem, spacer z ciężarem w jednej ręce."
+		},
+		"trapezius": {
+			"does": "Unosi, obniża, ściąga do tyłu i obraca łopatki.",
+			"trained": "szrugsy, wiosłowanie, face pull."
+		},
+		"trap_upper": {
+			"does": "Wzrusza ramionami i pomaga odchylić głowę do tyłu.",
+			"trained": "szrugsy."
+		},
+		"trap_middle": {
+			"does": "Ściąga łopatki do siebie.",
+			"trained": "wiosłowanie, face pull."
+		},
+		"trap_lower": {
+			"does": "Pociąga łopatki w dół i obraca je, gdy ramię się unosi.",
+			"trained": "wznosy Y, podciąganie na drążku."
+		},
+		"lat_dorsi": {
+			"does": "Pociąga ramię w dół i do tyłu, w stronę tułowia, oraz obraca je do wewnątrz.",
+			"trained": "podciąganie na drążku, ściąganie drążka wyciągu górnego, wiosłowanie."
+		},
+		"rhomboid_major": {
+			"does": "Przyciąga łopatkę do kręgosłupa.",
+			"trained": "wiosłowanie."
+		},
+		"rhomboid_minor": {
+			"does": "Przyciąga łopatkę do kręgosłupa.",
+			"trained": "wiosłowanie."
+		},
+		"levator_scapulae": {
+			"does": "Unosi łopatkę i zgina szyję w bok.",
+			"trained": "szrugsy."
+		},
+		"serratus_post_sup": {
+			"does": "Unosi górne żebra, wspomagając wdech."
+		},
+		"serratus_post_inf": {
+			"does": "Pociąga dolne żebra w dół i do tyłu."
+		},
+		"splenius_capitis": {
+			"does": "Odchyla głowę do tyłu i obraca ją w tę samą stronę."
+		},
+		"splenius_cervicis": {
+			"does": "Prostuje szyję i obraca ją w tę samą stronę."
+		},
+		"iliocostalis": {
+			"does": "Prostuje plecy i zgina je w bok; zewnętrzne pasmo prostownika grzbietu.",
+			"trained": "martwy ciąg, wyprosty tułowia."
+		},
+		"longissimus": {
+			"does": "Prostuje plecy i szyję; środkowe pasmo prostownika grzbietu.",
+			"trained": "martwy ciąg, wyprosty tułowia."
+		},
+		"spinalis": {
+			"does": "Prostuje kręgosłup; wewnętrzne pasmo prostownika grzbietu.",
+			"trained": "martwy ciąg, wyprosty tułowia."
+		},
+		"semispinalis": {
+			"does": "Prostuje górną część pleców i szyję oraz obraca je w stronę przeciwną."
+		},
+		"semispinalis_cap": {
+			"does": "Odchyla głowę do tyłu; gruby mięsień z tyłu szyi, pod mięśniem płatowatym."
+		},
+		"multifidus": {
+			"does": "Stabilizują każdy kręg i prostują kręgosłup; ważne dla postawy."
+		},
+		"rotatores": {
+			"does": "Stabilizują i obracają kręgi."
+		},
+		"interspinales": {
+			"does": "Pomagają prostować kręgosłup."
+		},
+		"intertransversarii": {
+			"does": "Pomagają zginać kręgosłup w bok."
+		},
+		"rcp_major": {
+			"does": "Odchyla głowę do tyłu i obraca ją w tę samą stronę."
+		},
+		"rcp_minor": {
+			"does": "Odchyla głowę do tyłu."
+		},
+		"oc_superior": {
+			"does": "Odchyla głowę do tyłu i w bok."
+		},
+		"oc_inferior": {
+			"does": "Obraca głowę w tę samą stronę, obracając pierwszy kręg (szczytowy) względem drugiego (obrotowego)."
+		},
+		"levator_ani": {
+			"does": "Podtrzymuje narządy miednicy i pomaga kontrolować oddawanie moczu i stolca.",
+			"trained": "ćwiczenia Kegla."
+		},
+		"coccygeus": {
+			"does": "Wspiera dno miednicy i pociąga kość ogonową do przodu."
+		},
+		"ext_anal_sphincter": {
+			"does": "Utrzymuje odbyt zamknięty, dopóki nie zechcesz go otworzyć."
+		},
+		"deltoid": {
+			"does": "Unosi ramię do przodu, w bok i do tyłu.",
+			"trained": "wyciskanie żołnierskie, unoszenie hantli bokiem."
+		},
+		"delt_ant": {
+			"does": "Unosi ramię do przodu.",
+			"trained": "wyciskanie żołnierskie, unoszenie hantli przodem."
+		},
+		"delt_mid": {
+			"does": "Unosi ramię w bok.",
+			"trained": "unoszenie hantli bokiem."
+		},
+		"delt_post": {
+			"does": "Pociąga ramię do tyłu.",
+			"trained": "odwrotne rozpiętki, face pull."
+		},
+		"supraspinatus": {
+			"does": "Rozpoczyna unoszenie ramienia w bok i stabilizuje bark.",
+			"trained": "unoszenie ramion w płaszczyźnie łopatki."
+		},
+		"infraspinatus": {
+			"does": "Obraca ramię na zewnątrz i stabilizuje bark.",
+			"trained": "rotacje zewnętrzne, face pull."
+		},
+		"teres_minor": {
+			"does": "Obraca ramię na zewnątrz i stabilizuje bark.",
+			"trained": "rotacje zewnętrzne."
+		},
+		"subscapularis": {
+			"does": "Obraca ramię do wewnątrz i stabilizuje bark.",
+			"trained": "rotacje wewnętrzne."
+		},
+		"teres_major": {
+			"does": "Pociąga ramię w dół i do tyłu oraz obraca je do wewnątrz.",
+			"trained": "wiosłowanie, podciąganie na drążku."
+		},
+		"biceps": {
+			"does": "Zgina łokieć i obraca dłoń wnętrzem do góry.",
+			"trained": "uginanie ramion, podciąganie podchwytem."
+		},
+		"biceps_long": {
+			"does": "Zgina łokieć i obraca dłoń wnętrzem do góry. Ścięgno tej głowy biegnie wewnątrz stawu ramiennego, nad górnym końcem kości ramiennej.",
+			"trained": "uginanie ramion, podciąganie podchwytem."
+		},
+		"biceps_short": {
+			"does": "Zgina łokieć i obraca dłoń wnętrzem do góry.",
+			"trained": "uginanie ramion, podciąganie podchwytem."
+		},
+		"brachialis": {
+			"does": "Zgina łokieć niezależnie od tego, w którą stronę zwrócona jest dłoń.",
+			"trained": "uginanie ramion chwytem młotkowym, uginanie ramion nachwytem."
+		},
+		"coracobrachialis": {
+			"does": "Unosi ramię do przodu i przyciąga je w stronę tułowia."
+		},
+		"triceps": {
+			"does": "Prostuje łokieć.",
+			"trained": "prostowanie ramion na wyciągu, pompki na poręczach, wyciskanie na ławce wąskim chwytem."
+		},
+		"triceps_long": {
+			"does": "Prostuje łokieć i pociąga ramię do tyłu; jedyna głowa przechodząca przez staw ramienny.",
+			"trained": "prostowanie ramion nad głową."
+		},
+		"triceps_lat": {
+			"does": "Prostuje łokieć.",
+			"trained": "prostowanie ramion na wyciągu, pompki na poręczach."
+		},
+		"triceps_med": {
+			"does": "Prostuje łokieć.",
+			"trained": "prostowanie ramion na wyciągu, pompki na poręczach."
+		},
+		"pronator_teres": {
+			"does": "Obraca dłoń wnętrzem w dół i pomaga zginać łokieć."
+		},
+		"fcr": {
+			"does": "Zgina nadgarstek i odchyla go w stronę kciuka.",
+			"trained": "uginanie nadgarstków."
+		},
+		"palmaris_longus": {
+			"does": "Zgina nadgarstek. Brak go u około 1 na 7 osób."
+		},
+		"fcu": {
+			"does": "Zgina nadgarstek i odchyla go w stronę małego palca.",
+			"trained": "uginanie nadgarstków."
+		},
+		"fds": {
+			"does": "Zgina palce w ich środkowych stawach.",
+			"trained": "spacer farmera, zwis na drążku."
+		},
+		"fdp": {
+			"does": "Zgina końcowe człony palców; jedyny mięsień, który to robi.",
+			"trained": "spacer farmera, zwis na drążku."
+		},
+		"fpl": {
+			"does": "Zgina końcowy człon kciuka."
+		},
+		"pronator_quadratus": {
+			"does": "Obraca dłoń wnętrzem w dół; główny mięsień, który to robi."
+		},
+		"brachioradialis": {
+			"does": "Zgina łokieć, najsilniej przy kciuku skierowanym w górę.",
+			"trained": "uginanie ramion chwytem młotkowym."
+		},
+		"ecrl": {
+			"does": "Odgina nadgarstek do tyłu i odchyla go w stronę kciuka.",
+			"trained": "uginanie nadgarstków nachwytem."
+		},
+		"ecrb": {
+			"does": "Odgina nadgarstek do tyłu; mięsień najczęściej zajęty przy łokciu tenisisty."
+		},
+		"extensor_digitorum": {
+			"does": "Prostuje palce i odgina nadgarstek do tyłu.",
+			"trained": "rozwieranie palców z gumką, uginanie nadgarstków nachwytem."
+		},
+		"edm": {
+			"does": "Prostuje mały palec."
+		},
+		"ecu": {
+			"does": "Odgina nadgarstek do tyłu i odchyla go w stronę małego palca.",
+			"trained": "uginanie nadgarstków nachwytem."
+		},
+		"anconeus": {
+			"does": "Pomaga prostować łokieć i stabilizuje go."
+		},
+		"supinator": {
+			"does": "Obraca dłoń wnętrzem do góry."
+		},
+		"apl": {
+			"does": "Odsuwa kciuk od dłoni i na bok."
+		},
+		"epb": {
+			"does": "Prostuje kciuk u jego podstawy."
+		},
+		"epl": {
+			"does": "Prostuje końcowy człon kciuka, jak w geście „kciuk w górę”."
+		},
+		"extensor_indicis": {
+			"does": "Prostuje palec wskazujący, do wskazywania."
+		},
+		"apb": {
+			"does": "Odsuwa kciuk od dłoni."
+		},
+		"fpb": {
+			"does": "Zgina kciuk u jego podstawy."
+		},
+		"opponens_pollicis": {
+			"does": "Przesuwa kciuk w poprzek dłoni, tak by zetknął się z opuszkami palców."
+		},
+		"adductor_pollicis": {
+			"does": "Przyciąga kciuk do dłoni, jak przy chwycie szczypcowym."
+		},
+		"adm_hand": {
+			"does": "Odsuwa mały palec od pozostałych."
+		},
+		"fdm_hand": {
+			"does": "Zgina mały palec u jego podstawy."
+		},
+		"odm_hand": {
+			"does": "Zaokrągla dłoń w miseczkę, przybliżając mały palec do kciuka."
+		},
+		"lumbricals_hand": {
+			"does": "Zginają palce w stawach u ich nasady, utrzymując je wyprostowane, jak przy trzymaniu tacy."
+		},
+		"dorsal_interossei_hand": {
+			"does": "Rozsuwają palce."
+		},
+		"palmar_interossei": {
+			"does": "Zbliżają palce do siebie. Są trzy, dla palca wskazującego, serdecznego i małego; model ma tylko mięsień małego palca, a dwa pozostałe są narysowane na jego wzór."
+		},
+		"glute_max": {
+			"does": "Prostuje biodro, jak przy wstawaniu lub wspinaniu się; największy mięsień ciała.",
+			"trained": "przysiady, hip thrust, martwy ciąg."
+		},
+		"glute_med": {
+			"does": "Odsuwa udo w bok i utrzymuje biodra w poziomie podczas chodzenia.",
+			"trained": "chodzenie bokiem z gumą, unoszenie nogi w leżeniu bokiem."
+		},
+		"glute_min": {
+			"does": "Odsuwa udo w bok i obraca je do wewnątrz.",
+			"trained": "chodzenie bokiem z gumą."
+		},
+		"tfl": {
+			"does": "Unosi udo do przodu i na zewnątrz oraz napina pasmo biodrowo-piszczelowe (ITB)."
+		},
+		"piriformis": {
+			"does": "Obraca udo na zewnątrz."
+		},
+		"sup_gemellus": {
+			"does": "Pomaga obracać udo na zewnątrz."
+		},
+		"obturator_internus": {
+			"does": "Obraca udo na zewnątrz i stabilizuje staw biodrowy."
+		},
+		"inf_gemellus": {
+			"does": "Pomaga obracać udo na zewnątrz."
+		},
+		"quadratus_femoris": {
+			"does": "Obraca udo na zewnątrz."
+		},
+		"obturator_externus": {
+			"does": "Obraca udo na zewnątrz."
+		},
+		"iliacus": {
+			"does": "Unosi udo w stronę klatki piersiowej.",
+			"trained": "unoszenie kolan w zwisie."
+		},
+		"psoas_major": {
+			"does": "Unosi udo w stronę klatki piersiowej i pomaga zginać tułów do przodu.",
+			"trained": "unoszenie nóg w zwisie."
+		},
+		"rectus_femoris": {
+			"does": "Prostuje kolano i unosi udo; jedyna głowa mięśnia czworogłowego przechodząca przez staw biodrowy.",
+			"trained": "przysiady, prostowanie nóg na maszynie."
+		},
+		"vastus_lateralis": {
+			"does": "Prostuje kolano; największa z głów mięśnia czworogłowego.",
+			"trained": "przysiady, wypychanie na suwnicy."
+		},
+		"vastus_medialis": {
+			"does": "Prostuje kolano; to wypukłość w kształcie łezki nad wewnętrzną stroną kolana.",
+			"trained": "przysiady, wykroki."
+		},
+		"vastus_intermedius": {
+			"does": "Prostuje kolano; leży pod mięśniem prostym uda.",
+			"trained": "przysiady, wypychanie na suwnicy."
+		},
+		"sartorius": {
+			"does": "Zgina biodro i kolano oraz obraca udo na zewnątrz, jak przy siadzie po turecku; najdłuższy mięsień ciała."
+		},
+		"gracilis": {
+			"does": "Przyciąga udo do środka i pomaga zginać kolano."
+		},
+		"pectineus": {
+			"does": "Przyciąga udo do środka i do przodu."
+		},
+		"adductor_longus": {
+			"does": "Przyciąga udo do środka.",
+			"trained": "deska kopenhaska, przywodzenie nóg na maszynie."
+		},
+		"adductor_brevis": {
+			"does": "Przyciąga udo do środka.",
+			"trained": "przywodzenie nóg na maszynie."
+		},
+		"adductor_magnus": {
+			"does": "Przyciąga udo do środka i pomaga prostować biodro.",
+			"trained": "przysiady, przywodzenie nóg na maszynie."
+		},
+		"biceps_femoris": {
+			"does": "Zgina kolano i prostuje biodro.",
+			"trained": "martwy ciąg rumuński, uginanie nóg na maszynie."
+		},
+		"biceps_femoris_long": {
+			"does": "Zgina kolano i prostuje biodro.",
+			"trained": "martwy ciąg rumuński, uginanie nóg na maszynie."
+		},
+		"biceps_femoris_short": {
+			"does": "Zgina kolano; jedyna część mięśni kulszowo-goleniowych, która nie przechodzi przez staw biodrowy.",
+			"trained": "uginanie nóg na maszynie."
+		},
+		"semitendinosus": {
+			"does": "Zgina kolano i prostuje biodro.",
+			"trained": "martwy ciąg rumuński, uginanie nóg na maszynie."
+		},
+		"semimembranosus": {
+			"does": "Zgina kolano i prostuje biodro.",
+			"trained": "martwy ciąg rumuński, uginanie nóg na maszynie."
+		},
+		"tibialis_anterior": {
+			"does": "Unosi stopę w stronę goleni i przechyla podeszwę do wewnątrz.",
+			"trained": "wspięcia na pięty."
+		},
+		"edl": {
+			"does": "Unosi cztery mniejsze palce oraz stopę."
+		},
+		"ehl": {
+			"does": "Unosi paluch."
+		},
+		"fibularis_tertius": {
+			"does": "Unosi stopę i przechyla podeszwę na zewnątrz."
+		},
+		"fibularis_longus": {
+			"does": "Zgina stopę podeszwowo, przechyla podeszwę na zewnątrz i podpiera łuk stopy."
+		},
+		"fibularis_brevis": {
+			"does": "Zgina stopę podeszwowo i przechyla podeszwę na zewnątrz."
+		},
+		"gastrocnemius": {
+			"does": "Zgina stopę podeszwowo, unosząc piętę, i pomaga zginać kolano.",
+			"trained": "wspięcia na palce stojąc, skoki."
+		},
+		"gastroc_med": {
+			"does": "Zgina stopę podeszwowo, unosząc piętę, i pomaga zginać kolano.",
+			"trained": "wspięcia na palce stojąc."
+		},
+		"gastroc_lat": {
+			"does": "Zgina stopę podeszwowo, unosząc piętę, i pomaga zginać kolano.",
+			"trained": "wspięcia na palce stojąc."
+		},
+		"soleus": {
+			"does": "Zgina stopę podeszwowo, najsilniej przy zgiętym kolanie, i utrzymuje stabilność ciała podczas stania.",
+			"trained": "wspięcia na palce siedząc."
+		},
+		"plantaris": {
+			"does": "Pomaga mięśniom łydki zginać stopę podeszwowo. To mały mięsień z bardzo długim ścięgnem; u niektórych osób go brak."
+		},
+		"popliteus": {
+			"does": "Odblokowuje wyprostowane kolano, aby mogło się zgiąć."
+		},
+		"tibialis_posterior": {
+			"does": "Zgina stopę podeszwowo, przechyla podeszwę do wewnątrz i podpiera łuk stopy."
+		},
+		"fdl": {
+			"does": "Podkurcza cztery mniejsze palce."
+		},
+		"fhl": {
+			"does": "Podkurcza paluch i pomaga w odbiciu podczas chodzenia."
+		},
+		"edb": {
+			"does": "Unosi palce od 2. do 4."
+		},
+		"ehb": {
+			"does": "Unosi paluch u jego podstawy."
+		},
+		"abductor_hallucis": {
+			"does": "Odsuwa paluch od pozostałych palców i podpiera łuk stopy."
+		},
+		"fdb": {
+			"does": "Zgina cztery mniejsze palce w ich środkowych stawach."
+		},
+		"adm_foot": {
+			"does": "Odsuwa mały palec od pozostałych."
+		},
+		"quadratus_plantae": {
+			"does": "Pomaga mięśniowi zginaczowi długiemu palców podkurczać cztery mniejsze palce."
+		},
+		"lumbricals_foot": {
+			"does": "Zginają palce u ich podstawy, utrzymując ich końce wyprostowane. Są cztery, dla palców od drugiego do piątego; model ma tylko pierwszy, a trzy pozostałe są narysowane na jego wzór."
+		},
+		"fhb": {
+			"does": "Zgina paluch u jego podstawy."
+		},
+		"adductor_hallucis": {
+			"does": "Przyciąga paluch do pozostałych palców."
+		},
+		"fdm_foot": {
+			"does": "Zgina mały palec u jego podstawy."
+		},
+		"odm_foot": {
+			"does": "Pociąga piątą kość śródstopia w dół i do środka. U niektórych osób go brak."
+		},
+		"dorsal_interossei_foot": {
+			"does": "Rozsuwają palce."
+		},
+		"plantar_interossei": {
+			"does": "Zbliżają palce do siebie."
+		}
+	},
+	"tendonNotes": {
+		"calcaneal_tendon": "To ścięgno Achillesa (ścięgno piętowe). Łączy mięśnie łydki z kością piętową. To nie mięsień.",
+		"it_band": "To pasmo biodrowo-piszczelowe (ITB), gruby pas powięzi biegnący wzdłuż zewnętrznej strony uda. To nie mięsień.",
+		"epicranial_aponeurosis": "To czepiec ścięgnisty, płat ścięgna nad szczytem czaszki, który łączy mięsień czołowy z mięśniem potylicznym. To nie mięsień.",
+		"linea_alba": "To kresa biała, ścięgniste pasmo biegnące środkiem brzucha. To nie mięsień.",
+		"inguinal_ligament": "To więzadło pachwinowe, które biegnie od kostnego występu z przodu biodra do kości łonowej. To nie mięsień."
+	}
+}

@@ -1,0 +1,3103 @@
+{
+	"ui": {
+		"canvas_aria": "Corazón y vasos sanguíneos en 3D. Arrastra para girar, desplázate o pellizca para hacer zoom, haz clic en un vaso para seleccionarlo.",
+		"loading_name": "Corazón y vasos",
+		"sub": "Aprende el corazón y sus vasos",
+		"review_hint": "Haz clic en cualquier vaso para ver su nombre.",
+		"voice_title": "Comandos de voz (V), solo en inglés. Di una zona, como «heart», «left arm», «head» o «whole body».",
+		"layer_2": "Arterias",
+		"layer_3": "Válvulas",
+		"layer_1_title": "Arterias, venas y el corazón",
+		"layer_2_title": "Ocultar las venas: las arterias y la pared del corazón",
+		"layer_3_title": "Ocultar los vasos y la pared del corazón: las válvulas y los músculos papilares de dentro",
+		"xray_title": "Ver a través de todo y hacer clic en el vaso de debajo (X)",
+		"peel_title": "Haz clic en un vaso para ocultarlo y ver lo que pasa por debajo. Mayús+clic hace lo mismo.",
+		"bones_title": "Mostrar u ocultar el esqueleto y el encéfalo por los que pasan los vasos (B)",
+		"view_hint_narrow": "El zoom solo mueve la cámara; el cuestionario sigue. Rayos X te deja tocar un vaso a través de lo que tenga delante. El modo ocultar oculta el vaso que tocas.",
+		"bones": "Vasos",
+		"set_names": "Principales 81",
+		"set_all": "Todos 250",
+		"set_hint_names": "Las 81 partes que los cursos de anatomía enseñan por su nombre: las cavidades y las válvulas, los grandes vasos y las principales arterias y venas de la cabeza, el tronco y los miembros. Cualquier rama de un vaso cuenta para él.",
+		"set_hint_all": "Cada vaso, rama y valva del modelo, 250 en total, preguntados uno a uno.",
+		"find_bone": "Busca un vaso",
+		"search_ph": "p. ej., aorta, yugular, femoral",
+		"what_all": "Cambiar a los 250",
+		"what_names": "Cambiar a los 81 principales",
+		"ctx_cns": "Eso es: {name}. El Brain Atlas tiene sus partes.",
+		"ctx_organ": "Eso es: {name}. No es uno de los vasos.",
+		"ctx_other": "Eso no es uno de los vasos.",
+		"thats_the_reveal": "Has hecho clic en: {name}. Haz clic en la pieza que brilla.",
+		"zoom_heart": "Corazón",
+		"zoom_brain": "Encéfalo",
+		"zoom_thigh": "Muslo",
+		"zoom_face": "Cara",
+		"one_hand": [
+			"Antebrazo y mano izquierdos",
+			"Antebrazo y mano derechos"
+		],
+		"voice_listening": "Escuchando… di «heart», «left arm», «head», «whole body»",
+		"study_meta": "{i} de {n} · ← → para avanzar, clic en un vaso, Esc para quitar",
+		"peek_meta": "No está en el conjunto principal: cambia Vasos a Todos 250 para que te lo pregunte · ← → volver a la lista",
+		"no_bones": "No hay vasos en esta selección",
+		"reveal_eyebrow": "Aquí está. Haz clic en la pieza que brilla",
+		"hint_study": "Recorre los vasos con las flechas o haz clic en cualquiera para ver su nombre, de dónde sale y qué irriga o drena. Esc quita la selección. Sin puntuación.",
+		"hint_practice": "Encuentra cada vaso. Los fallos vuelven unas preguntas después hasta que aciertes. Los vasos pequeños son finos: puedes hacer clic un poco al lado y acertar igual. Las válvulas están dentro del corazón: usa Rayos X o la capa Válvulas.",
+		"hint_test": "Cada vaso una vez, con tiempo, sin ayuda. Tu mejor marca se guarda en este navegador.",
+		"hints_hint_on": "Los nombres dicen qué hace el vaso, como «Arteria radial (el pulso de la muñeca)» y «Vena mediana del codo (la vena de los análisis en el codo)».",
+		"hints_hint_off": "Solo nombres anatómicos, como «Arteria radial» y «Vena mediana del codo».",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (otra vez para izquierda, luego derecha) · <kbd>Esc</kbd> quitar selección, luego alejar · <kbd>V</kbd> comandos de voz · <kbd>L</kbd> capas · <kbd>H</kbd> pistas · <kbd>X</kbd> rayos X · <kbd>B</kbd> huesos · <kbd>C</kbd> vista limpia · <kbd>R</kbd> restablecer vista",
+		"peel_on": "Modo ocultar activado: al hacer clic en un vaso se oculta.",
+		"layer_toast": [
+			"Todo: arterias, venas y el corazón",
+			"Arterias y el corazón: venas ocultas",
+			"Válvulas: solo el interior del corazón"
+		],
+		"drains": "Drena:",
+		"receives": "Recibe:",
+		"sends": "Bombea a:",
+		"between": "Entre:"
+	},
+	"units": {
+		"ra": [
+			"Aurícula derecha (recibe la sangre azul del cuerpo)",
+			"Aurícula derecha"
+		],
+		"rv": [
+			"Ventrículo derecho (bombea a los pulmones)",
+			"Ventrículo derecho"
+		],
+		"la": [
+			"Aurícula izquierda (recibe la sangre roja de los pulmones)",
+			"Aurícula izquierda"
+		],
+		"lv": [
+			"Ventrículo izquierdo (bombea a todo el cuerpo; la pared más gruesa)",
+			"Ventrículo izquierdo"
+		],
+		"pap_ant_rv": [
+			"Músculo papilar anterior del ventrículo derecho",
+			"Músculo papilar anterior del ventrículo derecho"
+		],
+		"pap_inf_rv": [
+			"Músculo papilar inferior del ventrículo derecho",
+			"Músculo papilar inferior del ventrículo derecho"
+		],
+		"pap_sept_rv": [
+			"Músculo papilar septal del ventrículo derecho",
+			"Músculo papilar septal del ventrículo derecho"
+		],
+		"pap_inf_lv": [
+			"Músculo papilar inferior del ventrículo izquierdo",
+			"Músculo papilar inferior del ventrículo izquierdo"
+		],
+		"leaflet_lc": [
+			"Valva coronaria izquierda de la válvula aórtica",
+			"Valva coronaria izquierda"
+		],
+		"leaflet_rc": [
+			"Valva coronaria derecha de la válvula aórtica",
+			"Valva coronaria derecha"
+		],
+		"leaflet_nc": [
+			"Valva no coronaria de la válvula aórtica (la posterior)",
+			"Valva no coronaria"
+		],
+		"pv_ant": [
+			"Valva semilunar anterior de la válvula pulmonar",
+			"Valva semilunar anterior de la válvula pulmonar"
+		],
+		"pv_left": [
+			"Valva semilunar izquierda de la válvula pulmonar",
+			"Valva semilunar izquierda de la válvula pulmonar"
+		],
+		"pv_right": [
+			"Valva semilunar derecha de la válvula pulmonar",
+			"Valva semilunar derecha de la válvula pulmonar"
+		],
+		"tri_septal": [
+			"Valva septal de la válvula tricúspide",
+			"Valva septal de la válvula tricúspide"
+		],
+		"tri_inf": [
+			"Valva inferior de la válvula tricúspide (posterior)",
+			"Valva inferior de la válvula tricúspide"
+		],
+		"mitral_post": [
+			"Valva posterior de la válvula mitral",
+			"Valva posterior de la válvula mitral"
+		],
+		"lca_main": [
+			"Arteria coronaria izquierda (el tronco común izquierdo)",
+			"Arteria coronaria izquierda"
+		],
+		"lad": [
+			"Arteria interventricular anterior (DA, la «hacedora de viudas»)",
+			"Arteria interventricular anterior (DA)"
+		],
+		"cx": [
+			"Arteria circunfleja (rodea el lado izquierdo del corazón)",
+			"Arteria circunfleja"
+		],
+		"rca": [
+			"Arteria coronaria derecha (lado derecho y cara inferior; el marcapasos del corazón)",
+			"Arteria coronaria derecha"
+		],
+		"coronary_sinus": [
+			"Seno coronario (recoge la sangre venosa del propio corazón hacia la aurícula derecha)",
+			"Seno coronario"
+		],
+		"great_cardiac_v": [
+			"Vena cardíaca magna (acompaña a la DA y luego rodea hacia atrás)",
+			"Vena cardíaca magna"
+		],
+		"middle_cardiac_v": [
+			"Vena cardíaca media (el surco posterior entre los ventrículos)",
+			"Vena cardíaca media"
+		],
+		"inf_lv_v": [
+			"Vena inferior del ventrículo izquierdo (vena posterior)",
+			"Vena inferior del ventrículo izquierdo"
+		],
+		"asc_aorta": [
+			"Aorta ascendente (primera parte; da las arterias coronarias)",
+			"Aorta ascendente"
+		],
+		"aortic_arch": [
+			"Arco aórtico (da las tres ramas para la cabeza y los brazos)",
+			"Arco aórtico"
+		],
+		"pulmonary_trunk": [
+			"Tronco pulmonar (sangre azul del ventrículo derecho; se divide en izquierda y derecha)",
+			"Tronco pulmonar"
+		],
+		"pulm_artery": [
+			"Arteria pulmonar (una para cada pulmón)",
+			"Arteria pulmonar"
+		],
+		"lobar_pa": [
+			"Arterias lobulares del pulmón derecho (superior, media, inferior)",
+			"Arterias lobulares del pulmón derecho"
+		],
+		"segmental_pa": [
+			"Arterias pulmonares segmentarias (una por segmento pulmonar)",
+			"Arterias pulmonares segmentarias"
+		],
+		"sup_pv": [
+			"Vena pulmonar superior"
+		],
+		"inf_pv": [
+			"Vena pulmonar inferior"
+		],
+		"segmental_pv": [
+			"Venas pulmonares segmentarias (una por segmento pulmonar)",
+			"Venas pulmonares segmentarias"
+		],
+		"svc": [
+			"Vena cava superior (devuelve la sangre de la cabeza y los brazos)",
+			"Vena cava superior"
+		],
+		"ivc": [
+			"Vena cava inferior (devuelve la sangre de debajo del diafragma)",
+			"Vena cava inferior"
+		],
+		"common_carotid": [
+			"Arteria carótida común (el pulso del cuello)",
+			"Arteria carótida común"
+		],
+		"ext_carotid": [
+			"Arteria carótida externa (cara, cuero cabelludo, mandíbula)",
+			"Arteria carótida externa"
+		],
+		"int_carotid": [
+			"Arteria carótida interna (al encéfalo y al ojo; sin ramas en el cuello)",
+			"Arteria carótida interna"
+		],
+		"vertebral_a": [
+			"Arteria vertebral (sube por los agujeros de las vértebras del cuello hasta el encéfalo)",
+			"Arteria vertebral"
+		],
+		"asc_pharyngeal": [
+			"Arteria faríngea ascendente (faringe; la rama carotídea más fina)",
+			"Arteria faríngea ascendente"
+		],
+		"thyrocervical_trunk": [
+			"Tronco tirocervical (tallo corto que sale de la subclavia)",
+			"Tronco tirocervical"
+		],
+		"inferior_thyroid": [
+			"Arteria tiroidea inferior (tiroides y paratiroides)",
+			"Arteria tiroidea inferior"
+		],
+		"transverse_cervical": [
+			"Arteria cervical transversa (cruza el cuello hasta el trapecio)",
+			"Arteria cervical transversa"
+		],
+		"costocervical": [
+			"Tronco costocervical (músculos profundos del cuello y los dos primeros espacios intercostales)",
+			"Tronco costocervical"
+		],
+		"int_jugular": [
+			"Vena yugular interna (el principal drenaje del encéfalo, junto a la carótida)",
+			"Vena yugular interna"
+		],
+		"ext_jugular": [
+			"Vena yugular externa (la que se ve en el lado del cuello)",
+			"Vena yugular externa"
+		],
+		"ant_jugular": [
+			"Vena yugular anterior (parte delantera del cuello)",
+			"Vena yugular anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebral (con la arteria vertebral)",
+			"Vena vertebral"
+		],
+		"sup_thyroid_v": [
+			"Vena tiroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingual (la lengua)",
+			"Vena lingual"
+		],
+		"facial_a_trunk": [
+			"Arteria facial (se palpa en la mandíbula delante del masetero)",
+			"Arteria facial"
+		],
+		"labial_a": [
+			"Arterias labiales (los labios)",
+			"Arterias labiales"
+		],
+		"angular_a": [
+			"Arteria angular (final de la arteria facial, junto a la nariz y el ojo)",
+			"Arteria angular"
+		],
+		"submental_a": [
+			"Arteria submentoniana (bajo el mentón)",
+			"Arteria submentoniana"
+		],
+		"stemporal_trunk": [
+			"Arteria temporal superficial (sobre la sien; se palpa delante de la oreja)",
+			"Arteria temporal superficial"
+		],
+		"frontal_branch": [
+			"Rama frontal de la arteria temporal superficial (la frente)",
+			"Rama frontal de la arteria temporal superficial"
+		],
+		"transverse_facial": [
+			"Arteria facial transversa (cruza la mejilla, bajo el pómulo)",
+			"Arteria facial transversa"
+		],
+		"occipital_a": [
+			"Arteria occipital (parte posterior del cuero cabelludo)",
+			"Arteria occipital"
+		],
+		"maxillary_trunk": [
+			"Arteria maxilar (detrás de la ATM, hacia la cara profunda)",
+			"Arteria maxilar"
+		],
+		"inferior_alveolar": [
+			"Arteria alveolar inferior (atraviesa la mandíbula hasta los dientes inferiores y el mentón)",
+			"Arteria alveolar inferior"
+		],
+		"deep_temporal": [
+			"Arterias temporales profundas (el músculo temporal)",
+			"Arterias temporales profundas"
+		],
+		"buccal_a": [
+			"Arteria bucal (la mejilla)",
+			"Arteria bucal"
+		],
+		"post_sup_alveolar": [
+			"Arteria alveolar superior posterior (dientes superiores posteriores)",
+			"Arteria alveolar superior posterior"
+		],
+		"infraorbital": [
+			"Arteria infraorbitaria (mejilla y dientes superiores anteriores)",
+			"Arteria infraorbitaria"
+		],
+		"palatine_a": [
+			"Arterias palatinas (el paladar)",
+			"Arterias palatinas"
+		],
+		"sphenopalatine": [
+			"Arteria esfenopalatina (la nariz; la arteria de las hemorragias nasales)",
+			"Arteria esfenopalatina"
+		],
+		"pterygoid_canal_a": [
+			"Arteria del conducto pterigoideo",
+			"Arteria del conducto pterigoideo"
+		],
+		"middle_meningeal": [
+			"Arteria meníngea media (la duramadre; se rompe en fracturas de cráneo en la sien)",
+			"Arteria meníngea media"
+		],
+		"ophthalmic_trunk": [
+			"Arteria oftálmica (primera rama de la carótida interna, hacia la órbita)",
+			"Arteria oftálmica"
+		],
+		"central_retinal": [
+			"Arteria central de la retina (el único aporte de la retina)",
+			"Arteria central de la retina"
+		],
+		"ciliary_a": [
+			"Arterias ciliares (la pared del globo ocular)",
+			"Arterias ciliares"
+		],
+		"lacrimal_a": [
+			"Arteria lagrimal (la glándula lagrimal)",
+			"Arteria lagrimal"
+		],
+		"ethmoidal_a": [
+			"Arterias etmoidales (techo de la nariz)",
+			"Arterias etmoidales"
+		],
+		"supraorbital_a": [
+			"Arteria supraorbitaria (la frente, saliendo sobre la órbita)",
+			"Arteria supraorbitaria"
+		],
+		"supratrochlear_a": [
+			"Arteria supratroclear (la frente, cerca de la línea media)",
+			"Arteria supratroclear"
+		],
+		"facial_v_trunk": [
+			"Vena facial (sigue a la arteria facial, sin válvulas)",
+			"Vena facial"
+		],
+		"angular_v": [
+			"Vena angular (ángulo interno del ojo; comunica con el seno cavernoso)",
+			"Vena angular"
+		],
+		"labial_v": [
+			"Venas labiales (los labios)",
+			"Venas labiales"
+		],
+		"submental_v": [
+			"Vena submentoniana (bajo el mentón)",
+			"Vena submentoniana"
+		],
+		"retromandibular_v": [
+			"Vena retromandibular (detrás de la mandíbula, dentro de la parótida)",
+			"Vena retromandibular"
+		],
+		"stemporal_v": [
+			"Venas temporales superficiales (la sien)",
+			"Venas temporales superficiales"
+		],
+		"maxillary_v": [
+			"Venas maxilares (la cara profunda)",
+			"Venas maxilares"
+		],
+		"occipital_v": [
+			"Vena occipital (parte posterior del cuero cabelludo)",
+			"Vena occipital"
+		],
+		"post_auricular_v": [
+			"Vena auricular posterior (detrás de la oreja)",
+			"Vena auricular posterior"
+		],
+		"ophthalmic_v": [
+			"Venas oftálmicas (de la órbita al seno cavernoso)",
+			"Venas oftálmicas"
+		],
+		"basilar": [
+			"Arteria basilar (las dos vertebrales unidas, bajo el puente)",
+			"Arteria basilar"
+		],
+		"pontine_branches": [
+			"Ramas pontinas de la arteria basilar (ramitas diminutas hacia el puente)",
+			"Ramas pontinas de la arteria basilar"
+		],
+		"aca_trunk": [
+			"Arteria cerebral anterior (hacia delante y arriba entre los hemisferios)",
+			"Arteria cerebral anterior"
+		],
+		"pericallosal": [
+			"Arteria pericallosa (a lo largo del borde superior del cuerpo calloso)",
+			"Arteria pericallosa"
+		],
+		"callosomarginal": [
+			"Arteria callosomarginal (cara interna del lóbulo frontal)",
+			"Arteria callosomarginal"
+		],
+		"orbitofrontal_a": [
+			"Ramas orbitofrontales de la arteria cerebral anterior (cara inferior del lóbulo frontal)",
+			"Ramas orbitofrontales de la arteria cerebral anterior"
+		],
+		"acom": [
+			"Arteria comunicante anterior (unión corta entre las dos cerebrales anteriores; el sitio más frecuente de aneurisma)",
+			"Arteria comunicante anterior"
+		],
+		"mca_m1": [
+			"Arteria cerebral media (M1, el tronco, hasta la cisura de Silvio)",
+			"Arteria cerebral media (M1)"
+		],
+		"mca_m2": [
+			"Arteria cerebral media (M2, ramas insulares, en lo profundo de la cisura de Silvio)",
+			"Arteria cerebral media (M2)"
+		],
+		"mca_m3": [
+			"Arteria cerebral media (M3, sale de la cisura hacia la superficie)",
+			"Arteria cerebral media (M3)"
+		],
+		"mca_cortical": [
+			"Ramas corticales de la arteria cerebral media (frontales, parietales y temporales)",
+			"Ramas corticales de la arteria cerebral media"
+		],
+		"striate": [
+			"Ramas estriadas laterales (arterias lenticuloestriadas; ramas profundas diminutas que sangran con la hipertensión)",
+			"Ramas estriadas laterales"
+		],
+		"pca_trunk": [
+			"Arteria cerebral posterior (rodea el mesencéfalo hasta la parte posterior del cerebro)",
+			"Arteria cerebral posterior"
+		],
+		"pca_branches": [
+			"Ramas occipitales de la arteria cerebral posterior (la corteza visual)",
+			"Ramas occipitales de la arteria cerebral posterior"
+		],
+		"pcom": [
+			"Arteria comunicante posterior (une los sistemas carotídeo y basilar)",
+			"Arteria comunicante posterior"
+		],
+		"sca": [
+			"Arteria cerebelosa superior (parte superior del cerebelo)",
+			"Arteria cerebelosa superior"
+		],
+		"aica": [
+			"Arteria cerebelosa anteroinferior (AICA; cara inferior anterior del cerebelo, oído interno)",
+			"Arteria cerebelosa anteroinferior"
+		],
+		"pica": [
+			"Arteria cerebelosa posteroinferior (PICA; parte posterior del cerebelo y lateral del bulbo)",
+			"Arteria cerebelosa posteroinferior"
+		],
+		"ant_spinal": [
+			"Arteria espinal anterior (a lo largo de la cara anterior de la médula)",
+			"Arteria espinal anterior"
+		],
+		"sss": [
+			"Seno sagital superior (a lo largo del techo del cráneo, de delante atrás)",
+			"Seno sagital superior"
+		],
+		"iss": [
+			"Seno sagital inferior (borde inferior de la hoz)",
+			"Seno sagital inferior"
+		],
+		"straight_sinus": [
+			"Seno recto (une el sagital inferior con la parte posterior del cráneo)",
+			"Seno recto"
+		],
+		"transverse_sinus": [
+			"Seno transverso (de lado a lado por la parte posterior del cráneo)",
+			"Seno transverso"
+		],
+		"sigmoid_sinus": [
+			"Seno sigmoideo (curva en S hasta la vena yugular interna)",
+			"Seno sigmoideo"
+		],
+		"cavernous_sinus": [
+			"Seno cavernoso (junto a la hipófisis; lo atraviesan la carótida y los nervios del ojo)",
+			"Seno cavernoso"
+		],
+		"intercavernous": [
+			"Senos intercavernosos (unen los dos senos cavernosos alrededor de la hipófisis)",
+			"Senos intercavernosos"
+		],
+		"petrosal_sinuses": [
+			"Senos petrosos (a lo largo del peñasco)",
+			"Senos petrosos"
+		],
+		"occipital_sinus": [
+			"Seno occipital (pequeño, en la parte posterior de la base del cráneo)",
+			"Seno occipital"
+		],
+		"basilar_plexus": [
+			"Plexo venoso basilar (red sobre el clivus)",
+			"Plexo venoso basilar"
+		],
+		"brachiocephalic_trunk": [
+			"Tronco braquiocefálico (primera rama del arco; al brazo derecho y al lado derecho de la cabeza)",
+			"Tronco braquiocefálico"
+		],
+		"subclavian_a": [
+			"Arteria subclavia (bajo la clavícula, camino del brazo)",
+			"Arteria subclavia"
+		],
+		"thoracic_aorta": [
+			"Aorta torácica (la aorta descendente en el tórax, a la izquierda de la columna)",
+			"Aorta torácica"
+		],
+		"post_intercostal_a": [
+			"Arterias intercostales posteriores (de la aorta, una bajo cada costilla)",
+			"Arterias intercostales posteriores"
+		],
+		"sup_phrenic_a": [
+			"Arterias frénicas superiores (cara superior del diafragma)",
+			"Arterias frénicas superiores"
+		],
+		"int_thoracic_trunk": [
+			"Arteria torácica interna (baja por dentro de la pared torácica junto al esternón)",
+			"Arteria torácica interna"
+		],
+		"sup_epigastric_a": [
+			"Arteria epigástrica superior (hacia la vaina del recto)",
+			"Arteria epigástrica superior"
+		],
+		"musculophrenic_a": [
+			"Arteria musculofrénica (a lo largo del reborde costal hasta el diafragma)",
+			"Arteria musculofrénica"
+		],
+		"brachiocephalic_v": [
+			"Vena braquiocefálica (yugular más subclavia; las dos forman la VCS)",
+			"Vena braquiocefálica"
+		],
+		"subclavian_v": [
+			"Vena subclavia (la sangre del brazo, bajo la clavícula)",
+			"Vena subclavia"
+		],
+		"azygos_v": [
+			"Vena ácigos (sube por el lado derecho de la columna hasta la VCS)",
+			"Vena ácigos"
+		],
+		"hemiazygos_v": [
+			"Vena hemiácigos (lado izquierdo, parte baja del tórax)",
+			"Vena hemiácigos"
+		],
+		"acc_hemiazygos_v": [
+			"Vena hemiácigos accesoria (lado izquierdo, parte alta del tórax)",
+			"Vena hemiácigos accesoria"
+		],
+		"sup_intercostal_v": [
+			"Vena intercostal superior (los espacios intercostales superiores)",
+			"Vena intercostal superior"
+		],
+		"subcostal_v": [
+			"Vena subcostal (bajo la última costilla)",
+			"Vena subcostal"
+		],
+		"asc_lumbar_v": [
+			"Vena lumbar ascendente (une las venas lumbares con el sistema ácigos)",
+			"Vena lumbar ascendente"
+		],
+		"int_thoracic_v": [
+			"Venas torácicas internas (con la arteria, hacia la braquiocefálica)",
+			"Venas torácicas internas"
+		],
+		"sup_phrenic_v": [
+			"Vena frénica superior derecha"
+		],
+		"abdominal_aorta": [
+			"Aorta abdominal (del diafragma a su bifurcación en L4)",
+			"Aorta abdominal"
+		],
+		"celiac_trunk": [
+			"Tronco celíaco (corto y ancho; primera rama impar, a la altura de T12)",
+			"Tronco celíaco"
+		],
+		"left_gastric": [
+			"Arteria gástrica izquierda (la curvatura menor del estómago)",
+			"Arteria gástrica izquierda"
+		],
+		"splenic_a": [
+			"Arteria esplénica (serpentea a lo largo del páncreas hasta el bazo)",
+			"Arteria esplénica"
+		],
+		"hepatic_a": [
+			"Arterias hepáticas (común y propia; el hígado)",
+			"Arterias hepáticas"
+		],
+		"gastroduodenal": [
+			"Arteria gastroduodenal (detrás del duodeno; la erosionan las úlceras)",
+			"Arteria gastroduodenal"
+		],
+		"sma_trunk": [
+			"Arteria mesentérica superior (a la altura de L1, se abre en abanico en el mesenterio)",
+			"Arteria mesentérica superior"
+		],
+		"ileocolic": [
+			"Arteria ileocólica (ciego, apéndice, final del íleon)",
+			"Arteria ileocólica"
+		],
+		"right_colic": [
+			"Arteria cólica derecha (colon ascendente)",
+			"Arteria cólica derecha"
+		],
+		"middle_colic": [
+			"Arteria cólica media (colon transverso)",
+			"Arteria cólica media"
+		],
+		"inf_pancreaticoduodenal": [
+			"Arterias pancreaticoduodenales inferiores (cabeza del páncreas y duodeno)",
+			"Arterias pancreaticoduodenales inferiores"
+		],
+		"ima_trunk": [
+			"Arteria mesentérica inferior (a la altura de L3, hacia el colon izquierdo)",
+			"Arteria mesentérica inferior"
+		],
+		"left_colic": [
+			"Arteria cólica izquierda (colon descendente)",
+			"Arteria cólica izquierda"
+		],
+		"sigmoid_a": [
+			"Arterias sigmoideas (colon sigmoide)",
+			"Arterias sigmoideas"
+		],
+		"sup_rectal": [
+			"Arteria rectal superior (el final de la AMI; el recto)",
+			"Arteria rectal superior"
+		],
+		"marginal_a": [
+			"Arteria marginal (de Drummond; une todas las arterias cólicas a lo largo del colon)",
+			"Arteria marginal"
+		],
+		"renal_a_trunk": [
+			"Arteria renal (la derecha pasa por detrás de la VCI)",
+			"Arteria renal"
+		],
+		"renal_divisions": [
+			"Ramas anterior y posterior de la arteria renal",
+			"Ramas de la arteria renal"
+		],
+		"intrarenal_a": [
+			"Arterias intrarrenales (segmentarias e interlobulares, dentro del riñón)",
+			"Arterias intrarrenales"
+		],
+		"gonadal_a": [
+			"Arteria testicular (arteria gonadal; larga, sale de la propia aorta)",
+			"Arteria testicular"
+		],
+		"inf_suprarenal": [
+			"Arteria suprarrenal inferior (glándula suprarrenal, de la arteria renal)",
+			"Arteria suprarrenal inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteria frénica inferior (cara inferior del diafragma)",
+			"Arteria frénica inferior"
+		],
+		"lumbar_a": [
+			"Arterias lumbares (cuatro pares de la cara posterior de la aorta)",
+			"Arterias lumbares"
+		],
+		"renal_v": [
+			"Vena renal (la izquierda es larga y cruza bajo la AMS)",
+			"Vena renal"
+		],
+		"intrarenal_v": [
+			"Venas intrarrenales (dentro del riñón)",
+			"Venas intrarrenales"
+		],
+		"hepatic_v": [
+			"Venas hepáticas (el hígado a la VCI, justo bajo el diafragma)",
+			"Venas hepáticas"
+		],
+		"gonadal_v": [
+			"Vena testicular (vena gonadal; la izquierda drena a la vena renal)",
+			"Vena testicular"
+		],
+		"lumbar_v": [
+			"Venas lumbares (hacia la VCI)",
+			"Venas lumbares"
+		],
+		"portal_v": [
+			"Vena porta hepática (toda la sangre del intestino, hacia el hígado)",
+			"Vena porta hepática"
+		],
+		"smv": [
+			"Vena mesentérica superior (intestino delgado y colon derecho)",
+			"Vena mesentérica superior"
+		],
+		"splenic_v": [
+			"Vena esplénica (detrás del páncreas, se une a la VMS para formar la porta)",
+			"Vena esplénica"
+		],
+		"imv": [
+			"Vena mesentérica inferior (colon izquierdo, hacia la vena esplénica)",
+			"Vena mesentérica inferior"
+		],
+		"portal_tribs": [
+			"Afluentes portales (venas cólicas, sigmoideas y gastroomentales)",
+			"Afluentes portales"
+		],
+		"common_iliac_a": [
+			"Arteria ilíaca común (las dos ramas terminales de la aorta)",
+			"Arteria ilíaca común"
+		],
+		"external_iliac_a": [
+			"Arteria ilíaca externa (a lo largo del borde de la pelvis; se convierte en la femoral)",
+			"Arteria ilíaca externa"
+		],
+		"int_iliac_trunk": [
+			"Arteria ilíaca interna (hacia la pelvis; divisiones anterior y posterior)",
+			"Arteria ilíaca interna"
+		],
+		"sup_gluteal_a": [
+			"Arteria glútea superior (sale por la escotadura ciática mayor hacia la nalga)",
+			"Arteria glútea superior"
+		],
+		"inf_gluteal_a": [
+			"Arteria glútea inferior (parte baja de la nalga)",
+			"Arteria glútea inferior"
+		],
+		"obturator_a": [
+			"Arteria obturatriz (por el conducto obturador hacia la cara interna del muslo)",
+			"Arteria obturatriz"
+		],
+		"int_pudendal_a": [
+			"Arteria pudenda interna (periné y genitales)",
+			"Arteria pudenda interna"
+		],
+		"iliolumbar_a": [
+			"Arteria iliolumbar (sube a la fosa ilíaca y la zona lumbar)",
+			"Arteria iliolumbar"
+		],
+		"penile_a": [
+			"Arterias del pene (dorsal y profunda)",
+			"Arterias del pene"
+		],
+		"inf_epigastric_a": [
+			"Arteria epigástrica inferior (sube por detrás del recto; la referencia de las hernias)",
+			"Arteria epigástrica inferior"
+		],
+		"median_sacral": [
+			"Arteria sacra media (la cola de la aorta, sobre el sacro)",
+			"Arteria sacra media"
+		],
+		"common_iliac_v": [
+			"Vena ilíaca común (las dos se unen en L5 y forman la VCI)",
+			"Vena ilíaca común"
+		],
+		"external_iliac_v": [
+			"Vena ilíaca externa (la vena femoral, continuada en la pelvis)",
+			"Vena ilíaca externa"
+		],
+		"int_iliac_v_trunk": [
+			"Vena ilíaca interna (drena la pelvis)",
+			"Vena ilíaca interna"
+		],
+		"gluteal_v": [
+			"Venas glúteas (la nalga)",
+			"Venas glúteas"
+		],
+		"int_pudendal_v": [
+			"Vena pudenda interna (el periné)",
+			"Vena pudenda interna"
+		],
+		"lateral_sacral_v": [
+			"Venas sacras laterales (cara anterior del sacro)",
+			"Venas sacras laterales"
+		],
+		"iliolumbar_v": [
+			"Vena iliolumbar"
+		],
+		"penile_v": [
+			"Venas dorsales del pene (profunda y superficiales)",
+			"Venas dorsales del pene"
+		],
+		"inf_epigastric_v": [
+			"Vena epigástrica inferior"
+		],
+		"axillary_trunk": [
+			"Arteria axilar (la subclavia con otro nombre tras la primera costilla, por la axila)",
+			"Arteria axilar"
+		],
+		"thoracoacromial": [
+			"Arteria toracoacromial (tallo corto hacia los músculos del pecho y el hombro)",
+			"Arteria toracoacromial"
+		],
+		"lateral_thoracic_a": [
+			"Arteria torácica lateral (baja por el lado del tórax; la mama)",
+			"Arteria torácica lateral"
+		],
+		"subscapular_a": [
+			"Arteria subescapular (con sus ramas circunfleja escapular y toracodorsal)",
+			"Arteria subescapular"
+		],
+		"circumflex_humeral": [
+			"Arterias circunflejas humerales (alrededor del cuello del húmero)",
+			"Arterias circunflejas humerales"
+		],
+		"suprascapular_a": [
+			"Arteria supraescapular (sobre la escotadura escapular hacia los músculos de la escápula)",
+			"Arteria supraescapular"
+		],
+		"brachial_trunk": [
+			"Arteria braquial (cara interna del brazo, se palpa en el pliegue del codo)",
+			"Arteria braquial"
+		],
+		"deep_brachial": [
+			"Arteria braquial profunda (rodea en espiral por detrás con el nervio radial)",
+			"Arteria braquial profunda"
+		],
+		"collateral_a": [
+			"Arterias colaterales del brazo (la red alrededor de la articulación)",
+			"Arterias colaterales del brazo"
+		],
+		"cephalic_v": [
+			"Vena cefálica (cara externa del brazo, por el surco hasta el hombro)",
+			"Vena cefálica"
+		],
+		"basilic_v": [
+			"Vena basílica (cara interna del brazo; se convierte en la vena axilar)",
+			"Vena basílica"
+		],
+		"median_cubital": [
+			"Vena mediana del codo (la vena de los análisis en el codo)",
+			"Vena mediana del codo"
+		],
+		"axillary_v": [
+			"Vena axilar (la axila; se convierte en la subclavia)",
+			"Vena axilar"
+		],
+		"brachial_v": [
+			"Venas braquiales (pares, a ambos lados de la arteria)",
+			"Venas braquiales"
+		],
+		"circumflex_humeral_v": [
+			"Venas circunflejas humerales"
+		],
+		"subscapular_v": [
+			"Vena subescapular (con la circunfleja escapular y la toracodorsal)",
+			"Vena subescapular"
+		],
+		"lateral_thoracic_v": [
+			"Vena torácica lateral"
+		],
+		"suprascapular_v": [
+			"Vena supraescapular (sobre la escápula)",
+			"Vena supraescapular"
+		],
+		"radial_trunk": [
+			"Arteria radial (lado del pulgar del antebrazo; se palpa en la muñeca)",
+			"Arteria radial"
+		],
+		"palmar_carpal_r": [
+			"Rama carpiana palmar de la arteria radial",
+			"Rama carpiana palmar de la arteria radial"
+		],
+		"dorsal_carpal_arch": [
+			"Red carpiana dorsal (red en el dorso de la muñeca)",
+			"Red carpiana dorsal"
+		],
+		"deep_palmar_arch": [
+			"Arco palmar profundo (sobre todo de la arteria radial, bajo los tendones)",
+			"Arco palmar profundo"
+		],
+		"ulnar_trunk": [
+			"Arteria cubital (lado del meñique del antebrazo)",
+			"Arteria cubital"
+		],
+		"ulnar_recurrent": [
+			"Arteria recurrente cubital (suben de nuevo hacia el codo)",
+			"Arteria recurrente cubital"
+		],
+		"common_interosseous": [
+			"Arteria interósea común (corta, de la cubital)",
+			"Arteria interósea común"
+		],
+		"post_interosseous": [
+			"Arteria interósea posterior (cara posterior del antebrazo)",
+			"Arteria interósea posterior"
+		],
+		"dorsal_carpal_u": [
+			"Rama carpiana dorsal de la arteria cubital",
+			"Rama carpiana dorsal de la arteria cubital"
+		],
+		"superficial_palmar_arch": [
+			"Arco palmar superficial (sobre todo de la arteria cubital, justo bajo la palma)",
+			"Arco palmar superficial"
+		],
+		"digital_a_hand": [
+			"Arterias digitales de la mano (a cada lado de cada dedo)",
+			"Arterias digitales de la mano"
+		],
+		"forearm_deep_v": [
+			"Venas radiales y cubitales (profundas, pares, con las arterias)",
+			"Venas radiales y cubitales"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana del antebrazo (centro de la cara anterior del antebrazo)",
+			"Vena mediana del antebrazo"
+		],
+		"dorsal_venous_network": [
+			"Red venosa dorsal de la mano (donde nacen las venas cefálica y basílica)",
+			"Red venosa dorsal de la mano"
+		],
+		"palmar_venous": [
+			"Arcos venosos palmares (con los arcos arteriales)",
+			"Arcos venosos palmares"
+		],
+		"femoral_trunk": [
+			"Arteria femoral (la ilíaca externa con otro nombre bajo el ligamento inguinal)",
+			"Arteria femoral"
+		],
+		"deep_femoral": [
+			"Arteria femoral profunda (la mayoría de los músculos del muslo)",
+			"Arteria femoral profunda"
+		],
+		"circumflex_femoral": [
+			"Arterias circunflejas femorales (alrededor del cuello del fémur; la medial nutre la cabeza femoral)",
+			"Arterias circunflejas femorales"
+		],
+		"perforating_a": [
+			"Arterias perforantes (atraviesan el aductor mayor hacia los isquiotibiales)",
+			"Arterias perforantes"
+		],
+		"superficial_femoral_br": [
+			"Ramas superficiales de la arteria femoral (epigástrica y pudendas externas)",
+			"Ramas superficiales de la arteria femoral"
+		],
+		"femoral_v": [
+			"Vena femoral (por dentro de la arteria femoral en la ingle)",
+			"Vena femoral"
+		],
+		"deep_femoral_v": [
+			"Vena femoral profunda (vena profunda del muslo)",
+			"Vena femoral profunda"
+		],
+		"great_saphenous": [
+			"Vena safena mayor (cara interna de la pierna, del tobillo a la ingle; la vena más larga, usada en injertos)",
+			"Vena safena mayor"
+		],
+		"circumflex_femoral_v": [
+			"Venas circunflejas femorales"
+		],
+		"external_pudendal_v": [
+			"Venas pudendas externas (hacia la safena mayor)",
+			"Venas pudendas externas"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigástrica superficial (piel del bajo vientre, hacia la safena mayor)",
+			"Vena epigástrica superficial"
+		],
+		"perforating_v": [
+			"Venas perforantes (unen las venas superficiales con las profundas)",
+			"Venas perforantes"
+		],
+		"popliteal_a": [
+			"Arteria poplítea (detrás de la rodilla; lo más profundo de la fosa)",
+			"Arteria poplítea"
+		],
+		"genicular_a": [
+			"Arterias geniculares (la red alrededor de la rodilla)",
+			"Arterias geniculares"
+		],
+		"anterior_tibial": [
+			"Arteria tibial anterior (atraviesa la membrana interósea y baja por delante de la pierna)",
+			"Arteria tibial anterior"
+		],
+		"post_tibial_trunk": [
+			"Arteria tibial posterior (baja por detrás de la pantorrilla, detrás del maléolo interno)",
+			"Arteria tibial posterior"
+		],
+		"calcaneal_pt": [
+			"Ramas calcáneas de la arteria tibial posterior (el talón)",
+			"Ramas calcáneas de la arteria tibial posterior"
+		],
+		"fibular_a": [
+			"Arteria peronea (peronea; baja por la cara externa de la pantorrilla junto al peroné)",
+			"Arteria peronea"
+		],
+		"dp_trunk": [
+			"Arteria dorsal del pie (la tibial anterior continuada por el dorso del pie)",
+			"Arteria dorsal del pie"
+		],
+		"lateral_tarsal": [
+			"Arteria tarsiana lateral (cruza el dorso del pie)",
+			"Arteria tarsiana lateral"
+		],
+		"arcuate_a": [
+			"Arteria arqueada y arterias metatarsianas dorsales (del dorso del pie a los dedos)",
+			"Arteria arqueada y arterias metatarsianas dorsales"
+		],
+		"deep_plantar_a": [
+			"Arteria plantar profunda (se hunde entre los dos primeros metatarsianos para cerrar el arco plantar)",
+			"Arteria plantar profunda"
+		],
+		"medial_plantar_a": [
+			"Arteria plantar medial (planta interna)",
+			"Arteria plantar medial"
+		],
+		"lateral_plantar_a": [
+			"Arteria plantar lateral (planta externa, luego cruza como arco plantar)",
+			"Arteria plantar lateral"
+		],
+		"plantar_arch": [
+			"Arco plantar y arterias digitales plantares (en lo profundo de la planta, hasta los dedos)",
+			"Arco plantar y arterias digitales plantares"
+		],
+		"popliteal_v": [
+			"Vena poplítea (detrás de la rodilla, entre la arteria y el nervio)",
+			"Vena poplítea"
+		],
+		"small_saphenous": [
+			"Vena safena menor (sube por detrás de la pantorrilla hasta la vena poplítea)",
+			"Vena safena menor"
+		],
+		"deep_leg_v": [
+			"Venas profundas de la pierna (tibiales y peroneas, pares con las arterias; donde empiezan las TVP)",
+			"Venas profundas de la pierna"
+		],
+		"genicular_v": [
+			"Venas geniculares (alrededor de la rodilla)",
+			"Venas geniculares"
+		],
+		"dorsal_venous_arch": [
+			"Arco venoso dorsal del pie (donde nacen las safenas mayor y menor)",
+			"Arco venoso dorsal del pie"
+		],
+		"plantar_v": [
+			"Venas plantares (la bomba de la planta, exprimida en cada paso)",
+			"Venas plantares"
+		]
+	},
+	"groups": {
+		"ra": [
+			"Aurícula derecha (recibe la sangre azul del cuerpo)",
+			"Aurícula derecha"
+		],
+		"rv": [
+			"Ventrículo derecho (bombea a los pulmones)",
+			"Ventrículo derecho"
+		],
+		"la": [
+			"Aurícula izquierda (recibe la sangre roja de los pulmones)",
+			"Aurícula izquierda"
+		],
+		"lv": [
+			"Ventrículo izquierdo (bombea a todo el cuerpo; la pared más gruesa)",
+			"Ventrículo izquierdo"
+		],
+		"papillary": [
+			"Músculos papilares (mantienen cerradas las valvas con sus cuerdas)",
+			"Músculos papilares"
+		],
+		"aortic_valve": [
+			"Válvula aórtica (tres valvas, del ventrículo izquierdo a la aorta)",
+			"Válvula aórtica"
+		],
+		"pulmonary_valve": [
+			"Válvula pulmonar (tres valvas, del ventrículo derecho al tronco pulmonar)",
+			"Válvula pulmonar"
+		],
+		"tricuspid": [
+			"Válvula tricúspide (válvula auriculoventricular derecha)",
+			"Válvula tricúspide"
+		],
+		"mitral": [
+			"Válvula mitral (válvula auriculoventricular izquierda, bicúspide)",
+			"Válvula mitral"
+		],
+		"lca": [
+			"Arteria coronaria izquierda (la mayor parte del ventrículo izquierdo)",
+			"Arteria coronaria izquierda"
+		],
+		"rca": [
+			"Arteria coronaria derecha (lado derecho y cara inferior; el marcapasos del corazón)",
+			"Arteria coronaria derecha"
+		],
+		"coronary_sinus": [
+			"Seno coronario (recoge la sangre venosa del propio corazón hacia la aurícula derecha)",
+			"Seno coronario"
+		],
+		"cardiac_veins": [
+			"Venas cardíacas (magna, media e inferior)",
+			"Venas cardíacas"
+		],
+		"asc_aorta": [
+			"Aorta ascendente (primera parte; da las arterias coronarias)",
+			"Aorta ascendente"
+		],
+		"aortic_arch": [
+			"Arco aórtico (da las tres ramas para la cabeza y los brazos)",
+			"Arco aórtico"
+		],
+		"pulmonary_trunk": [
+			"Tronco pulmonar (sangre azul del ventrículo derecho; se divide en izquierda y derecha)",
+			"Tronco pulmonar"
+		],
+		"pulmonary_arteries": [
+			"Arterias pulmonares (sangre azul hacia los pulmones)",
+			"Arterias pulmonares"
+		],
+		"pulmonary_veins": [
+			"Venas pulmonares (cuatro, sangre roja de vuelta a la aurícula izquierda)",
+			"Venas pulmonares"
+		],
+		"svc": [
+			"Vena cava superior (devuelve la sangre de la cabeza y los brazos)",
+			"Vena cava superior"
+		],
+		"ivc": [
+			"Vena cava inferior (devuelve la sangre de debajo del diafragma)",
+			"Vena cava inferior"
+		],
+		"common_carotid": [
+			"Arteria carótida común (el pulso del cuello)",
+			"Arteria carótida común"
+		],
+		"ext_carotid": [
+			"Arteria carótida externa (cara, cuero cabelludo, mandíbula)",
+			"Arteria carótida externa"
+		],
+		"int_carotid": [
+			"Arteria carótida interna (al encéfalo y al ojo; sin ramas en el cuello)",
+			"Arteria carótida interna"
+		],
+		"vertebral_a": [
+			"Arteria vertebral (sube por los agujeros de las vértebras del cuello hasta el encéfalo)",
+			"Arteria vertebral"
+		],
+		"asc_pharyngeal": [
+			"Arteria faríngea ascendente (faringe; la rama carotídea más fina)",
+			"Arteria faríngea ascendente"
+		],
+		"thyrocervical": [
+			"Tronco tirocervical y sus ramas",
+			"Tronco tirocervical"
+		],
+		"costocervical": [
+			"Tronco costocervical (músculos profundos del cuello y los dos primeros espacios intercostales)",
+			"Tronco costocervical"
+		],
+		"int_jugular": [
+			"Vena yugular interna (el principal drenaje del encéfalo, junto a la carótida)",
+			"Vena yugular interna"
+		],
+		"ext_jugular": [
+			"Vena yugular externa (la que se ve en el lado del cuello)",
+			"Vena yugular externa"
+		],
+		"ant_jugular": [
+			"Vena yugular anterior (parte delantera del cuello)",
+			"Vena yugular anterior"
+		],
+		"vertebral_v": [
+			"Vena vertebral (con la arteria vertebral)",
+			"Vena vertebral"
+		],
+		"sup_thyroid_v": [
+			"Vena tiroidea superior"
+		],
+		"lingual_v": [
+			"Vena lingual (la lengua)",
+			"Vena lingual"
+		],
+		"facial_a": [
+			"Arteria facial (cruza la mandíbula y sube hasta el ángulo del ojo)",
+			"Arteria facial"
+		],
+		"sup_temporal": [
+			"Arteria temporal superficial (el pulso delante de la oreja)",
+			"Arteria temporal superficial"
+		],
+		"occipital_a": [
+			"Arteria occipital (parte posterior del cuero cabelludo)",
+			"Arteria occipital"
+		],
+		"maxillary": [
+			"Arteria maxilar (cara profunda: mandíbula, dientes, nariz, paladar)",
+			"Arteria maxilar"
+		],
+		"middle_meningeal": [
+			"Arteria meníngea media (la duramadre; se rompe en fracturas de cráneo en la sien)",
+			"Arteria meníngea media"
+		],
+		"ophthalmic": [
+			"Arteria oftálmica (el ojo y la frente)",
+			"Arteria oftálmica"
+		],
+		"facial_v": [
+			"Vena facial (drena la cara a la yugular interna)",
+			"Vena facial"
+		],
+		"retromandibular_v": [
+			"Vena retromandibular (detrás de la mandíbula, dentro de la parótida)",
+			"Vena retromandibular"
+		],
+		"stemporal_v": [
+			"Venas temporales superficiales (la sien)",
+			"Venas temporales superficiales"
+		],
+		"maxillary_v": [
+			"Venas maxilares (la cara profunda)",
+			"Venas maxilares"
+		],
+		"occipital_v": [
+			"Vena occipital (parte posterior del cuero cabelludo)",
+			"Vena occipital"
+		],
+		"post_auricular_v": [
+			"Vena auricular posterior (detrás de la oreja)",
+			"Vena auricular posterior"
+		],
+		"ophthalmic_v": [
+			"Venas oftálmicas (de la órbita al seno cavernoso)",
+			"Venas oftálmicas"
+		],
+		"basilar": [
+			"Arteria basilar (las dos vertebrales unidas, bajo el puente)",
+			"Arteria basilar"
+		],
+		"pontine_branches": [
+			"Ramas pontinas de la arteria basilar (ramitas diminutas hacia el puente)",
+			"Ramas pontinas de la arteria basilar"
+		],
+		"aca": [
+			"Arteria cerebral anterior (cara interna del lóbulo frontal; piernas)",
+			"Arteria cerebral anterior"
+		],
+		"acom": [
+			"Arteria comunicante anterior (unión corta entre las dos cerebrales anteriores; el sitio más frecuente de aneurisma)",
+			"Arteria comunicante anterior"
+		],
+		"mca": [
+			"Arteria cerebral media (superficie externa del cerebro; la arteria típica del ictus)",
+			"Arteria cerebral media"
+		],
+		"pca": [
+			"Arteria cerebral posterior (lóbulo occipital; visión)",
+			"Arteria cerebral posterior"
+		],
+		"pcom": [
+			"Arteria comunicante posterior (une los sistemas carotídeo y basilar)",
+			"Arteria comunicante posterior"
+		],
+		"cerebellar": [
+			"Arterias cerebelosas (superior, anteroinferior, posteroinferior)",
+			"Arterias cerebelosas"
+		],
+		"ant_spinal": [
+			"Arteria espinal anterior (a lo largo de la cara anterior de la médula)",
+			"Arteria espinal anterior"
+		],
+		"dural_sinuses": [
+			"Senos venosos durales (los canales de drenaje del encéfalo)",
+			"Senos venosos durales"
+		],
+		"brachiocephalic_trunk": [
+			"Tronco braquiocefálico (primera rama del arco; al brazo derecho y al lado derecho de la cabeza)",
+			"Tronco braquiocefálico"
+		],
+		"subclavian_a": [
+			"Arteria subclavia (bajo la clavícula, camino del brazo)",
+			"Arteria subclavia"
+		],
+		"thoracic_aorta": [
+			"Aorta torácica (la aorta descendente en el tórax, a la izquierda de la columna)",
+			"Aorta torácica"
+		],
+		"post_intercostal_a": [
+			"Arterias intercostales posteriores (de la aorta, una bajo cada costilla)",
+			"Arterias intercostales posteriores"
+		],
+		"sup_phrenic_a": [
+			"Arterias frénicas superiores (cara superior del diafragma)",
+			"Arterias frénicas superiores"
+		],
+		"internal_thoracic": [
+			"Arteria torácica interna (detrás del esternón; la arteria del bypass)",
+			"Arteria torácica interna"
+		],
+		"brachiocephalic_v": [
+			"Vena braquiocefálica (yugular más subclavia; las dos forman la VCS)",
+			"Vena braquiocefálica"
+		],
+		"subclavian_v": [
+			"Vena subclavia (la sangre del brazo, bajo la clavícula)",
+			"Vena subclavia"
+		],
+		"azygos": [
+			"Sistema ácigos (drena la pared torácica a la vena cava superior)",
+			"Sistema ácigos"
+		],
+		"int_thoracic_v": [
+			"Venas torácicas internas (con la arteria, hacia la braquiocefálica)",
+			"Venas torácicas internas"
+		],
+		"sup_phrenic_v": [
+			"Vena frénica superior derecha"
+		],
+		"abdominal_aorta": [
+			"Aorta abdominal (del diafragma a su bifurcación en L4)",
+			"Aorta abdominal"
+		],
+		"celiac": [
+			"Tronco celíaco (estómago, hígado, bazo, páncreas)",
+			"Tronco celíaco"
+		],
+		"sma": [
+			"Arteria mesentérica superior (intestino delgado y colon derecho)",
+			"Arteria mesentérica superior"
+		],
+		"ima": [
+			"Arteria mesentérica inferior (colon izquierdo y recto)",
+			"Arteria mesentérica inferior"
+		],
+		"renal_a": [
+			"Arteria renal (una por riñón; cada una lleva una quinta parte del gasto cardíaco)",
+			"Arteria renal"
+		],
+		"gonadal_a": [
+			"Arteria testicular (arteria gonadal; larga, sale de la propia aorta)",
+			"Arteria testicular"
+		],
+		"inf_suprarenal": [
+			"Arteria suprarrenal inferior (glándula suprarrenal, de la arteria renal)",
+			"Arteria suprarrenal inferior"
+		],
+		"inf_phrenic_a": [
+			"Arteria frénica inferior (cara inferior del diafragma)",
+			"Arteria frénica inferior"
+		],
+		"lumbar_a": [
+			"Arterias lumbares (cuatro pares de la cara posterior de la aorta)",
+			"Arterias lumbares"
+		],
+		"renal_v": [
+			"Vena renal (la izquierda es larga y cruza bajo la AMS)",
+			"Vena renal"
+		],
+		"intrarenal_v": [
+			"Venas intrarrenales (dentro del riñón)",
+			"Venas intrarrenales"
+		],
+		"hepatic_v": [
+			"Venas hepáticas (el hígado a la VCI, justo bajo el diafragma)",
+			"Venas hepáticas"
+		],
+		"gonadal_v": [
+			"Vena testicular (vena gonadal; la izquierda drena a la vena renal)",
+			"Vena testicular"
+		],
+		"lumbar_v": [
+			"Venas lumbares (hacia la VCI)",
+			"Venas lumbares"
+		],
+		"portal": [
+			"Sistema porta hepático (la sangre del intestino hacia el hígado)",
+			"Sistema porta hepático"
+		],
+		"common_iliac_a": [
+			"Arteria ilíaca común (las dos ramas terminales de la aorta)",
+			"Arteria ilíaca común"
+		],
+		"external_iliac_a": [
+			"Arteria ilíaca externa (a lo largo del borde de la pelvis; se convierte en la femoral)",
+			"Arteria ilíaca externa"
+		],
+		"internal_iliac": [
+			"Arteria ilíaca interna (órganos pélvicos y nalga)",
+			"Arteria ilíaca interna"
+		],
+		"inf_epigastric_a": [
+			"Arteria epigástrica inferior (sube por detrás del recto; la referencia de las hernias)",
+			"Arteria epigástrica inferior"
+		],
+		"median_sacral": [
+			"Arteria sacra media (la cola de la aorta, sobre el sacro)",
+			"Arteria sacra media"
+		],
+		"common_iliac_v": [
+			"Vena ilíaca común (las dos se unen en L5 y forman la VCI)",
+			"Vena ilíaca común"
+		],
+		"external_iliac_v": [
+			"Vena ilíaca externa (la vena femoral, continuada en la pelvis)",
+			"Vena ilíaca externa"
+		],
+		"internal_iliac_v": [
+			"Vena ilíaca interna (y sus afluentes)",
+			"Vena ilíaca interna"
+		],
+		"penile_v": [
+			"Venas dorsales del pene (profunda y superficiales)",
+			"Venas dorsales del pene"
+		],
+		"inf_epigastric_v": [
+			"Vena epigástrica inferior"
+		],
+		"axillary": [
+			"Arteria axilar (a través de la axila)",
+			"Arteria axilar"
+		],
+		"brachial": [
+			"Arteria braquial (la arteria del manguito de la tensión)",
+			"Arteria braquial"
+		],
+		"cephalic_v": [
+			"Vena cefálica (cara externa del brazo, por el surco hasta el hombro)",
+			"Vena cefálica"
+		],
+		"basilic_v": [
+			"Vena basílica (cara interna del brazo; se convierte en la vena axilar)",
+			"Vena basílica"
+		],
+		"median_cubital": [
+			"Vena mediana del codo (la vena de los análisis en el codo)",
+			"Vena mediana del codo"
+		],
+		"axillary_v": [
+			"Vena axilar (la axila; se convierte en la subclavia)",
+			"Vena axilar"
+		],
+		"brachial_v": [
+			"Venas braquiales (pares, a ambos lados de la arteria)",
+			"Venas braquiales"
+		],
+		"circumflex_humeral_v": [
+			"Venas circunflejas humerales"
+		],
+		"subscapular_v": [
+			"Vena subescapular (con la circunfleja escapular y la toracodorsal)",
+			"Vena subescapular"
+		],
+		"lateral_thoracic_v": [
+			"Vena torácica lateral"
+		],
+		"suprascapular_v": [
+			"Vena supraescapular (sobre la escápula)",
+			"Vena supraescapular"
+		],
+		"radial": [
+			"Arteria radial (el pulso de la muñeca)",
+			"Arteria radial"
+		],
+		"ulnar": [
+			"Arteria cubital (cara interna del antebrazo; la mayor parte de la palma)",
+			"Arteria cubital"
+		],
+		"digital_a_hand": [
+			"Arterias digitales de la mano (a cada lado de cada dedo)",
+			"Arterias digitales de la mano"
+		],
+		"forearm_deep_v": [
+			"Venas radiales y cubitales (profundas, pares, con las arterias)",
+			"Venas radiales y cubitales"
+		],
+		"median_antebrachial_v": [
+			"Vena mediana del antebrazo (centro de la cara anterior del antebrazo)",
+			"Vena mediana del antebrazo"
+		],
+		"dorsal_venous_network": [
+			"Red venosa dorsal de la mano (donde nacen las venas cefálica y basílica)",
+			"Red venosa dorsal de la mano"
+		],
+		"palmar_venous": [
+			"Arcos venosos palmares (con los arcos arteriales)",
+			"Arcos venosos palmares"
+		],
+		"femoral": [
+			"Arteria femoral (el pulso de la ingle)",
+			"Arteria femoral"
+		],
+		"femoral_v": [
+			"Vena femoral (por dentro de la arteria femoral en la ingle)",
+			"Vena femoral"
+		],
+		"deep_femoral_v": [
+			"Vena femoral profunda (vena profunda del muslo)",
+			"Vena femoral profunda"
+		],
+		"great_saphenous": [
+			"Vena safena mayor (cara interna de la pierna, del tobillo a la ingle; la vena más larga, usada en injertos)",
+			"Vena safena mayor"
+		],
+		"circumflex_femoral_v": [
+			"Venas circunflejas femorales"
+		],
+		"external_pudendal_v": [
+			"Venas pudendas externas (hacia la safena mayor)",
+			"Venas pudendas externas"
+		],
+		"superficial_epigastric_v": [
+			"Vena epigástrica superficial (piel del bajo vientre, hacia la safena mayor)",
+			"Vena epigástrica superficial"
+		],
+		"perforating_v": [
+			"Venas perforantes (unen las venas superficiales con las profundas)",
+			"Venas perforantes"
+		],
+		"popliteal_a": [
+			"Arteria poplítea (detrás de la rodilla; lo más profundo de la fosa)",
+			"Arteria poplítea"
+		],
+		"genicular_a": [
+			"Arterias geniculares (la red alrededor de la rodilla)",
+			"Arterias geniculares"
+		],
+		"anterior_tibial": [
+			"Arteria tibial anterior (atraviesa la membrana interósea y baja por delante de la pierna)",
+			"Arteria tibial anterior"
+		],
+		"post_tibial": [
+			"Arteria tibial posterior (detrás del tobillo interno)",
+			"Arteria tibial posterior"
+		],
+		"fibular_a": [
+			"Arteria peronea (peronea; baja por la cara externa de la pantorrilla junto al peroné)",
+			"Arteria peronea"
+		],
+		"dorsalis_pedis": [
+			"Arteria dorsal del pie (el pulso del dorso del pie)",
+			"Arteria dorsal del pie"
+		],
+		"plantar": [
+			"Arterias plantares (la planta: plantares medial y lateral, arco plantar)",
+			"Arterias plantares"
+		],
+		"popliteal_v": [
+			"Vena poplítea (detrás de la rodilla, entre la arteria y el nervio)",
+			"Vena poplítea"
+		],
+		"small_saphenous": [
+			"Vena safena menor (sube por detrás de la pantorrilla hasta la vena poplítea)",
+			"Vena safena menor"
+		],
+		"deep_leg_v": [
+			"Venas profundas de la pierna (tibiales y peroneas, pares con las arterias; donde empiezan las TVP)",
+			"Venas profundas de la pierna"
+		],
+		"genicular_v": [
+			"Venas geniculares (alrededor de la rodilla)",
+			"Venas geniculares"
+		],
+		"dorsal_venous_arch": [
+			"Arco venoso dorsal del pie (donde nacen las safenas mayor y menor)",
+			"Arco venoso dorsal del pie"
+		],
+		"plantar_v": [
+			"Venas plantares (la bomba de la planta, exprimida en cada paso)",
+			"Venas plantares"
+		]
+	},
+	"regions": {
+		"heart": "Corazón",
+		"head": "Cabeza y cuello",
+		"torso": "Tronco",
+		"arm": "Brazo",
+		"leg": "Pierna"
+	},
+	"subs": {
+		"chambers": "Cavidades",
+		"valves": "Válvulas",
+		"coronary": "Vasos coronarios",
+		"great": "Grandes vasos",
+		"neck": "Cuello",
+		"face": "Cara y cuero cabelludo",
+		"brain": "Encéfalo",
+		"chest": "Tórax",
+		"abdomen": "Abdomen",
+		"pelvis": "Pelvis",
+		"shoulder": "Hombro y brazo",
+		"forearm": "Antebrazo y mano",
+		"thigh": "Cadera y muslo",
+		"lowerleg": "Pierna y pie"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Hueso parietal derecho",
+		"b_parietal_bone_l": "Hueso parietal izquierdo",
+		"b_frontal_bone": "Hueso frontal",
+		"b_occipital_bone": "Hueso occipital",
+		"b_sphenoid_bone": "Hueso esfenoides",
+		"b_temporal_bone_r": "Hueso temporal derecho",
+		"b_ethmoid_bone": "Hueso etmoides",
+		"b_inferior_nasal_concha_bone_r": "Cornete nasal inferior derecho",
+		"b_lacrimal_bone_r": "Hueso lagrimal derecho",
+		"b_nasal_bone_r": "Hueso nasal derecho",
+		"b_maxilla_r": "Maxilar derecho",
+		"b_palatine_bone_r": "Hueso palatino derecho",
+		"b_zygomatic_bone_r": "Hueso cigomático derecho (pómulo)",
+		"b_mandible": "Mandíbula",
+		"b_hyoid_bone": "Hueso hioides",
+		"b_malleus_r": "Martillo derecho",
+		"b_incus_r": "Yunque derecho",
+		"b_stapes_r": "Estribo derecho",
+		"b_atlas_c1": "Atlas (C1)",
+		"b_vertebra_c6": "Vértebra C6",
+		"b_vertebra_c3": "Vértebra C3",
+		"b_vertebra_c5": "Vértebra C5",
+		"b_vertebra_c7": "Vértebra C7",
+		"b_vertebra_c4": "Vértebra C4",
+		"b_vertebra_t2": "Vértebra T2",
+		"b_vertebra_t3": "Vértebra T3",
+		"b_vertebra_t4": "Vértebra T4",
+		"b_vertebra_t5": "Vértebra T5",
+		"b_vertebra_t6": "Vértebra T6",
+		"b_vertebra_t7": "Vértebra T7",
+		"b_vertebra_t9": "Vértebra T9",
+		"b_vertebra_t10": "Vértebra T10",
+		"b_vertebra_t11": "Vértebra T11",
+		"b_vertebra_t12": "Vértebra T12",
+		"b_vertebra_t8": "Vértebra T8",
+		"b_vertebra_t1": "Vértebra T1",
+		"b_vertebra_l1": "Vértebra L1",
+		"b_vertebra_l2": "Vértebra L2",
+		"b_vertebra_l4": "Vértebra L4",
+		"b_vertebra_l5": "Vértebra L5",
+		"b_vertebra_l3": "Vértebra L3",
+		"b_coccyx": "Cóccix",
+		"b_fifth_rib_r": "5.ª costilla derecha",
+		"b_first_rib_r": "1.ª costilla derecha",
+		"b_fourth_rib_r": "4.ª costilla derecha",
+		"b_second_rib_r": "2.ª costilla derecha",
+		"b_seventh_rib_r": "7.ª costilla derecha",
+		"b_sixth_rib_r": "6.ª costilla derecha",
+		"b_third_rib_r": "3.ª costilla derecha",
+		"b_eleventh_rib_r": "11.ª costilla derecha",
+		"b_twelfth_rib_r": "12.ª costilla derecha",
+		"b_eighth_rib_r": "8.ª costilla derecha",
+		"b_ninth_rib_r": "9.ª costilla derecha",
+		"b_tenth_rib_r": "10.ª costilla derecha",
+		"b_manubrium_of_sternum": "Manubrio del esternón",
+		"b_xiphoid_process": "Apófisis xifoides",
+		"b_body_of_sternum": "Cuerpo del esternón",
+		"b_clavicle_r": "Clavícula derecha",
+		"b_humerus_r": "Húmero derecho",
+		"b_patella_r": "Patela derecha (rótula)",
+		"b_talus_r": "Talus derecho (astrágalo)",
+		"b_calcaneus_r": "Calcáneo derecho (hueso del talón)",
+		"b_navicular_bone_r": "Hueso navicular derecho",
+		"b_cuboid_bone_r": "Hueso cuboides derecho",
+		"b_intermediate_cuneiform_bone_r": "Hueso cuneiforme intermedio derecho",
+		"b_lateral_cuneiform_bone_r": "Hueso cuneiforme lateral derecho",
+		"b_medial_cuneiform_bone_r": "Hueso cuneiforme medial derecho",
+		"b_first_metatarsal_bone_r": "1.er metatarsiano derecho (dedo gordo)",
+		"b_fifth_metatarsal_bone_r": "5.º metatarsiano derecho (dedo meñique)",
+		"b_second_metatarsal_bone_r": "2.º metatarsiano derecho (2.º dedo)",
+		"b_third_metatarsal_bone_r": "3.er metatarsiano derecho (3.er dedo)",
+		"b_fourth_metatarsal_bone_r": "4.º metatarsiano derecho (4.º dedo)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Falange distal derecha — dedo meñique del pie",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Falange distal derecha — dedo gordo del pie",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Falange distal derecha — 4.º dedo del pie",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Falange distal derecha — 2.º dedo del pie",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Falange distal derecha — 3.er dedo del pie",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Falange media derecha — 2.º dedo del pie",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Falange media derecha — 3.er dedo del pie",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Falange media derecha — 4.º dedo del pie",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Falange media derecha — dedo meñique del pie",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Falange proximal derecha — dedo gordo del pie",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Falange proximal derecha — 2.º dedo del pie",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Falange proximal derecha — 3.er dedo del pie",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Falange proximal derecha — 4.º dedo del pie",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Falange proximal derecha — dedo meñique del pie",
+		"b_sesamoid_bones_of_foot_r": "Huesos sesamoideos del pie derecho",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Falange distal derecha — pulgar",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Falange distal derecha — índice",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Falange distal derecha — dedo medio",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Falange distal derecha — anular",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Falange distal derecha — meñique",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Falange media derecha — índice",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Falange media derecha — dedo medio",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Falange media derecha — anular",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Falange media derecha — meñique",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Falange proximal derecha — pulgar",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Falange proximal derecha — índice",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Falange proximal derecha — dedo medio",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Falange proximal derecha — anular",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Falange proximal derecha — meñique",
+		"b_first_metacarpal_bone_r": "1.er metacarpiano derecho (pulgar)",
+		"b_second_metacarpal_bone_r": "2.º metacarpiano derecho (índice)",
+		"b_third_metacarpal_bone_r": "3.er metacarpiano derecho (dedo medio)",
+		"b_fourth_metacarpal_bone_r": "4.º metacarpiano derecho (anular)",
+		"b_fifth_metacarpal_bone_r": "5.º metacarpiano derecho (meñique)",
+		"b_capitate_bone_r": "Hueso grande derecho",
+		"b_hamate_bone_r": "Hueso ganchoso derecho",
+		"b_lunate_bone_r": "Hueso semilunar derecho",
+		"b_pisiform_bone_r": "Hueso pisiforme derecho",
+		"b_scaphoid_bone_r": "Hueso escafoides derecho",
+		"b_trapezium_bone_r": "Hueso trapecio derecho",
+		"b_trapezoid_bone_r": "Hueso trapezoide derecho",
+		"b_triquetrum_bone_r": "Hueso piramidal derecho",
+		"b_axis_c2": "Axis (C2)",
+		"b_scapula_r": "Escápula derecha (omóplato)",
+		"b_radius_r": "Radio derecho",
+		"b_ulna_r": "Ulna derecha (cúbito)",
+		"b_femur_r": "Fémur derecho",
+		"b_hip_bone_r": "Hueso coxal derecho (hueso de la cadera)",
+		"b_tibia_r": "Tibia derecha",
+		"b_fibula_r": "Fíbula derecha (peroné)",
+		"b_sacrum": "Sacro",
+		"b_temporal_bone_l": "Hueso temporal izquierdo",
+		"b_inferior_nasal_concha_bone_l": "Cornete nasal inferior izquierdo",
+		"b_lacrimal_bone_l": "Hueso lagrimal izquierdo",
+		"b_nasal_bone_l": "Hueso nasal izquierdo",
+		"b_vomer": "Vómer",
+		"b_maxilla_l": "Maxilar izquierdo",
+		"b_palatine_bone_l": "Hueso palatino izquierdo",
+		"b_zygomatic_bone_l": "Hueso cigomático izquierdo (pómulo)",
+		"b_malleus_l": "Martillo izquierdo",
+		"b_incus_l": "Yunque izquierdo",
+		"b_stapes_l": "Estribo izquierdo",
+		"b_fifth_rib_l": "5.ª costilla izquierda",
+		"b_first_rib_l": "1.ª costilla izquierda",
+		"b_fourth_rib_l": "4.ª costilla izquierda",
+		"b_second_rib_l": "2.ª costilla izquierda",
+		"b_seventh_rib_l": "7.ª costilla izquierda",
+		"b_sixth_rib_l": "6.ª costilla izquierda",
+		"b_third_rib_l": "3.ª costilla izquierda",
+		"b_eleventh_rib_l": "11.ª costilla izquierda",
+		"b_twelfth_rib_l": "12.ª costilla izquierda",
+		"b_ninth_rib_l": "9.ª costilla izquierda",
+		"b_tenth_rib_l": "10.ª costilla izquierda",
+		"b_clavicle_l": "Clavícula izquierda",
+		"b_humerus_l": "Húmero izquierdo",
+		"b_patella_l": "Patela izquierda (rótula)",
+		"b_talus_l": "Talus izquierdo (astrágalo)",
+		"b_calcaneus_l": "Calcáneo izquierdo (hueso del talón)",
+		"b_navicular_bone_l": "Hueso navicular izquierdo",
+		"b_cuboid_bone_l": "Hueso cuboides izquierdo",
+		"b_intermediate_cuneiform_bone_l": "Hueso cuneiforme intermedio izquierdo",
+		"b_lateral_cuneiform_bone_l": "Hueso cuneiforme lateral izquierdo",
+		"b_medial_cuneiform_bone_l": "Hueso cuneiforme medial izquierdo",
+		"b_first_metatarsal_bone_l": "1.er metatarsiano izquierdo (dedo gordo)",
+		"b_fifth_metatarsal_bone_l": "5.º metatarsiano izquierdo (dedo meñique)",
+		"b_second_metatarsal_bone_l": "2.º metatarsiano izquierdo (2.º dedo)",
+		"b_third_metatarsal_bone_l": "3.er metatarsiano izquierdo (3.er dedo)",
+		"b_fourth_metatarsal_bone_l": "4.º metatarsiano izquierdo (4.º dedo)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Falange distal izquierda — dedo meñique del pie",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Falange distal izquierda — dedo gordo del pie",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Falange distal izquierda — 4.º dedo del pie",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Falange distal izquierda — 2.º dedo del pie",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Falange distal izquierda — 3.er dedo del pie",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Falange media izquierda — 2.º dedo del pie",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Falange media izquierda — 3.er dedo del pie",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Falange media izquierda — 4.º dedo del pie",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Falange media izquierda — dedo meñique del pie",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Falange proximal izquierda — dedo gordo del pie",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Falange proximal izquierda — 2.º dedo del pie",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Falange proximal izquierda — 3.er dedo del pie",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Falange proximal izquierda — 4.º dedo del pie",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Falange proximal izquierda — dedo meñique del pie",
+		"b_sesamoid_bones_of_foot_l": "Huesos sesamoideos del pie izquierdo",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Falange distal izquierda — pulgar",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Falange distal izquierda — índice",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Falange distal izquierda — dedo medio",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Falange distal izquierda — anular",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Falange distal izquierda — meñique",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Falange media izquierda — índice",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Falange media izquierda — dedo medio",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Falange media izquierda — anular",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Falange media izquierda — meñique",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Falange proximal izquierda — pulgar",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Falange proximal izquierda — índice",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Falange proximal izquierda — dedo medio",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Falange proximal izquierda — anular",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Falange proximal izquierda — meñique",
+		"b_first_metacarpal_bone_l": "1.er metacarpiano izquierdo (pulgar)",
+		"b_second_metacarpal_bone_l": "2.º metacarpiano izquierdo (índice)",
+		"b_third_metacarpal_bone_l": "3.er metacarpiano izquierdo (dedo medio)",
+		"b_fourth_metacarpal_bone_l": "4.º metacarpiano izquierdo (anular)",
+		"b_fifth_metacarpal_bone_l": "5.º metacarpiano izquierdo (meñique)",
+		"b_capitate_bone_l": "Hueso grande izquierdo",
+		"b_hamate_bone_l": "Hueso ganchoso izquierdo",
+		"b_lunate_bone_l": "Hueso semilunar izquierdo",
+		"b_pisiform_bone_l": "Hueso pisiforme izquierdo",
+		"b_scaphoid_bone_l": "Hueso escafoides izquierdo",
+		"b_trapezium_bone_l": "Hueso trapecio izquierdo",
+		"b_trapezoid_bone_l": "Hueso trapezoide izquierdo",
+		"b_triquetrum_bone_l": "Hueso piramidal izquierdo",
+		"b_scapula_l": "Escápula izquierda (omóplato)",
+		"b_radius_l": "Radio izquierdo",
+		"b_ulna_l": "Ulna izquierda (cúbito)",
+		"b_femur_l": "Fémur izquierdo",
+		"b_hip_bone_l": "Hueso coxal izquierdo (hueso de la cadera)",
+		"b_tibia_l": "Tibia izquierda",
+		"b_fibula_l": "Fíbula izquierda (peroné)",
+		"b_eighth_rib_l": "8.ª costilla izquierda",
+		"brain": "Encéfalo",
+		"t_lower_canine_l": "Canino inferior izquierdo",
+		"t_lower_canine_r": "Canino inferior derecho",
+		"t_lower_first_molar_tooth_l": "Primer molar inferior izquierdo",
+		"t_lower_first_molar_tooth_r": "Primer molar inferior derecho",
+		"t_lower_first_premolar_l": "Primer premolar inferior izquierdo",
+		"t_lower_first_premolar_r": "Primer premolar inferior derecho",
+		"t_lower_lateral_incisor_l": "Incisivo lateral inferior izquierdo",
+		"t_lower_lateral_incisor_r": "Incisivo lateral inferior derecho",
+		"t_lower_medial_incisor_l": "Incisivo central inferior izquierdo",
+		"t_lower_medial_incisor_r": "Incisivo central inferior derecho",
+		"t_lower_second_molar_tooth_l": "Segundo molar inferior izquierdo",
+		"t_lower_second_molar_tooth_r": "Segundo molar inferior derecho",
+		"t_lower_second_premolar_l": "Segundo premolar inferior izquierdo",
+		"t_lower_second_premolar_r": "Segundo premolar inferior derecho",
+		"t_upper_canine_l": "Canino superior izquierdo",
+		"t_upper_canine_r": "Canino superior derecho",
+		"t_upper_first_molar_tooth_l": "Primer molar superior izquierdo",
+		"t_upper_first_molar_tooth_r": "Primer molar superior derecho",
+		"t_upper_first_premolar_l": "Primer premolar superior izquierdo",
+		"t_upper_first_premolar_r": "Primer premolar superior derecho",
+		"t_upper_lateral_incisor_l": "Incisivo lateral superior izquierdo",
+		"t_upper_lateral_incisor_r": "Incisivo lateral superior derecho",
+		"t_upper_medial_incisor_l": "Incisivo central superior izquierdo",
+		"t_upper_medial_incisor_r": "Incisivo central superior derecho",
+		"t_upper_second_molar_tooth_l": "Segundo molar superior izquierdo",
+		"t_upper_second_molar_tooth_r": "Segundo molar superior derecho",
+		"t_upper_second_premolar_l": "Segundo premolar superior izquierdo",
+		"t_upper_second_premolar_r": "Segundo premolar superior derecho"
+	},
+	"notes": {
+		"ra": {
+			"receives": "Sangre pobre en oxígeno de todo el cuerpo, por las venas cavas superior e inferior, y del propio músculo cardíaco, por el seno coronario.",
+			"sends": "A través de la válvula tricúspide, al ventrículo derecho. En su pared está el nódulo sinoauricular, el marcapasos del corazón.",
+			"injury": "Fibrilación auricular: las aurículas tiemblan en lugar de contraerse; pueden formarse coágulos en la orejuela izquierda y causar ictus."
+		},
+		"rv": {
+			"receives": "Sangre pobre en oxígeno de la aurícula derecha, a través de la válvula tricúspide.",
+			"sends": "A través de la válvula pulmonar, al tronco pulmonar y de ahí a los pulmones. Su pared es más delgada que la del ventrículo izquierdo: los pulmones son un circuito de baja presión.",
+			"injury": "Falla ante una presión alta en las arterias de los pulmones (hipertensión pulmonar; cor pulmonale cuando la causa es una enfermedad pulmonar) o tras un coágulo grande en los pulmones: las venas del cuello se abultan y las piernas se hinchan."
+		},
+		"la": {
+			"receives": "Sangre rica en oxígeno de los pulmones, por las cuatro venas pulmonares. Forma la mayor parte de la cara posterior del corazón.",
+			"sends": "A través de la válvula mitral, al ventrículo izquierdo.",
+			"injury": "Se agranda cuando la válvula mitral no cierra bien o se estrecha; en su orejuela se forman los coágulos en la fibrilación auricular."
+		},
+		"lv": {
+			"receives": "Sangre rica en oxígeno de la aurícula izquierda, a través de la válvula mitral.",
+			"sends": "A través de la válvula aórtica, a la aorta y a todo el cuerpo. Su pared es unas tres veces más gruesa que la del ventrículo derecho, y forma la punta del corazón, donde se nota el latido.",
+			"injury": "Los infartos dañan sobre todo su pared. La mayor parte de la insuficiencia cardíaca es insuficiencia del ventrículo izquierdo: bombea con poca fuerza (fracción de eyección baja) o se llena mal."
+		},
+		"papillary": {
+			"receives": "Músculos en forma de dedo que se elevan desde las paredes de los ventrículos, unidos a las valvas por cordones finos, las cuerdas tendinosas.",
+			"sends": "Se tensan cuando el ventrículo se contrae, para que las valvas no se den la vuelta hacia la aurícula.",
+			"injury": "Uno puede romperse en los días que siguen a un infarto: de repente la válvula deja de cerrar bien y el corazón falla en cuestión de horas."
+		},
+		"pap_ant_rv": {
+			"receives": "Nace de la pared anterior del ventrículo derecho; es el mayor de los tres.",
+			"sends": "Cuerdas a las valvas anterior e inferior de la válvula tricúspide."
+		},
+		"pap_inf_rv": {
+			"receives": "Nace del suelo del ventrículo derecho.",
+			"sends": "Cuerdas a las valvas inferior y septal de la válvula tricúspide."
+		},
+		"pap_sept_rv": {
+			"receives": "Uno pequeño que nace del tabique, cerca de la salida hacia el tronco pulmonar.",
+			"sends": "Cuerdas a las valvas septal y anterior de la válvula tricúspide."
+		},
+		"pap_inf_lv": {
+			"receives": "Uno de los dos grandes músculos papilares del ventrículo izquierdo (el anterior no está en este modelo).",
+			"sends": "Cuerdas a las dos valvas de la válvula mitral.",
+			"injury": "Tiene un único aporte de sangre, de la arteria coronaria derecha en la mayoría de las personas, por lo que un infarto inferior puede romperlo."
+		},
+		"aortic_valve": {
+			"between": "El ventrículo izquierdo y la aorta ascendente.",
+			"supplies": "Tres valvas en forma de media luna (coronaria izquierda, coronaria derecha y no coronaria) que se llenan y se cierran de golpe cuando el ventrículo se relaja: el segundo ruido cardíaco. Las arterias coronarias nacen justo por encima de dos de ellas.",
+			"injury": "Se estrecha con la edad (estenosis aórtica): un soplo áspero, dolor torácico, falta de aire, desmayos; se sustituye con cirugía o a través de un catéter (TAVI)."
+		},
+		"leaflet_lc": {
+			"between": "Ventrículo izquierdo y aorta; la valva izquierda.",
+			"supplies": "En su bolsillo (seno) nace la arteria coronaria izquierda."
+		},
+		"leaflet_rc": {
+			"between": "Ventrículo izquierdo y aorta; la valva anterior.",
+			"supplies": "En su bolsillo nace la arteria coronaria derecha."
+		},
+		"leaflet_nc": {
+			"between": "Ventrículo izquierdo y aorta; la valva posterior, sin ninguna arteria coronaria por encima.",
+			"supplies": "Se apoya contra el tabique interauricular, cerca del nódulo auriculoventricular y del haz de His."
+		},
+		"pulmonary_valve": {
+			"between": "El ventrículo derecho y el tronco pulmonar.",
+			"supplies": "Tres valvas en forma de media luna (anterior, izquierda y derecha). Se cierra un poco después de la válvula aórtica, y aún más tarde al inspirar, por lo que el segundo ruido cardíaco se desdobla en dos.",
+			"injury": "Estrecha desde el nacimiento en algunos niños (estenosis pulmonar), sola o como parte de la tetralogía de Fallot; a menudo se dilata con un balón."
+		},
+		"tricuspid": {
+			"between": "La aurícula derecha y el ventrículo derecho.",
+			"supplies": "Tres valvas (anterior, septal e inferior; la anterior no está en este modelo), sujetas por cuerdas de los músculos papilares. Se cierra cuando el ventrículo se contrae: parte del primer ruido cardíaco.",
+			"injury": "Deja de cerrar bien cuando el ventrículo derecho se dilata (como en la hipertensión pulmonar) y cuando una infección se asienta en la válvula (endocarditis) en personas que se inyectan drogas."
+		},
+		"tri_septal": {
+			"between": "Aurícula y ventrículo derechos; la valva apoyada contra el tabique.",
+			"supplies": "El haz de conducción del corazón (haz de His) pasa cerca de su inserción."
+		},
+		"tri_inf": {
+			"between": "Aurícula y ventrículo derechos; la valva de abajo y atrás (valva inferior o posterior).",
+			"supplies": "Sujeta sobre todo por cuerdas del músculo papilar inferior."
+		},
+		"mitral": {
+			"between": "La aurícula izquierda y el ventrículo izquierdo.",
+			"supplies": "Dos valvas, una anterior grande y una posterior más pequeña (en este modelo solo está la posterior): la válvula bicúspide, con forma de mitra de obispo. Se cierra con el primer ruido cardíaco.",
+			"injury": "El prolapso (una valva laxa) es frecuente y suele ser inofensivo; la fiebre reumática la cicatriza y la estrecha (estenosis mitral); deja de cerrar bien tras los infartos y en los corazones agrandados."
+		},
+		"mitral_post": {
+			"between": "Aurícula y ventrículo izquierdos; la valva posterior, más pequeña, con tres festones.",
+			"supplies": "La valva que prolapsa con más frecuencia."
+		},
+		"lca": {
+			"from": "La aorta, desde el seno coronario izquierdo, justo por encima de la válvula aórtica. Un tronco común izquierdo corto que se divide en las arterias interventricular anterior (descendente anterior, DA) y circunfleja.",
+			"supplies": "La cara anterior y el lado izquierdo del corazón: la mayor parte del ventrículo izquierdo, los dos tercios anteriores del tabique, la aurícula izquierda y la mayor parte de las ramas del haz de His del sistema de conducción.",
+			"injury": "Una obstrucción del tronco común izquierdo es el infarto más peligroso; la enfermedad en esta zona suele tratarse con cirugía de bypass."
+		},
+		"lca_main": {
+			"from": "El seno coronario izquierdo de la aorta; mide 1–2 cm y pasa por detrás del tronco pulmonar.",
+			"supplies": "Se divide en las arterias interventricular anterior (DA) y circunfleja."
+		},
+		"lad": {
+			"from": "El tronco común izquierdo; baja por el surco anterior entre los ventrículos hasta la punta.",
+			"supplies": "La pared anterior del ventrículo izquierdo y los dos tercios anteriores del tabique (ramas septales), incluida la rama derecha del haz de His.",
+			"injury": "La arteria que se obstruye con más frecuencia en los infartos; una obstrucción cerca de su inicio es «la hacedora de viudas». La pared anterior muere y puede seguir un bloqueo cardíaco."
+		},
+		"cx": {
+			"from": "El tronco común izquierdo; rodea el lado izquierdo por el surco entre aurícula y ventrículo.",
+			"supplies": "La cara lateral y posterior del ventrículo izquierdo, y la aurícula izquierda. En aproximadamente una de cada diez personas también da la arteria interventricular posterior, que irriga la parte posterior del tabique y el nódulo auriculoventricular (dominancia izquierda)."
+		},
+		"rca": {
+			"from": "La aorta, desde el seno coronario derecho; rodea el lado derecho por el surco entre aurícula y ventrículo y luego baja por el surco posterior como arteria interventricular posterior en la mayoría de las personas (dominancia derecha).",
+			"supplies": "La aurícula y el ventrículo derechos y, en la mayoría de las personas, la cara inferior del ventrículo izquierdo, el tercio posterior del tabique y los nódulos sinoauricular y auriculoventricular.",
+			"injury": "Una obstrucción causa un infarto inferior, a menudo con un ritmo cardíaco lento y bloqueo cardíaco, porque los nódulos se quedan sin riego."
+		},
+		"coronary_sinus": {
+			"from": "La vena cardíaca magna, que se ensancha en el surco posterior entre aurícula y ventrículo; desemboca en la aurícula derecha junto al orificio de la vena cava inferior.",
+			"drains": "La mayor parte de la sangre venosa del propio corazón: las venas cardíacas magna, media y menor y la vena inferior del ventrículo izquierdo.",
+			"injury": "En la terapia de resincronización para la insuficiencia cardíaca, se pasa a través de él un electrodo de estimulación hasta una vena cardíaca para estimular el ventrículo izquierdo desde fuera."
+		},
+		"cardiac_veins": {
+			"from": "Venas de la superficie del corazón que acompañan a las arterias coronarias y desembocan en el seno coronario.",
+			"drains": "El propio músculo cardíaco.",
+			"injury": "En la cirugía cardíaca, la cardioplejía (una solución que detiene y protege el corazón) puede pasarse en sentido inverso por el seno coronario hacia estas venas."
+		},
+		"great_cardiac_v": {
+			"from": "Empieza en la punta y sube junto a la arteria interventricular anterior (DA); luego gira por la izquierda en el surco auriculoventricular y se convierte en el seno coronario.",
+			"drains": "La cara anterior de ambos ventrículos y el tabique."
+		},
+		"middle_cardiac_v": {
+			"from": "Sube por el surco posterior entre los ventrículos, junto a la arteria interventricular posterior, hasta el seno coronario.",
+			"drains": "La cara posterior de ambos ventrículos."
+		},
+		"inf_lv_v": {
+			"from": "Sube por la cara posterior del ventrículo izquierdo hasta el seno coronario.",
+			"drains": "La cara inferior del ventrículo izquierdo."
+		},
+		"asc_aorta": {
+			"from": "El ventrículo izquierdo, a través de la válvula aórtica; unos 5 cm, dentro del pericardio, hacia arriba y a la derecha por detrás del tronco pulmonar.",
+			"supplies": "Solo las dos arterias coronarias, que salen de dos de las tres dilataciones (senos aórticos) de su raíz.",
+			"injury": "Se dilata en un aneurisma en el síndrome de Marfan y con una válvula aórtica de dos valvas (bicúspide); un desgarro de su pared (disección) es una urgencia quirúrgica, con un dolor torácico súbito y desgarrador."
+		},
+		"aortic_arch": {
+			"from": "La aorta ascendente, que se arquea hacia atrás y a la izquierda por encima del bronquio principal izquierdo y de la arteria pulmonar izquierda, a la izquierda de la tráquea; se convierte en la aorta torácica a la altura de T4.",
+			"supplies": "Tres ramas de su parte superior, en este orden: el tronco braquiocefálico, la carótida común izquierda y la subclavia izquierda. El ligamento arterioso (el resto del conducto arterioso fetal) une su cara inferior a la arteria pulmonar izquierda.",
+			"injury": "Coartación: un estrechamiento justo después de la subclavia izquierda; presión arterial alta en los brazos, pulsos débiles en las piernas. Una desaceleración brusca, como en un accidente de coche, desgarra la aorta donde termina el arco, junto al ligamento arterioso."
+		},
+		"pulmonary_trunk": {
+			"from": "El ventrículo derecho, a través de la válvula pulmonar; unos 5 cm, por delante de la aorta ascendente; luego se divide bajo el arco aórtico en las arterias pulmonares derecha e izquierda.",
+			"supplies": "Sangre pobre en oxígeno a ambos pulmones. Con sus ramas, es la única arteria del adulto que lleva sangre pobre en oxígeno.",
+			"injury": "Un coágulo grande que se encaja en su bifurcación (émbolo en silla de montar) puede detener la circulación; el aumento de la presión en él es la hipertensión pulmonar."
+		},
+		"pulmonary_arteries": {
+			"from": "El tronco pulmonar, una para cada pulmón; entran por el hilio junto al bronquio principal y se dividen lóbulo a lóbulo y luego segmento a segmento.",
+			"supplies": "Los capilares que rodean los alvéolos, donde la sangre capta oxígeno; el propio tejido pulmonar se nutre de las arterias bronquiales. Se dibujan en azul, el color habitual de los vasos con sangre pobre en oxígeno.",
+			"injury": "Embolia pulmonar: un coágulo de una vena de la pierna sube por el corazón derecho y se encaja en una arteria lobular o segmentaria, y causa falta de aire súbita, dolor torácico y oxígeno bajo."
+		},
+		"pulm_artery": {
+			"from": "La bifurcación del tronco pulmonar; la derecha es más larga y pasa por detrás de la aorta ascendente y de la vena cava superior.",
+			"supplies": "Un pulmón entero cada una."
+		},
+		"lobar_pa": {
+			"from": "La arteria pulmonar derecha, una para cada uno de los tres lóbulos del pulmón derecho.",
+			"supplies": "Los lóbulos superior, medio e inferior del pulmón derecho (las dos arterias lobulares del pulmón izquierdo se dibujan con sus arterias segmentarias)."
+		},
+		"segmental_pa": {
+			"from": "Las arterias lobulares, una para cada segmento broncopulmonar, junto a su bronquio.",
+			"supplies": "Los segmentos broncopulmonares: diez en el pulmón derecho, de ocho a diez en el izquierdo."
+		},
+		"pulmonary_veins": {
+			"from": "Dos de cada pulmón (una superior y una inferior), que van del hilio del pulmón directamente a la cara posterior de la aurícula izquierda.",
+			"drains": "Sangre rica en oxígeno de los pulmones. Son las únicas venas del adulto que llevan sangre rica en oxígeno, por eso se dibujan en rojo.",
+			"injury": "La fibrilación auricular suele empezar en focos eléctricos anómalos donde estas venas entran en la aurícula izquierda; la ablación las aísla con un anillo de cicatriz."
+		},
+		"sup_pv": {
+			"from": "Del lóbulo superior (y, en el lado derecho, del lóbulo medio) a la parte superior de la aurícula izquierda.",
+			"drains": "El lóbulo superior de cada pulmón y el lóbulo medio del pulmón derecho."
+		},
+		"inf_pv": {
+			"from": "Del lóbulo inferior a la parte baja de la cara posterior de la aurícula izquierda.",
+			"drains": "El lóbulo inferior de cada pulmón."
+		},
+		"segmental_pv": {
+			"from": "Entre los segmentos, no junto a los bronquios; se unen en las venas pulmonares superior e inferior.",
+			"drains": "Los segmentos de cada pulmón."
+		},
+		"svc": {
+			"from": "Las dos venas braquiocefálicas, que se unen detrás del primer cartílago costal derecho; baja 7 cm hasta la parte superior de la aurícula derecha. La vena ácigos se arquea para desembocar en su cara posterior.",
+			"drains": "Todo lo que está por encima del diafragma excepto el corazón y los pulmones: cabeza, cuello, brazos y pared torácica.",
+			"injury": "Un cáncer de pulmón que la comprime produce una cara y unos brazos hinchados, de color rojo violáceo, con las venas del cuello abultadas (obstrucción de la vena cava superior). La punta de las vías centrales se sitúa en su extremo inferior."
+		},
+		"ivc": {
+			"from": "Las dos venas ilíacas comunes, que se unen a la altura de L5; sube por el lado derecho de la aorta, en un surco de la cara posterior del hígado, y atraviesa el diafragma a la altura de T8 hasta el suelo de la aurícula derecha.",
+			"drains": "Todo lo que está por debajo del diafragma: piernas, pelvis, riñones, gónadas y el hígado (que aporta la sangre del tubo digestivo a través de las venas hepáticas).",
+			"injury": "Al final del embarazo, el útero la comprime cuando la mujer se acuesta boca arriba, y ella se marea. Se le puede colocar un filtro para atrapar los coágulos de las piernas."
+		},
+		"common_carotid": {
+			"from": "La derecha, del tronco braquiocefálico; la izquierda, directamente del arco aórtico; sube por el cuello junto a la tráquea dentro de la vaina carotídea, con la vena yugular interna y el nervio vago.",
+			"supplies": "Se divide a la altura del borde superior del cartílago tiroides (C4) en las carótidas externa e interna; no tiene ramas propias. En la bifurcación están el seno carotídeo (sensor de la presión arterial) y el cuerpo carotídeo (sensor de oxígeno).",
+			"injury": "El pulso que se palpa junto a la laringe; presionar el seno puede enlentecer el corazón. Una placa en la bifurcación puede enviar coágulos al encéfalo."
+		},
+		"ext_carotid": {
+			"from": "La carótida común a la altura de C4; sube a través de la glándula parótida hasta detrás del cuello de la mandíbula.",
+			"supplies": "La cara, el cuero cabelludo, los maxilares, la lengua, la garganta y la tiroides, por ocho ramas: tiroidea superior, faríngea ascendente, lingual, facial, occipital, auricular posterior y sus dos ramas terminales, la maxilar y la temporal superficial (las arterias tiroidea superior, lingual y auricular posterior no están en este modelo).",
+			"injury": "Sus ramas sangran mucho en las heridas de la cara y el cuero cabelludo, pero la arteria puede ligarse: el otro lado toma el relevo."
+		},
+		"int_carotid": {
+			"from": "La carótida común a la altura de C4; sube recta por el cuello sin dar ramas y entra en el cráneo por el conducto carotídeo del hueso temporal y el seno cavernoso.",
+			"supplies": "Los dos tercios anteriores del cerebro (como arterias cerebrales anterior y media) y el ojo (arteria oftálmica).",
+			"injury": "Una causa frecuente de ictus: una placa en su origen, o un desgarro de su pared (disección), envía coágulos al encéfalo. La endarterectomía carotídea elimina la placa."
+		},
+		"vertebral_a": {
+			"from": "La primera porción de la arteria subclavia; sube por los agujeros de las apófisis transversas de C6 a C1, rodea por detrás el atlas y entra por el agujero magno.",
+			"supplies": "La médula espinal (arteria espinal anterior) y la cara inferior del cerebelo (arteria cerebelosa posteroinferior). Luego las dos se unen para formar la arteria basilar, que irriga el tronco del encéfalo, el cerebelo y la parte posterior del cerebro.",
+			"injury": "Un giro brusco del cuello, a veces una manipulación cervical, puede desgarrar su pared (disección): un ictus del tronco del encéfalo o del cerebelo en una persona joven."
+		},
+		"asc_pharyngeal": {
+			"from": "La cara interna de la carótida externa, cerca de su inicio; la rama más pequeña.",
+			"supplies": "La faringe, el paladar blando, el oído medio y parte de la duramadre."
+		},
+		"thyrocervical": {
+			"from": "La primera porción de la arteria subclavia, un tallo corto y grueso en el borde interno del escaleno anterior.",
+			"supplies": "La tiroides, los músculos del cuello y los de la escápula, por las arterias tiroidea inferior, cervical transversa y supraescapular."
+		},
+		"thyrocervical_trunk": {
+			"from": "La arteria subclavia, junto a la arteria vertebral.",
+			"supplies": "Se divide enseguida en las arterias tiroidea inferior, cervical transversa y supraescapular."
+		},
+		"inferior_thyroid": {
+			"from": "El tronco tirocervical; se curva hacia arriba y hacia dentro por detrás de la vaina carotídea.",
+			"supplies": "La parte inferior de la tiroides, las paratiroides, la laringe y el esófago.",
+			"injury": "El nervio laríngeo recurrente se enrosca entre sus ramas: un peligro en la cirugía de tiroides."
+		},
+		"transverse_cervical": {
+			"from": "El tronco tirocervical; cruza la base del cuello por delante de los músculos escalenos y del plexo braquial.",
+			"supplies": "El trapecio (rama superficial) y los músculos a lo largo del borde interno de la escápula (rama profunda)."
+		},
+		"costocervical": {
+			"from": "La cara posterior de la arteria subclavia; se arquea hacia atrás por encima del vértice del pulmón.",
+			"supplies": "Los músculos profundos del cuello (arteria cervical profunda) y los dos primeros espacios intercostales (arteria intercostal suprema)."
+		},
+		"int_jugular": {
+			"from": "El seno sigmoideo; sale del cráneo por el agujero yugular y baja por el cuello dentro de la vaina carotídea; se une a la vena subclavia detrás del extremo interno de la clavícula para formar la vena braquiocefálica.",
+			"drains": "El encéfalo, la cara (a través de las venas facial y retromandibular) y el cuello.",
+			"injury": "Su pulso (el pulso venoso yugular) refleja la presión del corazón derecho. Es un lugar habitual para colocar vías centrales y catéteres de diálisis."
+		},
+		"ext_jugular": {
+			"from": "Las venas retromandibular y auricular posterior, que se unen detrás del ángulo de la mandíbula; baja en diagonal sobre el esternocleidomastoideo hasta la vena subclavia.",
+			"drains": "El cuero cabelludo y el lado de la cara.",
+			"injury": "La vena que resalta en el cuello cuando una persona hace fuerza o grita; se hincha en la insuficiencia cardíaca derecha."
+		},
+		"ant_jugular": {
+			"from": "Pequeñas venas bajo el mentón; bajan a cada lado de la línea media del cuello hasta la vena yugular externa o la subclavia.",
+			"drains": "La parte anterior del cuello."
+		},
+		"vertebral_v": {
+			"from": "Un plexo alrededor de la arteria vertebral en el cuello; baja por los agujeros transversos hasta la vena braquiocefálica.",
+			"drains": "Los músculos profundos del cuello y los plexos venosos raquídeos."
+		},
+		"sup_thyroid_v": {
+			"from": "La parte superior de la tiroides; desemboca en la vena yugular interna.",
+			"drains": "La parte superior de la tiroides y la laringe."
+		},
+		"lingual_v": {
+			"from": "La lengua; desemboca en la vena yugular interna.",
+			"drains": "La lengua y el suelo de la boca."
+		},
+		"facial_a": {
+			"from": "La carótida externa, justo por encima de la arteria lingual; forma un asa bajo la mandíbula, cruza su borde inferior por delante del masetero y luego sube serpenteando junto a la boca hasta el ángulo interno del ojo.",
+			"supplies": "La amígdala (rama amigdalina), la glándula submandibular, los labios (arterias labiales), la nariz y el ángulo interno del ojo (arteria angular), y el mentón (arteria submentoniana).",
+			"injury": "Su pulso se palpa en el borde inferior de la mandíbula, por delante del masetero. La rica irrigación de la cara hace que sus heridas sangren mucho y cicatricen bien."
+		},
+		"facial_a_trunk": {
+			"from": "La carótida externa; se curva sobre la mandíbula por delante del masetero.",
+			"supplies": "La cara, por sus ramas labiales, nasal lateral y angular."
+		},
+		"labial_a": {
+			"from": "La arteria facial en las comisuras de la boca, una arteria para cada labio.",
+			"supplies": "Los labios; las arterias de los dos lados se unen en la línea media, de modo que un labio cortado sangra por ambos lados del corte."
+		},
+		"angular_a": {
+			"from": "El final de la arteria facial; sube junto a la nariz.",
+			"supplies": "El lado de la nariz y el ángulo interno del ojo, donde se comunica con la arteria oftálmica."
+		},
+		"submental_a": {
+			"from": "La arteria facial bajo la mandíbula; avanza a lo largo del milohioideo.",
+			"supplies": "El suelo de la boca y el mentón."
+		},
+		"sup_temporal": {
+			"from": "La rama terminal menor de la carótida externa; sale por la parte superior de la glándula parótida delante de la oreja y sube sobre la sien.",
+			"supplies": "El cuero cabelludo de la sien y la frente (rama frontal) y de encima de la oreja (rama parietal), el lado de la cara (arteria facial transversa) y la oreja.",
+			"injury": "Su pulso se palpa justo delante de la oreja. Se inflama y duele al tacto en la arteritis de células gigantes de las personas mayores (dolor de cabeza, dolor de mandíbula al masticar, riesgo de ceguera): una biopsia de esta arteria da el diagnóstico."
+		},
+		"stemporal_trunk": {
+			"from": "La carótida externa en la parótida; sube por delante de la oreja.",
+			"supplies": "El cuero cabelludo de la sien."
+		},
+		"frontal_branch": {
+			"from": "La arteria temporal superficial por encima de la oreja; avanza sobre la frente.",
+			"supplies": "La frente y la parte anterior del cuero cabelludo; es la arteria sinuosa que a menudo se ve en la sien."
+		},
+		"transverse_facial": {
+			"from": "La arteria temporal superficial en la parótida; avanza por la mejilla entre el pómulo y el conducto parotídeo.",
+			"supplies": "La glándula parótida, el masetero y la piel de la mejilla."
+		},
+		"occipital_a": {
+			"from": "La cara posterior de la carótida externa; sigue el borde inferior del digástrico, pasa por un surco del cráneo por dentro de la apófisis mastoides y luego sube por la parte posterior de la cabeza.",
+			"supplies": "La parte posterior del cuero cabelludo, el esternocleidomastoideo y los músculos profundos del cuello."
+		},
+		"maxillary": {
+			"from": "La rama terminal mayor de la carótida externa, detrás del cuello de la mandíbula; avanza por la fosa infratemporal hasta la fosa pterigopalatina, detrás del maxilar.",
+			"supplies": "La cara profunda: los dientes inferiores y el mentón (alveolar inferior), la duramadre (meníngea media), los músculos de la masticación (ramas temporales profundas, maseterina y pterigoideas), la mejilla (bucal), los dientes superiores (alveolar superior posterior, infraorbitaria), el paladar (palatinas) y la nariz (esfenopalatina).",
+			"injury": "Su rama esfenopalatina es la fuente habitual de las hemorragias nasales graves de la parte posterior de la nariz; su rama meníngea media se desgarra en las fracturas de cráneo en la sien."
+		},
+		"maxillary_trunk": {
+			"from": "La carótida externa detrás de la mandíbula, entre el cuello de la mandíbula y el ligamento esfenomandibular.",
+			"supplies": "Recorre la fosa infratemporal hasta la fosa pterigopalatina y da por el camino todas las ramas de la cara profunda."
+		},
+		"inferior_alveolar": {
+			"from": "La arteria maxilar; baja hasta el agujero mandibular con el nervio alveolar inferior.",
+			"supplies": "Los dientes inferiores y la mandíbula, y sale por el mentón como rama mentoniana; su rama milohioidea irriga el milohioideo, el músculo del suelo de la boca."
+		},
+		"deep_temporal": {
+			"from": "La arteria maxilar; sube sobre el cráneo por debajo del músculo temporal.",
+			"supplies": "El músculo temporal."
+		},
+		"buccal_a": {
+			"from": "La arteria maxilar; avanza hasta el buccinador.",
+			"supplies": "El buccinador y la piel y la mucosa de la mejilla."
+		},
+		"post_sup_alveolar": {
+			"from": "La arteria maxilar; baja por la cara posterior del maxilar.",
+			"supplies": "Los molares y premolares superiores, sus encías y el seno maxilar."
+		},
+		"infraorbital": {
+			"from": "La arteria maxilar; atraviesa el suelo de la órbita y sale por debajo del ojo.",
+			"supplies": "Los dientes superiores anteriores, el párpado inferior, el lado de la nariz y el labio superior."
+		},
+		"palatine_a": {
+			"from": "La arteria maxilar en la fosa pterigopalatina; baja por el conducto palatino.",
+			"supplies": "El paladar duro (arteria palatina mayor) y el paladar blando (arterias palatinas menores).",
+			"injury": "Hay que evitar la arteria palatina mayor cuando se toma tejido del paladar para un injerto de encía."
+		},
+		"sphenopalatine": {
+			"from": "El final de la arteria maxilar; entra en la parte posterior de la nariz por el agujero esfenopalatino.",
+			"supplies": "La mucosa de la nariz: la pared lateral (ramas nasales posteriores laterales) y el tabique (ramas septales posteriores).",
+			"injury": "De ella vienen la mayoría de las hemorragias nasales de la parte posterior de la nariz; cuando la presión no basta para detener una, la arteria se liga o se bloquea a través de un catéter (se emboliza)."
+		},
+		"pterygoid_canal_a": {
+			"from": "La arteria maxilar en la fosa pterigopalatina; va hacia atrás por el conducto pterigoideo.",
+			"supplies": "La parte superior de la faringe, la trompa auditiva y la cavidad timpánica."
+		},
+		"middle_meningeal": {
+			"from": "La arteria maxilar detrás de la mandíbula; sube al cráneo por el agujero espinoso y se abre en abanico en surcos de la cara interna de los huesos temporal y parietal.",
+			"supplies": "La duramadre y los huesos del cráneo; no el propio encéfalo.",
+			"injury": "Un golpe en la sien (pterion) puede desgarrarla: un hematoma epidural, un coágulo entre el cráneo y la duramadre que puede matar tras un intervalo lúcido. Una urgencia quirúrgica."
+		},
+		"ophthalmic": {
+			"from": "La carótida interna justo cuando sale del seno cavernoso; avanza por el conducto óptico, por debajo del nervio óptico, hasta la órbita.",
+			"supplies": "El ojo (arterias central de la retina y ciliares), la glándula lagrimal, los músculos del ojo, los párpados, el techo de la nariz (arterias etmoidales) y la frente (arterias supraorbitaria y supratroclear).",
+			"injury": "Un coágulo en ella, o en su rama central de la retina, causa una pérdida súbita de la visión de un ojo (amaurosis fugax cuando la pérdida pasa, oclusión de la arteria de la retina cuando no)."
+		},
+		"ophthalmic_trunk": {
+			"from": "La carótida interna; pasa por el conducto óptico.",
+			"supplies": "Todo lo que hay en la órbita, y la frente."
+		},
+		"central_retinal": {
+			"from": "La arteria oftálmica; entra en el nervio óptico y lo recorre por su centro hasta el fondo del globo ocular.",
+			"supplies": "Las capas internas de la retina; es el único aporte de sangre que tienen.",
+			"injury": "Un coágulo en ella causa una ceguera súbita e indolora de un ojo. Sus ramas son las arterias que se ven con el oftalmoscopio."
+		},
+		"ciliary_a": {
+			"from": "La arteria oftálmica; perforan la parte posterior del globo ocular alrededor del nervio óptico.",
+			"supplies": "La coroides, la retina externa, el cuerpo ciliar y el iris."
+		},
+		"lacrimal_a": {
+			"from": "La arteria oftálmica; sigue la pared externa de la órbita.",
+			"supplies": "La glándula lagrimal, la parte externa de los párpados y la conjuntiva."
+		},
+		"ethmoidal_a": {
+			"from": "La arteria oftálmica; pasan por los conductos etmoidales anterior y posterior de la pared interna de la órbita.",
+			"supplies": "Las celdillas etmoidales, el techo y el tabique de la nariz, y la duramadre de la parte anterior del cráneo.",
+			"injury": "La arteria etmoidal anterior contribuye a irrigar la parte anterior del tabique, donde empiezan la mayoría de las hemorragias nasales comunes."
+		},
+		"supraorbital_a": {
+			"from": "La arteria oftálmica; sale por la escotadura del borde superior de la órbita.",
+			"supplies": "La frente y la parte anterior del cuero cabelludo."
+		},
+		"supratrochlear_a": {
+			"from": "La arteria oftálmica; sale por el ángulo superior interno de la órbita.",
+			"supplies": "La parte media de la frente."
+		},
+		"facial_v": {
+			"from": "Empieza como vena angular en el ángulo interno del ojo y baja por detrás de la arteria facial hasta la mandíbula. Allí se une a la división anterior de la vena retromandibular (como vena facial común) y termina en la vena yugular interna.",
+			"drains": "La cara: párpados, nariz, labios, mejilla y mentón.",
+			"injury": "La sangre puede circular por ella en ambos sentidos, y se comunica con el seno cavernoso a través de las venas angular y oftálmicas, por lo que una infección cerca de la nariz (el «triángulo del peligro») puede extenderse al interior del cráneo."
+		},
+		"facial_v_trunk": {
+			"from": "La vena angular; baja por la cara por detrás de la arteria facial hasta la vena yugular interna.",
+			"drains": "La cara."
+		},
+		"angular_v": {
+			"from": "Las venas supratroclear y supraorbitaria, que se unen en el ángulo interno del ojo; se convierte en la vena facial.",
+			"drains": "La frente y los párpados; se comunica con la vena oftálmica superior y, por ella, con el seno cavernoso."
+		},
+		"labial_v": {
+			"from": "Los labios; desembocan en la vena facial.",
+			"drains": "Los labios."
+		},
+		"submental_v": {
+			"from": "Bajo el mentón; desemboca en la vena facial.",
+			"drains": "El mentón y el suelo de la boca."
+		},
+		"retromandibular_v": {
+			"from": "Las venas temporal superficial y maxilar, que se unen en la glándula parótida; baja por detrás de la mandíbula y se divide en una división anterior (hacia la vena facial) y otra posterior (hacia la yugular externa).",
+			"drains": "La sien, la cara profunda y la parótida.",
+			"injury": "Un punto de referencia en la cirugía de la parótida: las ramas del nervio facial quedan justo en un plano más superficial que ella."
+		},
+		"stemporal_v": {
+			"from": "El cuero cabelludo de la sien; bajan por delante de la oreja hasta la vena retromandibular.",
+			"drains": "El lado del cuero cabelludo."
+		},
+		"maxillary_v": {
+			"from": "El plexo venoso pterigoideo de la fosa infratemporal; van hacia atrás para unirse a la vena temporal superficial en la parótida.",
+			"drains": "La cara profunda, los músculos de la masticación y la nariz."
+		},
+		"occipital_v": {
+			"from": "La parte posterior del cuero cabelludo; baja hasta las venas profundas del cuello y la vena vertebral.",
+			"drains": "La parte posterior del cuero cabelludo."
+		},
+		"post_auricular_v": {
+			"from": "Detrás de la oreja; baja para unirse a la vena retromandibular y formar la yugular externa.",
+			"drains": "El cuero cabelludo de detrás de la oreja."
+		},
+		"ophthalmic_v": {
+			"from": "La órbita; van hacia atrás por la fisura orbitaria superior hasta el seno cavernoso.",
+			"drains": "El globo ocular, los músculos del ojo y los párpados; la superior se comunica con la vena angular de la cara.",
+			"injury": "La vía por la que las infecciones de la cara llegan al seno cavernoso."
+		},
+		"basilar": {
+			"from": "Las dos arterias vertebrales, que se unen en el borde inferior del puente; sube por el surco medio de la cara anterior del puente y se divide en las dos arterias cerebrales posteriores.",
+			"supplies": "El puente (ramas pontinas), el oído interno y la parte anterior del cerebelo (arteria cerebelosa anteroinferior), la parte superior del cerebelo (arteria cerebelosa superior) y, a través de las cerebrales posteriores, la parte posterior del cerebro.",
+			"injury": "Un coágulo que la obstruye puede causar el síndrome de enclaustramiento: la persona está despierta pero no puede mover nada salvo los ojos."
+		},
+		"pontine_branches": {
+			"from": "Los lados de la arteria basilar; muchas ramitas diminutas.",
+			"supplies": "El puente.",
+			"injury": "La obstrucción de una de ellas causa un ictus de pequeño vaso (lacunar)."
+		},
+		"aca": {
+			"from": "La rama terminal menor de la carótida interna; va hacia delante y hacia dentro por encima del nervio óptico, se une a su gemela por la arteria comunicante anterior y luego sube y va hacia atrás por la línea media sobre el cuerpo calloso.",
+			"supplies": "La cara interna de los lóbulos frontal y parietal, incluida la zona de la pierna de las cortezas motora y sensitiva.",
+			"injury": "Un ictus aquí debilita más la pierna que el brazo del lado opuesto, y puede causar apatía e incontinencia."
+		},
+		"aca_trunk": {
+			"from": "La carótida interna; va hacia delante sobre el nervio óptico hasta la línea media.",
+			"supplies": "La parte anterior de la cara interna del cerebro."
+		},
+		"pericallosal": {
+			"from": "La arteria cerebral anterior; va hacia atrás a lo largo del borde superior del cuerpo calloso.",
+			"supplies": "El cuerpo calloso y la cara interna del lóbulo parietal."
+		},
+		"callosomarginal": {
+			"from": "La arteria cerebral anterior; sube y va hacia atrás por el surco del cíngulo.",
+			"supplies": "La cara interna del lóbulo frontal y el lobulillo paracentral (la zona de la pierna)."
+		},
+		"orbitofrontal_a": {
+			"from": "La arteria cerebral anterior cerca de su inicio; avanzan por debajo del lóbulo frontal.",
+			"supplies": "La cara orbitaria del lóbulo frontal."
+		},
+		"acom": {
+			"from": "Una unión corta entre las dos arterias cerebrales anteriores, por delante del quiasma óptico; la parte anterior del polígono de Willis.",
+			"supplies": "Permite que una carótida irrigue las dos mitades de la parte anterior del cerebro si la otra está obstruida.",
+			"injury": "El lugar más frecuente de un aneurisma sacular. Su rotura es la hemorragia subaracnoidea típica: un dolor de cabeza súbito e intenso, «el peor de la vida»."
+		},
+		"mca": {
+			"from": "La rama terminal mayor de la carótida interna; va hacia fuera por la cisura de Silvio, luego pasa sobre la ínsula y sale a la cara lateral del hemisferio.",
+			"supplies": "La mayor parte de la cara externa de los lóbulos frontal, parietal y temporal (áreas de la cara, el brazo, el habla y la audición) y, por sus ramas estriadas profundas, la cápsula interna y los ganglios basales.",
+			"injury": "El ictus más frecuente: la cara y el brazo del lado opuesto débiles y entumecidos, con pérdida del lenguaje (afasia) si es en el lado izquierdo, o negligencia de un lado si es en el derecho. Los coágulos de su tronco M1 pueden extraerse con un catéter (trombectomía)."
+		},
+		"mca_m1": {
+			"from": "La carótida interna; va hacia fuera hasta la cisura de Silvio; el segmento M1 (esfenoidal).",
+			"supplies": "Da las arterias lenticuloestriadas; una obstrucción aquí causa los ictus más extensos de la arteria cerebral media."
+		},
+		"mca_m2": {
+			"from": "El tronco M1, que se divide en la cisura de Silvio y pasa sobre la ínsula; el segmento M2 (insular).",
+			"supplies": "La ínsula."
+		},
+		"mca_m3": {
+			"from": "Las ramas M2, que giran hacia fuera entre los labios de la cisura de Silvio; el segmento M3 (opercular).",
+			"supplies": "Los opérculos, las partes de los lóbulos que cubren la ínsula."
+		},
+		"mca_cortical": {
+			"from": "Los segmentos M3, que se extienden por la cara lateral del hemisferio (M4).",
+			"supplies": "La corteza frontal (prefrontal, precentral, central), parietal (poscentral, parietal posterior, angular) y temporal (temporal anterior, media y posterior, temporooccipital)."
+		},
+		"striate": {
+			"from": "El segmento M1; suben rectas a través de la sustancia perforada anterior.",
+			"supplies": "La cápsula interna, el putamen y el núcleo caudado.",
+			"injury": "Pueden romperse con la presión arterial alta (una hemorragia cerebral profunda) u obstruirse en los ictus lacunares (debilidad motora pura)."
+		},
+		"pca": {
+			"from": "El final de la arteria basilar; rodea el mesencéfalo justo por encima del nervio oculomotor y va hacia atrás por debajo del lóbulo temporal hasta el lóbulo occipital.",
+			"supplies": "El lóbulo occipital (la corteza visual), la cara inferior del lóbulo temporal, el tálamo y el mesencéfalo.",
+			"injury": "Un ictus aquí deja ciega la mitad del campo visual del lado opuesto (hemianopsia homónima), a veces sin que el paciente se dé cuenta."
+		},
+		"pca_trunk": {
+			"from": "La bifurcación de la arteria basilar; rodea el mesencéfalo.",
+			"supplies": "El mesencéfalo, el tálamo y la cara inferior del lóbulo temporal."
+		},
+		"pca_branches": {
+			"from": "La arteria cerebral posterior bajo el lóbulo occipital.",
+			"supplies": "La corteza visual (rama calcarina de la arteria occipital medial) y la parte posterior del lóbulo parietal."
+		},
+		"pcom": {
+			"from": "La carótida interna; va hacia atrás para unirse a la arteria cerebral posterior; los lados del polígono de Willis.",
+			"supplies": "Une la circulación anterior (carotídea) y la posterior (basilar); da ramas pequeñas al tálamo y a la cintilla óptica.",
+			"injury": "Un aneurisma en ella puede comprimir el nervio oculomotor: párpado caído, pupila dilatada y un ojo desviado hacia abajo y afuera."
+		},
+		"cerebellar": {
+			"from": "Tres pares: la posteroinferior, de las arterias vertebrales; la anteroinferior y la superior, de la basilar.",
+			"supplies": "El cerebelo, y junto a cada una el tronco del encéfalo.",
+			"injury": "Una obstrucción causa vértigo, vómitos y torpeza del mismo lado; la obstrucción de la arteria posteroinferior produce el síndrome bulbar lateral (de Wallenberg)."
+		},
+		"sca": {
+			"from": "La parte superior de la arteria basilar, justo por debajo de la cerebral posterior; va hacia atrás rodeando el mesencéfalo.",
+			"supplies": "La parte superior del cerebelo y la parte alta del puente; a menudo es el vaso que comprime el nervio trigémino en la neuralgia del trigémino."
+		},
+		"aica": {
+			"from": "La parte baja de la arteria basilar; va hacia fuera rodeando el puente hacia el conducto auditivo interno.",
+			"supplies": "La parte anterior de la cara inferior del cerebelo, la parte baja del puente y, por la arteria laberíntica, el oído interno.",
+			"injury": "Un ictus en su territorio puede causar sordera súbita junto con vértigo."
+		},
+		"pica": {
+			"from": "La arteria vertebral justo antes de unirse a la basilar; rodea el bulbo.",
+			"supplies": "La parte posterior de la cara inferior del cerebelo y el lado del bulbo.",
+			"injury": "Síndrome bulbar lateral (de Wallenberg): vértigo, ronquera, dificultad para tragar, síndrome de Horner y pérdida de la sensibilidad al dolor y a la temperatura en la cara del mismo lado y en el lado opuesto del cuerpo."
+		},
+		"ant_spinal": {
+			"from": "Dos ramitas de las arterias vertebrales que se unen en un solo vaso; baja por la cara anterior de la médula espinal.",
+			"supplies": "Los dos tercios anteriores de la médula espinal en toda su longitud; a lo largo del camino la refuerzan arterias segmentarias.",
+			"injury": "Síndrome de la arteria espinal anterior: parálisis y pérdida de la sensibilidad al dolor y a la temperatura por debajo del nivel, con la sensibilidad posicional conservada."
+		},
+		"dural_sinuses": {
+			"from": "Conductos entre las dos capas de la duramadre, sin válvulas: el seno sagital superior a lo largo del techo, los senos sagital inferior y recto en la línea media, los senos transverso y sigmoideo por la parte posterior, y los senos cavernosos junto a la hipófisis. Drenan en las venas yugulares internas.",
+			"drains": "El encéfalo (por las venas cerebrales), las meninges y, a través de las venas emisarias, el cuero cabelludo; el seno sagital superior además absorbe el líquido cefalorraquídeo.",
+			"injury": "Pueden coagularse (trombosis de senos venosos), sobre todo en torno al embarazo y el parto y con la píldora anticonceptiva: dolor de cabeza, convulsiones, aumento de la presión dentro del cráneo. Las infecciones se extienden desde la cara al seno cavernoso."
+		},
+		"sss": {
+			"from": "La parte anterior del cráneo; va hacia atrás por el borde superior de la hoz hasta la parte posterior del cráneo (confluencia de los senos), y suele continuarse con el seno transverso derecho.",
+			"drains": "La parte superior del encéfalo y el líquido cefalorraquídeo (a través de las granulaciones aracnoideas).",
+			"injury": "La trombosis aquí es el coágulo de seno venoso más frecuente."
+		},
+		"iss": {
+			"from": "El borde libre inferior de la hoz; va hacia atrás para unirse a la vena cerebral magna y formar el seno recto.",
+			"drains": "La cara interna de los hemisferios."
+		},
+		"straight_sinus": {
+			"from": "El seno sagital inferior y la vena cerebral magna de Galeno; va hacia atrás por la unión de la hoz y la tienda del cerebelo hasta la confluencia de los senos.",
+			"drains": "La parte profunda del cerebro: el tálamo y los ganglios basales."
+		},
+		"transverse_sinus": {
+			"from": "La confluencia de la parte posterior del cráneo; va hacia fuera por un surco del hueso occipital a lo largo del borde de la tienda del cerebelo.",
+			"drains": "Los senos sagitales y el seno recto, y la parte posterior del cerebro."
+		},
+		"sigmoid_sinus": {
+			"from": "El seno transverso; se curva hacia abajo por un surco en forma de S en la cara interna de la porción mastoidea del hueso temporal hasta el agujero yugular, donde se convierte en la vena yugular interna.",
+			"drains": "Todos los demás senos de su lado.",
+			"injury": "Una infección del oído medio puede extenderse a través de la mastoides hasta él (trombosis del seno sigmoideo)."
+		},
+		"cavernous_sinus": {
+			"from": "A cada lado de la hipófisis y del cuerpo del esfenoides; drena hacia atrás por los senos petrosos. Lo atraviesan la carótida interna y el nervio abducens; los nervios III, IV, V1 y V2 están en su pared.",
+			"drains": "La órbita (venas oftálmicas), la cara (a través de la vena angular) y la cara inferior del encéfalo.",
+			"injury": "Infección o coágulo aquí: un ojo hinchado y saltón con los músculos del ojo paralizados. Un desgarro de la carótida dentro de él produce un ojo rojo y pulsátil (fístula carotidocavernosa)."
+		},
+		"intercavernous": {
+			"from": "Cruzan la línea media por delante y por detrás del tallo hipofisario y unen los dos senos cavernosos en un anillo.",
+			"drains": "La hipófisis.",
+			"injury": "Estorban en la cirugía transesfenoidal de la hipófisis."
+		},
+		"petrosal_sinuses": {
+			"from": "La parte posterior del seno cavernoso; siguen el borde superior (el seno superior) y el inferior (el seno inferior) del peñasco del temporal hasta los senos transverso y sigmoideo y el bulbo de la yugular.",
+			"drains": "El seno cavernoso y el oído interno.",
+			"injury": "Se toman muestras de sangre de los senos petrosos inferiores para localizar un tumor de hipófisis que provoca un exceso de cortisol al producir ACTH (enfermedad de Cushing)."
+		},
+		"occipital_sinus": {
+			"from": "La parte posterior del agujero magno; sube por la hoz del cerebelo hasta la confluencia de los senos.",
+			"drains": "La parte posterior del cerebelo y el plexo venoso vertebral."
+		},
+		"basilar_plexus": {
+			"from": "Una red sobre el clivus (la pendiente que hay detrás de la hipófisis), que une los dos senos petrosos inferiores.",
+			"drains": "Los senos cavernosos, hacia abajo hasta el plexo venoso vertebral."
+		},
+		"brachiocephalic_trunk": {
+			"from": "La primera y mayor rama del arco aórtico; sube hacia la derecha por detrás del manubrio y se divide por detrás de la articulación esternoclavicular derecha.",
+			"supplies": "La arteria subclavia derecha (brazo derecho) y la carótida común derecha (lado derecho de la cabeza y el cuello). No hay tronco izquierdo: la carótida y la subclavia izquierdas salen directamente del arco.",
+			"injury": "Una cánula de traqueostomía puede erosionarlo: una hemorragia masiva en la tráquea."
+		},
+		"subclavian_a": {
+			"from": "La derecha, del tronco braquiocefálico; la izquierda, directamente del arco; se arquea sobre el vértice del pulmón y la primera costilla por detrás del escaleno anterior y se convierte en la arteria axilar en el borde externo de la primera costilla.",
+			"supplies": "El brazo (como arteria axilar), el encéfalo (arteria vertebral), la pared torácica (arteria torácica interna), la tiroides y el hombro (tronco tirocervical) y la parte profunda del cuello (tronco costocervical).",
+			"injury": "Queda atrapada entre la primera costilla y la clavícula en el síndrome del desfiladero torácico. Un estrechamiento cerca de su origen puede hacer que el brazo tome sangre en sentido inverso por la arteria vertebral (robo de la subclavia)."
+		},
+		"thoracic_aorta": {
+			"from": "El arco, a la altura de T4; baja a la izquierda de los cuerpos vertebrales por detrás del corazón y del esófago y atraviesa el diafragma a la altura de T12.",
+			"supplies": "La pared torácica (nueve pares de arterias intercostales posteriores y las arterias subcostales), los bronquios, el esófago, el pericardio y la cara superior del diafragma (arterias frénicas superiores).",
+			"injury": "Puede desgarrarse (disección) o dilatarse como un globo (aneurisma); una disección puede cortar las ramas de la médula espinal y paralizar las piernas."
+		},
+		"post_intercostal_a": {
+			"from": "La cara posterior de la aorta torácica, una para cada uno de los nueve espacios intercostales inferiores (las dos superiores salen del tronco costocervical); recorren el surco bajo cada costilla con la vena por encima y el nervio por debajo.",
+			"supplies": "Los músculos y la piel de la pared torácica, las costillas, la médula espinal (ramas espinales) y la mama.",
+			"injury": "Un drenaje torácico se introduce justo por encima de una costilla para no tocarlas. Se agrandan en la coartación y dejan muescas en las costillas en la radiografía."
+		},
+		"sup_phrenic_a": {
+			"from": "La parte baja de la aorta torácica; pequeñas ramitas que bajan al diafragma.",
+			"supplies": "La cara superior del diafragma."
+		},
+		"internal_thoracic": {
+			"from": "La arteria subclavia; baja por detrás de los cartílagos costales, a un través de dedo del borde del esternón, y se divide en el sexto espacio intercostal en las arterias epigástrica superior y musculofrénica.",
+			"supplies": "La pared torácica anterior (ramas intercostales anteriores), la mama, el pericardio, la parte alta de la pared abdominal (epigástrica superior) y el diafragma (musculofrénica).",
+			"injury": "La izquierda es el injerto preferido para el bypass coronario: sin soltarla de su origen, se baja y se sutura a la arteria interventricular anterior (DA), y a menudo sigue abierta durante décadas."
+		},
+		"int_thoracic_trunk": {
+			"from": "La arteria subclavia; baja por dentro de la parte anterior de la pared torácica.",
+			"supplies": "Ramas intercostales anteriores a los espacios intercostales anteriores y a la mama."
+		},
+		"sup_epigastric_a": {
+			"from": "La arteria torácica interna en el sexto espacio intercostal; baja hasta la vaina del recto.",
+			"supplies": "La parte alta del recto del abdomen; se encuentra con la arteria epigástrica inferior alrededor del ombligo."
+		},
+		"musculophrenic_a": {
+			"from": "La arteria torácica interna; sigue la cara interna del reborde costal.",
+			"supplies": "Los espacios intercostales inferiores y el diafragma."
+		},
+		"brachiocephalic_v": {
+			"from": "Las venas yugular interna y subclavia, que se unen detrás de la articulación esternoclavicular; la izquierda es más larga y cruza por detrás del manubrio para unirse a la derecha y formar la vena cava superior.",
+			"drains": "Cada una, un lado de la cabeza, el cuello y el brazo, además de la tiroides (venas tiroideas inferiores), la pared torácica (venas torácicas internas) y las venas vertebrales.",
+			"injury": "La izquierda puede quedar comprimida entre el esternón y el arco aórtico; las vías centrales pasan por ambas."
+		},
+		"subclavian_v": {
+			"from": "La vena axilar, que cambia de nombre en la primera costilla; pasa por delante del escaleno anterior (la arteria va por detrás) y se une a la yugular interna para formar la vena braquiocefálica.",
+			"drains": "El brazo, el hombro y la pared torácica; recibe la vena yugular externa y, en el lado izquierdo, el conducto torácico.",
+			"injury": "Un lugar clásico para las vías centrales (bajo la clavícula); se coagula tras un uso intenso del brazo (Paget-Schroetter) o alrededor del electrodo de un marcapasos."
+		},
+		"azygos": {
+			"from": "Lado derecho: la vena ácigos, que nace de las venas lumbar ascendente y subcostal, sube por la derecha de la columna y se arquea sobre la raíz del pulmón derecho hasta la vena cava superior. Lado izquierdo: las venas hemiácigos (inferior) y hemiácigos accesoria (superior), que cruzan la columna para unirse a la vena ácigos.",
+			"drains": "Las venas intercostales posteriores de ambos lados, el esófago, los bronquios y el pericardio; es una derivación entre las venas cavas inferior y superior.",
+			"injury": "Si la vena cava inferior se obstruye, el sistema ácigos lleva la sangre de la parte inferior del cuerpo al corazón. Sus comunicaciones con las venas del estómago en la parte baja del esófago se dilatan en varices en las enfermedades del hígado."
+		},
+		"azygos_v": {
+			"from": "Las venas lumbar ascendente y subcostal derechas; sube atravesando el diafragma junto a la aorta y se arquea hasta la cara posterior de la vena cava superior a la altura de T4.",
+			"drains": "Las venas intercostales posteriores derechas, las venas hemiácigos, el esófago y los bronquios.",
+			"injury": "Su arco es un punto de referencia en las radiografías de tórax; se dilata cuando cualquiera de las dos venas cavas está obstruida."
+		},
+		"hemiazygos_v": {
+			"from": "Las venas lumbar ascendente y subcostal izquierdas; sube por la izquierda de la columna y cruza por detrás de la aorta a la altura de T9 para unirse a la ácigos.",
+			"drains": "Las venas intercostales posteriores izquierdas inferiores."
+		},
+		"acc_hemiazygos_v": {
+			"from": "Las venas intercostales izquierdas superiores; baja por la izquierda de la columna y cruza hasta la ácigos a la altura de T7–T8.",
+			"drains": "Del cuarto al octavo espacio intercostal izquierdo."
+		},
+		"sup_intercostal_v": {
+			"from": "Del segundo al cuarto espacio intercostal; la derecha desemboca en la ácigos, y la izquierda pasa sobre el arco hasta la vena braquiocefálica izquierda.",
+			"drains": "Los espacios intercostales superiores."
+		},
+		"subcostal_v": {
+			"from": "El espacio por debajo de la duodécima costilla; desemboca en la vena ácigos (derecha) o hemiácigos (izquierda).",
+			"drains": "La parte más baja de la pared torácica."
+		},
+		"asc_lumbar_v": {
+			"from": "La vena ilíaca común; sube por delante de las apófisis transversas lumbares y se convierte en las venas ácigos (derecha) y hemiácigos (izquierda).",
+			"drains": "Las venas lumbares; una larga vía de derivación cuando la vena cava inferior está obstruida."
+		},
+		"int_thoracic_v": {
+			"from": "Acompañan a la arteria torácica interna; nacen de las venas musculofrénica y epigástrica superior y suben hasta la vena braquiocefálica.",
+			"drains": "La parte anterior de la pared torácica, la mama y la parte alta de la pared abdominal."
+		},
+		"sup_phrenic_v": {
+			"from": "La cara superior del diafragma; desemboca en la vena ácigos.",
+			"drains": "El diafragma."
+		},
+		"abdominal_aorta": {
+			"from": "La aorta torácica, que atraviesa el diafragma a la altura de T12; baja a la izquierda de la línea media por delante de la columna y se divide a la altura de L4 (el nivel del ombligo) en las dos arterias ilíacas comunes.",
+			"supplies": "Tres ramas impares para el tubo digestivo (el tronco celíaco en T12, la mesentérica superior en L1 y la mesentérica inferior en L3), ramas pares para las suprarrenales, los riñones (L1–2) y las gónadas, el diafragma (frénicas inferiores), la pared posterior (arterias lumbares) y el sacro (sacra media).",
+			"injury": "Con la edad se dilata como un globo en un aneurisma, que se nota como un bulto pulsátil por encima del ombligo; su rotura suele ser mortal, por eso muchos países hacen cribado a los hombres a partir de los 65 años."
+		},
+		"celiac": {
+			"from": "La cara anterior de la aorta justo por debajo del diafragma (T12), un tallo de aproximadamente 1 cm que se divide enseguida en tres.",
+			"supplies": "El intestino anterior (parte baja del esófago, estómago, primera mitad del duodeno, hígado, vesícula biliar y páncreas) y el bazo, por las arterias gástrica izquierda, esplénica y hepática común.",
+			"injury": "Puede quedar comprimido por el ligamento arcuato medio del diafragma; sus ramas sangran en las úlceras pépticas."
+		},
+		"celiac_trunk": {
+			"from": "La aorta a la altura de T12.",
+			"supplies": "Se divide en las arterias gástrica izquierda, esplénica y hepática común."
+		},
+		"left_gastric": {
+			"from": "El tronco celíaco; sube hasta la unión gastroesofágica y luego sigue la curvatura menor del estómago.",
+			"supplies": "La parte baja del esófago y la curvatura menor del estómago, donde se encuentra con la arteria gástrica derecha."
+		},
+		"splenic_a": {
+			"from": "El tronco celíaco; va serpenteando hacia la izquierda por el borde superior del páncreas hasta el bazo.",
+			"supplies": "El bazo, el cuerpo y la cola del páncreas, y la curvatura mayor del estómago (arterias gástricas cortas y gastroomental izquierda).",
+			"injury": "La arteria más sinuosa del cuerpo. Sus aneurismas son los más frecuentes de las arterias del tubo digestivo y pueden romperse, sobre todo en el embarazo."
+		},
+		"hepatic_a": {
+			"from": "El tronco celíaco; va hacia la derecha por el borde superior del páncreas (hepática común) y luego sube por el borde libre del omento menor (hepática propia), con el colédoco y la vena porta, hasta el hígado.",
+			"supplies": "El hígado (una cuarta parte de su sangre pero aproximadamente la mitad de su oxígeno; la vena porta aporta el resto), la vesícula biliar (arteria cística), el estómago (gástrica derecha) y el duodeno y el páncreas (gastroduodenal).",
+			"injury": "Se pinza junto con la vena porta para controlar una hemorragia del hígado (maniobra de Pringle)."
+		},
+		"gastroduodenal": {
+			"from": "La arteria hepática común; baja por detrás de la primera porción del duodeno.",
+			"supplies": "El duodeno y la cabeza del páncreas (pancreaticoduodenal superior) y la curvatura mayor del estómago (gastroomental derecha).",
+			"injury": "Una úlcera duodenal de la pared posterior puede erosionarla: una hemorragia torrencial."
+		},
+		"sma": {
+			"from": "La cara anterior de la aorta a la altura de L1, justo por debajo del tronco celíaco; baja por detrás del páncreas y sobre la tercera porción del duodeno hasta la raíz del mesenterio.",
+			"supplies": "El intestino medio: el resto del duodeno, todo el intestino delgado, el apéndice, el ciego, el colon ascendente y dos tercios del colon transverso.",
+			"injury": "Un coágulo en ella hace morir el intestino delgado en cuestión de horas (isquemia mesentérica: dolor intenso, pero pocos hallazgos en la exploración). También puede pinzar el duodeno o la vena renal izquierda contra la aorta."
+		},
+		"sma_trunk": {
+			"from": "La aorta a la altura de L1; se abre en abanico en el mesenterio.",
+			"supplies": "Unas 15 ramas yeyunales e ileales (no están en este modelo), además de las arterias ileocólica, cólica derecha y cólica media."
+		},
+		"ileocolic": {
+			"from": "La rama derecha más baja de la arteria mesentérica superior; baja hasta la fosa ilíaca derecha.",
+			"supplies": "El final del íleon, el ciego, el apéndice (arteria apendicular) y el inicio del colon ascendente.",
+			"injury": "La arteria apendicular se liga en la apendicectomía. Es una arteria terminal, así que un apéndice inflamado puede quedarse sin riego, necrosarse y perforarse."
+		},
+		"right_colic": {
+			"from": "El lado derecho de la arteria mesentérica superior (a menudo de la ileocólica); cruza hasta el colon ascendente.",
+			"supplies": "El colon ascendente."
+		},
+		"middle_colic": {
+			"from": "La cara anterior de la arteria mesentérica superior justo por debajo del páncreas; entra en el mesocolon transverso.",
+			"supplies": "El colon transverso; su rama izquierda se encuentra con la cólica izquierda en la arteria marginal."
+		},
+		"inf_pancreaticoduodenal": {
+			"from": "La primera rama de la arteria mesentérica superior; vuelve hacia arriba hasta la cabeza del páncreas.",
+			"supplies": "La cabeza del páncreas y la parte baja del duodeno; se unen a la pancreaticoduodenal superior, que viene del tronco celíaco: el enlace entre la irrigación del intestino anterior y la del intestino medio."
+		},
+		"ima": {
+			"from": "La cara anterior de la aorta a la altura de L3, unos centímetros por encima de su bifurcación; baja hacia la izquierda por detrás del peritoneo.",
+			"supplies": "El intestino posterior: el último tercio del colon transverso, el colon descendente y el sigmoide y la parte alta del recto, por las arterias cólica izquierda, sigmoideas y rectal superior.",
+			"injury": "El colon del ángulo esplénico, donde se encuentran los territorios de las arterias mesentéricas superior e inferior, es el primero en sufrir cuando baja la presión arterial (colitis isquémica)."
+		},
+		"ima_trunk": {
+			"from": "La aorta a la altura de L3.",
+			"supplies": "Da las arterias cólica izquierda, sigmoideas y rectal superior."
+		},
+		"left_colic": {
+			"from": "La arteria mesentérica inferior; va hacia arriba y a la izquierda y se divide en una rama ascendente hacia el ángulo esplénico y otra descendente.",
+			"supplies": "El colon descendente y el extremo izquierdo del colon transverso."
+		},
+		"sigmoid_a": {
+			"from": "La arteria mesentérica inferior; de dos a cuatro ramas que entran en el mesocolon sigmoide.",
+			"supplies": "El colon sigmoide."
+		},
+		"sup_rectal": {
+			"from": "La continuación de la arteria mesentérica inferior; pasa sobre los vasos ilíacos comunes izquierdos y entra en la pelvis.",
+			"supplies": "La parte alta del recto, donde se encuentra con las arterias rectales media e inferior; sus ramas irrigan las almohadillas hemorroidales."
+		},
+		"marginal_a": {
+			"from": "Una arcada continua a lo largo del borde interno del colon, formada por las arterias cólicas.",
+			"supplies": "Todo el colon; une las arterias mesentéricas superior e inferior para que una pueda suplir a la otra.",
+			"injury": "Fina o ausente en el ángulo esplénico, la parte del colon con más riesgo cuando baja la presión arterial."
+		},
+		"renal_a": {
+			"from": "Los lados de la aorta a la altura de L1–2, justo por debajo de la arteria mesentérica superior; la derecha es más larga y pasa por detrás de la vena cava inferior. Cada una se divide en el hilio en ramas anterior y posterior, y luego en arterias segmentarias.",
+			"supplies": "El riñón, la suprarrenal (arteria suprarrenal inferior) y el uréter. Entre las dos reciben una quinta parte del gasto cardíaco.",
+			"injury": "El estrechamiento (ateroma, o displasia fibromuscular en mujeres jóvenes) causa presión arterial alta y un riñón pequeño."
+		},
+		"renal_a_trunk": {
+			"from": "La aorta a la altura de L1–2, por detrás de la vena renal.",
+			"supplies": "Se divide en el hilio en ramas anterior y posterior."
+		},
+		"renal_divisions": {
+			"from": "La arteria renal en el hilio.",
+			"supplies": "La rama anterior irriga cuatro de los cinco segmentos del riñón; la posterior, el segmento posterior; entre ellas hay un plano casi sin sangre."
+		},
+		"intrarenal_a": {
+			"from": "Las ramas anterior y posterior, como arterias segmentarias y luego interlobulares entre las pirámides.",
+			"supplies": "Cada arteria segmentaria irriga un segmento del riñón, sin solapamiento: si una se obstruye, su segmento muere."
+		},
+		"gonadal_a": {
+			"from": "La cara anterior de la aorta justo por debajo de las arterias renales; larga y fina, baja por la pared posterior sobre el uréter hasta el anillo inguinal profundo y por el cordón espermático hasta el testículo (en la mujer, la arteria ovárica va al ovario, en la pelvis).",
+			"supplies": "El testículo y el epidídimo (el ovario y la trompa uterina en la mujer).",
+			"injury": "El testículo drena a ganglios linfáticos junto a la aorta, siguiendo el trayecto de esta arteria, por lo que un tumor de testículo se extiende allí y no a la ingle."
+		},
+		"inf_suprarenal": {
+			"from": "La arteria renal; sube hasta la glándula suprarrenal.",
+			"supplies": "La glándula suprarrenal, junto con las arterias suprarrenales superior y media."
+		},
+		"inf_phrenic_a": {
+			"from": "La aorta justo por debajo del diafragma (o el tronco celíaco).",
+			"supplies": "La cara inferior del diafragma y la suprarrenal (arteria suprarrenal superior)."
+		},
+		"lumbar_a": {
+			"from": "La cara posterior de la aorta, cuatro pares; rodean los lados de las vértebras lumbares como las intercostales.",
+			"supplies": "Los músculos de la espalda, la médula espinal y sus cubiertas, y la pared abdominal.",
+			"injury": "Pueden seguir llenando el saco de un aneurisma después de colocar una endoprótesis (endofuga de tipo II)."
+		},
+		"renal_v": {
+			"from": "El hilio de cada riñón, por delante de la arteria renal; desemboca en la vena cava inferior a la altura de L1–2. La izquierda es tres veces más larga, cruza por delante de la aorta, entre esta y la arteria mesentérica superior, y recibe las venas gonadal y suprarrenal izquierdas.",
+			"drains": "El riñón; en el lado izquierdo, también la gónada y la suprarrenal.",
+			"injury": "La izquierda puede quedar comprimida entre la aorta y la arteria mesentérica superior (síndrome del cascanueces); un tumor de riñón puede crecer a lo largo de ella hasta la vena cava inferior."
+		},
+		"intrarenal_v": {
+			"from": "Entre las pirámides del riñón; se unen en el hilio para formar la vena renal.",
+			"drains": "El riñón."
+		},
+		"hepatic_v": {
+			"from": "Tres venas grandes (derecha, media e izquierda) que salen de la parte superior del hígado y desembocan directamente en la vena cava inferior justo por debajo del diafragma; ninguna parte queda fuera del hígado.",
+			"drains": "El hígado: toda la sangre que llevan la vena porta y la arteria hepática.",
+			"injury": "Se obstruyen en el síndrome de Budd-Chiari: un hígado agrandado y doloroso y líquido en el abdomen."
+		},
+		"gonadal_v": {
+			"from": "El testículo; sube por el cordón como plexo pampiniforme y luego por la pared posterior: la derecha desemboca en la vena cava inferior, la izquierda en la vena renal izquierda.",
+			"drains": "El testículo (en la mujer, la vena ovárica drena el ovario).",
+			"injury": "La izquierda desemboca en ángulo recto en una vena con más presión, por lo que la mayoría de los varicoceles son izquierdos."
+		},
+		"lumbar_v": {
+			"from": "La pared posterior, cuatro pares; desembocan en la cara posterior de la vena cava inferior y en las venas lumbares ascendentes.",
+			"drains": "Los músculos de la espalda y los plexos venosos vertebrales."
+		},
+		"portal": {
+			"from": "Las venas mesentérica superior y esplénica se unen detrás del cuello del páncreas. La vena porta sube por el borde libre del omento menor, por detrás del colédoco y de la arteria hepática, y sus ramas terminan en los sinusoides del hígado. Une dos lechos capilares (el del tubo digestivo y el del hígado) y no tiene válvulas.",
+			"drains": "Todo el tubo digestivo, desde la parte baja del esófago hasta la parte alta del recto, además del bazo, el páncreas y la vesícula biliar: sangre rica en nutrientes que va al hígado para ser procesada.",
+			"injury": "La cirrosis eleva la presión en ella (hipertensión portal): la sangre toma desvíos por varices en el esófago (que pueden sangrar de forma mortal), alrededor del ombligo y en el recto, y el abdomen se llena de líquido (ascitis)."
+		},
+		"portal_v": {
+			"from": "Detrás del cuello del páncreas; sube 8 cm hasta el hilio hepático y se divide en ramas derecha e izquierda.",
+			"drains": "El tubo digestivo, el bazo y el páncreas, cuya sangre llega al hígado para ser procesada. Se dibuja en morado, el color habitual del sistema porta.",
+			"injury": "Una derivación creada a través del hígado (TIPS) la une a una vena hepática para bajar la presión portal. Puede coagularse en la cirrosis y la pancreatitis."
+		},
+		"smv": {
+			"from": "El intestino delgado y el colon derecho; sube por la raíz del mesenterio a la derecha de la arteria mesentérica superior y se une a la vena esplénica detrás del páncreas.",
+			"drains": "El yeyuno, el íleon, el ciego, el apéndice, el colon ascendente y el transverso, y la cabeza del páncreas."
+		},
+		"splenic_v": {
+			"from": "El bazo; pasa por detrás del páncreas (más recta que la arteria) para unirse a la vena mesentérica superior; suele recibir la vena mesentérica inferior.",
+			"drains": "El bazo, el cuerpo y la cola del páncreas, y el estómago.",
+			"injury": "Una pancreatitis o un cáncer de páncreas pueden coagularla: un bazo agrandado y varices solo en el estómago."
+		},
+		"imv": {
+			"from": "La parte alta del recto y el colon izquierdo; sube por la izquierda por detrás del peritoneo hasta la vena esplénica (a veces la vena mesentérica superior).",
+			"drains": "La parte alta del recto, el colon sigmoide y el descendente."
+		},
+		"portal_tribs": {
+			"from": "Acompañan a las arterias correspondientes: las venas cólicas y sigmoideas desembocan en las venas mesentéricas; las venas gastroomentales, a lo largo de la curvatura mayor del estómago, en las venas esplénica y mesentérica superior.",
+			"drains": "El colon y el estómago."
+		},
+		"common_iliac_a": {
+			"from": "La bifurcación de la aorta a la altura de L4; baja y va hacia fuera unos 5 cm hasta el estrecho superior de la pelvis, y se divide por delante de la articulación sacroilíaca en las arterias ilíacas externa e interna. El uréter cruza la bifurcación.",
+			"supplies": "Nada propio salvo las dos ilíacas: la pierna (externa) y la pelvis (interna).",
+			"injury": "Una placa aquí causa dolor en la nalga y el muslo al caminar; se le pueden colocar stents a través de la ingle."
+		},
+		"external_iliac_a": {
+			"from": "La ilíaca común; sigue el estrecho superior de la pelvis sobre el psoas y pasa por debajo del ligamento inguinal, donde se convierte en la arteria femoral.",
+			"supplies": "La pierna (como arteria femoral), además de la arteria epigástrica inferior (pared abdominal) y la arteria circunfleja ilíaca profunda (hueso coxal).",
+			"injury": "El estrechamiento produce dolor en el muslo al caminar (claudicación) y un pulso débil en la ingle."
+		},
+		"internal_iliac": {
+			"from": "La ilíaca común; baja a la pelvis por delante de la articulación sacroilíaca y se divide en una división anterior (los órganos, la nalga y el periné) y otra posterior (la nalga y la pared posterior).",
+			"supplies": "La vejiga, el recto y los órganos genitales (útero y vagina en la mujer), la nalga (arterias glúteas), la cara interna del muslo (obturatriz) y el periné (pudenda interna).",
+			"injury": "Se liga o se ocluye con espirales para detener una hemorragia pélvica grave, por una fractura de pelvis o después del parto."
+		},
+		"int_iliac_trunk": {
+			"from": "La ilíaca común en el estrecho superior de la pelvis; entra 4 cm en la pelvis.",
+			"supplies": "División anterior: los órganos pélvicos, la obturatriz, la pudenda interna y la glútea inferior. División posterior: la iliolumbar, las sacras laterales y la glútea superior."
+		},
+		"sup_gluteal_a": {
+			"from": "La división posterior de la ilíaca interna; sale de la pelvis por el agujero ciático mayor por encima del piriforme.",
+			"supplies": "Los glúteos medio y menor, el tensor de la fascia lata y la articulación de la cadera.",
+			"injury": "Se desgarra en las fracturas de pelvis. Las inyecciones se ponen en la parte superior externa de la nalga para mantenerse lejos de ella y del nervio ciático."
+		},
+		"inf_gluteal_a": {
+			"from": "La división anterior de la ilíaca interna; sale por el agujero ciático mayor por debajo del piriforme, con el nervio ciático.",
+			"supplies": "El glúteo mayor, la parte posterior de la cadera y la parte alta de los isquiotibiales."
+		},
+		"obturator_a": {
+			"from": "La división anterior de la ilíaca interna; sigue la pared lateral de la pelvis y sale por el conducto obturador.",
+			"supplies": "Los músculos aductores de la cara interna del muslo y la cabeza del fémur (a través del ligamento de la cabeza del fémur).",
+			"injury": "Hasta en un tercio de las personas sale en cambio de la arteria epigástrica inferior y cruza el pubis (la «corona mortis»), un peligro en la cirugía de las hernias y de la pelvis."
+		},
+		"int_pudendal_a": {
+			"from": "La división anterior de la ilíaca interna; sale de la pelvis por debajo del piriforme, rodea la espina ciática y entra en el periné por el agujero ciático menor.",
+			"supplies": "El periné: el conducto anal, los músculos y la piel del periné, y el tejido eréctil del pene o del clítoris."
+		},
+		"iliolumbar_a": {
+			"from": "La división posterior de la ilíaca interna; vuelve hacia arriba y sale de la pelvis por detrás del psoas.",
+			"supplies": "El ilíaco y la fosa ilíaca (rama ilíaca), el psoas y el cuadrado lumbar (rama lumbar) y el conducto vertebral (rama espinal)."
+		},
+		"penile_a": {
+			"from": "La arteria pudenda interna en el periné: la arteria profunda, hacia el centro de cada cuerpo cavernoso; la arteria dorsal, a lo largo del dorso del pene.",
+			"supplies": "El tejido eréctil (arterias profundas, que se dilatan para producir la erección) y la piel y el glande (arterias dorsales).",
+			"injury": "Los fármacos para la disfunción eréctil relajan el músculo liso de estas arterias; el estrechamiento de estas arterias es una causa frecuente de disfunción eréctil."
+		},
+		"inf_epigastric_a": {
+			"from": "La ilíaca externa justo por encima del ligamento inguinal; sube hacia dentro por detrás del recto del abdomen hasta encontrarse con la epigástrica superior.",
+			"supplies": "La parte baja del recto del abdomen y la pared abdominal.",
+			"injury": "El punto de referencia que distingue las hernias inguinales: una hernia directa protruye por su lado interno (medial) y una indirecta por su lado externo (lateral). Un trócar laparoscópico mal colocado puede lesionarla."
+		},
+		"median_sacral": {
+			"from": "La cara posterior de la aorta justo por encima de su bifurcación; baja por la línea media sobre el sacro.",
+			"supplies": "El sacro, el cóccix y la cara posterior del recto."
+		},
+		"common_iliac_v": {
+			"from": "Las venas ilíacas externa e interna, que se unen por delante de la articulación sacroilíaca; las dos venas ilíacas comunes se unen a la altura de L5, por detrás de la arteria ilíaca común derecha, para formar la vena cava inferior.",
+			"drains": "La pierna y la pelvis de un lado.",
+			"injury": "La izquierda queda comprimida contra la columna por la arteria ilíaca común derecha (síndrome de May-Thurner), uno de los motivos por los que la trombosis venosa profunda es más frecuente en la pierna izquierda."
+		},
+		"external_iliac_v": {
+			"from": "La vena femoral, que cambia de nombre bajo el ligamento inguinal; sigue el estrecho superior de la pelvis por el lado interno de la arteria.",
+			"drains": "La pierna y la parte baja de la pared abdominal (vena epigástrica inferior)."
+		},
+		"internal_iliac_v": {
+			"from": "Afluentes de los órganos pélvicos, la nalga y el periné, que se unen por detrás de la arteria ilíaca interna en un tronco corto que desemboca en la vena ilíaca externa.",
+			"drains": "La vejiga, el recto, la próstata o el útero y la vagina, la nalga (venas glúteas) y el periné (vena pudenda interna). Sus plexos se comunican con las venas vertebrales.",
+			"injury": "El cáncer de próstata puede llegar a la columna a través de sus comunicaciones sin válvulas con las venas vertebrales."
+		},
+		"int_iliac_v_trunk": {
+			"from": "Los plexos pélvicos; se une a la ilíaca externa en el estrecho superior de la pelvis.",
+			"drains": "La pelvis."
+		},
+		"gluteal_v": {
+			"from": "La nalga; vuelven a entrar por el agujero ciático mayor con las arterias glúteas.",
+			"drains": "Los músculos glúteos y la parte posterior del muslo."
+		},
+		"int_pudendal_v": {
+			"from": "El periné; vuelve a la pelvis a lo largo de la arteria pudenda interna.",
+			"drains": "El conducto anal, el periné y las venas profundas del pene o del clítoris."
+		},
+		"lateral_sacral_v": {
+			"from": "La cara anterior del sacro, con las arterias sacras laterales.",
+			"drains": "El conducto sacro y su plexo venoso."
+		},
+		"iliolumbar_v": {
+			"from": "La fosa ilíaca y la parte baja de la espalda; desemboca en la vena ilíaca común.",
+			"drains": "El ilíaco, el psoas y el cuadrado lumbar."
+		},
+		"penile_v": {
+			"from": "A lo largo del dorso del pene: la vena dorsal profunda, bajo la fascia profunda, hasta el plexo prostático; las venas dorsales superficiales, en la piel, hasta las venas pudendas externas.",
+			"drains": "El tejido eréctil (la profunda) y la piel (las superficiales).",
+			"injury": "La vena dorsal profunda es la que bloquea un anillo constrictor para mantener una erección."
+		},
+		"inf_epigastric_v": {
+			"from": "Acompaña a la arteria epigástrica inferior por detrás del recto; desemboca en la vena ilíaca externa.",
+			"drains": "La parte baja de la pared abdominal."
+		},
+		"axillary": {
+			"from": "La arteria subclavia, que cambia de nombre en el borde externo de la primera costilla; atraviesa la axila por detrás del pectoral menor (que la divide en tres porciones) hasta el borde inferior del redondo mayor, donde se convierte en la arteria braquial. La rodean los fascículos del plexo braquial.",
+			"supplies": "La región del hombro: la pared torácica y la mama (arterias toracoacromial y torácica lateral), la escápula (arteria subescapular) y la articulación del hombro y el deltoides (arterias circunflejas humerales).",
+			"injury": "Se desgarra o se estira en las luxaciones de hombro y en las fracturas del cuello del húmero; la anastomosis escapular permite que la sangre rodee una obstrucción."
+		},
+		"axillary_trunk": {
+			"from": "La subclavia en la primera costilla; baja por la axila hasta el redondo mayor.",
+			"supplies": "Seis ramas, y luego la arteria braquial."
+		},
+		"thoracoacromial": {
+			"from": "La segunda porción de la arteria axilar; perfora la fascia clavipectoral y se divide enseguida en cuatro.",
+			"supplies": "Los músculos pectorales (ramas pectorales), el deltoides, el acromion y la clavícula."
+		},
+		"lateral_thoracic_a": {
+			"from": "La segunda porción de la arteria axilar; baja por el lado del tórax a lo largo del pectoral menor.",
+			"supplies": "El serrato anterior, los pectorales y el lado de la mama."
+		},
+		"subscapular_a": {
+			"from": "La tercera porción de la arteria axilar, la rama más grande; baja a lo largo del subescapular.",
+			"supplies": "El subescapular, la cara posterior de la escápula (arteria circunfleja escapular, a través del espacio triangular) y el dorsal ancho (arteria toracodorsal).",
+			"injury": "La arteria toracodorsal irriga el colgajo de dorsal ancho que se usa en la reconstrucción mamaria."
+		},
+		"circumflex_humeral": {
+			"from": "La tercera porción de la arteria axilar; rodean el cuello quirúrgico del húmero; la posterior es mayor y acompaña al nervio axilar.",
+			"supplies": "El deltoides, la articulación del hombro y la cabeza del húmero.",
+			"injury": "Se desgarran junto con el nervio axilar en las fracturas del cuello quirúrgico."
+		},
+		"suprascapular_a": {
+			"from": "El tronco tirocervical; va hacia atrás cruzando el cuello, pasa por encima del ligamento supraescapular (el nervio pasa por debajo) y llega a la cara posterior de la escápula.",
+			"supplies": "El supraespinoso, el infraespinoso y la articulación del hombro; forma parte de la anastomosis escapular."
+		},
+		"brachial": {
+			"from": "La arteria axilar, que cambia de nombre en el redondo mayor; baja por el lado interno del brazo con el nervio mediano, pasa por delante del codo bajo la aponeurosis bicipital y se divide a la altura del cuello del radio en las arterias radial y cubital.",
+			"supplies": "El brazo: el tríceps y la parte posterior del brazo (arteria braquial profunda), el bíceps y el braquial, el húmero y el codo (arterias colaterales).",
+			"injury": "El manguito de la presión arterial la comprime; su pulso se palpa en la cara interna del codo. Se lesiona en las fracturas supracondíleas de los niños: una mano fría, y contractura de Volkmann si pasa inadvertida."
+		},
+		"brachial_trunk": {
+			"from": "La arteria axilar; baja por la cara interna del brazo hasta el pliegue del codo.",
+			"supplies": "El brazo, y luego las arterias radial y cubital."
+		},
+		"deep_brachial": {
+			"from": "La arteria braquial cerca de su inicio; rodea en espiral la cara posterior del húmero por el surco del nervio radial, con el nervio radial.",
+			"supplies": "El tríceps y la parte posterior del brazo; termina en el codo como arterias colateral radial y colateral media."
+		},
+		"collateral_a": {
+			"from": "Las arterias braquial y braquial profunda por encima del codo; se encuentran con las ramas recurrentes que vienen de abajo.",
+			"supplies": "La articulación del codo y una derivación a su alrededor, para que el antebrazo conserve su riego con el codo flexionado."
+		},
+		"cephalic_v": {
+			"from": "El extremo externo de la red venosa dorsal de la mano; sube por el lado del pulgar del antebrazo, la cara externa del brazo y el surco entre el deltoides y el pectoral mayor, y se hunde por debajo de la clavícula hasta la vena axilar.",
+			"drains": "El lado externo de la mano, el antebrazo y el brazo.",
+			"injury": "Se usa para colocar cánulas en el antebrazo y para las fístulas de diálisis en la muñeca; por el surco deltopectoral entran los electrodos de los marcapasos."
+		},
+		"basilic_v": {
+			"from": "El extremo interno de la red venosa dorsal; sube por el lado del meñique del antebrazo y por la cara interna del brazo, perfora la fascia profunda a mitad de camino y se une a las venas braquiales para formar la vena axilar.",
+			"drains": "El lado interno de la mano, el antebrazo y el brazo.",
+			"injury": "La más grande y recta de las dos: se usa para los catéteres PICC (catéteres centrales de inserción periférica) y las fístulas del brazo."
+		},
+		"median_cubital": {
+			"from": "Una comunicación corta que cruza la cara anterior del codo de la vena cefálica a la basílica, apoyada sobre la aponeurosis bicipital.",
+			"drains": "Une los dos sistemas superficiales.",
+			"injury": "La vena de los análisis de sangre y las donaciones: grande, fija y separada de la arteria braquial por la aponeurosis."
+		},
+		"axillary_v": {
+			"from": "Las venas basílica y braquiales, que se unen en el redondo mayor; sube por la axila por el lado interno de la arteria y se convierte en la vena subclavia en la primera costilla.",
+			"drains": "Todo el brazo (recibe la vena cefálica cerca de su final) y el lado del tórax.",
+			"injury": "Marca el límite superior del vaciamiento de los ganglios linfáticos de la axila en la cirugía del cáncer de mama. Puede coagularse alrededor de catéteres y electrodos de marcapasos."
+		},
+		"brachial_v": {
+			"from": "Las venas radiales y cubitales, que se unen en el codo; dos venas, una a cada lado de la arteria braquial, que desembocan en la vena axilar.",
+			"drains": "La parte profunda del brazo."
+		},
+		"circumflex_humeral_v": {
+			"from": "Rodean el cuello del húmero con las arterias; desembocan en la vena axilar.",
+			"drains": "El hombro."
+		},
+		"subscapular_v": {
+			"from": "Acompaña a la arteria subescapular y sus ramas; desemboca en la vena axilar.",
+			"drains": "La cara posterior de la escápula y el dorsal ancho."
+		},
+		"lateral_thoracic_v": {
+			"from": "Baja por el lado del tórax; desemboca en la vena axilar.",
+			"drains": "El lado del tórax y la mama."
+		},
+		"suprascapular_v": {
+			"from": "Acompaña a la arteria supraescapular; desemboca en la vena yugular externa o en la subclavia.",
+			"drains": "La cara posterior de la escápula."
+		},
+		"radial": {
+			"from": "La rama terminal menor de la arteria braquial; baja por el lado del pulgar del antebrazo bajo el braquiorradial, pasa sobre la muñeca (donde se palpa el pulso), rodea por detrás bajo los tendones del pulgar a través de la tabaquera anatómica y entra en la palma entre los dos primeros metacarpianos para formar el arco palmar profundo.",
+			"supplies": "El lado del pulgar del antebrazo, la muñeca (ramas carpianas), el dorso de la mano (red carpiana dorsal) y la parte profunda de la palma (arco palmar profundo, con las arterias metacarpianas palmares).",
+			"injury": "El pulso habitual, que se palpa en la muñeca; la arteria que se usa para la gasometría arterial, el cateterismo cardíaco y las fístulas de diálisis. La prueba de Allen comprueba que la arteria cubital puede irrigar sola la mano antes de usar la radial."
+		},
+		"radial_trunk": {
+			"from": "La arteria braquial en el codo; baja por el lado del pulgar del antebrazo.",
+			"supplies": "El lado del pulgar del antebrazo, y luego la palma como arco palmar profundo."
+		},
+		"palmar_carpal_r": {
+			"from": "La arteria radial en la muñeca; cruza la cara anterior del carpo.",
+			"supplies": "La articulación de la muñeca; se encuentra con la rama carpiana palmar de la cubital."
+		},
+		"dorsal_carpal_arch": {
+			"from": "La arteria radial en la tabaquera anatómica, con ramas de las arterias cubital e interóseas; cruza el dorso de la muñeca.",
+			"supplies": "El dorso de la muñeca y, por las arterias metacarpianas dorsales, el dorso de los dedos."
+		},
+		"deep_palmar_arch": {
+			"from": "La arteria radial que entra en la palma, con la rama profunda de la cubital; un través de dedo más cerca de la muñeca que el arco superficial, sobre los metacarpianos, bajo los tendones flexores.",
+			"supplies": "Las arterias metacarpianas palmares, que se unen a las arterias digitales palmares comunes, y el pulgar y el índice (arterias principal del pulgar y radial del índice)."
+		},
+		"ulnar": {
+			"from": "La rama terminal mayor de la arteria braquial; baja en profundidad por el lado del meñique del antebrazo con el nervio cubital, pasa sobre la muñeca junto al pisiforme (canal de Guyon) y entra en la palma como arco palmar superficial.",
+			"supplies": "La parte profunda del antebrazo (arteria interósea común), la muñeca y la mayoría de los dedos (arco palmar superficial y arterias digitales palmares comunes y propias).",
+			"injury": "Se lesiona al usar el talón de la mano como martillo (síndrome del martillo hipotenar): la arteria se coagula y los dedos anular y meñique se vuelven fríos, pálidos y dolorosos."
+		},
+		"ulnar_trunk": {
+			"from": "La arteria braquial en el codo; baja por la cara interna del antebrazo.",
+			"supplies": "El antebrazo, y luego el arco palmar superficial."
+		},
+		"ulnar_recurrent": {
+			"from": "La arteria cubital justo por debajo del codo; vuelve hacia arriba hasta el lado interno de la articulación.",
+			"supplies": "El codo; se encuentra con las arterias colaterales cubitales."
+		},
+		"common_interosseous": {
+			"from": "La arteria cubital justo por debajo del codo, un tronco corto que se divide en las arterias interóseas anterior y posterior.",
+			"supplies": "La parte profunda del antebrazo, a ambos lados de la membrana interósea."
+		},
+		"post_interosseous": {
+			"from": "La arteria interósea común; pasa hacia atrás por encima del borde superior de la membrana interósea; su rama recurrente vuelve hacia arriba hasta el codo.",
+			"supplies": "Los músculos extensores del antebrazo."
+		},
+		"dorsal_carpal_u": {
+			"from": "La arteria cubital en la muñeca; rodea por detrás hasta la red carpiana dorsal.",
+			"supplies": "El dorso de la muñeca y el meñique."
+		},
+		"superficial_palmar_arch": {
+			"from": "La arteria cubital en la palma, completada por una rama de la radial; justo bajo la aponeurosis palmar, a la altura de la comisura del pulgar extendido.",
+			"supplies": "Tres arterias digitales palmares comunes hacia las comisuras, que se dividen en las arterias digitales propias a lo largo de los dedos.",
+			"injury": "Se corta en las heridas de la palma: un arco cortado sangra por ambos extremos, porque recibe sangre de los dos lados."
+		},
+		"digital_a_hand": {
+			"from": "Los arcos palmares (arterias digitales palmares, una a lo largo de cada lado de cada dedo) y la red carpiana dorsal (arterias metacarpianas dorsales y digitales dorsales).",
+			"supplies": "Los dedos: las palmares son el aporte principal y discurren junto a los nervios digitales.",
+			"injury": "Una de sus dos arterias digitales palmares basta para mantener vivo un dedo, por lo que los cirujanos que vuelven a unir un dedo amputado (reimplante) suturan al menos una."
+		},
+		"forearm_deep_v": {
+			"from": "Pares de venas (venae comitantes) junto a las arterias radial y cubital, desde los arcos venosos palmares hasta el codo, donde se unen en las venas braquiales.",
+			"drains": "La parte profunda del antebrazo y la mano."
+		},
+		"median_antebrachial_v": {
+			"from": "El plexo venoso palmar; sube por el centro de la cara anterior del antebrazo hasta la vena basílica o la vena mediana del codo.",
+			"drains": "La palma y la cara anterior del antebrazo."
+		},
+		"dorsal_venous_network": {
+			"from": "Las venas digitales dorsales, que se unen en el dorso de la mano en una red que se convierte en la vena cefálica en el lado del pulgar y en la vena basílica en el lado del meñique.",
+			"drains": "Los dedos y el dorso de la mano.",
+			"injury": "Un lugar habitual para una cánula: sus venas se ven con facilidad, pero se desplazan y se amoratan fácilmente."
+		},
+		"palmar_venous": {
+			"from": "Acompañan a los arcos arteriales palmares; nacen de las venas digitales palmares y desembocan en las venas radiales y cubitales.",
+			"drains": "La palma y los dedos."
+		},
+		"femoral": {
+			"from": "La arteria ilíaca externa, que cambia de nombre al pasar bajo el ligamento inguinal, en el punto medioinguinal (a medio camino entre la sínfisis del pubis y la punta anterior del hueso coxal); baja por el triángulo femoral (nervio, arteria, vena, de fuera adentro) y el conducto aductor, y atraviesa el hiato aductor para convertirse en la arteria poplítea.",
+			"supplies": "El muslo: la arteria femoral profunda (la mayoría de los músculos del muslo y el fémur), las arterias circunflejas femorales (cadera) y pequeñas ramas para la piel de la ingle y la parte baja del abdomen.",
+			"injury": "El pulso de la ingle; la arteria que se punciona para las angiografías y el cateterismo cardíaco. Se obstruye a menudo en el conducto aductor, sobre todo en los fumadores: dolor en la pantorrilla al caminar (claudicación)."
+		},
+		"femoral_trunk": {
+			"from": "La ilíaca externa bajo el ligamento inguinal; baja por el muslo hasta el hiato aductor.",
+			"supplies": "La arteria femoral profunda y el muslo; luego la arteria poplítea."
+		},
+		"deep_femoral": {
+			"from": "La cara posterior de la arteria femoral, 4 cm por debajo del ligamento; baja por detrás de ella entre el pectíneo y el aductor largo.",
+			"supplies": "La mayor parte del muslo: los aductores, los isquiotibiales (arterias perforantes) y el fémur, además de las circunflejas femorales.",
+			"injury": "Mantiene viva la pierna cuando la arteria femoral se obstruye más abajo; sangra mucho en las fracturas de la diáfisis del fémur."
+		},
+		"circumflex_femoral": {
+			"from": "La arteria femoral profunda (a veces la femoral); rodean el cuello del fémur: la medial, hacia atrás entre el pectíneo y el iliopsoas; la lateral, hacia fuera bajo el sartorio.",
+			"supplies": "La articulación de la cadera y la cabeza y el cuello del fémur (sobre todo la medial, por arterias retinaculares que suben por el cuello); la lateral irriga el cuádriceps y la rodilla (rama descendente).",
+			"injury": "Una fractura desplazada del cuello del fémur desgarra las arterias retinaculares y la cabeza puede morir (necrosis avascular), por eso en las personas mayores la cabeza a menudo se sustituye en lugar de fijarse con tornillos."
+		},
+		"perforating_a": {
+			"from": "La arteria femoral profunda; tres o cuatro ramas que perforan el aductor mayor cerca del fémur.",
+			"supplies": "Los isquiotibiales y la parte posterior del muslo, y la diáfisis del fémur."
+		},
+		"superficial_femoral_br": {
+			"from": "La arteria femoral justo por debajo del ligamento inguinal; pequeñas ramas que suben sobre el ligamento y van hacia dentro.",
+			"supplies": "La piel de la parte baja del abdomen (epigástrica superficial) y de la ingle y los genitales (arterias pudendas externas)."
+		},
+		"femoral_v": {
+			"from": "La vena poplítea, que cambia de nombre en el hiato aductor; sube por el conducto aductor por detrás de la arteria y por el triángulo femoral por su lado interno, y se convierte en la vena ilíaca externa bajo el ligamento inguinal. Recibe las venas femoral profunda y safena mayor.",
+			"drains": "Toda la pierna.",
+			"injury": "Una trombosis venosa profunda que llega hasta ella es la que con más probabilidad viaja a los pulmones. Se usa para vías centrales en las urgencias, justo por dentro del pulso femoral."
+		},
+		"deep_femoral_v": {
+			"from": "Las venas perforantes y circunflejas del muslo; desemboca en la vena femoral justo por debajo de la ingle.",
+			"drains": "La parte profunda del muslo."
+		},
+		"great_saphenous": {
+			"from": "El extremo interno del arco venoso dorsal del pie; pasa por delante del maléolo interno, sube por la cara interna de la pierna a un través de mano por detrás de la rótula y por la cara interna del muslo, y atraviesa el hiato safeno de la fascia hasta la vena femoral, 4 cm por debajo del ligamento inguinal.",
+			"drains": "La piel de la cara interna de la pierna y del muslo, la parte baja del abdomen y los genitales (a través de sus afluentes en la ingle).",
+			"injury": "La vena más larga del cuerpo, que se usa como injerto en los bypass coronarios. Cuando sus válvulas fallan aparecen varices. En el tobillo puede abrirse para un acceso de urgencia; el nervio safeno discurre a su lado."
+		},
+		"circumflex_femoral_v": {
+			"from": "Rodean el cuello del fémur con las arterias; desembocan en la vena femoral profunda o en la femoral.",
+			"drains": "La región de la cadera."
+		},
+		"external_pudendal_v": {
+			"from": "Los genitales y la ingle; desembocan en la vena safena mayor cerca de su final.",
+			"drains": "La piel de los genitales y de la parte baja del abdomen."
+		},
+		"superficial_epigastric_v": {
+			"from": "La parte baja de la pared abdominal; desemboca en la vena safena mayor en el hiato safeno.",
+			"drains": "La piel de la parte baja del abdomen; se comunica con las venas del tórax y, a través del ombligo, con el sistema porta."
+		},
+		"perforating_v": {
+			"from": "Venas cortas que atraviesan la fascia profunda desde las venas superficiales (sistemas de las safenas mayor y menor) hasta las venas profundas, con válvulas que solo permiten el flujo hacia dentro.",
+			"drains": "Sangre de las venas superficiales hacia las venas profundas.",
+			"injury": "Las perforantes que no cierran bien empujan la sangre hacia fuera y producen varices y úlceras en las piernas."
+		},
+		"popliteal_a": {
+			"from": "La arteria femoral, que cambia de nombre en el hiato aductor; baja recta por detrás de la rodilla como la estructura más profunda de la fosa poplítea (arteria, vena, nervio, de profundo a superficial) y se divide en el borde inferior del poplíteo en las arterias tibiales anterior y posterior.",
+			"supplies": "La articulación de la rodilla (cinco arterias geniculares) y los músculos de la pantorrilla (arterias surales).",
+			"injury": "Su pulso es difícil de palpar. Los aneurismas aquí son los más frecuentes de los miembros y pueden coagularse y cortar el riego de la parte inferior de la pierna. Se desgarra en las luxaciones de rodilla."
+		},
+		"genicular_a": {
+			"from": "La arteria poplítea: pares superior e inferior (medial y lateral) que rodean la rodilla, y la media, que entra en la articulación; se unen en una red sobre la rótula (anastomosis rotuliana), con la arteria genicular descendente, que viene de la femoral.",
+			"supplies": "La articulación de la rodilla, los ligamentos cruzados (genicular media) y la rótula; una derivación alrededor de la arteria poplítea cuando la rodilla está flexionada."
+		},
+		"anterior_tibial": {
+			"from": "La rama terminal menor de la arteria poplítea; pasa hacia delante por un hueco en la parte superior de la membrana interósea, baja por su cara anterior entre el tibial anterior y el extensor largo del dedo gordo, y pasa sobre el tobillo para convertirse en la arteria dorsal del pie.",
+			"supplies": "La cara anterior de la pierna (el compartimento extensor) y el tobillo.",
+			"injury": "Su compartimento (la cara anterior de la pierna) es el que con más frecuencia sufre un síndrome compartimental tras una fractura de tibia. El signo precoz es un dolor intenso, que empeora al estirar los dedos del pie; el pulso suele seguir palpándose."
+		},
+		"post_tibial": {
+			"from": "La rama terminal mayor de la arteria poplítea; baja por la parte posterior de la pantorrilla bajo el sóleo con el nervio tibial, pasa por detrás del maléolo interno entre los tendones flexores (con el nervio justo detrás) y se divide bajo el retináculo flexor en las arterias plantares medial y lateral.",
+			"supplies": "La parte posterior de la pantorrilla (y, por la arteria peronea, la parte externa de la pantorrilla), el talón (ramas calcáneas) y la planta.",
+			"injury": "Se palpa a medio camino entre el maléolo interno y el tendón de Aquiles; es uno de los dos pulsos del pie que se exploran en las personas con diabetes y en los fumadores."
+		},
+		"post_tibial_trunk": {
+			"from": "La arteria poplítea por debajo del poplíteo; baja por la pantorrilla hasta detrás del maléolo interno.",
+			"supplies": "La pantorrilla, y luego las arterias plantares."
+		},
+		"calcaneal_pt": {
+			"from": "La arteria tibial posterior justo por encima del tobillo; van hacia atrás hasta el talón.",
+			"supplies": "La almohadilla del talón y la piel del talón.",
+			"injury": "Cuando la arteria tibial posterior está enferma, una úlcera del talón cicatriza mal."
+		},
+		"fibular_a": {
+			"from": "La arteria tibial posterior justo por debajo de la rodilla; baja por la parte posterior de la pantorrilla cerca de la fíbula, bajo el flexor largo del dedo gordo, y termina en ramas calcáneas para la parte externa del talón.",
+			"supplies": "La parte externa de la pantorrilla (músculos peroneos, a través del tabique), la fíbula y la parte externa del talón; una rama perforante irriga la parte anterior del tobillo.",
+			"injury": "A menudo es la última arteria que queda abierta en la pierna de una persona con diabetes; el colgajo de fíbula para reconstruir la mandíbula se levanta sobre ella."
+		},
+		"dorsalis_pedis": {
+			"from": "La arteria tibial anterior, que cambia de nombre en el tobillo; pasa sobre el dorso del pie justo por fuera del tendón del extensor largo del dedo gordo y entre los dos primeros metatarsianos (arteria plantar profunda) para completar el arco plantar.",
+			"supplies": "El dorso del pie (arterias tarsiana lateral y arqueada, metatarsianas dorsales y digitales dorsales) y el arco plantar.",
+			"injury": "El otro pulso del pie, que se palpa en el dorso del pie junto al tendón del dedo gordo; en algunas personas sanas no se palpa en absoluto."
+		},
+		"dp_trunk": {
+			"from": "La tibial anterior en el tobillo; pasa sobre el dorso del pie.",
+			"supplies": "Da las arterias tarsiana lateral y arqueada, y luego se hunde en la planta."
+		},
+		"lateral_tarsal": {
+			"from": "La arteria dorsal del pie cerca del tobillo; va hacia fuera bajo el extensor corto de los dedos.",
+			"supplies": "Los huesos externos del tarso y el extensor corto de los dedos."
+		},
+		"arcuate_a": {
+			"from": "La arteria dorsal del pie en la base de los metatarsianos; se curva hacia fuera sobre ellos; sus arterias metatarsianas dorsales van hasta las comisuras de los dedos y se dividen en arterias digitales dorsales.",
+			"supplies": "El dorso del pie y el dorso de los dedos del pie."
+		},
+		"deep_plantar_a": {
+			"from": "El final de la arteria dorsal del pie; baja recta entre el primer y el segundo metatarsiano hasta la planta.",
+			"supplies": "Completa el arco plantar uniéndose a la arteria plantar lateral, e irriga el dedo gordo."
+		},
+		"plantar": {
+			"from": "La arteria tibial posterior, que se divide bajo el retináculo flexor por detrás del maléolo interno: la arteria plantar medial, a lo largo de la parte interna de la planta; la arteria plantar lateral, que cruza hacia el lado externo y luego vuelve curvándose hacia dentro como arco plantar, al que se une la arteria plantar profunda desde el dorso del pie.",
+			"supplies": "La planta y los dedos del pie: el arco plantar da arterias metatarsianas plantares que se dividen en las arterias digitales de los dedos del pie.",
+			"injury": "La planta recibe su sangre de la arteria tibial posterior, por lo que cuando esa arteria se obstruye (como ocurre a menudo en la diabetes), las úlceras de la planta cicatrizan mal."
+		},
+		"medial_plantar_a": {
+			"from": "La arteria tibial posterior bajo el retináculo flexor, la rama menor; recorre la parte interna de la planta bajo el abductor del dedo gordo.",
+			"supplies": "La parte interna de la planta y el dedo gordo."
+		},
+		"lateral_plantar_a": {
+			"from": "La arteria tibial posterior, la rama mayor; cruza en diagonal la planta hasta la base del quinto metatarsiano y luego se curva hacia dentro como arco plantar.",
+			"supplies": "La parte externa de la planta y los dedos pequeños; el arco plantar."
+		},
+		"plantar_arch": {
+			"from": "La arteria plantar lateral, que se curva a través de la base de los metatarsianos, completada por la arteria plantar profunda; cuatro arterias metatarsianas plantares van hacia delante, se comunican con las dorsales (ramas perforantes) y se dividen en las arterias digitales plantares comunes y propias.",
+			"supplies": "Los dedos del pie y la parte anterior de la planta."
+		},
+		"popliteal_v": {
+			"from": "Las venas tibiales anteriores y posteriores, que se unen en el borde inferior del poplíteo; sube por la fosa entre la arteria (profunda) y el nervio tibial (superficial) y se convierte en la vena femoral en el hiato aductor. Recibe la vena safena menor.",
+			"drains": "Toda la pierna por debajo de la rodilla.",
+			"injury": "Una de las venas profundas que se exploran con ecografía en busca de un coágulo (trombosis venosa profunda); un quiste de Baker puede comprimirla."
+		},
+		"small_saphenous": {
+			"from": "El extremo externo del arco venoso dorsal; pasa por detrás del maléolo externo, sube por la línea media de la pantorrilla con el nervio sural y perfora la fascia para terminar en la vena poplítea, detrás de la rodilla.",
+			"drains": "La piel de la parte externa del pie y de la parte posterior de la pantorrilla.",
+			"injury": "Cuando sus válvulas fallan aparecen varices en la parte posterior de la pantorrilla; el nervio sural, a su lado, corre peligro cuando se extirpa la vena."
+		},
+		"deep_leg_v": {
+			"from": "Pares de venas junto a las arterias tibial anterior, tibial posterior y peronea, que van desde el pie hasta unirse en la vena poplítea; tienen válvulas, y la bomba muscular de la pantorrilla las vacía al comprimirlas con cada paso.",
+			"drains": "La parte profunda de la pantorrilla y el pie.",
+			"injury": "Donde suele empezar la trombosis venosa profunda (en la pantorrilla, tras inmovilidad, cirugía o vuelos largos, o con la píldora anticonceptiva); los coágulos que crecen por encima de la rodilla pueden viajar a los pulmones."
+		},
+		"genicular_v": {
+			"from": "Rodean la rodilla con las arterias geniculares; desembocan en la vena poplítea.",
+			"drains": "La articulación de la rodilla."
+		},
+		"dorsal_venous_arch": {
+			"from": "Las venas digitales dorsales y metatarsianas de los dedos del pie, que se unen en un arco sobre los metatarsianos, en el dorso del pie; su extremo interno se convierte en la vena safena mayor y su extremo externo en la safena menor.",
+			"drains": "Los dedos del pie y el dorso del pie.",
+			"injury": "Se ve en el dorso del pie y se usa para colocar cánulas cuando fallan las venas del brazo."
+		},
+		"plantar_v": {
+			"from": "Las venas digitales y metatarsianas plantares forman un arco plantar profundo; luego las venas plantares medial y lateral pasan por detrás del maléolo interno y desembocan en las venas tibiales posteriores.",
+			"drains": "La planta.",
+			"injury": "El plexo venoso plantar es una bomba: se comprime con cada paso y empuja la sangre hacia arriba por la pierna, uno de los motivos por los que caminar ayuda a prevenir la trombosis venosa profunda."
+		}
+	}
+}

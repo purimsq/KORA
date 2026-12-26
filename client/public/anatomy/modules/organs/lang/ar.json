@@ -1,0 +1,798 @@
+{
+	"ui": {
+		"canvas_aria": "أعضاء ثلاثية الأبعاد. اسحب للتدوير، ومرّر أو اقرص للتكبير، وانقر على عضو لتحديده.",
+		"rail_aria": "أجهزة الأعضاء",
+		"loading_name": "الأعضاء",
+		"sub": "تعلّم كل عضو في الجسم",
+		"review_hint": "انقر على أي عضو لترى اسمه.",
+		"voice_title": "الأوامر الصوتية (V)، بالإنجليزية فقط. قل منطقة، مثل “head” أو “chest” أو “abdomen” أو “pelvis” أو “whole body”.",
+		"body": "الجسم",
+		"body_m": "ذكر",
+		"body_f": "أنثى",
+		"body_m_title": "أعضاء الذكر التناسلية والإحليل (G)",
+		"body_f_title": "أعضاء الأنثى التناسلية (G)",
+		"layer_2": "عميق",
+		"layer_1_title": "كل الأعضاء (L)",
+		"layer_2_title": "إخفاء الأعضاء الخارجية (الرئتين والكبد والمعدة والأمعاء الدقيقة والقولون) لرؤية ما خلفها (L)",
+		"xray_title": "انظر عبر الأعضاء وانقر على التي خلفها (X)",
+		"peel_title": "انقر على عضو لإخفائه ورؤية ما خلفه. Shift مع النقر يفعل الشيء نفسه.",
+		"bones_title": "إظهار الهيكل العظمي حول الأعضاء أو إخفاؤه (B)",
+		"view_hint_narrow": "التكبير يحرّك الكاميرا فقط؛ والأسئلة مستمرة. “عميق” يخفي الأعضاء الخارجية. الأشعة السينية تتيح لمس الأعضاء التي خلف غيرها. وضع التقشير يخفي العضو الذي تلمسه.",
+		"bones": "الأعضاء",
+		"set_names": "الرئيسية {n}",
+		"set_all": "الكل {n}",
+		"set_hint_names": "الأعضاء الـ{n} التي يطلب منك مقرر التشريح التمهيدي معرفتها، في خمسة أجهزة.",
+		"set_hint_all": "كل جزء في النموذج، {n} في المجموع: فصوص الرئتين والكبد، وأجزاء البلعوم والنخامية والقضيب، وعنق الرحم، وغيرها.",
+		"find_bone": "ابحث عن عضو",
+		"search_ph": "مثلًا: liver، trachea، adrenal",
+		"credit": "النماذج ثلاثية الأبعاد: {za}، بناءً على {bp} © The Database Center for Life Science، {cc}؛ أعضاء الحوض الأنثوية من {hra}، {ccby}. صنعه @samplesize_1.",
+		"what_all": "الانتقال إلى مجموعة “الكل”",
+		"what_names": "الانتقال إلى مجموعة “الرئيسية”",
+		"what_body": "الانتقال إلى جسم: {body}",
+		"ctx_bone": "هذا جزء من الهيكل العظمي، وليس عضوًا. في Bone Atlas العظام الـ206 كلها.",
+		"ctx_heart": "هذا القلب. ليس في هذا الأطلس؛ له Heart Atlas خاص.",
+		"ctx_muscle": "هذا الحجاب الحاجز، عضلة التنفس بين الصدر والبطن. تجده في Muscle Atlas.",
+		"ctx_other": "هذا ليس من الأعضاء.",
+		"thats_the_reveal": "هذا: {name}. انقر على العضو المضيء.",
+		"show_hidden": {
+			"one": "إظهار عضو مخفي واحد",
+			"two": "إظهار عضوين مخفيين",
+			"few": "إظهار {n} أعضاء مخفية",
+			"other": "إظهار الأعضاء المخفية ({n})"
+		},
+		"voice_listening": "أستمع… قل “head” أو “chest” أو “abdomen” أو “pelvis” أو “whole body” (بالإنجليزية)",
+		"study_meta": "{i} من {n} · ← → للتنقل، أو انقر على أي عضو",
+		"no_bones": "لا أعضاء في هذا الاختيار",
+		"reveal_eyebrow": "ها هو. انقر على العضو المضيء",
+		"whole_body": "كل الأجهزة",
+		"hint_study": "تنقّل بين الأعضاء بالأسهم أو انقر على أي عضو لترى اسمه وما يفعله. بلا نقاط.",
+		"hint_practice": "جد كل عضو. الأخطاء تعود بعد بضعة أسئلة حتى تصيبها.",
+		"hint_test": "كل عضو مرة واحدة، مع احتساب الوقت، وبلا مساعدة. تُحفظ أفضل نتيجة لك في هذا المتصفح.",
+		"hints_hint_on": "الأسماء تحمل أسماءها اليومية، مثل “Trachea (القصبة الهوائية)” و“Uterus (الرحم)”.",
+		"hints_hint_off": "الأسماء التشريحية وحدها، مثل “Trachea” و“Uterus”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>5</kbd> التكبير (مرة أخرى لليسار، ثم لليمين) · <kbd>Esc</kbd> إلغاء التحديد، ثم التصغير · <kbd>L</kbd> الأعضاء العميقة · <kbd>G</kbd> ذكر / أنثى · <kbd>V</kbd> الصوت · <kbd>H</kbd> التلميحات · <kbd>X</kbd> الأشعة السينية · <kbd>B</kbd> العظام · <kbd>C</kbd> عرض نظيف · <kbd>R</kbd> إعادة العرض",
+		"peel_on": "وضع التقشير مفعّل: النقر على عضو يخفيه.",
+		"layer_toast": [
+			"الطبقات: كل الأعضاء",
+			"الطبقات: الأعضاء العميقة فقط"
+		],
+		"body_toast": [
+			"جسم ذكر",
+			"جسم أنثى"
+		]
+	},
+	"units": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (الجدار بين فتحتي الأنف)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (قرينات الأنف)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (الخلايا الهوائية الغربالية)",
+			"Ethmoid cells"
+		],
+		"nasopharynx": [
+			"Nasopharynx"
+		],
+		"oropharynx": [
+			"Oropharynx"
+		],
+		"laryngopharynx": [
+			"Laryngopharynx (البلعوم السفلي)",
+			"Laryngopharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (تفاحة آدم)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (القصبة الهوائية)",
+			"Trachea"
+		],
+		"main_bronchus_r": [
+			"Right main bronchus"
+		],
+		"main_bronchus_l": [
+			"Left main bronchus"
+		],
+		"lobar_bronchi": [
+			"Lobar bronchi (القصبات الثانوية)",
+			"Lobar bronchi"
+		],
+		"segmental_bronchi": [
+			"Segmental bronchi (القصبات الثالثية)",
+			"Segmental bronchi"
+		],
+		"lung_r_sup": [
+			"Superior lobe of right lung"
+		],
+		"lung_r_mid": [
+			"Middle lobe of right lung"
+		],
+		"lung_r_inf": [
+			"Inferior lobe of right lung"
+		],
+		"lung_l_sup": [
+			"Superior lobe of left lung"
+		],
+		"lung_l_inf": [
+			"Inferior lobe of left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (المريء)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (الزائدة الدودية)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (مع الأعور)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver_right": [
+			"Right lobe of liver"
+		],
+		"liver_left": [
+			"Left lobe of liver"
+		],
+		"liver_quadrate": [
+			"Quadrate lobe of liver"
+		],
+		"liver_caudate": [
+			"Caudate lobe of liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (القناة الصفراوية المشتركة)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"renal_pelvis_r": [
+			"Right renal pelvis"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"renal_pelvis_l": [
+			"Left renal pelvis"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (الخصيتان)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (الأسهر)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (الحويصلات المنوية)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"corpus_cavernosum": [
+			"Corpus cavernosum"
+		],
+		"corpus_spongiosum": [
+			"Corpus spongiosum"
+		],
+		"glans": [
+			"Glans penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (قناتا فالوب)",
+			"Uterine tubes"
+		],
+		"uterus_body": [
+			"Body of uterus"
+		],
+		"cervix": [
+			"Cervix (عنق الرحم)",
+			"Cervix of uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"adenohypophysis": [
+			"Anterior pituitary (الفص الأمامي للنخامية)",
+			"Adenohypophysis"
+		],
+		"neurohypophysis": [
+			"Posterior pituitary (الفص الخلفي للنخامية)",
+			"Neurohypophysis"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroid_sup": [
+			"Superior parathyroid glands"
+		],
+		"parathyroid_inf": [
+			"Inferior parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (الغدتان الكظريتان)",
+			"Suprarenal glands"
+		]
+	},
+	"groups": {
+		"nasal_cavity": [
+			"Nasal cavity"
+		],
+		"nasal_septum": [
+			"Nasal septum (الجدار بين فتحتي الأنف)",
+			"Nasal septum"
+		],
+		"conchae": [
+			"Inferior nasal conchae (قرينات الأنف)",
+			"Inferior nasal conchae"
+		],
+		"frontal_sinus": [
+			"Frontal sinus"
+		],
+		"sphenoid_sinus": [
+			"Sphenoid sinus"
+		],
+		"ethmoid_cells": [
+			"Ethmoid sinuses (الخلايا الهوائية الغربالية)",
+			"Ethmoid cells"
+		],
+		"pharynx": [
+			"Pharynx (الحلق)",
+			"Pharynx"
+		],
+		"epiglottis": [
+			"Epiglottis"
+		],
+		"thyroid_cartilage": [
+			"Thyroid cartilage (تفاحة آدم)",
+			"Thyroid cartilage"
+		],
+		"cricoid_cartilage": [
+			"Cricoid cartilage"
+		],
+		"arytenoid_cartilages": [
+			"Arytenoid cartilages"
+		],
+		"trachea": [
+			"Trachea (القصبة الهوائية)",
+			"Trachea"
+		],
+		"bronchi": [
+			"Bronchi (الشجرة القصبية)",
+			"Bronchi"
+		],
+		"lung_r": [
+			"Right lung"
+		],
+		"lung_l": [
+			"Left lung"
+		],
+		"tongue": [
+			"Tongue"
+		],
+		"soft_palate": [
+			"Soft palate"
+		],
+		"uvula": [
+			"Uvula"
+		],
+		"oesophagus": [
+			"Esophagus (المريء)",
+			"Esophagus"
+		],
+		"stomach": [
+			"Stomach"
+		],
+		"duodenum": [
+			"Duodenum"
+		],
+		"jejunum": [
+			"Jejunum"
+		],
+		"ileum": [
+			"Ileum"
+		],
+		"appendix": [
+			"Appendix (الزائدة الدودية)",
+			"Vermiform appendix"
+		],
+		"ascending_colon": [
+			"Ascending colon (مع الأعور)",
+			"Ascending colon"
+		],
+		"transverse_colon": [
+			"Transverse colon"
+		],
+		"descending_colon": [
+			"Descending colon"
+		],
+		"sigmoid_colon": [
+			"Sigmoid colon"
+		],
+		"rectum": [
+			"Rectum"
+		],
+		"parotid": [
+			"Parotid glands"
+		],
+		"submandibular": [
+			"Submandibular glands"
+		],
+		"sublingual": [
+			"Sublingual glands"
+		],
+		"liver": [
+			"Liver"
+		],
+		"gallbladder": [
+			"Gallbladder"
+		],
+		"bile_duct": [
+			"Bile duct (القناة الصفراوية المشتركة)",
+			"Bile duct"
+		],
+		"pancreas": [
+			"Pancreas"
+		],
+		"kidney_r": [
+			"Right kidney"
+		],
+		"kidney_l": [
+			"Left kidney"
+		],
+		"ureters": [
+			"Ureters"
+		],
+		"bladder": [
+			"Urinary bladder"
+		],
+		"urethra": [
+			"Urethra"
+		],
+		"testes": [
+			"Testes (الخصيتان)",
+			"Testes"
+		],
+		"epididymis": [
+			"Epididymis"
+		],
+		"ductus_deferens": [
+			"Ductus deferens (الأسهر)",
+			"Ductus deferens"
+		],
+		"seminal_vesicles": [
+			"Seminal vesicles (الحويصلات المنوية)",
+			"Seminal glands"
+		],
+		"prostate": [
+			"Prostate"
+		],
+		"penis": [
+			"Penis"
+		],
+		"ovaries": [
+			"Ovaries"
+		],
+		"uterine_tubes": [
+			"Uterine tubes (قناتا فالوب)",
+			"Uterine tubes"
+		],
+		"uterus": [
+			"Uterus (الرحم)",
+			"Uterus"
+		],
+		"vagina": [
+			"Vagina"
+		],
+		"hypothalamus": [
+			"Hypothalamus"
+		],
+		"pituitary": [
+			"Pituitary gland (الغدة النخامية)",
+			"Pituitary gland"
+		],
+		"pineal": [
+			"Pineal gland"
+		],
+		"thyroid": [
+			"Thyroid gland"
+		],
+		"parathyroids": [
+			"Parathyroid glands"
+		],
+		"thymus": [
+			"Thymus"
+		],
+		"adrenals": [
+			"Adrenal glands (الغدتان الكظريتان)",
+			"Suprarenal glands"
+		]
+	},
+	"regions": {
+		"respiratory": "الجهاز التنفسي",
+		"digestive": "الجهاز الهضمي",
+		"urinary": "الجهاز البولي",
+		"reproductive": "الجهاز التناسلي",
+		"endocrine": "جهاز الغدد الصماء"
+	},
+	"subs": {
+		"nose": "الأنف والجيوب",
+		"pharynx": "البلعوم",
+		"larynx": "الحنجرة",
+		"airways": "القصبة الهوائية والقصبات",
+		"lungs": "الرئتان",
+		"mouth": "الفم",
+		"oesophagus": "البلعوم والمريء",
+		"stomach": "المعدة",
+		"small": "الأمعاء الدقيقة",
+		"large": "الأمعاء الغليظة",
+		"accessory": "الأعضاء الملحقة",
+		"kidneys": "الكليتان",
+		"ureters": "الحالبان",
+		"bladder": "المثانة والإحليل",
+		"testes": "الخصيتان والقنوات",
+		"male_glands": "البروستاتا والحويصلات المنوية",
+		"penis": "القضيب",
+		"ovaries": "المبيضان وقناتا فالوب",
+		"uterus": "الرحم والمهبل",
+		"brain_glands": "الدماغ",
+		"neck_glands": "العنق والصدر",
+		"abdominal_glands": "البطن والحوض"
+	},
+	"tips": {},
+	"context": {},
+	"notes": {
+		"nasal_cavity": {
+			"does": "تُدفئ الهواء الذي تستنشقه وترطّبه وتنقّيه، وتحمل مستقبلات الشمّ في سقفها."
+		},
+		"nasal_septum": {
+			"does": "يقسم nasal cavity إلى نصفين أيسر وأيمن؛ وهو من غضروف في الأمام، ومن عظم في الخلف."
+		},
+		"conchae": {
+			"does": "رفوف عظمية ملتفّة تجعل الهواء الداخل يدوّم، فيلامس مساحة أكبر من البطانة الدافئة الرطبة."
+		},
+		"frontal_sinus": {
+			"does": "جيب هوائي في عظم الجبهة يساعد على تخفيف وزن الجمجمة؛ ويُصرِّف إلى nasal cavity."
+		},
+		"sphenoid_sinus": {
+			"does": "جيب هوائي في العمق خلف الأنف، تحت pituitary gland مباشرة؛ ويُصرِّف إلى nasal cavity."
+		},
+		"ethmoid_cells": {
+			"does": "مجموعة من الجيوب الهوائية الصغيرة كأقراص خلايا النحل بين العينين، تُصرِّف إلى nasal cavity."
+		},
+		"pharynx": {
+			"does": "أنبوب عضلي ينقل الهواء إلى الحنجرة والطعام إلى المريء."
+		},
+		"nasopharynx": {
+			"does": "الجزء العلوي من الحلق، خلف الأنف؛ لا يمرّ منه إلا الهواء. وتنفتح هنا القناتان المؤدّيتان إلى الأذنين الوسطيين (Eustachian tubes)."
+		},
+		"oropharynx": {
+			"does": "الجزء الأوسط من الحلق، خلف الفم؛ يمرّ منه الهواء والطعام كلاهما."
+		},
+		"laryngopharynx": {
+			"does": "الجزء السفلي من الحلق، حيث يدخل الهواء إلى الحنجرة ويدخل الطعام إلى المريء."
+		},
+		"epiglottis": {
+			"does": "لسان على شكل ورقة ينطوي فوق مجرى الهواء عند البلع، فينزل الطعام في المريء."
+		},
+		"thyroid_cartilage": {
+			"does": "أكبر غضاريف الحنجرة (صندوق الصوت)؛ يحمي الحبلين الصوتيين، وحافّته الأمامية البارزة هي تفاحة آدم."
+		},
+		"cricoid_cartilage": {
+			"does": "حلقة من الغضروف عند قاعدة الحنجرة؛ وهي الحلقة الغضروفية الكاملة الوحيدة في مجرى الهواء."
+		},
+		"arytenoid_cartilages": {
+			"does": "هرمان صغيران من الغضروف فوق cricoid cartilage؛ يتّصل بهما الحبلان الصوتيان، ويدوران ليفتحا الفجوة بين الحبلين ويغلقاها."
+		},
+		"trachea": {
+			"does": "تنقل الهواء من الحنجرة إلى القصبات؛ وتُبقيها مفتوحةً حلقاتٌ غضروفية على شكل حرف C."
+		},
+		"bronchi": {
+			"does": "مجاري الهواء المتفرّعة التي تنقل الهواء إلى داخل الرئتين: قصبتان رئيسيتان، ثم lobar bronchi وsegmental bronchi، وصولًا إلى القُصيبات الدقيقة."
+		},
+		"main_bronchus_r": {
+			"does": "تنقل الهواء إلى الرئة اليمنى. وهي أعرض وأقصر وأقرب إلى الوضع العمودي من اليسرى، ولذلك تعلق فيها الأجسام المستنشَقة أكثر."
+		},
+		"main_bronchus_l": {
+			"does": "تنقل الهواء إلى الرئة اليسرى. وهي أطول وأضيق وأقرب إلى الوضع الأفقي من اليمنى، وتمرّ تحت aortic arch."
+		},
+		"lobar_bronchi": {
+			"does": "قصبة لكل فصّ من فصوص الرئة: ثلاث في اليمنى، واثنتان في اليسرى."
+		},
+		"segmental_bronchi": {
+			"does": "قصبة لكل قطعة قصبية رئوية (bronchopulmonary segment): عشر في الرئة اليمنى، ومن ثمانٍ إلى عشر في اليسرى."
+		},
+		"bile_duct": {
+			"does": "تنقل الصفراء من الكبد والمرارة إلى duodenum؛ وقرب نهايتها تتّحد عادةً مع pancreatic duct."
+		},
+		"ductus_deferens": {
+			"does": "أنبوب عضلي ينقل الحيوانات المنوية من epididymis صعودًا عبر منطقة الأُربية ثم نزولًا خلف المثانة إلى ejaculatory duct."
+		},
+		"lung_r": {
+			"does": "تُدخل الأكسجين إلى الدم وتُخرج ثاني أكسيد الكربون (تبادل الغازات). والرئة اليمنى لها ثلاثة فصوص، وهي أكبر من اليسرى."
+		},
+		"lung_l": {
+			"does": "تُدخل الأكسجين إلى الدم وتُخرج ثاني أكسيد الكربون (تبادل الغازات). والرئة اليسرى لها فصّان وثلمة تفسح مكانًا للقلب."
+		},
+		"lung_r_sup": {
+			"does": "الفصّ العلوي من الرئة اليمنى."
+		},
+		"lung_r_mid": {
+			"does": "الفصّ الأوسط الصغير، ولا يوجد إلا في اليمنى؛ فالرئة اليسرى ليس فيها فصّ أوسط."
+		},
+		"lung_r_inf": {
+			"does": "أدنى فصوص الرئة اليمنى وأكبرها، ويستقرّ على الحجاب الحاجز."
+		},
+		"lung_l_sup": {
+			"does": "الفصّ العلوي من الرئة اليسرى؛ وطرفه السفلي الشبيه باللسان (lingula) ينحني تحت الثلمة المخصّصة للقلب."
+		},
+		"lung_l_inf": {
+			"does": "أدنى فصوص الرئة اليسرى، ويستقرّ على الحجاب الحاجز."
+		},
+		"tongue": {
+			"does": "يحرّك الطعام للمضغ والبلع، ويساعد على تشكيل الكلام، ويحمل معظم براعم التذوّق."
+		},
+		"soft_palate": {
+			"does": "الجزء الخلفي الليّن من سقف الفم؛ يرتفع عند البلع ليسدّ ممرّ الأنف."
+		},
+		"uvula": {
+			"does": "الفصّ الصغير المتدلّي من soft palate؛ يساعد على سدّ ممرّ الأنف عند البلع."
+		},
+		"oesophagus": {
+			"does": "أنبوب عضلي يعصر الطعام المبلوع نزولًا من الحلق إلى المعدة في نحو عشر ثوانٍ."
+		},
+		"stomach": {
+			"does": "كيس مطّاط يخضّ الطعام بالحمض والإنزيمات، فيحوّل الوجبة إلى كيموس سائل."
+		},
+		"duodenum": {
+			"does": "الجزء الأول من الأمعاء الدقيقة، وهو على شكل حرف C؛ وتصبّ فيه الصفراء والعصارة البنكرياسية."
+		},
+		"jejunum": {
+			"does": "الجزء الأوسط من الأمعاء الدقيقة، حيث تُمتصّ معظم المغذّيات."
+		},
+		"ileum": {
+			"does": "الجزء الأخير والأطول من الأمعاء الدقيقة؛ يمتصّ فيتامين B12 والأملاح الصفراوية، ثم يصبّ في cecum."
+		},
+		"appendix": {
+			"does": "جيب بحجم الإصبع يتفرّع من cecum، غني بالنسيج المناعي؛ ويُسمّى التهابه التهاب الزائدة الدودية."
+		},
+		"ascending_colon": {
+			"does": "ينقل الفضلات صعودًا على الجانب الأيمن من البطن بدءًا من cecum، وهو أول جزء من الأمعاء الغليظة، حيث تصبّ الأمعاء الدقيقة."
+		},
+		"transverse_colon": {
+			"does": "يعبر البطن من اليمين إلى اليسار تحت المعدة؛ ويمتصّ الماء والملح من الفضلات."
+		},
+		"descending_colon": {
+			"does": "يمتدّ نزولًا على الجانب الأيسر من البطن، ويخزّن البراز بينما يتماسك."
+		},
+		"sigmoid_colon": {
+			"does": "الانعطاف الأخير من القولون، وهو على شكل حرف S، ويؤدي إلى rectum."
+		},
+		"rectum": {
+			"does": "يحتفظ بالبراز إلى أن يحين التبرّز؛ وحين يتمدّد تشعر بالحاجة إلى إفراغه."
+		},
+		"parotid": {
+			"does": "أكبر الغدد اللعابية، أمام الأذنين؛ تصنع لعابًا مائيًا غنيًا بالأميليز."
+		},
+		"submandibular": {
+			"does": "غدد لعابية تحت الفك؛ تنتج معظم اللعاب في وقت الراحة."
+		},
+		"sublingual": {
+			"does": "أصغر الغدد اللعابية الرئيسية، تحت اللسان؛ ولعابها مخاطي في معظمه."
+		},
+		"liver": {
+			"does": "يعالج المغذّيات الممتصّة، ويزيل السموم من الدم، ويخزّن الغليكوجين، ويصنع الصفراء."
+		},
+		"liver_right": {
+			"does": "الفصّ الأيمن الكبير؛ ويشكّل معظم حجم الكبد."
+		},
+		"liver_left": {
+			"does": "الفصّ الأيسر الأصغر، يمتدّ عبر البطن ليستقرّ فوق المعدة."
+		},
+		"liver_quadrate": {
+			"does": "فصّ مربّع صغير على السطح السفلي، بجانب المرارة."
+		},
+		"liver_caudate": {
+			"does": "فصّ صغير على الوجه الخلفي من الكبد، بجانب inferior vena cava."
+		},
+		"gallbladder": {
+			"does": "تخزّن الصفراء الآتية من الكبد وتركّزها، وتطلقها في duodenum بعد وجبة دسمة."
+		},
+		"pancreas": {
+			"does": "يصنع إنزيمات هضمية للأمعاء الدقيقة، والإنسولين والغلوكاغون لضبط سكر الدم."
+		},
+		"kidney_r": {
+			"does": "تصفّي الدم لتصنع البول، فتوازن الماء والأملاح والحمض؛ وتصنع أيضًا هرمونات لضغط الدم ولكريات الدم الحمراء. وتقع أخفض قليلًا من اليسرى، تحت الكبد."
+		},
+		"kidney_l": {
+			"does": "تصفّي الدم لتصنع البول، فتوازن الماء والأملاح والحمض؛ وتصنع أيضًا هرمونات لضغط الدم ولكريات الدم الحمراء. وتقع أعلى قليلًا من اليمنى، قرب الطحال."
+		},
+		"renal_pelvis_r": {
+			"does": "القمع الذي داخل الكلية، يجمع البول ويقوده إلى الحالب."
+		},
+		"renal_pelvis_l": {
+			"does": "القمع الذي داخل الكلية، يجمع البول ويقوده إلى الحالب."
+		},
+		"ureters": {
+			"does": "أنبوبان عضليان يعصران البول من كل كلية نزولًا إلى المثانة."
+		},
+		"bladder": {
+			"does": "كيس عضلي مطّاط يخزّن البول، نحو نصف لتر، إلى أن تفرغه."
+		},
+		"urethra": {
+			"does": "ينقل البول إلى خارج المثانة؛ وعند الذكور ينقل أيضًا السائل المنوي."
+		},
+		"testes": {
+			"does": "تصنعان الحيوانات المنوية وهرمون التستوستيرون. وتتدلّيان في كيس الصفن لتبقيا أبرد قليلًا من الجسم."
+		},
+		"epididymis": {
+			"does": "أنبوب ملتفّ على الوجه الخلفي من كل خصية، تنضج فيه الحيوانات المنوية وتُخزَّن."
+		},
+		"seminal_vesicles": {
+			"does": "تصنع معظم السائل في المني، وهو غني بالفركتوز لتغذية الحيوانات المنوية."
+		},
+		"prostate": {
+			"does": "غدة بحجم حبة الجوز تحت المثانة، تضيف إلى المني سائلًا حليبيًا؛ ويمرّ الإحليل عبرها."
+		},
+		"penis": {
+			"does": "يوصل المني والبول؛ وتمتلئ ثلاث أسطوانات من النسيج الإسفنجي بالدم لحدوث الانتصاب."
+		},
+		"corpus_cavernosum": {
+			"does": "أسطوانتان إسفنجيتان على امتداد الجهة العلوية من القضيب، تمتلئان بالدم أثناء الانتصاب."
+		},
+		"corpus_spongiosum": {
+			"does": "الأسطوانة الإسفنجية على امتداد الجهة السفلية من القضيب، حول الإحليل؛ وتُبقي الإحليل مفتوحًا أثناء الانتصاب."
+		},
+		"glans": {
+			"does": "رأس القضيب الحسّاس، وهو الطرف المتّسع من corpus spongiosum."
+		},
+		"ovaries": {
+			"does": "يخزّنان البويضات، ويطلقان بويضة واحدة نحو مرة كل شهر، ويصنعان الإستروجين والبروجسترون."
+		},
+		"uterine_tubes": {
+			"does": "تلتقطان البويضة التي يطلقها المبيض وتنقلانها إلى الرحم؛ ويحدث الإخصاب عادةً في القناة."
+		},
+		"uterus": {
+			"does": "فيه تنغرس البويضة المخصّبة وينمو الجنين؛ وينقبض جداره العضلي أثناء المخاض."
+		},
+		"uterus_body": {
+			"does": "الجزء الرئيسي من الرحم، وفي أعلاه fundus المقبّب؛ وتنسلخ بطانته في كل دورة شهرية."
+		},
+		"cervix": {
+			"does": "العنق الضيّق للرحم الذي ينفتح على المهبل؛ ويتّسع أثناء الولادة."
+		},
+		"vagina": {
+			"does": "القناة العضلية الممتدّة من عنق الرحم إلى الخارج: قناة الولادة، وممرّ دم الحيض."
+		},
+		"hypothalamus": {
+			"does": "مركز التحكّم في الدماغ بالهرمونات والجوع والعطش والحرارة؛ ويوجّه pituitary gland."
+		},
+		"pituitary": {
+			"does": "“سيدة الغدد” تحت الدماغ؛ تتحكّم هرموناتها في الغدة الدرقية والغدتين الكظريتين والخصيتين أو المبيضين، وفي النمو وتوازن الماء."
+		},
+		"adenohypophysis": {
+			"does": "الفصّ الأمامي: يصنع هرمون النمو والبرولاكتين والهرمونات التي تتحكّم في الغدة الدرقية والغدتين الكظريتين، والخصيتين أو المبيضين."
+		},
+		"neurohypophysis": {
+			"does": "الفصّ الخلفي: يفرز الأوكسيتوسين والهرمون المضاد لإدرار البول (الفازوبريسين)، وكلاهما يُصنع في hypothalamus."
+		},
+		"pineal": {
+			"does": "تصنع الميلاتونين، الذي يساعد على ضبط دورة النوم واليقظة؛ وتقع في عمق الدماغ."
+		},
+		"thyroid": {
+			"does": "غدة على شكل فراشة على مقدمة القصبة الهوائية؛ تحدّد هرموناتها معدّل الأيض في الجسم."
+		},
+		"parathyroids": {
+			"does": "عادةً أربع غدد بحجم حبة البازلاء على الوجه الخلفي من الغدة الدرقية؛ ويرفع هرمونها مستوى الكالسيوم في الدم."
+		},
+		"parathyroid_sup": {
+			"does": "الزوج العلوي، على الوجه الخلفي من فصّي الغدة الدرقية."
+		},
+		"parathyroid_inf": {
+			"does": "الزوج السفلي، قرب أسفل فصّي الغدة الدرقية."
+		},
+		"thymus": {
+			"does": "فيها تنضج الخلايا التائية (T cells) في الجهاز المناعي، خلف عظم القص. وهي كبيرة عند الأطفال، وتنكمش بعد البلوغ."
+		},
+		"adrenals": {
+			"does": "تصنعان الكورتيزول والألدوستيرون والأدرينالين؛ وتقع واحدة فوق كل كلية."
+		}
+	}
+}

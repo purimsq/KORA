@@ -21,9 +21,9 @@ export function FontSelector({ selectedFont, onFontChange }: FontSelectorProps) 
   return (
     <div className="space-y-4" data-testid="font-selector">
       <div>
-        <Label className="text-base font-medium">Article Font</Label>
+        <Label className="text-base font-medium">Interface Font</Label>
         <p className="text-sm text-muted-foreground mt-1">
-          Choose your preferred reading font
+          Choose your preferred typography
         </p>
       </div>
 

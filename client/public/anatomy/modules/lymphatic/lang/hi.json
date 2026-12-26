@@ -1,0 +1,1598 @@
+{
+	"ui": {
+		"canvas_aria": "3D लसीका तंत्र। घुमाने के लिए खींचें, ज़ूम के लिए स्क्रॉल करें या पिंच करें, चुनने के लिए किसी node समूह पर क्लिक करें।",
+		"loading_name": "लसीका तंत्र",
+		"sub": "शरीर की lymph nodes सीखें",
+		"review_hint": "नाम देखने के लिए किसी भी node या अंग पर क्लिक करें।",
+		"voice_title": "आवाज़ से आदेश (V), सिर्फ़ अंग्रेज़ी में। कोई क्षेत्र बोलें, जैसे “neck”, “left armpit”, “abdomen” या “whole body”।",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "सब कुछ",
+		"layer_2_title": "",
+		"xray_title": "हर चीज़ के आर-पार देखें और नीचे वाली node पर क्लिक करें (X)",
+		"peel_title": "किसी node समूह पर क्लिक करके उसे छिपाएँ और देखें कि उसके नीचे क्या है। Shift-क्लिक भी यही करता है।",
+		"bones_btn": "ढाँचा",
+		"bones_title": "वह कंकाल, अंग और वाहिकाएँ दिखाएँ या छिपाएँ जिनके बीच nodes हैं (B)",
+		"view_hint_narrow": "ज़ूम सिर्फ़ कैमरा हिलाता है; क्विज़ चलता रहता है। एक्स-रे से आप आगे की किसी भी चीज़ के आर-पार node छू सकते हैं। छिपाने वाला मोड छुई गई node को छिपाता है।",
+		"bones": "लसीका",
+		"set_names": "मुख्य 37",
+		"set_all": "सभी 109",
+		"set_hint_names": "वे 37 हिस्से जिन्हें एनाटॉमी कोर्स नाम से पढ़ाते हैं: तिल्ली, thymus और टॉन्सिल, thoracic duct और cisterna chyli, और गर्दन, बगल, छाती, पेट, श्रोणि और ग्रोइन के node समूह। समूह का कोई भी सदस्य उस समूह के लिए माना जाता है।",
+		"set_hint_all": "मॉडल का हर node समूह, अंग और duct, कुल 109, एक-एक करके पूछे जाते हैं।",
+		"find_bone": "कोई node समूह खोजें",
+		"search_ph": "जैसे axillary, inguinal, spleen",
+		"what_all": "सभी 109 पर जाने",
+		"what_names": "मुख्य 37 पर जाने",
+		"ctx_organ": "यह {name} है, ढाँचे का हिस्सा। इसके पास वाली nodes लसीका हैं।",
+		"ctx_other": "यह लसीका तंत्र का हिस्सा नहीं है।",
+		"thats_the_reveal": "यह {name} है। चमकते हिस्से पर क्लिक करें।",
+		"zoom_axilla": "बगल",
+		"zoom_elbow": "बाँह और कोहनी",
+		"zoom_groin": "ग्रोइन",
+		"zoom_knee": "घुटना और पैर",
+		"zoom_face": "सिर",
+		"zoom_organs": "अंग और नलिकाएँ",
+		"one_axilla": [
+			"बाईं बगल",
+			"दाईं बगल"
+		],
+		"one_elbow": [
+			"बाईं बाँह और कोहनी",
+			"दाईं बाँह और कोहनी"
+		],
+		"one_groin": [
+			"बायाँ ग्रोइन",
+			"दायाँ ग्रोइन"
+		],
+		"one_knee": [
+			"बायाँ घुटना और पैर",
+			"दायाँ घुटना और पैर"
+		],
+		"voice_listening": "सुन रहा है… बोलें “neck”, “left armpit”, “abdomen”, “whole body”",
+		"study_meta": "{n} में से {i} · आगे-पीछे जाने के लिए ← →, किसी भी node पर क्लिक करें, हटाने के लिए Esc",
+		"peek_meta": "मुख्य सेट में नहीं: इस पर क्विज़ के लिए लसीका को सभी 109 पर करें · सूची पर लौटने के लिए ← →",
+		"no_bones": "इस चयन में कुछ नहीं",
+		"reveal_eyebrow": "यह रहा। चमकते हिस्से पर क्लिक करें",
+		"hint_study": "तीरों से हर node समूह पर जाएँ या किसी पर भी क्लिक करके उसका नाम देखें, उसमें क्या आता है और उसकी लसीका आगे कहाँ जाती है। Esc चयन हटाता है। कोई स्कोर नहीं।",
+		"hint_practice": "हर node समूह ढूँढें। गलतियाँ कुछ सवालों बाद तब तक लौटती हैं जब तक आप उन्हें सही न कर लें। Nodes छोटी हैं: थोड़ा बगल में क्लिक करने पर भी लग जाती हैं। गहरी nodes ढाँचे के पीछे हैं: एक्स-रे लें या ढाँचा छिपाएँ (B)।",
+		"hint_test": "हर node समूह एक बार, समय के साथ, बिना मदद के। आपका सबसे अच्छा स्कोर इस ब्राउज़र में सहेजा जाता है।",
+		"hints_hint_on": "नाम बताते हैं कि nodes कहाँ हैं और उनमें कहाँ से लसीका आती है, जैसे “Jugulodigastric node (टॉन्सिल की node, जबड़े के कोण के नीचे)”।",
+		"hints_hint_off": "सिर्फ़ शारीरिक नाम, जैसे “Jugulodigastric node” और “Superficial inguinal nodes”।",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> ज़ूम (दोबारा दबाने पर बायाँ, फिर दायाँ) · <kbd>Esc</kbd> चयन हटाएँ, फिर ज़ूम आउट · <kbd>V</kbd> आवाज़ से आदेश · <kbd>H</kbd> संकेत · <kbd>X</kbd> एक्स-रे · <kbd>B</kbd> हड्डियाँ · <kbd>C</kbd> साफ़ दृश्य · <kbd>R</kbd> दृश्य रीसेट",
+		"peel_on": "छिपाने वाला मोड चालू: किसी node समूह पर क्लिक करने से वह छिप जाता है।",
+		"layer_toast": [
+			"सब",
+			"",
+			""
+		],
+		"receives": "इनसे लसीका आती है:",
+		"to": "आगे भेजती है:",
+		"role": "भूमिका:"
+	},
+	"units": {
+		"spleen": [
+			"Spleen (खून की छलनी, बाईं पसलियों के नीचे)",
+			"Spleen"
+		],
+		"thymus": [
+			"Thymus (उरोस्थि के पीछे; जहाँ T cells परिपक्व होती हैं, बच्चों में बड़ी)",
+			"Thymus"
+		],
+		"tonsil": [
+			"Palatine tonsils (“टॉन्सिल”, गले के पिछले भाग में)",
+			"Palatine tonsils"
+		],
+		"cisterna": [
+			"Cisterna chyli (थैली जहाँ पैरों और आँतों की लसीका इकट्ठा होती है)",
+			"Cisterna chyli"
+		],
+		"thoracic_duct": [
+			"Thoracic duct (शरीर की मुख्य लसीका नली, बाएँ venous angle में)",
+			"Thoracic duct"
+		],
+		"right_duct": [
+			"Right lymphatic duct (सिर, बाँह और छाती का दायाँ भाग, दाएँ venous angle में)",
+			"Right lymphatic duct"
+		],
+		"lumbar_trunk": [
+			"Lumbar trunk (lumbar nodes से cisterna chyli तक)",
+			"Lumbar trunk"
+		],
+		"intestinal_trunk": [
+			"Intestinal trunk (आँतों से वसा भरी दूधिया लसीका cisterna chyli तक)",
+			"Intestinal trunk"
+		],
+		"occipital": [
+			"Occipital nodes (सिर के पीछे, बालों की रेखा पर)",
+			"Occipital nodes"
+		],
+		"mastoid": [
+			"Mastoid nodes (कान के पीछे, mastoid पर)",
+			"Mastoid nodes"
+		],
+		"sup_parotid": [
+			"Superficial parotid nodes (गाल की ग्रंथि पर, कान के आगे)",
+			"Superficial parotid nodes"
+		],
+		"preauricular": [
+			"Pre-auricular nodes (कान के ठीक आगे)",
+			"Pre-auricular nodes"
+		],
+		"infraauricular": [
+			"Infra-auricular nodes (कान की लौ के नीचे)",
+			"Infra-auricular nodes"
+		],
+		"intraparotid": [
+			"Intraglandular parotid nodes (parotid ग्रंथि के अंदर)",
+			"Intraglandular parotid nodes"
+		],
+		"nasolabial": [
+			"Nasolabial node (नाक के पास)",
+			"Nasolabial node"
+		],
+		"buccinator": [
+			"Buccinator node (गाल में, buccinator मांसपेशी पर)",
+			"Buccinator node"
+		],
+		"mandibular": [
+			"Mandibular node (जहाँ facial artery जबड़े को पार करती है)",
+			"Mandibular node"
+		],
+		"submental": [
+			"Submental nodes (ठुड्डी के नीचे: निचला होंठ, ठुड्डी और जीभ की नोक)",
+			"Submental nodes"
+		],
+		"submandibular": [
+			"Submandibular nodes (जबड़े के नीचे: चेहरा, मुँह और दाँत)",
+			"Submandibular nodes"
+		],
+		"sup_ant_cervical": [
+			"Superficial anterior cervical nodes (anterior jugular vein के साथ, गर्दन का अगला भाग)",
+			"Superficial anterior cervical nodes"
+		],
+		"sup_lat_cervical": [
+			"Superficial lateral cervical nodes (external jugular vein के साथ)",
+			"Superficial lateral cervical nodes"
+		],
+		"pretracheal": [
+			"Pretracheal nodes (श्वास नली के आगे)",
+			"Pretracheal nodes"
+		],
+		"thyroid_nodes": [
+			"Thyroid nodes (thyroid ग्रंथि पर)",
+			"Thyroid nodes"
+		],
+		"paratracheal_c": [
+			"Paratracheal nodes of the neck (श्वास नली के पास, recurrent laryngeal nerve के साथ)",
+			"Paratracheal cervical nodes"
+		],
+		"jugulodigastric": [
+			"Jugulodigastric node (टॉन्सिल की node, जबड़े के कोण के नीचे)",
+			"Jugulodigastric node"
+		],
+		"lat_sup_jugular": [
+			"Lateral superior jugular nodes (ऊपरी गहरी cervical श्रृंखला)",
+			"Lateral superior jugular nodes"
+		],
+		"inf_deep_lat_cervical": [
+			"Inferior deep lateral cervical nodes (निचली गहरी श्रृंखला, jugulo-omohyoid node सहित)",
+			"Inferior deep lateral cervical nodes"
+		],
+		"ant_inf_jugular": [
+			"Anterior inferior jugular nodes (निचली गहरी श्रृंखला, शिरा के आगे)",
+			"Anterior inferior jugular nodes"
+		],
+		"supraclavicular": [
+			"Supraclavicular nodes (हंसली के ऊपर; बाईं वाली Virchow’s node है)",
+			"Supraclavicular nodes"
+		],
+		"retropharyngeal": [
+			"Retropharyngeal nodes (गले के पीछे, रीढ़ के आगे)",
+			"Retropharyngeal nodes"
+		],
+		"parasternal": [
+			"Parasternal nodes (उरोस्थि के पास, internal thoracic वाहिकाओं के साथ; स्तन का भीतरी भाग)",
+			"Parasternal nodes"
+		],
+		"intercostal": [
+			"Intercostal nodes (पसलियों के बीच की हर जगह के पिछले भाग में)",
+			"Intercostal nodes"
+		],
+		"prevertebral": [
+			"Prevertebral nodes (छाती की रीढ़ के आगे)",
+			"Prevertebral nodes"
+		],
+		"sup_diaphragmatic": [
+			"Superior diaphragmatic nodes (diaphragm की ऊपरी सतह पर)",
+			"Superior diaphragmatic nodes"
+		],
+		"inf_diaphragmatic": [
+			"Inferior diaphragmatic nodes (diaphragm के नीचे, phrenic arteries के साथ)",
+			"Inferior diaphragmatic nodes"
+		],
+		"brachiocephalic_n": [
+			"Brachiocephalic nodes (हृदय के ऊपर बड़ी शिराओं के आगे)",
+			"Brachiocephalic nodes"
+		],
+		"prepericardial": [
+			"Prepericardial nodes (हृदय की थैली के आगे, उरोस्थि के पीछे)",
+			"Prepericardial nodes"
+		],
+		"lat_pericardial": [
+			"Lateral pericardial nodes (हृदय की थैली के पास, phrenic nerve के साथ)",
+			"Lateral pericardial nodes"
+		],
+		"paratracheal_t": [
+			"Paratracheal nodes of the chest (श्वास नली के विभाजन के ऊपर उसके दोनों ओर)",
+			"Paratracheal thoracic nodes"
+		],
+		"juxtaoesophageal": [
+			"Juxta-oesophageal nodes (भोजन नली के साथ)",
+			"Juxta-oesophageal nodes"
+		],
+		"lig_arteriosum_n": [
+			"Node of the ligamentum arteriosum (aortic arch के नीचे)",
+			"Node of ligamentum arteriosum"
+		],
+		"azygos_arch_n": [
+			"Node of the arch of the azygos vein (जहाँ azygos मुड़कर vena cava में जाती है)",
+			"Node of arch of azygos vein"
+		],
+		"sup_tracheobronchial": [
+			"Superior tracheobronchial nodes (श्वास नली और हर bronchus के बीच के कोण में)",
+			"Superior tracheobronchial nodes"
+		],
+		"inf_tracheobronchial": [
+			"Inferior tracheobronchial nodes (carinal nodes, श्वास नली के विभाजन के नीचे)",
+			"Inferior tracheobronchial nodes"
+		],
+		"intrapulmonary": [
+			"Intrapulmonary nodes (फेफड़ों के अंदर, bronchi के साथ; वयस्कों में शहर की धूल से काली)",
+			"Intrapulmonary nodes"
+		],
+		"precaval": [
+			"Precaval nodes (inferior vena cava के आगे)",
+			"Precaval nodes"
+		],
+		"lat_caval": [
+			"Lateral caval nodes (inferior vena cava के दाईं ओर)",
+			"Lateral caval nodes"
+		],
+		"retrocaval": [
+			"Retrocaval nodes (inferior vena cava के पीछे)",
+			"Retrocaval nodes"
+		],
+		"intermediate_lumbar": [
+			"Intermediate lumbar nodes (aorta और vena cava के बीच)",
+			"Intermediate lumbar nodes"
+		],
+		"preaortic": [
+			"Pre-aortic nodes (aorta के आगे, उसकी आँतों वाली शाखाओं के चारों ओर)",
+			"Pre-aortic nodes"
+		],
+		"lat_aortic": [
+			"Lateral aortic nodes (aorta के बाईं ओर; बायाँ अंडकोष और गुर्दा)",
+			"Lateral aortic nodes"
+		],
+		"retroaortic": [
+			"Retro-aortic nodes (aorta के पीछे)",
+			"Retro-aortic nodes"
+		],
+		"inf_epigastric_n": [
+			"Inferior epigastric nodes (पेट की निचली दीवार में inferior epigastric वाहिकाओं के साथ)",
+			"Inferior epigastric nodes"
+		],
+		"coeliac": [
+			"Coeliac nodes (coeliac trunk के चारों ओर; आमाशय, यकृत, तिल्ली और अग्न्याशय की अंतिम छलनी)",
+			"Coeliac nodes"
+		],
+		"right_gastric_n": [
+			"Right gastric nodes (आमाशय की lesser curvature के साथ)",
+			"Right gastric nodes"
+		],
+		"right_gastroomental_n": [
+			"Right gastro-omental nodes (आमाशय की greater curvature के साथ)",
+			"Right gastro-omental nodes"
+		],
+		"pyloric": [
+			"Pyloric nodes (आमाशय के निकास के चारों ओर: suprapyloric, subpyloric, retropyloric)",
+			"Pyloric nodes"
+		],
+		"sup_pancreatic": [
+			"Superior pancreatic nodes (अग्न्याशय के ऊपरी किनारे के साथ, splenic artery के साथ)",
+			"Superior pancreatic nodes"
+		],
+		"inf_pancreatic": [
+			"Inferior pancreatic nodes (अग्न्याशय के निचले किनारे के साथ)",
+			"Inferior pancreatic nodes"
+		],
+		"sup_pancreaticoduodenal": [
+			"Superior pancreaticoduodenal nodes (अग्न्याशय के सिर और duodenum के बीच)",
+			"Superior pancreaticoduodenal nodes"
+		],
+		"splenic_n": [
+			"Splenic nodes (तिल्ली के hilum पर)",
+			"Splenic nodes"
+		],
+		"cystic": [
+			"Cystic node (पित्ताशय की गर्दन पर; सर्जन का निशान, Lund’s node)",
+			"Cystic node"
+		],
+		"central_sma": [
+			"Central superior mesenteric nodes (mesentery की जड़ पर, धमनी के उद्गम के चारों ओर)",
+			"Central superior mesenteric nodes"
+		],
+		"juxtaintestinal": [
+			"Juxta-intestinal mesenteric nodes (छोटी आँत के पास mesentery में बिखरी हुई)",
+			"Juxta-intestinal mesenteric nodes"
+		],
+		"ileocolic": [
+			"Ileocolic nodes (caecum तक ileocolic artery के साथ)",
+			"Ileocolic nodes"
+		],
+		"precaecal": [
+			"Precaecal nodes (caecum के आगे)",
+			"Precaecal nodes"
+		],
+		"retrocaecal": [
+			"Retrocaecal nodes (caecum के पीछे)",
+			"Retrocaecal nodes"
+		],
+		"appendicular": [
+			"Appendicular nodes (appendix की mesentery में)",
+			"Appendicular nodes"
+		],
+		"right_colic_n": [
+			"Right colic nodes (right colic artery के साथ, ascending colon)",
+			"Right colic nodes"
+		],
+		"middle_colic_n": [
+			"Middle colic nodes (middle colic artery के साथ, transverse colon)",
+			"Middle colic nodes"
+		],
+		"paracolic_sma": [
+			"Paracolic nodes (दाएँ और transverse colon के भीतरी किनारे के साथ)",
+			"Paracolic superior mesenteric nodes"
+		],
+		"left_colic_n": [
+			"Left colic nodes (left colic artery के साथ, descending colon)",
+			"Left colic nodes"
+		],
+		"sigmoid_n": [
+			"Sigmoid nodes (sigmoid mesocolon में)",
+			"Sigmoid nodes"
+		],
+		"medial_common_iliac": [
+			"Medial common iliac nodes (दोनों common iliac arteries के बीच के कोण में)",
+			"Medial common iliac nodes"
+		],
+		"lateral_common_iliac": [
+			"Lateral common iliac nodes (common iliac arteries के बाहर, psoas पर)",
+			"Lateral common iliac nodes"
+		],
+		"intermediate_common_iliac": [
+			"Intermediate common iliac nodes (common iliac वाहिकाओं के पीछे)",
+			"Intermediate common iliac nodes"
+		],
+		"subaortic": [
+			"Subaortic nodes (aorta के विभाजन के ठीक नीचे, promontory पर)",
+			"Subaortic nodes"
+		],
+		"median_sacral_n": [
+			"Median sacral nodes (sacrum के आगे median sacral artery के साथ)",
+			"Median sacral nodes"
+		],
+		"medial_external_iliac": [
+			"Medial external iliac nodes (external iliac vein के भीतर की ओर)",
+			"Medial external iliac nodes"
+		],
+		"intermediate_external_iliac": [
+			"Intermediate external iliac nodes (external iliac artery और vein के बीच)",
+			"Intermediate external iliac nodes"
+		],
+		"lacunar": [
+			"Lacunar nodes (inguinal ligament के ठीक अंदर; भीतरी वाली Cloquet’s node है)",
+			"Lacunar nodes"
+		],
+		"obturator": [
+			"Obturator nodes (श्रोणि की बगल की दीवार पर obturator nerve के साथ)",
+			"Obturator nodes"
+		],
+		"sup_gluteal_n": [
+			"Superior gluteal nodes (superior gluteal artery पर, greater sciatic notch के अंदर)",
+			"Superior gluteal nodes"
+		],
+		"inf_gluteal_n": [
+			"Inferior gluteal nodes (inferior gluteal artery पर)",
+			"Inferior gluteal nodes"
+		],
+		"lat_sacral_n": [
+			"Lateral sacral nodes (sacral foramina के पास lateral sacral arteries के साथ)",
+			"Lateral sacral nodes"
+		],
+		"prevesical": [
+			"Prevesical nodes (मूत्राशय के आगे)",
+			"Prevesical nodes"
+		],
+		"postvesical": [
+			"Postvesical nodes (मूत्राशय के पीछे)",
+			"Postvesical nodes"
+		],
+		"lat_vesical": [
+			"Lateral vesical nodes (मूत्राशय के पास)",
+			"Lateral vesical nodes"
+		],
+		"pararectal": [
+			"Pararectal nodes (मलाशय के पास, उसकी mesentery में)",
+			"Pararectal nodes"
+		],
+		"apical_axillary": [
+			"Apical axillary nodes (बगल का ऊपरी भाग; सब कुछ इन्हीं से होकर जाता है)",
+			"Apical axillary nodes"
+		],
+		"central_axillary": [
+			"Central axillary nodes (बगल की चर्बी में; जिन्हें आप छूकर महसूस कर सकते हैं)",
+			"Central axillary nodes"
+		],
+		"lateral_axillary": [
+			"Lateral (humeral) axillary nodes (axillary vein के साथ; बाँह)",
+			"Lateral axillary nodes"
+		],
+		"anterior_axillary": [
+			"Anterior (pectoral) axillary nodes (pectoralis major के पीछे; स्तन का अधिकांश भाग)",
+			"Anterior axillary nodes"
+		],
+		"posterior_axillary": [
+			"Posterior (subscapular) axillary nodes (subscapular वाहिकाओं के साथ; पीठ)",
+			"Posterior axillary nodes"
+		],
+		"interpectoral": [
+			"Interpectoral nodes (Rotter’s nodes, दोनों pectoral मांसपेशियों के बीच)",
+			"Interpectoral nodes"
+		],
+		"infraclavicular": [
+			"Infraclavicular nodes (deltopectoral nodes, हंसली के नीचे cephalic vein के साथ)",
+			"Infraclavicular nodes"
+		],
+		"brachial": [
+			"Brachial nodes (ऊपरी बाँह में brachial वाहिकाओं के साथ)",
+			"Brachial nodes"
+		],
+		"cubital_n": [
+			"Cubital nodes (गहरी, कोहनी पर brachial artery के पास)",
+			"Cubital nodes"
+		],
+		"supratrochlear": [
+			"Supratrochlear nodes (कोहनी के भीतरी भाग के ठीक ऊपर, basilic vein के साथ; हाथ और अग्रबाहु)",
+			"Supratrochlear nodes"
+		],
+		"superomedial_inguinal": [
+			"Superomedial superficial inguinal nodes (जननांग, perineum और पेट की निचली दीवार)",
+			"Superomedial superficial inguinal nodes"
+		],
+		"superolateral_inguinal": [
+			"Superolateral superficial inguinal nodes (नितंब और पेट की निचली दीवार का बगल वाला भाग)",
+			"Superolateral superficial inguinal nodes"
+		],
+		"inferior_inguinal": [
+			"Inferior superficial inguinal nodes (great saphenous vein के साथ; पूरे पैर की त्वचा)",
+			"Inferior superficial inguinal nodes"
+		],
+		"proximal_deep_inguinal": [
+			"Proximal deep inguinal node (सबसे ऊपरी, femoral canal में: Cloquet’s node)",
+			"Proximal deep inguinal node"
+		],
+		"intermediate_deep_inguinal": [
+			"Intermediate deep inguinal node (femoral vein के पास)",
+			"Intermediate deep inguinal node"
+		],
+		"sup_popliteal": [
+			"Superficial popliteal nodes (जहाँ small saphenous vein ख़त्म होती है; एड़ी और पैर का बाहरी भाग)",
+			"Superficial popliteal nodes"
+		],
+		"deep_popliteal": [
+			"Deep popliteal nodes (popliteal वाहिकाओं के चारों ओर; पैर का गहरा भाग)",
+			"Deep popliteal nodes"
+		],
+		"ant_tibial_n": [
+			"Anterior tibial node (anterior tibial वाहिकाओं के साथ interosseous membrane पर)",
+			"Anterior tibial node"
+		],
+		"post_tibial_n": [
+			"Posterior tibial node (पिंडली में posterior tibial वाहिकाओं के साथ)",
+			"Posterior tibial node"
+		],
+		"fibular_n": [
+			"Fibular node (fibular वाहिकाओं के साथ)",
+			"Fibular node"
+		]
+	},
+	"groups": {
+		"spleen": [
+			"Spleen (खून की छलनी, बाईं पसलियों के नीचे)",
+			"Spleen"
+		],
+		"thymus": [
+			"Thymus (उरोस्थि के पीछे; जहाँ T cells परिपक्व होती हैं, बच्चों में बड़ी)",
+			"Thymus"
+		],
+		"tonsil": [
+			"Palatine tonsils (“टॉन्सिल”, गले के पिछले भाग में)",
+			"Palatine tonsils"
+		],
+		"cisterna": [
+			"Cisterna chyli (थैली जहाँ पैरों और आँतों की लसीका इकट्ठा होती है)",
+			"Cisterna chyli"
+		],
+		"thoracic_duct": [
+			"Thoracic duct (शरीर की मुख्य लसीका नली, बाएँ venous angle में)",
+			"Thoracic duct"
+		],
+		"right_duct": [
+			"Right lymphatic duct (सिर, बाँह और छाती का दायाँ भाग, दाएँ venous angle में)",
+			"Right lymphatic duct"
+		],
+		"lumbar_trunks": [
+			"Lumbar trunks (पैरों, श्रोणि और गुर्दों की लसीका cisterna chyli तक)",
+			"Lumbar trunks"
+		],
+		"intestinal_trunk": [
+			"Intestinal trunk (आँतों से वसा भरी दूधिया लसीका cisterna chyli तक)",
+			"Intestinal trunk"
+		],
+		"occipital": [
+			"Occipital nodes (सिर के पीछे, बालों की रेखा पर)",
+			"Occipital nodes"
+		],
+		"mastoid": [
+			"Mastoid nodes (कान के पीछे, mastoid पर)",
+			"Mastoid nodes"
+		],
+		"parotid": [
+			"Parotid nodes (कान के आगे गाल की ग्रंथि में और उस पर)",
+			"Parotid nodes"
+		],
+		"facial": [
+			"Facial nodes (गाल के आर-पार facial vein के साथ)",
+			"Facial nodes"
+		],
+		"submental": [
+			"Submental nodes (ठुड्डी के नीचे: निचला होंठ, ठुड्डी और जीभ की नोक)",
+			"Submental nodes"
+		],
+		"submandibular": [
+			"Submandibular nodes (जबड़े के नीचे: चेहरा, मुँह और दाँत)",
+			"Submandibular nodes"
+		],
+		"superficial_cervical": [
+			"Superficial cervical nodes (external jugular vein और गर्दन के अगले भाग के साथ)",
+			"Superficial cervical nodes"
+		],
+		"deep_ant_cervical": [
+			"Deep anterior cervical nodes (स्वरयंत्र, thyroid और श्वास नली के चारों ओर)",
+			"Deep anterior cervical nodes"
+		],
+		"deep_cervical": [
+			"Deep cervical nodes (internal jugular vein के साथ की श्रृंखला; गर्दन की मुख्य निकासी)",
+			"Deep lateral cervical nodes"
+		],
+		"supraclavicular": [
+			"Supraclavicular nodes (हंसली के ऊपर; बाईं वाली Virchow’s node है)",
+			"Supraclavicular nodes"
+		],
+		"retropharyngeal": [
+			"Retropharyngeal nodes (गले के पीछे, रीढ़ के आगे)",
+			"Retropharyngeal nodes"
+		],
+		"parasternal": [
+			"Parasternal nodes (उरोस्थि के पास, internal thoracic वाहिकाओं के साथ; स्तन का भीतरी भाग)",
+			"Parasternal nodes"
+		],
+		"intercostal": [
+			"Intercostal nodes (पसलियों के बीच की हर जगह के पिछले भाग में)",
+			"Intercostal nodes"
+		],
+		"parietal_thoracic": [
+			"Nodes of the chest wall (parasternal, intercostal, prevertebral, diaphragmatic)",
+			"Parietal thoracic nodes"
+		],
+		"diaphragmatic": [
+			"Diaphragmatic nodes (diaphragm की दोनों सतहों पर)",
+			"Diaphragmatic nodes"
+		],
+		"mediastinal": [
+			"Mediastinal nodes (हृदय, बड़ी वाहिकाओं और भोजन नली के चारों ओर)",
+			"Mediastinal nodes"
+		],
+		"tracheobronchial": [
+			"Tracheobronchial nodes (श्वास नली के विभाजन पर; hilar nodes)",
+			"Tracheobronchial nodes"
+		],
+		"intrapulmonary": [
+			"Intrapulmonary nodes (फेफड़ों के अंदर, bronchi के साथ; वयस्कों में शहर की धूल से काली)",
+			"Intrapulmonary nodes"
+		],
+		"lumbar": [
+			"Lumbar nodes (para-aortic: aorta और vena cava के साथ)",
+			"Lumbar nodes"
+		],
+		"inf_epigastric_n": [
+			"Inferior epigastric nodes (पेट की निचली दीवार में inferior epigastric वाहिकाओं के साथ)",
+			"Inferior epigastric nodes"
+		],
+		"coeliac": [
+			"Coeliac nodes (coeliac trunk के चारों ओर; आमाशय, यकृत, तिल्ली और अग्न्याशय की अंतिम छलनी)",
+			"Coeliac nodes"
+		],
+		"gastric": [
+			"Gastric nodes (आमाशय की curvatures और pylorus के साथ)",
+			"Gastric nodes"
+		],
+		"pancreatic": [
+			"Pancreatic nodes (अग्न्याशय और उसके duodenal loop के साथ)",
+			"Pancreatic nodes"
+		],
+		"splenic_n": [
+			"Splenic nodes (तिल्ली के hilum पर)",
+			"Splenic nodes"
+		],
+		"cystic": [
+			"Cystic node (पित्ताशय की गर्दन पर; सर्जन का निशान, Lund’s node)",
+			"Cystic node"
+		],
+		"sma_nodes": [
+			"Superior mesenteric nodes (छोटी आँत और दायाँ colon)",
+			"Superior mesenteric nodes"
+		],
+		"ima_nodes": [
+			"Inferior mesenteric nodes (बायाँ colon और sigmoid)",
+			"Inferior mesenteric nodes"
+		],
+		"common_iliac": [
+			"Common iliac nodes (जहाँ पैर और श्रोणि की लसीका lumbar nodes से पहले मिलती है)",
+			"Common iliac nodes"
+		],
+		"external_iliac": [
+			"External iliac nodes (ऊपर जाती हुई गहरी inguinal लसीका)",
+			"External iliac nodes"
+		],
+		"internal_iliac": [
+			"Internal iliac nodes (श्रोणि के अंग और नितंब)",
+			"Internal iliac nodes"
+		],
+		"visceral_pelvic": [
+			"Visceral pelvic nodes (मूत्राशय और मलाशय के पास)",
+			"Visceral pelvic nodes"
+		],
+		"axillary": [
+			"Axillary nodes (बगल: पाँच समूह जो बाँह, स्तन और छाती की दीवार की निकासी करते हैं)",
+			"Axillary nodes"
+		],
+		"interpectoral": [
+			"Interpectoral nodes (Rotter’s nodes, दोनों pectoral मांसपेशियों के बीच)",
+			"Interpectoral nodes"
+		],
+		"infraclavicular": [
+			"Infraclavicular nodes (deltopectoral nodes, हंसली के नीचे cephalic vein के साथ)",
+			"Infraclavicular nodes"
+		],
+		"brachial": [
+			"Brachial nodes (ऊपरी बाँह में brachial वाहिकाओं के साथ)",
+			"Brachial nodes"
+		],
+		"cubital": [
+			"Cubital nodes (कोहनी के भीतरी भाग के ऊपर)",
+			"Cubital nodes"
+		],
+		"superficial_inguinal": [
+			"Superficial inguinal nodes (ग्रोइन की त्वचा के ठीक नीचे)",
+			"Superficial inguinal nodes"
+		],
+		"deep_inguinal": [
+			"Deep inguinal nodes (inguinal ligament के नीचे femoral vein के पास)",
+			"Deep inguinal nodes"
+		],
+		"popliteal": [
+			"Popliteal nodes (घुटने के पीछे)",
+			"Popliteal nodes"
+		],
+		"leg_nodes": [
+			"Nodes of the lower leg (पैर की वाहिकाओं के साथ छोटी, कभी-कभी मिलने वाली nodes)",
+			"Anterior tibial, posterior tibial and fibular nodes"
+		]
+	},
+	"regions": {
+		"organs": "अंग और नलिकाएँ",
+		"head": "सिर और गर्दन",
+		"torso": "धड़",
+		"arm": "बाँह",
+		"leg": "पैर"
+	},
+	"subs": {
+		"lymphoid": "Lymphoid अंग",
+		"ducts": "Trunks और ducts",
+		"headnodes": "सिर",
+		"neck": "गर्दन",
+		"chest": "छाती",
+		"abdomen": "पेट",
+		"pelvis": "श्रोणि",
+		"axilla": "बगल",
+		"armnodes": "बाँह और कोहनी",
+		"groin": "ग्रोइन",
+		"legnodes": "घुटना और पैर"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "right parietal bone",
+		"b_parietal_bone_l": "left parietal bone",
+		"b_frontal_bone": "frontal bone",
+		"b_occipital_bone": "occipital bone",
+		"b_sphenoid_bone": "sphenoid bone",
+		"b_temporal_bone_r": "right temporal bone",
+		"b_ethmoid_bone": "ethmoid bone",
+		"b_inferior_nasal_concha_bone_r": "right inferior nasal concha bone",
+		"b_lacrimal_bone_r": "right lacrimal bone",
+		"b_nasal_bone_r": "right nasal bone",
+		"b_maxilla_r": "right maxilla",
+		"b_palatine_bone_r": "right palatine bone",
+		"b_zygomatic_bone_r": "right zygomatic bone",
+		"b_mandible": "mandible",
+		"b_hyoid_bone": "hyoid bone",
+		"b_malleus_r": "right malleus",
+		"b_incus_r": "right incus",
+		"b_stapes_r": "right stapes",
+		"b_atlas_c1": "atlas (C1)",
+		"b_vertebra_c6": "C6 vertebra",
+		"b_vertebra_c3": "C3 vertebra",
+		"b_vertebra_c5": "C5 vertebra",
+		"b_vertebra_c7": "C7 vertebra",
+		"b_vertebra_c4": "C4 vertebra",
+		"b_vertebra_t2": "T2 vertebra",
+		"b_vertebra_t3": "T3 vertebra",
+		"b_vertebra_t4": "T4 vertebra",
+		"b_vertebra_t5": "T5 vertebra",
+		"b_vertebra_t6": "T6 vertebra",
+		"b_vertebra_t7": "T7 vertebra",
+		"b_vertebra_t9": "T9 vertebra",
+		"b_vertebra_t10": "T10 vertebra",
+		"b_vertebra_t11": "T11 vertebra",
+		"b_vertebra_t12": "T12 vertebra",
+		"b_vertebra_t8": "T8 vertebra",
+		"b_vertebra_t1": "T1 vertebra",
+		"b_vertebra_l1": "L1 vertebra",
+		"b_vertebra_l2": "L2 vertebra",
+		"b_vertebra_l4": "L4 vertebra",
+		"b_vertebra_l5": "L5 vertebra",
+		"b_vertebra_l3": "L3 vertebra",
+		"b_coccyx": "coccyx",
+		"b_fifth_rib_r": "right fifth rib",
+		"b_first_rib_r": "right first rib",
+		"b_fourth_rib_r": "right fourth rib",
+		"b_second_rib_r": "right second rib",
+		"b_seventh_rib_r": "right seventh rib",
+		"b_sixth_rib_r": "right sixth rib",
+		"b_third_rib_r": "right third rib",
+		"b_eleventh_rib_r": "right eleventh rib",
+		"b_twelfth_rib_r": "right twelfth rib",
+		"b_eighth_rib_r": "right eighth rib",
+		"b_ninth_rib_r": "right ninth rib",
+		"b_tenth_rib_r": "right tenth rib",
+		"b_manubrium_of_sternum": "manubrium of sternum",
+		"b_xiphoid_process": "xiphoid process",
+		"b_body_of_sternum": "body of sternum",
+		"b_clavicle_r": "right clavicle",
+		"b_humerus_r": "right humerus",
+		"b_patella_r": "right patella",
+		"b_talus_r": "right talus",
+		"b_calcaneus_r": "right calcaneus",
+		"b_navicular_bone_r": "right navicular bone",
+		"b_cuboid_bone_r": "right cuboid bone",
+		"b_intermediate_cuneiform_bone_r": "right intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_r": "right lateral cuneiform bone",
+		"b_medial_cuneiform_bone_r": "right medial cuneiform bone",
+		"b_first_metatarsal_bone_r": "right first metatarsal bone",
+		"b_fifth_metatarsal_bone_r": "right fifth metatarsal bone",
+		"b_second_metatarsal_bone_r": "right second metatarsal bone",
+		"b_third_metatarsal_bone_r": "right third metatarsal bone",
+		"b_fourth_metatarsal_bone_r": "right fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "right distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "right distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "right distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "right distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "right distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "right middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "right middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "right middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "right middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "right proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "right proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "right proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "right proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "right proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_r": "right sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "right distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "right distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "right distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "right distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "right distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "right middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "right middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "right middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "right middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "right proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "right proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "right proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "right proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "right proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_r": "right first metacarpal bone",
+		"b_second_metacarpal_bone_r": "right second metacarpal bone",
+		"b_third_metacarpal_bone_r": "right third metacarpal bone",
+		"b_fourth_metacarpal_bone_r": "right fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_r": "right fifth metacarpal bone",
+		"b_capitate_bone_r": "right capitate bone",
+		"b_hamate_bone_r": "right hamate bone",
+		"b_lunate_bone_r": "right lunate bone",
+		"b_pisiform_bone_r": "right pisiform bone",
+		"b_scaphoid_bone_r": "right scaphoid bone",
+		"b_trapezium_bone_r": "right trapezium bone",
+		"b_trapezoid_bone_r": "right trapezoid bone",
+		"b_triquetrum_bone_r": "right triquetrum bone",
+		"b_axis_c2": "axis (C2)",
+		"b_scapula_r": "right scapula",
+		"b_radius_r": "right radius",
+		"b_ulna_r": "right ulna",
+		"b_femur_r": "right femur",
+		"b_hip_bone_r": "right hip bone",
+		"b_tibia_r": "right tibia",
+		"b_fibula_r": "right fibula",
+		"b_sacrum": "sacrum",
+		"b_temporal_bone_l": "left temporal bone",
+		"b_inferior_nasal_concha_bone_l": "left inferior nasal concha bone",
+		"b_lacrimal_bone_l": "left lacrimal bone",
+		"b_nasal_bone_l": "left nasal bone",
+		"b_vomer": "vomer",
+		"b_maxilla_l": "left maxilla",
+		"b_palatine_bone_l": "left palatine bone",
+		"b_zygomatic_bone_l": "left zygomatic bone",
+		"b_malleus_l": "left malleus",
+		"b_incus_l": "left incus",
+		"b_stapes_l": "left stapes",
+		"b_fifth_rib_l": "left fifth rib",
+		"b_first_rib_l": "left first rib",
+		"b_fourth_rib_l": "left fourth rib",
+		"b_second_rib_l": "left second rib",
+		"b_seventh_rib_l": "left seventh rib",
+		"b_sixth_rib_l": "left sixth rib",
+		"b_third_rib_l": "left third rib",
+		"b_eleventh_rib_l": "left eleventh rib",
+		"b_twelfth_rib_l": "left twelfth rib",
+		"b_ninth_rib_l": "left ninth rib",
+		"b_tenth_rib_l": "left tenth rib",
+		"b_clavicle_l": "left clavicle",
+		"b_humerus_l": "left humerus",
+		"b_patella_l": "left patella",
+		"b_talus_l": "left talus",
+		"b_calcaneus_l": "left calcaneus",
+		"b_navicular_bone_l": "left navicular bone",
+		"b_cuboid_bone_l": "left cuboid bone",
+		"b_intermediate_cuneiform_bone_l": "left intermediate cuneiform bone",
+		"b_lateral_cuneiform_bone_l": "left lateral cuneiform bone",
+		"b_medial_cuneiform_bone_l": "left medial cuneiform bone",
+		"b_first_metatarsal_bone_l": "left first metatarsal bone",
+		"b_fifth_metatarsal_bone_l": "left fifth metatarsal bone",
+		"b_second_metatarsal_bone_l": "left second metatarsal bone",
+		"b_third_metatarsal_bone_l": "left third metatarsal bone",
+		"b_fourth_metatarsal_bone_l": "left fourth metatarsal bone",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "left distal phalanx of fifth finger of foot",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "left distal phalanx of first finger of foot",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "left distal phalanx of fourth finger of foot",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "left distal phalanx of second finger of foot",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "left distal phalanx of third finger of foot",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "left middle phalanx of second finger of foot",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "left middle phalanx of third finger of foot",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "left middle phalanx of fourth finger of foot",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "left middle phalanx of fifth finger of foot",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "left proximal phalanx of first finger of foot",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "left proximal phalanx of second finger of foot",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "left proximal phalanx of third finger of foot",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "left proximal phalanx of fourth finger of foot",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "left proximal phalanx of fifth finger of foot",
+		"b_sesamoid_bones_of_foot_l": "left sesamoid bones of foot",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "left distal phalanx of first finger of hand",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "left distal phalanx of second finger of hand",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "left distal phalanx of third finger of hand",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "left distal phalanx of fourth finger of hand",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "left distal phalanx of fifth finger of hand",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "left middle phalanx of second finger of hand",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "left middle phalanx of third finger of hand",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "left middle phalanx of fourth finger of hand",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "left middle phalanx of fifth finger of hand",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "left proximal phalanx of first finger of hand",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "left proximal phalanx of second finger of hand",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "left proximal phalanx of third finger of hand",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "left proximal phalanx of fourth finger of hand",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "left proximal phalanx of fifth finger of hand",
+		"b_first_metacarpal_bone_l": "left first metacarpal bone",
+		"b_second_metacarpal_bone_l": "left second metacarpal bone",
+		"b_third_metacarpal_bone_l": "left third metacarpal bone",
+		"b_fourth_metacarpal_bone_l": "left fourth metacarpal bone",
+		"b_fifth_metacarpal_bone_l": "left fifth metacarpal bone",
+		"b_capitate_bone_l": "left capitate bone",
+		"b_hamate_bone_l": "left hamate bone",
+		"b_lunate_bone_l": "left lunate bone",
+		"b_pisiform_bone_l": "left pisiform bone",
+		"b_scaphoid_bone_l": "left scaphoid bone",
+		"b_trapezium_bone_l": "left trapezium bone",
+		"b_trapezoid_bone_l": "left trapezoid bone",
+		"b_triquetrum_bone_l": "left triquetrum bone",
+		"b_scapula_l": "left scapula",
+		"b_radius_l": "left radius",
+		"b_ulna_l": "left ulna",
+		"b_femur_l": "left femur",
+		"b_hip_bone_l": "left hip bone",
+		"b_tibia_l": "left tibia",
+		"b_fibula_l": "left fibula",
+		"b_eighth_rib_l": "left eighth rib",
+		"lung_r": "right lung",
+		"lung_l": "left lung",
+		"trachea": "trachea",
+		"oesophagus": "oesophagus",
+		"stomach": "stomach",
+		"duodenum": "duodenum",
+		"jejunum": "small intestine",
+		"colon": "colon",
+		"liver": "liver",
+		"gallbladder": "gallbladder",
+		"pancreas": "pancreas",
+		"kidney_l": "left kidney",
+		"kidney_r": "right kidney",
+		"bladder": "bladder",
+		"thyroid": "thyroid gland",
+		"parotid_gland_l": "left parotid gland",
+		"parotid_gland_r": "right parotid gland",
+		"submandibular_gland_l": "left submandibular gland",
+		"submandibular_gland_r": "right submandibular gland",
+		"aorta": "aorta",
+		"vena_cava": "vena cava",
+		"brachiocephalic_v": "brachiocephalic vein",
+		"ijv_l": "left internal jugular vein",
+		"ijv_r": "right internal jugular vein",
+		"carotid": "common carotid artery",
+		"subclavian_a": "subclavian artery",
+		"axillary_v_l": "left axillary vessels",
+		"axillary_v_r": "right axillary vessels",
+		"azygos": "azygos vein",
+		"iliac_l": "left iliac vessels",
+		"iliac_r": "right iliac vessels",
+		"femoral_l": "left femoral vessels",
+		"femoral_r": "right femoral vessels",
+		"popliteal_l": "left popliteal artery",
+		"popliteal_r": "right popliteal artery",
+		"t_lower_canine_l": "left lower canine",
+		"t_lower_canine_r": "right lower canine",
+		"t_lower_first_molar_tooth_l": "left lower first molar tooth",
+		"t_lower_first_molar_tooth_r": "right lower first molar tooth",
+		"t_lower_first_premolar_l": "left lower first premolar",
+		"t_lower_first_premolar_r": "right lower first premolar",
+		"t_lower_lateral_incisor_l": "left lower lateral incisor",
+		"t_lower_lateral_incisor_r": "right lower lateral incisor",
+		"t_lower_medial_incisor_l": "left lower medial incisor",
+		"t_lower_medial_incisor_r": "right lower medial incisor",
+		"t_lower_second_molar_tooth_l": "left lower second molar tooth",
+		"t_lower_second_molar_tooth_r": "right lower second molar tooth",
+		"t_lower_second_premolar_l": "left lower second premolar",
+		"t_lower_second_premolar_r": "right lower second premolar",
+		"t_upper_canine_l": "left upper canine",
+		"t_upper_canine_r": "right upper canine",
+		"t_upper_first_molar_tooth_l": "left upper first molar tooth",
+		"t_upper_first_molar_tooth_r": "right upper first molar tooth",
+		"t_upper_first_premolar_l": "left upper first premolar",
+		"t_upper_first_premolar_r": "right upper first premolar",
+		"t_upper_lateral_incisor_l": "left upper lateral incisor",
+		"t_upper_lateral_incisor_r": "right upper lateral incisor",
+		"t_upper_medial_incisor_l": "left upper medial incisor",
+		"t_upper_medial_incisor_r": "right upper medial incisor",
+		"t_upper_second_molar_tooth_l": "left upper second molar tooth",
+		"t_upper_second_molar_tooth_r": "right upper second molar tooth",
+		"t_upper_second_premolar_l": "left upper second premolar",
+		"t_upper_second_premolar_r": "right upper second premolar"
+	},
+	"notes": {
+		"spleen": {
+			"role": "सबसे बड़ा lymphoid अंग, मुट्ठी के आकार का, आमाशय के पीछे बाईं 9वीं–11वीं पसलियों के नीचे। इसका red pulp खून को छानता है और पुरानी लाल रक्त कोशिकाओं और बैक्टीरिया को हटाता है; इसका white pulp खून में मौजूद कीटाणुओं के विरुद्ध प्रतिरक्षा प्रतिक्रिया शुरू करता है। लसीका इससे होकर नहीं गुज़रती: इसमें आने वाली (afferent) लसीका वाहिकाएँ नहीं होतीं।",
+			"injury": "Infectious mononucleosis (glandular fever), मलेरिया, leukaemia और portal hypertension में बढ़ जाती है, और तब बाईं पसलियों के नीचे छूकर महसूस की जा सकती है। नाज़ुक और खून से भरपूर होने के कारण पेट पर कुंद (blunt) चोट में सबसे अधिक फटने वाला अंग यही है। इसे निकाल देने के बाद capsule वाले बैक्टीरिया (pneumococcus, meningococcus) से अत्यधिक गंभीर (overwhelming) संक्रमण का जीवन भर ख़तरा रहता है, इसलिए टीके लगाए जाते हैं।"
+		},
+		"thymus": {
+			"role": "उरोस्थि के ऊपरी भाग के पीछे, बड़ी वाहिकाओं के आगे, दो lobes वाली एक ग्रंथि। अस्थि मज्जा से आए अपरिपक्व lymphocytes यहाँ परिपक्व होकर T cells बनते हैं, और जो शरीर के अपने ऊतकों पर हमला करते, उन्हें हटा दिया जाता है। यौवनारंभ (puberty) पर सबसे बड़ी होती है; उसके बाद सिकुड़कर वसा में बदल जाती है।",
+			"injury": "DiGeorge syndrome में नहीं होती या छोटी होती है (बहुत कम T cells)। Thymomas (thymus के ट्यूमर) और thymic hyperplasia का संबंध myasthenia gravis से है, जिसमें thymus को निकालने से सुधार हो सकता है। शिशुओं में यह छाती के एक्स-रे पर एक सामान्य “पाल” (sail) जैसी छाया बना सकती है।"
+		},
+		"tonsil": {
+			"role": "Lymphoid ऊतक के दो पिंड, मुँह के पिछले भाग में दोनों ओर एक-एक, palatine arches के बीच। Pharyngeal tonsil (adenoid), tubal tonsils और lingual tonsil के साथ ये Waldeyer’s ring का सबसे बड़ा भाग हैं। जो कुछ साँस के साथ अंदर जाता है और निगला जाता है, ये उसके नमूने लेते हैं और उसके विरुद्ध प्रतिरक्षा प्रतिक्रिया शुरू करते हैं।",
+			"injury": "Tonsillitis: गले में ख़राश, बुख़ार, और सूजी हुई, छूने पर दुखने वाली jugulodigastric node। Quinsy (peritonsillar abscess) टॉन्सिल के पास जमा मवाद है। बार-बार के संक्रमण या sleep apnoea के लिए tonsillectomy की जाती है; उसके बाद होने वाला रक्तस्राव आमतौर पर facial artery की tonsillar शाखा या external palatine vein से आता है।"
+		},
+		"cisterna": {
+			"receives": "दोनों lumbar trunks (दोनों टाँगें, श्रोणि, गुर्दे, और पेट की पिछली और बगल वाली दीवारें) और intestinal trunk (आँतें, यकृत, तिल्ली और अग्न्याशय; भोजन के बाद यह दूधिया, वसा भरी chyle लाता है)।",
+			"to": "संकरी होकर thoracic duct बन जाती है, जो इसकी लसीका को diaphragm के aortic opening से होकर ऊपर ले जाती है।",
+			"injury": "L1–L2 के आगे, aorta के दाईं ओर और diaphragm के right crus के पीछे; अक्सर एक थैली के बजाय वाहिकाओं का एक जाल (plexus) होती है। सर्जरी में इसके फटने से chyle पेट में रिसने लगती है (chylous ascites)। यहाँ इसे पाठ्यपुस्तकों के विवरण के आधार पर बनाया गया है; Z-Anatomy मॉडल में यह शामिल नहीं है।"
+		},
+		"thoracic_duct": {
+			"receives": "Cisterna chyli (diaphragm के नीचे का सब कुछ), फिर ऊपर जाते हुए posterior intercostal nodes और left bronchomediastinal trunk, और अपने सिरे पर left jugular और subclavian trunks: शरीर की तीन-चौथाई लसीका।",
+			"to": "बाएँ venous angle में ख़ाली होती है, जहाँ left internal jugular और subclavian veins मिलकर left brachiocephalic vein बनाती हैं।",
+			"injury": "भोजन नली के पीछे aorta और azygos vein के बीच ऊपर चढ़ती है, लगभग T5 पर बाईं ओर पार करती है, और गर्दन की जड़ पर left subclavian artery के ऊपर से मेहराब बनाती है। छाती की सर्जरी में या चाकू के घाव से इसके फटने पर chyle pleural cavity में रिसने लगती है (chylothorax)। बनाया गया रास्ता मॉडल की aorta, azygos vein और भोजन नली पर पाठ्यपुस्तकों के पहचान-चिह्नों के अनुसार है।"
+		},
+		"right_duct": {
+			"receives": "Right jugular, subclavian और bronchomediastinal trunks: सिर और गर्दन का दायाँ भाग, दाईं बाँह, छाती की दाईं दीवार और दायाँ फेफड़ा, और यकृत की ऊपरी सतह। शरीर की लगभग एक-चौथाई लसीका।",
+			"to": "दाएँ venous angle में ख़ाली होती है, जहाँ right internal jugular और subclavian veins मिलती हैं। अक्सर तीनों trunks अलग-अलग शिराओं में खुलते हैं, और यह duct केवल लगभग एक सेंटीमीटर लंबी होती है या होती ही नहीं।",
+			"injury": "यहाँ इसे दाएँ venous angle पर एक छोटी नली के रूप में बनाया गया है; Z-Anatomy मॉडल में यह शामिल नहीं है।"
+		},
+		"lumbar_trunks": {
+			"receives": "Lateral aortic और lateral caval (lumbar) nodes: टाँगें, श्रोणि, गुर्दे, suprarenal glands, अंडकोष या अंडाशय, और पेट की गहरी दीवार; यह लसीका inguinal, iliac और lumbar श्रृंखलाओं में पहले ही छन चुकी होती है।",
+			"to": "Cisterna chyli को; बायाँ trunk उस तक पहुँचने के लिए aorta के पीछे से पार करता है।",
+			"injury": "यहाँ इन्हें सबसे निचली lumbar nodes से cisterna chyli तक बनाया गया है; Z-Anatomy मॉडल में लसीका वाहिकाएँ नहीं हैं।"
+		},
+		"intestinal_trunk": {
+			"receives": "Pre-aortic nodes (coeliac, superior और inferior mesenteric): आमाशय, आँतें, यकृत, तिल्ली और अग्न्याशय। वसा वाले भोजन के बाद इसमें chyle (छोटी आँत की lacteals द्वारा सोखी गई वसा) के कारण सफ़ेद लसीका बहती है।",
+			"to": "Cisterna chyli को।",
+			"injury": "आमतौर पर एक trunk, कभी-कभी कई। यहाँ इसे coeliac nodes से cisterna chyli तक बनाया गया है; Z-Anatomy मॉडल में लसीका वाहिकाएँ नहीं हैं।"
+		},
+		"occipital": {
+			"receives": "सिर की त्वचा का पिछला भाग।",
+			"to": "Deep cervical श्रृंखला को (उसके ऊपरी भाग को, accessory nodes से होकर)।",
+			"injury": "सिर की त्वचा के संक्रमणों (जुएँ, impetigo) में और rubella (German measles) में सूज जाती हैं; rubella में यह एक जाना-माना संकेत है।"
+		},
+		"mastoid": {
+			"receives": "कान के पीछे और ऊपर की सिर की त्वचा, बाहरी कान का पिछला भाग और कान की नली।",
+			"to": "Deep cervical श्रृंखला को।",
+			"injury": "इन्हें retro-auricular nodes भी कहते हैं; rubella (German measles) और सिर की त्वचा के संक्रमणों में कान के पीछे सूज जाती हैं।"
+		},
+		"parotid": {
+			"receives": "माथा और कनपटी, पलकें और conjunctiva, बाहरी कान, नाक की जड़ और गाल; गहरी nodes में कान की नली, मध्य कान और स्वयं parotid gland से भी।",
+			"to": "Deep cervical श्रृंखला को, मुख्यतः jugulodigastric क्षेत्र को।",
+			"injury": "लाल आँख के साथ सूजी हुई pre-auricular node वायरल या chlamydial conjunctivitis की ओर इशारा करती है। Parotid nodes में कैंसर अक्सर सिर की त्वचा या चेहरे के त्वचा कैंसर से फैला होता है।"
+		},
+		"sup_parotid": {
+			"receives": "माथा, कनपटी, पलकें, बाहरी कान और नाक का बगल वाला भाग।",
+			"to": "गहरी parotid nodes और deep cervical श्रृंखला को।"
+		},
+		"preauricular": {
+			"receives": "पलकें, conjunctiva, कनपटी और बाहरी कान का अगला भाग।",
+			"to": "Deep cervical श्रृंखला को।"
+		},
+		"infraauricular": {
+			"receives": "कान की लौ, parotid gland और गाल।",
+			"to": "Deep cervical श्रृंखला को।"
+		},
+		"intraparotid": {
+			"receives": "Parotid gland, कान की नली, मध्य कान और पलकें।",
+			"to": "Deep cervical श्रृंखला को।"
+		},
+		"facial": {
+			"receives": "पलकें, नाक, गाल, होंठ, और गाल व मसूड़ों की श्लेष्मा झिल्ली।",
+			"to": "Submandibular nodes को।",
+			"injury": "Facial vein के साथ-साथ छोटी और हमेशा न मिलने वाली nodes; दाँत या त्वचा के संक्रमण से सूजन आने पर buccinator और mandibular nodes छूकर महसूस की जा सकती हैं।"
+		},
+		"nasolabial": {
+			"receives": "नाक का बगल वाला भाग और ऊपरी होंठ।",
+			"to": "Submandibular nodes को।"
+		},
+		"buccinator": {
+			"receives": "गाल और उसके अंदर की श्लेष्मा झिल्ली।",
+			"to": "Submandibular nodes को।"
+		},
+		"mandibular": {
+			"receives": "गाल, होंठ और मसूड़े।",
+			"to": "Submandibular nodes को।"
+		},
+		"submental": {
+			"receives": "ठुड्डी, निचले होंठ का बीच वाला भाग, जीभ की नोक, मुँह का तल और निचले incisor दाँत।",
+			"to": "Submandibular nodes को, और deep cervical श्रृंखला की jugulo-omohyoid node को।",
+			"injury": "गर्दन का level IA। होंठ और जीभ की नोक के कैंसर में इनकी जाँच की जाती है; निचले आगे के दाँतों में संक्रमण होने पर सूज जाती हैं।"
+		},
+		"submandibular": {
+			"receives": "Facial nodes के ज़रिए चेहरा, नाक और sinuses, गाल, ऊपरी होंठ और निचले होंठ के किनारे, मसूड़े और अधिकांश दाँत, जीभ के अगले दो-तिहाई भाग के किनारे, मुँह का तल, और स्वयं submandibular gland।",
+			"to": "Deep cervical श्रृंखला को (jugulodigastric और jugulo-omohyoid nodes)।",
+			"injury": "Level IB। दाँत के संक्रमण में सबसे अधिक सूजने वाली nodes; कोई कड़ी node मुँह के कैंसर का संकेत हो सकती है।"
+		},
+		"superficial_cervical": {
+			"receives": "गर्दन की त्वचा, कान की लौ और parotid क्षेत्र।",
+			"to": "Deep cervical श्रृंखला को।",
+			"injury": "त्वचा के ठीक नीचे: anterior nodes anterior jugular vein के साथ, और lateral nodes sternocleidomastoid पर external jugular vein के साथ, जहाँ इन्हें आसानी से छूकर महसूस किया जा सकता है।"
+		},
+		"sup_ant_cervical": {
+			"receives": "गर्दन के अगले भाग की त्वचा।",
+			"to": "Deep cervical श्रृंखला और deep anterior cervical nodes को।"
+		},
+		"sup_lat_cervical": {
+			"receives": "कान की लौ, parotid क्षेत्र और sternocleidomastoid के ऊपर की त्वचा।",
+			"to": "Deep cervical श्रृंखला को।"
+		},
+		"deep_ant_cervical": {
+			"receives": "स्वरयंत्र, thyroid ग्रंथि, श्वास नली और भोजन नली का ऊपरी भाग।",
+			"to": "Deep cervical श्रृंखला को; सबसे निचली nodes mediastinal nodes को भी।",
+			"injury": "Level VI, यानी central compartment। Pretracheal और paratracheal (recurrent laryngeal) nodes thyroid कैंसर का पहला पड़ाव हैं और अक्सर thyroid के साथ निकाल दी जाती हैं; cricothyroid membrane पर स्थित बढ़ी हुई Delphian (prelaryngeal) node thyroid या स्वरयंत्र के कैंसर का संकेत हो सकती है।"
+		},
+		"pretracheal": {
+			"receives": "Thyroid ग्रंथि, स्वरयंत्र और श्वास नली।",
+			"to": "Deep cervical श्रृंखला और mediastinal nodes को।"
+		},
+		"thyroid_nodes": {
+			"receives": "Thyroid ग्रंथि।",
+			"to": "Deep cervical श्रृंखला को।"
+		},
+		"paratracheal_c": {
+			"receives": "Thyroid, श्वास नली, स्वरयंत्र और भोजन नली।",
+			"to": "Deep cervical श्रृंखला और mediastinal nodes को।"
+		},
+		"deep_cervical": {
+			"receives": "सिर और गर्दन की बाक़ी सभी nodes। कुछ अंगों की लसीका भी सीधे यहाँ आती है: टॉन्सिल, जीभ, pharynx और नाक की ऊपरी समूह में; thyroid, स्वरयंत्र, श्वास नली और सिर की त्वचा के पिछले भाग की निचले समूह में।",
+			"to": "Jugular trunk को, जो बाईं ओर thoracic duct से और दाईं ओर right lymphatic duct से (या सीधे venous angle से) मिलता है।",
+			"injury": "Levels II–IV, sternocleidomastoid के नीचे internal jugular vein के साथ: neck dissection में यही श्रृंखला निकाली जाती है। Jugulodigastric node (level II) tonsillitis और जीभ के कैंसर में सूजती है; jugulo-omohyoid node (level III/IV) जीभ की नोक के कैंसर में।"
+		},
+		"jugulodigastric": {
+			"receives": "Palatine tonsil, जीभ का पिछला भाग और pharynx, और submandibular nodes द्वारा आगे भेजी गई चेहरे और मुँह की लसीका।",
+			"to": "Deep cervical श्रृंखला से नीचे jugular trunk को।",
+			"injury": "“Tonsillar node”, जबड़े के कोण के ठीक नीचे, जहाँ digastric का posterior belly internal jugular vein को पार करता है: गर्दन की सबसे बड़ी nodes में से एक, और वही जो गले की ख़राश में सूज जाती है।"
+		},
+		"lat_sup_jugular": {
+			"receives": "Parotid, occipital, mastoid और retropharyngeal nodes; नाक, pharynx और कान।",
+			"to": "Inferior deep cervical nodes को।"
+		},
+		"inf_deep_lat_cervical": {
+			"receives": "ऊपरी deep cervical nodes, स्वरयंत्र, thyroid और श्वास नली, और jugulo-omohyoid node के ज़रिए जीभ।",
+			"to": "Jugular trunk को।",
+			"injury": "Supraclavicular (scalene) nodes इसी समूह का हिस्सा हैं। Jugulo-omohyoid node वहाँ होती है जहाँ omohyoid internal jugular vein को पार करती है।"
+		},
+		"ant_inf_jugular": {
+			"receives": "Thyroid, स्वरयंत्र और ऊपरी deep cervical nodes।",
+			"to": "Jugular trunk को।"
+		},
+		"supraclavicular": {
+			"receives": "निचली deep cervical श्रृंखला और apical axillary nodes। बाईं ओर की nodes thoracic duct के सिरे पर होती हैं, इसलिए पेट और छाती की लसीका उन तक पहुँच सकती है।",
+			"to": "Jugular और subclavian trunks को, और उनसे venous angles में।",
+			"injury": "Levels IV और V। बढ़ी हुई बाईं supraclavicular node (Virchow’s node; Troisier’s sign) आमाशय या पेट के किसी अन्य कैंसर का पहला संकेत हो सकती है, जो thoracic duct से होकर ऊपर पहुँचता है; बढ़ी हुई दाईं node अधिकतर फेफड़े या भोजन नली के कैंसर की ओर इशारा करती है।"
+		},
+		"retropharyngeal": {
+			"receives": "Nasopharynx, नाक और sinuses का पिछला भाग, auditory tube और मध्य कान, soft palate और pharynx का ऊपरी भाग।",
+			"to": "ऊपरी deep cervical श्रृंखला को।",
+			"injury": "Pharynx और prevertebral fascia के बीच, C1–C3 के आगे। छोटे बच्चों में गले के संक्रमण के बाद इनमें फोड़ा बन सकता है (retropharyngeal abscess: गर्दन में अकड़न, लार टपकना, गले के पिछले भाग में उभार); उम्र के साथ ये सिकुड़ जाती हैं, इसलिए वयस्कों में यह शायद ही कभी होता है।"
+		},
+		"parasternal": {
+			"receives": "स्तन का भीतरी भाग, छाती की अगली दीवार और पेट की ऊपरी दीवार, यकृत की ऊपरी सतह और diaphragm।",
+			"to": "Bronchomediastinal trunk को, और उससे thoracic duct या right lymphatic duct में।",
+			"injury": "इन्हें internal mammary nodes भी कहते हैं: उरोस्थि के पास, internal thoracic वाहिकाओं के साथ, पसलियों के बीच की हर जगह में एक या दो। स्तन के भीतरी quadrants का कैंसर यहाँ फैल सकता है, जहाँ जाँच में इन nodes को छूकर महसूस नहीं किया जा सकता।"
+		},
+		"intercostal": {
+			"receives": "छाती की दीवार का पिछला और बगल वाला भाग, और parietal pleura।",
+			"to": "ऊपरी nodes thoracic duct (बाईं ओर) या right lymphatic duct (दाईं ओर) को; निचली nodes नीचे cisterna chyli को।",
+			"injury": "कशेरुकाओं के पास, पसलियों के सिरों (heads) पर।"
+		},
+		"parietal_thoracic": {
+			"receives": "छाती की दीवार, diaphragm और parietal pleura।",
+			"to": "Bronchomediastinal trunks और thoracic duct को।"
+		},
+		"prevertebral": {
+			"receives": "रीढ़ की हड्डी और छाती की दीवार का पिछला भाग।",
+			"to": "Thoracic duct को।"
+		},
+		"diaphragmatic": {
+			"receives": "Diaphragm, pericardium, यकृत की ऊपरी सतह और pleura का निचला भाग।",
+			"to": "Parasternal, mediastinal और lumbar nodes को।",
+			"injury": "छाती वाली सतह पर तीन समूहों में superior (phrenic) nodes; नीचे inferior phrenic arteries के साथ inferior nodes।"
+		},
+		"sup_diaphragmatic": {
+			"receives": "Diaphragm, pericardium और यकृत की ऊपरी सतह।",
+			"to": "Parasternal और mediastinal nodes को।"
+		},
+		"inf_diaphragmatic": {
+			"receives": "Diaphragm की निचली सतह और यकृत का पिछला भाग।",
+			"to": "Lumbar (lateral aortic) nodes को।"
+		},
+		"mediastinal": {
+			"receives": "हृदय और pericardium, thymus, भोजन नली, श्वास नली, और tracheobronchial nodes के ज़रिए फेफड़े।",
+			"to": "Bronchomediastinal trunks को, जो बाईं ओर thoracic duct में और दाईं ओर right lymphatic duct में जाते हैं।",
+			"injury": "छाती के CT पर staging के लिए आँकी जाने वाली nodes (फेफड़े के कैंसर की nodes के अंतरराष्ट्रीय नक्शे के स्टेशन 1–9)। फेफड़े के कैंसर, lymphoma, sarcoidosis और तपेदिक (tuberculosis) में बढ़ जाती हैं; ये recurrent laryngeal nerve (आवाज़ बैठना) या superior vena cava पर दबाव डाल सकती हैं।"
+		},
+		"brachiocephalic_n": {
+			"receives": "Thymus, thyroid, pericardium और हृदय का अगला भाग।",
+			"to": "Bronchomediastinal trunks को।"
+		},
+		"prepericardial": {
+			"receives": "Pericardium का अगला भाग और diaphragm।",
+			"to": "Brachiocephalic nodes और parasternal nodes को।"
+		},
+		"lat_pericardial": {
+			"receives": "Pericardium के बगल वाले भाग और diaphragm।",
+			"to": "Brachiocephalic और tracheobronchial nodes को।"
+		},
+		"paratracheal_t": {
+			"receives": "Tracheobronchial nodes, श्वास नली और भोजन नली।",
+			"to": "Bronchomediastinal trunks को।",
+			"injury": "फेफड़े के कैंसर के नक्शे के स्टेशन 2 और 4; endobronchial ultrasound (EBUS) bronchoscopy में श्वासमार्ग की दीवार के आर-पार सुई डालकर इनका नमूना लिया जाता है।"
+		},
+		"juxtaoesophageal": {
+			"receives": "भोजन नली और pericardium का पिछला भाग।",
+			"to": "Thoracic duct और tracheobronchial nodes को।",
+			"injury": "भोजन नली का कैंसर इस श्रृंखला के साथ दोनों दिशाओं में फैलता है: गर्दन तक और coeliac nodes तक।"
+		},
+		"lig_arteriosum_n": {
+			"receives": "Aortic arch का क्षेत्र और बायाँ फेफड़ा।",
+			"to": "बाईं paratracheal nodes को।",
+			"injury": "फेफड़े के कैंसर के नक्शे का स्टेशन 5 (aortopulmonary window); यहाँ का कैंसर left recurrent laryngeal nerve को क्षति पहुँचा सकता है, जो aortic arch के नीचे से हुक की तरह मुड़ती है (आवाज़ बैठना)।"
+		},
+		"azygos_arch_n": {
+			"receives": "दायाँ फेफड़ा और श्वास नली।",
+			"to": "दाईं paratracheal nodes को।",
+			"injury": "Azygos arch पर स्थित एक दाईं paratracheal (स्टेशन 4R) node; वही “azygos node” जो बढ़ जाने पर एक्स-रे में दाएँ tracheobronchial कोण में दिखती है।"
+		},
+		"tracheobronchial": {
+			"receives": "Intrapulmonary और bronchopulmonary (hilar) nodes के ज़रिए फेफड़े, bronchi, श्वास नली, हृदय और भोजन नली।",
+			"to": "Paratracheal nodes और bronchomediastinal trunks को।",
+			"injury": "छाती के एक्स-रे और CT पर दिखने वाली hilar और carinal nodes: sarcoidosis और lymphoma में दोनों ओर बढ़ी हुई, फेफड़े के कैंसर और तपेदिक में एक ओर। शहरों में रहने वालों और धूम्रपान करने वालों में कार्बन से काली।"
+		},
+		"sup_tracheobronchial": {
+			"receives": "Bronchopulmonary (hilar) nodes और bronchi।",
+			"to": "Paratracheal nodes को।",
+			"injury": "फेफड़े के कैंसर के नक्शे के स्टेशन 10 और 4: श्वास नली और हर main bronchus के बीच के कोण में।"
+		},
+		"inf_tracheobronchial": {
+			"receives": "दोनों फेफड़े, श्वास नली का निचला भाग, भोजन नली और हृदय।",
+			"to": "अधिकतर दाईं paratracheal nodes को, इसलिए बाएँ फेफड़े के निचले भाग की लसीका पार करके दाईं ओर जाती है।",
+			"injury": "श्वास नली के दो भागों में बँटने के स्थान के नीचे की subcarinal (स्टेशन 7) nodes, जिनका bronchoscopy में सुई से नमूना लिया जाता है; बढ़ जाने पर एक्स-रे में ये इस विभाजन के कोण को चौड़ा कर देती हैं।"
+		},
+		"intrapulmonary": {
+			"receives": "फेफड़े का ऊतक और segmental bronchi।",
+			"to": "फेफड़े की जड़ पर bronchopulmonary (hilar) nodes को, फिर tracheobronchial nodes को।",
+			"injury": "फेफड़े के अंदर bronchi के साथ-साथ (स्टेशन 11–14)। शहर की हवा और धुएँ से साँस के साथ अंदर गया कार्बन यहीं आकर जमा होता है, इसलिए पोस्टमार्टम में वयस्कों के फेफड़ों में काली nodes दिखती हैं।"
+		},
+		"lumbar": {
+			"receives": "Common iliac nodes (यानी दोनों टाँगें और श्रोणि), गुर्दे, suprarenal glands, अंडकोष या अंडाशय, uterine tubes और गर्भाशय का fundus, और पेट की पिछली और बगल वाली दीवारें।",
+			"to": "दाएँ और बाएँ lumbar trunks को, और उनसे cisterna chyli में।",
+			"injury": "अंडकोष के कैंसर में CT पर staging के लिए आँकी जाने वाली para-aortic और paracaval nodes; यह कैंसर ग्रोइन में नहीं, यहाँ फैलता है, क्योंकि अंडकोष अपनी वाहिकाओं के साथ lumbar क्षेत्र से नीचे उतरा था। तीन श्रृंखलाएँ: दाईं (caval), intermediate और बाईं (aortic)।"
+		},
+		"precaval": {
+			"receives": "श्रोणि का दायाँ भाग, दायाँ गुर्दा, और दायाँ अंडकोष या अंडाशय।",
+			"to": "दाएँ lumbar trunk को।"
+		},
+		"lat_caval": {
+			"receives": "दाईं common iliac nodes, दायाँ गुर्दा, suprarenal gland, और अंडकोष या अंडाशय।",
+			"to": "दाएँ lumbar trunk को।"
+		},
+		"retrocaval": {
+			"receives": "पेट की पिछली दीवार का दायाँ भाग और दाईं common iliac nodes।",
+			"to": "दाएँ lumbar trunk को।"
+		},
+		"intermediate_lumbar": {
+			"receives": "दोनों ओर की लसीका, जो दाईं (caval) और बाईं (aortic) श्रृंखलाओं के बीच आर-पार जाती है।",
+			"to": "दोनों lumbar trunks को।",
+			"injury": "“Interaortocaval” nodes, दाएँ अंडकोष के कैंसर का पहला पड़ाव।"
+		},
+		"preaortic": {
+			"receives": "Coeliac, superior और inferior mesenteric nodes: आमाशय से मलाशय के ऊपरी भाग तक की आँत, और यकृत, तिल्ली और अग्न्याशय।",
+			"to": "Intestinal trunk को।"
+		},
+		"lat_aortic": {
+			"receives": "बाईं common iliac nodes, बायाँ गुर्दा, suprarenal gland, और अंडकोष या अंडाशय, और पेट की पिछली दीवार का बायाँ भाग।",
+			"to": "बाएँ lumbar trunk को।",
+			"injury": "बाएँ अंडकोष के कैंसर का पहला पड़ाव, left renal vein के स्तर पर, जहाँ testicular vein ख़त्म होती है।"
+		},
+		"retroaortic": {
+			"receives": "पेट की पिछली दीवार।",
+			"to": "बाएँ lumbar trunk को।"
+		},
+		"inf_epigastric_n": {
+			"receives": "Inferior epigastric वाहिकाओं के आसपास पेट की निचली अगली दीवार।",
+			"to": "External iliac nodes को।"
+		},
+		"coeliac": {
+			"receives": "आमाशय (gastric nodes के ज़रिए), यकृत और पित्ताशय (hepatic nodes), तिल्ली और अग्न्याशय (splenic और pancreatic nodes), और duodenum का पहला भाग।",
+			"to": "Intestinal trunk को, और उससे cisterna chyli में।",
+			"injury": "T12 पर coeliac trunk के चारों ओर: foregut की अंतिम छलनी; आमाशय और अग्न्याशय के कैंसर की staging में इनकी जाँच होती है। इनकी लसीका thoracic duct तक पहुँचती है, और इसी रास्ते आमाशय का कैंसर बाईं supraclavicular (Virchow’s) node में दिख सकता है।"
+		},
+		"gastric": {
+			"receives": "आमाशय: lesser curvature की लसीका right और left gastric nodes में, greater curvature की gastro-omental nodes में, और pylorus की pyloric nodes में।",
+			"to": "Coeliac nodes को।",
+			"injury": "आमाशय का कैंसर सबसे पहले इन्हीं में फैलता है। सर्जन इन्हें “स्टेशनों” के रूप में क्रमांक देते हैं (एक जापानी प्रणाली) और आमाशय के साथ निकाल देते हैं।"
+		},
+		"right_gastric_n": {
+			"receives": "Lesser curvature का pyloric भाग।",
+			"to": "Hepatic और coeliac nodes को।"
+		},
+		"right_gastroomental_n": {
+			"receives": "Greater curvature का दायाँ आधा भाग और greater omentum।",
+			"to": "Pyloric और coeliac nodes को।"
+		},
+		"pyloric": {
+			"receives": "Pylorus, duodenum का पहला भाग और अग्न्याशय का सिर।",
+			"to": "Hepatic और coeliac nodes को।"
+		},
+		"pancreatic": {
+			"receives": "अग्न्याशय, और pancreaticoduodenal nodes के ज़रिए duodenum।",
+			"to": "Coeliac और superior mesenteric nodes को।",
+			"injury": "अग्न्याशय का कैंसर पता चलने तक अक्सर इन तक पहुँच चुका होता है; यह एक कारण है कि इसका इलाज इतना कठिन है।"
+		},
+		"sup_pancreatic": {
+			"receives": "अग्न्याशय का मध्य भाग (body) और पूँछ, और आमाशय का ऊपरी भाग।",
+			"to": "Coeliac nodes को।"
+		},
+		"inf_pancreatic": {
+			"receives": "अग्न्याशय का निचला भाग और duodenum।",
+			"to": "Superior mesenteric nodes को।"
+		},
+		"sup_pancreaticoduodenal": {
+			"receives": "अग्न्याशय का सिर और duodenum।",
+			"to": "Hepatic और coeliac nodes को।"
+		},
+		"splenic_n": {
+			"receives": "तिल्ली, अग्न्याशय की पूँछ और आमाशय का fundus।",
+			"to": "Splenic artery के साथ-साथ coeliac nodes को।"
+		},
+		"cystic": {
+			"receives": "पित्ताशय।",
+			"to": "Hepatic nodes और coeliac nodes को।",
+			"injury": "Calot’s triangle में एक पहचान-चिह्न: cystic artery इसके पास से गुज़रती है, इसलिए पित्ताशय निकालते समय सर्जन इसे ढूँढते हैं। इसे Lund’s या Mascagni’s node भी कहते हैं।"
+		},
+		"sma_nodes": {
+			"receives": "Jejunum, ileum, caecum, appendix, ascending colon और transverse colon का अधिकांश भाग, तीन परतों में: आँत के पास juxta-intestinal nodes, धमनियों के साथ intermediate nodes, और धमनी की जड़ पर central nodes।",
+			"to": "Coeliac और pre-aortic nodes को, और intestinal trunk को।",
+			"injury": "Mesentery में लगभग 100–200 nodes। Mesenteric adenitis (बच्चों में किसी वायरस के बाद सूजी हुई ileocolic nodes) appendicitis जैसा लग सकता है। Colon कैंसर की staging इस आधार पर होती है कि इनमें से कितनी nodes में कैंसर है, इसलिए कैंसर के ऑपरेशन में आँत के साथ mesentery भी निकाली जाती है।"
+		},
+		"central_sma": {
+			"receives": "बाक़ी सभी superior mesenteric nodes।",
+			"to": "Pre-aortic nodes और intestinal trunk को।"
+		},
+		"juxtaintestinal": {
+			"receives": "Jejunum और ileum।",
+			"to": "धमनियों के साथ की intermediate nodes को, फिर central nodes को।"
+		},
+		"ileocolic": {
+			"receives": "Ileum का अंतिम भाग, caecum और appendix।",
+			"to": "Central superior mesenteric nodes को।",
+			"injury": "वह समूह जो mesenteric adenitis में और terminal ileum की Crohn’s disease में सूज जाता है।"
+		},
+		"precaecal": {
+			"receives": "Caecum।",
+			"to": "Ileocolic nodes को।"
+		},
+		"retrocaecal": {
+			"receives": "Caecum, और caecum के पीछे स्थित (retrocaecal) appendix।",
+			"to": "Ileocolic nodes को।"
+		},
+		"appendicular": {
+			"receives": "Appendix।",
+			"to": "Ileocolic nodes को।"
+		},
+		"right_colic_n": {
+			"receives": "Ascending colon।",
+			"to": "Central superior mesenteric nodes को।"
+		},
+		"middle_colic_n": {
+			"receives": "Transverse colon।",
+			"to": "Central superior mesenteric nodes को।"
+		},
+		"paracolic_sma": {
+			"receives": "Ascending और transverse colon, उनके भीतरी किनारे के साथ-साथ।",
+			"to": "Right और middle colic nodes को।"
+		},
+		"ima_nodes": {
+			"receives": "Transverse colon का बायाँ एक-तिहाई भाग, descending और sigmoid colon, और मलाशय का ऊपरी भाग।",
+			"to": "Inferior mesenteric artery की जड़ पर pre-aortic nodes को, फिर intestinal trunk को।",
+			"injury": "बाएँ colon और मलाशय का कैंसर इनके साथ-साथ फैलता है। धमनी के उद्गम पर स्थित apical node सबसे ऊपरी है; उसमें कैंसर होने का अर्थ है ख़राब पूर्वानुमान।"
+		},
+		"left_colic_n": {
+			"receives": "Descending colon और transverse colon का बायाँ भाग।",
+			"to": "धमनी की जड़ पर inferior mesenteric nodes को।"
+		},
+		"sigmoid_n": {
+			"receives": "Sigmoid colon।",
+			"to": "धमनी की जड़ पर inferior mesenteric nodes को।"
+		},
+		"common_iliac": {
+			"receives": "External और internal iliac nodes: दोनों टाँगें, श्रोणि के अंग, perineum और पेट की निचली दीवार।",
+			"to": "Lumbar (lateral aortic और caval) nodes को।",
+			"injury": "Lumbar (para-aortic) श्रृंखला से पहले श्रोणि का अंतिम पड़ाव; cervix, मूत्राशय या prostate के कैंसर की सर्जरी में अक्सर निकाल दी जाती हैं।"
+		},
+		"medial_common_iliac": {
+			"receives": "Internal iliac nodes और श्रोणि के अंग।",
+			"to": "Lumbar nodes को।"
+		},
+		"lateral_common_iliac": {
+			"receives": "External iliac nodes, यानी टाँग और पेट की निचली दीवार।",
+			"to": "Lumbar nodes को।"
+		},
+		"intermediate_common_iliac": {
+			"receives": "External और internal iliac nodes।",
+			"to": "Lumbar nodes को।"
+		},
+		"subaortic": {
+			"receives": "दोनों ओर की medial common iliac श्रृंखलाएँ और मलाशय।",
+			"to": "Lumbar nodes को।",
+			"injury": "Sacral promontory पर, aorta के दो भागों में बँटने के स्थान के नीचे की nodes।"
+		},
+		"median_sacral_n": {
+			"receives": "श्रोणि की पिछली दीवार और मलाशय।",
+			"to": "Subaortic और common iliac nodes को।"
+		},
+		"external_iliac": {
+			"receives": "Deep inguinal nodes (यानी पूरी टाँग), पेट की निचली दीवार, मूत्राशय, prostate या cervix और vagina का ऊपरी भाग, और penis या clitoris का glans।",
+			"to": "Common iliac nodes को।",
+			"injury": "External iliac वाहिकाओं के साथ तीन श्रृंखलाएँ: medial, intermediate और lateral। मूत्राशय, prostate और cervix के कैंसर इनमें फैलते हैं; prostate और मूत्राशय का कैंसर सबसे पहले जिन nodes तक पहुँचता है, obturator nodes उनमें से हैं।"
+		},
+		"medial_external_iliac": {
+			"receives": "Deep inguinal nodes, मूत्राशय, prostate, cervix, और penis या clitoris का glans।",
+			"to": "Common iliac nodes को।"
+		},
+		"intermediate_external_iliac": {
+			"receives": "Deep inguinal nodes और पेट की निचली दीवार।",
+			"to": "Common iliac nodes को।"
+		},
+		"lacunar": {
+			"receives": "Deep inguinal nodes से आने वाली लसीका, जब वह inguinal ligament के नीचे से गुज़रती है।",
+			"to": "External iliac श्रृंखलाओं को।",
+			"injury": "Femoral canal में स्थित medial lacunar node को अक्सर Cloquet’s (Rosenmüller’s) node माना जाता है; सूज जाने पर इसे femoral hernia समझने की भूल हो सकती है।"
+		},
+		"obturator": {
+			"receives": "मूत्राशय, prostate, cervix और vagina का ऊपरी भाग।",
+			"to": "External और internal iliac nodes को।",
+			"injury": "श्रोणि की बगल वाली दीवार पर obturator nerve के साथ: prostate और मूत्राशय के कैंसर का sentinel क्षेत्र, जिसे pelvic lymph node dissection में निकाला जाता है।"
+		},
+		"internal_iliac": {
+			"receives": "श्रोणि के अंग (मूत्राशय, prostate या गर्भाशय और vagina, मलाशय), गहरा perineum, gluteal nodes के ज़रिए नितंब, और जाँघ का पिछला भाग।",
+			"to": "Common iliac nodes को।",
+			"injury": "Internal iliac artery और उसकी शाखाओं के चारों ओर। मलाशय, cervix और prostate के कैंसर यहाँ फैलते हैं।"
+		},
+		"sup_gluteal_n": {
+			"receives": "Superior gluteal वाहिकाओं के साथ-साथ नितंब और कूल्हे का पिछला भाग।",
+			"to": "Internal और common iliac nodes को।"
+		},
+		"inf_gluteal_n": {
+			"receives": "नितंब का निचला भाग, जाँघ का पिछला भाग और गहरा perineum।",
+			"to": "Internal iliac nodes को।"
+		},
+		"lat_sacral_n": {
+			"receives": "श्रोणि की पिछली दीवार, मलाशय, और prostate या cervix।",
+			"to": "Internal और common iliac nodes को।"
+		},
+		"visceral_pelvic": {
+			"receives": "मूत्राशय (paravesical nodes) और मलाशय (pararectal nodes)।",
+			"to": "Internal और external iliac nodes को।",
+			"injury": "अंगों के पास की चर्बी में छोटी nodes, जिन तक मूत्राशय और मलाशय का कैंसर सबसे पहले पहुँचता है।"
+		},
+		"prevesical": {
+			"receives": "मूत्राशय का अगला भाग।",
+			"to": "External iliac nodes को।"
+		},
+		"postvesical": {
+			"receives": "मूत्राशय का पिछला भाग, seminal vesicles और prostate।",
+			"to": "Internal iliac nodes को।"
+		},
+		"lat_vesical": {
+			"receives": "मूत्राशय के बगल वाले भाग।",
+			"to": "External और internal iliac nodes को।"
+		},
+		"pararectal": {
+			"receives": "मलाशय और anal canal का ऊपरी भाग।",
+			"to": "Inferior mesenteric nodes को (मलाशय का ऊपरी भाग) और internal iliac nodes को (मलाशय का निचला भाग)।",
+			"injury": "Mesorectum में होती हैं, इसलिए मलाशय के कैंसर की सर्जरी में इन्हें निकालने के लिए पूरा mesorectum निकाला जाता है (total mesorectal excision)।"
+		},
+		"axillary": {
+			"receives": "बाँह और हाथ (lateral समूह), स्तन और छाती की अगली दीवार (anterior समूह), पीठ और कंधा (posterior समूह); central और apical समूह बाक़ी तीनों से लसीका इकट्ठा करते हैं।",
+			"to": "Subclavian trunk को, जो बाईं ओर thoracic duct में और दाईं ओर right lymphatic duct या venous angle में जाता है।",
+			"injury": "बगल में बीस से तीस nodes, जिनकी स्तन कैंसर में जाँच और बायोप्सी की जाती है। सर्जन इन्हें तीन levels में बाँटते हैं: I pectoralis minor के बाहर की ओर (lateral), II उसके पीछे, III (apical) उसके भीतर की ओर (medial)। इन्हें निकालने के बाद बाँह में सूजन रह सकती है (lymphoedema)।"
+		},
+		"apical_axillary": {
+			"receives": "बाक़ी सभी axillary समूह, infraclavicular nodes और स्तन का ऊपरी भाग।",
+			"to": "Subclavian trunk को।",
+			"injury": "Level III, बगल के ऊपरी भाग में pectoralis minor के भीतर की ओर (medial)।"
+		},
+		"central_axillary": {
+			"receives": "Lateral, anterior और posterior समूह।",
+			"to": "Apical nodes को।",
+			"injury": "बगल की चर्बी में, छाती की दीवार से सटी हुई: जाँच में सबसे आसानी से छूकर महसूस होने वाली nodes; pectoralis minor के पीछे होने पर level II।"
+		},
+		"lateral_axillary": {
+			"receives": "लगभग पूरी बाँह (उसकी गहरी लसीका और basilic वाली ओर), cephalic vein के साथ वाली पट्टी को छोड़कर।",
+			"to": "Central और apical nodes को।",
+			"injury": "इन्हें humeral समूह भी कहते हैं; axillary vein के पीछे; level I।"
+		},
+		"anterior_axillary": {
+			"receives": "स्तन (उसकी अधिकांश लसीका), और नाभि तक धड़ के अगले और बगल वाले भाग की त्वचा और मांसपेशियाँ।",
+			"to": "Central और apical nodes को।",
+			"injury": "Pectoralis minor के निचले किनारे पर lateral thoracic वाहिकाओं के साथ pectoral समूह: अधिकांश स्तन कैंसरों के लिए पहली (sentinel) nodes; level I।"
+		},
+		"posterior_axillary": {
+			"receives": "Iliac crest तक पीठ की त्वचा और मांसपेशियाँ, और कंधे का पिछला भाग।",
+			"to": "Central और apical nodes को।",
+			"injury": "बगल के पिछले भाग में subscapular वाहिकाओं के साथ subscapular समूह; thoracodorsal nerve इनके बीच से गुज़रती है और इन्हें निकालते समय उसे ख़तरा रहता है।"
+		},
+		"interpectoral": {
+			"receives": "स्तन और pectoral मांसपेशियाँ।",
+			"to": "Apical axillary nodes को।",
+			"injury": "Rotter’s nodes, pectoralis major और minor के बीच: एक से चार छोटी nodes, जिन्हें स्तन कैंसर की सर्जरी में निकाला जा सकता है।"
+		},
+		"infraclavicular": {
+			"receives": "Cephalic vein के साथ-साथ हाथ और अग्रबाहु का अंगूठे वाला भाग, और स्तन का ऊपरी भाग।",
+			"to": "Apical axillary nodes और subclavian trunk को।",
+			"injury": "Deltopectoral nodes, deltoid और pectoralis major के बीच की खाँच में, जहाँ cephalic vein गहराई में जाती है; अंगूठे वाली ओर से आने वाला एक रास्ता, जो बगल की निचली nodes को छोड़ देता है।"
+		},
+		"brachial": {
+			"receives": "Brachial वाहिकाओं के साथ-साथ अग्रबाहु और बाँह के गहरे भाग।",
+			"to": "Lateral axillary nodes को।"
+		},
+		"cubital": {
+			"receives": "Basilic vein के साथ-साथ हाथ और अग्रबाहु का छोटी उँगली वाला भाग (supratrochlear), और brachial artery के साथ-साथ अग्रबाहु का गहरा भाग (cubital)।",
+			"to": "Lateral और central axillary nodes को।",
+			"injury": "हाथ के संक्रमणों में और sarcoidosis, syphilis और lymphoma में medial epicondyle के ऊपर छूकर महसूस होती हैं (“epitrochlear nodes”)।"
+		},
+		"cubital_n": {
+			"receives": "Brachial वाहिकाओं के साथ-साथ अग्रबाहु का गहरा भाग।",
+			"to": "Lateral axillary nodes को।"
+		},
+		"supratrochlear": {
+			"receives": "Basilic vein के साथ-साथ हाथ और अग्रबाहु का छोटी उँगली वाला भाग।",
+			"to": "Lateral axillary nodes को।",
+			"injury": "Epitrochlear nodes, medial epicondyle से कुछ सेंटीमीटर ऊपर: हाथ के संक्रमणों में और पूरे शरीर को प्रभावित करने वाली कुछ (systemic) बीमारियों में सूज जाती हैं।"
+		},
+		"superficial_inguinal": {
+			"receives": "पूरी टाँग की त्वचा (एड़ी और पैर के बाहरी भाग को छोड़कर), नितंब, नाभि के नीचे पेट की निचली दीवार, perineum और गुदा, अंडकोश या vulva, penis (glans को छोड़कर) और vagina का निचला भाग; round ligament के साथ-साथ गर्भाशय के fundus का एक भाग।",
+			"to": "Deep inguinal और external iliac nodes को।",
+			"injury": "ग्रोइन की त्वचा के ठीक नीचे दस से बीस nodes: inguinal ligament के नीचे एक आड़ा समूह और great saphenous vein के साथ एक खड़ा समूह। टाँग, पैर और जननांगों के संक्रमणों में और vulva, गुदा और penis के कैंसरों में ये सूज जाती हैं; कड़ी nodes टाँग के melanoma का फैलाव हो सकती हैं।"
+		},
+		"superomedial_inguinal": {
+			"receives": "बाहरी जननांग, perineum, गुदा और पेट की निचली दीवार।",
+			"to": "Deep inguinal और external iliac nodes को।"
+		},
+		"superolateral_inguinal": {
+			"receives": "नितंब और पेट की निचली दीवार का बगल वाला भाग।",
+			"to": "Deep inguinal और external iliac nodes को।"
+		},
+		"inferior_inguinal": {
+			"receives": "Great saphenous vein के साथ-साथ टाँग की त्वचा।",
+			"to": "Deep inguinal nodes को।"
+		},
+		"deep_inguinal": {
+			"receives": "Superficial inguinal nodes, femoral वाहिकाओं के साथ-साथ आने वाली टाँग की गहरी लसीका (popliteal nodes से), और penis या clitoris का glans।",
+			"to": "External iliac nodes को।",
+			"injury": "Femoral vein की भीतरी ओर एक से तीन nodes। सबसे ऊपरी (Cloquet’s node) femoral canal में होती है; सूज जाने पर इसे femoral hernia समझने की भूल हो सकती है, और इसका उलटा भी।"
+		},
+		"proximal_deep_inguinal": {
+			"receives": "बाक़ी deep inguinal nodes और superficial inguinal nodes।",
+			"to": "External iliac nodes को।",
+			"injury": "Cloquet’s (Rosenmüller’s) node, inguinal ligament के ठीक नीचे femoral canal में।"
+		},
+		"intermediate_deep_inguinal": {
+			"receives": "Popliteal nodes (टाँग का गहरा भाग, femoral vein के साथ-साथ) और superficial inguinal nodes।",
+			"to": "Proximal deep inguinal node और external iliac nodes को।"
+		},
+		"popliteal": {
+			"receives": "Small saphenous vein के साथ-साथ एड़ी और पैर का बाहरी भाग (superficial nodes), घुटने का जोड़, और tibial वाहिकाओं के साथ-साथ टाँग की गहरी लसीका (deep nodes)।",
+			"to": "Femoral वाहिकाओं के साथ-साथ deep inguinal nodes को।",
+			"injury": "घुटने के पीछे की चर्बी में लगभग छह छोटी nodes, जो शायद ही कभी छूकर महसूस होती हैं। एड़ी या पैर के बाहरी भाग का संक्रमण ग्रोइन से पहले इन तक पहुँचता है।"
+		},
+		"sup_popliteal": {
+			"receives": "Small saphenous vein के साथ-साथ एड़ी और पैर का बाहरी भाग।",
+			"to": "Deep popliteal nodes को।"
+		},
+		"deep_popliteal": {
+			"receives": "Anterior और posterior tibial वाहिकाओं के साथ-साथ टाँग का गहरा भाग, घुटने का जोड़, और superficial popliteal nodes।",
+			"to": "Femoral vein के साथ-साथ deep inguinal nodes को।"
+		},
+		"leg_nodes": {
+			"receives": "Anterior tibial, posterior tibial और fibular वाहिकाओं के साथ-साथ टाँग की गहरी मांसपेशियाँ और हड्डियाँ।",
+			"to": "Deep popliteal nodes को।",
+			"injury": "अकेली, छोटी, हमेशा न मिलने वाली nodes।"
+		},
+		"ant_tibial_n": {
+			"receives": "टाँग का अगला compartment।",
+			"to": "Deep popliteal nodes को।",
+			"injury": "Interosseous membrane पर, anterior tibial वाहिकाओं के पास; अक्सर होती ही नहीं।"
+		},
+		"post_tibial_n": {
+			"receives": "टाँग का पिछला भाग।",
+			"to": "Deep popliteal nodes को।"
+		},
+		"fibular_n": {
+			"receives": "Fibular वाहिकाओं के साथ-साथ टाँग का बाहरी भाग।",
+			"to": "Deep popliteal nodes को।"
+		}
+	}
+}

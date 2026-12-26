@@ -1,0 +1,1598 @@
+{
+	"ui": {
+		"canvas_aria": "Système lymphatique en 3D. Faites glisser pour pivoter, faites défiler ou pincez pour zoomer, cliquez sur un groupe de ganglions pour le sélectionner.",
+		"loading_name": "Système lymphatique",
+		"sub": "Apprenez les ganglions lymphatiques du corps",
+		"review_hint": "Cliquez sur un ganglion ou un organe pour voir son nom.",
+		"voice_title": "Commandes vocales (V), en anglais seulement. Dites une zone, par exemple « neck », « left armpit », « abdomen » ou « whole body ».",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "Tout",
+		"layer_2_title": "",
+		"xray_title": "Voir à travers tout et cliquer sur le ganglion dessous (X)",
+		"peel_title": "Cliquez sur un groupe de ganglions pour le masquer et voir ce qu’il y a dessous. Maj+clic fait de même.",
+		"bones_btn": "Contexte",
+		"bones_title": "Afficher ou masquer le squelette, les organes et les vaisseaux parmi lesquels se trouvent les ganglions (B)",
+		"view_hint_narrow": "Le zoom ne déplace que la caméra ; le quiz continue. Les rayons X permettent de toucher un ganglion à travers ce qui est devant. Le mode masquer cache le ganglion touché.",
+		"bones": "Lymphe",
+		"set_names": "Principaux 37",
+		"set_all": "Tous 109",
+		"set_hint_names": "Les 37 parties que les cours d’anatomie enseignent par leur nom : la rate, le thymus et les amygdales, le conduit thoracique et la citerne du chyle, et les groupes de ganglions du cou, de l’aisselle, du thorax, de l’abdomen, du bassin et de l’aine. Tout membre d’un groupe compte pour lui.",
+		"set_hint_all": "Chaque groupe de ganglions, organe et conduit du modèle, 109 au total, demandés un par un.",
+		"find_bone": "Trouvez un groupe de ganglions",
+		"search_ph": "ex. axillaires, inguinaux, rate",
+		"what_all": "Passer aux 109",
+		"what_names": "Passer aux 37 principaux",
+		"ctx_organ": "C’est : {name}, une partie du contexte. Les ganglions à côté forment le système lymphatique.",
+		"ctx_other": "Cela ne fait pas partie du système lymphatique.",
+		"thats_the_reveal": "Cliqué : {name}. Cliquez sur la pièce qui brille.",
+		"zoom_axilla": "Aisselle",
+		"zoom_elbow": "Bras et coude",
+		"zoom_groin": "Aine",
+		"zoom_knee": "Genou",
+		"zoom_face": "Tête",
+		"zoom_organs": "Organes et conduits",
+		"one_axilla": [
+			"Aisselle gauche",
+			"Aisselle droite"
+		],
+		"one_elbow": [
+			"Bras et coude gauches",
+			"Bras et coude droits"
+		],
+		"one_groin": [
+			"Aine gauche",
+			"Aine droite"
+		],
+		"one_knee": [
+			"Genou et jambe gauches",
+			"Genou et jambe droits"
+		],
+		"voice_listening": "À l’écoute… dites « neck », « left armpit », « abdomen », « whole body »",
+		"study_meta": "{i} sur {n} · ← → pour avancer, cliquez sur un ganglion, Échap pour effacer",
+		"peek_meta": "Pas dans l’ensemble principal : passez Lymphe à Tous 109 pour être interrogé dessus · ← → retour à la liste",
+		"no_bones": "Rien dans cette sélection",
+		"reveal_eyebrow": "Le voici. Cliquez sur la pièce qui brille",
+		"hint_study": "Parcourez les groupes de ganglions avec les flèches ou cliquez sur l’un d’eux pour voir son nom, ce qui s’y draine et où va sa lymphe ensuite. Échap efface la sélection. Pas de score.",
+		"hint_practice": "Trouvez chaque groupe de ganglions. Les erreurs reviennent quelques questions plus tard jusqu’à la bonne réponse. Les ganglions sont petits : un clic un peu à côté compte aussi. Les ganglions profonds sont derrière le contexte : utilisez les rayons X ou masquez le contexte (B).",
+		"hint_test": "Chaque groupe de ganglions une fois, chronométré, sans aide. Votre meilleur score est enregistré dans ce navigateur.",
+		"hints_hint_on": "Les noms disent où sont les ganglions et ce qui s’y draine, comme « Ganglion jugulo-digastrique (le ganglion de l’amygdale, sous l’angle de la mâchoire) ».",
+		"hints_hint_off": "Noms anatomiques seulement, comme « Ganglion jugulo-digastrique » et « Ganglions inguinaux superficiels ».",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> zoom (encore pour gauche, puis droite) · <kbd>Échap</kbd> effacer la sélection, puis dézoomer · <kbd>V</kbd> commandes vocales · <kbd>H</kbd> indices · <kbd>X</kbd> rayons X · <kbd>B</kbd> os · <kbd>C</kbd> vue épurée · <kbd>R</kbd> réinitialiser la vue",
+		"peel_on": "Mode masquer activé : cliquer sur un groupe de ganglions le masque.",
+		"layer_toast": [
+			"Tout",
+			"",
+			""
+		],
+		"receives": "Draine :",
+		"to": "Vers :",
+		"role": "Rôle :"
+	},
+	"units": {
+		"spleen": [
+			"Rate (le filtre du sang, sous les côtes gauches)",
+			"Rate"
+		],
+		"thymus": [
+			"Thymus (derrière le sternum ; là où mûrissent les lymphocytes T, gros chez l’enfant)",
+			"Thymus"
+		],
+		"tonsil": [
+			"Amygdales palatines (« les amygdales », au fond de la gorge)",
+			"Amygdales palatines"
+		],
+		"cisterna": [
+			"Citerne du chyle (le sac où se rassemble la lymphe des jambes et de l’intestin)",
+			"Citerne du chyle"
+		],
+		"thoracic_duct": [
+			"Conduit thoracique (le principal canal lymphatique du corps, se jette dans l’angle veineux gauche)",
+			"Conduit thoracique"
+		],
+		"right_duct": [
+			"Conduit lymphatique droit (la moitié droite de la tête, du bras et du thorax, se jette dans l’angle veineux droit)",
+			"Conduit lymphatique droit"
+		],
+		"lumbar_trunk": [
+			"Tronc lombaire (des ganglions lombaires jusqu’à la citerne du chyle)",
+			"Tronc lombaire"
+		],
+		"intestinal_trunk": [
+			"Tronc intestinal (lymphe laiteuse chargée de graisse, de l’intestin à la citerne du chyle)",
+			"Tronc intestinal"
+		],
+		"occipital": [
+			"Ganglions occipitaux (arrière de la tête, à la lisière des cheveux)",
+			"Ganglions occipitaux"
+		],
+		"mastoid": [
+			"Ganglions mastoïdiens (derrière l’oreille, sur la mastoïde)",
+			"Ganglions mastoïdiens"
+		],
+		"sup_parotid": [
+			"Ganglions parotidiens superficiels (sur la glande de la joue, devant l’oreille)",
+			"Ganglions parotidiens superficiels"
+		],
+		"preauricular": [
+			"Ganglions préauriculaires (juste devant l’oreille)",
+			"Ganglions préauriculaires"
+		],
+		"infraauricular": [
+			"Ganglions infra-auriculaires (sous le lobe de l’oreille)",
+			"Ganglions infra-auriculaires"
+		],
+		"intraparotid": [
+			"Ganglions parotidiens intraglandulaires (dans la glande parotide)",
+			"Ganglions parotidiens intraglandulaires"
+		],
+		"nasolabial": [
+			"Ganglion nasolabial (à côté du nez)",
+			"Ganglion nasolabial"
+		],
+		"buccinator": [
+			"Ganglion buccinateur (dans la joue, sur le muscle buccinateur)",
+			"Ganglion buccinateur"
+		],
+		"mandibular": [
+			"Ganglion mandibulaire (là où l’artère faciale croise la mandibule)",
+			"Ganglion mandibulaire"
+		],
+		"submental": [
+			"Ganglions submentaux (sous le menton : la lèvre inférieure, le menton et la pointe de la langue)",
+			"Ganglions submentaux"
+		],
+		"submandibular": [
+			"Ganglions submandibulaires (sous la mâchoire : le visage, la bouche et les dents)",
+			"Ganglions submandibulaires"
+		],
+		"sup_ant_cervical": [
+			"Ganglions cervicaux antérieurs superficiels (le long de la veine jugulaire antérieure, à l’avant du cou)",
+			"Ganglions cervicaux antérieurs superficiels"
+		],
+		"sup_lat_cervical": [
+			"Ganglions cervicaux latéraux superficiels (le long de la veine jugulaire externe)",
+			"Ganglions cervicaux latéraux superficiels"
+		],
+		"pretracheal": [
+			"Ganglions prétrachéaux (devant la trachée)",
+			"Ganglions prétrachéaux"
+		],
+		"thyroid_nodes": [
+			"Ganglions thyroïdiens (sur la glande thyroïde)",
+			"Ganglions thyroïdiens"
+		],
+		"paratracheal_c": [
+			"Ganglions paratrachéaux du cou (à côté de la trachée, le long du nerf laryngé récurrent)",
+			"Ganglions paratrachéaux cervicaux"
+		],
+		"jugulodigastric": [
+			"Ganglion jugulo-digastrique (le ganglion de l’amygdale, sous l’angle de la mâchoire)",
+			"Ganglion jugulo-digastrique"
+		],
+		"lat_sup_jugular": [
+			"Ganglions jugulaires latéraux supérieurs (chaîne cervicale profonde supérieure)",
+			"Ganglions jugulaires latéraux supérieurs"
+		],
+		"inf_deep_lat_cervical": [
+			"Ganglions cervicaux latéraux profonds inférieurs (chaîne profonde inférieure, avec le ganglion jugulo-omo-hyoïdien)",
+			"Ganglions cervicaux latéraux profonds inférieurs"
+		],
+		"ant_inf_jugular": [
+			"Ganglions jugulaires antérieurs inférieurs (chaîne profonde inférieure, devant la veine)",
+			"Ganglions jugulaires antérieurs inférieurs"
+		],
+		"supraclavicular": [
+			"Ganglions sus-claviculaires (au-dessus de la clavicule ; celui de gauche est le ganglion de Virchow)",
+			"Ganglions sus-claviculaires"
+		],
+		"retropharyngeal": [
+			"Ganglions rétropharyngiens (derrière le pharynx, devant la colonne)",
+			"Ganglions rétropharyngiens"
+		],
+		"parasternal": [
+			"Ganglions parasternaux (à côté du sternum, le long des vaisseaux thoraciques internes ; la partie interne du sein)",
+			"Ganglions parasternaux"
+		],
+		"intercostal": [
+			"Ganglions intercostaux (à l’arrière de chaque espace intercostal)",
+			"Ganglions intercostaux"
+		],
+		"prevertebral": [
+			"Ganglions prévertébraux (devant la colonne thoracique)",
+			"Ganglions prévertébraux"
+		],
+		"sup_diaphragmatic": [
+			"Ganglions phréniques supérieurs (sur la face supérieure du diaphragme)",
+			"Ganglions phréniques supérieurs"
+		],
+		"inf_diaphragmatic": [
+			"Ganglions phréniques inférieurs (sous le diaphragme, le long des artères phréniques)",
+			"Ganglions phréniques inférieurs"
+		],
+		"brachiocephalic_n": [
+			"Ganglions brachiocéphaliques (devant les grosses veines, au-dessus du cœur)",
+			"Ganglions brachiocéphaliques"
+		],
+		"prepericardial": [
+			"Ganglions prépéricardiques (devant le péricarde, derrière le sternum)",
+			"Ganglions prépéricardiques"
+		],
+		"lat_pericardial": [
+			"Ganglions péricardiques latéraux (à côté du péricarde, le long du nerf phrénique)",
+			"Ganglions péricardiques latéraux"
+		],
+		"paratracheal_t": [
+			"Ganglions paratrachéaux du thorax (de chaque côté de la trachée, au-dessus de sa bifurcation)",
+			"Ganglions paratrachéaux thoraciques"
+		],
+		"juxtaoesophageal": [
+			"Ganglions juxta-œsophagiens (le long de l’œsophage)",
+			"Ganglions juxta-œsophagiens"
+		],
+		"lig_arteriosum_n": [
+			"Ganglion du ligament artériel (sous la crosse de l’aorte)",
+			"Ganglion du ligament artériel"
+		],
+		"azygos_arch_n": [
+			"Ganglion de l’arc de la veine azygos (là où l’azygos se recourbe vers la veine cave)",
+			"Ganglion de l’arc de la veine azygos"
+		],
+		"sup_tracheobronchial": [
+			"Ganglions trachéobronchiques supérieurs (dans l’angle entre la trachée et chaque bronche)",
+			"Ganglions trachéobronchiques supérieurs"
+		],
+		"inf_tracheobronchial": [
+			"Ganglions trachéobronchiques inférieurs (les ganglions de la carène, sous la bifurcation de la trachée)",
+			"Ganglions trachéobronchiques inférieurs"
+		],
+		"intrapulmonary": [
+			"Ganglions intrapulmonaires (dans les poumons, le long des bronches ; noircis par la poussière des villes chez l’adulte)",
+			"Ganglions intrapulmonaires"
+		],
+		"precaval": [
+			"Ganglions précaves (devant la veine cave inférieure)",
+			"Ganglions précaves"
+		],
+		"lat_caval": [
+			"Ganglions caves latéraux (à droite de la veine cave inférieure)",
+			"Ganglions caves latéraux"
+		],
+		"retrocaval": [
+			"Ganglions rétrocaves (derrière la veine cave inférieure)",
+			"Ganglions rétrocaves"
+		],
+		"intermediate_lumbar": [
+			"Ganglions lombaires intermédiaires (entre l’aorte et la veine cave)",
+			"Ganglions lombaires intermédiaires"
+		],
+		"preaortic": [
+			"Ganglions préaortiques (devant l’aorte, autour de ses branches digestives)",
+			"Ganglions préaortiques"
+		],
+		"lat_aortic": [
+			"Ganglions aortiques latéraux (à gauche de l’aorte ; le testicule et le rein gauches)",
+			"Ganglions aortiques latéraux"
+		],
+		"retroaortic": [
+			"Ganglions rétroaortiques (derrière l’aorte)",
+			"Ganglions rétroaortiques"
+		],
+		"inf_epigastric_n": [
+			"Ganglions épigastriques inférieurs (le long des vaisseaux épigastriques inférieurs, dans le bas de la paroi abdominale)",
+			"Ganglions épigastriques inférieurs"
+		],
+		"coeliac": [
+			"Ganglions cœliaques (autour du tronc cœliaque ; le dernier filtre de l’estomac, du foie, de la rate et du pancréas)",
+			"Ganglions cœliaques"
+		],
+		"right_gastric_n": [
+			"Ganglions gastriques droits (le long de la petite courbure de l’estomac)",
+			"Ganglions gastriques droits"
+		],
+		"right_gastroomental_n": [
+			"Ganglions gastro-omentaux droits (le long de la grande courbure de l’estomac)",
+			"Ganglions gastro-omentaux droits"
+		],
+		"pyloric": [
+			"Ganglions pyloriques (autour de la sortie de l’estomac : suspyloriques, sous-pyloriques, rétropyloriques)",
+			"Ganglions pyloriques"
+		],
+		"sup_pancreatic": [
+			"Ganglions pancréatiques supérieurs (le long du bord supérieur du pancréas, avec l’artère splénique)",
+			"Ganglions pancréatiques supérieurs"
+		],
+		"inf_pancreatic": [
+			"Ganglions pancréatiques inférieurs (le long du bord inférieur du pancréas)",
+			"Ganglions pancréatiques inférieurs"
+		],
+		"sup_pancreaticoduodenal": [
+			"Ganglions pancréaticoduodénaux supérieurs (entre la tête du pancréas et le duodénum)",
+			"Ganglions pancréaticoduodénaux supérieurs"
+		],
+		"splenic_n": [
+			"Ganglions spléniques (au hile de la rate)",
+			"Ganglions spléniques"
+		],
+		"cystic": [
+			"Ganglion cystique (au col de la vésicule ; le repère du chirurgien, le ganglion de Lund)",
+			"Ganglion cystique"
+		],
+		"central_sma": [
+			"Ganglions mésentériques supérieurs centraux (à la racine du mésentère, autour de l’origine de l’artère)",
+			"Ganglions mésentériques supérieurs centraux"
+		],
+		"juxtaintestinal": [
+			"Ganglions mésentériques juxta-intestinaux (dispersés dans le mésentère près de l’intestin grêle)",
+			"Ganglions mésentériques juxta-intestinaux"
+		],
+		"ileocolic": [
+			"Ganglions iléocoliques (le long de l’artère iléocolique jusqu’au cæcum)",
+			"Ganglions iléocoliques"
+		],
+		"precaecal": [
+			"Ganglions précæcaux (devant le cæcum)",
+			"Ganglions précæcaux"
+		],
+		"retrocaecal": [
+			"Ganglions rétrocæcaux (derrière le cæcum)",
+			"Ganglions rétrocæcaux"
+		],
+		"appendicular": [
+			"Ganglions appendiculaires (dans le méso de l’appendice)",
+			"Ganglions appendiculaires"
+		],
+		"right_colic_n": [
+			"Ganglions coliques droits (le long de l’artère colique droite, le côlon ascendant)",
+			"Ganglions coliques droits"
+		],
+		"middle_colic_n": [
+			"Ganglions coliques moyens (le long de l’artère colique moyenne, le côlon transverse)",
+			"Ganglions coliques moyens"
+		],
+		"paracolic_sma": [
+			"Ganglions paracoliques (le long du bord interne du côlon droit et transverse)",
+			"Ganglions paracoliques"
+		],
+		"left_colic_n": [
+			"Ganglions coliques gauches (le long de l’artère colique gauche, le côlon descendant)",
+			"Ganglions coliques gauches"
+		],
+		"sigmoid_n": [
+			"Ganglions sigmoïdiens (dans le mésocôlon sigmoïde)",
+			"Ganglions sigmoïdiens"
+		],
+		"medial_common_iliac": [
+			"Ganglions iliaques communs médiaux (dans l’angle entre les deux artères iliaques communes)",
+			"Ganglions iliaques communs médiaux"
+		],
+		"lateral_common_iliac": [
+			"Ganglions iliaques communs latéraux (en dehors des artères iliaques communes, sur le psoas)",
+			"Ganglions iliaques communs latéraux"
+		],
+		"intermediate_common_iliac": [
+			"Ganglions iliaques communs intermédiaires (derrière les vaisseaux iliaques communs)",
+			"Ganglions iliaques communs intermédiaires"
+		],
+		"subaortic": [
+			"Ganglions subaortiques (juste sous la bifurcation de l’aorte, au promontoire)",
+			"Ganglions subaortiques"
+		],
+		"median_sacral_n": [
+			"Ganglions sacraux médians (le long de l’artère sacrale médiane, devant le sacrum)",
+			"Ganglions sacraux médians"
+		],
+		"medial_external_iliac": [
+			"Ganglions iliaques externes médiaux (en dedans de la veine iliaque externe)",
+			"Ganglions iliaques externes médiaux"
+		],
+		"intermediate_external_iliac": [
+			"Ganglions iliaques externes intermédiaires (entre l’artère et la veine iliaques externes)",
+			"Ganglions iliaques externes intermédiaires"
+		],
+		"lacunar": [
+			"Ganglions lacunaires (juste en dedans du ligament inguinal ; le médial est le ganglion de Cloquet)",
+			"Ganglions lacunaires"
+		],
+		"obturator": [
+			"Ganglions obturateurs (le long du nerf obturateur, sur la paroi latérale du bassin)",
+			"Ganglions obturateurs"
+		],
+		"sup_gluteal_n": [
+			"Ganglions glutéaux supérieurs (près de l’artère glutéale supérieure, dans la grande incisure ischiatique)",
+			"Ganglions glutéaux supérieurs"
+		],
+		"inf_gluteal_n": [
+			"Ganglions glutéaux inférieurs (près de l’artère glutéale inférieure)",
+			"Ganglions glutéaux inférieurs"
+		],
+		"lat_sacral_n": [
+			"Ganglions sacraux latéraux (le long des artères sacrales latérales, près des foramens sacraux)",
+			"Ganglions sacraux latéraux"
+		],
+		"prevesical": [
+			"Ganglions prévésicaux (devant la vessie)",
+			"Ganglions prévésicaux"
+		],
+		"postvesical": [
+			"Ganglions rétrovésicaux (derrière la vessie)",
+			"Ganglions rétrovésicaux"
+		],
+		"lat_vesical": [
+			"Ganglions vésicaux latéraux (à côté de la vessie)",
+			"Ganglions vésicaux latéraux"
+		],
+		"pararectal": [
+			"Ganglions pararectaux (à côté du rectum, dans le mésorectum)",
+			"Ganglions pararectaux"
+		],
+		"apical_axillary": [
+			"Ganglions axillaires apicaux (le sommet de l’aisselle ; tout s’y draine)",
+			"Ganglions axillaires apicaux"
+		],
+		"central_axillary": [
+			"Ganglions axillaires centraux (dans la graisse de l’aisselle ; ceux qu’on peut palper)",
+			"Ganglions axillaires centraux"
+		],
+		"lateral_axillary": [
+			"Ganglions axillaires latéraux ou huméraux (le long de la veine axillaire ; le bras)",
+			"Ganglions axillaires latéraux"
+		],
+		"anterior_axillary": [
+			"Ganglions axillaires antérieurs ou pectoraux (derrière le grand pectoral ; la majeure partie du sein)",
+			"Ganglions axillaires antérieurs"
+		],
+		"posterior_axillary": [
+			"Ganglions axillaires postérieurs ou subscapulaires (le long des vaisseaux subscapulaires ; le dos)",
+			"Ganglions axillaires postérieurs"
+		],
+		"interpectoral": [
+			"Ganglions interpectoraux (ganglions de Rotter, entre les deux muscles pectoraux)",
+			"Ganglions interpectoraux"
+		],
+		"infraclavicular": [
+			"Ganglions infraclaviculaires (ganglions deltopectoraux, le long de la veine céphalique sous la clavicule)",
+			"Ganglions infraclaviculaires"
+		],
+		"brachial": [
+			"Ganglions brachiaux (le long des vaisseaux brachiaux, dans le bras)",
+			"Ganglions brachiaux"
+		],
+		"cubital_n": [
+			"Ganglions cubitaux (profonds, à côté de l’artère brachiale au coude)",
+			"Ganglions cubitaux"
+		],
+		"supratrochlear": [
+			"Ganglions supratrochléaires (juste au-dessus de la face interne du coude, le long de la veine basilique ; la main et l’avant-bras)",
+			"Ganglions supratrochléaires"
+		],
+		"superomedial_inguinal": [
+			"Ganglions inguinaux superficiels supéro-médiaux (les organes génitaux, le périnée et le bas de la paroi abdominale)",
+			"Ganglions inguinaux superficiels supéro-médiaux"
+		],
+		"superolateral_inguinal": [
+			"Ganglions inguinaux superficiels supéro-latéraux (la fesse et le côté du bas de la paroi abdominale)",
+			"Ganglions inguinaux superficiels supéro-latéraux"
+		],
+		"inferior_inguinal": [
+			"Ganglions inguinaux superficiels inférieurs (le long de la grande veine saphène ; la peau de toute la jambe)",
+			"Ganglions inguinaux superficiels inférieurs"
+		],
+		"proximal_deep_inguinal": [
+			"Ganglion inguinal profond proximal (le plus haut, dans le canal fémoral : le ganglion de Cloquet)",
+			"Ganglion inguinal profond proximal"
+		],
+		"intermediate_deep_inguinal": [
+			"Ganglion inguinal profond intermédiaire (à côté de la veine fémorale)",
+			"Ganglion inguinal profond intermédiaire"
+		],
+		"sup_popliteal": [
+			"Ganglions poplités superficiels (là où se termine la petite veine saphène ; le talon et le bord externe du pied)",
+			"Ganglions poplités superficiels"
+		],
+		"deep_popliteal": [
+			"Ganglions poplités profonds (autour des vaisseaux poplités ; les parties profondes de la jambe)",
+			"Ganglions poplités profonds"
+		],
+		"ant_tibial_n": [
+			"Ganglion tibial antérieur (sur la membrane interosseuse, avec les vaisseaux tibiaux antérieurs)",
+			"Ganglion tibial antérieur"
+		],
+		"post_tibial_n": [
+			"Ganglion tibial postérieur (le long des vaisseaux tibiaux postérieurs, dans le mollet)",
+			"Ganglion tibial postérieur"
+		],
+		"fibular_n": [
+			"Ganglion fibulaire (le long des vaisseaux fibulaires)",
+			"Ganglion fibulaire"
+		]
+	},
+	"groups": {
+		"spleen": [
+			"Rate (le filtre du sang, sous les côtes gauches)",
+			"Rate"
+		],
+		"thymus": [
+			"Thymus (derrière le sternum ; là où mûrissent les lymphocytes T, gros chez l’enfant)",
+			"Thymus"
+		],
+		"tonsil": [
+			"Amygdales palatines (« les amygdales », au fond de la gorge)",
+			"Amygdales palatines"
+		],
+		"cisterna": [
+			"Citerne du chyle (le sac où se rassemble la lymphe des jambes et de l’intestin)",
+			"Citerne du chyle"
+		],
+		"thoracic_duct": [
+			"Conduit thoracique (le principal canal lymphatique du corps, se jette dans l’angle veineux gauche)",
+			"Conduit thoracique"
+		],
+		"right_duct": [
+			"Conduit lymphatique droit (la moitié droite de la tête, du bras et du thorax, se jette dans l’angle veineux droit)",
+			"Conduit lymphatique droit"
+		],
+		"lumbar_trunks": [
+			"Troncs lombaires (la lymphe des jambes, du bassin et des reins jusqu’à la citerne du chyle)",
+			"Troncs lombaires"
+		],
+		"intestinal_trunk": [
+			"Tronc intestinal (lymphe laiteuse chargée de graisse, de l’intestin à la citerne du chyle)",
+			"Tronc intestinal"
+		],
+		"occipital": [
+			"Ganglions occipitaux (arrière de la tête, à la lisière des cheveux)",
+			"Ganglions occipitaux"
+		],
+		"mastoid": [
+			"Ganglions mastoïdiens (derrière l’oreille, sur la mastoïde)",
+			"Ganglions mastoïdiens"
+		],
+		"parotid": [
+			"Ganglions parotidiens (dans et sur la glande de la joue devant l’oreille)",
+			"Ganglions parotidiens"
+		],
+		"facial": [
+			"Ganglions faciaux (le long de la veine faciale, sur la joue)",
+			"Ganglions faciaux"
+		],
+		"submental": [
+			"Ganglions submentaux (sous le menton : la lèvre inférieure, le menton et la pointe de la langue)",
+			"Ganglions submentaux"
+		],
+		"submandibular": [
+			"Ganglions submandibulaires (sous la mâchoire : le visage, la bouche et les dents)",
+			"Ganglions submandibulaires"
+		],
+		"superficial_cervical": [
+			"Ganglions cervicaux superficiels (le long de la veine jugulaire externe et à l’avant du cou)",
+			"Ganglions cervicaux superficiels"
+		],
+		"deep_ant_cervical": [
+			"Ganglions cervicaux antérieurs profonds (autour du larynx, de la thyroïde et de la trachée)",
+			"Ganglions cervicaux antérieurs profonds"
+		],
+		"deep_cervical": [
+			"Ganglions cervicaux profonds (la chaîne le long de la veine jugulaire interne ; le principal drainage du cou)",
+			"Ganglions cervicaux latéraux profonds"
+		],
+		"supraclavicular": [
+			"Ganglions sus-claviculaires (au-dessus de la clavicule ; celui de gauche est le ganglion de Virchow)",
+			"Ganglions sus-claviculaires"
+		],
+		"retropharyngeal": [
+			"Ganglions rétropharyngiens (derrière le pharynx, devant la colonne)",
+			"Ganglions rétropharyngiens"
+		],
+		"parasternal": [
+			"Ganglions parasternaux (à côté du sternum, le long des vaisseaux thoraciques internes ; la partie interne du sein)",
+			"Ganglions parasternaux"
+		],
+		"intercostal": [
+			"Ganglions intercostaux (à l’arrière de chaque espace intercostal)",
+			"Ganglions intercostaux"
+		],
+		"parietal_thoracic": [
+			"Ganglions de la paroi thoracique (parasternaux, intercostaux, prévertébraux, phréniques)",
+			"Ganglions pariétaux du thorax"
+		],
+		"diaphragmatic": [
+			"Ganglions phréniques (sur les deux faces du diaphragme)",
+			"Ganglions phréniques"
+		],
+		"mediastinal": [
+			"Ganglions médiastinaux (autour du cœur, des gros vaisseaux et de l’œsophage)",
+			"Ganglions médiastinaux"
+		],
+		"tracheobronchial": [
+			"Ganglions trachéobronchiques (à la bifurcation de la trachée ; les ganglions hilaires)",
+			"Ganglions trachéobronchiques"
+		],
+		"intrapulmonary": [
+			"Ganglions intrapulmonaires (dans les poumons, le long des bronches ; noircis par la poussière des villes chez l’adulte)",
+			"Ganglions intrapulmonaires"
+		],
+		"lumbar": [
+			"Ganglions lombaires (para-aortiques : le long de l’aorte et de la veine cave)",
+			"Ganglions lombaires"
+		],
+		"inf_epigastric_n": [
+			"Ganglions épigastriques inférieurs (le long des vaisseaux épigastriques inférieurs, dans le bas de la paroi abdominale)",
+			"Ganglions épigastriques inférieurs"
+		],
+		"coeliac": [
+			"Ganglions cœliaques (autour du tronc cœliaque ; le dernier filtre de l’estomac, du foie, de la rate et du pancréas)",
+			"Ganglions cœliaques"
+		],
+		"gastric": [
+			"Ganglions gastriques (le long des courbures de l’estomac et du pylore)",
+			"Ganglions gastriques"
+		],
+		"pancreatic": [
+			"Ganglions pancréatiques (le long du pancréas et de l’anse duodénale)",
+			"Ganglions pancréatiques"
+		],
+		"splenic_n": [
+			"Ganglions spléniques (au hile de la rate)",
+			"Ganglions spléniques"
+		],
+		"cystic": [
+			"Ganglion cystique (au col de la vésicule ; le repère du chirurgien, le ganglion de Lund)",
+			"Ganglion cystique"
+		],
+		"sma_nodes": [
+			"Ganglions mésentériques supérieurs (l’intestin grêle et le côlon droit)",
+			"Ganglions mésentériques supérieurs"
+		],
+		"ima_nodes": [
+			"Ganglions mésentériques inférieurs (le côlon gauche et le sigmoïde)",
+			"Ganglions mésentériques inférieurs"
+		],
+		"common_iliac": [
+			"Ganglions iliaques communs (là où se rejoint la lymphe de la jambe et du bassin avant les ganglions lombaires)",
+			"Ganglions iliaques communs"
+		],
+		"external_iliac": [
+			"Ganglions iliaques externes (la lymphe inguinale profonde sur son chemin vers le haut)",
+			"Ganglions iliaques externes"
+		],
+		"internal_iliac": [
+			"Ganglions iliaques internes (les organes du bassin et la fesse)",
+			"Ganglions iliaques internes"
+		],
+		"visceral_pelvic": [
+			"Ganglions viscéraux du pelvis (à côté de la vessie et du rectum)",
+			"Ganglions viscéraux du pelvis"
+		],
+		"axillary": [
+			"Ganglions axillaires (l’aisselle : cinq groupes qui drainent le bras, le sein et la paroi thoracique)",
+			"Ganglions axillaires"
+		],
+		"interpectoral": [
+			"Ganglions interpectoraux (ganglions de Rotter, entre les deux muscles pectoraux)",
+			"Ganglions interpectoraux"
+		],
+		"infraclavicular": [
+			"Ganglions infraclaviculaires (ganglions deltopectoraux, le long de la veine céphalique sous la clavicule)",
+			"Ganglions infraclaviculaires"
+		],
+		"brachial": [
+			"Ganglions brachiaux (le long des vaisseaux brachiaux, dans le bras)",
+			"Ganglions brachiaux"
+		],
+		"cubital": [
+			"Ganglions cubitaux (au-dessus de la face interne du coude)",
+			"Ganglions cubitaux"
+		],
+		"superficial_inguinal": [
+			"Ganglions inguinaux superficiels (juste sous la peau de l’aine)",
+			"Ganglions inguinaux superficiels"
+		],
+		"deep_inguinal": [
+			"Ganglions inguinaux profonds (à côté de la veine fémorale, sous le ligament inguinal)",
+			"Ganglions inguinaux profonds"
+		],
+		"popliteal": [
+			"Ganglions poplités (derrière le genou)",
+			"Ganglions poplités"
+		],
+		"leg_nodes": [
+			"Ganglions de la jambe (petits ganglions inconstants le long des vaisseaux de la jambe)",
+			"Ganglions tibiaux antérieurs, tibiaux postérieurs et fibulaires"
+		]
+	},
+	"regions": {
+		"organs": "Organes et conduits",
+		"head": "Tête et cou",
+		"torso": "Tronc",
+		"arm": "Bras",
+		"leg": "Jambe"
+	},
+	"subs": {
+		"lymphoid": "Organes lymphoïdes",
+		"ducts": "Troncs et conduits",
+		"headnodes": "Tête",
+		"neck": "Cou",
+		"chest": "Thorax",
+		"abdomen": "Abdomen",
+		"pelvis": "Bassin",
+		"axilla": "Aisselle",
+		"armnodes": "Bras et coude",
+		"groin": "Aine",
+		"legnodes": "Genou et jambe"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Os pariétal droit",
+		"b_parietal_bone_l": "Os pariétal gauche",
+		"b_frontal_bone": "Os frontal",
+		"b_occipital_bone": "Os occipital",
+		"b_sphenoid_bone": "Os sphénoïde",
+		"b_temporal_bone_r": "Os temporal droit",
+		"b_ethmoid_bone": "Os ethmoïde",
+		"b_inferior_nasal_concha_bone_r": "Cornet nasal inférieur droit",
+		"b_lacrimal_bone_r": "Os lacrymal droit",
+		"b_nasal_bone_r": "Os nasal droit",
+		"b_maxilla_r": "Maxillaire droit (mâchoire supérieure)",
+		"b_palatine_bone_r": "Os palatin droit",
+		"b_zygomatic_bone_r": "Os zygomatique droit (pommette)",
+		"b_mandible": "Mandibule (mâchoire inférieure)",
+		"b_hyoid_bone": "Os hyoïde",
+		"b_malleus_r": "Malléus droit (marteau)",
+		"b_incus_r": "Incus droit (enclume)",
+		"b_stapes_r": "Stapès droit (étrier)",
+		"b_atlas_c1": "Atlas (C1)",
+		"b_vertebra_c6": "Vertèbre C6",
+		"b_vertebra_c3": "Vertèbre C3",
+		"b_vertebra_c5": "Vertèbre C5",
+		"b_vertebra_c7": "Vertèbre C7",
+		"b_vertebra_c4": "Vertèbre C4",
+		"b_vertebra_t2": "Vertèbre T2",
+		"b_vertebra_t3": "Vertèbre T3",
+		"b_vertebra_t4": "Vertèbre T4",
+		"b_vertebra_t5": "Vertèbre T5",
+		"b_vertebra_t6": "Vertèbre T6",
+		"b_vertebra_t7": "Vertèbre T7",
+		"b_vertebra_t9": "Vertèbre T9",
+		"b_vertebra_t10": "Vertèbre T10",
+		"b_vertebra_t11": "Vertèbre T11",
+		"b_vertebra_t12": "Vertèbre T12",
+		"b_vertebra_t8": "Vertèbre T8",
+		"b_vertebra_t1": "Vertèbre T1",
+		"b_vertebra_l1": "Vertèbre L1",
+		"b_vertebra_l2": "Vertèbre L2",
+		"b_vertebra_l4": "Vertèbre L4",
+		"b_vertebra_l5": "Vertèbre L5",
+		"b_vertebra_l3": "Vertèbre L3",
+		"b_coccyx": "Coccyx",
+		"b_fifth_rib_r": "5e côte droite",
+		"b_first_rib_r": "1re côte droite",
+		"b_fourth_rib_r": "4e côte droite",
+		"b_second_rib_r": "2e côte droite",
+		"b_seventh_rib_r": "7e côte droite",
+		"b_sixth_rib_r": "6e côte droite",
+		"b_third_rib_r": "3e côte droite",
+		"b_eleventh_rib_r": "11e côte droite",
+		"b_twelfth_rib_r": "12e côte droite",
+		"b_eighth_rib_r": "8e côte droite",
+		"b_ninth_rib_r": "9e côte droite",
+		"b_tenth_rib_r": "10e côte droite",
+		"b_manubrium_of_sternum": "Manubrium sternal",
+		"b_xiphoid_process": "Processus xiphoïde",
+		"b_body_of_sternum": "Corps du sternum",
+		"b_clavicle_r": "Clavicule droite",
+		"b_humerus_r": "Humérus droit",
+		"b_patella_r": "Patella droite (rotule)",
+		"b_talus_r": "Talus droit (astragale)",
+		"b_calcaneus_r": "Calcanéus droit (os du talon)",
+		"b_navicular_bone_r": "Os naviculaire droit",
+		"b_cuboid_bone_r": "Os cuboïde droit",
+		"b_intermediate_cuneiform_bone_r": "Os cunéiforme intermédiaire droit",
+		"b_lateral_cuneiform_bone_r": "Os cunéiforme latéral droit",
+		"b_medial_cuneiform_bone_r": "Os cunéiforme médial droit",
+		"b_first_metatarsal_bone_r": "1er métatarsien droit (gros orteil)",
+		"b_fifth_metatarsal_bone_r": "5e métatarsien droit (petit orteil)",
+		"b_second_metatarsal_bone_r": "2e métatarsien droit (2e orteil)",
+		"b_third_metatarsal_bone_r": "3e métatarsien droit (3e orteil)",
+		"b_fourth_metatarsal_bone_r": "4e métatarsien droit (4e orteil)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Phalange distale droite — petit orteil",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Phalange distale droite — gros orteil",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Phalange distale droite — 4e orteil",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Phalange distale droite — 2e orteil",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Phalange distale droite — 3e orteil",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Phalange moyenne droite — 2e orteil",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Phalange moyenne droite — 3e orteil",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Phalange moyenne droite — 4e orteil",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Phalange moyenne droite — petit orteil",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Phalange proximale droite — gros orteil",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Phalange proximale droite — 2e orteil",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Phalange proximale droite — 3e orteil",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Phalange proximale droite — 4e orteil",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Phalange proximale droite — petit orteil",
+		"b_sesamoid_bones_of_foot_r": "Os sésamoïdes du pied droit",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Phalange distale droite — pouce",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Phalange distale droite — index",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Phalange distale droite — majeur",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Phalange distale droite — annulaire",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Phalange distale droite — auriculaire",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Phalange moyenne droite — index",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Phalange moyenne droite — majeur",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Phalange moyenne droite — annulaire",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Phalange moyenne droite — auriculaire",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Phalange proximale droite — pouce",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Phalange proximale droite — index",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Phalange proximale droite — majeur",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Phalange proximale droite — annulaire",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Phalange proximale droite — auriculaire",
+		"b_first_metacarpal_bone_r": "1er métacarpien droit (pouce)",
+		"b_second_metacarpal_bone_r": "2e métacarpien droit (index)",
+		"b_third_metacarpal_bone_r": "3e métacarpien droit (majeur)",
+		"b_fourth_metacarpal_bone_r": "4e métacarpien droit (annulaire)",
+		"b_fifth_metacarpal_bone_r": "5e métacarpien droit (auriculaire)",
+		"b_capitate_bone_r": "Os capitatum droit (grand os)",
+		"b_hamate_bone_r": "Os hamatum droit (os crochu)",
+		"b_lunate_bone_r": "Os lunatum droit (semi-lunaire)",
+		"b_pisiform_bone_r": "Os pisiforme droit",
+		"b_scaphoid_bone_r": "Os scaphoïde droit",
+		"b_trapezium_bone_r": "Os trapèze droit",
+		"b_trapezoid_bone_r": "Os trapézoïde droit",
+		"b_triquetrum_bone_r": "Os triquetrum droit (pyramidal)",
+		"b_axis_c2": "Axis (C2)",
+		"b_scapula_r": "Scapula droite (omoplate)",
+		"b_radius_r": "Radius droit",
+		"b_ulna_r": "Ulna droite (cubitus)",
+		"b_femur_r": "Fémur droit",
+		"b_hip_bone_r": "Os coxal droit (os de la hanche)",
+		"b_tibia_r": "Tibia droit",
+		"b_fibula_r": "Fibula droite (péroné)",
+		"b_sacrum": "Sacrum",
+		"b_temporal_bone_l": "Os temporal gauche",
+		"b_inferior_nasal_concha_bone_l": "Cornet nasal inférieur gauche",
+		"b_lacrimal_bone_l": "Os lacrymal gauche",
+		"b_nasal_bone_l": "Os nasal gauche",
+		"b_vomer": "Vomer",
+		"b_maxilla_l": "Maxillaire gauche (mâchoire supérieure)",
+		"b_palatine_bone_l": "Os palatin gauche",
+		"b_zygomatic_bone_l": "Os zygomatique gauche (pommette)",
+		"b_malleus_l": "Malléus gauche (marteau)",
+		"b_incus_l": "Incus gauche (enclume)",
+		"b_stapes_l": "Stapès gauche (étrier)",
+		"b_fifth_rib_l": "5e côte gauche",
+		"b_first_rib_l": "1re côte gauche",
+		"b_fourth_rib_l": "4e côte gauche",
+		"b_second_rib_l": "2e côte gauche",
+		"b_seventh_rib_l": "7e côte gauche",
+		"b_sixth_rib_l": "6e côte gauche",
+		"b_third_rib_l": "3e côte gauche",
+		"b_eleventh_rib_l": "11e côte gauche",
+		"b_twelfth_rib_l": "12e côte gauche",
+		"b_ninth_rib_l": "9e côte gauche",
+		"b_tenth_rib_l": "10e côte gauche",
+		"b_clavicle_l": "Clavicule gauche",
+		"b_humerus_l": "Humérus gauche",
+		"b_patella_l": "Patella gauche (rotule)",
+		"b_talus_l": "Talus gauche (astragale)",
+		"b_calcaneus_l": "Calcanéus gauche (os du talon)",
+		"b_navicular_bone_l": "Os naviculaire gauche",
+		"b_cuboid_bone_l": "Os cuboïde gauche",
+		"b_intermediate_cuneiform_bone_l": "Os cunéiforme intermédiaire gauche",
+		"b_lateral_cuneiform_bone_l": "Os cunéiforme latéral gauche",
+		"b_medial_cuneiform_bone_l": "Os cunéiforme médial gauche",
+		"b_first_metatarsal_bone_l": "1er métatarsien gauche (gros orteil)",
+		"b_fifth_metatarsal_bone_l": "5e métatarsien gauche (petit orteil)",
+		"b_second_metatarsal_bone_l": "2e métatarsien gauche (2e orteil)",
+		"b_third_metatarsal_bone_l": "3e métatarsien gauche (3e orteil)",
+		"b_fourth_metatarsal_bone_l": "4e métatarsien gauche (4e orteil)",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Phalange distale gauche — petit orteil",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Phalange distale gauche — gros orteil",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Phalange distale gauche — 4e orteil",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Phalange distale gauche — 2e orteil",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Phalange distale gauche — 3e orteil",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Phalange moyenne gauche — 2e orteil",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Phalange moyenne gauche — 3e orteil",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Phalange moyenne gauche — 4e orteil",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Phalange moyenne gauche — petit orteil",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Phalange proximale gauche — gros orteil",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Phalange proximale gauche — 2e orteil",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Phalange proximale gauche — 3e orteil",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Phalange proximale gauche — 4e orteil",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Phalange proximale gauche — petit orteil",
+		"b_sesamoid_bones_of_foot_l": "Os sésamoïdes du pied gauche",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Phalange distale gauche — pouce",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Phalange distale gauche — index",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Phalange distale gauche — majeur",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Phalange distale gauche — annulaire",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Phalange distale gauche — auriculaire",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Phalange moyenne gauche — index",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Phalange moyenne gauche — majeur",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Phalange moyenne gauche — annulaire",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Phalange moyenne gauche — auriculaire",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Phalange proximale gauche — pouce",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Phalange proximale gauche — index",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Phalange proximale gauche — majeur",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Phalange proximale gauche — annulaire",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Phalange proximale gauche — auriculaire",
+		"b_first_metacarpal_bone_l": "1er métacarpien gauche (pouce)",
+		"b_second_metacarpal_bone_l": "2e métacarpien gauche (index)",
+		"b_third_metacarpal_bone_l": "3e métacarpien gauche (majeur)",
+		"b_fourth_metacarpal_bone_l": "4e métacarpien gauche (annulaire)",
+		"b_fifth_metacarpal_bone_l": "5e métacarpien gauche (auriculaire)",
+		"b_capitate_bone_l": "Os capitatum gauche (grand os)",
+		"b_hamate_bone_l": "Os hamatum gauche (os crochu)",
+		"b_lunate_bone_l": "Os lunatum gauche (semi-lunaire)",
+		"b_pisiform_bone_l": "Os pisiforme gauche",
+		"b_scaphoid_bone_l": "Os scaphoïde gauche",
+		"b_trapezium_bone_l": "Os trapèze gauche",
+		"b_trapezoid_bone_l": "Os trapézoïde gauche",
+		"b_triquetrum_bone_l": "Os triquetrum gauche (pyramidal)",
+		"b_scapula_l": "Scapula gauche (omoplate)",
+		"b_radius_l": "Radius gauche",
+		"b_ulna_l": "Ulna gauche (cubitus)",
+		"b_femur_l": "Fémur gauche",
+		"b_hip_bone_l": "Os coxal gauche (os de la hanche)",
+		"b_tibia_l": "Tibia gauche",
+		"b_fibula_l": "Fibula gauche (péroné)",
+		"b_eighth_rib_l": "8e côte gauche",
+		"lung_r": "Poumon droit",
+		"lung_l": "Poumon gauche",
+		"trachea": "Trachée",
+		"oesophagus": "Œsophage",
+		"stomach": "Estomac",
+		"duodenum": "Duodénum",
+		"jejunum": "Intestin grêle",
+		"colon": "Côlon",
+		"liver": "Foie",
+		"gallbladder": "Vésicule biliaire",
+		"pancreas": "Pancréas",
+		"kidney_l": "Rein gauche",
+		"kidney_r": "Rein droit",
+		"bladder": "Vessie",
+		"thyroid": "Glande thyroïde",
+		"parotid_gland_l": "Glande parotide gauche",
+		"parotid_gland_r": "Glande parotide droite",
+		"submandibular_gland_l": "Glande submandibulaire gauche",
+		"submandibular_gland_r": "Glande submandibulaire droite",
+		"aorta": "Aorte",
+		"vena_cava": "Veine cave",
+		"brachiocephalic_v": "Veine brachiocéphalique",
+		"ijv_l": "Veine jugulaire interne gauche",
+		"ijv_r": "Veine jugulaire interne droite",
+		"carotid": "Artère carotide commune",
+		"subclavian_a": "Artère subclavière",
+		"axillary_v_l": "Vaisseaux axillaires gauches",
+		"axillary_v_r": "Vaisseaux axillaires droits",
+		"azygos": "Veine azygos",
+		"iliac_l": "Vaisseaux iliaques gauches",
+		"iliac_r": "Vaisseaux iliaques droits",
+		"femoral_l": "Vaisseaux fémoraux gauches",
+		"femoral_r": "Vaisseaux fémoraux droits",
+		"popliteal_l": "Artère poplitée gauche",
+		"popliteal_r": "Artère poplitée droite",
+		"t_lower_canine_l": "Canine inférieure gauche",
+		"t_lower_canine_r": "Canine inférieure droite",
+		"t_lower_first_molar_tooth_l": "Première molaire inférieure gauche",
+		"t_lower_first_molar_tooth_r": "Première molaire inférieure droite",
+		"t_lower_first_premolar_l": "Première prémolaire inférieure gauche",
+		"t_lower_first_premolar_r": "Première prémolaire inférieure droite",
+		"t_lower_lateral_incisor_l": "Incisive latérale inférieure gauche",
+		"t_lower_lateral_incisor_r": "Incisive latérale inférieure droite",
+		"t_lower_medial_incisor_l": "Incisive centrale inférieure gauche",
+		"t_lower_medial_incisor_r": "Incisive centrale inférieure droite",
+		"t_lower_second_molar_tooth_l": "Deuxième molaire inférieure gauche",
+		"t_lower_second_molar_tooth_r": "Deuxième molaire inférieure droite",
+		"t_lower_second_premolar_l": "Deuxième prémolaire inférieure gauche",
+		"t_lower_second_premolar_r": "Deuxième prémolaire inférieure droite",
+		"t_upper_canine_l": "Canine supérieure gauche",
+		"t_upper_canine_r": "Canine supérieure droite",
+		"t_upper_first_molar_tooth_l": "Première molaire supérieure gauche",
+		"t_upper_first_molar_tooth_r": "Première molaire supérieure droite",
+		"t_upper_first_premolar_l": "Première prémolaire supérieure gauche",
+		"t_upper_first_premolar_r": "Première prémolaire supérieure droite",
+		"t_upper_lateral_incisor_l": "Incisive latérale supérieure gauche",
+		"t_upper_lateral_incisor_r": "Incisive latérale supérieure droite",
+		"t_upper_medial_incisor_l": "Incisive centrale supérieure gauche",
+		"t_upper_medial_incisor_r": "Incisive centrale supérieure droite",
+		"t_upper_second_molar_tooth_l": "Deuxième molaire supérieure gauche",
+		"t_upper_second_molar_tooth_r": "Deuxième molaire supérieure droite",
+		"t_upper_second_premolar_l": "Deuxième prémolaire supérieure gauche",
+		"t_upper_second_premolar_r": "Deuxième prémolaire supérieure droite"
+	},
+	"notes": {
+		"spleen": {
+			"role": "Le plus grand organe lymphoïde, de la taille d’un poing, sous les 9e à 11e côtes gauches, derrière l’estomac. Sa pulpe rouge filtre le sang et en retire les globules rouges âgés et les bactéries ; sa pulpe blanche déclenche les réponses immunitaires contre les microbes du sang. La lymphe ne la traverse pas : elle n’a pas de vaisseaux lymphatiques entrants (afférents).",
+			"injury": "Augmente de volume dans la mononucléose infectieuse (« maladie du baiser »), le paludisme, la leucémie et l’hypertension portale ; on peut alors la palper sous les côtes gauches. Fragile et très vascularisée, c’est l’organe le plus souvent rompu lors d’un traumatisme abdominal fermé. Son ablation laisse à vie un risque d’infection fulminante par des bactéries encapsulées (pneumocoque, méningocoque) ; on administre donc des vaccins."
+		},
+		"thymus": {
+			"role": "Glande à deux lobes située derrière la partie haute du sternum, devant les gros vaisseaux. Les lymphocytes immatures venus de la moelle osseuse y mûrissent pour devenir des lymphocytes T, et ceux qui attaqueraient les propres tissus du corps y sont éliminés. Il atteint sa plus grande taille à la puberté ; ensuite, il régresse et se transforme en graisse.",
+			"injury": "Absent ou petit dans le syndrome de DiGeorge (trop peu de lymphocytes T). Les thymomes (tumeurs du thymus) et l’hyperplasie thymique sont associés à la myasthénie, que l’ablation du thymus peut améliorer. Chez le nourrisson, il peut donner une ombre normale en forme de « voile » sur la radiographie du thorax."
+		},
+		"tonsil": {
+			"role": "Deux masses de tissu lymphoïde, une de chaque côté du fond de la bouche, entre les piliers du voile du palais. Elles forment la plus grande partie de l’anneau de Waldeyer, avec l’amygdale pharyngée (végétations adénoïdes), les amygdales tubaires et l’amygdale linguale. Elles échantillonnent ce qui est inspiré et avalé et déclenchent les réponses immunitaires contre lui.",
+			"injury": "Amygdalite : mal de gorge, fièvre et un ganglion jugulo-digastrique gonflé et douloureux. Le phlegmon périamygdalien (abcès périamygdalien) est une collection de pus à côté de l’amygdale. L’amygdalectomie se fait pour des infections répétées ou une apnée du sommeil ; le saignement qui suit vient le plus souvent de la branche amygdalienne de l’artère faciale ou de la veine palatine externe."
+		},
+		"cisterna": {
+			"receives": "Les deux troncs lombaires (les deux jambes, le bassin, les reins et les parois postérieure et latérales de l’abdomen) et le tronc intestinal (le tube digestif, le foie, la rate et le pancréas ; après un repas, il transporte un chyle laiteux, chargé de graisse).",
+			"to": "Se rétrécit pour devenir le conduit thoracique, qui fait monter sa lymphe par le hiatus aortique du diaphragme.",
+			"injury": "Devant L1–L2, à droite de l’aorte et derrière le pilier droit du diaphragme ; souvent un plexus de vaisseaux plutôt qu’un sac unique. Une déchirure lors d’une opération répand du chyle dans l’abdomen (ascite chyleuse). Dessinée ici d’après les descriptions des manuels ; le modèle Z-Anatomy ne la contient pas."
+		},
+		"thoracic_duct": {
+			"receives": "La citerne du chyle (tout ce qui est sous le diaphragme), puis, en montant, les ganglions intercostaux postérieurs et le tronc bronchomédiastinal gauche, et à sa terminaison les troncs jugulaire et subclavier gauches : les trois quarts de la lymphe du corps.",
+			"to": "Se jette dans l’angle veineux gauche, où les veines jugulaire interne et subclavière gauches se rejoignent pour former la veine brachiocéphalique gauche.",
+			"injury": "Monte entre l’aorte et la veine azygos, derrière l’œsophage, passe à gauche vers T5 et décrit une crosse au-dessus de l’artère subclavière gauche à la racine du cou. Une déchirure lors d’une chirurgie thoracique ou une plaie par arme blanche répand du chyle dans la cavité pleurale (chylothorax). Le trajet dessiné suit les repères des manuels sur l’aorte, la veine azygos et l’œsophage du modèle."
+		},
+		"right_duct": {
+			"receives": "Les troncs jugulaire, subclavier et bronchomédiastinal droits : le côté droit de la tête et du cou, le bras droit, la paroi thoracique et le poumon droits, et la face supérieure du foie. Environ un quart de la lymphe du corps.",
+			"to": "Se jette dans l’angle veineux droit, où se rejoignent les veines jugulaire interne et subclavière droites. Souvent, les trois troncs s’ouvrent séparément dans les veines, et le conduit ne mesure qu’environ un centimètre ou est absent.",
+			"injury": "Dessiné ici comme un court tube à l’angle veineux droit ; le modèle Z-Anatomy ne le contient pas."
+		},
+		"lumbar_trunks": {
+			"receives": "Les ganglions aortiques latéraux et caves latéraux (lombaires) : les jambes, le bassin, les reins, les glandes surrénales, les testicules ou les ovaires et la paroi abdominale profonde, une lymphe déjà filtrée par les chaînes inguinales, iliaques et lombaires.",
+			"to": "La citerne du chyle ; le tronc gauche passe derrière l’aorte pour l’atteindre.",
+			"injury": "Dessinés ici depuis les ganglions lombaires les plus bas jusqu’à la citerne du chyle ; le modèle Z-Anatomy n’a pas de vaisseaux lymphatiques."
+		},
+		"intestinal_trunk": {
+			"receives": "Les ganglions préaortiques (cœliaques, mésentériques supérieurs et inférieurs) : l’estomac, les intestins, le foie, la rate et le pancréas. Après un repas gras, sa lymphe devient blanche de chyle (la graisse absorbée par les chylifères de l’intestin grêle).",
+			"to": "La citerne du chyle.",
+			"injury": "Le plus souvent un seul tronc, parfois plusieurs. Dessiné ici depuis les ganglions cœliaques jusqu’à la citerne du chyle ; le modèle Z-Anatomy n’a pas de vaisseaux lymphatiques."
+		},
+		"occipital": {
+			"receives": "L’arrière du cuir chevelu.",
+			"to": "La chaîne cervicale profonde (sa partie haute, par les ganglions accessoires).",
+			"injury": "Gonflent lors des infections du cuir chevelu (poux, impétigo) et de la rubéole, dont ils sont un signe classique."
+		},
+		"mastoid": {
+			"receives": "Le cuir chevelu derrière et au-dessus de l’oreille, la face postérieure du pavillon de l’oreille et le conduit auditif externe.",
+			"to": "La chaîne cervicale profonde.",
+			"injury": "Aussi appelés ganglions rétro-auriculaires ; gonflés derrière l’oreille dans la rubéole et les infections du cuir chevelu."
+		},
+		"parotid": {
+			"receives": "Le front et la tempe, les paupières et la conjonctive, le pavillon de l’oreille, la racine du nez et les joues ; les profonds aussi le conduit auditif externe, l’oreille moyenne et la glande parotide elle-même.",
+			"to": "La chaîne cervicale profonde, surtout la région jugulo-digastrique.",
+			"injury": "Un ganglion préauriculaire gonflé avec un œil rouge évoque une conjonctivite virale ou à chlamydia. Un cancer dans les ganglions parotidiens vient souvent d’un cancer de la peau du cuir chevelu ou du visage."
+		},
+		"sup_parotid": {
+			"receives": "Le front, la tempe, les paupières, le pavillon de l’oreille et le côté du nez.",
+			"to": "Les ganglions parotidiens profonds et la chaîne cervicale profonde."
+		},
+		"preauricular": {
+			"receives": "Les paupières, la conjonctive, la tempe et l’avant du pavillon de l’oreille.",
+			"to": "La chaîne cervicale profonde."
+		},
+		"infraauricular": {
+			"receives": "Le lobe de l’oreille, la glande parotide et la joue.",
+			"to": "La chaîne cervicale profonde."
+		},
+		"intraparotid": {
+			"receives": "La glande parotide, le conduit auditif externe, l’oreille moyenne et les paupières.",
+			"to": "La chaîne cervicale profonde."
+		},
+		"facial": {
+			"receives": "Les paupières, le nez, les joues, les lèvres et la muqueuse de la joue et des gencives.",
+			"to": "Les ganglions submandibulaires.",
+			"injury": "Petits ganglions inconstants le long de la veine faciale ; le buccinateur et le mandibulaire se palpent quand ils sont enflammés par une infection dentaire ou cutanée."
+		},
+		"nasolabial": {
+			"receives": "Le côté du nez et la lèvre supérieure.",
+			"to": "Les ganglions submandibulaires."
+		},
+		"buccinator": {
+			"receives": "La joue et la muqueuse qui la tapisse.",
+			"to": "Les ganglions submandibulaires."
+		},
+		"mandibular": {
+			"receives": "La joue, les lèvres et les gencives.",
+			"to": "Les ganglions submandibulaires."
+		},
+		"submental": {
+			"receives": "Le menton, le milieu de la lèvre inférieure, la pointe de la langue, le plancher de la bouche et les incisives inférieures.",
+			"to": "Les ganglions submandibulaires et le ganglion jugulo-omo-hyoïdien de la chaîne cervicale profonde.",
+			"injury": "Niveau IA du cou. Examinés dans les cancers de la lèvre et de la pointe de la langue ; gonflés quand les dents antérieures inférieures sont infectées."
+		},
+		"submandibular": {
+			"receives": "Le visage par les ganglions faciaux, le nez et les sinus, les joues, la lèvre supérieure et les côtés de la lèvre inférieure, les gencives et la plupart des dents, les bords des deux tiers antérieurs de la langue, le plancher de la bouche et la glande submandibulaire elle-même.",
+			"to": "La chaîne cervicale profonde (ganglions jugulo-digastrique et jugulo-omo-hyoïdien).",
+			"injury": "Niveau IB. Les ganglions qui gonflent le plus souvent lors d’une infection dentaire ; un ganglion dur peut être un signe de cancer de la bouche."
+		},
+		"superficial_cervical": {
+			"receives": "La peau du cou, le lobe de l’oreille et la région parotidienne.",
+			"to": "La chaîne cervicale profonde.",
+			"injury": "Juste sous la peau : les antérieurs le long de la veine jugulaire antérieure, les latéraux le long de la veine jugulaire externe sur le sterno-cléido-mastoïdien, où ils sont faciles à palper."
+		},
+		"sup_ant_cervical": {
+			"receives": "La peau de l’avant du cou.",
+			"to": "La chaîne cervicale profonde et les ganglions cervicaux antérieurs profonds."
+		},
+		"sup_lat_cervical": {
+			"receives": "Le lobe de l’oreille, la région parotidienne et la peau qui recouvre le sterno-cléido-mastoïdien.",
+			"to": "La chaîne cervicale profonde."
+		},
+		"deep_ant_cervical": {
+			"receives": "Le larynx, la glande thyroïde, la trachée et la partie haute de l’œsophage.",
+			"to": "La chaîne cervicale profonde ; les plus bas aussi les ganglions médiastinaux.",
+			"injury": "Niveau VI, le compartiment central. Les ganglions prétrachéaux et paratrachéaux (récurrentiels) sont le premier relais du cancer de la thyroïde et sont souvent retirés avec la thyroïde ; un ganglion delphien (prélaryngé) augmenté de volume, sur la membrane cricothyroïdienne, peut être un signe de cancer de la thyroïde ou du larynx."
+		},
+		"pretracheal": {
+			"receives": "La glande thyroïde, le larynx et la trachée.",
+			"to": "La chaîne cervicale profonde et les ganglions médiastinaux."
+		},
+		"thyroid_nodes": {
+			"receives": "La glande thyroïde.",
+			"to": "La chaîne cervicale profonde."
+		},
+		"paratracheal_c": {
+			"receives": "La thyroïde, la trachée, le larynx et l’œsophage.",
+			"to": "La chaîne cervicale profonde et les ganglions médiastinaux."
+		},
+		"deep_cervical": {
+			"receives": "Tous les autres ganglions de la tête et du cou. Certains organes s’y drainent aussi directement : l’amygdale, la langue, le pharynx et le nez vers le groupe supérieur ; la thyroïde, le larynx, la trachée et l’arrière du cuir chevelu vers le groupe inférieur.",
+			"to": "Le tronc jugulaire, qui rejoint le conduit thoracique à gauche et le conduit lymphatique droit (ou directement l’angle veineux) à droite.",
+			"injury": "Niveaux II–IV, le long de la veine jugulaire interne sous le sterno-cléido-mastoïdien : la chaîne retirée lors d’un curage ganglionnaire cervical. Le ganglion jugulo-digastrique (niveau II) gonfle dans l’amygdalite et le cancer de la langue ; le ganglion jugulo-omo-hyoïdien (niveau III/IV), dans le cancer de la pointe de la langue."
+		},
+		"jugulodigastric": {
+			"receives": "L’amygdale palatine, l’arrière de la langue et le pharynx, ainsi que la lymphe du visage et de la bouche transmise par les ganglions submandibulaires.",
+			"to": "Descend le long de la chaîne cervicale profonde jusqu’au tronc jugulaire.",
+			"injury": "Le « ganglion de l’amygdale », juste sous l’angle de la mâchoire, là où le ventre postérieur du digastrique croise la veine jugulaire interne : l’un des plus gros ganglions du cou, et celui qui gonfle lors d’un mal de gorge."
+		},
+		"lat_sup_jugular": {
+			"receives": "Les ganglions parotidiens, occipitaux, mastoïdiens et rétropharyngiens ; le nez, le pharynx et l’oreille.",
+			"to": "Les ganglions cervicaux latéraux profonds inférieurs."
+		},
+		"inf_deep_lat_cervical": {
+			"receives": "Les ganglions cervicaux profonds supérieurs, le larynx, la thyroïde et la trachée, et, par le ganglion jugulo-omo-hyoïdien, la langue.",
+			"to": "Le tronc jugulaire.",
+			"injury": "Les ganglions sus-claviculaires (scaléniques) font partie de ce groupe. Le ganglion jugulo-omo-hyoïdien se trouve là où l’omo-hyoïdien croise la veine jugulaire interne."
+		},
+		"ant_inf_jugular": {
+			"receives": "La thyroïde, le larynx et les ganglions cervicaux profonds supérieurs.",
+			"to": "Le tronc jugulaire."
+		},
+		"supraclavicular": {
+			"receives": "La partie basse de la chaîne cervicale profonde et les ganglions axillaires apicaux. Ceux de gauche se trouvent à la terminaison du conduit thoracique : la lymphe de l’abdomen et du thorax peut donc les atteindre.",
+			"to": "Les troncs jugulaire et subclavier, vers les angles veineux.",
+			"injury": "Niveaux IV et V. Un ganglion sus-claviculaire gauche augmenté de volume (ganglion de Virchow ; signe de Troisier) peut être le premier signe d’un cancer de l’estomac ou d’un autre cancer abdominal, remonté par le conduit thoracique ; un ganglion droit augmenté oriente plutôt vers un cancer du poumon ou de l’œsophage."
+		},
+		"retropharyngeal": {
+			"receives": "Le nasopharynx, l’arrière du nez et les sinus, la trompe auditive et l’oreille moyenne, le voile du palais et la partie haute du pharynx.",
+			"to": "La partie haute de la chaîne cervicale profonde.",
+			"injury": "Entre le pharynx et le fascia prévertébral, devant C1–C3. Chez le jeune enfant, ils peuvent former un abcès après une infection de la gorge (abcès rétropharyngé : raideur du cou, bave, bombement au fond de la gorge) ; ils régressent avec l’âge, si bien que l’adulte en fait rarement."
+		},
+		"parasternal": {
+			"receives": "La partie interne du sein, la paroi thoracique antérieure et la partie haute de la paroi abdominale, la face supérieure du foie et le diaphragme.",
+			"to": "Le tronc bronchomédiastinal, vers le conduit thoracique ou le conduit lymphatique droit.",
+			"injury": "Aussi appelés ganglions mammaires internes : un ou deux dans chaque espace intercostal à côté du sternum, le long des vaisseaux thoraciques internes. Le cancer du sein des quadrants internes peut s’y étendre, là où les ganglions ne se palpent pas à l’examen."
+		},
+		"intercostal": {
+			"receives": "L’arrière et le côté de la paroi thoracique, et la plèvre pariétale.",
+			"to": "Les supérieurs vers le conduit thoracique (à gauche) ou le conduit lymphatique droit (à droite) ; les inférieurs descendent vers la citerne du chyle.",
+			"injury": "Au niveau des têtes des côtes, à côté des vertèbres."
+		},
+		"parietal_thoracic": {
+			"receives": "La paroi thoracique, le diaphragme et la plèvre pariétale.",
+			"to": "Les troncs bronchomédiastinaux et le conduit thoracique."
+		},
+		"prevertebral": {
+			"receives": "La colonne vertébrale et l’arrière de la paroi thoracique.",
+			"to": "Le conduit thoracique."
+		},
+		"diaphragmatic": {
+			"receives": "Le diaphragme, le péricarde, la face supérieure du foie et la partie basse de la plèvre.",
+			"to": "Les ganglions parasternaux, médiastinaux et lombaires.",
+			"injury": "Les supérieurs (phréniques), en trois groupes sur la face thoracique ; les inférieurs, en dessous, le long des artères phréniques inférieures."
+		},
+		"sup_diaphragmatic": {
+			"receives": "Le diaphragme, le péricarde et la face supérieure du foie.",
+			"to": "Les ganglions parasternaux et médiastinaux."
+		},
+		"inf_diaphragmatic": {
+			"receives": "La face inférieure du diaphragme et l’arrière du foie.",
+			"to": "Les ganglions lombaires (aortiques latéraux)."
+		},
+		"mediastinal": {
+			"receives": "Le cœur et le péricarde, le thymus, l’œsophage, la trachée et, par les ganglions trachéobronchiques, les poumons.",
+			"to": "Les troncs bronchomédiastinaux, vers le conduit thoracique à gauche et le conduit lymphatique droit à droite.",
+			"injury": "Les ganglions évalués au scanner thoracique lors du bilan d’extension (stations 1 à 9 de la carte ganglionnaire internationale du cancer du poumon). Augmentés de volume dans le cancer du poumon, le lymphome, la sarcoïdose et la tuberculose ; ils peuvent comprimer le nerf laryngé récurrent (voix enrouée) ou la veine cave supérieure."
+		},
+		"brachiocephalic_n": {
+			"receives": "Le thymus, la thyroïde, le péricarde et l’avant du cœur.",
+			"to": "Les troncs bronchomédiastinaux."
+		},
+		"prepericardial": {
+			"receives": "L’avant du péricarde et le diaphragme.",
+			"to": "Les ganglions brachiocéphaliques et les ganglions parasternaux."
+		},
+		"lat_pericardial": {
+			"receives": "Les côtés du péricarde et le diaphragme.",
+			"to": "Les ganglions brachiocéphaliques et trachéobronchiques."
+		},
+		"paratracheal_t": {
+			"receives": "Les ganglions trachéobronchiques, la trachée et l’œsophage.",
+			"to": "Les troncs bronchomédiastinaux.",
+			"injury": "Stations 2 et 4 de la carte du cancer du poumon, prélevées à l’aiguille à travers la paroi des voies aériennes lors d’une bronchoscopie avec échographie endobronchique (EBUS)."
+		},
+		"juxtaoesophageal": {
+			"receives": "L’œsophage et l’arrière du péricarde.",
+			"to": "Le conduit thoracique et les ganglions trachéobronchiques.",
+			"injury": "Le cancer de l’œsophage s’étend le long de cette chaîne dans les deux sens, vers le cou et vers les ganglions cœliaques."
+		},
+		"lig_arteriosum_n": {
+			"receives": "La région de la crosse de l’aorte et le poumon gauche.",
+			"to": "Les ganglions paratrachéaux gauches.",
+			"injury": "Station 5 (fenêtre aorto-pulmonaire) de la carte du cancer du poumon ; un cancer à cet endroit peut léser le nerf laryngé récurrent gauche, qui passe en crochet sous la crosse de l’aorte (voix enrouée)."
+		},
+		"azygos_arch_n": {
+			"receives": "Le poumon droit et la trachée.",
+			"to": "Les ganglions paratrachéaux droits.",
+			"injury": "Un ganglion paratrachéal droit (station 4R) à la crosse de la veine azygos ; le « ganglion de l’azygos », visible dans l’angle trachéobronchique droit sur une radiographie quand il est augmenté de volume."
+		},
+		"tracheobronchial": {
+			"receives": "Les poumons par les ganglions intrapulmonaires et bronchopulmonaires (hilaires), les bronches, la trachée, le cœur et l’œsophage.",
+			"to": "Les ganglions paratrachéaux et les troncs bronchomédiastinaux.",
+			"injury": "Les ganglions hilaires et de la carène visibles sur la radiographie et le scanner thoraciques : augmentés des deux côtés dans la sarcoïdose et le lymphome, d’un seul côté dans le cancer du poumon et la tuberculose. Noircis par le carbone chez les citadins et les fumeurs."
+		},
+		"sup_tracheobronchial": {
+			"receives": "Les ganglions bronchopulmonaires (hilaires) et les bronches.",
+			"to": "Les ganglions paratrachéaux.",
+			"injury": "Stations 10 et 4 de la carte du cancer du poumon : dans l’angle entre la trachée et chaque bronche principale."
+		},
+		"inf_tracheobronchial": {
+			"receives": "Les deux poumons, la partie basse de la trachée, l’œsophage et le cœur.",
+			"to": "Surtout les ganglions paratrachéaux droits : la lymphe de la partie basse du poumon gauche passe donc du côté droit.",
+			"injury": "Les ganglions sous-carénaires (station 7), sous la bifurcation de la trachée, prélevés à l’aiguille lors d’une bronchoscopie ; augmentés de volume, ils élargissent l’angle de la bifurcation sur une radiographie."
+		},
+		"intrapulmonary": {
+			"receives": "Le tissu pulmonaire et les bronches segmentaires.",
+			"to": "Les ganglions bronchopulmonaires (hilaires) à la racine du poumon, puis les ganglions trachéobronchiques.",
+			"injury": "Le long des bronches, à l’intérieur du poumon (stations 11 à 14). Le carbone inhalé avec l’air des villes et la fumée aboutit ici : à l’autopsie, les poumons d’adulte montrent des ganglions noirs."
+		},
+		"lumbar": {
+			"receives": "Les ganglions iliaques communs (donc les deux jambes et le bassin), les reins, les glandes surrénales, les testicules ou les ovaires, les trompes utérines et le fond de l’utérus, et les parois postérieure et latérales de l’abdomen.",
+			"to": "Les troncs lombaires droit et gauche, vers la citerne du chyle.",
+			"injury": "Les ganglions para-aortiques et paracaves évalués au scanner dans le cancer du testicule, qui s’étend ici et non vers l’aine, car le testicule est descendu de la région lombaire avec ses vaisseaux. Trois chaînes : droite (cave), intermédiaire et gauche (aortique)."
+		},
+		"precaval": {
+			"receives": "Le côté droit du bassin, le rein droit et le testicule ou l’ovaire droit.",
+			"to": "Le tronc lombaire droit."
+		},
+		"lat_caval": {
+			"receives": "Les ganglions iliaques communs droits, le rein, la glande surrénale et le testicule ou l’ovaire droits.",
+			"to": "Le tronc lombaire droit."
+		},
+		"retrocaval": {
+			"receives": "Le côté droit de la paroi postérieure de l’abdomen et les ganglions iliaques communs droits.",
+			"to": "Le tronc lombaire droit."
+		},
+		"intermediate_lumbar": {
+			"receives": "La lymphe des deux côtés, qui passe entre la chaîne droite (cave) et la chaîne gauche (aortique).",
+			"to": "Les deux troncs lombaires.",
+			"injury": "Les ganglions « inter-aortico-caves », premier relais du cancer du testicule droit."
+		},
+		"preaortic": {
+			"receives": "Les ganglions cœliaques, mésentériques supérieurs et inférieurs : le tube digestif de l’estomac au haut rectum, ainsi que le foie, la rate et le pancréas.",
+			"to": "Le tronc intestinal."
+		},
+		"lat_aortic": {
+			"receives": "Les ganglions iliaques communs gauches, le rein, la glande surrénale et le testicule ou l’ovaire gauches, et la partie gauche de la paroi postérieure de l’abdomen.",
+			"to": "Le tronc lombaire gauche.",
+			"injury": "Premier relais du cancer du testicule gauche, au niveau de la veine rénale gauche, où se termine la veine testiculaire."
+		},
+		"retroaortic": {
+			"receives": "La paroi postérieure de l’abdomen.",
+			"to": "Le tronc lombaire gauche."
+		},
+		"inf_epigastric_n": {
+			"receives": "Le bas de la paroi abdominale antérieure, autour des vaisseaux épigastriques inférieurs.",
+			"to": "Les ganglions iliaques externes."
+		},
+		"coeliac": {
+			"receives": "L’estomac (par les ganglions gastriques), le foie et la vésicule biliaire (ganglions hépatiques), la rate et le pancréas (ganglions spléniques et pancréatiques) et la première partie du duodénum.",
+			"to": "Le tronc intestinal, vers la citerne du chyle.",
+			"injury": "Autour du tronc cœliaque, au niveau de T12 : le dernier filtre de l’intestin antérieur, examiné lors du bilan d’extension des cancers de l’estomac et du pancréas. Leur lymphe rejoint le conduit thoracique : c’est ainsi qu’un cancer de l’estomac peut apparaître dans le ganglion sus-claviculaire gauche (de Virchow)."
+		},
+		"gastric": {
+			"receives": "L’estomac : la petite courbure vers les ganglions gastriques droits et gauches, la grande courbure vers les ganglions gastro-omentaux, le pylore vers les ganglions pyloriques.",
+			"to": "Les ganglions cœliaques.",
+			"injury": "Le cancer de l’estomac s’étend d’abord à eux. Les chirurgiens les numérotent en « stations » (un système japonais) et les retirent avec l’estomac."
+		},
+		"right_gastric_n": {
+			"receives": "La partie pylorique de la petite courbure.",
+			"to": "Les ganglions hépatiques et cœliaques."
+		},
+		"right_gastroomental_n": {
+			"receives": "La moitié droite de la grande courbure et le grand omentum.",
+			"to": "Les ganglions pyloriques et cœliaques."
+		},
+		"pyloric": {
+			"receives": "Le pylore, la première partie du duodénum et la tête du pancréas.",
+			"to": "Les ganglions hépatiques et cœliaques."
+		},
+		"pancreatic": {
+			"receives": "Le pancréas et, par les ganglions pancréaticoduodénaux, le duodénum.",
+			"to": "Les ganglions cœliaques et mésentériques supérieurs.",
+			"injury": "Le cancer du pancréas les a souvent déjà atteints au moment où on le découvre, l’une des raisons pour lesquelles il est si difficile à guérir."
+		},
+		"sup_pancreatic": {
+			"receives": "Le corps et la queue du pancréas, et la partie haute de l’estomac.",
+			"to": "Les ganglions cœliaques."
+		},
+		"inf_pancreatic": {
+			"receives": "La partie basse du pancréas et le duodénum.",
+			"to": "Les ganglions mésentériques supérieurs."
+		},
+		"sup_pancreaticoduodenal": {
+			"receives": "La tête du pancréas et le duodénum.",
+			"to": "Les ganglions hépatiques et cœliaques."
+		},
+		"splenic_n": {
+			"receives": "La rate, la queue du pancréas et le fundus de l’estomac.",
+			"to": "Les ganglions cœliaques, le long de l’artère splénique."
+		},
+		"cystic": {
+			"receives": "La vésicule biliaire.",
+			"to": "Les ganglions hépatiques et les ganglions cœliaques.",
+			"injury": "Un repère dans le triangle de Calot : l’artère cystique passe près de lui, aussi les chirurgiens le cherchent-ils lors de l’ablation de la vésicule. Aussi appelé ganglion de Lund ou de Mascagni."
+		},
+		"sma_nodes": {
+			"receives": "Le jéjunum, l’iléon, le cæcum, l’appendice, le côlon ascendant et la plus grande partie du côlon transverse, sur trois étages : les ganglions juxta-intestinaux près de l’intestin, les ganglions intermédiaires le long des artères, les ganglions centraux à la racine de l’artère.",
+			"to": "Les ganglions cœliaques et préaortiques, et le tronc intestinal.",
+			"injury": "Environ 100 à 200 ganglions dans le mésentère. L’adénite mésentérique (ganglions iléocoliques gonflés chez l’enfant après un virus) peut ressembler à une appendicite. Le cancer du côlon est classé selon le nombre de ces ganglions atteints : une opération pour cancer retire donc le mésentère avec l’intestin."
+		},
+		"central_sma": {
+			"receives": "Tous les autres ganglions mésentériques supérieurs.",
+			"to": "Les ganglions préaortiques et le tronc intestinal."
+		},
+		"juxtaintestinal": {
+			"receives": "Le jéjunum et l’iléon.",
+			"to": "Les ganglions intermédiaires le long des artères, puis les ganglions centraux."
+		},
+		"ileocolic": {
+			"receives": "La fin de l’iléon, le cæcum et l’appendice.",
+			"to": "Les ganglions mésentériques supérieurs centraux.",
+			"injury": "Le groupe qui gonfle dans l’adénite mésentérique et dans la maladie de Crohn de l’iléon terminal."
+		},
+		"precaecal": {
+			"receives": "Le cæcum.",
+			"to": "Les ganglions iléocoliques."
+		},
+		"retrocaecal": {
+			"receives": "Le cæcum et un appendice rétrocæcal.",
+			"to": "Les ganglions iléocoliques."
+		},
+		"appendicular": {
+			"receives": "L’appendice.",
+			"to": "Les ganglions iléocoliques."
+		},
+		"right_colic_n": {
+			"receives": "Le côlon ascendant.",
+			"to": "Les ganglions mésentériques supérieurs centraux."
+		},
+		"middle_colic_n": {
+			"receives": "Le côlon transverse.",
+			"to": "Les ganglions mésentériques supérieurs centraux."
+		},
+		"paracolic_sma": {
+			"receives": "Le côlon ascendant et le côlon transverse, le long de leur bord interne.",
+			"to": "Les ganglions coliques droits et moyens."
+		},
+		"ima_nodes": {
+			"receives": "Le tiers gauche du côlon transverse, le côlon descendant et le sigmoïde, et le haut rectum.",
+			"to": "Les ganglions préaortiques à la racine de l’artère mésentérique inférieure, puis le tronc intestinal.",
+			"injury": "Le cancer du côlon gauche et du rectum s’étend le long de ces ganglions. Le ganglion apical, à l’origine de l’artère, est le plus haut ; s’il est atteint par le cancer, le pronostic est moins bon."
+		},
+		"left_colic_n": {
+			"receives": "Le côlon descendant et la partie gauche du côlon transverse.",
+			"to": "Les ganglions mésentériques inférieurs, à la racine de l’artère."
+		},
+		"sigmoid_n": {
+			"receives": "Le côlon sigmoïde.",
+			"to": "Les ganglions mésentériques inférieurs, à la racine de l’artère."
+		},
+		"common_iliac": {
+			"receives": "Les ganglions iliaques externes et internes : les deux jambes, les organes du bassin, le périnée et le bas de la paroi abdominale.",
+			"to": "Les ganglions lombaires (aortiques latéraux et caves latéraux).",
+			"injury": "Le dernier relais pelvien avant la chaîne lombaire (para-aortique) ; souvent retirés lors de la chirurgie des cancers du col de l’utérus, de la vessie ou de la prostate."
+		},
+		"medial_common_iliac": {
+			"receives": "Les ganglions iliaques internes et les organes du bassin.",
+			"to": "Les ganglions lombaires."
+		},
+		"lateral_common_iliac": {
+			"receives": "Les ganglions iliaques externes, donc la jambe et le bas de la paroi abdominale.",
+			"to": "Les ganglions lombaires."
+		},
+		"intermediate_common_iliac": {
+			"receives": "Les ganglions iliaques externes et internes.",
+			"to": "Les ganglions lombaires."
+		},
+		"subaortic": {
+			"receives": "Les chaînes iliaques communes médiales des deux côtés et le rectum.",
+			"to": "Les ganglions lombaires.",
+			"injury": "Les ganglions situés sur le promontoire du sacrum, sous la bifurcation de l’aorte."
+		},
+		"median_sacral_n": {
+			"receives": "La paroi postérieure du bassin et le rectum.",
+			"to": "Les ganglions subaortiques et iliaques communs."
+		},
+		"external_iliac": {
+			"receives": "Les ganglions inguinaux profonds (donc toute la jambe), le bas de la paroi abdominale, la vessie, la prostate ou le col de l’utérus et la partie haute du vagin, et le gland du pénis ou du clitoris.",
+			"to": "Les ganglions iliaques communs.",
+			"injury": "Trois chaînes le long des vaisseaux iliaques externes : médiale, intermédiaire et latérale. Les cancers de la vessie, de la prostate et du col de l’utérus s’y étendent ; les ganglions obturateurs sont parmi les premiers atteints par les cancers de la prostate et de la vessie."
+		},
+		"medial_external_iliac": {
+			"receives": "Les ganglions inguinaux profonds, la vessie, la prostate, le col de l’utérus et le gland du pénis ou du clitoris.",
+			"to": "Les ganglions iliaques communs."
+		},
+		"intermediate_external_iliac": {
+			"receives": "Les ganglions inguinaux profonds et le bas de la paroi abdominale.",
+			"to": "Les ganglions iliaques communs."
+		},
+		"lacunar": {
+			"receives": "La lymphe des ganglions inguinaux profonds, quand elle passe sous le ligament inguinal.",
+			"to": "Les chaînes iliaques externes.",
+			"injury": "Le ganglion lacunaire médial, dans le canal fémoral, est souvent considéré comme le ganglion de Cloquet (de Rosenmüller) ; gonflé, il peut être pris pour une hernie fémorale."
+		},
+		"obturator": {
+			"receives": "La vessie, la prostate, le col de l’utérus et la partie haute du vagin.",
+			"to": "Les ganglions iliaques externes et internes.",
+			"injury": "Le long du nerf obturateur, sur la paroi latérale du bassin : la région sentinelle des cancers de la prostate et de la vessie, retirée lors d’un curage ganglionnaire pelvien."
+		},
+		"internal_iliac": {
+			"receives": "Les organes du bassin (vessie, prostate ou utérus et vagin, rectum), le périnée profond, la fesse par les ganglions glutéaux et l’arrière de la cuisse.",
+			"to": "Les ganglions iliaques communs.",
+			"injury": "Autour de l’artère iliaque interne et de ses branches. Les cancers du rectum, du col de l’utérus et de la prostate s’y étendent."
+		},
+		"sup_gluteal_n": {
+			"receives": "La fesse et l’arrière de la hanche, le long des vaisseaux glutéaux supérieurs.",
+			"to": "Les ganglions iliaques internes et communs."
+		},
+		"inf_gluteal_n": {
+			"receives": "Le bas de la fesse, l’arrière de la cuisse et le périnée profond.",
+			"to": "Les ganglions iliaques internes."
+		},
+		"lat_sacral_n": {
+			"receives": "La paroi postérieure du bassin, le rectum et la prostate ou le col de l’utérus.",
+			"to": "Les ganglions iliaques internes et communs."
+		},
+		"visceral_pelvic": {
+			"receives": "La vessie (ganglions paravésicaux) et le rectum (ganglions pararectaux).",
+			"to": "Les ganglions iliaques internes et externes.",
+			"injury": "Petits ganglions dans la graisse à côté des organes, les premiers atteints par les cancers de la vessie et du rectum."
+		},
+		"prevesical": {
+			"receives": "L’avant de la vessie.",
+			"to": "Les ganglions iliaques externes."
+		},
+		"postvesical": {
+			"receives": "L’arrière de la vessie, les vésicules séminales et la prostate.",
+			"to": "Les ganglions iliaques internes."
+		},
+		"lat_vesical": {
+			"receives": "Les côtés de la vessie.",
+			"to": "Les ganglions iliaques externes et internes."
+		},
+		"pararectal": {
+			"receives": "Le rectum et la partie haute du canal anal.",
+			"to": "Les ganglions mésentériques inférieurs (haut rectum) et les ganglions iliaques internes (bas rectum).",
+			"injury": "Situés dans le mésorectum : la chirurgie du cancer du rectum retire donc tout le mésorectum pour les enlever (exérèse totale du mésorectum)."
+		},
+		"axillary": {
+			"receives": "Le bras et la main (groupe latéral), le sein et la paroi thoracique antérieure (groupe antérieur), le dos et l’épaule (groupe postérieur) ; les groupes central et apical recueillent la lymphe des trois autres.",
+			"to": "Le tronc subclavier, vers le conduit thoracique à gauche et vers le conduit lymphatique droit ou l’angle veineux à droite.",
+			"injury": "Vingt à trente ganglions dans l’aisselle, examinés et biopsiés dans le cancer du sein. Les chirurgiens les répartissent en trois niveaux : I en dehors du petit pectoral, II derrière lui, III (apical) en dedans de lui. Leur ablation peut laisser un bras gonflé (lymphœdème)."
+		},
+		"apical_axillary": {
+			"receives": "Tous les autres groupes axillaires, les ganglions infraclaviculaires et la partie haute du sein.",
+			"to": "Le tronc subclavier.",
+			"injury": "Niveau III, en dedans du petit pectoral, au sommet de l’aisselle."
+		},
+		"central_axillary": {
+			"receives": "Les groupes latéral, antérieur et postérieur.",
+			"to": "Les ganglions apicaux.",
+			"injury": "Dans la graisse de l’aisselle, contre la paroi thoracique : les ganglions les plus faciles à palper à l’examen ; niveau II quand ils sont derrière le petit pectoral."
+		},
+		"lateral_axillary": {
+			"receives": "Presque tout le bras (sa lymphe profonde et le côté de la veine basilique), sauf la bande qui longe la veine céphalique.",
+			"to": "Les ganglions centraux et apicaux.",
+			"injury": "Aussi appelés groupe huméral, derrière la veine axillaire ; niveau I."
+		},
+		"anterior_axillary": {
+			"receives": "Le sein (la majeure partie de sa lymphe) et la peau et les muscles de l’avant et du côté du tronc jusqu’au nombril.",
+			"to": "Les ganglions centraux et apicaux.",
+			"injury": "Le groupe pectoral, le long des vaisseaux thoraciques latéraux au bord inférieur du petit pectoral : les premiers ganglions (sentinelles) de la plupart des cancers du sein ; niveau I."
+		},
+		"posterior_axillary": {
+			"receives": "La peau et les muscles du dos jusqu’à la crête iliaque, et l’arrière de l’épaule.",
+			"to": "Les ganglions centraux et apicaux.",
+			"injury": "Le groupe subscapulaire, le long des vaisseaux subscapulaires à l’arrière de l’aisselle ; le nerf thoracodorsal passe parmi eux et risque d’être lésé lors de leur ablation."
+		},
+		"interpectoral": {
+			"receives": "Le sein et les muscles pectoraux.",
+			"to": "Les ganglions axillaires apicaux.",
+			"injury": "Les ganglions de Rotter, entre le grand et le petit pectoral : un à quatre petits ganglions, qui peuvent être retirés lors de la chirurgie du cancer du sein."
+		},
+		"infraclavicular": {
+			"receives": "Le côté du pouce de la main et de l’avant-bras, le long de la veine céphalique, et la partie haute du sein.",
+			"to": "Les ganglions axillaires apicaux et le tronc subclavier.",
+			"injury": "Les ganglions deltopectoraux, dans le sillon entre le deltoïde et le grand pectoral, là où la veine céphalique s’enfonce ; une voie depuis le côté du pouce qui court-circuite les ganglions bas de l’aisselle."
+		},
+		"brachial": {
+			"receives": "Les parties profondes de l’avant-bras et du bras, le long des vaisseaux brachiaux.",
+			"to": "Les ganglions axillaires latéraux."
+		},
+		"cubital": {
+			"receives": "Le côté de l’auriculaire de la main et de l’avant-bras, le long de la veine basilique (supratrochléaires), et les parties profondes de l’avant-bras, le long de l’artère brachiale (cubitaux).",
+			"to": "Les ganglions axillaires latéraux et centraux.",
+			"injury": "Palpables au-dessus de l’épicondyle médial dans les infections de la main et dans la sarcoïdose, la syphilis et le lymphome (« ganglions épitrochléens »)."
+		},
+		"cubital_n": {
+			"receives": "Les parties profondes de l’avant-bras, le long des vaisseaux brachiaux.",
+			"to": "Les ganglions axillaires latéraux."
+		},
+		"supratrochlear": {
+			"receives": "Le côté de l’auriculaire de la main et de l’avant-bras, le long de la veine basilique.",
+			"to": "Les ganglions axillaires latéraux.",
+			"injury": "Les ganglions épitrochléens, quelques centimètres au-dessus de l’épicondyle médial : gonflés dans les infections de la main et certaines maladies générales."
+		},
+		"superficial_inguinal": {
+			"receives": "La peau de toute la jambe (sauf le talon et le bord externe du pied), la fesse, la paroi abdominale sous le nombril, le périnée et l’anus, le scrotum ou la vulve, le pénis (sauf le gland) et la partie basse du vagin ; une partie du fond de l’utérus, le long du ligament rond.",
+			"to": "Les ganglions inguinaux profonds et iliaques externes.",
+			"injury": "Dix à vingt ganglions juste sous la peau de l’aine : un groupe horizontal sous le ligament inguinal et un groupe vertical le long de la grande veine saphène. Ils gonflent dans les infections de la jambe, du pied et des organes génitaux et dans les cancers de la vulve, de l’anus et du pénis ; des ganglions durs peuvent correspondre à l’extension d’un mélanome de la jambe."
+		},
+		"superomedial_inguinal": {
+			"receives": "Les organes génitaux externes, le périnée, l’anus et le bas de la paroi abdominale.",
+			"to": "Les ganglions inguinaux profonds et iliaques externes."
+		},
+		"superolateral_inguinal": {
+			"receives": "La fesse et le côté du bas de la paroi abdominale.",
+			"to": "Les ganglions inguinaux profonds et iliaques externes."
+		},
+		"inferior_inguinal": {
+			"receives": "La peau de la jambe, le long de la grande veine saphène.",
+			"to": "Les ganglions inguinaux profonds."
+		},
+		"deep_inguinal": {
+			"receives": "Les ganglions inguinaux superficiels, la lymphe profonde de la jambe le long des vaisseaux fémoraux (venue des ganglions poplités) et le gland du pénis ou du clitoris.",
+			"to": "Les ganglions iliaques externes.",
+			"injury": "Un à trois ganglions sur le côté interne de la veine fémorale. Le plus haut (ganglion de Cloquet) se trouve dans le canal fémoral ; gonflé, il peut être pris pour une hernie fémorale, et inversement."
+		},
+		"proximal_deep_inguinal": {
+			"receives": "Les autres ganglions inguinaux profonds et les ganglions inguinaux superficiels.",
+			"to": "Les ganglions iliaques externes.",
+			"injury": "Le ganglion de Cloquet (de Rosenmüller), dans le canal fémoral, juste sous le ligament inguinal."
+		},
+		"intermediate_deep_inguinal": {
+			"receives": "Les ganglions poplités (les parties profondes de la jambe, le long de la veine fémorale) et les ganglions inguinaux superficiels.",
+			"to": "Le ganglion inguinal profond proximal et les ganglions iliaques externes."
+		},
+		"popliteal": {
+			"receives": "Le talon et le bord externe du pied, le long de la petite veine saphène (ganglions superficiels) ; l’articulation du genou et la lymphe profonde de la jambe, le long des vaisseaux tibiaux (ganglions profonds).",
+			"to": "Le long des vaisseaux fémoraux, jusqu’aux ganglions inguinaux profonds.",
+			"injury": "Six petits ganglions environ dans la graisse derrière le genou, rarement palpables. Une infection du talon ou du bord externe du pied les atteint avant l’aine."
+		},
+		"sup_popliteal": {
+			"receives": "Le talon et le bord externe du pied, le long de la petite veine saphène.",
+			"to": "Les ganglions poplités profonds."
+		},
+		"deep_popliteal": {
+			"receives": "Les parties profondes de la jambe le long des vaisseaux tibiaux antérieurs et postérieurs, l’articulation du genou et les ganglions poplités superficiels.",
+			"to": "Les ganglions inguinaux profonds, le long de la veine fémorale."
+		},
+		"leg_nodes": {
+			"receives": "Les muscles profonds et les os de la jambe, le long des vaisseaux tibiaux antérieurs, tibiaux postérieurs et fibulaires.",
+			"to": "Les ganglions poplités profonds.",
+			"injury": "Petits ganglions isolés et inconstants."
+		},
+		"ant_tibial_n": {
+			"receives": "La loge antérieure de la jambe.",
+			"to": "Les ganglions poplités profonds.",
+			"injury": "Sur la membrane interosseuse, près des vaisseaux tibiaux antérieurs ; souvent absent."
+		},
+		"post_tibial_n": {
+			"receives": "L’arrière de la jambe.",
+			"to": "Les ganglions poplités profonds."
+		},
+		"fibular_n": {
+			"receives": "Le côté externe de la jambe, le long des vaisseaux fibulaires.",
+			"to": "Les ganglions poplités profonds."
+		}
+	}
+}

@@ -1,0 +1,1598 @@
+{
+	"ui": {
+		"canvas_aria": "3D lenf sistemi. Döndürmek için sürükleyin, yakınlaştırmak için kaydırın ya da iki parmakla sıkıştırın, seçmek için bir nod grubuna tıklayın.",
+		"loading_name": "Lenf sistemi",
+		"sub": "Vücudun lenf nodlarını öğrenin",
+		"review_hint": "Adını görmek için herhangi bir noda ya da organa tıklayın.",
+		"voice_title": "Sesli komutlar (V), yalnızca İngilizce. Bir bölge söyleyin, örneğin “neck”, “left armpit”, “abdomen” ya da “whole body”.",
+		"layer_2": "",
+		"layer_3": "",
+		"layer_1_title": "Her şey",
+		"layer_2_title": "",
+		"xray_title": "Her şeyin içini görün ve alttaki noda tıklayın (X)",
+		"peel_title": "Bir nod grubuna tıklayın, gizlensin ve altında ne olduğunu görün. Shift ile tıklamak da aynısını yapar.",
+		"bones_btn": "Çevre",
+		"bones_title": "Nodların arasında durduğu iskeleti, organları ve damarları gösterin ya da gizleyin (B)",
+		"view_hint_narrow": "Yakınlaştırma yalnızca kamerayı hareket ettirir; test sürer. Röntgen, önündeki her şeyin içinden bir noda dokunmanızı sağlar. Gizleme modu dokunduğunuz nodu gizler.",
+		"bones": "Lenf",
+		"set_names": "Temel 37",
+		"set_all": "Tümü 109",
+		"set_hint_names": "Anatomi derslerinde adıyla öğretilen 37 bölüm: dalak, timus ve bademcikler, torasik kanal ve sisterna şili, ayrıca boyun, koltuk altı, göğüs, karın, pelvis ve kasığın nod grupları. Bir grubun her üyesi o grup sayılır.",
+		"set_hint_all": "Modeldeki her nod grubu, organ ve kanal, toplam 109, tek tek sorulur.",
+		"find_bone": "Nod grubu bulun",
+		"search_ph": "örn. aksiller, inguinal, dalak",
+		"what_all": "Tümü 109’a geçmek",
+		"what_names": "Temel 37’ye geçmek",
+		"ctx_organ": "Bu: {name}, çevrenin bir parçası. Yanındaki nodlar lenf sistemidir.",
+		"ctx_other": "Bu, lenf sisteminin bir parçası değil.",
+		"thats_the_reveal": "Bu: {name}. Parlayan parçaya tıklayın.",
+		"zoom_axilla": "Koltuk altı",
+		"zoom_elbow": "Kol ve dirsek",
+		"zoom_groin": "Kasık",
+		"zoom_knee": "Diz ve bacak",
+		"zoom_face": "Baş",
+		"zoom_organs": "Organlar ve kanallar",
+		"one_axilla": [
+			"Sol koltuk altı",
+			"Sağ koltuk altı"
+		],
+		"one_elbow": [
+			"Sol kol ve dirsek",
+			"Sağ kol ve dirsek"
+		],
+		"one_groin": [
+			"Sol kasık",
+			"Sağ kasık"
+		],
+		"one_knee": [
+			"Sol diz ve bacak",
+			"Sağ diz ve bacak"
+		],
+		"voice_listening": "Dinliyor… “neck”, “left armpit”, “abdomen”, “whole body” deyin",
+		"study_meta": "{i} / {n} · ← → ile ilerleyin, bir noda tıklayın, Esc ile seçimi kaldırın",
+		"peek_meta": "Temel sette değil: sorulması için Lenf’i Tümü 109 yapın · ← → listeye dönün",
+		"no_bones": "Bu seçimde hiçbir şey yok",
+		"reveal_eyebrow": "İşte burada. Parlayan parçaya tıklayın",
+		"hint_study": "Oklarla nod gruplarını tek tek gezin ya da birine tıklayıp adını, oraya neyin aktığını ve lenfin sonra nereye gittiğini görün. Esc seçimi kaldırır. Puan yok.",
+		"hint_practice": "Her nod grubunu bulun. Kaçırdıklarınız, doğru bulana dek birkaç soru sonra yeniden gelir. Nodlar küçüktür: biraz yanına tıklasanız da tutar. Derin nodlar çevrenin arkasındadır: röntgeni kullanın ya da çevreyi gizleyin (B).",
+		"hint_test": "Her nod grubu bir kez, süreli, yardımsız. En iyi puanınız bu tarayıcıda saklanır.",
+		"hints_hint_on": "Adlar nodların yerini ve oraya neyin aktığını söyler, örneğin “Jugulodigastrik lenf nodu (bademcik nodu, alt çene açısının altında)”.",
+		"hints_hint_off": "Yalnızca anatomik adlar, örneğin “Jugulodigastrik lenf nodu” ve “Yüzeysel inguinal lenf nodları”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> yakınlaştır (sol için yine, sonra sağ) · <kbd>Esc</kbd> seçimi kaldır, sonra uzaklaştır · <kbd>V</kbd> sesli komutlar · <kbd>H</kbd> ipuçları · <kbd>X</kbd> röntgen · <kbd>B</kbd> kemikler · <kbd>C</kbd> sade görünüm · <kbd>R</kbd> görünümü sıfırla",
+		"peel_on": "Gizleme modu açık: bir nod grubuna tıklamak onu gizler.",
+		"layer_toast": [
+			"Tümü",
+			"",
+			""
+		],
+		"receives": "Drene ettiği:",
+		"to": "Gönderdiği yer:",
+		"role": "Görevi:"
+	},
+	"units": {
+		"spleen": [
+			"Dalak (kanın süzgeci, sol kaburgaların altında)",
+			"Dalak"
+		],
+		"thymus": [
+			"Timus (göğüs kemiğinin arkasında; T hücrelerinin olgunlaştığı yer, çocuklarda büyük)",
+			"Timus"
+		],
+		"tonsil": [
+			"Palatin bademcikler (“bademcikler”, boğazın arkasında)",
+			"Palatin bademcikler"
+		],
+		"cisterna": [
+			"Sisterna şili (bacakların ve bağırsağın lenfinin toplandığı kese)",
+			"Sisterna şili"
+		],
+		"thoracic_duct": [
+			"Torasik kanal (vücudun ana lenf kanalı, sol venöz açıya)",
+			"Torasik kanal"
+		],
+		"right_duct": [
+			"Sağ lenfatik kanal (başın, kolun ve göğsün sağ yarısı, sağ venöz açıya)",
+			"Sağ lenfatik kanal"
+		],
+		"lumbar_trunk": [
+			"Lomber trunkus (lomber nodlardan sisterna şiliye)",
+			"Lomber trunkus"
+		],
+		"intestinal_trunk": [
+			"İntestinal trunkus (bağırsaktan yağlı, süt renkli lenfi sisterna şiliye taşır)",
+			"İntestinal trunkus"
+		],
+		"occipital": [
+			"Oksipital lenf nodları (başın arkası, saç çizgisinde)",
+			"Oksipital lenf nodları"
+		],
+		"mastoid": [
+			"Mastoid lenf nodları (kulağın arkasında, mastoidin üstünde)",
+			"Mastoid lenf nodları"
+		],
+		"sup_parotid": [
+			"Yüzeysel parotis lenf nodları (kulağın önündeki yanak bezinin üstünde)",
+			"Yüzeysel parotis lenf nodları"
+		],
+		"preauricular": [
+			"Preauriküler lenf nodları (kulağın hemen önünde)",
+			"Preauriküler lenf nodları"
+		],
+		"infraauricular": [
+			"İnfraauriküler lenf nodları (kulak memesinin altında)",
+			"İnfraauriküler lenf nodları"
+		],
+		"intraparotid": [
+			"İntraglandüler parotis lenf nodları (parotis bezinin içinde)",
+			"İntraglandüler parotis lenf nodları"
+		],
+		"nasolabial": [
+			"Nazolabial lenf nodu (burnun yanında)",
+			"Nazolabial lenf nodu"
+		],
+		"buccinator": [
+			"Bukkinator lenf nodu (yanakta, bukkinator kasının üstünde)",
+			"Bukkinator lenf nodu"
+		],
+		"mandibular": [
+			"Mandibular lenf nodu (fasiyal arterin alt çeneyi geçtiği yerde)",
+			"Mandibular lenf nodu"
+		],
+		"submental": [
+			"Submental lenf nodları (çenenin altında: alt dudak, çene ucu ve dil ucu)",
+			"Submental lenf nodları"
+		],
+		"submandibular": [
+			"Submandibular lenf nodları (alt çenenin altında: yüz, ağız ve dişler)",
+			"Submandibular lenf nodları"
+		],
+		"sup_ant_cervical": [
+			"Yüzeysel ön servikal lenf nodları (anterior juguler ven boyunca, boynun önü)",
+			"Yüzeysel ön servikal lenf nodları"
+		],
+		"sup_lat_cervical": [
+			"Yüzeysel lateral servikal lenf nodları (eksternal juguler ven boyunca)",
+			"Yüzeysel lateral servikal lenf nodları"
+		],
+		"pretracheal": [
+			"Pretrakeal lenf nodları (soluk borusunun önünde)",
+			"Pretrakeal lenf nodları"
+		],
+		"thyroid_nodes": [
+			"Tiroid lenf nodları (tiroid bezinin üstünde)",
+			"Tiroid lenf nodları"
+		],
+		"paratracheal_c": [
+			"Boyun paratrakeal lenf nodları (soluk borusunun yanında, rekürren laringeal sinir boyunca)",
+			"Boyun paratrakeal lenf nodları"
+		],
+		"jugulodigastric": [
+			"Jugulodigastrik lenf nodu (bademcik nodu, alt çene açısının altında)",
+			"Jugulodigastrik lenf nodu"
+		],
+		"lat_sup_jugular": [
+			"Lateral üst juguler lenf nodları (üst derin servikal zincir)",
+			"Lateral üst juguler lenf nodları"
+		],
+		"inf_deep_lat_cervical": [
+			"Alt derin lateral servikal lenf nodları (alt derin zincir, juguloomohiyoid nod dahil)",
+			"Alt derin lateral servikal lenf nodları"
+		],
+		"ant_inf_jugular": [
+			"Ön alt juguler lenf nodları (alt derin zincir, venin önünde)",
+			"Ön alt juguler lenf nodları"
+		],
+		"supraclavicular": [
+			"Supraklaviküler lenf nodları (köprücük kemiğinin üstünde; soldaki Virchow nodu)",
+			"Supraklaviküler lenf nodları"
+		],
+		"retropharyngeal": [
+			"Retrofaringeal lenf nodları (boğazın arkasında, omurganın önünde)",
+			"Retrofaringeal lenf nodları"
+		],
+		"parasternal": [
+			"Parasternal lenf nodları (göğüs kemiğinin yanında, internal torasik damarlar boyunca; memenin iç kısmı)",
+			"Parasternal lenf nodları"
+		],
+		"intercostal": [
+			"İnterkostal lenf nodları (her kaburga aralığının arka kısmında)",
+			"İnterkostal lenf nodları"
+		],
+		"prevertebral": [
+			"Prevertebral lenf nodları (torasik omurganın önünde)",
+			"Prevertebral lenf nodları"
+		],
+		"sup_diaphragmatic": [
+			"Üst diyafragmatik lenf nodları (diyaframın üst yüzünde)",
+			"Üst diyafragmatik lenf nodları"
+		],
+		"inf_diaphragmatic": [
+			"Alt diyafragmatik lenf nodları (diyaframın altında, frenik arterler boyunca)",
+			"Alt diyafragmatik lenf nodları"
+		],
+		"brachiocephalic_n": [
+			"Brakiyosefalik lenf nodları (kalbin üstündeki büyük venlerin önünde)",
+			"Brakiyosefalik lenf nodları"
+		],
+		"prepericardial": [
+			"Preperikardiyal lenf nodları (kalp zarının önünde, göğüs kemiğinin arkasında)",
+			"Preperikardiyal lenf nodları"
+		],
+		"lat_pericardial": [
+			"Lateral perikardiyal lenf nodları (kalp zarının yanında, frenik sinir boyunca)",
+			"Lateral perikardiyal lenf nodları"
+		],
+		"paratracheal_t": [
+			"Göğüs paratrakeal lenf nodları (çatallanmanın üstünde soluk borusunun iki yanında)",
+			"Göğüs paratrakeal lenf nodları"
+		],
+		"juxtaoesophageal": [
+			"Jukstaözofageal lenf nodları (yemek borusu boyunca)",
+			"Jukstaözofageal lenf nodları"
+		],
+		"lig_arteriosum_n": [
+			"Ligamentum arteriozum lenf nodu (aort kemerinin altında)",
+			"Ligamentum arteriozum lenf nodu"
+		],
+		"azygos_arch_n": [
+			"Azigos ven kemeri lenf nodu (azigosun kemer yapıp vena kavaya girdiği yerde)",
+			"Azigos ven kemeri lenf nodu"
+		],
+		"sup_tracheobronchial": [
+			"Üst trakeobronşiyal lenf nodları (soluk borusu ile her bronş arasındaki açıda)",
+			"Üst trakeobronşiyal lenf nodları"
+		],
+		"inf_tracheobronchial": [
+			"Alt trakeobronşiyal lenf nodları (karinal nodlar, soluk borusunun çatallanmasının altında)",
+			"Alt trakeobronşiyal lenf nodları"
+		],
+		"intrapulmonary": [
+			"İntrapulmoner lenf nodları (akciğerlerin içinde, bronşlar boyunca; yetişkinlerde şehir tozuyla kararmış)",
+			"İntrapulmoner lenf nodları"
+		],
+		"precaval": [
+			"Prekaval lenf nodları (inferior vena kavanın önünde)",
+			"Prekaval lenf nodları"
+		],
+		"lat_caval": [
+			"Lateral kaval lenf nodları (inferior vena kavanın sağında)",
+			"Lateral kaval lenf nodları"
+		],
+		"retrocaval": [
+			"Retrokaval lenf nodları (inferior vena kavanın arkasında)",
+			"Retrokaval lenf nodları"
+		],
+		"intermediate_lumbar": [
+			"Ara lomber lenf nodları (aort ile vena kava arasında)",
+			"Ara lomber lenf nodları"
+		],
+		"preaortic": [
+			"Preaortik lenf nodları (aortun önünde, bağırsak dallarının çevresinde)",
+			"Preaortik lenf nodları"
+		],
+		"lat_aortic": [
+			"Lateral aortik lenf nodları (aortun solunda; sol testis ve böbrek)",
+			"Lateral aortik lenf nodları"
+		],
+		"retroaortic": [
+			"Retroaortik lenf nodları (aortun arkasında)",
+			"Retroaortik lenf nodları"
+		],
+		"inf_epigastric_n": [
+			"İnferior epigastrik lenf nodları (alt karın duvarındaki inferior epigastrik damarlar boyunca)",
+			"İnferior epigastrik lenf nodları"
+		],
+		"coeliac": [
+			"Çölyak lenf nodları (çölyak gövde çevresinde; mide, karaciğer, dalak ve pankreasın son süzgeci)",
+			"Çölyak lenf nodları"
+		],
+		"right_gastric_n": [
+			"Sağ gastrik lenf nodları (midenin küçük kurvaturu boyunca)",
+			"Sağ gastrik lenf nodları"
+		],
+		"right_gastroomental_n": [
+			"Sağ gastroomental lenf nodları (midenin büyük kurvaturu boyunca)",
+			"Sağ gastroomental lenf nodları"
+		],
+		"pyloric": [
+			"Pilorik lenf nodları (midenin çıkışı çevresinde: suprapilorik, subpilorik, retropilorik)",
+			"Pilorik lenf nodları"
+		],
+		"sup_pancreatic": [
+			"Üst pankreatik lenf nodları (pankreasın üst kenarı boyunca, splenik arterle)",
+			"Üst pankreatik lenf nodları"
+		],
+		"inf_pancreatic": [
+			"Alt pankreatik lenf nodları (pankreasın alt kenarı boyunca)",
+			"Alt pankreatik lenf nodları"
+		],
+		"sup_pancreaticoduodenal": [
+			"Üst pankreatikoduodenal lenf nodları (pankreas başı ile duodenum arasında)",
+			"Üst pankreatikoduodenal lenf nodları"
+		],
+		"splenic_n": [
+			"Splenik lenf nodları (dalağın hilusunda)",
+			"Splenik lenf nodları"
+		],
+		"cystic": [
+			"Sistik lenf nodu (safra kesesinin boynunda; cerrahın işareti, Lund nodu)",
+			"Sistik lenf nodu"
+		],
+		"central_sma": [
+			"Santral superior mezenterik lenf nodları (mezenter kökünde, arterin çıkışı çevresinde)",
+			"Santral superior mezenterik lenf nodları"
+		],
+		"juxtaintestinal": [
+			"Jukstaintestinal mezenterik lenf nodları (ince bağırsağın yakınında mezentere dağılmış)",
+			"Jukstaintestinal mezenterik lenf nodları"
+		],
+		"ileocolic": [
+			"İleokolik lenf nodları (çekuma giden ileokolik arter boyunca)",
+			"İleokolik lenf nodları"
+		],
+		"precaecal": [
+			"Preçekal lenf nodları (çekumun önünde)",
+			"Preçekal lenf nodları"
+		],
+		"retrocaecal": [
+			"Retroçekal lenf nodları (çekumun arkasında)",
+			"Retroçekal lenf nodları"
+		],
+		"appendicular": [
+			"Apendiküler lenf nodları (apendiksin mezenterinde)",
+			"Apendiküler lenf nodları"
+		],
+		"right_colic_n": [
+			"Sağ kolik lenf nodları (sağ kolik arter boyunca, çıkan kolon)",
+			"Sağ kolik lenf nodları"
+		],
+		"middle_colic_n": [
+			"Orta kolik lenf nodları (orta kolik arter boyunca, transvers kolon)",
+			"Orta kolik lenf nodları"
+		],
+		"paracolic_sma": [
+			"Parakolik lenf nodları (sağ ve transvers kolonun iç kenarı boyunca)",
+			"Parakolik superior mezenterik lenf nodları"
+		],
+		"left_colic_n": [
+			"Sol kolik lenf nodları (sol kolik arter boyunca, inen kolon)",
+			"Sol kolik lenf nodları"
+		],
+		"sigmoid_n": [
+			"Sigmoid lenf nodları (sigmoid mezokolonda)",
+			"Sigmoid lenf nodları"
+		],
+		"medial_common_iliac": [
+			"Medial ana iliak lenf nodları (iki ana iliak arter arasındaki açıda)",
+			"Medial ana iliak lenf nodları"
+		],
+		"lateral_common_iliac": [
+			"Lateral ana iliak lenf nodları (ana iliak arterlerin dışında, psoas üstünde)",
+			"Lateral ana iliak lenf nodları"
+		],
+		"intermediate_common_iliac": [
+			"Ara ana iliak lenf nodları (ana iliak damarların arkasında)",
+			"Ara ana iliak lenf nodları"
+		],
+		"subaortic": [
+			"Subaortik lenf nodları (aortun çatallanmasının hemen altında, promontoryumda)",
+			"Subaortik lenf nodları"
+		],
+		"median_sacral_n": [
+			"Median sakral lenf nodları (sakrumun önünde median sakral arter boyunca)",
+			"Median sakral lenf nodları"
+		],
+		"medial_external_iliac": [
+			"Medial eksternal iliak lenf nodları (eksternal iliak venin iç tarafında)",
+			"Medial eksternal iliak lenf nodları"
+		],
+		"intermediate_external_iliac": [
+			"Ara eksternal iliak lenf nodları (eksternal iliak arter ile ven arasında)",
+			"Ara eksternal iliak lenf nodları"
+		],
+		"lacunar": [
+			"Lakünar lenf nodları (inguinal bağın hemen iç tarafında; medialdeki Cloquet nodu)",
+			"Lakünar lenf nodları"
+		],
+		"obturator": [
+			"Obturator lenf nodları (pelvisin yan duvarında obturator sinir boyunca)",
+			"Obturator lenf nodları"
+		],
+		"sup_gluteal_n": [
+			"Üst gluteal lenf nodları (superior gluteal arterde, büyük siyatik çentiğin içinde)",
+			"Üst gluteal lenf nodları"
+		],
+		"inf_gluteal_n": [
+			"Alt gluteal lenf nodları (inferior gluteal arterde)",
+			"Alt gluteal lenf nodları"
+		],
+		"lat_sacral_n": [
+			"Lateral sakral lenf nodları (sakral deliklerin yanında lateral sakral arterler boyunca)",
+			"Lateral sakral lenf nodları"
+		],
+		"prevesical": [
+			"Prevezikal lenf nodları (mesanenin önünde)",
+			"Prevezikal lenf nodları"
+		],
+		"postvesical": [
+			"Postvezikal lenf nodları (mesanenin arkasında)",
+			"Postvezikal lenf nodları"
+		],
+		"lat_vesical": [
+			"Lateral vezikal lenf nodları (mesanenin yanında)",
+			"Lateral vezikal lenf nodları"
+		],
+		"pararectal": [
+			"Pararektal lenf nodları (rektumun yanında, mezenterinde)",
+			"Pararektal lenf nodları"
+		],
+		"apical_axillary": [
+			"Apikal aksiller lenf nodları (koltuk altının tepesi; her şey buradan geçer)",
+			"Apikal aksiller lenf nodları"
+		],
+		"central_axillary": [
+			"Santral aksiller lenf nodları (koltuk altı yağında; elle hissedilenler)",
+			"Santral aksiller lenf nodları"
+		],
+		"lateral_axillary": [
+			"Lateral (humeral) aksiller lenf nodları (aksiller ven boyunca; kol)",
+			"Lateral aksiller lenf nodları"
+		],
+		"anterior_axillary": [
+			"Ön (pektoral) aksiller lenf nodları (pektoralis majorun arkasında; memenin çoğu)",
+			"Ön aksiller lenf nodları"
+		],
+		"posterior_axillary": [
+			"Arka (subskapular) aksiller lenf nodları (subskapular damarlar boyunca; sırt)",
+			"Arka aksiller lenf nodları"
+		],
+		"interpectoral": [
+			"İnterpektoral lenf nodları (Rotter nodları, iki göğüs kası arasında)",
+			"İnterpektoral lenf nodları"
+		],
+		"infraclavicular": [
+			"İnfraklaviküler lenf nodları (deltopektoral nodlar, köprücük kemiğinin altında sefalik ven boyunca)",
+			"İnfraklaviküler lenf nodları"
+		],
+		"brachial": [
+			"Brakiyal lenf nodları (üst koldaki brakiyal damarlar boyunca)",
+			"Brakiyal lenf nodları"
+		],
+		"cubital_n": [
+			"Kubital lenf nodları (derin, dirsekte brakiyal arterin yanında)",
+			"Kubital lenf nodları"
+		],
+		"supratrochlear": [
+			"Supratroklear lenf nodları (dirseğin iç tarafının hemen üstünde, bazilik ven boyunca; el ve ön kol)",
+			"Supratroklear lenf nodları"
+		],
+		"superomedial_inguinal": [
+			"Üst medial yüzeysel inguinal lenf nodları (genital organlar, perine ve alt karın duvarı)",
+			"Üst medial yüzeysel inguinal lenf nodları"
+		],
+		"superolateral_inguinal": [
+			"Üst lateral yüzeysel inguinal lenf nodları (kalça ve alt karın duvarının yanı)",
+			"Üst lateral yüzeysel inguinal lenf nodları"
+		],
+		"inferior_inguinal": [
+			"Alt yüzeysel inguinal lenf nodları (büyük safen ven boyunca; tüm bacak derisi)",
+			"Alt yüzeysel inguinal lenf nodları"
+		],
+		"proximal_deep_inguinal": [
+			"Proksimal derin inguinal lenf nodu (en üstteki, femoral kanalda: Cloquet nodu)",
+			"Proksimal derin inguinal lenf nodu"
+		],
+		"intermediate_deep_inguinal": [
+			"Ara derin inguinal lenf nodu (femoral venin yanında)",
+			"Ara derin inguinal lenf nodu"
+		],
+		"sup_popliteal": [
+			"Yüzeysel popliteal lenf nodları (küçük safen venin bittiği yerde; topuk ve ayağın dış yanı)",
+			"Yüzeysel popliteal lenf nodları"
+		],
+		"deep_popliteal": [
+			"Derin popliteal lenf nodları (popliteal damarlar çevresinde; bacağın derini)",
+			"Derin popliteal lenf nodları"
+		],
+		"ant_tibial_n": [
+			"Ön tibial lenf nodu (interosseöz zarın üstünde, ön tibial damarlarla)",
+			"Ön tibial lenf nodu"
+		],
+		"post_tibial_n": [
+			"Arka tibial lenf nodu (baldırda arka tibial damarlar boyunca)",
+			"Arka tibial lenf nodu"
+		],
+		"fibular_n": [
+			"Fibular lenf nodu (fibular damarlar boyunca)",
+			"Fibular lenf nodu"
+		]
+	},
+	"groups": {
+		"spleen": [
+			"Dalak (kanın süzgeci, sol kaburgaların altında)",
+			"Dalak"
+		],
+		"thymus": [
+			"Timus (göğüs kemiğinin arkasında; T hücrelerinin olgunlaştığı yer, çocuklarda büyük)",
+			"Timus"
+		],
+		"tonsil": [
+			"Palatin bademcikler (“bademcikler”, boğazın arkasında)",
+			"Palatin bademcikler"
+		],
+		"cisterna": [
+			"Sisterna şili (bacakların ve bağırsağın lenfinin toplandığı kese)",
+			"Sisterna şili"
+		],
+		"thoracic_duct": [
+			"Torasik kanal (vücudun ana lenf kanalı, sol venöz açıya)",
+			"Torasik kanal"
+		],
+		"right_duct": [
+			"Sağ lenfatik kanal (başın, kolun ve göğsün sağ yarısı, sağ venöz açıya)",
+			"Sağ lenfatik kanal"
+		],
+		"lumbar_trunks": [
+			"Lomber trunkuslar (bacakların, pelvisin ve böbreklerin lenfini sisterna şiliye taşır)",
+			"Lomber trunkuslar"
+		],
+		"intestinal_trunk": [
+			"İntestinal trunkus (bağırsaktan yağlı, süt renkli lenfi sisterna şiliye taşır)",
+			"İntestinal trunkus"
+		],
+		"occipital": [
+			"Oksipital lenf nodları (başın arkası, saç çizgisinde)",
+			"Oksipital lenf nodları"
+		],
+		"mastoid": [
+			"Mastoid lenf nodları (kulağın arkasında, mastoidin üstünde)",
+			"Mastoid lenf nodları"
+		],
+		"parotid": [
+			"Parotis lenf nodları (kulağın önündeki yanak bezinin içinde ve üstünde)",
+			"Parotis lenf nodları"
+		],
+		"facial": [
+			"Fasiyal lenf nodları (yanağı çaprazlayan fasiyal ven boyunca)",
+			"Fasiyal lenf nodları"
+		],
+		"submental": [
+			"Submental lenf nodları (çenenin altında: alt dudak, çene ucu ve dil ucu)",
+			"Submental lenf nodları"
+		],
+		"submandibular": [
+			"Submandibular lenf nodları (alt çenenin altında: yüz, ağız ve dişler)",
+			"Submandibular lenf nodları"
+		],
+		"superficial_cervical": [
+			"Yüzeysel servikal lenf nodları (eksternal juguler ven ve boynun önü boyunca)",
+			"Yüzeysel servikal lenf nodları"
+		],
+		"deep_ant_cervical": [
+			"Derin ön servikal lenf nodları (gırtlak, tiroid ve soluk borusu çevresinde)",
+			"Derin ön servikal lenf nodları"
+		],
+		"deep_cervical": [
+			"Derin servikal lenf nodları (internal juguler ven boyunca uzanan zincir; boynun ana drenajı)",
+			"Derin lateral servikal lenf nodları"
+		],
+		"supraclavicular": [
+			"Supraklaviküler lenf nodları (köprücük kemiğinin üstünde; soldaki Virchow nodu)",
+			"Supraklaviküler lenf nodları"
+		],
+		"retropharyngeal": [
+			"Retrofaringeal lenf nodları (boğazın arkasında, omurganın önünde)",
+			"Retrofaringeal lenf nodları"
+		],
+		"parasternal": [
+			"Parasternal lenf nodları (göğüs kemiğinin yanında, internal torasik damarlar boyunca; memenin iç kısmı)",
+			"Parasternal lenf nodları"
+		],
+		"intercostal": [
+			"İnterkostal lenf nodları (her kaburga aralığının arka kısmında)",
+			"İnterkostal lenf nodları"
+		],
+		"parietal_thoracic": [
+			"Göğüs duvarı lenf nodları (parasternal, interkostal, prevertebral, diyafragmatik)",
+			"Paryetal torasik lenf nodları"
+		],
+		"diaphragmatic": [
+			"Diyafragmatik lenf nodları (diyaframın iki yüzünde)",
+			"Diyafragmatik lenf nodları"
+		],
+		"mediastinal": [
+			"Mediastinal lenf nodları (kalp, büyük damarlar ve yemek borusu çevresinde)",
+			"Mediastinal lenf nodları"
+		],
+		"tracheobronchial": [
+			"Trakeobronşiyal lenf nodları (soluk borusunun çatallandığı yerde; hiler nodlar)",
+			"Trakeobronşiyal lenf nodları"
+		],
+		"intrapulmonary": [
+			"İntrapulmoner lenf nodları (akciğerlerin içinde, bronşlar boyunca; yetişkinlerde şehir tozuyla kararmış)",
+			"İntrapulmoner lenf nodları"
+		],
+		"lumbar": [
+			"Lomber lenf nodları (paraaortik: aort ve vena kava boyunca)",
+			"Lomber lenf nodları"
+		],
+		"inf_epigastric_n": [
+			"İnferior epigastrik lenf nodları (alt karın duvarındaki inferior epigastrik damarlar boyunca)",
+			"İnferior epigastrik lenf nodları"
+		],
+		"coeliac": [
+			"Çölyak lenf nodları (çölyak gövde çevresinde; mide, karaciğer, dalak ve pankreasın son süzgeci)",
+			"Çölyak lenf nodları"
+		],
+		"gastric": [
+			"Gastrik lenf nodları (midenin kurvaturları ve pilor boyunca)",
+			"Gastrik lenf nodları"
+		],
+		"pancreatic": [
+			"Pankreatik lenf nodları (pankreas ve duodenum kıvrımı boyunca)",
+			"Pankreatik lenf nodları"
+		],
+		"splenic_n": [
+			"Splenik lenf nodları (dalağın hilusunda)",
+			"Splenik lenf nodları"
+		],
+		"cystic": [
+			"Sistik lenf nodu (safra kesesinin boynunda; cerrahın işareti, Lund nodu)",
+			"Sistik lenf nodu"
+		],
+		"sma_nodes": [
+			"Superior mezenterik lenf nodları (ince bağırsak ve sağ kolon)",
+			"Superior mezenterik lenf nodları"
+		],
+		"ima_nodes": [
+			"İnferior mezenterik lenf nodları (sol kolon ve sigmoid)",
+			"İnferior mezenterik lenf nodları"
+		],
+		"common_iliac": [
+			"Ana iliak lenf nodları (bacak ve pelvis lenfinin lomber nodlardan önce birleştiği yer)",
+			"Ana iliak lenf nodları"
+		],
+		"external_iliac": [
+			"Eksternal iliak lenf nodları (derin inguinal lenfin yukarı yolu)",
+			"Eksternal iliak lenf nodları"
+		],
+		"internal_iliac": [
+			"İnternal iliak lenf nodları (pelvis organları ve kalça)",
+			"İnternal iliak lenf nodları"
+		],
+		"visceral_pelvic": [
+			"Viseral pelvik lenf nodları (mesane ve rektumun yanında)",
+			"Viseral pelvik lenf nodları"
+		],
+		"axillary": [
+			"Aksiller lenf nodları (koltuk altı: kolu, memeyi ve göğüs duvarını drene eden beş grup)",
+			"Aksiller lenf nodları"
+		],
+		"interpectoral": [
+			"İnterpektoral lenf nodları (Rotter nodları, iki göğüs kası arasında)",
+			"İnterpektoral lenf nodları"
+		],
+		"infraclavicular": [
+			"İnfraklaviküler lenf nodları (deltopektoral nodlar, köprücük kemiğinin altında sefalik ven boyunca)",
+			"İnfraklaviküler lenf nodları"
+		],
+		"brachial": [
+			"Brakiyal lenf nodları (üst koldaki brakiyal damarlar boyunca)",
+			"Brakiyal lenf nodları"
+		],
+		"cubital": [
+			"Kubital lenf nodları (dirseğin iç tarafının üstünde)",
+			"Kubital lenf nodları"
+		],
+		"superficial_inguinal": [
+			"Yüzeysel inguinal lenf nodları (kasık derisinin hemen altında)",
+			"Yüzeysel inguinal lenf nodları"
+		],
+		"deep_inguinal": [
+			"Derin inguinal lenf nodları (inguinal bağın altında femoral venin yanında)",
+			"Derin inguinal lenf nodları"
+		],
+		"popliteal": [
+			"Popliteal lenf nodları (dizin arkasında)",
+			"Popliteal lenf nodları"
+		],
+		"leg_nodes": [
+			"Alt bacak lenf nodları (bacak damarları boyunca küçük, değişken nodlar)",
+			"Ön tibial, arka tibial ve fibular lenf nodları"
+		]
+	},
+	"regions": {
+		"organs": "Organlar ve kanallar",
+		"head": "Baş ve boyun",
+		"torso": "Gövde",
+		"arm": "Kol",
+		"leg": "Bacak"
+	},
+	"subs": {
+		"lymphoid": "Lenfoid organlar",
+		"ducts": "Trunkuslar ve kanallar",
+		"headnodes": "Baş",
+		"neck": "Boyun",
+		"chest": "Göğüs",
+		"abdomen": "Karın",
+		"pelvis": "Pelvis",
+		"axilla": "Koltuk altı",
+		"armnodes": "Kol ve dirsek",
+		"groin": "Kasık",
+		"legnodes": "Diz ve bacak"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Sağ parietal kemik",
+		"b_parietal_bone_l": "Sol parietal kemik",
+		"b_frontal_bone": "Frontal kemik",
+		"b_occipital_bone": "Oksipital kemik",
+		"b_sphenoid_bone": "Sfenoid kemik",
+		"b_temporal_bone_r": "Sağ temporal kemik",
+		"b_ethmoid_bone": "Etmoid kemik",
+		"b_inferior_nasal_concha_bone_r": "Sağ alt nazal konka",
+		"b_lacrimal_bone_r": "Sağ lakrimal kemik",
+		"b_nasal_bone_r": "Sağ nazal kemik",
+		"b_maxilla_r": "Sağ maksilla",
+		"b_palatine_bone_r": "Sağ palatin kemik",
+		"b_zygomatic_bone_r": "Sağ zigomatik kemik",
+		"b_mandible": "Mandibula",
+		"b_hyoid_bone": "Hiyoid kemik",
+		"b_malleus_r": "Sağ malleus",
+		"b_incus_r": "Sağ inkus",
+		"b_stapes_r": "Sağ stapes",
+		"b_atlas_c1": "Atlas (C1)",
+		"b_vertebra_c6": "C6 omuru",
+		"b_vertebra_c3": "C3 omuru",
+		"b_vertebra_c5": "C5 omuru",
+		"b_vertebra_c7": "C7 omuru",
+		"b_vertebra_c4": "C4 omuru",
+		"b_vertebra_t2": "T2 omuru",
+		"b_vertebra_t3": "T3 omuru",
+		"b_vertebra_t4": "T4 omuru",
+		"b_vertebra_t5": "T5 omuru",
+		"b_vertebra_t6": "T6 omuru",
+		"b_vertebra_t7": "T7 omuru",
+		"b_vertebra_t9": "T9 omuru",
+		"b_vertebra_t10": "T10 omuru",
+		"b_vertebra_t11": "T11 omuru",
+		"b_vertebra_t12": "T12 omuru",
+		"b_vertebra_t8": "T8 omuru",
+		"b_vertebra_t1": "T1 omuru",
+		"b_vertebra_l1": "L1 omuru",
+		"b_vertebra_l2": "L2 omuru",
+		"b_vertebra_l4": "L4 omuru",
+		"b_vertebra_l5": "L5 omuru",
+		"b_vertebra_l3": "L3 omuru",
+		"b_coccyx": "Koksiks",
+		"b_fifth_rib_r": "Sağ 5. kaburga",
+		"b_first_rib_r": "Sağ 1. kaburga",
+		"b_fourth_rib_r": "Sağ 4. kaburga",
+		"b_second_rib_r": "Sağ 2. kaburga",
+		"b_seventh_rib_r": "Sağ 7. kaburga",
+		"b_sixth_rib_r": "Sağ 6. kaburga",
+		"b_third_rib_r": "Sağ 3. kaburga",
+		"b_eleventh_rib_r": "Sağ 11. kaburga",
+		"b_twelfth_rib_r": "Sağ 12. kaburga",
+		"b_eighth_rib_r": "Sağ 8. kaburga",
+		"b_ninth_rib_r": "Sağ 9. kaburga",
+		"b_tenth_rib_r": "Sağ 10. kaburga",
+		"b_manubrium_of_sternum": "Manubrium sterni",
+		"b_xiphoid_process": "Ksifoid çıkıntı",
+		"b_body_of_sternum": "Sternum gövdesi",
+		"b_clavicle_r": "Sağ klavikula",
+		"b_humerus_r": "Sağ humerus",
+		"b_patella_r": "Sağ patella",
+		"b_talus_r": "Sağ talus",
+		"b_calcaneus_r": "Sağ kalkaneus",
+		"b_navicular_bone_r": "Sağ naviküler kemik",
+		"b_cuboid_bone_r": "Sağ küboid",
+		"b_intermediate_cuneiform_bone_r": "Sağ ara kuneiform",
+		"b_lateral_cuneiform_bone_r": "Sağ lateral kuneiform",
+		"b_medial_cuneiform_bone_r": "Sağ medial kuneiform",
+		"b_first_metatarsal_bone_r": "Sağ 1. metatars kemiği",
+		"b_fifth_metatarsal_bone_r": "Sağ 5. metatars kemiği",
+		"b_second_metatarsal_bone_r": "Sağ 2. metatars kemiği",
+		"b_third_metatarsal_bone_r": "Sağ 3. metatars kemiği",
+		"b_fourth_metatarsal_bone_r": "Sağ 4. metatars kemiği",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Sağ 5. ayak parmağının distal falanksı",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Sağ 1. ayak parmağının distal falanksı",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Sağ 4. ayak parmağının distal falanksı",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Sağ 2. ayak parmağının distal falanksı",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Sağ 3. ayak parmağının distal falanksı",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Sağ 2. ayak parmağının orta falanksı",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Sağ 3. ayak parmağının orta falanksı",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Sağ 4. ayak parmağının orta falanksı",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Sağ 5. ayak parmağının orta falanksı",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Sağ 1. ayak parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Sağ 2. ayak parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Sağ 3. ayak parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Sağ 4. ayak parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Sağ 5. ayak parmağının proksimal falanksı",
+		"b_sesamoid_bones_of_foot_r": "Sağ ayak sesamoid kemikleri",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Sağ 1. el parmağının distal falanksı",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Sağ 2. el parmağının distal falanksı",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Sağ 3. el parmağının distal falanksı",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Sağ 4. el parmağının distal falanksı",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Sağ 5. el parmağının distal falanksı",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Sağ 2. el parmağının orta falanksı",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Sağ 3. el parmağının orta falanksı",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Sağ 4. el parmağının orta falanksı",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Sağ 5. el parmağının orta falanksı",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Sağ 1. el parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Sağ 2. el parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Sağ 3. el parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Sağ 4. el parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Sağ 5. el parmağının proksimal falanksı",
+		"b_first_metacarpal_bone_r": "Sağ 1. metakarp kemiği",
+		"b_second_metacarpal_bone_r": "Sağ 2. metakarp kemiği",
+		"b_third_metacarpal_bone_r": "Sağ 3. metakarp kemiği",
+		"b_fourth_metacarpal_bone_r": "Sağ 4. metakarp kemiği",
+		"b_fifth_metacarpal_bone_r": "Sağ 5. metakarp kemiği",
+		"b_capitate_bone_r": "Sağ kapitat",
+		"b_hamate_bone_r": "Sağ hamat",
+		"b_lunate_bone_r": "Sağ lunat",
+		"b_pisiform_bone_r": "Sağ pisiform",
+		"b_scaphoid_bone_r": "Sağ skafoid",
+		"b_trapezium_bone_r": "Sağ trapezyum",
+		"b_trapezoid_bone_r": "Sağ trapezoid",
+		"b_triquetrum_bone_r": "Sağ triketrum",
+		"b_axis_c2": "Aksis (C2)",
+		"b_scapula_r": "Sağ skapula",
+		"b_radius_r": "Sağ radius",
+		"b_ulna_r": "Sağ ulna",
+		"b_femur_r": "Sağ femur",
+		"b_hip_bone_r": "Sağ kalça kemiği",
+		"b_tibia_r": "Sağ tibia",
+		"b_fibula_r": "Sağ fibula",
+		"b_sacrum": "Sakrum",
+		"b_temporal_bone_l": "Sol temporal kemik",
+		"b_inferior_nasal_concha_bone_l": "Sol alt nazal konka",
+		"b_lacrimal_bone_l": "Sol lakrimal kemik",
+		"b_nasal_bone_l": "Sol nazal kemik",
+		"b_vomer": "Vomer",
+		"b_maxilla_l": "Sol maksilla",
+		"b_palatine_bone_l": "Sol palatin kemik",
+		"b_zygomatic_bone_l": "Sol zigomatik kemik",
+		"b_malleus_l": "Sol malleus",
+		"b_incus_l": "Sol inkus",
+		"b_stapes_l": "Sol stapes",
+		"b_fifth_rib_l": "Sol 5. kaburga",
+		"b_first_rib_l": "Sol 1. kaburga",
+		"b_fourth_rib_l": "Sol 4. kaburga",
+		"b_second_rib_l": "Sol 2. kaburga",
+		"b_seventh_rib_l": "Sol 7. kaburga",
+		"b_sixth_rib_l": "Sol 6. kaburga",
+		"b_third_rib_l": "Sol 3. kaburga",
+		"b_eleventh_rib_l": "Sol 11. kaburga",
+		"b_twelfth_rib_l": "Sol 12. kaburga",
+		"b_ninth_rib_l": "Sol 9. kaburga",
+		"b_tenth_rib_l": "Sol 10. kaburga",
+		"b_clavicle_l": "Sol klavikula",
+		"b_humerus_l": "Sol humerus",
+		"b_patella_l": "Sol patella",
+		"b_talus_l": "Sol talus",
+		"b_calcaneus_l": "Sol kalkaneus",
+		"b_navicular_bone_l": "Sol naviküler kemik",
+		"b_cuboid_bone_l": "Sol küboid",
+		"b_intermediate_cuneiform_bone_l": "Sol ara kuneiform",
+		"b_lateral_cuneiform_bone_l": "Sol lateral kuneiform",
+		"b_medial_cuneiform_bone_l": "Sol medial kuneiform",
+		"b_first_metatarsal_bone_l": "Sol 1. metatars kemiği",
+		"b_fifth_metatarsal_bone_l": "Sol 5. metatars kemiği",
+		"b_second_metatarsal_bone_l": "Sol 2. metatars kemiği",
+		"b_third_metatarsal_bone_l": "Sol 3. metatars kemiği",
+		"b_fourth_metatarsal_bone_l": "Sol 4. metatars kemiği",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Sol 5. ayak parmağının distal falanksı",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Sol 1. ayak parmağının distal falanksı",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Sol 4. ayak parmağının distal falanksı",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Sol 2. ayak parmağının distal falanksı",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Sol 3. ayak parmağının distal falanksı",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Sol 2. ayak parmağının orta falanksı",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Sol 3. ayak parmağının orta falanksı",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Sol 4. ayak parmağının orta falanksı",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Sol 5. ayak parmağının orta falanksı",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Sol 1. ayak parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Sol 2. ayak parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Sol 3. ayak parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Sol 4. ayak parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Sol 5. ayak parmağının proksimal falanksı",
+		"b_sesamoid_bones_of_foot_l": "Sol ayak sesamoid kemikleri",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Sol 1. el parmağının distal falanksı",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Sol 2. el parmağının distal falanksı",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Sol 3. el parmağının distal falanksı",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Sol 4. el parmağının distal falanksı",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Sol 5. el parmağının distal falanksı",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Sol 2. el parmağının orta falanksı",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Sol 3. el parmağının orta falanksı",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Sol 4. el parmağının orta falanksı",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Sol 5. el parmağının orta falanksı",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Sol 1. el parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Sol 2. el parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Sol 3. el parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Sol 4. el parmağının proksimal falanksı",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Sol 5. el parmağının proksimal falanksı",
+		"b_first_metacarpal_bone_l": "Sol 1. metakarp kemiği",
+		"b_second_metacarpal_bone_l": "Sol 2. metakarp kemiği",
+		"b_third_metacarpal_bone_l": "Sol 3. metakarp kemiği",
+		"b_fourth_metacarpal_bone_l": "Sol 4. metakarp kemiği",
+		"b_fifth_metacarpal_bone_l": "Sol 5. metakarp kemiği",
+		"b_capitate_bone_l": "Sol kapitat",
+		"b_hamate_bone_l": "Sol hamat",
+		"b_lunate_bone_l": "Sol lunat",
+		"b_pisiform_bone_l": "Sol pisiform",
+		"b_scaphoid_bone_l": "Sol skafoid",
+		"b_trapezium_bone_l": "Sol trapezyum",
+		"b_trapezoid_bone_l": "Sol trapezoid",
+		"b_triquetrum_bone_l": "Sol triketrum",
+		"b_scapula_l": "Sol skapula",
+		"b_radius_l": "Sol radius",
+		"b_ulna_l": "Sol ulna",
+		"b_femur_l": "Sol femur",
+		"b_hip_bone_l": "Sol kalça kemiği",
+		"b_tibia_l": "Sol tibia",
+		"b_fibula_l": "Sol fibula",
+		"b_eighth_rib_l": "Sol 8. kaburga",
+		"lung_r": "Sağ akciğer",
+		"lung_l": "Sol akciğer",
+		"trachea": "Trakea",
+		"oesophagus": "Yemek borusu",
+		"stomach": "Mide",
+		"duodenum": "Duodenum",
+		"jejunum": "Ince bağırsak",
+		"colon": "Kolon",
+		"liver": "Karaciğer",
+		"gallbladder": "Safra kesesi",
+		"pancreas": "Pankreas",
+		"kidney_l": "Sol böbrek",
+		"kidney_r": "Sağ böbrek",
+		"bladder": "Mesane",
+		"thyroid": "Tiroid bezi",
+		"parotid_gland_l": "Sol parotis bezi",
+		"parotid_gland_r": "Sağ parotis bezi",
+		"submandibular_gland_l": "Sol submandibular bez",
+		"submandibular_gland_r": "Sağ submandibular bez",
+		"aorta": "Aort",
+		"vena_cava": "Vena kava",
+		"brachiocephalic_v": "Brakiyosefalik ven",
+		"ijv_l": "Sol internal juguler ven",
+		"ijv_r": "Sağ internal juguler ven",
+		"carotid": "Ana karotis arter",
+		"subclavian_a": "Subklavyen arter",
+		"axillary_v_l": "Sol aksiller damarlar",
+		"axillary_v_r": "Sağ aksiller damarlar",
+		"azygos": "Azigos ven",
+		"iliac_l": "Sol iliak damarlar",
+		"iliac_r": "Sağ iliak damarlar",
+		"femoral_l": "Sol femoral damarlar",
+		"femoral_r": "Sağ femoral damarlar",
+		"popliteal_l": "Sol popliteal arter",
+		"popliteal_r": "Sağ popliteal arter",
+		"t_lower_canine_l": "Alt sol köpek dişi",
+		"t_lower_canine_r": "Alt sağ köpek dişi",
+		"t_lower_first_molar_tooth_l": "Alt sol birinci büyük azı",
+		"t_lower_first_molar_tooth_r": "Alt sağ birinci büyük azı",
+		"t_lower_first_premolar_l": "Alt sol birinci küçük azı",
+		"t_lower_first_premolar_r": "Alt sağ birinci küçük azı",
+		"t_lower_lateral_incisor_l": "Alt sol yan kesici",
+		"t_lower_lateral_incisor_r": "Alt sağ yan kesici",
+		"t_lower_medial_incisor_l": "Alt sol orta kesici",
+		"t_lower_medial_incisor_r": "Alt sağ orta kesici",
+		"t_lower_second_molar_tooth_l": "Alt sol ikinci büyük azı",
+		"t_lower_second_molar_tooth_r": "Alt sağ ikinci büyük azı",
+		"t_lower_second_premolar_l": "Alt sol ikinci küçük azı",
+		"t_lower_second_premolar_r": "Alt sağ ikinci küçük azı",
+		"t_upper_canine_l": "Üst sol köpek dişi",
+		"t_upper_canine_r": "Üst sağ köpek dişi",
+		"t_upper_first_molar_tooth_l": "Üst sol birinci büyük azı",
+		"t_upper_first_molar_tooth_r": "Üst sağ birinci büyük azı",
+		"t_upper_first_premolar_l": "Üst sol birinci küçük azı",
+		"t_upper_first_premolar_r": "Üst sağ birinci küçük azı",
+		"t_upper_lateral_incisor_l": "Üst sol yan kesici",
+		"t_upper_lateral_incisor_r": "Üst sağ yan kesici",
+		"t_upper_medial_incisor_l": "Üst sol orta kesici",
+		"t_upper_medial_incisor_r": "Üst sağ orta kesici",
+		"t_upper_second_molar_tooth_l": "Üst sol ikinci büyük azı",
+		"t_upper_second_molar_tooth_r": "Üst sağ ikinci büyük azı",
+		"t_upper_second_premolar_l": "Üst sol ikinci küçük azı",
+		"t_upper_second_premolar_r": "Üst sağ ikinci küçük azı"
+	},
+	"notes": {
+		"spleen": {
+			"role": "En büyük lenfoid organdır; yumruk büyüklüğündedir ve midenin arkasında, sol 9–11. kaburgaların altında yer alır. Kırmızı pulpası kanı süzer, yaşlı alyuvarları ve bakterileri temizler; beyaz pulpası kandaki mikroplara karşı bağışıklık yanıtlarını başlatır. Lenf içinden geçmez: gelen (afferent) lenf damarı yoktur.",
+			"injury": "Enfeksiyöz mononükleozda (öpücük hastalığı), sıtmada, lösemide ve portal hipertansiyonda büyür ve o zaman sol kaburgaların altında elle hissedilebilir. Kırılgan ve kanla dolu olduğundan künt karın yaralanmalarında en sık yırtılan organdır. Çıkarılması, kapsüllü bakterilerin (pnömokok, meningokok) yol açtığı ağır, hızla ilerleyen enfeksiyonlar için ömür boyu süren bir risk bırakır; bu yüzden aşı yapılır."
+		},
+		"thymus": {
+			"role": "Göğüs kemiğinin üst kısmının arkasında, büyük damarların önünde yer alan iki loblu bir bezdir. Kemik iliğinden gelen olgunlaşmamış lenfositler burada olgunlaşarak T hücrelerine dönüşür; vücudun kendi dokularına saldıracak olanlar ayıklanır. En büyük hâline ergenlikte ulaşır; sonra küçülür ve yağa dönüşür.",
+			"injury": "DiGeorge sendromunda yoktur ya da küçüktür (T hücreleri çok azdır). Timomalar (timus tümörleri) ve timus hiperplazisi myasthenia gravis ile ilişkilidir; timusun çıkarılması bu hastalığı düzeltebilir. Bebeklerde göğüs röntgeninde normal bir “yelken” gölgesi oluşturabilir."
+		},
+		"tonsil": {
+			"role": "Ağzın arka kısmında, iki yanda birer tane olmak üzere damak kemerleri arasında yer alan iki lenfoid doku kitlesidir. Farinks bademciği (adenoid), tubal bademcikler ve dil bademciğiyle birlikte oluşturdukları Waldeyer halkasının en büyük parçasıdır. Solunan ve yutulan şeylerden örnek alır ve onlara karşı bağışıklık yanıtlarını başlatırlar.",
+			"injury": "Tonsillit: boğaz ağrısı, ateş ve şişmiş, hassas bir jugulodigastrik nod. Peritonsiller apse, bademciğin yanında biriken irindir. Tonsillektomi tekrarlayan enfeksiyon ya da uyku apnesi için yapılır; sonrasındaki kanama genellikle fasiyal arterin tonsiller dalından ya da eksternal palatin venden gelir."
+		},
+		"cisterna": {
+			"receives": "İki lomber trunkus (iki bacak, pelvis, böbrekler ve karnın arka ve yan duvarları) ve intestinal trunkus (bağırsak, karaciğer, dalak ve pankreas; yemekten sonra süt görünümlü, yağdan zengin şilus taşır).",
+			"to": "Daralarak torasik kanala dönüşür; torasik kanal bu lenfi diyaframın aort açıklığından yukarı taşır.",
+			"injury": "L1–L2’nin önünde, aortun sağında ve diyaframın sağ krusunun arkasındadır; çoğu zaman tek bir keseden çok bir damar ağıdır. Ameliyatta yırtılırsa karın boşluğuna şilus sızar (şilöz asit). Burada ders kitabı tariflerine göre çizilmiştir; Z-Anatomy modelinde yer almaz."
+		},
+		"thoracic_duct": {
+			"receives": "Sisterna şili (diyaframın altındaki her şey), yukarı çıkarken arka interkostal nodlar ve sol bronkomediastinal trunkus, sonunda da sol juguler ve subklavyen trunkuslar: vücut lenfinin dörtte üçü.",
+			"to": "Sol internal juguler ven ile sol subklavyen venin birleşip sol brakiyosefalik veni oluşturduğu sol venöz açıya boşalır.",
+			"injury": "Yemek borusunun arkasında aort ile azigos ven arasında yukarı çıkar, yaklaşık T5 hizasında sola geçer ve boyun kökünde sol subklavyen arterin üzerinden kemer yapar. Göğüs ameliyatında ya da bıçak yarasında yırtılırsa plevra boşluğuna şilus sızar (şilotoraks). Çizilen yol, modelin aortu, azigos veni ve yemek borusu üzerindeki ders kitabı işaret noktalarını izler."
+		},
+		"right_duct": {
+			"receives": "Sağ juguler, subklavyen ve bronkomediastinal trunkuslar: baş ve boynun sağ yarısı, sağ kol, sağ göğüs duvarı ve sağ akciğer ve karaciğerin üst yüzü. Vücut lenfinin yaklaşık dörtte biri.",
+			"to": "Sağ internal juguler ven ile sağ subklavyen venin birleştiği sağ venöz açıya boşalır. Çoğu zaman üç trunkus venlere ayrı ayrı açılır ve kanal yalnızca yaklaşık bir santimetre uzunluktadır ya da hiç yoktur.",
+			"injury": "Burada sağ venöz açıda kısa bir boru olarak çizilmiştir; Z-Anatomy modelinde yer almaz."
+		},
+		"lumbar_trunks": {
+			"receives": "Lateral aortik ve lateral kaval (lomber) nodlar: inguinal, iliak ve lomber zincirlerden zaten süzülmüş olarak bacaklar, pelvis, böbrekler, böbrek üstü bezleri, testisler ya da yumurtalıklar ve derin karın duvarı.",
+			"to": "Sisterna şili; sol trunkus ona ulaşmak için aortun arkasından geçer.",
+			"injury": "Burada en alttaki lomber nodlardan sisterna şiliye kadar çizilmiştir; Z-Anatomy modelinde lenf damarı yoktur."
+		},
+		"intestinal_trunk": {
+			"receives": "Preaortik nodlar (çölyak, superior ve inferior mezenterik): mide, bağırsaklar, karaciğer, dalak ve pankreas. Yağlı bir yemekten sonra şilusla (ince bağırsağın lakteallerinin emdiği yağ) bembeyaz akar.",
+			"to": "Sisterna şili.",
+			"injury": "Genellikle tek bir trunkustur, bazen birkaç tane olur. Burada çölyak nodlardan sisterna şiliye kadar çizilmiştir; Z-Anatomy modelinde lenf damarı yoktur."
+		},
+		"occipital": {
+			"receives": "Saçlı derinin arka kısmı.",
+			"to": "Derin servikal zincir (üst kısmı, aksesuar nodlar aracılığıyla).",
+			"injury": "Saçlı deri enfeksiyonlarında (baş biti, impetigo) ve kızamıkçıkta (rubella) şişer; kızamıkçıkta klasik bir belirtidir."
+		},
+		"mastoid": {
+			"receives": "Kulağın arkasındaki ve üstündeki saçlı deri, dış kulağın arka yüzü ve kulak yolu.",
+			"to": "Derin servikal zincir.",
+			"injury": "Retroauriküler nodlar olarak da adlandırılır; kızamıkçıkta (rubella) ve saçlı deri enfeksiyonlarında kulağın arkasında şişer."
+		},
+		"parotid": {
+			"receives": "Alın ve şakak, göz kapakları ve konjonktiva, dış kulak, burun kökü ve yanaklar; derindekiler ayrıca kulak yolu, orta kulak ve parotis bezinin kendisi.",
+			"to": "Derin servikal zincir, özellikle jugulodigastrik bölge.",
+			"injury": "Kızarık bir gözle birlikte şişmiş bir preauriküler nod viral ya da klamidyal konjonktiviti düşündürür. Parotis nodlarındaki kanser çoğu zaman saçlı derinin ya da yüzün bir deri kanserinden yayılmıştır."
+		},
+		"sup_parotid": {
+			"receives": "Alın, şakak, göz kapakları, dış kulak ve burnun yan yüzü.",
+			"to": "Derin parotis nodları ve derin servikal zincir."
+		},
+		"preauricular": {
+			"receives": "Göz kapakları, konjonktiva, şakak ve dış kulağın ön yüzü.",
+			"to": "Derin servikal zincir."
+		},
+		"infraauricular": {
+			"receives": "Kulak memesi, parotis bezi ve yanak.",
+			"to": "Derin servikal zincir."
+		},
+		"intraparotid": {
+			"receives": "Parotis bezi, kulak yolu, orta kulak ve göz kapakları.",
+			"to": "Derin servikal zincir."
+		},
+		"facial": {
+			"receives": "Göz kapakları, burun, yanaklar, dudaklar ve yanak ile diş eti mukozası.",
+			"to": "Submandibular nodlar.",
+			"injury": "Fasiyal ven boyunca küçük ve her zaman bulunmayan nodlardır; bukkinator ve mandibular nodlar bir diş ya da deri enfeksiyonu nedeniyle iltihaplandığında elle hissedilebilir."
+		},
+		"nasolabial": {
+			"receives": "Burnun yan yüzü ve üst dudak.",
+			"to": "Submandibular nodlar."
+		},
+		"buccinator": {
+			"receives": "Yanak ve yanağın iç yüzündeki mukoza.",
+			"to": "Submandibular nodlar."
+		},
+		"mandibular": {
+			"receives": "Yanak, dudaklar ve diş etleri.",
+			"to": "Submandibular nodlar."
+		},
+		"submental": {
+			"receives": "Çene ucu, alt dudağın ortası, dil ucu, ağız tabanı ve alt kesici dişler.",
+			"to": "Submandibular nodlar ve derin servikal zincirin juguloomohiyoid nodu.",
+			"injury": "Boynun IA seviyesidir. Dudak ve dil ucu kanserlerinde kontrol edilir; alt ön dişlerin enfeksiyonunda şişer."
+		},
+		"submandibular": {
+			"receives": "Fasiyal nodlar aracılığıyla yüz, burun ve sinüsler, yanaklar, üst dudak ve alt dudağın yanları, diş etleri ve dişlerin çoğu, dilin ön üçte ikisinin yanları, ağız tabanı ve submandibular bezin kendisi.",
+			"to": "Derin servikal zincir (jugulodigastrik ve juguloomohiyoid nodlar).",
+			"injury": "IB seviyesi. Diş enfeksiyonunda en sık şişen nodlardır; sert bir nod ağız kanserinin belirtisi olabilir."
+		},
+		"superficial_cervical": {
+			"receives": "Boyun derisi, kulak memesi ve parotis bölgesi.",
+			"to": "Derin servikal zincir.",
+			"injury": "Hemen derinin altındadır: öndekiler anterior juguler ven boyunca, yandakiler sternocleidomastoideus kasının üzerinde eksternal juguler ven boyunca uzanır ve orada kolayca elle hissedilir."
+		},
+		"sup_ant_cervical": {
+			"receives": "Boynun ön yüzünün derisi.",
+			"to": "Derin servikal zincir ve derin ön servikal nodlar."
+		},
+		"sup_lat_cervical": {
+			"receives": "Kulak memesi, parotis bölgesi ve sternocleidomastoideus kasının üzerindeki deri.",
+			"to": "Derin servikal zincir."
+		},
+		"deep_ant_cervical": {
+			"receives": "Gırtlak, tiroid bezi, soluk borusu ve yemek borusunun üst kısmı.",
+			"to": "Derin servikal zincir; en alttakiler ayrıca mediastinal nodlara.",
+			"injury": "VI. seviye, yani santral kompartman. Pretrakeal ve paratrakeal (rekürren laringeal) nodlar tiroid kanserinin ilk durağıdır ve çoğu zaman tiroidle birlikte çıkarılır; krikotiroid membranın üzerindeki büyümüş bir Delphian (prelaringeal) nod tiroid ya da gırtlak kanserinin belirtisi olabilir."
+		},
+		"pretracheal": {
+			"receives": "Tiroid bezi, gırtlak ve soluk borusu.",
+			"to": "Derin servikal zincir ve mediastinal nodlar."
+		},
+		"thyroid_nodes": {
+			"receives": "Tiroid bezi.",
+			"to": "Derin servikal zincir."
+		},
+		"paratracheal_c": {
+			"receives": "Tiroid, soluk borusu, gırtlak ve yemek borusu.",
+			"to": "Derin servikal zincir ve mediastinal nodlar."
+		},
+		"deep_cervical": {
+			"receives": "Baş ve boynun diğer bütün nodları. Bazı organlar da doğrudan buraya drene olur: bademcik, dil, farinks ve burun üst gruba; tiroid, gırtlak, soluk borusu ve saçlı derinin arka kısmı alt gruba.",
+			"to": "Juguler trunkus; bu trunkus solda torasik kanala, sağda sağ lenfatik kanala (ya da doğrudan venöz açıya) katılır.",
+			"injury": "II–IV. seviyeler; sternocleidomastoideus kasının altında internal juguler ven boyunca uzanır: boyun diseksiyonunda çıkarılan zincirdir. Jugulodigastrik nod (II. seviye) tonsillitte ve dil kanserinde, juguloomohiyoid nod (III/IV. seviye) dil ucu kanserinde şişer."
+		},
+		"jugulodigastric": {
+			"receives": "Palatin bademcik, dilin arka kısmı ve farinks; ayrıca submandibular nodların ilettiği yüz ve ağız lenfi.",
+			"to": "Derin servikal zincir boyunca aşağı, juguler trunkusa.",
+			"injury": "“Bademcik nodu”dur; digastricus kasının arka karnının internal juguler veni çaprazladığı yerde, alt çene açısının hemen altındadır: boynun en büyük nodlarından biridir ve boğaz ağrısında şişen noddur."
+		},
+		"lat_sup_jugular": {
+			"receives": "Parotis, oksipital, mastoid ve retrofaringeal nodlar; burun, farinks ve kulak.",
+			"to": "Alt derin servikal nodlar."
+		},
+		"inf_deep_lat_cervical": {
+			"receives": "Üst derin servikal nodlar, gırtlak, tiroid ve soluk borusu ve juguloomohiyoid nod aracılığıyla dil.",
+			"to": "Juguler trunkus.",
+			"injury": "Supraklaviküler (skalen) nodlar bu grubun parçasıdır. Juguloomohiyoid nod, omohyoideus kasının internal juguler veni çaprazladığı yerde bulunur."
+		},
+		"ant_inf_jugular": {
+			"receives": "Tiroid, gırtlak ve üst derin servikal nodlar.",
+			"to": "Juguler trunkus."
+		},
+		"supraclavicular": {
+			"receives": "Alt derin servikal zincir ve apikal aksiller nodlar. Soldakiler torasik kanalın ucunda yer alır; bu yüzden karından ve göğüsten gelen lenf onlara ulaşabilir.",
+			"to": "Juguler ve subklavyen trunkuslar, oradan venöz açılara.",
+			"injury": "IV. ve V. seviyeler. Büyümüş bir sol supraklaviküler nod (Virchow nodu; Troisier işareti), torasik kanal yoluyla yukarı taşınan bir mide ya da başka bir karın kanserinin ilk belirtisi olabilir; sağdakinin büyümesi daha çok akciğer ya da yemek borusu kanserine işaret eder."
+		},
+		"retropharyngeal": {
+			"receives": "Nazofarinks, burnun ve sinüslerin arka kısmı, östaki borusu ve orta kulak, yumuşak damak ve farinksin üst kısmı.",
+			"to": "Üst derin servikal zincir.",
+			"injury": "Farinks ile prevertebral fasya arasında, C1–C3’ün önündedir. Küçük çocuklarda bir boğaz enfeksiyonundan sonra apse oluşturabilir (retrofaringeal apse: boyun sertliği, salya akması, boğazın arka duvarında kabarıklık); yaşla küçüldükleri için yetişkinlerde nadiren görülür."
+		},
+		"parasternal": {
+			"receives": "Memenin iç kısmı, ön göğüs duvarı ve üst karın duvarı, karaciğerin üst yüzü ve diyafram.",
+			"to": "Bronkomediastinal trunkus; oradan torasik kanala ya da sağ lenfatik kanala.",
+			"injury": "İnternal mammaryan nodlar olarak da adlandırılır: göğüs kemiğinin yanında, internal torasik damarlar boyunca her kaburga aralığında bir ya da iki tane bulunur. Memenin iç kadranlarındaki kanser buraya yayılabilir; burada nodlar muayenede elle hissedilemez."
+		},
+		"intercostal": {
+			"receives": "Göğüs duvarının arka ve yan kısmı ve paryetal plevra.",
+			"to": "Üsttekiler torasik kanala (solda) ya da sağ lenfatik kanala (sağda); alttakiler aşağıya, sisterna şiliye.",
+			"injury": "Omurların yanında, kaburga başlarının hizasındadır."
+		},
+		"parietal_thoracic": {
+			"receives": "Göğüs duvarı, diyafram ve paryetal plevra.",
+			"to": "Bronkomediastinal trunkuslar ve torasik kanal."
+		},
+		"prevertebral": {
+			"receives": "Omurga ve göğüs duvarının arka kısmı.",
+			"to": "Torasik kanal."
+		},
+		"diaphragmatic": {
+			"receives": "Diyafram, perikard, karaciğerin üst yüzü ve plevranın alt kısmı.",
+			"to": "Parasternal, mediastinal ve lomber nodlar.",
+			"injury": "Üst (frenik) nodlar diyaframın göğüs yüzünde üç grup hâlinde bulunur; alt nodlar ise aşağıda, inferior frenik arterler boyunca uzanır."
+		},
+		"sup_diaphragmatic": {
+			"receives": "Diyafram, perikard ve karaciğerin üst yüzü.",
+			"to": "Parasternal ve mediastinal nodlar."
+		},
+		"inf_diaphragmatic": {
+			"receives": "Diyaframın alt yüzü ve karaciğerin arka kısmı.",
+			"to": "Lomber (lateral aortik) nodlar."
+		},
+		"mediastinal": {
+			"receives": "Kalp ve perikard, timus, yemek borusu, soluk borusu ve trakeobronşiyal nodlar aracılığıyla akciğerler.",
+			"to": "Bronkomediastinal trunkuslar; oradan solda torasik kanala, sağda sağ lenfatik kanala.",
+			"injury": "Göğüs BT’sinde evrelemesi yapılan nodlardır (uluslararası akciğer kanseri lenf nodu haritasının 1–9. istasyonları). Akciğer kanserinde, lenfomada, sarkoidozda ve tüberkülozda büyürler; rekürren laringeal sinire (ses kısıklığı) ya da superior vena kavaya bası yapabilirler."
+		},
+		"brachiocephalic_n": {
+			"receives": "Timus, tiroid, perikard ve kalbin ön yüzü.",
+			"to": "Bronkomediastinal trunkuslar."
+		},
+		"prepericardial": {
+			"receives": "Perikardın ön yüzü ve diyafram.",
+			"to": "Brakiyosefalik nodlar ve parasternal nodlar."
+		},
+		"lat_pericardial": {
+			"receives": "Perikardın yan yüzleri ve diyafram.",
+			"to": "Brakiyosefalik ve trakeobronşiyal nodlar."
+		},
+		"paratracheal_t": {
+			"receives": "Trakeobronşiyal nodlar, soluk borusu ve yemek borusu.",
+			"to": "Bronkomediastinal trunkuslar.",
+			"injury": "Akciğer kanseri haritasının 2. ve 4. istasyonlarıdır; endobronşiyal ultrason (EBUS) bronkoskopisinde hava yolu duvarından iğneyle örneklenir."
+		},
+		"juxtaoesophageal": {
+			"receives": "Yemek borusu ve perikardın arka yüzü.",
+			"to": "Torasik kanal ve trakeobronşiyal nodlar.",
+			"injury": "Yemek borusu kanseri bu zincir boyunca iki yöne, boyna ve çölyak nodlara doğru yayılır."
+		},
+		"lig_arteriosum_n": {
+			"receives": "Aort kemeri bölgesi ve sol akciğer.",
+			"to": "Sol paratrakeal nodlar.",
+			"injury": "Akciğer kanseri haritasının 5. istasyonudur (aortopulmoner pencere); buradaki kanser, aort kemerinin altından kanca gibi dolanan sol rekürren laringeal sinire zarar verebilir (ses kısıklığı)."
+		},
+		"azygos_arch_n": {
+			"receives": "Sağ akciğer ve soluk borusu.",
+			"to": "Sağ paratrakeal nodlar.",
+			"injury": "Azigos kemerinde bulunan bir sağ paratrakeal (4R istasyonu) noddur; büyüdüğünde röntgende sağ trakeobronşiyal açıda görülen “azigos nodu”dur."
+		},
+		"tracheobronchial": {
+			"receives": "İntrapulmoner ve bronkopulmoner (hiler) nodlar aracılığıyla akciğerler; bronşlar, soluk borusu, kalp ve yemek borusu.",
+			"to": "Paratrakeal nodlar ve bronkomediastinal trunkuslar.",
+			"injury": "Göğüs röntgeninde ve BT’de görülen hiler ve karinal nodlardır: sarkoidozda ve lenfomada iki taraflı, akciğer kanserinde ve tüberkülozda tek taraflı büyürler. Şehirde yaşayanlarda ve sigara içenlerde karbonla kararmıştır."
+		},
+		"sup_tracheobronchial": {
+			"receives": "Bronkopulmoner (hiler) nodlar ve bronşlar.",
+			"to": "Paratrakeal nodlar.",
+			"injury": "Akciğer kanseri haritasının 10. ve 4. istasyonlarıdır: soluk borusu ile her bir ana bronş arasındaki açıda bulunurlar."
+		},
+		"inf_tracheobronchial": {
+			"receives": "İki akciğer, soluk borusunun alt kısmı, yemek borusu ve kalp.",
+			"to": "Çoğunlukla sağ paratrakeal nodlar; bu yüzden sol akciğerin alt kısmından gelen lenf sağ tarafa geçer.",
+			"injury": "Soluk borusunun çatallanmasının altındaki subkarinal (7. istasyon) nodlardır ve bronkoskopide iğneyle örneklenir; büyüdüklerinde röntgende çatallanma açısını genişletirler."
+		},
+		"intrapulmonary": {
+			"receives": "Akciğer dokusu ve segmental bronşlar.",
+			"to": "Akciğer kökündeki bronkopulmoner (hiler) nodlar, sonra trakeobronşiyal nodlar.",
+			"injury": "Akciğerin içinde bronşlar boyunca uzanırlar (11–14. istasyonlar). Şehir havasından ve dumandan solunan karbon burada birikir; bu yüzden otopside yetişkin akciğerlerinde kararmış nodlar görülür."
+		},
+		"lumbar": {
+			"receives": "Ana iliak nodlar (dolayısıyla iki bacak ve pelvis), böbrekler, böbrek üstü bezleri, testisler ya da yumurtalıklar, fallop tüpleri ve uterus fundusu ve karnın arka ve yan duvarları.",
+			"to": "Sağ ve sol lomber trunkuslar; oradan sisterna şiliye.",
+			"injury": "Testis kanserinde BT ile evrelenen paraaortik ve parakaval nodlardır; testis damarlarıyla birlikte lomber bölgeden aşağı indiği için bu kanser kasığa değil buraya yayılır. Üç zincir vardır: sağ (kaval), ara ve sol (aortik)."
+		},
+		"precaval": {
+			"receives": "Pelvisin sağ yarısı, sağ böbrek ve sağ testis ya da yumurtalık.",
+			"to": "Sağ lomber trunkus."
+		},
+		"lat_caval": {
+			"receives": "Sağ ana iliak nodlar, sağ böbrek, böbrek üstü bezi ve testis ya da yumurtalık.",
+			"to": "Sağ lomber trunkus."
+		},
+		"retrocaval": {
+			"receives": "Karın arka duvarının sağ yarısı ve sağ ana iliak nodlar.",
+			"to": "Sağ lomber trunkus."
+		},
+		"intermediate_lumbar": {
+			"receives": "Sağ (kaval) ve sol (aortik) zincirler arasında karşıya geçen, iki taraftan gelen lenf.",
+			"to": "İki lomber trunkus.",
+			"injury": "Sağ testis kanserinin ilk durağı olan “interaortokaval” nodlardır."
+		},
+		"preaortic": {
+			"receives": "Çölyak, superior ve inferior mezenterik nodlar: mideden rektumun üst kısmına kadar sindirim kanalı ve karaciğer, dalak ve pankreas.",
+			"to": "İntestinal trunkus."
+		},
+		"lat_aortic": {
+			"receives": "Sol ana iliak nodlar, sol böbrek, böbrek üstü bezi ve testis ya da yumurtalık ve karın arka duvarının sol yarısı.",
+			"to": "Sol lomber trunkus.",
+			"injury": "Sol testis kanserinin ilk durağıdır; testis veninin sona erdiği sol renal ven hizasındadır."
+		},
+		"retroaortic": {
+			"receives": "Karnın arka duvarı.",
+			"to": "Sol lomber trunkus."
+		},
+		"inf_epigastric_n": {
+			"receives": "İnferior epigastrik damarların çevresinde ön karın duvarının alt kısmı.",
+			"to": "Eksternal iliak nodlar."
+		},
+		"coeliac": {
+			"receives": "Mide (gastrik nodlar aracılığıyla), karaciğer ve safra kesesi (hepatik nodlar), dalak ve pankreas (splenik ve pankreatik nodlar) ve duodenumun ilk kısmı.",
+			"to": "İntestinal trunkus; oradan sisterna şiliye.",
+			"injury": "T12 hizasında çölyak gövdenin çevresindedir: ön bağırsağın son süzgecidir ve mide ile pankreas kanserinin evrelemesinde kontrol edilir. Lenfleri torasik kanala ulaşır; mide kanserinin sol supraklaviküler (Virchow) nodda ortaya çıkabilmesi bu yüzdendir."
+		},
+		"gastric": {
+			"receives": "Mide: küçük kurvatur sağ ve sol gastrik nodlara, büyük kurvatur gastroomental nodlara, pilor pilorik nodlara drene olur.",
+			"to": "Çölyak nodlar.",
+			"injury": "Mide kanseri önce bunlara yayılır. Cerrahlar bunları “istasyonlar” olarak numaralandırır (bir Japon sistemi) ve mideyle birlikte çıkarır."
+		},
+		"right_gastric_n": {
+			"receives": "Küçük kurvaturun pilorik kısmı.",
+			"to": "Hepatik ve çölyak nodlar."
+		},
+		"right_gastroomental_n": {
+			"receives": "Büyük kurvaturun sağ yarısı ve büyük omentum.",
+			"to": "Pilorik ve çölyak nodlar."
+		},
+		"pyloric": {
+			"receives": "Pilor, duodenumun ilk kısmı ve pankreas başı.",
+			"to": "Hepatik ve çölyak nodlar."
+		},
+		"pancreatic": {
+			"receives": "Pankreas ve pankreatikoduodenal nodlar aracılığıyla duodenum.",
+			"to": "Çölyak ve superior mezenterik nodlar.",
+			"injury": "Pankreas kanseri saptandığında çoğu zaman bu nodlara ulaşmış olur; tedavisinin bu kadar zor olmasının bir nedeni budur."
+		},
+		"sup_pancreatic": {
+			"receives": "Pankreasın gövdesi ve kuyruğu ve midenin üst kısmı.",
+			"to": "Çölyak nodlar."
+		},
+		"inf_pancreatic": {
+			"receives": "Pankreasın alt kısmı ve duodenum.",
+			"to": "Superior mezenterik nodlar."
+		},
+		"sup_pancreaticoduodenal": {
+			"receives": "Pankreas başı ve duodenum.",
+			"to": "Hepatik ve çölyak nodlar."
+		},
+		"splenic_n": {
+			"receives": "Dalak, pankreasın kuyruğu ve mide fundusu.",
+			"to": "Splenik arter boyunca çölyak nodlara."
+		},
+		"cystic": {
+			"receives": "Safra kesesi.",
+			"to": "Hepatik nodlar ve çölyak nodlar.",
+			"injury": "Calot üçgeninde bir işaret noktasıdır: sistik arter hemen yakınından geçer, bu yüzden cerrahlar safra kesesini çıkarırken onu arar. Lund ya da Mascagni nodu olarak da adlandırılır."
+		},
+		"sma_nodes": {
+			"receives": "Jejunum, ileum, çekum, apendiks, çıkan kolon ve transvers kolonun çoğu; üç kademede: bağırsağın yanındaki jukstaintestinal nodlar, arterler boyunca uzanan ara nodlar ve arterin kökündeki santral nodlar.",
+			"to": "Çölyak ve preaortik nodlar ve intestinal trunkus.",
+			"injury": "Mezenterde yaklaşık 100–200 nod bulunur. Mezenterik adenit (çocuklarda bir virüs enfeksiyonundan sonra ileokolik nodların şişmesi) apandisite benzeyebilir. Kolon kanseri bu nodların kaçında kanser bulunduğuna göre evrelendirilir; bu yüzden kanser ameliyatında mezenter bağırsakla birlikte çıkarılır."
+		},
+		"central_sma": {
+			"receives": "Diğer bütün superior mezenterik nodlar.",
+			"to": "Preaortik nodlar ve intestinal trunkus."
+		},
+		"juxtaintestinal": {
+			"receives": "Jejunum ve ileum.",
+			"to": "Arterler boyunca uzanan ara nodlar, sonra santral nodlar."
+		},
+		"ileocolic": {
+			"receives": "İleumun son kısmı, çekum ve apendiks.",
+			"to": "Santral superior mezenterik nodlar.",
+			"injury": "Mezenterik adenitte ve terminal ileumun Crohn hastalığında şişen gruptur."
+		},
+		"precaecal": {
+			"receives": "Çekum.",
+			"to": "İleokolik nodlar."
+		},
+		"retrocaecal": {
+			"receives": "Çekum ve retroçekal yerleşimli bir apendiks.",
+			"to": "İleokolik nodlar."
+		},
+		"appendicular": {
+			"receives": "Apendiks.",
+			"to": "İleokolik nodlar."
+		},
+		"right_colic_n": {
+			"receives": "Çıkan kolon.",
+			"to": "Santral superior mezenterik nodlar."
+		},
+		"middle_colic_n": {
+			"receives": "Transvers kolon.",
+			"to": "Santral superior mezenterik nodlar."
+		},
+		"paracolic_sma": {
+			"receives": "İç kenarları boyunca çıkan kolon ve transvers kolon.",
+			"to": "Sağ ve orta kolik nodlar."
+		},
+		"ima_nodes": {
+			"receives": "Transvers kolonun sol üçte biri, inen kolon, sigmoid kolon ve rektumun üst kısmı.",
+			"to": "İnferior mezenterik arterin kökündeki preaortik nodlar, sonra intestinal trunkus.",
+			"injury": "Sol kolon ve rektum kanseri bu nodlar boyunca yayılır. Arterin çıkış yerindeki apikal nod en yüksekte olanıdır; bu nodda kanser bulunması daha kötü bir prognoz anlamına gelir."
+		},
+		"left_colic_n": {
+			"receives": "İnen kolon ve transvers kolonun sol kısmı.",
+			"to": "Arterin kökündeki inferior mezenterik nodlar."
+		},
+		"sigmoid_n": {
+			"receives": "Sigmoid kolon.",
+			"to": "Arterin kökündeki inferior mezenterik nodlar."
+		},
+		"common_iliac": {
+			"receives": "Eksternal ve internal iliak nodlar: iki bacak, pelvis organları, perine ve alt karın duvarı.",
+			"to": "Lomber (lateral aortik ve kaval) nodlar.",
+			"injury": "Lomber (paraaortik) zincirden önceki son pelvik istasyondur; serviks, mesane ya da prostat kanseri ameliyatlarında çoğu zaman çıkarılır."
+		},
+		"medial_common_iliac": {
+			"receives": "İnternal iliak nodlar ve pelvis organları.",
+			"to": "Lomber nodlar."
+		},
+		"lateral_common_iliac": {
+			"receives": "Eksternal iliak nodlar, dolayısıyla bacak ve alt karın duvarı.",
+			"to": "Lomber nodlar."
+		},
+		"intermediate_common_iliac": {
+			"receives": "Eksternal ve internal iliak nodlar.",
+			"to": "Lomber nodlar."
+		},
+		"subaortic": {
+			"receives": "İki taraftaki medial ana iliak zincirler ve rektum.",
+			"to": "Lomber nodlar.",
+			"injury": "Aortun çatallanmasının altında, sakral promontoryum üzerindeki nodlardır."
+		},
+		"median_sacral_n": {
+			"receives": "Pelvisin arka duvarı ve rektum.",
+			"to": "Subaortik ve ana iliak nodlar."
+		},
+		"external_iliac": {
+			"receives": "Derin inguinal nodlar (dolayısıyla bütün bacak), alt karın duvarı, mesane, prostat ya da serviks ve vajinanın üst kısmı ve penis ya da klitoris glansı.",
+			"to": "Ana iliak nodlar.",
+			"injury": "Eksternal iliak damarlar boyunca üç zincir: medial, ara ve lateral. Mesane, prostat ve serviks kanserleri bunlara yayılır; obturator nodlar prostat ve mesane kanserinin ilk ulaştığı nodlar arasındadır."
+		},
+		"medial_external_iliac": {
+			"receives": "Derin inguinal nodlar, mesane, prostat, serviks ve penis ya da klitoris glansı.",
+			"to": "Ana iliak nodlar."
+		},
+		"intermediate_external_iliac": {
+			"receives": "Derin inguinal nodlar ve alt karın duvarı.",
+			"to": "Ana iliak nodlar."
+		},
+		"lacunar": {
+			"receives": "İnguinal bağın altından geçerken derin inguinal nodlardan gelen lenf.",
+			"to": "Eksternal iliak zincirler.",
+			"injury": "Femoral kanaldaki medial lakünar nod çoğu zaman Cloquet (Rosenmüller) nodu sayılır; şiştiğinde femoral fıtıkla karıştırılabilir."
+		},
+		"obturator": {
+			"receives": "Mesane, prostat, serviks ve vajinanın üst kısmı.",
+			"to": "Eksternal ve internal iliak nodlar.",
+			"injury": "Pelvisin yan duvarında obturator sinir boyuncadır: prostat ve mesane kanseri için sentinel bölgedir ve pelvik lenf nodu diseksiyonunda çıkarılır."
+		},
+		"internal_iliac": {
+			"receives": "Pelvis organları (mesane, prostat ya da uterus ve vajina, rektum), derin perine, gluteal nodlar aracılığıyla kalça ve uyluğun arkası.",
+			"to": "Ana iliak nodlar.",
+			"injury": "İnternal iliak arter ve dallarının çevresindedir. Rektum, serviks ve prostat kanserleri buraya yayılır."
+		},
+		"sup_gluteal_n": {
+			"receives": "Superior gluteal damarlar boyunca kalça ve kalça ekleminin arka tarafı.",
+			"to": "İnternal ve ana iliak nodlar."
+		},
+		"inf_gluteal_n": {
+			"receives": "Kalçanın alt kısmı, uyluğun arkası ve derin perine.",
+			"to": "İnternal iliak nodlar."
+		},
+		"lat_sacral_n": {
+			"receives": "Pelvisin arka duvarı, rektum ve prostat ya da serviks.",
+			"to": "İnternal ve ana iliak nodlar."
+		},
+		"visceral_pelvic": {
+			"receives": "Mesane (paravezikal nodlar) ve rektum (pararektal nodlar).",
+			"to": "İnternal ve eksternal iliak nodlar.",
+			"injury": "Organların yanındaki yağ dokusunda bulunan küçük nodlardır; mesane ve rektum kanserinin ilk ulaştığı nodlardır."
+		},
+		"prevesical": {
+			"receives": "Mesanenin ön yüzü.",
+			"to": "Eksternal iliak nodlar."
+		},
+		"postvesical": {
+			"receives": "Mesanenin arka yüzü, seminal veziküller ve prostat.",
+			"to": "İnternal iliak nodlar."
+		},
+		"lat_vesical": {
+			"receives": "Mesanenin yan yüzleri.",
+			"to": "Eksternal ve internal iliak nodlar."
+		},
+		"pararectal": {
+			"receives": "Rektum ve anal kanalın üst kısmı.",
+			"to": "İnferior mezenterik nodlar (rektumun üst kısmı) ve internal iliak nodlar (rektumun alt kısmı).",
+			"injury": "Mezorektumun içindedir; bu yüzden rektum kanseri ameliyatında bu nodları almak için mezorektumun tamamı çıkarılır (total mezorektal eksizyon)."
+		},
+		"axillary": {
+			"receives": "Kol ve el (lateral grup), meme ve ön göğüs duvarı (ön grup), sırt ve omuz (arka grup); santral ve apikal gruplar diğer üç gruptan gelen lenfi toplar.",
+			"to": "Subklavyen trunkus; oradan solda torasik kanala, sağda sağ lenfatik kanala ya da venöz açıya.",
+			"injury": "Koltuk altındaki yirmi ila otuz noddur; meme kanserinde muayene edilir ve biyopsi alınır. Cerrahlar bunları üç seviyede gruplar: I pectoralis minor kasının lateralinde, II arkasında, III (apikal) medialinde. Çıkarılmaları kolda şişliğe (lenfödem) yol açabilir."
+		},
+		"apical_axillary": {
+			"receives": "Diğer bütün aksiller gruplar, infraklaviküler nodlar ve memenin üst kısmı.",
+			"to": "Subklavyen trunkus.",
+			"injury": "III. seviye; koltuk altının tepesinde, pectoralis minor kasının medialindedir."
+		},
+		"central_axillary": {
+			"receives": "Lateral, ön ve arka gruplar.",
+			"to": "Apikal nodlar.",
+			"injury": "Koltuk altı yağında, göğüs duvarına dayalı olarak bulunur: muayenede en kolay hissedilen nodlardır; pectoralis minor kasının arkasında olduklarında II. seviyedir."
+		},
+		"lateral_axillary": {
+			"receives": "Sefalik ven boyunca uzanan şerit dışında kolun neredeyse tamamı (derin lenfi ve bazilik tarafı).",
+			"to": "Santral ve apikal nodlar.",
+			"injury": "Humeral grup olarak da adlandırılır; aksiller venin arkasındadır; I. seviye."
+		},
+		"anterior_axillary": {
+			"receives": "Meme (lenfinin çoğu) ve göbeğe kadar gövdenin ön ve yan yüzünün derisi ve kasları.",
+			"to": "Santral ve apikal nodlar.",
+			"injury": "Pectoralis minor kasının alt kenarında lateral torasik damarlar boyunca uzanan pektoral gruptur: meme kanserlerinin çoğu için ilk (sentinel) nodlardır; I. seviye."
+		},
+		"posterior_axillary": {
+			"receives": "İliak kreste kadar sırtın derisi ve kasları ve omzun arka yüzü.",
+			"to": "Santral ve apikal nodlar.",
+			"injury": "Koltuk altının arka kısmında subskapular damarlar boyunca uzanan subskapular gruptur; torakodorsal sinir aralarından geçer ve bu nodlar çıkarılırken risk altındadır."
+		},
+		"interpectoral": {
+			"receives": "Meme ve pektoral kaslar.",
+			"to": "Apikal aksiller nodlar.",
+			"injury": "Pectoralis major ile minor arasındaki Rotter nodlarıdır: bir ila dört küçük nod; meme kanseri ameliyatında çıkarılabilirler."
+		},
+		"infraclavicular": {
+			"receives": "Sefalik ven boyunca elin ve ön kolun başparmak tarafı ve memenin üst kısmı.",
+			"to": "Apikal aksiller nodlar ve subklavyen trunkus.",
+			"injury": "Deltoid ile pectoralis major arasındaki olukta, sefalik venin derine geçtiği yerdeki deltopektoral nodlardır; başparmak tarafından gelen ve koltuk altının alt nodlarını atlayan bir yoldur."
+		},
+		"brachial": {
+			"receives": "Brakiyal damarlar boyunca ön kolun ve kolun derin kısımları.",
+			"to": "Lateral aksiller nodlar."
+		},
+		"cubital": {
+			"receives": "Bazilik ven boyunca elin ve ön kolun serçe parmak tarafı (supratroklear) ve brakiyal arter boyunca ön kolun derin kısmı (kubital).",
+			"to": "Lateral ve santral aksiller nodlar.",
+			"injury": "El enfeksiyonlarında ve sarkoidoz, sifiliz ve lenfomada medial epikondilin üstünde elle hissedilir (“epitroklear nodlar”)."
+		},
+		"cubital_n": {
+			"receives": "Brakiyal damarlar boyunca ön kolun derin kısmı.",
+			"to": "Lateral aksiller nodlar."
+		},
+		"supratrochlear": {
+			"receives": "Bazilik ven boyunca elin ve ön kolun serçe parmak tarafı.",
+			"to": "Lateral aksiller nodlar.",
+			"injury": "Medial epikondilin birkaç santimetre üstündeki epitroklear nodlardır: el enfeksiyonlarında ve bazı sistemik hastalıklarda şişer."
+		},
+		"superficial_inguinal": {
+			"receives": "Bütün bacağın derisi (topuk ve ayağın dış yanı hariç), kalça, göbeğin altında alt karın duvarı, perine ve anüs, skrotum ya da vulva, penis (glans hariç) ve vajinanın alt kısmı; yuvarlak bağ boyunca uterus fundusunun bir bölümü.",
+			"to": "Derin inguinal ve eksternal iliak nodlar.",
+			"injury": "Kasık derisinin hemen altındaki on ila yirmi noddur: inguinal bağın altında yatay bir grup ve büyük safen ven boyunca dikey bir grup. Bacak, ayak ve genital organ enfeksiyonlarında ve vulva, anüs ve penis kanserlerinde şişerler; sert nodlar bacaktaki bir melanomun yayılması olabilir."
+		},
+		"superomedial_inguinal": {
+			"receives": "Dış genital organlar, perine, anüs ve alt karın duvarı.",
+			"to": "Derin inguinal ve eksternal iliak nodlar."
+		},
+		"superolateral_inguinal": {
+			"receives": "Kalça ve alt karın duvarının yan kısmı.",
+			"to": "Derin inguinal ve eksternal iliak nodlar."
+		},
+		"inferior_inguinal": {
+			"receives": "Büyük safen ven boyunca bacak derisi.",
+			"to": "Derin inguinal nodlar."
+		},
+		"deep_inguinal": {
+			"receives": "Yüzeysel inguinal nodlar, femoral damarlar boyunca bacağın derin lenfi (popliteal nodlardan) ve penis ya da klitoris glansı.",
+			"to": "Eksternal iliak nodlar.",
+			"injury": "Femoral venin iç tarafında bir ila üç noddur. En üstteki (Cloquet nodu) femoral kanalda yer alır; şiştiğinde femoral fıtıkla karıştırılabilir, bunun tersi de olabilir."
+		},
+		"proximal_deep_inguinal": {
+			"receives": "Diğer derin inguinal nodlar ve yüzeysel inguinal nodlar.",
+			"to": "Eksternal iliak nodlar.",
+			"injury": "İnguinal bağın hemen altında, femoral kanaldaki Cloquet (Rosenmüller) nodudur."
+		},
+		"intermediate_deep_inguinal": {
+			"receives": "Popliteal nodlar (femoral ven boyunca bacağın derin kısmı) ve yüzeysel inguinal nodlar.",
+			"to": "Proksimal derin inguinal nod ve eksternal iliak nodlar."
+		},
+		"popliteal": {
+			"receives": "Küçük safen ven boyunca topuk ve ayağın dış yanı (yüzeysel nodlar), diz eklemi ve tibial damarlar boyunca bacağın derin lenfi (derin nodlar).",
+			"to": "Femoral damarlar boyunca derin inguinal nodlara.",
+			"injury": "Dizin arkasındaki yağ dokusunda bulunan altı kadar küçük noddur; nadiren elle hissedilir. Topuğun ya da ayağın dış yanının enfeksiyonu kasığa ulaşmadan önce bunlara ulaşır."
+		},
+		"sup_popliteal": {
+			"receives": "Küçük safen ven boyunca topuk ve ayağın dış yanı.",
+			"to": "Derin popliteal nodlar."
+		},
+		"deep_popliteal": {
+			"receives": "Ön ve arka tibial damarlar boyunca bacağın derin kısmı, diz eklemi ve yüzeysel popliteal nodlar.",
+			"to": "Femoral ven boyunca derin inguinal nodlar."
+		},
+		"leg_nodes": {
+			"receives": "Ön tibial, arka tibial ve fibular damarlar boyunca bacağın derin kasları ve kemikleri.",
+			"to": "Derin popliteal nodlar.",
+			"injury": "Tek tek bulunan, küçük ve her zaman var olmayan nodlardır."
+		},
+		"ant_tibial_n": {
+			"receives": "Bacağın ön kompartmanı.",
+			"to": "Derin popliteal nodlar.",
+			"injury": "İnterosseöz membranın üzerinde, ön tibial damarların yanındadır; çoğu zaman bulunmaz."
+		},
+		"post_tibial_n": {
+			"receives": "Bacağın arka kısmı.",
+			"to": "Derin popliteal nodlar."
+		},
+		"fibular_n": {
+			"receives": "Fibular damarlar boyunca bacağın dış yanı.",
+			"to": "Derin popliteal nodlar."
+		}
+	}
+}

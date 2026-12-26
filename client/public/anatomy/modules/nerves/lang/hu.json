@@ -1,0 +1,1739 @@
+{
+	"ui": {
+		"canvas_aria": "Idegek 3D-ben. Húzd a forgatáshoz, görgess vagy csippents a nagyításhoz, kattints egy idegre a kiválasztásához.",
+		"loading_name": "Idegek",
+		"sub": "Tanuld meg a test minden idegét",
+		"review_hint": "Kattints bármelyik idegre, és látod a nevét.",
+		"voice_title": "Hangvezérlés (V), csak angolul. Mondj egy területet, például „left arm”, „head”, „spine” vagy „whole body”.",
+		"layer_2": "Mind",
+		"layer_3": "Mind",
+		"layer_1_title": "",
+		"layer_2_title": "",
+		"xray_title": "Láss át mindenen, és kattints az alatta lévő idegre (X)",
+		"peel_title": "Kattints egy idegre, hogy elrejtsd, és lásd, mi fut alatta. A Shift-kattintás ugyanezt teszi.",
+		"bones_title": "A csontváz, az agy és a szervek mutatása vagy elrejtése, amelyeken az idegek áthaladnak (B)",
+		"view_hint_narrow": "A nagyítás csak a kamerát mozgatja, a kvíz megy tovább. A Röntgennel bármin át rákoppinthatsz egy idegre. A Rejtés elrejti a megkoppintott ideget.",
+		"bones": "Idegek",
+		"set_names": "Fő 50",
+		"set_all": "Mind a 127",
+		"set_hint_names": "Az 50 ideg, amelyet az anatómiakurzusok név szerint tanítanak: a 12 agyideg, a fonatok és a végtagok nagy idegei. Egy ideg bármelyik ága az idegnek számít.",
+		"set_hint_all": "A modell minden idege és ága, összesen 127, egyenként kérdezve.",
+		"find_bone": "Ideg keresése",
+		"search_ph": "pl. vagus, ischiadicus, medianus",
+		"what_all": "A váltás erre: Mind a 127",
+		"what_names": "A váltás erre: Fő 50",
+		"ctx_cns": "Ez: {name}. A Brain Atlasban megvannak a részei.",
+		"ctx_organ": "Ez: {name}. Nem tartozik az idegek közé.",
+		"ctx_other": "Ez nem tartozik az idegek közé.",
+		"thats_the_reveal": "Ez: {name}. Kattints a világító idegre.",
+		"zoom_spine": "Gerinc",
+		"zoom_trunk": "Törzs",
+		"zoom_plexus": "Fonat",
+		"zoom_thigh": "Comb",
+		"zoom_face": "Arc és állkapocs",
+		"one_plexus": [
+			"Bal fonat",
+			"Jobb fonat"
+		],
+		"voice_listening": "Figyelek… mondd: „left arm”, „head”, „spine”, „whole body”",
+		"study_meta": "{i}/{n} · ← → a lépkedéshez, kattints bármelyik idegre, Esc a törléshez",
+		"peek_meta": "Nincs a fő sorban: állítsd az Idegeket Mind a 127-re, ha ezt is kérdezze · ← → vissza a listához",
+		"no_bones": "Ebben a választásban nincs ideg",
+		"reveal_eyebrow": "Itt van. Kattints a világító idegre",
+		"hint_study": "Lépkedj végig az idegeken a nyilakkal, vagy kattints bármelyikre, és látod a nevét, honnan ered és mit lát el. Az Esc törli a kijelölést. Pontozás nélkül.",
+		"hint_practice": "Találd meg az összes ideget. A hibák néhány kérdéssel később visszajönnek, amíg el nem találod őket. Az idegek vékonyak: ha kicsit mellé kattintasz, az is számít.",
+		"hint_test": "Minden ideg egyszer, időre, segítség nélkül. A legjobb eredményed ebben a böngészőben mentődik.",
+		"hints_hint_on": "A nevek megmondják, mire való az ideg, például „Nervus ulnaris (a »csiklandós könyök« idege)” és „Nervus trochlearis (IV, lefelé és befelé néz)”.",
+		"hints_hint_off": "Csak anatómiai nevek, például „Nervus ulnaris” és „Nervus trochlearis (IV)”.",
+		"keys_common": "<kbd>1</kbd>–<kbd>0</kbd> nagyítás (újra: bal, majd jobb) · <kbd>Esc</kbd> kijelölés törlése, majd kicsinyítés · <kbd>V</kbd> hangvezérlés · <kbd>H</kbd> tippek · <kbd>X</kbd> röntgen · <kbd>B</kbd> csontok · <kbd>C</kbd> tiszta nézet · <kbd>R</kbd> nézet visszaállítása",
+		"peel_on": "Rejtés bekapcsolva: az ideg, amelyre kattintasz, eltűnik.",
+		"layer_toast": [
+			"",
+			"",
+			""
+		],
+		"injury": "Sérülés:"
+	},
+	"units": {
+		"cn1": [
+			"Nervus olfactorius (I, szaglóideg)",
+			"Nervus olfactorius (I)"
+		],
+		"cn2": [
+			"Nervus opticus (II, látóideg)",
+			"Nervus opticus (II)"
+		],
+		"cn3": [
+			"Nervus oculomotorius (III, a legtöbb szemmozgás)",
+			"Nervus oculomotorius (III)"
+		],
+		"cn4": [
+			"Nervus trochlearis (IV, lefelé és befelé néz)",
+			"Nervus trochlearis (IV)"
+		],
+		"cn5": [
+			"Nervus trigeminus (V, törzs)",
+			"Nervus trigeminus (V)"
+		],
+		"cn5_sensory_root": [
+			"Radix sensoria nervi trigemini",
+			"Radix sensoria nervi trigemini"
+		],
+		"cn5_motor_root": [
+			"Radix motoria nervi trigemini",
+			"Radix motoria nervi trigemini"
+		],
+		"cn6": [
+			"Nervus abducens (VI, kifelé néz)",
+			"Nervus abducens (VI)"
+		],
+		"cn7": [
+			"Nervus facialis (VII, törzs)",
+			"Nervus facialis (VII)"
+		],
+		"chorda_tympani": [
+			"Chorda tympani (az arcideg ízérző ága)",
+			"Chorda tympani"
+		],
+		"cn8": [
+			"Nervus vestibulocochlearis (VIII, törzs)",
+			"Nervus vestibulocochlearis (VIII)"
+		],
+		"vestibular_n": [
+			"Nervus vestibularis (egyensúly)",
+			"Nervus vestibularis"
+		],
+		"cochlear_n": [
+			"Nervus cochlearis (hallás)",
+			"Nervus cochlearis"
+		],
+		"cn9": [
+			"Nervus glossopharyngeus (IX, garat és a nyelv hátsó részének ízérzése)",
+			"Nervus glossopharyngeus (IX)"
+		],
+		"cn10": [
+			"Nervus vagus (X, bolygóideg a szívhez és a belekhez)",
+			"Nervus vagus (X)"
+		],
+		"cn11": [
+			"Nervus accessorius (XI, vállvonogatás és fejfordítás)",
+			"Nervus accessorius (XI)"
+		],
+		"cn12": [
+			"Nervus hypoglossus (XII, a nyelvet mozgatja)",
+			"Nervus hypoglossus (XII)"
+		],
+		"ophthalmic_n": [
+			"Nervus ophthalmicus (V1)",
+			"Nervus ophthalmicus"
+		],
+		"maxillary_n": [
+			"Nervus maxillaris (V2)",
+			"Nervus maxillaris"
+		],
+		"meningeal_maxillary": [
+			"Ramus meningeus nervi maxillaris",
+			"Ramus meningeus nervi maxillaris"
+		],
+		"mandibular_ant_div": [
+			"Divisio anterior nervi mandibularis (a rágóizmokhoz)",
+			"Divisio anterior nervi mandibularis"
+		],
+		"mandibular_post_div": [
+			"Divisio posterior nervi mandibularis (a nyelvhez, fogakhoz és állhoz)",
+			"Divisio posterior nervi mandibularis"
+		],
+		"buccal_n": [
+			"Nervus buccalis (arc)",
+			"Nervus buccalis"
+		],
+		"lingual_n": [
+			"Nervus lingualis (a nyelv érzése)",
+			"Nervus lingualis"
+		],
+		"inferior_alveolar": [
+			"Nervus alveolaris inferior (alsó fogak; a fogorvos idege)",
+			"Nervus alveolaris inferior"
+		],
+		"mental_n": [
+			"Nervus mentalis (áll és alsó ajak)",
+			"Nervus mentalis"
+		],
+		"n_mylohyoid": [
+			"Nervus mylohyoideus (a szájfenék)",
+			"Nervus mylohyoideus"
+		],
+		"anterior_root": [
+			"Radices anteriores nervorum spinalium (mozgató, a gerincvelőből ki)",
+			"Radices anteriores nervorum spinalium"
+		],
+		"posterior_root": [
+			"Radices posteriores nervorum spinalium (érző, a gerincvelőbe be)",
+			"Radices posteriores nervorum spinalium"
+		],
+		"cauda_equina": [
+			"Cauda equina (a gerincvelő alatti gyökerek lófarka)",
+			"Cauda equina"
+		],
+		"intercostal_nn": [
+			"Nervi intercostales (bordaközi idegek)",
+			"Nervi intercostales"
+		],
+		"sympathetic_trunk": [
+			"Truncus sympathicus"
+		],
+		"sympathetic_ganglia": [
+			"Ganglia trunci sympathici (a lánc gyöngyei)",
+			"Ganglia trunci sympathici"
+		],
+		"sympathetic_nn": [
+			"Nervi sympathici (a törzsből kilépő ágak)",
+			"Nervi sympathici"
+		],
+		"iliohypogastric": [
+			"Nervus iliohypogastricus (az alsó hasfal)",
+			"Nervus iliohypogastricus"
+		],
+		"ilioinguinal": [
+			"Nervus ilioinguinalis (lágyék)",
+			"Nervus ilioinguinalis"
+		],
+		"genitofemoral_n": [
+			"Nervus genitofemoralis (törzs)",
+			"Nervus genitofemoralis"
+		],
+		"genital_br": [
+			"Ramus genitalis nervi genitofemoralis",
+			"Ramus genitalis nervi genitofemoralis"
+		],
+		"femoral_br_gf": [
+			"Ramus femoralis nervi genitofemoralis (a lágyékhajlat alatti bőr)",
+			"Ramus femoralis nervi genitofemoralis"
+		],
+		"pudendal": [
+			"Nervus pudendus (a gát)",
+			"Nervus pudendus"
+		],
+		"bp_roots": [
+			"Radices plexus brachialis (C5–T1)",
+			"Radices plexus brachialis"
+		],
+		"bp_sup_trunk": [
+			"Truncus superior plexus brachialis (C5–C6)",
+			"Truncus superior plexus brachialis"
+		],
+		"bp_mid_trunk": [
+			"Truncus medius plexus brachialis (C7)",
+			"Truncus medius plexus brachialis"
+		],
+		"bp_inf_trunk": [
+			"Truncus inferior plexus brachialis (C8–T1)",
+			"Truncus inferior plexus brachialis"
+		],
+		"bp_sup_ant": [
+			"Divisio anterior trunci superioris",
+			"Divisio anterior trunci superioris"
+		],
+		"bp_sup_post": [
+			"Divisio posterior trunci superioris",
+			"Divisio posterior trunci superioris"
+		],
+		"bp_mid_ant": [
+			"Divisio anterior trunci medii",
+			"Divisio anterior trunci medii"
+		],
+		"bp_mid_post": [
+			"Divisio posterior trunci medii",
+			"Divisio posterior trunci medii"
+		],
+		"bp_inf_ant": [
+			"Divisio anterior trunci inferioris",
+			"Divisio anterior trunci inferioris"
+		],
+		"bp_inf_post": [
+			"Divisio posterior trunci inferioris",
+			"Divisio posterior trunci inferioris"
+		],
+		"posterior_cord": [
+			"Fasciculus posterior plexus brachialis (ebből ered a nervus radialis és axillaris)",
+			"Fasciculus posterior plexus brachialis"
+		],
+		"dorsal_scapular": [
+			"Nervus dorsalis scapulae (rombuszizom)",
+			"Nervus dorsalis scapulae"
+		],
+		"long_thoracic": [
+			"Nervus thoracicus longus (serratus anterior; elálló lapocka)",
+			"Nervus thoracicus longus"
+		],
+		"suprascapular": [
+			"Nervus suprascapularis (supraspinatus és infraspinatus)",
+			"Nervus suprascapularis"
+		],
+		"subclavian_n": [
+			"Nervus subclavius (a subclavius izom)",
+			"Nervus subclavius"
+		],
+		"lateral_pectoral": [
+			"Nervus pectoralis lateralis (nagy mellizom)",
+			"Nervus pectoralis lateralis"
+		],
+		"medial_pectoral": [
+			"Nervus pectoralis medialis (kis és nagy mellizom)",
+			"Nervus pectoralis medialis"
+		],
+		"sup_subscapular": [
+			"Nervus subscapularis superior",
+			"Nervus subscapularis superior"
+		],
+		"inf_subscapular": [
+			"Nervus subscapularis inferior (subscapularis és teres major)",
+			"Nervus subscapularis inferior"
+		],
+		"thoracodorsal": [
+			"Nervus thoracodorsalis (széles hátizom)",
+			"Nervus thoracodorsalis"
+		],
+		"axillary_n": [
+			"Nervus axillaris (törzs)",
+			"Nervus axillaris"
+		],
+		"axillary_muscular": [
+			"Rami musculares nervi axillaris (deltaizom, teres minor)",
+			"Rami musculares nervi axillaris"
+		],
+		"sup_lat_brachial_cut": [
+			"Nervus cutaneus brachii lateralis superior (a deltaizom feletti bőr)",
+			"Nervus cutaneus brachii lateralis superior"
+		],
+		"musculocutaneous_n": [
+			"Nervus musculocutaneus (törzs)",
+			"Nervus musculocutaneus"
+		],
+		"lat_antebrachial_cut": [
+			"Nervus cutaneus antebrachii lateralis (az alkar külső oldalának bőre)",
+			"Nervus cutaneus antebrachii lateralis"
+		],
+		"median_n": [
+			"Nervus medianus (törzs)",
+			"Nervus medianus"
+		],
+		"ulnar_n": [
+			"Nervus ulnaris (törzs)",
+			"Nervus ulnaris"
+		],
+		"radial_n": [
+			"Nervus radialis (törzs)",
+			"Nervus radialis"
+		],
+		"radial_muscular": [
+			"Rami musculares nervi radialis (tricepsz)",
+			"Rami musculares nervi radialis"
+		],
+		"inf_lat_brachial_cut": [
+			"Nervus cutaneus brachii lateralis inferior (a felkar alsó, külső részének bőre)",
+			"Nervus cutaneus brachii lateralis inferior"
+		],
+		"post_antebrachial_cut": [
+			"Nervus cutaneus antebrachii posterior (az alkar hátsó oldalának bőre)",
+			"Nervus cutaneus antebrachii posterior"
+		],
+		"medial_brachial_cut": [
+			"Nervus cutaneus brachii medialis (a felkar belső oldalának bőre)",
+			"Nervus cutaneus brachii medialis"
+		],
+		"med_antebrachial_cut_n": [
+			"Nervus cutaneus antebrachii medialis (törzs)",
+			"Nervus cutaneus antebrachii medialis"
+		],
+		"med_antebrachial_ant": [
+			"Ramus anterior nervi cutanei antebrachii medialis",
+			"Ramus anterior nervi cutanei antebrachii medialis"
+		],
+		"med_antebrachial_post": [
+			"Ramus posterior nervi cutanei antebrachii medialis",
+			"Ramus posterior nervi cutanei antebrachii medialis"
+		],
+		"ant_interosseous": [
+			"Nervus interosseus antebrachii anterior (mély alkarhajlítók)",
+			"Nervus interosseus antebrachii anterior"
+		],
+		"median_muscular": [
+			"Rami musculares nervi mediani (alkarhajlítók, hüvelykujjizmok)",
+			"Rami musculares nervi mediani"
+		],
+		"palmar_br_median": [
+			"Ramus palmaris nervi mediani (a tenyér bőre)",
+			"Ramus palmaris nervi mediani"
+		],
+		"common_palmar_median": [
+			"Nervi digitales palmares communes nervi mediani",
+			"Nervi digitales palmares communes nervi mediani"
+		],
+		"proper_palmar_median": [
+			"Nervi digitales palmares proprii nervi mediani (a hüvelykujjtól a gyűrűsujj feléig)",
+			"Nervi digitales palmares proprii nervi mediani"
+		],
+		"median_ulnar_comm": [
+			"Ramus communicans nervi mediani cum nervo ulnari",
+			"Ramus communicans nervi mediani cum nervo ulnari"
+		],
+		"ulnar_muscular": [
+			"Rami musculares nervi ulnaris (flexor carpi ulnaris)",
+			"Rami musculares nervi ulnaris"
+		],
+		"palmar_br_ulnar": [
+			"Ramus palmaris nervi ulnaris",
+			"Ramus palmaris nervi ulnaris"
+		],
+		"dorsal_br_ulnar": [
+			"Ramus dorsalis nervi ulnaris (a kézhát)",
+			"Ramus dorsalis nervi ulnaris"
+		],
+		"dorsal_digital_ulnar": [
+			"Nervi digitales dorsales nervi ulnaris",
+			"Nervi digitales dorsales nervi ulnaris"
+		],
+		"superficial_br_ulnar": [
+			"Ramus superficialis nervi ulnaris (a kisujj felőli oldal bőre)",
+			"Ramus superficialis nervi ulnaris"
+		],
+		"deep_br_ulnar": [
+			"Ramus profundus nervi ulnaris (a kéz kis izmai)",
+			"Ramus profundus nervi ulnaris"
+		],
+		"common_palmar_ulnar": [
+			"Nervi digitales palmares communes nervi ulnaris",
+			"Nervi digitales palmares communes nervi ulnaris"
+		],
+		"proper_palmar_ulnar": [
+			"Nervi digitales palmares proprii nervi ulnaris (kisujj, a gyűrűsujj fele)",
+			"Nervi digitales palmares proprii nervi ulnaris"
+		],
+		"deep_br_radial": [
+			"Ramus profundus nervi radialis (a supinatorba)",
+			"Ramus profundus nervi radialis"
+		],
+		"post_interosseous": [
+			"Nervus interosseus antebrachii posterior (alkarfeszítők)",
+			"Nervus interosseus antebrachii posterior"
+		],
+		"superficial_br_radial": [
+			"Ramus superficialis nervi radialis (a hüvelykujj felőli kézhát)",
+			"Ramus superficialis nervi radialis"
+		],
+		"dorsal_digital_radial": [
+			"Nervi digitales dorsales nervi radialis",
+			"Nervi digitales dorsales nervi radialis"
+		],
+		"femoral_n": [
+			"Nervus femoralis (törzs)",
+			"Nervus femoralis"
+		],
+		"ant_cut_femoral": [
+			"Rami cutanei anteriores nervi femoralis (a comb elülső oldalának bőre)",
+			"Rami cutanei anteriores nervi femoralis"
+		],
+		"lat_fem_cut": [
+			"Nervus cutaneus femoris lateralis (a comb külső oldalának bőre)",
+			"Nervus cutaneus femoris lateralis"
+		],
+		"obturator_n": [
+			"Nervus obturatorius (törzs)",
+			"Nervus obturatorius"
+		],
+		"obturator_ant": [
+			"Ramus anterior nervi obturatorii",
+			"Ramus anterior nervi obturatorii"
+		],
+		"obturator_post": [
+			"Ramus posterior nervi obturatorii",
+			"Ramus posterior nervi obturatorii"
+		],
+		"sciatic": [
+			"Nervus ischiadicus (ülőideg; a nagy ideg a comb hátsó oldalán)",
+			"Nervus ischiadicus"
+		],
+		"post_fem_cut_n": [
+			"Nervus cutaneus femoris posterior (törzs)",
+			"Nervus cutaneus femoris posterior"
+		],
+		"post_fem_cut_ant_root": [
+			"Radix anterior nervi cutanei femoris posterioris",
+			"Radix anterior nervi cutanei femoris posterioris"
+		],
+		"post_fem_cut_post_root": [
+			"Radix posterior nervi cutanei femoris posterioris",
+			"Radix posterior nervi cutanei femoris posterioris"
+		],
+		"superior_gluteal": [
+			"Nervus gluteus superior (gluteus medius és minimus; a medencebillenés idege)",
+			"Nervus gluteus superior"
+		],
+		"n_piriformis": [
+			"Nervus musculi piriformis",
+			"Nervus musculi piriformis"
+		],
+		"n_quadratus_femoris": [
+			"Nervus musculi quadrati femoris",
+			"Nervus musculi quadrati femoris"
+		],
+		"saphenous_n": [
+			"Nervus saphenus (törzs)",
+			"Nervus saphenus"
+		],
+		"infrapatellar_saph": [
+			"Ramus infrapatellaris nervi sapheni (a térdkalács alatti bőr)",
+			"Ramus infrapatellaris nervi sapheni"
+		],
+		"medial_crural_cut": [
+			"Rami cutanei cruris mediales nervi sapheni (a lábszár belső oldalának bőre)",
+			"Rami cutanei cruris mediales nervi sapheni"
+		],
+		"tibial_n": [
+			"Nervus tibialis (törzs)",
+			"Nervus tibialis"
+		],
+		"medial_sural_cut": [
+			"Nervus cutaneus surae medialis (a tibialisból, a suralishoz csatlakozik)",
+			"Nervus cutaneus surae medialis"
+		],
+		"common_fibular_n": [
+			"Nervus fibularis communis (törzs, a szárkapocscsont nyaka körül)",
+			"Nervus fibularis communis"
+		],
+		"sural_comm": [
+			"Ramus communicans fibularis",
+			"Ramus communicans fibularis"
+		],
+		"sural_n": [
+			"Nervus suralis (törzs)",
+			"Nervus suralis"
+		],
+		"superficial_fibular_n": [
+			"Nervus fibularis superficialis (törzs)",
+			"Nervus fibularis superficialis"
+		],
+		"deep_fibular_n": [
+			"Nervus fibularis profundus (törzs)",
+			"Nervus fibularis profundus"
+		],
+		"deep_fibular_muscular": [
+			"Rami musculares nervi fibularis profundi (tibialis anterior, lábujjfeszítők)",
+			"Rami musculares nervi fibularis profundi"
+		],
+		"medial_dorsal_cut_foot": [
+			"Nervus cutaneus dorsalis medialis",
+			"Nervus cutaneus dorsalis medialis"
+		],
+		"intermediate_dorsal_cut_foot": [
+			"Nervus cutaneus dorsalis intermedius",
+			"Nervus cutaneus dorsalis intermedius"
+		],
+		"dorsal_digital_sup_fib": [
+			"Nervi digitales dorsales pedis nervi fibularis superficialis",
+			"Nervi digitales dorsales pedis nervi fibularis superficialis"
+		],
+		"dorsal_digital_deep_fib": [
+			"Nervi digitales dorsales nervi fibularis profundi (a nagy- és a második lábujj közötti bőrredő)",
+			"Nervi digitales dorsales nervi fibularis profundi"
+		],
+		"medial_plantar_n": [
+			"Nervus plantaris medialis (törzs)",
+			"Nervus plantaris medialis"
+		],
+		"common_plantar_medial": [
+			"Nervi digitales plantares communes nervi plantaris medialis",
+			"Nervi digitales plantares communes nervi plantaris medialis"
+		],
+		"proper_plantar_medial": [
+			"Nervi digitales plantares proprii nervi plantaris medialis (a nagylábujjtól a negyedik feléig)",
+			"Nervi digitales plantares proprii nervi plantaris medialis"
+		],
+		"lateral_plantar_n": [
+			"Nervus plantaris lateralis (törzs)",
+			"Nervus plantaris lateralis"
+		],
+		"common_plantar_lateral": [
+			"Nervi digitales plantares communes nervi plantaris lateralis",
+			"Nervi digitales plantares communes nervi plantaris lateralis"
+		],
+		"proper_plantar_lateral": [
+			"Nervi digitales plantares proprii nervi plantaris lateralis (kislábujj, a negyedik fele)",
+			"Nervi digitales plantares proprii nervi plantaris lateralis"
+		]
+	},
+	"groups": {
+		"cn1": [
+			"Nervus olfactorius (I, szaglóideg)",
+			"Nervus olfactorius (I)"
+		],
+		"cn2": [
+			"Nervus opticus (II, látóideg)",
+			"Nervus opticus (II)"
+		],
+		"cn3": [
+			"Nervus oculomotorius (III, a legtöbb szemmozgás)",
+			"Nervus oculomotorius (III)"
+		],
+		"cn4": [
+			"Nervus trochlearis (IV, lefelé és befelé néz)",
+			"Nervus trochlearis (IV)"
+		],
+		"trigeminal": [
+			"Nervus trigeminus (V, az arc érzése, rágás)",
+			"Nervus trigeminus (V)"
+		],
+		"cn6": [
+			"Nervus abducens (VI, kifelé néz)",
+			"Nervus abducens (VI)"
+		],
+		"facial": [
+			"Nervus facialis (VII, arcideg; mimika, ízérzés)",
+			"Nervus facialis (VII)"
+		],
+		"vestibulocochlear": [
+			"Nervus vestibulocochlearis (VIII, hallás és egyensúly)",
+			"Nervus vestibulocochlearis (VIII)"
+		],
+		"cn9": [
+			"Nervus glossopharyngeus (IX, garat és a nyelv hátsó részének ízérzése)",
+			"Nervus glossopharyngeus (IX)"
+		],
+		"cn10": [
+			"Nervus vagus (X, bolygóideg a szívhez és a belekhez)",
+			"Nervus vagus (X)"
+		],
+		"cn11": [
+			"Nervus accessorius (XI, vállvonogatás és fejfordítás)",
+			"Nervus accessorius (XI)"
+		],
+		"cn12": [
+			"Nervus hypoglossus (XII, a nyelvet mozgatja)",
+			"Nervus hypoglossus (XII)"
+		],
+		"ophthalmic": [
+			"Nervus ophthalmicus (V1, homlok és szem)",
+			"Nervus ophthalmicus"
+		],
+		"maxillary": [
+			"Nervus maxillaris (V2, arc és felső fogak)",
+			"Nervus maxillaris"
+		],
+		"mandibular": [
+			"Nervus mandibularis (V3, állkapocs, alsó fogak, rágóizmok)",
+			"Nervus mandibularis"
+		],
+		"spinal_roots": [
+			"Radices nervorum spinalium",
+			"Radices nervorum spinalium"
+		],
+		"cauda_equina": [
+			"Cauda equina (a gerincvelő alatti gyökerek lófarka)",
+			"Cauda equina"
+		],
+		"intercostal_nn": [
+			"Nervi intercostales (bordaközi idegek)",
+			"Nervi intercostales"
+		],
+		"sympathetic": [
+			"Truncus sympathicus (határkötél; az „üss vagy fuss” lánc)",
+			"Truncus sympathicus"
+		],
+		"iliohypogastric": [
+			"Nervus iliohypogastricus (az alsó hasfal)",
+			"Nervus iliohypogastricus"
+		],
+		"ilioinguinal": [
+			"Nervus ilioinguinalis (lágyék)",
+			"Nervus ilioinguinalis"
+		],
+		"genitofemoral": [
+			"Nervus genitofemoralis"
+		],
+		"pudendal": [
+			"Nervus pudendus (a gát)",
+			"Nervus pudendus"
+		],
+		"bp_roots": [
+			"Radices plexus brachialis (C5–T1)",
+			"Radices plexus brachialis"
+		],
+		"bp_trunks": [
+			"Trunci plexus brachialis (felső, középső, alsó)",
+			"Trunci plexus brachialis"
+		],
+		"posterior_cord": [
+			"Fasciculus posterior plexus brachialis (ebből ered a nervus radialis és axillaris)",
+			"Fasciculus posterior plexus brachialis"
+		],
+		"dorsal_scapular": [
+			"Nervus dorsalis scapulae (rombuszizom)",
+			"Nervus dorsalis scapulae"
+		],
+		"long_thoracic": [
+			"Nervus thoracicus longus (serratus anterior; elálló lapocka)",
+			"Nervus thoracicus longus"
+		],
+		"suprascapular": [
+			"Nervus suprascapularis (supraspinatus és infraspinatus)",
+			"Nervus suprascapularis"
+		],
+		"subclavian_n": [
+			"Nervus subclavius (a subclavius izom)",
+			"Nervus subclavius"
+		],
+		"pectoral_nn": [
+			"Nervi pectorales (medialis és lateralis)",
+			"Nervi pectorales"
+		],
+		"subscapular_nn": [
+			"Nervi subscapulares",
+			"Nervi subscapulares"
+		],
+		"axillary": [
+			"Nervus axillaris (deltaizom és a váll bőre)",
+			"Nervus axillaris"
+		],
+		"musculocutaneous": [
+			"Nervus musculocutaneus (a bicepsz idege)",
+			"Nervus musculocutaneus"
+		],
+		"median": [
+			"Nervus medianus (a kéztőalagút idege)",
+			"Nervus medianus"
+		],
+		"ulnar": [
+			"Nervus ulnaris (a „csiklandós könyök” idege)",
+			"Nervus ulnaris"
+		],
+		"radial": [
+			"Nervus radialis (a csuklóejtés idege)",
+			"Nervus radialis"
+		],
+		"medial_brachial_cut": [
+			"Nervus cutaneus brachii medialis (a felkar belső oldalának bőre)",
+			"Nervus cutaneus brachii medialis"
+		],
+		"med_antebrachial_cut": [
+			"Nervus cutaneus antebrachii medialis (az alkar belső oldalának bőre)",
+			"Nervus cutaneus antebrachii medialis"
+		],
+		"femoral": [
+			"Nervus femoralis (a négyfejű combizom idege)",
+			"Nervus femoralis"
+		],
+		"lat_fem_cut": [
+			"Nervus cutaneus femoris lateralis (a comb külső oldalának bőre)",
+			"Nervus cutaneus femoris lateralis"
+		],
+		"obturator": [
+			"Nervus obturatorius (a comb belső oldalának idege)",
+			"Nervus obturatorius"
+		],
+		"sciatic": [
+			"Nervus ischiadicus (ülőideg; a nagy ideg a comb hátsó oldalán)",
+			"Nervus ischiadicus"
+		],
+		"post_fem_cut": [
+			"Nervus cutaneus femoris posterior (a comb hátsó oldalának bőre)",
+			"Nervus cutaneus femoris posterior"
+		],
+		"superior_gluteal": [
+			"Nervus gluteus superior (gluteus medius és minimus; a medencebillenés idege)",
+			"Nervus gluteus superior"
+		],
+		"n_piriformis": [
+			"Nervus musculi piriformis",
+			"Nervus musculi piriformis"
+		],
+		"n_quadratus_femoris": [
+			"Nervus musculi quadrati femoris",
+			"Nervus musculi quadrati femoris"
+		],
+		"saphenous": [
+			"Nervus saphenus (a lábszár belső oldalának bőre)",
+			"Nervus saphenus"
+		],
+		"tibial": [
+			"Nervus tibialis (vádli és talp)",
+			"Nervus tibialis"
+		],
+		"common_fibular": [
+			"Nervus fibularis communis (a lábejtés idege)",
+			"Nervus fibularis communis"
+		],
+		"sural": [
+			"Nervus suralis (a külső boka bőre)",
+			"Nervus suralis"
+		],
+		"superficial_fibular": [
+			"Nervus fibularis superficialis (a lábhát bőre)",
+			"Nervus fibularis superficialis"
+		],
+		"deep_fibular": [
+			"Nervus fibularis profundus (a lábfejet emeli)",
+			"Nervus fibularis profundus"
+		],
+		"medial_plantar": [
+			"Nervus plantaris medialis (a talp belső része)",
+			"Nervus plantaris medialis"
+		],
+		"lateral_plantar": [
+			"Nervus plantaris lateralis (a talp külső része)",
+			"Nervus plantaris lateralis"
+		]
+	},
+	"regions": {
+		"head": "Fej és nyak",
+		"torso": "Törzs",
+		"arm": "Kar",
+		"leg": "Láb"
+	},
+	"subs": {
+		"cranial": "Agyidegek",
+		"face": "Arc és állkapocs",
+		"spine": "Gerincvelő és gyökerek",
+		"chest": "Mellkas",
+		"pelvis": "Has és medence",
+		"plexus": "Plexus brachialis",
+		"upperarm": "Váll és felkar",
+		"hand": "Alkar és kéz",
+		"thigh": "Csípő és comb",
+		"lowerleg": "Lábszár",
+		"foot": "Lábfej"
+	},
+	"tips": {},
+	"context": {
+		"b_parietal_bone_r": "Os parietale dextrum",
+		"b_parietal_bone_l": "Os parietale sinistrum",
+		"b_frontal_bone": "Os frontale",
+		"b_occipital_bone": "Os occipitale",
+		"b_sphenoid_bone": "Os sphenoidale",
+		"b_temporal_bone_r": "Os temporale dextrum",
+		"b_ethmoid_bone": "Os ethmoidale",
+		"b_inferior_nasal_concha_bone_r": "Concha nasalis inferior dextra",
+		"b_lacrimal_bone_r": "Os lacrimale dextrum",
+		"b_nasal_bone_r": "Os nasale dextrum",
+		"b_maxilla_r": "Maxilla dextra",
+		"b_palatine_bone_r": "Os palatinum dextrum",
+		"b_zygomatic_bone_r": "Os zygomaticum dextrum",
+		"b_mandible": "Mandibula",
+		"b_hyoid_bone": "Os hyoideum",
+		"b_malleus_r": "Malleus dexter",
+		"b_incus_r": "Incus dextra",
+		"b_stapes_r": "Stapes dexter",
+		"b_atlas_c1": "Atlas",
+		"b_vertebra_c6": "Vertebra cervicalis VI",
+		"b_vertebra_c3": "Vertebra cervicalis III",
+		"b_vertebra_c5": "Vertebra cervicalis V",
+		"b_vertebra_c7": "Vertebra cervicalis VII",
+		"b_vertebra_c4": "Vertebra cervicalis IV",
+		"b_vertebra_t2": "Vertebra thoracica II",
+		"b_vertebra_t3": "Vertebra thoracica III",
+		"b_vertebra_t4": "Vertebra thoracica IV",
+		"b_vertebra_t5": "Vertebra thoracica V",
+		"b_vertebra_t6": "Vertebra thoracica VI",
+		"b_vertebra_t7": "Vertebra thoracica VII",
+		"b_vertebra_t9": "Vertebra thoracica IX",
+		"b_vertebra_t10": "Vertebra thoracica X",
+		"b_vertebra_t11": "Vertebra thoracica XI",
+		"b_vertebra_t12": "Vertebra thoracica XII",
+		"b_vertebra_t8": "Vertebra thoracica VIII",
+		"b_vertebra_t1": "Vertebra thoracica I",
+		"b_vertebra_l1": "Vertebra lumbalis I",
+		"b_vertebra_l2": "Vertebra lumbalis II",
+		"b_vertebra_l4": "Vertebra lumbalis IV",
+		"b_vertebra_l5": "Vertebra lumbalis V",
+		"b_vertebra_l3": "Vertebra lumbalis III",
+		"b_coccyx": "Os coccygis",
+		"b_fifth_rib_r": "Costa V dextra",
+		"b_first_rib_r": "Costa I dextra",
+		"b_fourth_rib_r": "Costa IV dextra",
+		"b_second_rib_r": "Costa II dextra",
+		"b_seventh_rib_r": "Costa VII dextra",
+		"b_sixth_rib_r": "Costa VI dextra",
+		"b_third_rib_r": "Costa III dextra",
+		"b_eleventh_rib_r": "Costa XI dextra",
+		"b_twelfth_rib_r": "Costa XII dextra",
+		"b_eighth_rib_r": "Costa VIII dextra",
+		"b_ninth_rib_r": "Costa IX dextra",
+		"b_tenth_rib_r": "Costa X dextra",
+		"b_manubrium_of_sternum": "Manubrium sterni",
+		"b_xiphoid_process": "Processus xiphoideus",
+		"b_body_of_sternum": "Corpus sterni",
+		"b_clavicle_r": "Clavicula dextra",
+		"b_humerus_r": "Humerus dexter",
+		"b_patella_r": "Patella dextra",
+		"b_talus_r": "Talus dexter",
+		"b_calcaneus_r": "Calcaneus dexter",
+		"b_navicular_bone_r": "Os naviculare dextrum",
+		"b_cuboid_bone_r": "Os cuboideum dextrum",
+		"b_intermediate_cuneiform_bone_r": "Os cuneiforme intermedium dextrum",
+		"b_lateral_cuneiform_bone_r": "Os cuneiforme laterale dextrum",
+		"b_medial_cuneiform_bone_r": "Os cuneiforme mediale dextrum",
+		"b_first_metatarsal_bone_r": "Os metatarsi I dextrum",
+		"b_fifth_metatarsal_bone_r": "Os metatarsi V dextrum",
+		"b_second_metatarsal_bone_r": "Os metatarsi II dextrum",
+		"b_third_metatarsal_bone_r": "Os metatarsi III dextrum",
+		"b_fourth_metatarsal_bone_r": "Os metatarsi IV dextrum",
+		"b_distal_phalanx_of_fifth_finger_of_foot_r": "Phalanx distalis digiti minimi pedis dextri",
+		"b_distal_phalanx_of_first_finger_of_foot_r": "Phalanx distalis hallucis dextri",
+		"b_distal_phalanx_of_fourth_finger_of_foot_r": "Phalanx distalis digiti quarti pedis dextri",
+		"b_distal_phalanx_of_second_finger_of_foot_r": "Phalanx distalis digiti secundi pedis dextri",
+		"b_distal_phalanx_of_third_finger_of_foot_r": "Phalanx distalis digiti tertii pedis dextri",
+		"b_middle_phalanx_of_second_finger_of_foot_r": "Phalanx media digiti secundi pedis dextri",
+		"b_middle_phalanx_of_third_finger_of_foot_r": "Phalanx media digiti tertii pedis dextri",
+		"b_middle_phalanx_of_fourth_finger_of_foot_r": "Phalanx media digiti quarti pedis dextri",
+		"b_middle_phalanx_of_fifth_finger_of_foot_r": "Phalanx media digiti minimi pedis dextri",
+		"b_proximal_phalanx_of_first_finger_of_foot_r": "Phalanx proximalis hallucis dextri",
+		"b_proximal_phalanx_of_second_finger_of_foot_r": "Phalanx proximalis digiti secundi pedis dextri",
+		"b_proximal_phalanx_of_third_finger_of_foot_r": "Phalanx proximalis digiti tertii pedis dextri",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_r": "Phalanx proximalis digiti quarti pedis dextri",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_r": "Phalanx proximalis digiti minimi pedis dextri",
+		"b_sesamoid_bones_of_foot_r": "Ossa sesamoidea pedis dextri",
+		"b_distal_phalanx_of_first_finger_of_hand_r": "Phalanx distalis pollicis dextri",
+		"b_distal_phalanx_of_second_finger_of_hand_r": "Phalanx distalis indicis dextri",
+		"b_distal_phalanx_of_third_finger_of_hand_r": "Phalanx distalis digiti medii dextri",
+		"b_distal_phalanx_of_fourth_finger_of_hand_r": "Phalanx distalis digiti anularis dextri",
+		"b_distal_phalanx_of_fifth_finger_of_hand_r": "Phalanx distalis digiti minimi manus dextrae",
+		"b_middle_phalanx_of_second_finger_of_hand_r": "Phalanx media indicis dextri",
+		"b_middle_phalanx_of_third_finger_of_hand_r": "Phalanx media digiti medii dextri",
+		"b_middle_phalanx_of_fourth_finger_of_hand_r": "Phalanx media digiti anularis dextri",
+		"b_middle_phalanx_of_fifth_finger_of_hand_r": "Phalanx media digiti minimi manus dextrae",
+		"b_proximal_phalanx_of_first_finger_of_hand_r": "Phalanx proximalis pollicis dextri",
+		"b_proximal_phalanx_of_second_finger_of_hand_r": "Phalanx proximalis indicis dextri",
+		"b_proximal_phalanx_of_third_finger_of_hand_r": "Phalanx proximalis digiti medii dextri",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_r": "Phalanx proximalis digiti anularis dextri",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_r": "Phalanx proximalis digiti minimi manus dextrae",
+		"b_first_metacarpal_bone_r": "Os metacarpi I dextrum",
+		"b_second_metacarpal_bone_r": "Os metacarpi II dextrum",
+		"b_third_metacarpal_bone_r": "Os metacarpi III dextrum",
+		"b_fourth_metacarpal_bone_r": "Os metacarpi IV dextrum",
+		"b_fifth_metacarpal_bone_r": "Os metacarpi V dextrum",
+		"b_capitate_bone_r": "Os capitatum dextrum",
+		"b_hamate_bone_r": "Os hamatum dextrum",
+		"b_lunate_bone_r": "Os lunatum dextrum",
+		"b_pisiform_bone_r": "Os pisiforme dextrum",
+		"b_scaphoid_bone_r": "Os scaphoideum dextrum",
+		"b_trapezium_bone_r": "Os trapezium dextrum",
+		"b_trapezoid_bone_r": "Os trapezoideum dextrum",
+		"b_triquetrum_bone_r": "Os triquetrum dextrum",
+		"b_axis_c2": "Axis",
+		"b_scapula_r": "Scapula dextra",
+		"b_radius_r": "Radius dexter",
+		"b_ulna_r": "Ulna dextra",
+		"b_femur_r": "Femur dextrum",
+		"b_hip_bone_r": "Os coxae dextrum",
+		"b_tibia_r": "Tibia dextra",
+		"b_fibula_r": "Fibula dextra",
+		"b_sacrum": "Os sacrum",
+		"b_temporal_bone_l": "Os temporale sinistrum",
+		"b_inferior_nasal_concha_bone_l": "Concha nasalis inferior sinistra",
+		"b_lacrimal_bone_l": "Os lacrimale sinistrum",
+		"b_nasal_bone_l": "Os nasale sinistrum",
+		"b_vomer": "Vomer",
+		"b_maxilla_l": "Maxilla sinistra",
+		"b_palatine_bone_l": "Os palatinum sinistrum",
+		"b_zygomatic_bone_l": "Os zygomaticum sinistrum",
+		"b_malleus_l": "Malleus sinister",
+		"b_incus_l": "Incus sinistra",
+		"b_stapes_l": "Stapes sinister",
+		"b_fifth_rib_l": "Costa V sinistra",
+		"b_first_rib_l": "Costa I sinistra",
+		"b_fourth_rib_l": "Costa IV sinistra",
+		"b_second_rib_l": "Costa II sinistra",
+		"b_seventh_rib_l": "Costa VII sinistra",
+		"b_sixth_rib_l": "Costa VI sinistra",
+		"b_third_rib_l": "Costa III sinistra",
+		"b_eleventh_rib_l": "Costa XI sinistra",
+		"b_twelfth_rib_l": "Costa XII sinistra",
+		"b_ninth_rib_l": "Costa IX sinistra",
+		"b_tenth_rib_l": "Costa X sinistra",
+		"b_clavicle_l": "Clavicula sinistra",
+		"b_humerus_l": "Humerus sinister",
+		"b_patella_l": "Patella sinistra",
+		"b_talus_l": "Talus sinister",
+		"b_calcaneus_l": "Calcaneus sinister",
+		"b_navicular_bone_l": "Os naviculare sinistrum",
+		"b_cuboid_bone_l": "Os cuboideum sinistrum",
+		"b_intermediate_cuneiform_bone_l": "Os cuneiforme intermedium sinistrum",
+		"b_lateral_cuneiform_bone_l": "Os cuneiforme laterale sinistrum",
+		"b_medial_cuneiform_bone_l": "Os cuneiforme mediale sinistrum",
+		"b_first_metatarsal_bone_l": "Os metatarsi I sinistrum",
+		"b_fifth_metatarsal_bone_l": "Os metatarsi V sinistrum",
+		"b_second_metatarsal_bone_l": "Os metatarsi II sinistrum",
+		"b_third_metatarsal_bone_l": "Os metatarsi III sinistrum",
+		"b_fourth_metatarsal_bone_l": "Os metatarsi IV sinistrum",
+		"b_distal_phalanx_of_fifth_finger_of_foot_l": "Phalanx distalis digiti minimi pedis sinistri",
+		"b_distal_phalanx_of_first_finger_of_foot_l": "Phalanx distalis hallucis sinistri",
+		"b_distal_phalanx_of_fourth_finger_of_foot_l": "Phalanx distalis digiti quarti pedis sinistri",
+		"b_distal_phalanx_of_second_finger_of_foot_l": "Phalanx distalis digiti secundi pedis sinistri",
+		"b_distal_phalanx_of_third_finger_of_foot_l": "Phalanx distalis digiti tertii pedis sinistri",
+		"b_middle_phalanx_of_second_finger_of_foot_l": "Phalanx media digiti secundi pedis sinistri",
+		"b_middle_phalanx_of_third_finger_of_foot_l": "Phalanx media digiti tertii pedis sinistri",
+		"b_middle_phalanx_of_fourth_finger_of_foot_l": "Phalanx media digiti quarti pedis sinistri",
+		"b_middle_phalanx_of_fifth_finger_of_foot_l": "Phalanx media digiti minimi pedis sinistri",
+		"b_proximal_phalanx_of_first_finger_of_foot_l": "Phalanx proximalis hallucis sinistri",
+		"b_proximal_phalanx_of_second_finger_of_foot_l": "Phalanx proximalis digiti secundi pedis sinistri",
+		"b_proximal_phalanx_of_third_finger_of_foot_l": "Phalanx proximalis digiti tertii pedis sinistri",
+		"b_proximal_phalanx_of_fourth_finger_of_foot_l": "Phalanx proximalis digiti quarti pedis sinistri",
+		"b_proximal_phalanx_of_fifth_finger_of_foot_l": "Phalanx proximalis digiti minimi pedis sinistri",
+		"b_sesamoid_bones_of_foot_l": "Ossa sesamoidea pedis sinistri",
+		"b_distal_phalanx_of_first_finger_of_hand_l": "Phalanx distalis pollicis sinistri",
+		"b_distal_phalanx_of_second_finger_of_hand_l": "Phalanx distalis indicis sinistri",
+		"b_distal_phalanx_of_third_finger_of_hand_l": "Phalanx distalis digiti medii sinistri",
+		"b_distal_phalanx_of_fourth_finger_of_hand_l": "Phalanx distalis digiti anularis sinistri",
+		"b_distal_phalanx_of_fifth_finger_of_hand_l": "Phalanx distalis digiti minimi manus sinistrae",
+		"b_middle_phalanx_of_second_finger_of_hand_l": "Phalanx media indicis sinistri",
+		"b_middle_phalanx_of_third_finger_of_hand_l": "Phalanx media digiti medii sinistri",
+		"b_middle_phalanx_of_fourth_finger_of_hand_l": "Phalanx media digiti anularis sinistri",
+		"b_middle_phalanx_of_fifth_finger_of_hand_l": "Phalanx media digiti minimi manus sinistrae",
+		"b_proximal_phalanx_of_first_finger_of_hand_l": "Phalanx proximalis pollicis sinistri",
+		"b_proximal_phalanx_of_second_finger_of_hand_l": "Phalanx proximalis indicis sinistri",
+		"b_proximal_phalanx_of_third_finger_of_hand_l": "Phalanx proximalis digiti medii sinistri",
+		"b_proximal_phalanx_of_fourth_finger_of_hand_l": "Phalanx proximalis digiti anularis sinistri",
+		"b_proximal_phalanx_of_fifth_finger_of_hand_l": "Phalanx proximalis digiti minimi manus sinistrae",
+		"b_first_metacarpal_bone_l": "Os metacarpi I sinistrum",
+		"b_second_metacarpal_bone_l": "Os metacarpi II sinistrum",
+		"b_third_metacarpal_bone_l": "Os metacarpi III sinistrum",
+		"b_fourth_metacarpal_bone_l": "Os metacarpi IV sinistrum",
+		"b_fifth_metacarpal_bone_l": "Os metacarpi V sinistrum",
+		"b_capitate_bone_l": "Os capitatum sinistrum",
+		"b_hamate_bone_l": "Os hamatum sinistrum",
+		"b_lunate_bone_l": "Os lunatum sinistrum",
+		"b_pisiform_bone_l": "Os pisiforme sinistrum",
+		"b_scaphoid_bone_l": "Os scaphoideum sinistrum",
+		"b_trapezium_bone_l": "Os trapezium sinistrum",
+		"b_trapezoid_bone_l": "Os trapezoideum sinistrum",
+		"b_triquetrum_bone_l": "Os triquetrum sinistrum",
+		"b_scapula_l": "Scapula sinistra",
+		"b_radius_l": "Radius sinister",
+		"b_ulna_l": "Ulna sinistra",
+		"b_femur_l": "Femur sinistrum",
+		"b_hip_bone_l": "Os coxae sinistrum",
+		"b_tibia_l": "Tibia sinistra",
+		"b_fibula_l": "Fibula sinistra",
+		"b_eighth_rib_l": "Costa VIII sinistra",
+		"spinal_dura": "Dura mater spinalis",
+		"eyeball_l": "Bulbus oculi sinister",
+		"eyeball_r": "Bulbus oculi dexter",
+		"cornea_l": "Cornea sinistra",
+		"cornea_r": "Cornea dextra",
+		"cochlea_l": "Cochlea sinistra",
+		"cochlea_r": "Cochlea dextra",
+		"vestibule_l": "Vestibulum auris internae sinistrae",
+		"vestibule_r": "Vestibulum auris internae dextrae",
+		"brain": "Encephalon",
+		"t_lower_canine_l": "Dens caninus inferior sinister",
+		"t_lower_canine_r": "Dens caninus inferior dexter",
+		"t_lower_first_molar_tooth_l": "Dens molaris primus inferior sinister",
+		"t_lower_first_molar_tooth_r": "Dens molaris primus inferior dexter",
+		"t_lower_first_premolar_l": "Dens premolaris primus inferior sinister",
+		"t_lower_first_premolar_r": "Dens premolaris primus inferior dexter",
+		"t_lower_lateral_incisor_l": "Dens incisivus lateralis inferior sinister",
+		"t_lower_lateral_incisor_r": "Dens incisivus lateralis inferior dexter",
+		"t_lower_medial_incisor_l": "Dens incisivus medialis inferior sinister",
+		"t_lower_medial_incisor_r": "Dens incisivus medialis inferior dexter",
+		"t_lower_second_molar_tooth_l": "Dens molaris secundus inferior sinister",
+		"t_lower_second_molar_tooth_r": "Dens molaris secundus inferior dexter",
+		"t_lower_second_premolar_l": "Dens premolaris secundus inferior sinister",
+		"t_lower_second_premolar_r": "Dens premolaris secundus inferior dexter",
+		"t_upper_canine_l": "Dens caninus superior sinister",
+		"t_upper_canine_r": "Dens caninus superior dexter",
+		"t_upper_first_molar_tooth_l": "Dens molaris primus superior sinister",
+		"t_upper_first_molar_tooth_r": "Dens molaris primus superior dexter",
+		"t_upper_first_premolar_l": "Dens premolaris primus superior sinister",
+		"t_upper_first_premolar_r": "Dens premolaris primus superior dexter",
+		"t_upper_lateral_incisor_l": "Dens incisivus lateralis superior sinister",
+		"t_upper_lateral_incisor_r": "Dens incisivus lateralis superior dexter",
+		"t_upper_medial_incisor_l": "Dens incisivus medialis superior sinister",
+		"t_upper_medial_incisor_r": "Dens incisivus medialis superior dexter",
+		"t_upper_second_molar_tooth_l": "Dens molaris secundus superior sinister",
+		"t_upper_second_molar_tooth_r": "Dens molaris secundus superior dexter",
+		"t_upper_second_premolar_l": "Dens premolaris secundus superior sinister",
+		"t_upper_second_premolar_r": "Dens premolaris secundus superior dexter"
+	},
+	"notes": {
+		"cn1": {
+			"from": "A szaglógumó, a homloklebeny alatt; rostjai a lamina cribrosa nyílásain haladnak át.",
+			"supplies": "Szaglás: az orrüreg tetejének nyálkahártyája.",
+			"injury": "Az agyat megrázó fejsérülésekben a lamina cribrosánál elszakad: szaglásvesztés."
+		},
+		"cn2": {
+			"from": "A retina, onnan hátra a canalis opticuson át a chiasma opticumig.",
+			"supplies": "Látás. Valójában az agy egyik pályája, agyhártyákba burkolva.",
+			"injury": "A szemben lévő vége (a látóidegfő) megduzzad, ha a koponyaűri nyomás emelkedik (pangásos papilla); gyulladása (neuritis optica), amely gyakran a sclerosis multiplexszel függ össze, elhomályosítja a látást."
+		},
+		"cn3": {
+			"from": "A középagy, előre a fissura orbitalis superioron át.",
+			"supplies": "A szemet mozgató hat izom közül négy (a rectus lateralis és az obliquus superior kivételével mind), a szemhéjemelő izom, valamint a pupillát szűkítő és a lencsét fókuszáló izmok.",
+			"injury": "Bénulása csüngő szemhéjat és lefelé-kifelé álló szemet okoz; ha mellette a pupilla is tág, az az idegre nehezedő nyomásra utal."
+		},
+		"cn4": {
+			"from": "A középagy hátsó oldala: ez az egyetlen agyideg, amely hátul lép ki, a legvékonyabb, és ennek a leghosszabb a lefutása a koponyán belül.",
+			"supplies": "Egyetlen izom: az obliquus superior, amely lefelé fordítja a szemet (a legerősebben akkor, amikor a szem befelé, az orr felé néz), és befelé forgatja.",
+			"injury": "Bénulása lefelé nézéskor kettőslátást okoz, például lépcsőn lefelé menet; a fej az érintett oldaltól elfelé billen."
+		},
+		"trigeminal": {
+			"from": "A híd oldala, egy nagy érző és egy kis mozgató gyökkel; a nervus ophthalmicusra, a nervus maxillarisra és a nervus mandibularisra oszlik.",
+			"supplies": "Az arc, a fogak, a száj és az orr nyálkahártyája, valamint a kemény agyhártya érzése; a rágóizmok.",
+			"injury": "Trigeminusneuralgia: érintésre vagy rágásra kiváltott, szúró arcfájdalom-rohamok. Az övsömör leggyakrabban a nervus ophthalmicus területét érinti."
+		},
+		"cn5": {
+			"from": "A híd oldala, előre futva a ganglion trigeminaléig.",
+			"supplies": "A törzs, amely mindhárom ágat hordozza."
+		},
+		"cn5_sensory_root": {
+			"from": "A hídtól a ganglion trigeminaléig.",
+			"supplies": "A nagy gyök: ezen érkezik be az arc teljes érzése."
+		},
+		"cn5_motor_root": {
+			"from": "A híd; a ganglion alatt haladva a nervus mandibularisba lép.",
+			"supplies": "A kis gyök: a rágóizmok mozgató rostjai."
+		},
+		"cn6": {
+			"from": "A híd és a nyúltvelő határa; hosszú lefutással a koponyán belül.",
+			"supplies": "Egyetlen izom: a rectus lateralis, amely kifelé fordítja a szemet.",
+			"injury": "Gyakran ez az első ideg, amely felmondja a szolgálatot, ha emelkedik a koponyaűri nyomás: a szem nem tud kifelé fordulni, és az illető kettősen lát."
+		},
+		"facial": {
+			"from": "A híd és a nyúltvelő határa, a meatus acusticus internuson és a canalis facialison át, ki a foramen stylomastoideumon.",
+			"supplies": "Az összes mimikai izom; a nyelv elülső kétharmadának ízérzése; a könny- és nyálelválasztás.",
+			"injury": "Bell-féle bénulás: az arc egyik teljes fele lecsüng, a homlokkal együtt, a szem nem tud záródni, és az ízérzés megváltozhat."
+		},
+		"cn7": {
+			"from": "Az agytörzstől az arcig, a halántékcsonton át.",
+			"supplies": "A törzs, mielőtt a fültőmirigyen át legyezőszerűen szétágazik az arcon."
+		},
+		"chorda_tympani": {
+			"from": "A nervus facialis a halántékcsonton belül; a dobhártya belső oldalán áthaladva csatlakozik a nervus lingualishoz.",
+			"supplies": "A nyelv elülső kétharmadának ízérzése, valamint az állkapocs alatti és a nyelv alatti nyálmirigy."
+		},
+		"vestibulocochlear": {
+			"from": "A híd és a nyúltvelő határa; a nervus facialis mellett lép be a meatus acusticus internusba.",
+			"supplies": "Hallás (cochlearis rész) és egyensúly (vestibularis rész).",
+			"injury": "A rajta kialakuló vestibularis schwannoma (acusticus neurinoma) egyoldali halláscsökkenést és fülzúgást okoz; gyulladása (neuritis vestibularis) forgó jellegű szédülést."
+		},
+		"cn8": {
+			"from": "Az agytörzstől a belső fülig.",
+			"supplies": "A törzs, mielőtt a csiga és az egyensúlyszervek felé kettéválik."
+		},
+		"vestibular_n": {
+			"from": "A tornác (vestibulum) és a félkörös ívjáratok.",
+			"supplies": "Egyensúly: merre van a fent, és hogyan fordul a fej."
+		},
+		"cochlear_n": {
+			"from": "A csiga.",
+			"supplies": "Hallás."
+		},
+		"cn9": {
+			"from": "A nyúltvelő, ki a foramen jugularén.",
+			"supplies": "A nyelv hátsó harmadának érzése és ízérzése, a torok érzése (az öklendezési reflexhez), a fültőmirigy, egy nyelőizom (stylopharyngeus) és a carotis vérnyomás-érzékelői.",
+			"injury": "Önmagában ritkán sérül; jele, hogy azon az oldalon kiesik az öklendezési reflex."
+		},
+		"cn10": {
+			"from": "A nyúltvelő, ki a foramen jugularén, majd a nyakon le a mellkasba és a hasba.",
+			"supplies": "A gége és a nyelőizmok; a szív, a tüdő és a bélrendszer „pihenj és eméssz” (paraszimpatikus) beidegzése, a harántvastagbél hosszának kétharmadáig.",
+			"injury": "A nervus laryngeus recurrens nevű ága pajzsmirigy- és mellkasi műtétekben sérülhet: rekedtség."
+		},
+		"cn11": {
+			"from": "A gerincvelő felső része; felfelé a foramen magnumon át, majd ki a foramen jugularén.",
+			"supplies": "Két izom: a sternocleidomastoideus (fordítja a fejet) és a trapezius (vállvonogatás).",
+			"injury": "Nyaki műtétekben vágják át, például a nyak oldalán végzett nyirokcsomó-biopszia során: lesüllyedt váll és gyenge vállvonogatás."
+		},
+		"cn12": {
+			"from": "A nyúltvelő, ki a canalis nervi hypoglossin.",
+			"supplies": "Egy kivételével az összes nyelvizom (a palatoglossust a nervus vagus látja el).",
+			"injury": "Bénulásakor a kinyújtott nyelv az érintett oldal felé tér ki."
+		},
+		"ophthalmic": {
+			"from": "A ganglion trigeminale, a fissura orbitalis superioron át.",
+			"supplies": "A homlok, a fejbőr, a felső szemhéj, a szaruhártya, az orrhát és az orrhegy, valamint az orrnyálkahártya elülső részének érzése.",
+			"injury": "Az övsömör ezt az ágat érinti a leggyakrabban; az érzéketlen szaruhártyán fekély alakulhat ki."
+		},
+		"ophthalmic_n": {
+			"from": "A ganglion trigeminalétól a szemüregig.",
+			"supplies": "Az első és legkisebb ág, tisztán érző."
+		},
+		"maxillary": {
+			"from": "A ganglion trigeminale, a foramen rotundumon át.",
+			"supplies": "Az orca, az alsó szemhéj, a felső ajak, a felső fogak és íny, a szájpad és az orrnyálkahártya nagy részének érzése.",
+			"injury": "A fogorvos érzésteleníti a felső fogak kezelésekor; járomcsonttörésekben sérül (zsibbadt orca)."
+		},
+		"maxillary_n": {
+			"from": "A ganglion trigeminalétól a fossa pterygopalatináig.",
+			"supplies": "A második ág, tisztán érző."
+		},
+		"meningeal_maxillary": {
+			"from": "A nervus maxillaris a koponyán belül, mielőtt a foramen rotundumon át kilép.",
+			"supplies": "A középső koponyagödör kemény agyhártyájának érzése."
+		},
+		"mandibular": {
+			"from": "A ganglion trigeminale, a foramen ovalén át; az egyetlen ág, amelyben mozgató rostok is futnak.",
+			"supplies": "Az állkapocs, az alsó fogak, az alsó ajak, az áll, az orca nyálkahártyája és a nyelv elülső részének érzése; a rágóizmok.",
+			"injury": "Ága, a nervus alveolaris inferior az az ideg, amelyet a fogorvos az alsó fogakhoz érzéstelenít; ha bölcsességfog-műtét után az alsó ajak zsibbadt marad, ez az ág sérült."
+		},
+		"mandibular_ant_div": {
+			"from": "A nervus mandibularis, közvetlenül a foramen ovale alatt.",
+			"supplies": "Főleg mozgató: a masseter, a temporalis és a pterygoideus lateralis; valamint a nervus buccalis az orca érzéséhez."
+		},
+		"mandibular_post_div": {
+			"from": "A nervus mandibularis, közvetlenül a foramen ovale alatt.",
+			"supplies": "Főleg érző: a nervus lingualis, a nervus alveolaris inferior és a nervus auriculotemporalis."
+		},
+		"buccal_n": {
+			"from": "A nervus mandibularis elülső fő ága (divisio anterior).",
+			"supplies": "Az orca érzése, belül és kívül. Nem tévesztendő össze a nervus facialis buccalis ágaival, amelyek az orcát mozgatják."
+		},
+		"lingual_n": {
+			"from": "A nervus mandibularis hátsó fő ága (divisio posterior), amelyhez a chorda tympani csatlakozik.",
+			"supplies": "A nyelv elülső kétharmadának és a szájfenéknek az érzése; a nervus facialis ízérző rostjait is szállítja."
+		},
+		"inferior_alveolar": {
+			"from": "A nervus mandibularis hátsó fő ága; belép a canalis mandibulaeba.",
+			"supplies": "Az alsó fogak és az íny; majd a foramen mentalén kilépve nervus mentalisként folytatódik.",
+			"injury": "Ezt az ideget érzéstelenítik az alsó fogak kezelésekor; bölcsességfog-eltávolítás és állkapocstörés sértheti (zsibbadt alsó ajak és áll)."
+		},
+		"mental_n": {
+			"from": "A nervus alveolaris inferior, ki a foramen mentalén.",
+			"supplies": "Az áll és az alsó ajak érzése."
+		},
+		"n_mylohyoid": {
+			"from": "A nervus alveolaris inferior, mielőtt belép az állkapocsba.",
+			"supplies": "A mylohyoideus és a digastricus elülső hasa: a szájfenék."
+		},
+		"spinal_roots": {
+			"from": "A gerincvelő minden szelvénye, oldalanként két gyökkel: elülső (mozgató) és hátsó (érző, saját ganglionnal); ezek a foramen intervertebralénál egyetlen gerincvelői ideggé egyesülnek.",
+			"supplies": "A nyak, a törzs és a végtagok bőre és izmai: 31 pár gerincvelői ideg.",
+			"injury": "A porckorongsérv („porckorongcsúszás”) egy gyököt nyom: fájdalom és bizsergés a végtagban lefelé, az adott gyök bőrsávjában (az L5 vagy S1 esetén isiász)."
+		},
+		"anterior_root": {
+			"from": "A gerincvelő elülső oldala, szelvényenként egy gyök.",
+			"supplies": "A mozgató rostokat viszi ki a gerincvelőből az izmokhoz."
+		},
+		"posterior_root": {
+			"from": "A gerincvelő hátsó oldala, szelvényenként egy gyök, amelyet a hátsó (dorsalis) gyöki ganglion vastagít meg.",
+			"supplies": "Az érzést viszi be a gerincvelőbe: tapintás, fájdalom, hőmérséklet, helyzetérzés."
+		},
+		"cauda_equina": {
+			"from": "A gerincvelő vége, amely felnőttekben körülbelül az L1 magasságában ér véget; az ágyéki és keresztcsonti gyökök innen haladnak tovább lefelé a kilépési helyükig.",
+			"supplies": "A lábak, a húgyhólyag, a bél és a gát.",
+			"injury": "Cauda equina-szindróma: egy nagy porckorongsérv nyomja a köteget, ami a nyeregterület zsibbadásával, a lábak gyengeségével, valamint a vizelet- és székletürítés feletti kontroll elvesztésével jár. Sebészeti sürgősségi állapot."
+		},
+		"intercostal_nn": {
+			"from": "A háti gerincvelői idegek elülső ágai, T1-től T11-ig, bordaközönként egy.",
+			"supplies": "A bordaközi izmok, valamint a mellkasfal bőre és belső bélése; az alsók előre folytatódnak a hasfal izmaiba és bőrébe.",
+			"injury": "Bordatörésekben és mellkasi műtétekben sérül; az övsömör egy ideg bőrsávját követve hólyagos sávként húzódik körbe a mellkason."
+		},
+		"sympathetic": {
+			"from": "Két lánc a csigolyatestek mellett, a koponyaalaptól a farokcsontig. A T1–L2 szakaszon rostokat kapnak a gerincvelőből, és összekötő ágakat küldenek minden gerincvelői idegbe.",
+			"supplies": "„Üss vagy fuss”: a pupillák, a szívfrekvencia, az erek, a verejtékmirigyek, valamint a nervi splanchnicin keresztül a bélrendszer.",
+			"injury": "Horner-szindróma, ha a nyaki szakasz sérül (tüdőcsúcs-daganatok, nyaki sérülések): azon az oldalon csüngő szemhéj, szűk pupilla és száraz arcbőr."
+		},
+		"sympathetic_trunk": {
+			"from": "A gerinc mellett, a koponyaalaptól a farokcsontig.",
+			"supplies": "Maga a lánc, amely fel és le szállítja a szimpatikus rostokat a testben."
+		},
+		"sympathetic_ganglia": {
+			"from": "A határkötél mentén, nagyjából gerincvelői szelvényenként egy (a nyakon háromba olvadnak össze).",
+			"supplies": "Itt kapcsolódik át a gerincvelőből érkező szimpatikus rostok többsége azokra az idegsejtekre, amelyek a szervekhez és a bőrhöz futnak."
+		},
+		"sympathetic_nn": {
+			"from": "A határkötél mellkasi ganglionjai.",
+			"supplies": "A nervi splanchnici és az összekötő ágak: a bélrendszer és a gerincvelői idegek szimpatikus ellátása."
+		},
+		"iliohypogastric": {
+			"from": "Az L1, a plexus lumbalis legfelső része; a has oldalán körbefut a hasizmok között.",
+			"supplies": "Az alsó hasizmok, valamint a lágyék feletti és a csípő külső oldalának bőre.",
+			"injury": "Sérvműtétekben és vakbélműtétekben sérül: égő fájdalom a lágyék felett."
+		},
+		"ilioinguinal": {
+			"from": "Az L1, közvetlenül a nervus iliohypogastricus alatt, a lágyékcsatornán át.",
+			"supplies": "Az alsó hasizmok, valamint a lágyék, a comb felső belső részének és a külső nemi szervek elülső részének bőre.",
+			"injury": "Lágyéksérv-műtétekben ez az ideg sérül a leggyakrabban: lágyékfájdalom és zsibbadás."
+		},
+		"genitofemoral": {
+			"from": "Az L1–L2, a psoas elülső felszínén lefelé; ramus genitalisra és ramus femoralisra oszlik.",
+			"supplies": "A cremaster izom és a herezacskó vagy a szeméremajkak bőre; a comb felső részének bőre a lágyékhajlat alatt.",
+			"injury": "Sérv- és medencei műtétekben sérül: fájdalom a lágyékban és a comb felső részén. A ramus genitalis a cremasterreflex mozgató szára."
+		},
+		"genitofemoral_n": {
+			"from": "Az L1–L2, a psoason.",
+			"supplies": "A törzs, mielőtt kettéoszlik."
+		},
+		"genital_br": {
+			"from": "A nervus genitofemoralis, a lágyékcsatornán át.",
+			"supplies": "A cremaster izom és a herezacskó vagy a nagyajkak bőre."
+		},
+		"femoral_br_gf": {
+			"from": "A nervus genitofemoralis, a lágyékszalag alatt, az arteria femoralis mellett.",
+			"supplies": "Egy bőrfolt a comb elülső oldalának legfelső részén."
+		},
+		"pudendal": {
+			"from": "A plexus sacralis S2–S4 része; a foramen ischiadicum majuson át elhagyja a medencét, megkerüli a spina ischiadicát, és a foramen ischiadicum minuson át a gátra jut.",
+			"supplies": "A gát: az akaratlagos (külső) végbél- és húgycső-záróizom, a medencefenék és a nemi szervek érzése.",
+			"injury": "A kerékpárnyeregben töltött hosszú órák összenyomják (zsibbadás); szüléskor pudendalis blokkal érzéstelenítik."
+		},
+		"bp_roots": {
+			"from": "A C5, C6, C7, C8 és T1 elülső ágai, a scalenus izmok között.",
+			"supplies": "Az egész kar, a truncusokon, divisiókon és fasciculusokon keresztül.",
+			"injury": "Motorbalesetekben és nehéz szüléseknél a gyökök kiszakadnak a gerincvelőből; a felső gyökök (C5–C6) sérülése a „borravalót kérő pincér” kartartását okozza (Erb-féle bénulás)."
+		},
+		"bp_trunks": {
+			"from": "A gyökök, a nyakon: a C5 és C6 alkotja a truncus superiort, a C7 a truncus mediust, a C8 és T1 a truncus inferiort.",
+			"supplies": "Minden truncus egy elülső és egy hátsó divisióra oszlik; az elülsők a kar elülső, a hátsók a hátsó oldalára futnak.",
+			"injury": "A truncus superior megnyúlik, ha a fejet és a vállat erő távolítja el egymástól; a truncus inferiort nyaki borda vagy tüdőcsúcs-daganat nyomja (gyenge, sorvadt kézizmok)."
+		},
+		"bp_sup_trunk": {
+			"from": "A C5 és a C6.",
+			"supplies": "Belőle ered a nervus suprascapularis és a nervus subclavius; divisiói a fasciculus lateralist és a fasciculus posteriort táplálják."
+		},
+		"bp_mid_trunk": {
+			"from": "Egyedül a C7.",
+			"supplies": "Divisiói a fasciculus lateralist és a fasciculus posteriort táplálják."
+		},
+		"bp_inf_trunk": {
+			"from": "A C8 és a T1, ívben az első borda fölött.",
+			"supplies": "Divisiói a fasciculus medialist és a fasciculus posteriort táplálják: a kéz kis izmainak rostjai itt haladnak."
+		},
+		"bp_sup_ant": {
+			"from": "A truncus superior.",
+			"supplies": "A truncus medius elülső divisiójával egyesülve alkotja a fasciculus lateralist."
+		},
+		"bp_sup_post": {
+			"from": "A truncus superior.",
+			"supplies": "A fasciculus posteriort alkotó három divisio egyike."
+		},
+		"bp_mid_ant": {
+			"from": "A truncus medius.",
+			"supplies": "A truncus superior elülső divisiójával egyesülve alkotja a fasciculus lateralist."
+		},
+		"bp_mid_post": {
+			"from": "A truncus medius.",
+			"supplies": "A fasciculus posteriort alkotó három divisio egyike."
+		},
+		"bp_inf_ant": {
+			"from": "A truncus inferior.",
+			"supplies": "Fasciculus medialisként folytatódik."
+		},
+		"bp_inf_post": {
+			"from": "A truncus inferior.",
+			"supplies": "A fasciculus posteriort alkotó három divisio egyike."
+		},
+		"posterior_cord": {
+			"from": "Mindhárom truncus hátsó divisiója, az arteria axillaris mögött.",
+			"supplies": "A kar hátsó oldala: a nervus axillaris és a nervus radialis, valamint a nervi subscapulares és a nervus thoracodorsalis.",
+			"injury": "A hónaljba nyomódó mankó nyomja: gyenge deltoideus és triceps, csuklóejtés."
+		},
+		"dorsal_scapular": {
+			"from": "A C5 gyök; átfúrja a scalenus mediust.",
+			"supplies": "A rhomboideusok és a levator scapulae, amelyek befelé és felfelé húzzák a lapockát.",
+			"injury": "Beszorulhat ott, ahol átfúrja a scalenus mediust: a gyenge rhomboideusok miatt a lapocka eltávolodik a gerinctől."
+		},
+		"long_thoracic": {
+			"from": "A C5, C6 és C7 gyök; a mellkas oldalán lefelé fut a serratus anterioron.",
+			"supplies": "Egyetlen izom: a serratus anterior, amely a mellkasfalhoz simítva tartja a lapockát, és a kar emeléséhez körbefordítja.",
+			"injury": "Emlőműtétekben és nehéz vállpántoktól sérül: a lapocka kiáll (elálló lapocka), amikor a kar előre tol."
+		},
+		"suprascapular": {
+			"from": "A truncus superior; a lapockai bevágáson át, annak szalagja alatt.",
+			"supplies": "A supraspinatus és az infraspinatus: a kar oldalra emelésének kezdete és a kifelé forgatás.",
+			"injury": "A bevágásnál a szalag vagy egy ciszta szorítja be, röplabdázóknál és dobóknál: sorvadt izmok a lapockán és gyenge kifelé forgatás."
+		},
+		"subclavian_n": {
+			"from": "A truncus superior.",
+			"supplies": "A kulcscsont alatti subclavius izom, és néha egy ág a nervus phrenicushoz."
+		},
+		"pectoral_nn": {
+			"from": "A nervus pectoralis lateralis a fasciculus lateralisból, a medialis a fasciculus medialisból ered; hurkot alkotnak az arteria axillaris körül.",
+			"supplies": "A pectoralis major (mindkettő) és a pectoralis minor (a medialis).",
+			"injury": "Ritkán sérülnek; emlőműtétekben azonosítják és kímélik őket."
+		},
+		"lateral_pectoral": {
+			"from": "A fasciculus lateralis (C5–C7).",
+			"supplies": "A pectoralis major kulcscsonti és felső szegycsonti része."
+		},
+		"medial_pectoral": {
+			"from": "A fasciculus medialis (C8–T1).",
+			"supplies": "A pectoralis minor és a pectoralis major alsó része."
+		},
+		"subscapular_nn": {
+			"from": "A fasciculus posterior, a subscapularison.",
+			"supplies": "A subscapularis és a teres major (a két nervus subscapularis), valamint a latissimus dorsi (a nervus thoracodorsalis): azok az izmok, amelyek a kart a törzshöz közelítik és befelé forgatják.",
+			"injury": "A nervus thoracodorsalis hónalji műtétekben veszélyeztetett: gyenge latissimus dorsi."
+		},
+		"sup_subscapular": {
+			"from": "A fasciculus posterior.",
+			"supplies": "A subscapularis felső része."
+		},
+		"inf_subscapular": {
+			"from": "A fasciculus posterior.",
+			"supplies": "A subscapularis alsó része és a teres major."
+		},
+		"thoracodorsal": {
+			"from": "A fasciculus posterior, a két nervus subscapularis között.",
+			"supplies": "A latissimus dorsi, a hát nagy húzóizma."
+		},
+		"axillary": {
+			"from": "A fasciculus posterior (C5–C6); hátrafelé a négyszögletű nyíláson át, a felkarcsont sebészi nyaka körül.",
+			"supplies": "A deltoideus és a teres minor; a deltoideus feletti bőr.",
+			"injury": "Vállficamban és a felkarcsont sebészi nyakának törésében megnyúlik: gyenge deltoideus és zsibbadt bőr a deltoideus alsó része felett (az ún. ezredjelvény-folt)."
+		},
+		"axillary_n": {
+			"from": "A fasciculus posterior, a felkarcsont sebészi nyaka körül.",
+			"supplies": "A törzs, mielőtt a deltoideus és a bőr felé szétválik."
+		},
+		"axillary_muscular": {
+			"from": "A nervus axillaris a felkarcsont mögött.",
+			"supplies": "A deltoideus és a teres minor."
+		},
+		"sup_lat_brachial_cut": {
+			"from": "A nervus axillaris, a deltoideus hátsó széle körül.",
+			"supplies": "A deltoideus alsó része feletti bőr: az ezredjelvény-folt."
+		},
+		"musculocutaneous": {
+			"from": "A fasciculus lateralis (C5–C7); átfúrja a coracobrachialist.",
+			"supplies": "A felkar elülső oldala: a biceps, a brachialis és a coracobrachialis; majd az alkar külső oldalának bőre.",
+			"injury": "Önmagában ritkán sérül; ha mégis, gyenge biceps és zsibbadt külső alkar a jele."
+		},
+		"musculocutaneous_n": {
+			"from": "A fasciculus lateralis; a coracobrachialison át, majd lefelé a biceps és a brachialis között.",
+			"supplies": "A felkar elülső oldalának izmai."
+		},
+		"lat_antebrachial_cut": {
+			"from": "A nervus musculocutaneus; a bicepszín mellett bukkan elő.",
+			"supplies": "Az alkar külső (hüvelykujj felőli) oldalának bőre."
+		},
+		"median": {
+			"from": "A fasciculus lateralis és medialis (C6–T1); a felkar belső oldalán lefelé az arteria brachialisszal, majd a kéztőalagúton át.",
+			"supplies": "Az alkar hajlítóinak és pronatorainak többsége, a hüvelykujjpárna izmai, valamint a hüvelyk-, a mutató-, a középső és a gyűrűsujj felének tenyéri oldali érzése.",
+			"injury": "Kéztőalagút-szindróma: éjszaka bizsergő ujjak és sorvadt hüvelykujjpárna. A csukló elülső oldalán ejtett vágások is sértik."
+		},
+		"median_n": {
+			"from": "A két fasciculus, amelyek az arteria axillaris előtt egyesülnek.",
+			"supplies": "A törzs: a felkaron nem ad ágat, majd továbbfut az alkarra."
+		},
+		"ant_interosseous": {
+			"from": "A nervus medianus a könyök alatt, a membrana interosseán.",
+			"supplies": "A flexor pollicis longus, a flexor digitorum profundus mutató- és középső ujjhoz tartozó fele, valamint a pronator quadratus: azok az izmok, amelyekkel az OK-jelet formáljuk.",
+			"injury": "Bénulásakor a hüvelyk- és a mutatóujj vége nem hajlik be: nem tudnak kerek O-t formálni, az érzés pedig ép."
+		},
+		"median_muscular": {
+			"from": "A nervus medianus a könyöknél és a kézben.",
+			"supplies": "A pronator teres, a csukló- és ujjhajlítók többsége, valamint a hüvelykujjizmokhoz futó ramus recurrens."
+		},
+		"palmar_br_median": {
+			"from": "A nervus medianus, közvetlenül a csukló felett.",
+			"supplies": "A tenyér bőre a hüvelykujj tövénél; kéztőalagút-szindrómában ép marad, mert az alagút fölött fut, nem azon át."
+		},
+		"common_palmar_median": {
+			"from": "A nervus medianus a tenyérben.",
+			"supplies": "Az a három ideg, amely a hüvelykujj felőli oldal ujjidegeire oszlik."
+		},
+		"proper_palmar_median": {
+			"from": "A nervi digitales palmares communes.",
+			"supplies": "A hüvelyk-, a mutató-, a középső és a gyűrűsujj felének tenyéri oldali érzése, valamint a mutató- és a középső ujj lumbricalis izma."
+		},
+		"median_ulnar_comm": {
+			"from": "A tenyér, a nervus medianus és a nervus ulnaris között.",
+			"supplies": "Összeköttetés, amelyen keresztül a két ideg osztozik a gyűrűsujj beidegzésén; emberenként változó."
+		},
+		"ulnar": {
+			"from": "A fasciculus medialis (C8–T1); a könyöknél az epicondylus medialis mögött, majd az alkar kisujj felőli oldalán lefelé.",
+			"supplies": "A flexor carpi ulnaris és a flexor digitorum profundus fele, a kéz kis izmainak szinte mindegyike, valamint a kisujj és a gyűrűsujj felének érzése.",
+			"injury": "A könyöknél ütés éri (a „csiklandós könyök”), és ott be is szorulhat (kubitális alagút szindróma). Bénulása gyengíti a kéz kis izmait, és begörbíti a gyűrűs- és a kisujjat (karomkéz)."
+		},
+		"ulnar_n": {
+			"from": "A fasciculus medialis; a felkar belső oldalán lefelé, majd a könyök mögött.",
+			"supplies": "A törzs, amely a könyök felett nem ad ágat."
+		},
+		"ulnar_muscular": {
+			"from": "A nervus ulnaris, közvetlenül a könyök alatt.",
+			"supplies": "A flexor carpi ulnaris és a flexor digitorum profundus ulnaris fele."
+		},
+		"palmar_br_ulnar": {
+			"from": "A nervus ulnaris az alkar alsó részén.",
+			"supplies": "A tenyér bőre a kisujj felőli oldalon."
+		},
+		"dorsal_br_ulnar": {
+			"from": "A nervus ulnaris a csukló felett; körbefut a kézhátra.",
+			"supplies": "A kézhát bőre a kisujj felőli oldalon."
+		},
+		"dorsal_digital_ulnar": {
+			"from": "A ramus dorsalis nervi ulnaris.",
+			"supplies": "A kisujj és a gyűrűsujj felének háti oldala."
+		},
+		"superficial_br_ulnar": {
+			"from": "A nervus ulnaris a csuklónál, a Guyon-csatornában.",
+			"supplies": "A palmaris brevis, valamint a kisujj és a gyűrűsujj felének tenyéri oldali bőre."
+		},
+		"deep_br_ulnar": {
+			"from": "A nervus ulnaris a Guyon-csatornában; mélyen a tenyérbe hatol.",
+			"supplies": "A kéz kis izmai: a kisujjpárna izmai, az összes interosseus izom, két lumbricalis izom és az adductor pollicis.",
+			"injury": "A kerékpár kormánya nyomja: gyenge, ügyetlen ujjak ép érzéssel."
+		},
+		"common_palmar_ulnar": {
+			"from": "A ramus superficialis nervi ulnaris.",
+			"supplies": "A gyűrűs- és a kisujj ujjidegeire oszlik."
+		},
+		"proper_palmar_ulnar": {
+			"from": "A nervus digitalis palmaris communis.",
+			"supplies": "A kisujj és a gyűrűsujj ulnaris felének érzése."
+		},
+		"radial": {
+			"from": "A fasciculus posterior (C5–T1); a barázdájában spirálisan körbefut a felkarcsont hátsó oldalán, majd a könyök külső oldala előtt halad.",
+			"supplies": "A felkar és az alkar hátsó oldalának összes izma (triceps, csukló- és ujjfeszítők); a felkar és az alkar hátsó oldalának, valamint a kézhát hüvelykujj felőli részének bőre.",
+			"injury": "A felkarcsont testének törésekor sérül, ahol az ideg a csonton fekszik, vagy összenyomódik, ha valaki egy szék támláján átvetett karral alszik („szombat esti bénulás”): csuklóejtés."
+		},
+		"radial_n": {
+			"from": "A fasciculus posterior, a felkarcsont hátsó oldala körül.",
+			"supplies": "A törzs, lefelé a könyökig, ahol kettéoszlik."
+		},
+		"radial_muscular": {
+			"from": "A nervus radialis a felkaron.",
+			"supplies": "A triceps három feje, az anconeus, a brachioradialis és az extensor carpi radialis longus."
+		},
+		"inf_lat_brachial_cut": {
+			"from": "A nervus radialis a sulcus nervi radialisban.",
+			"supplies": "A felkar külső oldalának bőre a deltoideus alatt."
+		},
+		"post_antebrachial_cut": {
+			"from": "A nervus radialis a sulcus nervi radialisban.",
+			"supplies": "A bőr az alkar hátsó oldalán végig."
+		},
+		"deep_br_radial": {
+			"from": "A nervus radialis a könyöknél; belép a supinator izomba.",
+			"supplies": "A supinator és az extensor carpi radialis brevis; nervus interosseus antebrachii posteriorként folytatódik."
+		},
+		"post_interosseous": {
+			"from": "A ramus profundus nervi radialis, kilépve a supinatorból.",
+			"supplies": "Az ujj- és hüvelykujjfeszítők, az abductor pollicis longus és az extensor carpi ulnaris.",
+			"injury": "A supinatorban szorul be: ujjejtés, de a csukló még feszíthető, és az érzés ép."
+		},
+		"superficial_br_radial": {
+			"from": "A nervus radialis a könyöknél; lefelé a brachioradialis alatt.",
+			"supplies": "Csak érző: a kézhát a hüvelykujj felőli oldalon.",
+			"injury": "Szoros óraszíj és bilincs csípi be: zsibbadás a hüvelykujj és a mutatóujj közötti bőrredő háti oldalán."
+		},
+		"dorsal_digital_radial": {
+			"from": "A ramus superficialis nervi radialis.",
+			"supplies": "A hüvelyk-, a mutató- és a középső ujj, valamint a gyűrűsujj felének háti oldala, az ujjvégek kivételével."
+		},
+		"med_antebrachial_cut": {
+			"from": "A fasciculus medialis (C8–T1); a felkar belső oldalán lefelé, a vena basilica mellett.",
+			"supplies": "Az alkar belső oldalának bőre, elöl és hátul."
+		},
+		"medial_brachial_cut": {
+			"from": "A fasciculus medialis (C8–T1); a fonat legkisebb ága.",
+			"supplies": "A felkar belső oldalának bőre a könyökig."
+		},
+		"med_antebrachial_cut_n": {
+			"from": "A fasciculus medialis.",
+			"supplies": "A törzs, a felkar belső oldalán lefelé a könyökig."
+		},
+		"med_antebrachial_ant": {
+			"from": "A nervus cutaneus antebrachii medialis a könyöknél.",
+			"supplies": "Az alkar belső részének elülső oldali bőre."
+		},
+		"med_antebrachial_post": {
+			"from": "A nervus cutaneus antebrachii medialis a könyöknél.",
+			"supplies": "Az alkar belső részének hátsó oldali bőre."
+		},
+		"femoral": {
+			"from": "A plexus lumbalis L2–L4 része; lefelé a psoas és az iliacus között, majd a lágyékszalag alatt.",
+			"supplies": "A négyfejű combizom, a sartorius, a pectineus és az iliacus; a comb elülső oldalának, valamint a nervus saphenuson keresztül a lábszár belső oldalának érzése egészen a lábfejig.",
+			"injury": "Csípőműtétekben és medencei vérzésekben sérül: a térd összecsuklik, és a térdreflex kiesik."
+		},
+		"femoral_n": {
+			"from": "Az L2–L4; a lágyékszalag alatt, az arteria femoralis mellett.",
+			"supplies": "A törzs, amely közvetlenül a lágyék alatt ágaira bomlik."
+		},
+		"ant_cut_femoral": {
+			"from": "A nervus femoralis a lágyékszalag alatt.",
+			"supplies": "A comb elülső és belső oldalának bőre."
+		},
+		"lat_fem_cut": {
+			"from": "Az L2–L3; az iliacus felszínén, majd a lágyékszalag alatt, annak külső vége közelében.",
+			"supplies": "Csak érző: a comb külső oldalának bőre.",
+			"injury": "Meralgia paraesthetica: szoros öv, terhesség vagy hízás szorítja be, ami égő, zsibbadt foltot okoz a comb külső oldalán."
+		},
+		"obturator": {
+			"from": "A plexus lumbalis L2–L4 része; a canalis obturatoriuson át a comb belső oldalára.",
+			"supplies": "A közelítő izmok és a gracilis; egy bőrfolt a comb belső oldalán.",
+			"injury": "Medencei daganatok nyomják össze, és szüléskor is összenyomódik: fájdalom a comb belső oldalán és a térdek gyenge összeszorítása."
+		},
+		"obturator_n": {
+			"from": "Az L2–L4, a canalis obturatoriuson át.",
+			"supplies": "A törzs, amely az adductor brevis előtt és mögött futó ágakra oszlik."
+		},
+		"obturator_ant": {
+			"from": "A nervus obturatorius, az adductor brevis előtt.",
+			"supplies": "Az adductor longus, az adductor brevis, a gracilis és a comb belső oldalának bőre."
+		},
+		"obturator_post": {
+			"from": "A nervus obturatorius, az adductor brevis mögött.",
+			"supplies": "Az obturator externus és az adductor magnus (annak adductor része)."
+		},
+		"sciatic": {
+			"from": "A plexus sacralis L4–S3 része; a foramen ischiadicum majuson át, a piriformis alatt lép ki, majd a comb hátsó oldalán halad lefelé. A test legvastagabb idege.",
+			"supplies": "A combhajlítók, valamint a nervus tibialison és a nervus fibularis communison keresztül, amelyekre kettéválik, a térd alatti összes izom és az ottani bőr nagy része.",
+			"injury": "Az isiász többnyire a gyökeit nyomó porckorongból ered, nem magából az idegből; magát az ideget csípőficam és rosszul beadott farizom-injekció sérti."
+		},
+		"post_fem_cut": {
+			"from": "A plexus sacralis S1–S3 része; a comb hátsó oldalán lefelé, a pólya alatt.",
+			"supplies": "Csak érző: a far alsó részének, a gát egy részének, a comb hátsó oldalának és a térdhajlatnak a bőre.",
+			"injury": "Ritkán sérül; a hosszan tartó ülés ingerli."
+		},
+		"post_fem_cut_n": {
+			"from": "Az S1–S3, a foramen ischiadicum majuson át.",
+			"supplies": "A törzs, a comb hátsó oldalán lefelé."
+		},
+		"post_fem_cut_ant_root": {
+			"from": "Az S2–S3.",
+			"supplies": "Egyike annak a két gyöknek, amelyek egyesülve az ideget alkotják."
+		},
+		"post_fem_cut_post_root": {
+			"from": "Az S1–S2.",
+			"supplies": "Egyike annak a két gyöknek, amelyek egyesülve az ideget alkotják."
+		},
+		"superior_gluteal": {
+			"from": "Az L4–S1; a foramen ischiadicum majuson át, a piriformis felett lép ki.",
+			"supplies": "A gluteus medius, a gluteus minimus és a tensor fasciae latae: azok az izmok, amelyek vízszintesen tartják a medencét, amikor fél lábon állsz.",
+			"injury": "Csípőprotézis-műtétek és farizom-injekciók sértik: minden lépésnél, amikor az érintett lábra lépsz, a medence a másik oldalon lesüllyed (Trendelenburg-járás)."
+		},
+		"n_piriformis": {
+			"from": "Az S1–S2, a medencén belül.",
+			"supplies": "A piriformis izom."
+		},
+		"n_quadratus_femoris": {
+			"from": "Az L4–S1, a nervus ischiadicusnál mélyebben.",
+			"supplies": "A quadratus femoris és a gemellus inferior, valamint egy kis ág a csípőízülethez."
+		},
+		"saphenous": {
+			"from": "A nervus femoralis; lefelé a canalis adductoriusban, a térd belső oldalán bukkan elő, majd a vena saphena magnával együtt a lábszár belső oldalán halad lefelé.",
+			"supplies": "Csak érző: a térd, a lábszár és a boka belső oldalának, valamint a lábfej belső szélének bőre. A nervus femoralis leghosszabb ága.",
+			"injury": "Térdműtétekben és visszér-kiemeléskor vágják át: zsibbadt belső lábszár."
+		},
+		"saphenous_n": {
+			"from": "A nervus femoralis, a canalis adductoriuson át.",
+			"supplies": "A törzs, a láb belső oldalán lefelé."
+		},
+		"infrapatellar_saph": {
+			"from": "A nervus saphenus a térdnél.",
+			"supplies": "A térdkalács alatti bőr.",
+			"injury": "Térdműtétekben (artroszkópia, térdprotézis) gyakran átvágják: zsibbadt folt a térdkalács alatt."
+		},
+		"medial_crural_cut": {
+			"from": "A nervus saphenus a lábszáron.",
+			"supplies": "A lábszár belső oldalának bőre a bokáig."
+		},
+		"tibial": {
+			"from": "A nervus ischiadicus, amelyről a térd felett válik le; egyenesen lefelé a térdhajlaton át, majd a belső boka mögött.",
+			"supplies": "A vádli (gastrocnemius, soleus, mély hajlítók) és a nervi plantaresen keresztül a talp.",
+			"injury": "A belső boka mögött szorul be tarsalis alagút szindrómában: égő érzés a talpban."
+		},
+		"tibial_n": {
+			"from": "A nervus ischiadicus a térd felett.",
+			"supplies": "A törzs, a térdhajlaton és a vádlin át."
+		},
+		"medial_sural_cut": {
+			"from": "A nervus tibialis a térdhajlatban.",
+			"supplies": "A nervus fibularis communis ágával egyesülve alkotja a nervus suralist."
+		},
+		"common_fibular": {
+			"from": "A nervus ischiadicus a térd felett; a biceps femoris inának belső széle mentén, majd a szárkapocscsont nyaka körül, ahol közvetlenül a bőr alatt a csonton fekszik.",
+			"supplies": "Két ágán keresztül: a lábfejet emelő és kifelé fordító izmok, valamint a lábszár külső oldalának és a lábhátnak a bőre.",
+			"injury": "A láb leggyakrabban sérülő idege: a szárkapocscsont nyakánál ütés, szoros gipsz vagy keresztbe tett lábak sértik. Lábejtés, magasra emelt lábbal lépő járással (kakasjárás)."
+		},
+		"common_fibular_n": {
+			"from": "A nervus ischiadicus, a szárkapocscsont nyaka körül.",
+			"supplies": "A törzs, amely nervus fibularis superficialisra és profundusra oszlik."
+		},
+		"sural_comm": {
+			"from": "A nervus fibularis communis a térdhajlatban.",
+			"supplies": "A nervus cutaneus surae medialisszal egyesülve alkotja a nervus suralist."
+		},
+		"sural": {
+			"from": "A nervus tibialis és a nervus fibularis communis ágai, amelyek a vádliban egyesülnek, és a külső boka mögött haladnak lefelé.",
+			"supplies": "Csak érző: a sarok külső oldala, a külső boka és a lábfej külső széle.",
+			"injury": "Ezt az ideget veszik ki a sebészek a leggyakrabban graftnak; Achilles-ín- és bokaműtétekben átvágják (a lábfej külső oldala zsibbadt)."
+		},
+		"sural_n": {
+			"from": "A vádli, a külső boka mögött.",
+			"supplies": "A lábfej és a boka külső oldalának bőre."
+		},
+		"superficial_fibular": {
+			"from": "A nervus fibularis communis a szárkapocscsont nyakánál; a lábszár külső oldalán lefelé, a fibularis izmok között.",
+			"supplies": "A fibularis longus és brevis (kifelé fordítják a lábfejet), valamint a lábszár alsó, külső részének és a lábhát nagy részének bőre.",
+			"injury": "Bokarándulásokban megnyúlik: zsibbadt lábhát."
+		},
+		"superficial_fibular_n": {
+			"from": "A nervus fibularis communis; lefelé a lateralis izomrekeszben.",
+			"supplies": "A törzs, amely a lábszár alsó részén átfúrja a pólyát."
+		},
+		"deep_fibular": {
+			"from": "A nervus fibularis communis a szárkapocscsont nyakánál; körbe a lábszár elülső oldalára, az arteria tibialis anteriorral együtt.",
+			"supplies": "A tibialis anterior, a lábujjfeszítők és a fibularis tertius (emelik a lábfejet és a lábujjakat), valamint az első két lábujj közötti bőrredő bőre.",
+			"injury": "Elülső kompartment-szindrómában sérül, és a szoros bakancs is nyomja: gyenge lábfejemelés és zsibbadt bőrredő az első két lábujj között."
+		},
+		"deep_fibular_n": {
+			"from": "A nervus fibularis communis; be az elülső izomrekeszbe.",
+			"supplies": "A törzs, a lábszár elülső oldalán lefelé a bokáig."
+		},
+		"deep_fibular_muscular": {
+			"from": "A nervus fibularis profundus a lábszár elülső oldalán.",
+			"supplies": "A tibialis anterior, az extensor hallucis longus, az extensor digitorum longus, a fibularis tertius és a rövid lábujjfeszítők."
+		},
+		"medial_dorsal_cut_foot": {
+			"from": "A nervus fibularis superficialis a boka felett.",
+			"supplies": "A lábhát belső részének, a nagylábujj belső oldalának, valamint a második és a harmadik lábujj egymás felé néző oldalának bőre."
+		},
+		"intermediate_dorsal_cut_foot": {
+			"from": "A nervus fibularis superficialis a boka felett.",
+			"supplies": "A lábhát külső részének, valamint a harmadik, a negyedik és a kislábujj egymás felé néző oldalainak bőre."
+		},
+		"dorsal_digital_sup_fib": {
+			"from": "A lábhát két bőridege.",
+			"supplies": "A lábujjak háti oldala, kivéve az első bőrredőt és a kislábujj külső oldalát."
+		},
+		"dorsal_digital_deep_fib": {
+			"from": "A nervus fibularis profundus a lábháton.",
+			"supplies": "A nagy- és a második lábujj közötti bőrredő bőre: itt vizsgálják a nervus fibularis profundust."
+		},
+		"medial_plantar": {
+			"from": "A nervus tibialis a belső boka mögött, az abductor hallucis alatt. A lábfejben a nervus medianus megfelelője.",
+			"supplies": "Az abductor hallucis, a flexor digitorum brevis, a flexor hallucis brevis és az első lumbricalis izom; a talp belső részének, valamint az első három és fél lábujjnak az érzése.",
+			"injury": "„Kocogóláb”: a boltozat alatt szorul be; égő érzés a talp belső részén."
+		},
+		"medial_plantar_n": {
+			"from": "A nervus tibialis a tarsalis alagútban.",
+			"supplies": "A törzs, előre a talp belső oldala mentén."
+		},
+		"common_plantar_medial": {
+			"from": "A nervus plantaris medialis a talpban.",
+			"supplies": "Három ideg, amely a nagylábujj felőli oldal lábujjidegeire oszlik."
+		},
+		"proper_plantar_medial": {
+			"from": "A nervi digitales plantares communes.",
+			"supplies": "A nagylábujj, a második, a harmadik és a negyedik lábujj felének talpi oldala."
+		},
+		"lateral_plantar": {
+			"from": "A nervus tibialis a belső boka mögött; a talpon át a külső oldalra halad. A lábfejben a nervus ulnaris megfelelője.",
+			"supplies": "A láb kis izmainak többsége (az interosseusok, a külső három lumbricalis izom, az adductor hallucis, a quadratus plantae, a kislábujj izmai); a talp külső részének, valamint az utolsó másfél lábujjnak az érzése.",
+			"injury": "Első ága a sarok alatt szorul be a sarokfájdalom egyes eseteiben (Baxter-ideg)."
+		},
+		"lateral_plantar_n": {
+			"from": "A nervus tibialis a tarsalis alagútban, át a talpon.",
+			"supplies": "A törzs, mély ágával a kis izmokhoz."
+		},
+		"common_plantar_lateral": {
+			"from": "A ramus superficialis nervi plantaris lateralis.",
+			"supplies": "A kislábujj felőli oldal lábujjidegeire oszlik."
+		},
+		"proper_plantar_lateral": {
+			"from": "A nervus digitalis plantaris communis.",
+			"supplies": "A kislábujj és a negyedik lábujj külső felének talpi oldala."
+		}
+	}
+}
