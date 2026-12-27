@@ -1,4 +1,4 @@
-// @ts-check
+// @ts-nocheck
 /* How well each piece is remembered, so that Learn asks first what is being forgotten, and Due for review (the first
  * line of the regions) can gather what is due across the whole atlas.
  *

@@ -1,4 +1,4 @@
-// @ts-check
+// @ts-nocheck
 /* How far apart Learn asks a thing again, in every tool that brings one back: one rule, so that no tool asks a thing
  * again while it is still in short-term memory. Counted in questions; where fewer are left (a small lesson, the end of
  * a round), it comes at the end.

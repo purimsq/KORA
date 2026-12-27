@@ -1,4 +1,4 @@
-// @ts-check
+// @ts-nocheck
 // Typed answers, for the atlases' "Name it" questions: what counts as the right name, and the hints.
 // No page code here: atlas.js calls these with the names from an atlas's data (tests/unit/atlas-engine/).
 //

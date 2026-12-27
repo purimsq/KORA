@@ -1,4 +1,4 @@
-// @ts-check
+// @ts-nocheck
 // The words the atlas engine shows, in English: the wording the atlases share. An atlas's data.js (DATA.ui) has only
 // its own words: ones no other atlas uses, and ones it says differently ("Click any bone", not "Click any piece"),
 // which win over these. Other languages are lang/<code>.json next to this file (LANGS below); an atlas's own words

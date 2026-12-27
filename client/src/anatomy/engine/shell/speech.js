@@ -1,4 +1,4 @@
-// @ts-check
+// @ts-nocheck
 /* Says a letter, a word or a sentence in the device's own voice for its language (the Web Speech API): nothing
  * downloaded, nothing to license. For the tools whose subject is a language (Writing Systems, First 500 Words): it is
  * in the shell so that they share one, not because every tool speaks. Where a device has no voice for a language

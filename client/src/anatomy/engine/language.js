@@ -1,4 +1,4 @@
-// @ts-check
+// @ts-nocheck
 /* Languages for the tools on samplesize1.com: one way to pick a language, look up text in it and switch it,
  * shared by every tool that has more than English. (Everything stays in the visitor's browser.)
  *

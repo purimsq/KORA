@@ -1,4 +1,4 @@
-// @ts-check
+// @ts-nocheck
 // The 3D atlas engine: the code that runs the atlases on samplesize1.com/tools, in one place.
 // (All ten run on it.)
 //

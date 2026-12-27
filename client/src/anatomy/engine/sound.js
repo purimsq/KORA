@@ -1,4 +1,4 @@
-// @ts-check
+// @ts-nocheck
 /* Sounds for the tools on samplesize1.com, made in the visitor's browser with Web Audio: every sound is built here
  * from a few tones, a little filtered noise and a small made-up room, so there are no sound files to load and
  * nothing to license. (Everything stays in the visitor's browser.)

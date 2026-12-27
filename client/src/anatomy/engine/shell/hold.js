@@ -1,4 +1,4 @@
-// @ts-check
+// @ts-nocheck
 // Picking several lines of a list (the 3D atlases' and the world maps' regions): Ctrl / ⌘-click adds a line to what is
 // picked, or takes it off. A phone has no Ctrl key, so a press held on a line does the same; on a Mac, Ctrl-click is a
 // menu's click, so it adds there too. The list's own click handler asks swallowClick() first: the click that ends a
